@@ -124,7 +124,7 @@ La nube solo deja salir a los dominios permitidos en el entorno. Las claves van 
 - **BUZÓN, lo primero de todo (antes de la regla de AHORRO):** Andrés puede escribirte desde su app Jarvis.
   Los mensajes están en `buzon/`, un archivo por mensaje: `buzon/AAAAMMDD-HHMMSS-andres.md`, con la cabecera
   `para: <agente|todos>`, `de: andres`, `cuando: <ISO>`, una línea en blanco y el texto. Los nombres de agente son
-  los de las rutinas: Ideas de Andrés, Investigación, Resultados, Parte del manager, Semana, Producción,
+  los de las rutinas: Ideas de Andrés, Investigación, Temas, Resultados, Parte del manager, Semana, Producción,
   Decisiones y publicación.
   - Al empezar (justo después del `git pull`), mira en `buzon/` los mensajes de Andrés con `para:` igual a tu
     nombre de agente o a `todos` que **no tengan respuesta**. Tienen respuesta si existe un archivo

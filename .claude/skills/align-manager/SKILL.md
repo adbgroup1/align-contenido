@@ -56,7 +56,7 @@ mexicano. Escribe 3 remates nuevos para el final y 1 chiste más a mitad; quéda
 - Los **5 con más nota** pasan a `Revisión manager OK`, con la nota, la hipótesis y el porqué en «Nota del manager».
 - **Variedad (v4):** los 5 elegidos tienen 5 estilos distintos y al menos 3 cierres distintos, y como mucho 1 cierre
   `tarjeta`. Comprueba con `node scripts/variedad.mjs --ver` que no repiten lo último producido. Desde el 28 nov (`GUIA.md`, «v4 · 7»), de los 5: **al menos 2 de inversión, al menos 1 sin lección y al menos 1 sin
-  ningún CTA**, con formatos distintos. Al menos 1 de los 5
+  ningún CTA**; el formato puede repetirse si `EXPERIMENTOS.md` lo marca ESCALAR. Al menos 1 de los 5
   es de tema `general`.
 - **No hay cuotas de formato.** Solo comprueba la cartera: más o menos la mitad EXPLOTAR y la mitad EXPLORAR. Si
   algo ESCALA en el tablero, prioriza sus variaciones. Si los 5 prueban lo mismo sin que el tablero lo pida, cambia

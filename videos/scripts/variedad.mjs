@@ -20,8 +20,8 @@
 //   · --leccion si|no: de cada 7, al menos 2 sin lección (comedia pura de la vida con dinero, sin enseñar nada);
 //   · --cta si|no: «no» = ni tarjeta, ni personaje que lo pida, ni «síguenos»; solo el aviso legal. De cada 7, al
 //     menos 2 sin ningún CTA (hipótesis H26);
-//   · --formato: no se repite en el vídeo anterior (sketch, pov, parodia, telenovela, quiz, reto, ranking, meme,
-//     historia, mito, explicativo…).
+//   · --formato se apunta pero NO se frena (28 nov, Andrés: «el formato se puede repetir; eso depende de la
+//     retroalimentación y de los agentes que analizan»): lo decide Resultados con EXPERIMENTOS.md.
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
@@ -65,7 +65,6 @@ if (nuevo.cierre === "tarjeta" && ult(6).filter((v) => v.cierre === "tarjeta").l
 if (nuevo.pista !== "ninguna" && ult(2).some((v) => v.pista === nuevo.pista)) fallos.push(`La pista «${nuevo.pista}» sonó en uno de los 2 anteriores.`);
 const diez = [...ult(9).filter((v) => !String(v.fecha).startsWith("antes")), nuevo]; // la regla de temas cuenta desde el 27 nov
 if (diez.length >= 10 && diez.filter((v) => v.tema === "general").length < 3) fallos.push("En los últimos 10 hay menos de 3 de tema «general»: este debería serlo.");
-if (nuevo.formato && ult(1).some((v) => v.formato === nuevo.formato)) fallos.push(`El formato «${nuevo.formato}» es el mismo que el del vídeo anterior.`);
 const conCampo = (n) => [...previos.filter((v) => v.materia).slice(-(n - 1)), nuevo]; // reglas del 28 nov
 const d = conCampo(10), s7 = conCampo(7);
 if (d.length >= 4 && d.filter((v) => v.materia === "inversion").length < Math.floor((3 * d.length) / 10))

@@ -24,11 +24,16 @@ Andrés: «todos iguales», «solo explicativos», humor «lamentable». Desde a
 - **3 de cada 10 de tema general** (para cualquier hispano, sin referencias solo mexicanas).
 - **28 nov (`GUIA.md`, «v4 · 7»):** cada idea declara además `MATERIA` (`inversion`, `finanzas` o `vida`),
   `LECCION` (`si`/`no`), `CTA` (`si`/`no`) y `FORMATO` (sketch, POV, parodia, quiz, ranking, tráiler…). En cada tanda
-  de 8: **al menos 3 de inversión, al menos 2 sin lección, al menos 2 sin ningún CTA** y ningún formato dos veces.
+  de 8: **al menos 3 de inversión, al menos 2 sin lección, al menos 2 sin ningún CTA** y el formato lo decide lo que diga `EXPERIMENTOS.md` (repetir lo que ESCALA, explorar el resto).
 - **Las series cuentan:** si una idea es un capítulo (La Tarjeta, cap. 2…), dilo; las series ganan seguidores.
 
 ## Lee primero, en este orden
 
+0. **`investigacion/TEMAS.md`** (agente Temas, desde el 28 nov): el banco de **de qué** hablar. Andrés: los vídeos
+   «son del mismo tema siempre». Por eso **al menos 5 de las 7 ideas salen de un tema T-n del banco** (dilo en
+   «Patrón»: `T-12 + ficha …`), sin dos ideas del mismo asunto en la tanda y ninguna de un asunto de «Saturados»
+   salvo que `EXPERIMENTOS.md` lo marque ESCALAR. Al terminar, apunta en la sección «Usados» de `TEMAS.md` cada tema
+   que hayas usado (tema · ID de la idea · fecha). Si el banco no existe o está vacío, sigue sin él y dilo.
 1. **`investigacion/EXPERIMENTOS.md`**: qué ESCALA, qué se MATA, los indicios y las hipótesis abiertas.
 2. En Aprendizajes (Notion), «Qué funciona en NUESTRO perfil».
 3. Las fichas de Investigación sin usar («Usado en» vacío) y `investigacion/TECNICAS.md`, sobre todo las de
