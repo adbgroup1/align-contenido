@@ -22,6 +22,9 @@ Andrés: «todos iguales», «solo explicativos», humor «lamentable». Desde a
 - **Mira antes lo último producido:** `cd videos && node scripts/variedad.mjs --ver`. En la tanda, **ningún estilo
   dos veces** (salvo escalar a propósito) y al menos 4 estilos distintos de los del último `--ver`.
 - **3 de cada 10 de tema general** (para cualquier hispano, sin referencias solo mexicanas).
+- **28 nov (`GUIA.md`, «v4 · 7»):** cada idea declara además `MATERIA` (`inversion`, `finanzas` o `vida`),
+  `LECCION` (`si`/`no`), `CTA` (`si`/`no`) y `FORMATO` (sketch, POV, parodia, quiz, ranking, tráiler…). En cada tanda
+  de 8: **al menos 3 de inversión, al menos 2 sin lección, al menos 2 sin ningún CTA** y ningún formato dos veces.
 - **Las series cuentan:** si una idea es un capítulo (La Tarjeta, cap. 2…), dilo; las series ganan seguidores.
 
 ## Lee primero, en este orden

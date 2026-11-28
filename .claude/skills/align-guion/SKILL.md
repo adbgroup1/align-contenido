@@ -22,6 +22,10 @@ Lee antes `CLAUDE.md`, `GUIA.md` («Para quién: México», «Límites legales»
   `general`, español de México pero sin referencias que solo se entiendan allí.
 - **Debajo de la tabla, además:** `ESTILO`, `CIERRE`, `TEMA`, `REPARTO` (personaje → rol de voz de
   `videos/voces.json`, «personajes») y **3 remates alternativos** para el final (el manager elige).
+- **28 nov (`GUIA.md`, «v4 · 7»):** debajo de la tabla van también `MATERIA`, `LECCION`, `CTA` y `FORMATO`. Si
+  `LECCION: no`, no hay escena de «la lección»: el vídeo acaba en el chiste. Si `CTA: no`, la última fila no lleva CTA
+  (solo el aviso legal) y la propiedad «Palabra clave» se deja vacía. En inversión: rentabilidades con «Ejemplo
+  hipotético», el riesgo presente y nada de «compra X».
 - **CTA solo si suma** (`GUIA.md`, «v4 · 4»). Si lo hay, mejor dicho por un personaje que en una tarjeta.
 - **Ejemplos de referencia:** los pilotos W49-25 a W49-29 (`videos/public/voz/W49-2*/guion.json` y
   `videos/src/videos/W49-2*.tsx`): chat de la familia, telenovela «La Tarjeta», POV de la app del banco, matemáticas

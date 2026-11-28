@@ -74,6 +74,27 @@ subtítulo en mayúsculas abajo, tarjeta blanca «MÁNDASELO» al final, voz de 
 - Cada ficha apunta **el mecanismo del chiste** (identificación, exageración, personaje tipo, giro, lógica absurda,
   remate visual) además del gancho y el formato.
 
+### 7 · Más inversión, menos «aprende esto», y vídeos sin CTA (28 nov)
+
+Andrés: **«haz más vídeos de inversión también, no solo finanzas; que no siempre tenga que ser todo tanto de
+aprender, métele humor y diferentes tipos; prueba que algún vídeo no tenga la pantalla de los CTA».**
+
+- **Inversión, al menos 3 de cada 10** (`--materia inversion`): bolsa, interés compuesto, inflación que se come el
+  ahorro, CETES, fondos indexados, Afore, el riesgo, el miedo a invertir, el cuñado que «invierte» en cripto, el
+  pánico cuando baja la bolsa, el «lo hubiera comprado en…». **Con la misma comedia que lo demás**: la Tarjeta tiene
+  telenovela; el Interés Compuesto, la Inflación o la Bolsa también pueden ser personajes. Límites legales de siempre:
+  nada de «compra X», rentabilidades como ejemplo hipotético y realista, y el riesgo siempre presente.
+  Finanzas del día a día (quincena, tarjeta, aguinaldo), como mucho 6 de cada 10 (`--materia finanzas`); el resto,
+  `--materia vida` (comedia de la vida con dinero sin tema financiero concreto).
+- **Al menos 2 de cada 7, sin lección** (`--leccion no`): comedia pura de la vida con dinero, sin enseñar nada; el
+  final es solo el chiste. Lo que se busca ahí es que lo compartan y que sigan la cuenta por la gracia.
+- **Tipos distintos:** el `--formato` no se repite seguido. Para elegir: sketch, POV, parodia (de anuncio, de
+  documental de animales, de tutorial), telenovela, quiz o reto, ranking, «cosas que…», meme animado, historia,
+  mito contra realidad, «qué pasaría si», tráiler de película, entrevista, explicativo (este como mucho 1 de cada 7).
+- **Al menos 2 de cada 7, sin ningún CTA** (`--cta no`, hipótesis H26): ni tarjeta, ni personaje que pida
+  compartir, ni «síguenos». Se acaba en el remate y solo queda el `<Aviso />` legal pequeño. Resultados compara
+  esos vídeos con los que piden algo (seguidores, compartidos y % visto completo) y da el veredicto.
+- **`variedad.mjs` exige ahora `--materia`, `--leccion` y `--cta`** y frena el render si no se cumple lo de arriba.
 
 ## La misión (Andrés, 24 nov 2026)
 

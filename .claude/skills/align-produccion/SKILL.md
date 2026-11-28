@@ -35,7 +35,9 @@ Después lee:
 - **El estilo y el cierre son los que pone el guion** (`ESTILO`, `CIERRE`). Usa la biblioteca `videos/src/estilos/`
   (manual en `KIT.md`, «Estilos»). **Si el estilo no existe, constrúyelo** con su ficha de `investigacion/ESTILOS.md`,
   añádelo a `src/estilos/` y documéntalo en `KIT.md`. Nunca lo resuelvas con el muñeco blob y un rótulo.
-- **Antes de renderizar:** `node scripts/variedad.mjs <ID> --estilo … --formato … --cierre … --pista … --tema …`.
+- **Antes de renderizar:** `node scripts/variedad.mjs <ID> --estilo … --formato … --cierre … --pista … --tema … --materia … --leccion … --cta …`
+  (los tres últimos, obligatorios desde el 28 nov; salen del guion). Con `CTA: no` no se monta ningún cierre de CTA:
+  solo el remate y `<Aviso />`.
   Si da error, **cambia el vídeo** (otra pista, otro cierre) o, si es el estilo, apúntalo en «Nota del manager» y
   pasa al siguiente. Haz commit de `registro.json`.
 - **Voz:** en `guion.json` pon `"modelo": "eleven_v3"`, el `"reparto"` (personaje → rol de `voces.json`,

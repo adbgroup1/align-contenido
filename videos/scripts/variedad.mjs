@@ -13,6 +13,15 @@
 //   · el cierre no se repite en el vídeo anterior, y la tarjeta (cierre «tarjeta») como mucho 2 de cada 7;
 //   · la pista de música no se repite en los 2 anteriores;
 //   · de cada 10, al menos 3 son de tema «general» (para todo hispano) y al menos 5 de «mexico».
+//   (28 nov, Andrés: «haz más vídeos de inversión… que no siempre tenga que ser todo de aprender… prueba que algún
+//    vídeo no tenga la pantalla de los CTA»). Cuentan solo los vídeos que ya llevan el campo (desde el 28 nov):
+//   · --materia inversion|finanzas|vida: de cada 10, al menos 3 de inversión (bolsa, interés compuesto, CETES,
+//     fondos indexados, Afore, riesgo, inflación…) y como mucho 6 de finanzas del día a día;
+//   · --leccion si|no: de cada 7, al menos 2 sin lección (comedia pura de la vida con dinero, sin enseñar nada);
+//   · --cta si|no: «no» = ni tarjeta, ni personaje que lo pida, ni «síguenos»; solo el aviso legal. De cada 7, al
+//     menos 2 sin ningún CTA (hipótesis H26);
+//   · --formato: no se repite en el vídeo anterior (sketch, pov, parodia, telenovela, quiz, reto, ranking, meme,
+//     historia, mito, explicativo…).
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
@@ -26,16 +35,20 @@ const CIERRES = ["remate", "bucle", "personaje", "pregunta", "comentario", "seri
 
 if (args.includes("--ver")) {
   const ult = reg.videos.slice(-10);
-  console.table(ult.map((v) => ({ id: v.id, estilo: v.estilo, formato: v.formato, cierre: v.cierre, pista: v.pista, tema: v.tema })));
+  console.table(ult.map((v) => ({ id: v.id, estilo: v.estilo, formato: v.formato, cierre: v.cierre, pista: v.pista, tema: v.tema, materia: v.materia ?? "", leccion: v.leccion ?? "", cta: v.cta ?? "" })));
   const cuenta = (k) => Object.entries(ult.reduce((a, v) => ((a[v[k]] = (a[v[k]] ?? 0) + 1), a), {})).map(([x, n]) => `${x} ${n}`).join(" · ");
-  console.log(`Estilos: ${cuenta("estilo")}\nCierres: ${cuenta("cierre")}\nTemas: ${cuenta("tema")}`);
+  console.log(`Estilos: ${cuenta("estilo")}\nCierres: ${cuenta("cierre")}\nTemas: ${cuenta("tema")}\nMaterias: ${cuenta("materia")}\nLección: ${cuenta("leccion")}\nCTA: ${cuenta("cta")}`);
   process.exit(0);
 }
 
 const id = args[0];
-const nuevo = { id, estilo: val("estilo"), formato: val("formato") ?? "", cierre: val("cierre"), pista: val("pista") ?? "ninguna", tema: val("tema") ?? "mexico", fecha: new Date().toISOString().slice(0, 10) };
+const nuevo = { id, estilo: val("estilo"), formato: val("formato") ?? "", cierre: val("cierre"), pista: val("pista") ?? "ninguna", tema: val("tema") ?? "mexico", materia: val("materia"), leccion: val("leccion"), cta: val("cta"), fecha: new Date().toISOString().slice(0, 10) };
 if (!id || !nuevo.estilo || !nuevo.cierre) {
-  console.error("Uso: node scripts/variedad.mjs <ID> --estilo <e> --cierre <c> [--formato f] [--pista p] [--tema mexico|general] [--escalar]");
+  console.error("Uso: node scripts/variedad.mjs <ID> --estilo <e> --cierre <c> --materia inversion|finanzas|vida --leccion si|no --cta si|no [--formato f] [--pista p] [--tema mexico|general] [--escalar]");
+  process.exit(1);
+}
+if (!["inversion", "finanzas", "vida"].includes(nuevo.materia) || !["si", "no"].includes(nuevo.leccion) || !["si", "no"].includes(nuevo.cta)) {
+  console.error("Faltan --materia inversion|finanzas|vida, --leccion si|no y --cta si|no (reglas del 28 nov).");
   process.exit(1);
 }
 if (!ESTILOS.includes(nuevo.estilo)) console.warn(`Estilo nuevo «${nuevo.estilo}»: añádelo a ESTILOS y a KIT.md si se queda.`);
@@ -52,6 +65,16 @@ if (nuevo.cierre === "tarjeta" && ult(6).filter((v) => v.cierre === "tarjeta").l
 if (nuevo.pista !== "ninguna" && ult(2).some((v) => v.pista === nuevo.pista)) fallos.push(`La pista «${nuevo.pista}» sonó en uno de los 2 anteriores.`);
 const diez = [...ult(9).filter((v) => !String(v.fecha).startsWith("antes")), nuevo]; // la regla de temas cuenta desde el 27 nov
 if (diez.length >= 10 && diez.filter((v) => v.tema === "general").length < 3) fallos.push("En los últimos 10 hay menos de 3 de tema «general»: este debería serlo.");
+if (nuevo.formato && ult(1).some((v) => v.formato === nuevo.formato)) fallos.push(`El formato «${nuevo.formato}» es el mismo que el del vídeo anterior.`);
+const conCampo = (n) => [...previos.filter((v) => v.materia).slice(-(n - 1)), nuevo]; // reglas del 28 nov
+const d = conCampo(10), s7 = conCampo(7);
+if (d.length >= 4 && d.filter((v) => v.materia === "inversion").length < Math.floor((3 * d.length) / 10))
+  fallos.push(`De los últimos ${d.length} solo ${d.filter((v) => v.materia === "inversion").length} son de inversión (mínimo 3 de cada 10): este debería ser de inversión.`);
+if (d.length >= 10 && d.filter((v) => v.materia === "finanzas").length > 6) fallos.push("Más de 6 de finanzas del día a día en los últimos 10: haz uno de inversión o de vida.");
+if (s7.length >= 4 && s7.filter((v) => v.leccion === "no").length < Math.floor((2 * s7.length) / 7))
+  fallos.push("Faltan vídeos sin lección (mínimo 2 de cada 7): este debería ser comedia pura, sin enseñar nada.");
+if (s7.length >= 4 && s7.filter((v) => v.cta === "no").length < Math.floor((2 * s7.length) / 7))
+  fallos.push("Faltan vídeos sin ningún CTA (mínimo 2 de cada 7, H26): quita la tarjeta y que nadie lo pida; solo el aviso legal.");
 
 if (fallos.length) {
   console.error(`✗ ${id} no pasa el control de variedad:\n- ${fallos.join("\n- ")}`);
