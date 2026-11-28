@@ -20,7 +20,7 @@ Andrés: «todos iguales», «solo explicativos», humor «lamentable». Desde a
   comentario, serie, silencio, guardar o tarjeta), `TEMA` (`mexico` o `general`) y `PERSONAJES` (con quién habla:
   narrador, Mamá, Tía Chuy, Primo Charly, Abuelita, la Tarjeta…).
 - **Mira antes lo último producido:** `cd videos && node scripts/variedad.mjs --ver`. En la tanda, **ningún estilo
-  dos veces** (salvo escalar a propósito) y al menos 4 estilos distintos de los del último `--ver`.
+  dos veces** salvo lo que esté en `videos/escala.json` (lo que Resultados marcó ESCALAR: eso se repite sin miedo) y al menos 4 estilos distintos de los del último `--ver`.
 - **3 de cada 10 de tema general** (para cualquier hispano, sin referencias solo mexicanas).
 - **28 nov (`GUIA.md`, «v4 · 7»):** cada idea declara además `MATERIA` (`inversion`, `finanzas` o `vida`),
   `LECCION` (`si`/`no`), `CTA` (`si`/`no`) y `FORMATO` (sketch, POV, parodia, quiz, ranking, tráiler…). En cada tanda

@@ -8,6 +8,10 @@
 //   node scripts/variedad.mjs --ver   → enseña los últimos 10 y el reparto de estilos, cierres y temas.
 //
 // Reglas (se pueden cambiar aquí si los datos lo piden; apúntalo en investigacion/EXPERIMENTOS.md):
+//   (28 nov) Las reglas de repetición de estilo, cierre y pista NO se aplican a lo que está en escala.json (lo que
+//   Resultados ha marcado ESCALAR): lo que funciona se repite todo lo que haga falta; lo que no tiene datos, rota.
+//   La tarjeta de CTA (como mucho 2 de cada 7) y las cuotas de tema, materia, lección y CTA son de Andrés y se aplican
+//   siempre.
 //   · el estilo no se repite en ninguno de los 2 vídeos anteriores (salvo --escalar, para escalar a propósito);
 //   · en los últimos 7, como mucho 2 del mismo estilo;
 //   · el cierre no se repite en el vídeo anterior, y la tarjeta (cierre «tarjeta») como mucho 2 de cada 7;
@@ -54,15 +58,19 @@ if (!["inversion", "finanzas", "vida"].includes(nuevo.materia) || !["si", "no"].
 if (!ESTILOS.includes(nuevo.estilo)) console.warn(`Estilo nuevo «${nuevo.estilo}»: añádelo a ESTILOS y a KIT.md si se queda.`);
 if (!CIERRES.includes(nuevo.cierre)) console.warn(`Cierre nuevo «${nuevo.cierre}»: añádelo a CIERRES si se queda.`);
 
+const ESCALA = existsSync("escala.json") ? JSON.parse(readFileSync("escala.json", "utf8")) : {};
+const escala = (k, v) => (ESCALA[k] ?? []).some((e) => (typeof e === "string" ? e : e.valor) === v);
+const libre = { estilo: args.includes("--escalar") || escala("estilo", nuevo.estilo), cierre: escala("cierre", nuevo.cierre), pista: escala("pista", nuevo.pista) };
+for (const k of ["estilo", "cierre", "pista"]) if (escala(k, nuevo[k])) console.log(`↗ ${k} «${nuevo[k]}» está en ESCALAR (escala.json): se puede repetir.`);
 const previos = reg.videos.filter((v) => v.id !== id);
 const ult = (n) => previos.slice(-n);
 const fallos = [];
-if (!args.includes("--escalar") && ult(2).some((v) => v.estilo === nuevo.estilo))
+if (!libre.estilo && ult(2).some((v) => v.estilo === nuevo.estilo))
   fallos.push(`El estilo «${nuevo.estilo}» ya está en uno de los 2 anteriores (${ult(2).map((v) => `${v.id}: ${v.estilo}`).join(", ")}). Cambia de estilo o usa --escalar si es a propósito (apúntalo en la hipótesis).`);
-if (ult(6).filter((v) => v.estilo === nuevo.estilo).length >= 2) fallos.push(`Ya hay 2 vídeos «${nuevo.estilo}» en los últimos 7.`);
-if (ult(1).some((v) => v.cierre === nuevo.cierre)) fallos.push(`El cierre «${nuevo.cierre}» es el mismo que el del vídeo anterior.`);
+if (!libre.estilo && ult(6).filter((v) => v.estilo === nuevo.estilo).length >= 2) fallos.push(`Ya hay 2 vídeos «${nuevo.estilo}» en los últimos 7.`);
+if (!libre.cierre && ult(1).some((v) => v.cierre === nuevo.cierre)) fallos.push(`El cierre «${nuevo.cierre}» es el mismo que el del vídeo anterior.`);
 if (nuevo.cierre === "tarjeta" && ult(6).filter((v) => v.cierre === "tarjeta").length >= 2) fallos.push("Ya hay 2 tarjetas de CTA en los últimos 7: cierra con remate, bucle, personaje, pregunta o comentario.");
-if (nuevo.pista !== "ninguna" && ult(2).some((v) => v.pista === nuevo.pista)) fallos.push(`La pista «${nuevo.pista}» sonó en uno de los 2 anteriores.`);
+if (nuevo.pista !== "ninguna" && !libre.pista && ult(2).some((v) => v.pista === nuevo.pista)) fallos.push(`La pista «${nuevo.pista}» sonó en uno de los 2 anteriores.`);
 const diez = [...ult(9).filter((v) => !String(v.fecha).startsWith("antes")), nuevo]; // la regla de temas cuenta desde el 27 nov
 if (diez.length >= 10 && diez.filter((v) => v.tema === "general").length < 3) fallos.push("En los últimos 10 hay menos de 3 de tema «general»: este debería serlo.");
 const conCampo = (n) => [...previos.filter((v) => v.materia).slice(-(n - 1)), nuevo]; // reglas del 28 nov

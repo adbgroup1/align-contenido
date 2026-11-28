@@ -40,6 +40,10 @@ Reescribe la sección «Estado» de `investigacion/EXPERIMENTOS.md`:
      variaciones probar ya.
    - **REPETIR:** no hay datos suficientes o el resultado es mixto. Di qué cambiar en la siguiente prueba.
    - **MATAR:** pierde con claridad. Pasa al histórico con la evidencia.
+   - **`videos/escala.json` lo llevas tú (28 nov):** cuando des ESCALAR a un estilo, cierre, pista o formato,
+     añádelo ahí (`{"valor": "chat", "hipotesis": "H20", "fecha": "AAAA-MM-DD"}`). Desde ese momento el control de
+     variedad deja repetirlo todo lo que haga falta. Quítalo cuando lo MATES o cuando deje de ganar a la mediana.
+     Andrés: «el formato se puede repetir… ellos son los que deben decidir qué subir». Commit de `escala.json`.
 4. **Viral:** si una publicación consigue más de 5 veces la mediana de vistas, márcala arriba del todo como
    **VIRAL**, explica por qué crees que ha funcionado y propón 3 variaciones. **Manda un correo a Andrés** esa misma
    mañana (regla «Avisar a Andrés»): «ALIGN: ¡<ID> está despegando! <vistas> vistas en <horas> h».

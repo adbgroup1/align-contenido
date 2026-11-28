@@ -48,6 +48,9 @@ subtítulo en mayúsculas abajo, tarjeta blanca «MÁNDASELO» al final, voz de 
   renderizar. Si sale con error, **se cambia el vídeo, no la regla**. Reglas: el estilo no se repite en los 2
   anteriores ni más de 2 veces en 7; el cierre no se repite seguido; la tarjeta de CTA, como mucho 2 de cada 7; la
   pista no se repite en los 2 anteriores; de cada 10, al menos 3 de tema general.
+- **Lo que funciona se repite (28 nov):** estilo, cierre, pista o formato que Resultados marque ESCALAR va a
+  `videos/escala.json` y el script deja de frenarlo; lo que no tiene datos sigue rotando. Solo se aplican siempre la
+  tarjeta de CTA (como mucho 2 de cada 7) y las cuotas de Andrés (tema, materia, lección y CTA).
 - **El muñeco blob y la tarjeta «MÁNDASELO» pasan a ser un estilo y un cierre más**, no la plantilla.
 
 ### 4 · El CTA solo cuando suma
