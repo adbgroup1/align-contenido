@@ -269,3 +269,9 @@ Son ideas propias: de la referencia solo se toma el patrón.
 - **Nada nuevo en estructura de carruseles:** se repiten portada-promesa, lámina 2 que paga, CTA de guardar. Nu México propone el formato «avance de ahorro» (mostrar progreso) como inspiración: posible idea de serie para carrusel, sin datos.
 - **Sigue pendiente:** ver carruseles reales de cuentas MX en el Mac («mira las ideas»).
 - **Creadores MX (plan B, sin ver):** «regla con número + momento de pago» (72 horas tras cobrar, YacKygrTn5M) y «quincena 1 = fijo / quincena 2 = vida» (mEzIgazUY3w): ambos de un canal de 1.110 subs con 5–8× ratio y casi sin comentarios (señal débil). Dos personajes con el mismo sueldo (edw21vIKj4U) refuerza H18.
+
+### Ronda de tarde 28 nov 2026 (WebSearch, solo lo público; Gemini falló → plan B)
+*Fuentes: Canva MX (plantillas), Forbes México, Minuto60, Hypeauditor (estimaciones de terceros). Sin carruseles MX de finanzas concretos ni cifras de guardados: la búsqueda no devolvió ejemplos virales.*
+- **Nada nuevo en estructura de carruseles.** Único apunte útil: Forbes México y Minuto60 recuerdan que lo viral en finanzas no es lo verdadero → en un carrusel de datos, **la fuente (INEGI/Banxico/Profeco) en la lámina del dato** es diferenciador de confianza frente a los «gurús».
+- **Sigue pendiente:** ver carruseles reales de cuentas MX en el Mac («mira las ideas»).
+- **Creadores MX (plan B, sin ver, todo con <120 vistas y canales de 4–60 subs: señal débil):** (1) cifra en pesos con condición en el título («$9,000 de aguinaldo te ahorra $18,100 de intereses, si haces esto», 9FXSu3opzyk); (2) noticia con fecha («el 20 dic cae en domingo», WGrR3xh_-Es); (3) meta diminuta con objeto cotidiano («$50 por quincena = $200 para el celular», scI1N2cVKTU, el único con engagement: 11 likes en 92 vistas); (4) dilema «Aguinaldo vs tarjeta» (vy2c6JHgDM4). El aguinaldo sigue saturado: sirve solo con personaje o reto (H12/H9).

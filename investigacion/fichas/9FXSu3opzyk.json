@@ -1,0 +1,41 @@
+{
+ "id": "9FXSu3opzyk",
+ "url": "https://www.youtube.com/shorts/9FXSu3opzyk",
+ "titulo": "Tu aguinaldo de $9,000 te ahorra $18,100 de intereses (si haces esto) 💳 #Shorts",
+ "canal": "Lana Sin Rollo",
+ "vistas": 100,
+ "suscriptores": 56,
+ "ratio": 1.8,
+ "duracion_s": 59,
+ "formato": "cuenta en pesos con antes/después",
+ "formato_align": "Reel de datos",
+ "estructura": "sin dato",
+ "nicho": "Finanzas MX",
+ "fuente": "claude",
+ "hook": {
+  "texto_y_visual_0_3s": "Tu aguinaldo de $9,000 te ahorra $18,100 de intereses (si haces esto) (título, por datos)",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Promesa en pesos concreta + condición (\"si haces esto\") que obliga a ver"
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "graficos_y_datos": "Cifra de ahorro en el título: $9,000 de aguinaldo ahorran $18,100 de intereses; cuenta con tasa 51,34 % (Banxico) y pago mínimo = 54 meses",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Cuenta ilustrativa aguinaldo vs tarjeta del mínimo en pesos; refuerza H12 (cifra + conflicto). Cuidado: la cifra del título debe poder reconstruirse en pantalla. Ficha de Claude por datos y metadatos (Gemini falló), sin ver el vídeo.",
+ "apto_align": true
+}

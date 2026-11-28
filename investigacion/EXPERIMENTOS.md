@@ -31,6 +31,8 @@
   cuenta corriente» y W47-03 «Ahorro lo que me sobra»: el 65–68 % se salta). **Probar ganchos con conflicto
   visual desde el fotograma 0.**
 
+- **Tema caliente: resaca del Buen Fin (13–17 nov): Profeco reporta 94 inconformidades y 6,206 asesorías (corte 15 nov), la causa principal es «incumplimiento de oferta / precio no respetado», y ya recuperó más de $823 mil; el balance final aún no sale. Gancho: «la oferta que no se cumplió: qué hacer y cómo reclamar» + la cuenta de la tarjeta en enero (caduca el 20 dic 2026, fecha límite del aguinaldo).** Fuente: Crónica (16 nov), Milenio y Publimetro (16 nov). Sin dato de vistas; ángulo de utilidad (reclamar a Profeco) poco cubierto en Shorts MX.
+
 - **Tema caliente: hoy es Black Friday (27 nov), con la resaca del Buen Fin: descuentos «inflados» y la cuenta de la tarjeta que llega en enero. Gancho: «el 50 % que no era 50 %» + herramienta gratuita «Quién es Quién en los Precios» (Profeco) (caduca el 4 dic 2026).** Fuente: Publimetro (29 oct; Profeco comparó 490+ productos, 1.000 inspectores) e IDC Online (4 nov). Sin alerta oficial específica de BF 2026 ni dato de vistas; Monigotes (Bgr9T1EAKe8) con 1,6 k vistas es el único Short MX que lo toca.
 
 - **Tema caliente: Buen Fin ya pasó (13–17 nov) y llegan la cuenta de la tarjeta y el aguinaldo (se paga a más tardar el 20 dic); gancho «la cuesta de enero / pagar el mínimo» (caduca el 20 dic 2026).** Fuente: Condusef vía Yucatán (13 nov) y Expansión (10 nov). Apoyo: Shorts MX de «pagar el mínimo» (MALA LANA, 11 nov) usan la cifra $20,000 → $51,516. Sin dato de vistas que lo confirme.
