@@ -577,3 +577,99 @@ son de concepto.
   Esta semana se decide cuánto sube el salario mínimo 2027 🧾 ¿10, 12 o 15 %? Pon tu número 👇
   #salariominimo #sueldo #quincena #finanzaspersonales #mexico
   Contenido informativo, no es asesoramiento financiero.
+
+---
+
+# Tanda 5
+
+Agente 3 · domingo 29 nov 2026. Regla de la tanda (del tablero): **conflicto visible en el fotograma 0** (los
+ganchos de concepto pierden a 2 de cada 3) y **una línea citable** por vídeo (W49-04 tuvo alcance pero 0 compartidos).
+Todo se entiende sin sonido: el texto en pantalla dice lo mismo que la voz.
+
+## Idea 1 · Tribunal de los Gastos, caso 2 (Juicio · COMPARTIR)
+
+| # | Tipo | Texto en pantalla (0–3 s) | Fotograma 0 | Pregunta abierta → cuándo se cierra |
+|---|---|---|---|---|
+| A ✅ | Historia/juicio | «CASO 2: Vale contra sus 4 plataformas» | Martillazo; Vale en el banquillo abrazando 4 controles | ¿De qué la acusan? → s 8 (el ticket) |
+| B | Número | «$1,000 por UN capítulo» | Ticket gigante con «TOTAL $1,000 · 1 capítulo» | ¿Cómo? → s 10 |
+| C | Pregunta | «¿Cuánto te cuesta cada capítulo que ves?» | Controles remotos en fila | → s 12 |
+
+**Gana A:** repite el arranque de nuestro único viral (W49-04) y «CASO 2» avisa que es serie. **Segundo gancho
+(s 4–6):** la defensa: «Es que ahí tengo mi perfil, su señoría». **Cierre:** sentencia + el juez escondiendo sus 6
+plataformas (enlaza con el martillazo inicial). **CTA (Fiscal):** «Etiqueta al que te presta la cuenta… y ya ni le
+hablas.» **Caption:** «Caso 2 del Tribunal de los Gastos: Vale paga 4 plataformas y vio un capítulo. ¿Culpable o
+inocente? 👨‍⚖️ Etiqueta al que te presta la cuenta. #finanzaspersonales #streaming #humor #dinero #ahorro · Contenido
+informativo, no es asesoramiento financiero.»
+
+## Idea 2 · El recibo de la luz: jefe final del depa (RPG · COMENTAR)
+
+| # | Tipo | Texto | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|---|
+| A ✅ | Literal visual | «¡UN RECIBO SALVAJE APARECE! $1,200» | Pantalla de pelea, 3 barras de vida, el Recibo con cara | ¿Quién paga? → s 14 |
+| B | POV | «POV: llega el recibo y tu roomie "ni estuvo"» | Grupo de chat del depa | → s 12 |
+| C | Ironía | «Yo ni estuve, güey» | El Brayan con escudo | → s 10 |
+
+**Gana A:** el juego se entiende en un segundo y la barra de vida promete un final. **Segundo gancho (s 4):** el
+Brayan usa «YO NI ESTUVE» · ¡es súper efectivo! **Cierre (bucle):** «El recibo volverá en dos meses» → pantalla de
+pelea otra vez. **CTA (comentario):** «¿Quién es el Brayan de tu depa? Etiquétalo». Fijado: «¿Se divide parejo o por
+lo que gasta cada quien?». **Caption:** «Jefe final de todo depa: el recibo de la luz ⚡ ¿Quién es el Brayan del tuyo?
+#roomies #cdmx #humormexicano #recibodeluz #vidaadulta · Contenido informativo, no es asesoramiento financiero.»
+
+## Idea 3 · En este pueblo, el colchón cobra renta (Regla del pueblo · sin CTA)
+
+| # | Tipo | Texto | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|---|
+| A ✅ | Regla absurda | «En este pueblo, el colchón se queda con un pedazo de tu dinero» | Don Fermín metiendo un fajo de $10,000 en el colchón; contador encima | ¿Cómo? → s 6 (la polilla) |
+| B | Número | «$10,000 que valen $8,319» | Fajo con mordidas | → s 15 |
+| C | Mito | «El colchón es el lugar más seguro» (tachado) | Colchón con candado | → s 10 |
+
+**Gana A:** la fórmula del pueblo (H29) y el contador ya visible. **Segundo gancho (s 5):** la polilla con corona sale
+del colchón: «la Inflación». **Cierre (silencio):** la polilla eructa, corte a negro sin música; solo el aviso legal.
+**Sin CTA.** **Caption:** «En este pueblo nadie se roba tu dinero… se lo come la Inflación 🐛 Inflación anual de
+octubre 2026: 3.75 % (INEGI). #inflacion #ahorro #finanzaspersonales #mexico · Ejemplo hipotético. Contenido
+informativo, no es asesoramiento financiero.»
+
+## Idea 4 · Mismo sueldo, diez años de diferencia (Split · COMENTAR)
+
+| # | Tipo | Texto | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|---|
+| A ✅ | Contraste | «Mismo sueldo. Uno empieza a los 25, otro a los 35» | Pantalla partida, el mismo godín clonado, dos contadores en $0 | ¿Cuánto cambia? → s 16 |
+| B | Número | «Diez años de "ahorita" = casi un millón» | Contadores corriendo | → s 16 |
+| C | POV | «POV: dices "ahorita estoy chavo"» | Beto con tenis nuevos | → s 18 |
+
+**Gana A:** H18/H5 (conflicto de dos personajes en el segundo 0; el A/B de edad fue nuestro mejor 3 s de W47).
+**Segundo gancho (s 5):** Beto: «el próximo año sí». **Cierre (pregunta):** «¿Eres Lalo o Beto? Sin mentir.» Fijado:
+«¿A qué edad empezaste (o vas a empezar)?». **Caption:** «Lalo y Beto ganan lo mismo. La diferencia: 10 años de
+"ahorita". ¿Eres Lalo o Beto? #inversion #interescompuesto #finanzaspersonales #ahorro · Ejemplo hipotético: los
+rendimientos reales suben y bajan. Contenido informativo, no es asesoramiento financiero.»
+
+## Idea 5 · Tráiler: EL CUÑADO QUE LE GANÓ AL MERCADO (Parodia · COMPARTIR)
+
+| # | Tipo | Texto | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|---|
+| A ✅ | Parodia | «UN HOMBRE. UNA CAPTURA DE PANTALLA.» | La línea del Cuñado disparada; él tomando captura con lentes de sol | ¿Qué pasa después? → s 9 (se desploma) |
+| B | Pregunta | «¿Tu cuñado le ganó al mercado?» | Mesa de Navidad | → s 14 |
+| C | Historia | «Basada en hechos reales. En cada familia.» | Letras de cine | → s 18 |
+
+**Gana A:** el tono de cine se reconoce sin sonido y la gráfica que sube pide ver la caída. **Segundo gancho (s 6):**
+«…hasta que llegó el martes» y la línea cae. **Cierre (serie):** «PRÓXIMAMENTE: EL CUÑADO 2». **CTA (narrador):**
+«Etiqueta a tu cuñado. Él ya sabe.» **Caption:** «Este diciembre, en todas las cenas: EL CUÑADO 🎬 Etiqueta al tuyo.
+#inversion #bolsa #humor #cuñado #finanzaspersonales · Ejemplo hipotético. Rendimientos pasados no garantizan
+rendimientos futuros. Contenido informativo, no es asesoramiento financiero.»
+
+## Idea 6 · «Yo solo pongo el lugar» (Notas · sin CTA)
+
+| # | Tipo | Texto | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|---|
+| A ✅ | Ironía | «POSADA: yo solo pongo el lugar ✅ · Total $0» | Nota del celular; notificación «¿y la piñata?» | ¿Cuánto acaba poniendo? → s 12 |
+| B | Número | «Puse el lugar: $4,850» | Total en rojo | → s 14 |
+| C | POV | «POV: ofreciste tu casa para la posada» | Puerta con piñata | → s 14 |
+
+**Gana A:** el «$0» es la mentira que todos hemos dicho; el total que sube retiene. **Segundo gancho (s 4):** la Tía
+Chuy: «¿y los tamales, mijo?». **Cierre (remate):** llegan los invitados con una bolsa de hielo. **Sin CTA.**
+**Caption:** «Yo solo pongo el lugar… 🎉 #posada #navidad #humormexicano #diciembre · Contenido informativo, no es
+asesoramiento financiero.»
+
+## Idea 7 · El SMS del depósito retenido (Chat · COMPARTIR) — sin guion esta tanda
+
+Gancho ganador: «BANC0: Su depósito fue RETENIDO» + la Mamá escribiendo «¿y tú de quién eres hijo?». Queda en la bolsa.
