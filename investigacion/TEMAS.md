@@ -68,5 +68,13 @@ Campos: `materia` (inversion · finanzas · vida) · `publico` (mexico · genera
 
 *(lo apunta Ideas: tema · vídeo · fecha)*
 
+- T-18 · Tanda 5 Idea 1 (W49-30, Tribunal caso 2: plataformas) · 29 nov 2026
+- T-15 · Tanda 5 Idea 2 (W49-31, recibo de la luz con roomies) · 29 nov 2026
+- T-10 · Tanda 5 Idea 3 (W49-32, el pueblo y el colchón) · 29 nov 2026
+- T-14 · Tanda 5 Idea 4 (W49-33, mismo sueldo, diez años) · 29 nov 2026
+- T-6 · Tanda 5 Idea 6 (W49-34, «yo solo pongo el lugar») · 29 nov 2026
+- T-11 · Tanda 5 Idea 5 (W49-35, tráiler del Cuñado) · 29 nov 2026
+- T-3 · Tanda 5 Idea 7 (sin guion, queda en la bolsa) · 29 nov 2026
+
 ---
 *Vetas esta noche: Actualidad, Calendario, Inversión, Vida adulta y General dieron material. «Preguntas del público» fue floja (solo comentarios ya guardados; Reddit no devolvió resultados) y «Cultura del momento» solo dio el Mundial. Sin Afore ni declaración anual: no apareció fuente pública fiable en esta ronda.*

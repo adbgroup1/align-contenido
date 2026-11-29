@@ -579,3 +579,173 @@ quincena con sonido, ENIGH).
 1. Idea 1 (Don Chema, H15) · 2. Idea 2 (tres cajas, H16 + H7) · 3. Idea 3 (canicas, H16) · 4. Idea 6 (primo, H9) ·
 5. Idea 5 (primera inversión, H2) · 6. Idea 7 (salario mínimo, H17). **Fuera:** Idea 4 (A/B Afore): H5 ya la prueba
 W49-07; queda en la bolsa.
+
+---
+
+# Tanda 5
+
+Agente 2 (estratega) · domingo 29 nov 2026 · tanda ordinaria del domingo. IDs desde **W49-30** (en Notion existen
+W49-01 a W49-29). Buzón: sin mensajes pendientes.
+
+## Contexto (lo que manda el tablero)
+
+- **ESCALAR (29 nov): «Historia con personaje + situación-juicio/cuenta absurda»** (W49-04, «Juicio al gimnasio de
+  Dani»: 1.409 vistas, 7,7× la mediana, 18,5 s de tiempo medio, 68,8 % pasa de 3 s). Resultados pide repetirlo
+  **con otro objeto cotidiano y con pesos**. → Ideas 1, 2 y 6 son variaciones (juicio, cuenta absurda por persona,
+  cuenta que crece), cada una con una piel distinta para no hacer «todos iguales».
+- **El problema de W49-04: cero compartidos y 1 comentario.** Por eso las variaciones se escriben hacia una **línea
+  citable** (H25) en vez de pedir «mándaselo» en tarjeta.
+- **MATAR:** España/euros y ganchos de concepto → todas abren con conflicto visible en el fotograma 0 y en pesos.
+- **Hipótesis sin vídeo que abrimos hoy:** H18 (dos personajes, mismo sueldo) → Idea 4; H25 (línea citable) →
+  Ideas 2 y 6; H29 (regla del pueblo) → Idea 3.
+- **Cuotas v4 · 7:** inversión 3 de 7 (Ideas 3, 4 y 5); sin lección 2 (Ideas 2 y 6); sin CTA 2 (Ideas 3 y 6); tema
+  general 3 (Ideas 1, 5 y 7). Explicativo puro: ninguno.
+- **Variedad:** el último `variedad.mjs --ver` trae blob, chat, telenovela, banco, cinética y noticiero. Esta tanda:
+  `ticket`, `rpg`, `documental`, `split`, `grafica`, `notas` y `chat` (7 estilos distintos, 6 nuevos frente al
+  `--ver`). Ningún estilo en `escala.json` (vacío).
+- **Temas (TEMAS.md):** las 7 salen del banco, una por asunto: T-18, T-15, T-10, T-14, T-11, T-6 y T-3. Nada de
+  aguinaldo, quincena como tema, meses sin intereses, «$100 para empezar» ni Buen Fin (saturados).
+- **Cartera:** 4 EXPLOTAR (1, 2, 4, 6) + 3 EXPLORAR (3, 5, 7). 7 reels de 14 a 24 s; sin carrusel (W49-11 aún sin
+  datos).
+- **Imagen o dibujo:** todo `DIBUJO:`. Ninguna depende de ChatGPT.
+- Aprendizajes de Notion («Qué funciona en NUESTRO perfil»): no se ha leído aparte; `EXPERIMENTOS.md` de hoy es más
+  reciente y ya trae la medición del 29 nov.
+
+---
+
+## Idea 1 · Tribunal de los Gastos, caso 2: tus plataformas contra ti
+
+- **Apuesta:** EXPLOTAR · **Hipótesis:** ESCALAR W49-04 (H9/juicio) + H24 (tema general) · nueva **H30**: la segunda
+  entrega del juicio, con el mismo fiscal y «Caso 2» en pantalla, retiene igual que la primera y gana más seguidores
+  por vista (formato que se reconoce).
+- **Pieza:** Reel · **Formato:** juicio/tribunal (historia con personaje + cuenta absurda) · **Duración:** ~20 s
+- **ESTILO:** `ticket` (las pruebas salen impresas como tickets que se alargan) · **CIERRE:** `remate` (sentencia) ·
+  **TEMA:** `general` · **MATERIA:** `vida` · **LECCION:** `si` (costo por uso) · **CTA:** `si` (lo dice el fiscal:
+  «etiqueta al que te presta la cuenta») → COMPARTIR · **PERSONAJES:** la Fiscal Búho (la de W49-04), Vale (acusada,
+  28 años, cobija y control remoto), narrador-juez.
+- **Gancho:** fotograma 0: martillazo; Vale en el banquillo abrazando cuatro controles remotos. Rótulo «CASO 2: Vale
+  contra sus 4 plataformas». Para el scroll porque el conflicto (juicio) se ve antes de leerlo.
+- **Wow:** el ticket de las pruebas: 4 plataformas, $1,000 al mes, y este mes vio **un** capítulo de una serie que ya
+  había visto. «Cada capítulo te salió en mil pesos».
+- **Broma:** la defensa de Vale: «Es que ahí tengo mi perfil, su señoría». La Fiscal saca la prueba C: el perfil lo
+  usa su ex. 2.ª risa: el juez también tiene 6 plataformas y se tapa la cara.
+- **Patrón:** W49-04 (nuestro viral, juicio con cuenta por uso) + T-18 (suscripciones). Estructura propia.
+- **Datos:** ejemplo propio (4 × $250 = $1,000; 1 capítulo → $1,000 por capítulo). Sin estadística externa.
+
+## Idea 2 · El recibo de la luz: jefe final del depa
+
+- **Apuesta:** EXPLOTAR · **Hipótesis:** H25 (línea citable) + ESCALAR (cuenta absurda con personaje) + H28 (sin
+  lección)
+- **Pieza:** Reel · **Formato:** sketch en modo videojuego (cuenta absurda entre roomies) · **Duración:** ~18 s
+- **ESTILO:** `rpg` (barras de vida, «JEFE FINAL: RECIBO DE LA LUZ $1,200») · **CIERRE:** `bucle` · **TEMA:**
+  `mexico` · **MATERIA:** `vida` · **LECCION:** `no` · **CTA:** `si` (COMENTAR: «¿quién es el Brayan de tu depa?») ·
+  **PERSONAJES:** tres roomies (Sofi, Toño y el Brayan), el Recibo (jefe con cara).
+- **Gancho:** fotograma 0: pantalla de pelea, «¡UN RECIBO SALVAJE APARECE!», $1,200, y tres barras de vida.
+- **Desarrollo:** Sofi ataca: «$400 cada quien». El Brayan usa «YO NI ESTUVE» (escudo) → «me fui a casa de mi jefa
+  todo el mes». Se revela su cuarto: la consola prendida 24/7, el minisplit y tres celulares cargando.
+- **Línea citable (H25):** «Yo ni estuve, güey… pero dejé la consola descargando.»
+- **Remate/bucle:** la cuenta final: Brayan paga $400, Sofi y Toño… también $400. «Nadie ganó: el recibo regresa
+  el próximo bimestre» → vuelve al fotograma 0.
+- **Patrón:** T-15 (roomies) + H0-uwRtrgRY (20 M, la frase del personaje con cifra es lo que se cita) +
+  RRsVqn5IXTM/QQnblvnZAuc (retos con barra visible). Propio.
+- **Datos:** ejemplo propio ($1,200 / 3 = $400). Sin estadística.
+
+## Idea 3 · En este pueblo, el colchón cobra renta
+
+- **Apuesta:** EXPLORAR · **Hipótesis:** H29 (regla del pueblo) + H27 (inversión con comedia) + H26 (sin CTA)
+- **Pieza:** Reel · **Formato:** regla absurda de pueblo con consecuencia literal y contador · **Duración:** ~20 s
+- **ESTILO:** `documental` (mundo plano de formas, cámara que viaja por el pueblo) · **CIERRE:** `silencio` ·
+  **TEMA:** `mexico` · **MATERIA:** `inversion` · **LECCION:** `si` · **CTA:** `no` · **PERSONAJES:** narrador de
+  pueblo (voz de cuento), Don Fermín (señor que guarda $10,000 en el colchón), la Inflación (polilla con corona).
+- **Gancho:** fotograma 0: «En este pueblo, si guardas tu dinero en el colchón… cada año el colchón se queda con un
+  pedazo.» Sobre Don Fermín, un contador: $10,000.
+- **Desarrollo:** pasa un año: una polilla con corona (la Inflación) muerde el fajo; el contador no baja, pero la
+  canasta que compra se encoge (el pan, las tortillas). «Lo que costaba $10,000 ahora cuesta $10,375».
+- **Wow:** cinco años de mordidas: los mismos $10,000 compran lo que hoy $8,319 (si la inflación siguiera en 3.75 %;
+  «Ejemplo hipotético»).
+- **Broma:** Don Fermín le pone candado al colchón. La polilla entra por el agujero del candado. 2.ª: el vecino lo
+  tiene en una cuenta que paga intereses y la polilla «solo» le muerde una esquinita.
+- **Remate (silencio):** Don Fermín mira el colchón; la polilla eructa. Corte a negro, sin música.
+- **Patrón:** 8jsC2CBjBCk (Pueblo Cuadrado, 13,6 k con 3,6 k subs, México), QnQuE_1ZxxY (670 k). Propio.
+- **Datos:** inflación anual oct 2026: 3.75 % [INEGI, INPC, publicado el 9 nov 2026]; cálculo hipotético:
+  10,000 / 1.0375 = 9,639 (1 año) y 10,000 / 1.0375⁵ = 8,319 (5 años).
+
+## Idea 4 · Mismo sueldo, diez años de diferencia
+
+- **Apuesta:** EXPLOTAR (indicio H5: A/B de edad, W47-02 56 % pasa de 3 s) · **Hipótesis:** H18 (dos personajes en
+  conflicto desde el segundo 0) + H5 + H27
+- **Pieza:** Reel · **Formato:** A/B en pantalla partida con dos compas y dos contadores · **Duración:** ~22 s
+- **ESTILO:** `split` · **CIERRE:** `pregunta` · **TEMA:** `mexico` · **MATERIA:** `inversion` · **LECCION:** `si`
+  · **CTA:** `si` (COMENTAR: «¿Eres Lalo o Beto? Sin mentir») · **PERSONAJES:** Lalo (empieza a los 25, gorra) y
+  Beto (empieza «cuando sea grande», a los 35, con audífonos), narrador-compa.
+- **Gancho:** fotograma 0: dos pantallas, mismo godín clonado, mismo sueldo; arriba «25 años», abajo «35 años». Lalo
+  aparta $1,000; Beto se compra unos tenis: «ahorita estoy chavo».
+- **Wow:** a los 60 (Ejemplo hipotético, 7 % anual fijo): Lalo aportó $420,000 y tiene ~$1.8 millones; Beto aportó
+  $300,000 y tiene ~$810,000. Diez años de «ahorita» = casi un millón.
+- **Broma:** cada vez que pasa un año, Beto dice «el próximo año sí»; su contador dice «0» y su tenis se van
+  despegando. 2.ª: a los 60 Beto le pide prestado a Lalo… $1,000.
+- **Patrón:** aDRXb0ZT4w8 (mismo sueldo, dos personajes, 46 k con 86 subs, ratio 538) y 98LoWZhyygc (pantalla
+  partida con dos contadores, ratio 700) + T-14 (Condusef: lo que más pesa es el tiempo). Propio.
+- **Datos:** cálculo hipotético con aportación mensual: FV = 1,000 × ((1+0.07/12)^(12·n) − 1) / (0.07/12):
+  n=35 → 1,801,055; n=25 → 810,072. Lo que pesa en el interés compuesto es el tiempo [Condusef vía El Imparcial,
+  4 jun 2026]. «Ejemplo hipotético: los rendimientos reales suben y bajan.»
+
+## Idea 5 · Tráiler: EL CUÑADO QUE LE GANÓ AL MERCADO
+
+- **Apuesta:** EXPLORAR · **Hipótesis:** H27 (inversión con comedia) + nueva **H31**: una parodia de tráiler de
+  película (voz épica, rótulos, «este diciembre…») retiene más en los 3 s que un sketch normal.
+- **Pieza:** Reel · **Formato:** parodia de tráiler · **Duración:** ~20 s
+- **ESTILO:** `grafica` (una línea que sube y baja como montaña rusa; la otra, el mercado entero, lenta) · **CIERRE:**
+  `serie` («Próximamente: El Cuñado 2») · **TEMA:** `general` · **MATERIA:** `inversion` · **LECCION:** `si` ·
+  **CTA:** `si` (COMPARTIR: «etiqueta a tu cuñado», dicho por el narrador épico) · **PERSONAJES:** el Cuñado (lentes
+  de sol, chaleco), narrador de tráiler, la Señora Mercado (una canasta con todo adentro, tranquila).
+- **Gancho:** fotograma 0: voz épica «En un mundo… donde todos ahorran…» y la línea del Cuñado disparándose hacia
+  arriba; él le toma captura. Rótulo: «UN HOMBRE. UNA CAPTURA DE PANTALLA».
+- **Wow:** la línea del Cuñado se desploma; la canasta (comprar «un poquito de todo», eso es un fondo indexado) sigue
+  subiendo despacio. «El Cuñado no le ganó al mercado: le ganó al mercado… un martes.»
+- **Broma:** el Cuñado en la cena de Navidad enseña la captura de hace 3 años. 2.ª: «Basada en hechos reales. En
+  cada familia».
+- **Patrón:** T-11 (fondo indexado = comprar el mercado entero) + formato tráiler (`MEXICO-VIRAL.md`, B «tráiler de
+  película»). Propio. Sin nombrar productos ni plataformas; cripto no aparece.
+- **Datos:** concepto (un fondo indexado replica un índice) [Mercado Pago, guía 2026, citado en TEMAS.md].
+  Gráficas «Ejemplo hipotético». «Rendimientos pasados no garantizan rendimientos futuros».
+
+## Idea 6 · «Yo solo pongo el lugar» (la posada)
+
+- **Apuesta:** EXPLOTAR (cuenta que crece con personaje, ESCALAR) · **Hipótesis:** H28 (sin lección) + H26 (sin
+  CTA) + H25 (línea citable)
+- **Pieza:** Reel · **Formato:** sketch de lista que crece · **Duración:** ~16 s
+- **ESTILO:** `notas` (la nota del celular «POSADA 🎉 yo solo pongo el lugar» que se va llenando sola) · **CIERRE:**
+  `remate` · **TEMA:** `mexico` · **MATERIA:** `vida` · **LECCION:** `no` · **CTA:** `no` · **PERSONAJES:** Memo (el
+  anfitrión, voz de compa) y el grupo (notificaciones de la Tía Chuy y el Primo Charly).
+- **Gancho:** fotograma 0: nota «POSADA: yo solo pongo el lugar ✅», total $0. Notificación: «¿y la piñata?».
+- **Desarrollo:** la nota se llena: piñata $350, ponche $600, tamales $1,200, sillas rentadas $480, el hielo, los
+  desechables, el karaoke… total $4,850. Cada línea con su «es que nadie más podía».
+- **Línea citable:** «Yo solo puse el lugar… y la lana… y los tamales… y la dignidad.»
+- **Remate:** suena el timbre: llegan los invitados con **una bolsa de hielo**. La Tía Chuy: «¿Y los tamales de
+  rajas, mijo?». Corte.
+- **Patrón:** T-6 (la posada, quién paga qué) + H0-uwRtrgRY (frase de personaje + cifra). Propio.
+- **Datos:** ejemplo propio (suma 350+600+1,200+480+…). El 72 % organiza una posada [N+, dic 2025] solo si se usa;
+  no hace falta.
+
+## Idea 7 · «Su depósito está retenido»: el SMS que llega justo a tiempo
+
+- **Apuesta:** EXPLORAR · **Hipótesis:** nueva **H32**: un sketch de fraude con utilidad real («así te lo hacen») se
+  comparte más (compartidos por 1.000) que la comedia sin utilidad.
+- **Pieza:** Reel · **Formato:** sketch en chat (SMS) con la Mamá · **Duración:** ~18 s
+- **ESTILO:** `chat` · **CIERRE:** `personaje` · **TEMA:** `general` · **MATERIA:** `finanzas` · **LECCION:** `si` ·
+  **CTA:** `si` (COMPARTIR dicho por la Mamá: «mándaselo a tu tía, que esa contesta todo») · **PERSONAJES:** la Mamá,
+  el SMS falso («BANC0»).
+- **Gancho:** fotograma 0: SMS «BANC0: Su depósito fue RETENIDO. Libérelo aquí ➡️» y la Mamá escribiendo «ay, ¿mi
+  depósito?».
+- **Wow:** «Tu banco nunca te pide claves ni NIP por mensaje» [Condusef]. 35,762 reclamaciones por posible fraude de
+  enero a mayo de 2026 [Condusef vía El Imparcial, 20 jun 2026].
+- **Broma:** la Mamá le contesta al estafador «¿y tú de quién eres hijo?» y lo regaña hasta que él se disculpa.
+- **Patrón:** T-3 (fraudes de fin de año) + chat (`MEXICO-VIRAL.md`, B3). Propio.
+- **Datos:** los de arriba.
+
+## Prioridad para el guion (las 6)
+
+1 (Tribunal caso 2) · 2 (Recibo jefe final) · 3 (Pueblo y colchón) · 4 (Mismo sueldo) · 6 (Posada) · 5 (Cuñado).
+Queda fuera la 7 (fraude por SMS): es la más «útil» y la menos sketch, y su piel (`chat`) ya salió hace 4 vídeos; queda
+en la bolsa para la próxima tanda.
