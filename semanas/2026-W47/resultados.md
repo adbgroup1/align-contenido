@@ -66,3 +66,20 @@ Programados: gimnasio de Dani (27 nov), Ana y Pablo (30 nov), 4 fugas (28 nov), 
 
 Mediana IG (6 reels): 182,5 vistas (umbral VIRAL ×5 = 913). Sin VIRAL. Retención %: null. YouTube por vídeo: sin dato.
 Gimnasio de Dani (programado 27 nov): aún sin fila en métricas de reels. Los programados siguen en euros (España).
+
+## Medida 29 nov 2026 (domingo) · Instagram Reels (Metricool)
+| ID | Subida (MX) | Vistas | Alcance | Likes | Coment. | Guard. | Comp. | Tiempo medio (s) | Pasa 3 s % |
+|---|---|---|---|---|---|---|---|---|---|
+| **W49-04 Juicio al gimnasio** (≈2 d) | 27 nov | **1.409** | 1.227 | 24 | 1 | 1 | 0 | 18,5 | 68,8 |
+| W49-03 Tres ardillas (≈3 d) | 26 nov | 293 | 269 | 10 | 1 | 0 | 0 | 14,9 | 68,1 |
+| W47-04 12 o 14 pagas, España (4 d) | 25 nov | 136 | 107 | 3 | 1 | 0 | 0 | 7,5 | 34,9 |
+| W48-01 Black Friday 48 h (5 d) | 24 nov | 172 | 145 | 1 | 1 | 0 | 0 | 11,2 | 62,1 |
+| W47-02 A/B 25 vs 35 (9 d) | 20 nov | 209 | 173 | 5 | 1 | 0 | 1 | 12,4 | 56,2 |
+| W47-03 Ahorro lo que me sobra (10 d) | 19 nov | 149 | 125 | 6 | 1 | 0 | 0 | 6,8 | 34,9 |
+| W47-01 Colchón (13 d) | 16 nov | 193 | 148 | 6 | 1 | 0 | 1 | 7,0 | 32,0 |
+
+- W49-01 «4 fugas» (28 nov): Metricool aún no devuelve fila (<24 h): sin dato. W48-02 «Tomasa» (29 nov) pendiente de publicar.
+- Mediana IG de los 6 reels anteriores a W49-04: 182,5 vistas; umbral VIRAL ×5 = 913,5. W49-04 = 7,7× → **VIRAL**.
+- Nota: informes anteriores llamaban «W48-02» al reel de 12 o 14 pagas; en Notion es W47-04.
+- Retención %, seguidores ganados y YouTube por vídeo: sin dato (Metricool no devuelve filas de YouTube).
+- Notion: Vistas y Estado actualizados (Publicado; Analizado los de más de 7 días).

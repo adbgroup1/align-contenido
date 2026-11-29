@@ -16,12 +16,13 @@
 
 ## Estado (lo reescribe Resultados cada día)
 
-*Actualizado: 28 nov 2026 (Resultados). Mediana de Instagram con 6 reels: 182,5 vistas; umbral VIRAL (×5) = 913. Ninguna publicación lo pasa: sin VIRAL. La mejor por vistas es «Tres ardillas, paga extra» (26 nov, <24 h): 210 vistas, 14,8 s de tiempo medio y el 64,7 % pasa de 3 s, ambos los mejores de la cuenta. Anterior: 27 nov.*
+*Actualizado: 29 nov 2026 (Resultados). Mediana de Instagram con 6 reels: 182,5 vistas; umbral VIRAL (×5) = 913. **VIRAL: W49-04 «Juicio al gimnasio de Dani» (27 nov): 1.409 vistas (7,7× la mediana), 1.227 de alcance, 18,5 s de tiempo medio y 68,8 % pasa de 3 s.** Anterior: 28 nov.*
 
-**Lo nuevo:** «Tres ardillas» (3 personajes + CTA numérico «1, 2 o 3») estrena como mejor retenedor: 14,8 s y 64,7 % pasa de 3 s frente a una mediana de ~12 s y ~45 %, pero 0 guardados, 0 compartidos y 1 comentario: retiene, no se comparte. Indicio a favor de H9/H7 (personajes y CTA numérico), sin cifras de comentarios que lo confirmen todavía (1 comentario, igual que el resto). W48-02 («12 o 14 pagas», España) sube de 94 a 136 vistas pero sigue peor que la mediana (-25 %) y el 34,9 % pasa de 3 s: el gancho de concepto vuelve a perder. Cuatro semanas con 0 guardados y 2 compartidos en total en 6 reels: nadie guarda ni comparte contenido de España. Indicio fuerte para H1 (contenido para México aún sin publicar). Los 4 siguientes programados siguen en euros.
+**Lo nuevo:** el primer viral de la cuenta es una **historia con personaje en formato juicio** (Dani, fiscal búho, cálculo 40 € → 20 € por visita; ilustración en código): 1.409 vistas frente a 136–293 de todo lo demás, y la mejor retención (18,5 s, 68,8 %). Pero 1 comentario, 1 guardado y 0 compartidos: gran alcance, nada de interacción (el CTA «mándaselo» no se cumple). «Tres ardillas» (293 vistas, 14,9 s, 68,1 % pasa de 3 s) confirma que los personajes retienen. El contenido de España sigue peor: W47-04 «12 o 14 pagas» 136 vistas, 34,9 % pasa de 3 s. Sin dato todavía de W49-01 (28 nov, <24 h). Los 4 programados siguientes siguen siendo reservas en euros y mezcla: el próximo para México es W49-15 (1 dic).
 
 ### ESCALAR (hacer más, con variaciones)
-- *(nada todavía con datos suficientes)*
+- **Historia con personaje + situación-juicio/cuenta absurda (W49-04):** 1.409 vistas, 7,7× la mediana, 18,5 s y 68,8 % pasa de 3 s. Con 1 vídeo es indicio fuerte (diferencia >2×, vale para decidir). Repetir con otro objeto cotidiano y con pesos (H9, H15, H19). Apoyo: W49-03 (personajes) 293 vistas, 68,1 % pasa de 3 s.
+- **REPETIR: CTA que provoque compartir/comentar.** Ninguno de los 7 reels pasa de 1 comentario ni de 1 compartido: el problema no es el alcance sino la acción.
 
 ### Indicios (hay que repetirlos para confirmar)
 - **A/B en pantalla partida con una decisión de edad** («¿Empezar a los 25 o a los 35?»). W47-02: 207 vistas,
@@ -42,7 +43,7 @@
 - **Tema caliente: Banxico bajó la tasa 25 pb a 6,25 % el 5 nov (3 votos a 2, contra el consenso que esperaba pausa) y avisa que la mantendrá «por un periodo prolongado». Gancho: «qué significa para tu tarjeta y tu ahorro (CETES)» (caduca el 18 dic 2026, próxima decisión).** Fuente: Bloomberg Línea y N+ (5 nov). Sin dato de vistas. Los Shorts MX de aguinaldo (4 vistos 25 nov, 519–738 vistas, canales de 13–53 subs) están saturados: otra cifra de aguinaldo no basta, pide personaje o reto (refuerza H12/H9).
 
 ### MATAR (dejar de hacer)
-- *(nada todavía)*
+- **Contenido en euros/España y ganchos de concepto** (W47-01 193, W47-03 149, W47-04 136 vistas; 32–35 % pasa de 3 s, la mitad que W49-04): ya sin excusa, 4 de 4 por debajo de la mediana. No programar más reservas de España cuando haya hueco para México (H1).
 
 ## Hipótesis abiertas
 
@@ -82,4 +83,4 @@
 
 | Fecha | Hipótesis | Veredicto | Evidencia |
 |---|---|---|---|
-| — | — | — | — |
+| 29 nov | H9 / personaje | ESCALAR (indicio fuerte) | W49-04: 1.409 vistas (7,7× mediana 182,5), 18,5 s, 68,8 % pasa de 3 s; W49-03 293 vistas, 68,1 % |
