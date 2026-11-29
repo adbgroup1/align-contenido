@@ -1,0 +1,55 @@
+{
+ "id": "ULyuLV_zQfo",
+ "url": "https://www.youtube.com/shorts/ULyuLV_zQfo",
+ "titulo": "¿Quién usó mejor su aguinaldo? 🤔 #Shorts",
+ "canal": "Abraham & Finanzas",
+ "vistas": 1215,
+ "ratio": 405,
+ "duracion_s": 49,
+ "formato": "animación vectorial plana con dos personajes (Lalo naranja y Carmen azul), subtítulo grande amarillo/blanco",
+ "formato_align": "Comparación A/B",
+ "estructura": "Dos personajes con aguinaldo → uno usa meses sin intereses → comparación → pregunta de voto",
+ "nicho": "Finanzas México",
+ "fuente": "claude",
+ "hook": {
+  "texto_y_visual_0_3s": "Por título y descripción: «¿Quién usó mejor su aguinaldo?» y «¿Tú eres Lalo o Carmen? Comenta 🟠 o 🔵»; subtítulo «ESTABA BIEN LEJOS» sobre dos personajes",
+  "tecnica": "A/B con dos personajes y voto por color en comentarios (CTA numérico/color)",
+  "por_que_engancha": "Pregunta de comparación + CTA de elegir color; 1,2 k vistas con 3 subs (ratio 405); cita el art. 87 de la LFT. Sin comentarios en la muestra"
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta de voto",
+  "hace_bucle": "sin dato",
+  "cta": "Comenta 🟠 o 🔵"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "personajes con color propio que sirve de voto",
+  "dato legal citado (art. 87 LFT)"
+ ],
+ "idea_para_ALIGN": "Refuerza H5 y H7: A/B con dos personajes + comentar con un color/número. Ya lo hace un canal de 3 subs, así que el formato es accesible.",
+ "mecanismo_humor": "personaje tipo (dos arquetipos)",
+ "estilo_visual": "vector plano 2D",
+ "jerga": "«aguinaldo», «meses sin intereses»: naturales",
+ "recetas_remotion": [],
+ "visto": true,
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_visual_nota": "por la miniatura: limpio pero genérico"
+}

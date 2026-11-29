@@ -1,0 +1,56 @@
+{
+ "id": "8Wn6t0k2ejQ",
+ "url": "https://www.youtube.com/shorts/8Wn6t0k2ejQ",
+ "titulo": "POV: Tu tía te mete a su tanda y te toca el último número 🔢 #shorts",
+ "canal": "Patrimonio Sin Trampa",
+ "vistas": 1172,
+ "ratio": 12.6,
+ "duracion_s": 29,
+ "formato": "dibujo 2D de monigote con trazo de lápiz, cuarto con ventana; cartel de la tanda en pantalla",
+ "formato_align": "POV / Lista",
+ "estructura": "POV tía → lista de la tanda → te toca el 10 → explicación: el último presta sin intereses",
+ "nicho": "Finanzas México (humor)",
+ "fuente": "claude",
+ "hook": {
+  "texto_y_visual_0_3s": "Por miniatura: etiqueta «POV», título «TU TÍA TE METE A SU TANDA», cartel «$1,000 / SEMANA» y la lista de turnos con «10. TÚ» en rojo",
+  "tecnica": "POV + objeto-lista que se llena y revela el final (el último número)",
+  "por_que_engancha": "El POV pone al espectador en el papel; la lista con nombres mexicanos (Chuy, Lupe, Toño, Mari, Beto) y «TÚ» al final es el chiste visual; 1,2 k vistas con 93 subs (ratio 12,6)"
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "texto grande legible",
+  "lista como elemento visual central",
+  "nombres propios mexicanos"
+ ],
+ "idea_para_ALIGN": "POV de la tía y la tanda con lista visual de turnos: el humor es identificación familiar y la lección (último número = prestas gratis) llega de remate. Apuesta para H19/H28.",
+ "mecanismo_humor": "identificación + personaje tipo (la tía) + giro",
+ "estilo_visual": "dibujo a mano / cuaderno",
+ "jerga": "«tanda», «comadre», «tía»: muy naturales",
+ "recetas_remotion": [],
+ "visto": true,
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_visual_nota": "por la miniatura: escena clara, mucho espacio vacío arriba/abajo"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "98LoWZhyygc",
+ "url": "https://www.youtube.com/shorts/98LoWZhyygc",
+ "titulo": "Same Team, Different Boss: Who Makes More Money? #stickonomics #personalfinance #animation #money",
+ "canal": "Stickonomics",
+ "vistas": 38493,
+ "ratio": 699.9,
+ "duracion_s": 16,
+ "formato": "stickman 2D en pantalla partida arriba/abajo (jefe malo rojo, jefe bueno azul) con contador de dinero en vivo",
+ "formato_align": "Comparación A/B",
+ "estructura": "Pantalla partida + dos contadores + etiqueta de mes",
+ "nicho": "Finanzas animadas",
+ "fuente": "claude",
+ "hook": {
+  "texto_y_visual_0_3s": "Por miniatura: «SAME TEAM. DIFFERENT BOSS.» + «BAD BOSS» arriba y «GOOD BOSS» abajo con contadores $464,321 y $729,207 y «MONTH 6»",
+  "tecnica": "pantalla partida con dos contadores que corren y el mismo equipo en ambos",
+  "por_que_engancha": "Comparación visible en el fotograma 0 con dos cifras que compiten; 38 k vistas con 55 subs (ratio 700) en solo 16 s"
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "jerarquía clara de color rojo/azul",
+  "contadores legibles",
+  "16 s: sin relleno"
+ ],
+ "idea_para_ALIGN": "Pantalla partida con dos contadores en pesos (quien ahorra vs quien gasta) con mes que avanza. Refuerza H5, H9 y H18; duración de 16 s (H4).",
+ "mecanismo_humor": "remate visual",
+ "estilo_visual": "pantalla partida stickman",
+ "jerga": "no aplica",
+ "recetas_remotion": [],
+ "visto": true,
+ "nota_calidad_visual_1_10": 8,
+ "nota_calidad_visual_nota": "por la miniatura: dos mitades claras con contraste, texto legible"
+}
