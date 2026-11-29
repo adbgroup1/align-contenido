@@ -160,3 +160,50 @@ México / aprendizaje). **Filtro legal:** los 6 pasan; en W49-23 se añadió «A
   6 % redondo como ejemplo hipotético (el último dato visto: 6,49 %, 1 sep 2026).
 - W49-19: inflación de 1987 (159,2 %) citada por una tesis de la UNAM que atribuye el dato al INEGI; banxico.org.mx no
   se abre desde la nube.
+
+---
+
+# Tanda 5 · Modo A (29 nov 2026, México)
+
+Entrada: 6 filas en `Guion` (W49-30 a W49-35). Tablero: ESCALA «historia con personaje + juicio/cuenta absurda»
+(W49-04, 7,7× la mediana); MATAR España y ganchos de concepto.
+
+## 1 · Filtro legal
+
+Sin descartes. Revisado: rentabilidades e inflación con «Ejemplo hipotético» en pantalla (W49-32, W49-33, W49-35);
+riesgo visible en W49-35 (la línea se desploma + «todo lo invertido sube y baja») y W49-33 («los rendimientos reales
+suben y bajan»); ningún producto, plataforma, índice ni cripto con nombre; las plataformas de W49-30 son logotipos
+inventados; fuente de la única cifra externa (inflación 3.75 %, INEGI, 9 nov 2026); aviso legal en todas; nada del
+curso.
+
+## 2–3 · Notas y bucle de mejora
+
+| ID | Vuelta 1 | Vuelta 2 | Vuelta 3 | Qué cambié | Final |
+|---|---|---|---|---|---|
+| W49-30 Tribunal caso 2 | 8 | 8,5 | — | Remate nuevo: el ex desde el público «¿ya no puedo ver?» — «¡NO!» los tres; el CTA «y ya ni le hablas» pasa a ser chiste | **8,5** |
+| W49-34 Posada | 8,5 | — | — | Nada: 3 risas, línea citable, 16 s | **8,5** |
+| W49-33 Mismo sueldo | 8 | — | — | Nada (nota: recortar la escena 3 si pasa de 25 s) | **8** |
+| W49-32 Pueblo y colchón | 7 | 7,5 | 8 | V2: «ni el banco me lo encuentra» (y «nadie se lo encontró»). V3: la polilla se rinde con el vecino y vuelve con una tortilla (3.ª risa) | **8** |
+| W49-35 Tráiler del Cuñado | 7,5 | 8 | — | «Clasificación B15: contiene escenas de capturas de pantalla» como 3.ª risa | **8** |
+| W49-31 Recibo jefe final | 8 | — | — | Nada | 8 → **Devuelto** (cartera) |
+
+Punch-up (comedia sin la lección): W49-30, W49-34 y W49-31 tienen gracia sin la lección; W49-32 y W49-35 la tienen tras
+el punch-up (polilla, cuñado).
+
+## 4 · Los 5 elegidos (`Revisión manager OK`)
+
+| ID | Nota | Apuesta | Estilo | Cierre | Tema | Materia | Lección | CTA | Hipótesis |
+|---|---|---|---|---|---|---|---|---|---|
+| W49-30 | 8,5 | EXPLOTAR | ticket | remate | general | vida | sí | sí | ESCALAR W49-04 + H30 + H24 |
+| W49-34 | 8,5 | EXPLOTAR | notas | remate | mexico | vida | no | no | H28 + H26 + H25 |
+| W49-33 | 8 | EXPLOTAR | split | pregunta | mexico | inversion | sí | sí | H18 + H5 + H27 |
+| W49-32 | 8 | EXPLORAR | documental | silencio | mexico | inversion | sí | no | H29 + H27 + H26 |
+| W49-35 | 8 | EXPLORAR | grafica | serie | general | inversion | sí | sí | H31 + H27 + H24 |
+
+- **Comprobación v4:** 5 estilos distintos ✓; 4 cierres distintos, 0 tarjetas ✓; 3 de inversión (≥2) ✓; 1 sin lección
+  ✓; 2 sin CTA ✓; 2 de tema general ✓; 3 EXPLOTAR / 2 EXPLORAR ✓; todo DIBUJO (sin aviso de imágenes).
+- **Control de variedad** (`variedad.mjs` en una copia de `registro.json`, sin tocar el real): pasan los 5 en el
+  orden **W49-32 → W49-30 → W49-33 → W49-34 → W49-35**. Si W49-30 va primero, falla (cierre `remate` seguido de
+  W49-29). Apuntado en la nota de cada fila.
+- **Devuelto:** W49-31 (nota 8, solo por cartera; reserva para la próxima tanda).
+- Hipótesis nuevas en el tablero: H30, H31 (y H32, sin vídeo).
