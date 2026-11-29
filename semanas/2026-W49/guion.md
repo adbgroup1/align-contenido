@@ -91,3 +91,24 @@ Agente 4 · 25 nov 2026 · México. Guion completo dentro de cada página de Not
 - **Fuera:** Idea 4 (A/B Afore), en la bolsa.
 - Todo `DIBUJO:`; ninguna escena `IMAGEN:`.
 - Fichas de Investigación marcadas con «Usado en».
+
+---
+
+# Tanda 5 · Guiones (29 nov 2026, México)
+
+Agente 4. 6 filas en Notion «Vídeos» con Estado = `Guion` (el guion completo va dentro de cada página). Fuera: la
+Idea 7 (SMS del depósito retenido). Cifras comprobadas: inflación anual de octubre 2026 = 3.75 % (INEGI, INPC, 9 nov
+2026; varias notas coinciden, una con errata de 4.75 %). Cálculos hechos con script (fórmulas en cada fila).
+
+| ID | Título | Estilo | Cierre | Tema | Materia | Lección | CTA | Duración | Hipótesis |
+|---|---|---|---|---|---|---|---|---|---|
+| W49-30 | Tribunal de los Gastos · Caso 2: Vale contra sus 4 plataformas | ticket | remate | general | vida | sí | sí (compartir, la Fiscal) | ≈21 s | ESCALAR W49-04 + H30 + H24 |
+| W49-31 | ¡Un recibo salvaje aparece! (el roomie que «ni estuvo») | rpg | bucle | mexico | vida | no | sí (comentar) | ≈18 s | H25 + ESCALAR + H28 |
+| W49-32 | En este pueblo, el colchón se queda con tu dinero | documental | silencio | mexico | inversion | sí | no | ≈21 s | H29 + H27 + H26 |
+| W49-33 | Mismo sueldo, diez años de diferencia | split | pregunta | mexico | inversion | sí | sí (comentar) | ≈25 s | H18 + H5 + H27 |
+| W49-34 | «Yo solo pongo el lugar» (la posada) | notas | remate | mexico | vida | no | no | ≈16 s | H28 + H26 + H25 |
+| W49-35 | Tráiler: EL CUÑADO QUE LE GANÓ AL MERCADO | grafica | serie | general | inversion | sí | sí (compartir, narrador) | ≈21 s | H31 + H27 + H24 |
+
+Todo `DIBUJO:`; ninguna escena `IMAGEN:`. Estilos que quizá Producción tenga que construir: `ticket`, `rpg`,
+`documental`, `split`, `grafica` (existen `notas`, `chat`, `banco`, `noticiero`, `telenovela`, `cinetica`, `meme`,
+`libreta`).
