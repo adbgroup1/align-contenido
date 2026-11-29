@@ -13,3 +13,4 @@ export * from "./telenovela";
 export * from "./libreta";
 export * from "./cierres";
 export * from "./objetos";
+export * from "./documental";

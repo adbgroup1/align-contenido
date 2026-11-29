@@ -1,0 +1,39 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "abuelita",
+  "fermin": "YKUjKbMlejgvkOZlnnvt"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "En este pueblo, si guardas tu dinero en el colchón, el colchón se queda con un pedacito."
+  },
+  {
+   "id": "fermin",
+   "personaje": "fermin",
+   "texto": "[mischievously] Aquí ni el banco me lo encuentra, mijo."
+  },
+  {
+   "id": "giro",
+   "texto": "Y nadie se lo encontró. Se lo comió ella."
+  },
+  {
+   "id": "anio",
+   "texto": "Al año, sus diez mil pesos compran como nueve mil seiscientos."
+  },
+  {
+   "id": "candado",
+   "personaje": "fermin",
+   "texto": "[nervous] ¡Pues le pongo candado!"
+  },
+  {
+   "id": "wow",
+   "texto": "A los cinco años: como ocho mil trescientos."
+  },
+  {
+   "id": "vecino",
+   "texto": "Al vecino también lo muerde, pero él lo tiene donde le pagan intereses: [laughs] nomás le alcanzó una esquinita."
+  }
+ ]
+}

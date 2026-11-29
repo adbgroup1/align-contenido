@@ -261,6 +261,18 @@
    "pista": "minimal-ambient-tech.mp3",
    "tema": "mexico",
    "fecha": "2026-11-27"
+  },
+  {
+   "id": "W49-32",
+   "estilo": "documental",
+   "formato": "cuento",
+   "cierre": "silencio",
+   "pista": "piano-strings-light.mp3",
+   "tema": "mexico",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-11-29"
   }
  ]
 }

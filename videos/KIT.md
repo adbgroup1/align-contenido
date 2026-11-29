@@ -195,6 +195,7 @@ Un **estilo** es la piel entera del vídeo: fondo, tipografía, subtítulos, son
 | `meme` | `Meme` (franja blanca con texto + reacción debajo) | «yo cuando…», reacciones | `ninguno` | — |
 | `notas` | `Notas` (se escribe sola, casillas, tachones) | listas, planes, presupuestos | `ninguno` | — |
 | `libreta` | `HojaLibreta`, `Manuscrito`, `Trazo`, `CirculoMano` | cuentas a mano, «te lo explico como a mi abuelita» | `limpio` | — |
+| `documental` | `CamaraViaje` (mundo más grande que la pantalla, claves de cámara `{t,x,y,z}` con inOutCubic, sin cortes), `PersonaPlana` (cápsula + círculo, dos puntos por ojos; `bigote`, `sombrero`, `lentes`, `cuadros`, `rot` = -90 acostado, brazos en grados), `FormaPlana`, `RotuloCapitulo` (Fraunces), `NotaDoc` (fuente / «Ejemplo hipotético»), `SubtituloDoc` (Nunito en minúscula, discreto) y paleta `DOC` | cuentos y sistemas: «en este pueblo…», adónde va el dinero | `ninguno` en Montaje + `SubtituloDoc` en cada escena | W49-32 |
 | `blob` | lo de antes (`Personaje`, `Escenario`, `Rotulo`…) | fábulas con personaje | `karaoke` | W49-22 |
 
 **Objetos con cara** (`objetos.tsx`): `Tarjeta`, `Aguinaldo`, `Cochinito`, `Quincena` y `Cara` (ponle cara a lo que

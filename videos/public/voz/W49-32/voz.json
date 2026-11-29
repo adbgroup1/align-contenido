@@ -1,0 +1,449 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "YKUjKbMlejgvkOZlnnvt",
+ "reparto": {
+  "narrador": "abuelita",
+  "fermin": "YKUjKbMlejgvkOZlnnvt"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "En este pueblo, si guardas tu dinero en el colchón, el colchón se queda con un pedacito.",
+   "archivo": "hook.mp3",
+   "segundos": 5.564082,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "este",
+     "inicio": 0.144,
+     "fin": 0.4
+    },
+    {
+     "t": "pueblo,",
+     "inicio": 0.457,
+     "fin": 1.2
+    },
+    {
+     "t": "si",
+     "inicio": 1.253,
+     "fin": 1.36
+    },
+    {
+     "t": "guardas",
+     "inicio": 1.4,
+     "fin": 1.76
+    },
+    {
+     "t": "tu",
+     "inicio": 1.813,
+     "fin": 1.92
+    },
+    {
+     "t": "dinero",
+     "inicio": 1.977,
+     "fin": 2.32
+    },
+    {
+     "t": "en",
+     "inicio": 2.347,
+     "fin": 2.4
+    },
+    {
+     "t": "el",
+     "inicio": 2.427,
+     "fin": 2.48
+    },
+    {
+     "t": "colchón,",
+     "inicio": 2.56,
+     "fin": 3.36
+    },
+    {
+     "t": "el",
+     "inicio": 3.387,
+     "fin": 3.44
+    },
+    {
+     "t": "colchón",
+     "inicio": 3.5,
+     "fin": 3.92
+    },
+    {
+     "t": "se",
+     "inicio": 3.973,
+     "fin": 4.08
+    },
+    {
+     "t": "queda",
+     "inicio": 4.12,
+     "fin": 4.32
+    },
+    {
+     "t": "con",
+     "inicio": 4.38,
+     "fin": 4.56
+    },
+    {
+     "t": "un",
+     "inicio": 4.587,
+     "fin": 4.64
+    },
+    {
+     "t": "pedacito.",
+     "inicio": 4.7,
+     "fin": 5.52
+    }
+   ]
+  },
+  {
+   "id": "fermin",
+   "personaje": "fermin",
+   "texto": "Aquí ni el banco me lo encuentra, mijo.",
+   "archivo": "fermin.mp3",
+   "segundos": 2.194286,
+   "palabras": [
+    {
+     "t": "Aquí",
+     "inicio": 0.296,
+     "fin": 0.4
+    },
+    {
+     "t": "ni",
+     "inicio": 0.427,
+     "fin": 0.48
+    },
+    {
+     "t": "el",
+     "inicio": 0.533,
+     "fin": 0.64
+    },
+    {
+     "t": "banco",
+     "inicio": 0.693,
+     "fin": 0.96
+    },
+    {
+     "t": "me",
+     "inicio": 0.987,
+     "fin": 1.04
+    },
+    {
+     "t": "lo",
+     "inicio": 1.067,
+     "fin": 1.12
+    },
+    {
+     "t": "encuentra,",
+     "inicio": 1.168,
+     "fin": 1.68
+    },
+    {
+     "t": "mijo.",
+     "inicio": 1.72,
+     "fin": 2.16
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "personaje": "narrador",
+   "texto": "Y nadie se lo encontró. Se lo comió ella.",
+   "archivo": "giro.mp3",
+   "segundos": 3.317551,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "nadie",
+     "inicio": 0.24,
+     "fin": 0.56
+    },
+    {
+     "t": "se",
+     "inicio": 0.613,
+     "fin": 0.72
+    },
+    {
+     "t": "lo",
+     "inicio": 0.773,
+     "fin": 0.88
+    },
+    {
+     "t": "encontró.",
+     "inicio": 0.93,
+     "fin": 1.52
+    },
+    {
+     "t": "Se",
+     "inicio": 1.733,
+     "fin": 2.16
+    },
+    {
+     "t": "lo",
+     "inicio": 2.213,
+     "fin": 2.32
+    },
+    {
+     "t": "comió",
+     "inicio": 2.38,
+     "fin": 2.72
+    },
+    {
+     "t": "ella.",
+     "inicio": 2.8,
+     "fin": 3.28
+    }
+   ]
+  },
+  {
+   "id": "anio",
+   "personaje": "narrador",
+   "texto": "Al año, sus diez mil pesos compran como nueve mil seiscientos.",
+   "archivo": "anio.mp3",
+   "segundos": 4.440816,
+   "palabras": [
+    {
+     "t": "Al",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "año,",
+     "inicio": 0.24,
+     "fin": 0.72
+    },
+    {
+     "t": "sus",
+     "inicio": 0.76,
+     "fin": 0.88
+    },
+    {
+     "t": "diez",
+     "inicio": 0.92,
+     "fin": 1.12
+    },
+    {
+     "t": "mil",
+     "inicio": 1.16,
+     "fin": 1.28
+    },
+    {
+     "t": "pesos",
+     "inicio": 1.373,
+     "fin": 1.84
+    },
+    {
+     "t": "compran",
+     "inicio": 1.947,
+     "fin": 2.56
+    },
+    {
+     "t": "como",
+     "inicio": 2.608,
+     "fin": 2.8
+    },
+    {
+     "t": "nueve",
+     "inicio": 2.86,
+     "fin": 3.12
+    },
+    {
+     "t": "mil",
+     "inicio": 3.18,
+     "fin": 3.36
+    },
+    {
+     "t": "seiscientos.",
+     "inicio": 3.413,
+     "fin": 4.4
+    }
+   ]
+  },
+  {
+   "id": "candado",
+   "personaje": "fermin",
+   "texto": "¡Pues le pongo candado!",
+   "archivo": "candado.mp3",
+   "segundos": 2.586122,
+   "palabras": [
+    {
+     "t": "¡Pues",
+     "inicio": 0.216,
+     "fin": 0.56
+    },
+    {
+     "t": "le",
+     "inicio": 0.613,
+     "fin": 0.72
+    },
+    {
+     "t": "pongo",
+     "inicio": 0.78,
+     "fin": 0.96
+    },
+    {
+     "t": "candado!",
+     "inicio": 1.008,
+     "fin": 2.56
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "texto": "A los cinco años: como ocho mil trescientos.",
+   "archivo": "wow.mp3",
+   "segundos": 3.395918,
+   "palabras": [
+    {
+     "t": "A",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "los",
+     "inicio": 0.12,
+     "fin": 0.24
+    },
+    {
+     "t": "cinco",
+     "inicio": 0.307,
+     "fin": 0.64
+    },
+    {
+     "t": "años:",
+     "inicio": 0.72,
+     "fin": 1.12
+    },
+    {
+     "t": "como",
+     "inicio": 1.232,
+     "fin": 1.68
+    },
+    {
+     "t": "ocho",
+     "inicio": 1.76,
+     "fin": 1.92
+    },
+    {
+     "t": "mil",
+     "inicio": 2,
+     "fin": 2.24
+    },
+    {
+     "t": "trescientos.",
+     "inicio": 2.304,
+     "fin": 3.36
+    }
+   ]
+  },
+  {
+   "id": "vecino",
+   "personaje": "narrador",
+   "texto": "Al vecino también lo muerde, pero él lo tiene donde le pagan intereses: nomás le alcanzó una esquinita.",
+   "archivo": "vecino.mp3",
+   "segundos": 7.079184,
+   "palabras": [
+    {
+     "t": "Al",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "vecino",
+     "inicio": 0.16,
+     "fin": 0.56
+    },
+    {
+     "t": "también",
+     "inicio": 0.6,
+     "fin": 0.88
+    },
+    {
+     "t": "lo",
+     "inicio": 0.96,
+     "fin": 1.12
+    },
+    {
+     "t": "muerde,",
+     "inicio": 1.18,
+     "fin": 2
+    },
+    {
+     "t": "pero",
+     "inicio": 2.032,
+     "fin": 2.16
+    },
+    {
+     "t": "él",
+     "inicio": 2.213,
+     "fin": 2.32
+    },
+    {
+     "t": "lo",
+     "inicio": 2.373,
+     "fin": 2.48
+    },
+    {
+     "t": "tiene",
+     "inicio": 2.533,
+     "fin": 2.8
+    },
+    {
+     "t": "donde",
+     "inicio": 2.853,
+     "fin": 3.12
+    },
+    {
+     "t": "le",
+     "inicio": 3.173,
+     "fin": 3.28
+    },
+    {
+     "t": "pagan",
+     "inicio": 3.333,
+     "fin": 3.6
+    },
+    {
+     "t": "intereses:",
+     "inicio": 3.66,
+     "fin": 5.12
+    },
+    {
+     "t": "nomás",
+     "inicio": 5.38,
+     "fin": 5.52
+    },
+    {
+     "t": "le",
+     "inicio": 5.547,
+     "fin": 5.6
+    },
+    {
+     "t": "alcanzó",
+     "inicio": 5.653,
+     "fin": 6.08
+    },
+    {
+     "t": "una",
+     "inicio": 6.1,
+     "fin": 6.16
+    },
+    {
+     "t": "esquinita.",
+     "inicio": 6.24,
+     "fin": 7.04
+    }
+   ]
+  }
+ ]
+}
