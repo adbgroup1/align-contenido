@@ -1,0 +1,558 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "HxRDsm0E8jdUUrG0lqbK",
+ "reparto": {
+  "narrador": "narrador",
+  "fiscal": "villano",
+  "vale": "tia",
+  "ex": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Tribunal de los Gastos. Caso dos: Vale contra sus cuatro plataformas.",
+   "archivo": "hook.mp3",
+   "segundos": 5.720816,
+   "palabras": [
+    {
+     "t": "Tribunal",
+     "inicio": 0.391,
+     "fin": 0.64
+    },
+    {
+     "t": "de",
+     "inicio": 0.667,
+     "fin": 0.72
+    },
+    {
+     "t": "los",
+     "inicio": 0.76,
+     "fin": 0.88
+    },
+    {
+     "t": "Gastos.",
+     "inicio": 0.96,
+     "fin": 1.8
+    },
+    {
+     "t": "Caso",
+     "inicio": 1.89,
+     "fin": 2.24
+    },
+    {
+     "t": "dos:",
+     "inicio": 2.34,
+     "fin": 3.32
+    },
+    {
+     "t": "Vale",
+     "inicio": 3.456,
+     "fin": 4
+    },
+    {
+     "t": "contra",
+     "inicio": 4.046,
+     "fin": 4.32
+    },
+    {
+     "t": "sus",
+     "inicio": 4.38,
+     "fin": 4.56
+    },
+    {
+     "t": "cuatro",
+     "inicio": 4.606,
+     "fin": 4.88
+    },
+    {
+     "t": "plataformas.",
+     "inicio": 4.933,
+     "fin": 5.68
+    }
+   ]
+  },
+  {
+   "id": "pruebaA",
+   "personaje": "fiscal",
+   "texto": "Prueba A: paga cuatro plataformas. Mil pesos al mes.",
+   "archivo": "pruebaA.mp3",
+   "segundos": 4.989388,
+   "palabras": [
+    {
+     "t": "Prueba",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "A:",
+     "inicio": 0.52,
+     "fin": 1.2
+    },
+    {
+     "t": "paga",
+     "inicio": 1.4,
+     "fin": 1.84
+    },
+    {
+     "t": "cuatro",
+     "inicio": 1.897,
+     "fin": 2.24
+    },
+    {
+     "t": "plataformas.",
+     "inicio": 2.293,
+     "fin": 3.52
+    },
+    {
+     "t": "Mil",
+     "inicio": 3.6,
+     "fin": 3.84
+    },
+    {
+     "t": "pesos",
+     "inicio": 3.907,
+     "fin": 4.24
+    },
+    {
+     "t": "al",
+     "inicio": 4.293,
+     "fin": 4.4
+    },
+    {
+     "t": "mes.",
+     "inicio": 4.52,
+     "fin": 4.96
+    }
+   ]
+  },
+  {
+   "id": "perfil",
+   "personaje": "vale",
+   "texto": "Es que ahí tengo mi perfil, su señoría.",
+   "archivo": "perfil.mp3",
+   "segundos": 3.160816,
+   "palabras": [
+    {
+     "t": "Es",
+     "inicio": 0.48,
+     "fin": 0.56
+    },
+    {
+     "t": "que",
+     "inicio": 0.6,
+     "fin": 0.72
+    },
+    {
+     "t": "ahí",
+     "inicio": 0.773,
+     "fin": 0.96
+    },
+    {
+     "t": "tengo",
+     "inicio": 1.013,
+     "fin": 1.28
+    },
+    {
+     "t": "mi",
+     "inicio": 1.333,
+     "fin": 1.44
+    },
+    {
+     "t": "perfil,",
+     "inicio": 1.497,
+     "fin": 1.92
+    },
+    {
+     "t": "su",
+     "inicio": 1.973,
+     "fin": 2.08
+    },
+    {
+     "t": "señoría.",
+     "inicio": 2.12,
+     "fin": 3.12
+    }
+   ]
+  },
+  {
+   "id": "pruebaB",
+   "personaje": "fiscal",
+   "texto": "Prueba B: su perfil lo usa su ex.",
+   "archivo": "pruebaB.mp3",
+   "segundos": 3.160816,
+   "palabras": [
+    {
+     "t": "Prueba",
+     "inicio": 0.151,
+     "fin": 0.48
+    },
+    {
+     "t": "B:",
+     "inicio": 0.64,
+     "fin": 1.12
+    },
+    {
+     "t": "su",
+     "inicio": 1.227,
+     "fin": 1.44
+    },
+    {
+     "t": "perfil",
+     "inicio": 1.497,
+     "fin": 1.84
+    },
+    {
+     "t": "lo",
+     "inicio": 1.893,
+     "fin": 2
+    },
+    {
+     "t": "usa",
+     "inicio": 2.1,
+     "fin": 2.4
+    },
+    {
+     "t": "su",
+     "inicio": 2.453,
+     "fin": 2.56
+    },
+    {
+     "t": "ex.",
+     "inicio": 2.72,
+     "fin": 3.12
+    }
+   ]
+  },
+  {
+   "id": "pruebaC",
+   "personaje": "fiscal",
+   "texto": "Prueba C: este mes vio un capítulo. De una serie que ya había visto.",
+   "archivo": "pruebaC.mp3",
+   "segundos": 5.32898,
+   "palabras": [
+    {
+     "t": "Prueba",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "C:",
+     "inicio": 0.48,
+     "fin": 1.04
+    },
+    {
+     "t": "este",
+     "inicio": 1.136,
+     "fin": 1.52
+    },
+    {
+     "t": "mes",
+     "inicio": 1.62,
+     "fin": 1.92
+    },
+    {
+     "t": "vio",
+     "inicio": 2,
+     "fin": 2.16
+    },
+    {
+     "t": "un",
+     "inicio": 2.213,
+     "fin": 2.32
+    },
+    {
+     "t": "capítulo.",
+     "inicio": 2.38,
+     "fin": 3.04
+    },
+    {
+     "t": "De",
+     "inicio": 3.227,
+     "fin": 3.6
+    },
+    {
+     "t": "una",
+     "inicio": 3.66,
+     "fin": 3.84
+    },
+    {
+     "t": "serie",
+     "inicio": 3.893,
+     "fin": 4.16
+    },
+    {
+     "t": "que",
+     "inicio": 4.2,
+     "fin": 4.32
+    },
+    {
+     "t": "ya",
+     "inicio": 4.373,
+     "fin": 4.48
+    },
+    {
+     "t": "había",
+     "inicio": 4.52,
+     "fin": 4.72
+    },
+    {
+     "t": "visto.",
+     "inicio": 4.8,
+     "fin": 5.28
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "fiscal",
+   "texto": "Mil pesos entre un capítulo: ¡mil pesos el capítulo!",
+   "archivo": "wow.mp3",
+   "segundos": 3.970612,
+   "palabras": [
+    {
+     "t": "Mil",
+     "inicio": 0.34,
+     "fin": 0.4
+    },
+    {
+     "t": "pesos",
+     "inicio": 0.467,
+     "fin": 0.8
+    },
+    {
+     "t": "entre",
+     "inicio": 0.853,
+     "fin": 1.12
+    },
+    {
+     "t": "un",
+     "inicio": 1.173,
+     "fin": 1.28
+    },
+    {
+     "t": "capítulo:",
+     "inicio": 1.4,
+     "fin": 2.6
+    },
+    {
+     "t": "¡mil",
+     "inicio": 2.62,
+     "fin": 2.72
+    },
+    {
+     "t": "pesos",
+     "inicio": 2.773,
+     "fin": 3.04
+    },
+    {
+     "t": "el",
+     "inicio": 3.093,
+     "fin": 3.2
+    },
+    {
+     "t": "capítulo!",
+     "inicio": 3.28,
+     "fin": 3.92
+    }
+   ]
+  },
+  {
+   "id": "sentencia",
+   "personaje": "narrador",
+   "texto": "Sentencia: quédate con la que sí ves. Y saca al ex de tu cuenta.",
+   "archivo": "sentencia.mp3",
+   "segundos": 5.32898,
+   "palabras": [
+    {
+     "t": "Sentencia:",
+     "inicio": 0,
+     "fin": 1.12
+    },
+    {
+     "t": "quédate",
+     "inicio": 1.22,
+     "fin": 1.92
+    },
+    {
+     "t": "con",
+     "inicio": 1.96,
+     "fin": 2.08
+    },
+    {
+     "t": "la",
+     "inicio": 2.133,
+     "fin": 2.24
+    },
+    {
+     "t": "que",
+     "inicio": 2.26,
+     "fin": 2.32
+    },
+    {
+     "t": "sí",
+     "inicio": 2.373,
+     "fin": 2.48
+    },
+    {
+     "t": "ves.",
+     "inicio": 2.58,
+     "fin": 3.16
+    },
+    {
+     "t": "Y",
+     "inicio": 3.3,
+     "fin": 3.44
+    },
+    {
+     "t": "saca",
+     "inicio": 3.52,
+     "fin": 3.84
+    },
+    {
+     "t": "al",
+     "inicio": 3.867,
+     "fin": 3.92
+    },
+    {
+     "t": "ex",
+     "inicio": 3.973,
+     "fin": 4.08
+    },
+    {
+     "t": "de",
+     "inicio": 4.133,
+     "fin": 4.24
+    },
+    {
+     "t": "tu",
+     "inicio": 4.267,
+     "fin": 4.32
+    },
+    {
+     "t": "cuenta.",
+     "inicio": 4.377,
+     "fin": 5.28
+    }
+   ]
+  },
+  {
+   "id": "ex",
+   "personaje": "ex",
+   "texto": "Entonces… ¿ya no puedo ver?",
+   "archivo": "ex.mp3",
+   "segundos": 3.552653,
+   "palabras": [
+    {
+     "t": "Entonces…",
+     "inicio": 0.34,
+     "fin": 1.28
+    },
+    {
+     "t": "¿ya",
+     "inicio": 1.72,
+     "fin": 2.24
+    },
+    {
+     "t": "no",
+     "inicio": 2.293,
+     "fin": 2.4
+    },
+    {
+     "t": "puedo",
+     "inicio": 2.48,
+     "fin": 2.88
+    },
+    {
+     "t": "ver?",
+     "inicio": 3,
+     "fin": 3.52
+    }
+   ]
+  },
+  {
+   "id": "no",
+   "personaje": "narrador",
+   "texto": "¡NO!",
+   "archivo": "no.mp3",
+   "segundos": 0.992653,
+   "palabras": [
+    {
+     "t": "¡NO!",
+     "inicio": 0.56,
+     "fin": 0.96
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "personaje": "fiscal",
+   "texto": "Etiqueta al que te presta la cuenta… y ya ni le hablas.",
+   "archivo": "cta.mp3",
+   "segundos": 3.160816,
+   "palabras": [
+    {
+     "t": "Etiqueta",
+     "inicio": 0,
+     "fin": 0.56
+    },
+    {
+     "t": "al",
+     "inicio": 0.613,
+     "fin": 0.72
+    },
+    {
+     "t": "que",
+     "inicio": 0.74,
+     "fin": 0.8
+    },
+    {
+     "t": "te",
+     "inicio": 0.853,
+     "fin": 0.96
+    },
+    {
+     "t": "presta",
+     "inicio": 1,
+     "fin": 1.28
+    },
+    {
+     "t": "la",
+     "inicio": 1.307,
+     "fin": 1.36
+    },
+    {
+     "t": "cuenta…",
+     "inicio": 1.429,
+     "fin": 2
+    },
+    {
+     "t": "y",
+     "inicio": 2.08,
+     "fin": 2.16
+    },
+    {
+     "t": "ya",
+     "inicio": 2.213,
+     "fin": 2.32
+    },
+    {
+     "t": "ni",
+     "inicio": 2.373,
+     "fin": 2.48
+    },
+    {
+     "t": "le",
+     "inicio": 2.507,
+     "fin": 2.56
+    },
+    {
+     "t": "hablas.",
+     "inicio": 2.62,
+     "fin": 3.12
+    }
+   ]
+  }
+ ]
+}

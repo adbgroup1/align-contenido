@@ -1,0 +1,8 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "tia", "fiscal": "villano" },
+ "escenas": [
+  { "id": "vale", "texto": "[shouting] ¡NO!" },
+  { "id": "fiscal", "personaje": "fiscal", "texto": "[shouting] ¡NO!" }
+ ]
+}

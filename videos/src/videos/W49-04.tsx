@@ -20,7 +20,7 @@ const useSeg = () => {
 };
 
 /* ---------- Sala de juicio (propia, sin ventana ni cuadros) ---------- */
-const Sala: React.FC = () => {
+export const Sala: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ background: `linear-gradient(180deg, #5A3520 0%, ${COLORS.choco} 55%, #4A2C1A 100%)`, overflow: "hidden" }}>
@@ -87,7 +87,7 @@ const Dani: React.FC<{ x: number; y?: number; escala?: number; expresion?: Expre
 };
 
 /* ---------- Fiscal búho ---------- */
-const Buho: React.FC<{ x: number; y?: number; escala?: number; expresion?: Expresion; pose?: Pose; mirar?: "izq" | "der" | "frente"; entra?: "izq" | "der" | null; delay?: number }> = ({
+export const Buho: React.FC<{ x: number; y?: number; escala?: number; expresion?: Expresion; pose?: Pose; mirar?: "izq" | "der" | "frente"; entra?: "izq" | "der" | null; delay?: number }> = ({
   x,
   y = SUELO_Y,
   escala = 1.5,
@@ -121,7 +121,7 @@ const Buho: React.FC<{ x: number; y?: number; escala?: number; expresion?: Expre
 };
 
 /* ---------- Mazo: taco de madera + mazo que gira sobre el extremo del mango ---------- */
-const Mazo: React.FC<{ x: number; y: number; golpe: number; escala?: number }> = ({ x, y, golpe, escala = 1 }) => {
+export const Mazo: React.FC<{ x: number; y: number; golpe: number; escala?: number }> = ({ x, y, golpe, escala = 1 }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const k = f / fps - golpe;

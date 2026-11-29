@@ -1,0 +1,16 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador", "fiscal": "villano", "vale": "tia", "ex": "compa" },
+ "escenas": [
+  { "id": "hook", "texto": "[serious] Tribunal de los Gastos. Caso dos: Vale contra sus cuatro plataformas." },
+  { "id": "pruebaA", "personaje": "fiscal", "texto": "Prueba A: paga cuatro plataformas. Mil pesos al mes." },
+  { "id": "perfil", "personaje": "vale", "texto": "[nervous] Es que ahí tengo mi perfil, su señoría." },
+  { "id": "pruebaB", "personaje": "fiscal", "texto": "[mischievously] Prueba B: su perfil lo usa su ex." },
+  { "id": "pruebaC", "personaje": "fiscal", "texto": "Prueba C: este mes vio un capítulo. De una serie que ya había visto." },
+  { "id": "wow", "personaje": "fiscal", "texto": "[excited] Mil pesos entre un capítulo: ¡mil pesos el capítulo!" },
+  { "id": "sentencia", "texto": "Sentencia: quédate con la que sí ves. Y saca al ex de tu cuenta." },
+  { "id": "ex", "personaje": "ex", "texto": "[nervous] Entonces… ¿ya no puedo ver?" },
+  { "id": "no", "texto": "[shouting] ¡NO!" },
+  { "id": "cta", "personaje": "fiscal", "texto": "Etiqueta al que te presta la cuenta… y ya ni le hablas." }
+ ]
+}

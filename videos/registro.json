@@ -273,6 +273,18 @@
    "leccion": "si",
    "cta": "no",
    "fecha": "2026-11-29"
+  },
+  {
+   "id": "W49-30",
+   "estilo": "ticket",
+   "formato": "juicio",
+   "cierre": "remate",
+   "pista": "lay-back.mp3",
+   "tema": "general",
+   "materia": "vida",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-11-29"
   }
  ]
 }

@@ -1,0 +1,498 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "j7e3J6ksqsziQcIGyAWI",
+ "reparto": {
+  "narrador": "narrador",
+  "beto": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Mismo sueldo, mismo godín: Lalo empieza a los veinticinco; Beto, a los treinta y cinco.",
+   "archivo": "hook.mp3",
+   "segundos": 7.47102,
+   "palabras": [
+    {
+     "t": "Mismo",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "sueldo,",
+     "inicio": 0.4,
+     "fin": 1.08
+    },
+    {
+     "t": "mismo",
+     "inicio": 1.127,
+     "fin": 1.36
+    },
+    {
+     "t": "godín:",
+     "inicio": 1.42,
+     "fin": 2.16
+    },
+    {
+     "t": "Lalo",
+     "inicio": 2.36,
+     "fin": 2.8
+    },
+    {
+     "t": "empieza",
+     "inicio": 2.84,
+     "fin": 3.2
+    },
+    {
+     "t": "a",
+     "inicio": 3.24,
+     "fin": 3.28
+    },
+    {
+     "t": "los",
+     "inicio": 3.32,
+     "fin": 3.44
+    },
+    {
+     "t": "veinticinco;",
+     "inicio": 3.467,
+     "fin": 4.44
+    },
+    {
+     "t": "Beto,",
+     "inicio": 4.58,
+     "fin": 5.08
+    },
+    {
+     "t": "a",
+     "inicio": 5.14,
+     "fin": 5.2
+    },
+    {
+     "t": "los",
+     "inicio": 5.26,
+     "fin": 5.44
+    },
+    {
+     "t": "treinta",
+     "inicio": 5.48,
+     "fin": 5.76
+    },
+    {
+     "t": "y",
+     "inicio": 5.8,
+     "fin": 5.84
+    },
+    {
+     "t": "cinco.",
+     "inicio": 5.907,
+     "fin": 7.44
+    }
+   ]
+  },
+  {
+   "id": "chavo",
+   "personaje": "beto",
+   "texto": "Ahorita estoy chavo, carnal.",
+   "archivo": "chavo.mp3",
+   "segundos": 3.160816,
+   "palabras": [
+    {
+     "t": "Ahorita",
+     "inicio": 0.827,
+     "fin": 1.44
+    },
+    {
+     "t": "estoy",
+     "inicio": 1.493,
+     "fin": 1.76
+    },
+    {
+     "t": "chavo,",
+     "inicio": 1.84,
+     "fin": 2.4
+    },
+    {
+     "t": "carnal.",
+     "inicio": 2.464,
+     "fin": 3.12
+    }
+   ]
+  },
+  {
+   "id": "aparta",
+   "personaje": "narrador",
+   "texto": "Lalo aparta mil pesos al mes. Beto…",
+   "archivo": "aparta.mp3",
+   "segundos": 4.284082,
+   "palabras": [
+    {
+     "t": "Lalo",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "aparta",
+     "inicio": 0.387,
+     "fin": 0.8
+    },
+    {
+     "t": "mil",
+     "inicio": 0.9,
+     "fin": 1.2
+    },
+    {
+     "t": "pesos",
+     "inicio": 1.28,
+     "fin": 1.68
+    },
+    {
+     "t": "al",
+     "inicio": 1.733,
+     "fin": 1.84
+    },
+    {
+     "t": "mes.",
+     "inicio": 1.92,
+     "fin": 2.32
+    },
+    {
+     "t": "Beto…",
+     "inicio": 2.88,
+     "fin": 4.24
+    }
+   ]
+  },
+  {
+   "id": "proximo",
+   "personaje": "beto",
+   "texto": "El próximo año sí. El próximo. Ora sí, el próximo.",
+   "archivo": "proximo.mp3",
+   "segundos": 7.392653,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "próximo",
+     "inicio": 0.15,
+     "fin": 0.64
+    },
+    {
+     "t": "año",
+     "inicio": 0.74,
+     "fin": 1.04
+    },
+    {
+     "t": "sí.",
+     "inicio": 1.12,
+     "fin": 1.36
+    },
+    {
+     "t": "El",
+     "inicio": 3.28,
+     "fin": 3.44
+    },
+    {
+     "t": "próximo.",
+     "inicio": 3.53,
+     "fin": 4.6
+    },
+    {
+     "t": "Ora",
+     "inicio": 4.82,
+     "fin": 5.12
+    },
+    {
+     "t": "sí,",
+     "inicio": 5.253,
+     "fin": 6.08
+    },
+    {
+     "t": "el",
+     "inicio": 6.267,
+     "fin": 6.64
+    },
+    {
+     "t": "próximo.",
+     "inicio": 6.72,
+     "fin": 7.36
+    }
+   ]
+  },
+  {
+   "id": "lalo",
+   "personaje": "narrador",
+   "texto": "A los sesenta, con siete por ciento al año de ejemplo, Lalo puso cuatrocientos veinte mil y tiene un millón ochocientos mil.",
+   "archivo": "lalo.mp3",
+   "segundos": 8.124082,
+   "palabras": [
+    {
+     "t": "A",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "los",
+     "inicio": 0.12,
+     "fin": 0.24
+    },
+    {
+     "t": "sesenta,",
+     "inicio": 0.3,
+     "fin": 0.96
+    },
+    {
+     "t": "con",
+     "inicio": 1,
+     "fin": 1.12
+    },
+    {
+     "t": "siete",
+     "inicio": 1.2,
+     "fin": 1.52
+    },
+    {
+     "t": "por",
+     "inicio": 1.56,
+     "fin": 1.68
+    },
+    {
+     "t": "ciento",
+     "inicio": 1.76,
+     "fin": 2
+    },
+    {
+     "t": "al",
+     "inicio": 2.053,
+     "fin": 2.16
+    },
+    {
+     "t": "año",
+     "inicio": 2.22,
+     "fin": 2.4
+    },
+    {
+     "t": "de",
+     "inicio": 2.427,
+     "fin": 2.48
+    },
+    {
+     "t": "ejemplo,",
+     "inicio": 2.55,
+     "fin": 3.2
+    },
+    {
+     "t": "Lalo",
+     "inicio": 3.4,
+     "fin": 3.84
+    },
+    {
+     "t": "puso",
+     "inicio": 3.88,
+     "fin": 4.16
+    },
+    {
+     "t": "cuatrocientos",
+     "inicio": 4.217,
+     "fin": 4.96
+    },
+    {
+     "t": "veinte",
+     "inicio": 5.013,
+     "fin": 5.28
+    },
+    {
+     "t": "mil",
+     "inicio": 5.36,
+     "fin": 5.6
+    },
+    {
+     "t": "y",
+     "inicio": 5.76,
+     "fin": 5.92
+    },
+    {
+     "t": "tiene",
+     "inicio": 5.973,
+     "fin": 6.24
+    },
+    {
+     "t": "un",
+     "inicio": 6.347,
+     "fin": 6.56
+    },
+    {
+     "t": "millón",
+     "inicio": 6.624,
+     "fin": 6.96
+    },
+    {
+     "t": "ochocientos",
+     "inicio": 7.02,
+     "fin": 7.68
+    },
+    {
+     "t": "mil.",
+     "inicio": 7.76,
+     "fin": 8.08
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "texto": "Beto puso trescientos mil y tiene ochocientos diez mil.",
+   "archivo": "wow.mp3",
+   "segundos": 4.205714,
+   "palabras": [
+    {
+     "t": "Beto",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "puso",
+     "inicio": 0.4,
+     "fin": 0.72
+    },
+    {
+     "t": "trescientos",
+     "inicio": 0.784,
+     "fin": 1.44
+    },
+    {
+     "t": "mil",
+     "inicio": 1.54,
+     "fin": 1.84
+    },
+    {
+     "t": "y",
+     "inicio": 1.96,
+     "fin": 2.08
+    },
+    {
+     "t": "tiene",
+     "inicio": 2.147,
+     "fin": 2.48
+    },
+    {
+     "t": "ochocientos",
+     "inicio": 2.56,
+     "fin": 3.44
+    },
+    {
+     "t": "diez",
+     "inicio": 3.48,
+     "fin": 3.68
+    },
+    {
+     "t": "mil.",
+     "inicio": 3.76,
+     "fin": 4.16
+    }
+   ]
+  },
+  {
+   "id": "leccion",
+   "personaje": "narrador",
+   "texto": "Lo que más pesa no es cuánto pones: es cuándo empiezas.",
+   "archivo": "leccion.mp3",
+   "segundos": 4.362449,
+   "palabras": [
+    {
+     "t": "Lo",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "que",
+     "inicio": 0.18,
+     "fin": 0.24
+    },
+    {
+     "t": "más",
+     "inicio": 0.3,
+     "fin": 0.48
+    },
+    {
+     "t": "pesa",
+     "inicio": 0.56,
+     "fin": 0.88
+    },
+    {
+     "t": "no",
+     "inicio": 0.96,
+     "fin": 1.12
+    },
+    {
+     "t": "es",
+     "inicio": 1.173,
+     "fin": 1.28
+    },
+    {
+     "t": "cuánto",
+     "inicio": 1.333,
+     "fin": 1.76
+    },
+    {
+     "t": "pones:",
+     "inicio": 1.8,
+     "fin": 2.68
+    },
+    {
+     "t": "es",
+     "inicio": 2.8,
+     "fin": 3.04
+    },
+    {
+     "t": "cuándo",
+     "inicio": 3.12,
+     "fin": 3.64
+    },
+    {
+     "t": "empiezas.",
+     "inicio": 3.67,
+     "fin": 4.32
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "beto",
+   "texto": "Oye, Lalo… ¿me prestas mil?",
+   "archivo": "cierre.mp3",
+   "segundos": 2.690612,
+   "palabras": [
+    {
+     "t": "Oye,",
+     "inicio": 0.15,
+     "fin": 0.56
+    },
+    {
+     "t": "Lalo…",
+     "inicio": 0.64,
+     "fin": 1.12
+    },
+    {
+     "t": "¿me",
+     "inicio": 1.4,
+     "fin": 1.76
+    },
+    {
+     "t": "prestas",
+     "inicio": 1.813,
+     "fin": 2.24
+    },
+    {
+     "t": "mil?",
+     "inicio": 2.3,
+     "fin": 2.64
+    }
+   ]
+  }
+ ]
+}

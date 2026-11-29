@@ -14,3 +14,5 @@ export * from "./libreta";
 export * from "./cierres";
 export * from "./objetos";
 export * from "./documental";
+export * from "./ticket";
+export * from "./split";

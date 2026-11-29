@@ -2,6 +2,8 @@
 
 *Todo vídeo nuevo se monta con `src/kit.tsx`. Ejemplo completo: `src/videos/W47-02-v2.tsx`.*
 
+*Serie del Tribunal de los Gastos: `Sala`, `Buho` (Fiscal Búho) y `Mazo` se exportan desde `src/videos/W49-04.tsx` (los usa W49-30).*
+
 ## Cómo funciona un vídeo
 
 1. **La voz manda.** Hay un archivo de audio por cada escena y la escena dura lo que dura su frase, más
@@ -196,6 +198,8 @@ Un **estilo** es la piel entera del vídeo: fondo, tipografía, subtítulos, son
 | `notas` | `Notas` (se escribe sola, casillas, tachones) | listas, planes, presupuestos | `ninguno` | — |
 | `libreta` | `HojaLibreta`, `Manuscrito`, `Trazo`, `CirculoMano` | cuentas a mano, «te lo explico como a mi abuelita» | `limpio` | — |
 | `documental` | `CamaraViaje` (mundo más grande que la pantalla, claves de cámara `{t,x,y,z}` con inOutCubic, sin cortes), `PersonaPlana` (cápsula + círculo, dos puntos por ojos; `bigote`, `sombrero`, `lentes`, `cuadros`, `rot` = -90 acostado, brazos en grados), `FormaPlana`, `RotuloCapitulo` (Fraunces), `NotaDoc` (fuente / «Ejemplo hipotético»), `SubtituloDoc` (Nunito en minúscula, discreto) y paleta `DOC` | cuentos y sistemas: «en este pueblo…», adónde va el dinero | `ninguno` en Montaje + `SubtituloDoc` en cada escena | W49-32 |
+| `ticket` | `Ticket` (impresora térmica; `cabecera`, `lineas` con `en` local y `tipo` linea/total/grande/sep/nota, `largoExtra` para que el papel siga saliendo, `sale` para arrancarlo, `sello`) y `SelloTicket`; fuentes `FT` (Space Mono, Archivo Black) | pruebas de un juicio, «lo que de verdad cuesta», desgloses | los del vídeo (en W49-30, `karaoke`) | W49-30 |
+| `split` | `Mitad` (arriba/abajo, 1080×960, recorta), `Divisor`, `ContadorMitad` (cifra grande con etiqueta y golpe) | A/B con dos personajes, el mismo decorado en las dos mitades | `karaoke` con `subY≈905` (encima de la franja) | W49-33 |
 | `blob` | lo de antes (`Personaje`, `Escenario`, `Rotulo`…) | fábulas con personaje | `karaoke` | W49-22 |
 
 **Objetos con cara** (`objetos.tsx`): `Tarjeta`, `Aguinaldo`, `Cochinito`, `Quincena` y `Cara` (ponle cara a lo que

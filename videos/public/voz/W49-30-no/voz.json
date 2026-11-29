@@ -1,0 +1,39 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "j7e3J6ksqsziQcIGyAWI",
+ "reparto": {
+  "narrador": "tia",
+  "fiscal": "villano"
+ },
+ "escenas": [
+  {
+   "id": "vale",
+   "personaje": "narrador",
+   "texto": "¡NO!",
+   "archivo": "vale.mp3",
+   "segundos": 1.724082,
+   "palabras": [
+    {
+     "t": "¡NO!",
+     "inicio": 0.15,
+     "fin": 1.68
+    }
+   ]
+  },
+  {
+   "id": "fiscal",
+   "personaje": "fiscal",
+   "texto": "¡NO!",
+   "archivo": "fiscal.mp3",
+   "segundos": 1.48898,
+   "palabras": [
+    {
+     "t": "¡NO!",
+     "inicio": 0.72,
+     "fin": 1.44
+    }
+   ]
+  }
+ ]
+}

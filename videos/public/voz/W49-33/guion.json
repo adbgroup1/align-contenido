@@ -1,0 +1,44 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "beto": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "Mismo sueldo, mismo godín: Lalo empieza a los veinticinco; Beto, a los treinta y cinco."
+  },
+  {
+   "id": "chavo",
+   "personaje": "beto",
+   "texto": "[laughs] Ahorita estoy chavo, carnal."
+  },
+  {
+   "id": "aparta",
+   "texto": "Lalo aparta mil pesos al mes. Beto…"
+  },
+  {
+   "id": "proximo",
+   "personaje": "beto",
+   "texto": "El próximo año sí. [sighs] El próximo. Ora sí, el próximo."
+  },
+  {
+   "id": "lalo",
+   "texto": "A los sesenta, con siete por ciento al año de ejemplo, Lalo puso cuatrocientos veinte mil y tiene un millón ochocientos mil."
+  },
+  {
+   "id": "wow",
+   "texto": "Beto puso trescientos mil y tiene ochocientos diez mil."
+  },
+  {
+   "id": "leccion",
+   "texto": "Lo que más pesa no es cuánto pones: es cuándo empiezas."
+  },
+  {
+   "id": "cierre",
+   "personaje": "beto",
+   "texto": "[nervous] Oye, Lalo… ¿me prestas mil?"
+  }
+ ]
+}
