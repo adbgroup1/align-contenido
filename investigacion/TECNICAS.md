@@ -275,3 +275,9 @@ Son ideas propias: de la referencia solo se toma el patrón.
 - **Nada nuevo en estructura de carruseles.** Único apunte útil: Forbes México y Minuto60 recuerdan que lo viral en finanzas no es lo verdadero → en un carrusel de datos, **la fuente (INEGI/Banxico/Profeco) en la lámina del dato** es diferenciador de confianza frente a los «gurús».
 - **Sigue pendiente:** ver carruseles reales de cuentas MX en el Mac («mira las ideas»).
 - **Creadores MX (plan B, sin ver, todo con <120 vistas y canales de 4–60 subs: señal débil):** (1) cifra en pesos con condición en el título («$9,000 de aguinaldo te ahorra $18,100 de intereses, si haces esto», 9FXSu3opzyk); (2) noticia con fecha («el 20 dic cae en domingo», WGrR3xh_-Es); (3) meta diminuta con objeto cotidiano («$50 por quincena = $200 para el celular», scI1N2cVKTU, el único con engagement: 11 likes en 92 vistas); (4) dilema «Aguinaldo vs tarjeta» (vy2c6JHgDM4). El aguinaldo sigue saturado: sirve solo con personaje o reto (H12/H9).
+
+### Ronda de tarde 29 nov 2026 (WebSearch, solo lo público; Gemini 503 → plan B)
+*Fuentes: Forbes MX, Excélsior, Nu México, HypeAuditor (estimaciones de terceros), Canva (plantillas). La búsqueda no devolvió carruseles virales concretos ni cifras de portada/guardados: nada nuevo que añadir a lo anotado.*
+- **Cash stuffing (sobres)** aparece en Excélsior como método viral de ahorro; posible portada de carrusel («sobres de la quincena»). Sin dato de rendimiento.
+- Cuentas MX de finanzas con engagement alto según HypeAuditor (@ahorrobonito 16,4 %, 64,9 k): ver sus carruseles en el Mac. Sigue pendiente.
+- **«Se burlaron de él… hasta que» con una compra absurda** — ya 2 fichas (cmis4CPFHx0, tz6-aUWPZ8w, 845 k con 952 subs). Falta una tercera para pasar a técnica «Por implementar».
