@@ -103,10 +103,10 @@ const Video: React.FC<{ inicios: Inicios }> = ({ inicios }) => {
   const anios = Math.max(0, Math.min(10, Math.floor(edad - 25)));
   const usoTenis = Math.min(1, (edad - 25) / 10);
   const viejo = t >= S("cierre");
-  const beto = (yLocal: number, escala: number, extra?: Partial<React.ComponentProps<typeof Personaje>>) => (
+  const beto = (yLocal: number, escala: number, extra?: Partial<React.ComponentProps<typeof Personaje>>, bx = 330) => (
     <>
       <Personaje
-        x={330}
+        x={bx}
         y={yLocal}
         escala={escala}
         color="#A855F7"
@@ -116,7 +116,7 @@ const Video: React.FC<{ inicios: Inicios }> = ({ inicios }) => {
         semilla={2}
         {...extra}
       />
-      <Audifonos x={330} y={yLocal} escala={escala} />
+      <Audifonos x={bx} y={yLocal} escala={escala} />
     </>
   );
   const kLalo = lin(S("lalo", 3.6), S("lalo", 3.9));
@@ -146,7 +146,7 @@ const Video: React.FC<{ inicios: Inicios }> = ({ inicios }) => {
           </div>
         ) : null}
         {/* Beto, de viejo, asoma la cabeza desde abajo */}
-        {asoma > 0 ? beto(1240 - 220 * asoma, 1.15, { mirar: "der", expresion: "preocupado" }) : null}
+        {asoma > 0 ? beto(1240 - 220 * asoma, 1.15, { mirar: "izq", expresion: "preocupado" }, 560) : null}
       </Mitad>
       {/* ABAJO: Beto */}
       <Mitad lado="abajo">
@@ -158,14 +158,14 @@ const Video: React.FC<{ inicios: Inicios }> = ({ inicios }) => {
           </>
         ) : null}
         <ContadorMitad texto={pesos(Math.round(vBeto))} x={760} y={80} color={edad >= 35 ? NARANJA : "#94A3B8"} etiqueta={`BETO · ${edadEnt} AÑOS`} golpe={S("wow", 2.8)} />
-        {kBeto > 0 ? (
+        {kBeto > 0 && t < S("cierre", 2.0) ? (
           <div style={{ position: "absolute", left: 470, right: 40, top: 240, textAlign: "center", fontFamily: F.roboto, fontWeight: 900, fontSize: 38, color: COLORS.navy, opacity: kBeto }}>
             puso {pesos(300000)} → tiene <span style={{ color: NARANJA, opacity: kBeto2 }}>~{pesos(810000)}</span>
           </div>
         ) : null}
         {kAhorita > 0 && t < S("leccion") ? (
-          <div style={{ position: "absolute", left: 60, right: 60, top: 330, textAlign: "center", scale: String(0.7 + 0.3 * kAhorita), opacity: kAhorita }}>
-            <span style={{ background: COLORS.red, color: "#fff", fontFamily: F.anton, fontSize: 60, padding: "6px 24px", borderRadius: 14, lineHeight: 1.3 }}>10 años de «ahorita» = casi $1,000,000</span>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 405, textAlign: "center", scale: String(0.7 + 0.3 * kAhorita), opacity: kAhorita }}>
+            <span style={{ background: COLORS.red, color: "#fff", fontFamily: F.anton, fontSize: 50, padding: "6px 24px", borderRadius: 14, lineHeight: 1.3, whiteSpace: "nowrap" }}>10 años de «ahorita» = casi $1,000,000</span>
           </div>
         ) : null}
       </Mitad>
@@ -194,7 +194,7 @@ const Video: React.FC<{ inicios: Inicios }> = ({ inicios }) => {
       {/* lección: las dos curvas juntas */}
       {kGrafica > 0 ? (
         <div style={{ position: "absolute", inset: 0, opacity: kGrafica }}>
-          <div style={{ position: "absolute", inset: 0, background: "rgba(15,23,42,0.82)" }} />
+          <div style={{ position: "absolute", inset: 0, background: "rgba(15,23,42,0.93)" }} />
           <div style={{ position: "absolute", top: 250, left: 90, right: 120, textAlign: "center", fontFamily: F.anton, fontSize: 84, color: "#fff", lineHeight: 1.05 }}>
             Lo que más pesa: <span style={{ color: COLORS.gold }}>el tiempo</span>
           </div>
@@ -227,7 +227,7 @@ const Video: React.FC<{ inicios: Inicios }> = ({ inicios }) => {
         </div>
       ) : null}
       {/* cierre */}
-      {t >= S("cierre") ? <Bocadillo texto="«Oye, Lalo… ¿me prestas mil?»" x={560} y={430} ancho={600} size={46} delay={0} colaX={-100} /> : null}
+      {t >= S("cierre") ? <Bocadillo texto="«Oye, Lalo… ¿me prestas mil?»" x={620} y={420} ancho={600} size={46} delay={0} colaX={-100} /> : null}
       {t >= S("cierre", 2.0) ? (
         <>
           <div style={{ position: "absolute", left: 0, right: 0, top: 1120, textAlign: "center", scale: String(0.8 + 0.2 * lin(S("cierre", 2.0), S("cierre", 2.3))) }}>

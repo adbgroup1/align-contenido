@@ -285,6 +285,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-11-29"
+  },
+  {
+   "id": "W49-33",
+   "estilo": "split",
+   "formato": "ab",
+   "cierre": "pregunta",
+   "pista": "sunlight.mp3",
+   "tema": "mexico",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-11-29"
   }
  ]
 }
