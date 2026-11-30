@@ -297,6 +297,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-11-29"
+  },
+  {
+   "id": "W49-34",
+   "estilo": "notas",
+   "formato": "sketch",
+   "cierre": "remate",
+   "pista": "long-day.mp3",
+   "tema": "mexico",
+   "materia": "vida",
+   "leccion": "no",
+   "cta": "no",
+   "fecha": "2026-11-30"
   }
  ]
 }

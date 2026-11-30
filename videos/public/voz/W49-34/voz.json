@@ -1,0 +1,316 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "ewn5JTa3lNPY8QVuZJi6",
+ "reparto": {
+  "memo": "compa",
+  "tia": "tia",
+  "mama": "mama"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "memo",
+   "texto": "¡Ya quedó! Posada en mi casa. Yo solo pongo el lugar.",
+   "archivo": "hook.mp3",
+   "segundos": 4.519184,
+   "palabras": [
+    {
+     "t": "¡Ya",
+     "inicio": 0.06,
+     "fin": 0.08
+    },
+    {
+     "t": "quedó!",
+     "inicio": 0.144,
+     "fin": 1
+    },
+    {
+     "t": "Posada",
+     "inicio": 1.09,
+     "fin": 1.6
+    },
+    {
+     "t": "en",
+     "inicio": 1.627,
+     "fin": 1.68
+    },
+    {
+     "t": "mi",
+     "inicio": 1.76,
+     "fin": 1.92
+    },
+    {
+     "t": "casa.",
+     "inicio": 2,
+     "fin": 2.4
+    },
+    {
+     "t": "Yo",
+     "inicio": 2.56,
+     "fin": 2.88
+    },
+    {
+     "t": "solo",
+     "inicio": 2.976,
+     "fin": 3.36
+    },
+    {
+     "t": "pongo",
+     "inicio": 3.44,
+     "fin": 3.76
+    },
+    {
+     "t": "el",
+     "inicio": 3.813,
+     "fin": 3.92
+    },
+    {
+     "t": "lugar.",
+     "inicio": 3.987,
+     "fin": 4.48
+    }
+   ]
+  },
+  {
+   "id": "pinata",
+   "personaje": "tia",
+   "texto": "¿Y la piñata, mijo?",
+   "archivo": "pinata.mp3",
+   "segundos": 1.410612,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "la",
+     "inicio": 0.187,
+     "fin": 0.24
+    },
+    {
+     "t": "piñata,",
+     "inicio": 0.293,
+     "fin": 0.8
+    },
+    {
+     "t": "mijo?",
+     "inicio": 0.84,
+     "fin": 1.36
+    }
+   ]
+  },
+  {
+   "id": "ponche",
+   "personaje": "mama",
+   "texto": "Mijo, el ponche lo haces tú, ¿verdad?",
+   "archivo": "ponche.mp3",
+   "segundos": 2.586122,
+   "palabras": [
+    {
+     "t": "Mijo,",
+     "inicio": 0,
+     "fin": 0.96
+    },
+    {
+     "t": "el",
+     "inicio": 1.013,
+     "fin": 1.12
+    },
+    {
+     "t": "ponche",
+     "inicio": 1.18,
+     "fin": 1.52
+    },
+    {
+     "t": "lo",
+     "inicio": 1.547,
+     "fin": 1.6
+    },
+    {
+     "t": "haces",
+     "inicio": 1.66,
+     "fin": 1.84
+    },
+    {
+     "t": "tú,",
+     "inicio": 1.893,
+     "fin": 2.04
+    },
+    {
+     "t": "¿verdad?",
+     "inicio": 2.06,
+     "fin": 2.56
+    }
+   ]
+  },
+  {
+   "id": "tamales",
+   "personaje": "tia",
+   "texto": "¿Y los tamales? Los de rajas, eh.",
+   "archivo": "tamales.mp3",
+   "segundos": 2.925714,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0.143,
+     "fin": 0.16
+    },
+    {
+     "t": "los",
+     "inicio": 0.22,
+     "fin": 0.4
+    },
+    {
+     "t": "tamales?",
+     "inicio": 0.44,
+     "fin": 1.28
+    },
+    {
+     "t": "Los",
+     "inicio": 1.44,
+     "fin": 1.92
+    },
+    {
+     "t": "de",
+     "inicio": 1.947,
+     "fin": 2
+    },
+    {
+     "t": "rajas,",
+     "inicio": 2.08,
+     "fin": 2.56
+    },
+    {
+     "t": "eh.",
+     "inicio": 2.613,
+     "fin": 2.88
+    }
+   ]
+  },
+  {
+   "id": "dignidad",
+   "personaje": "memo",
+   "texto": "Yo solo puse el lugar, y la lana, y los tamales… y la dignidad.",
+   "archivo": "dignidad.mp3",
+   "segundos": 6.19102,
+   "palabras": [
+    {
+     "t": "Yo",
+     "inicio": 0.533,
+     "fin": 0.64
+    },
+    {
+     "t": "solo",
+     "inicio": 0.688,
+     "fin": 0.88
+    },
+    {
+     "t": "puse",
+     "inicio": 0.92,
+     "fin": 1.2
+    },
+    {
+     "t": "el",
+     "inicio": 1.227,
+     "fin": 1.28
+    },
+    {
+     "t": "lugar,",
+     "inicio": 1.387,
+     "fin": 2.04
+    },
+    {
+     "t": "y",
+     "inicio": 2.1,
+     "fin": 2.16
+    },
+    {
+     "t": "la",
+     "inicio": 2.213,
+     "fin": 2.32
+    },
+    {
+     "t": "lana,",
+     "inicio": 2.4,
+     "fin": 3.04
+    },
+    {
+     "t": "y",
+     "inicio": 3.12,
+     "fin": 3.2
+    },
+    {
+     "t": "los",
+     "inicio": 3.26,
+     "fin": 3.44
+    },
+    {
+     "t": "tamales…",
+     "inicio": 3.52,
+     "fin": 4.32
+    },
+    {
+     "t": "y",
+     "inicio": 4.76,
+     "fin": 5.2
+    },
+    {
+     "t": "la",
+     "inicio": 5.253,
+     "fin": 5.36
+    },
+    {
+     "t": "dignidad.",
+     "inicio": 5.408,
+     "fin": 6.16
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "tia",
+   "texto": "Traje hielo, mijo. ¿Ya están los tamales?",
+   "archivo": "remate.mp3",
+   "segundos": 2.847347,
+   "palabras": [
+    {
+     "t": "Traje",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "hielo,",
+     "inicio": 0.36,
+     "fin": 0.72
+    },
+    {
+     "t": "mijo.",
+     "inicio": 0.76,
+     "fin": 1.36
+    },
+    {
+     "t": "¿Ya",
+     "inicio": 1.44,
+     "fin": 1.6
+    },
+    {
+     "t": "están",
+     "inicio": 1.653,
+     "fin": 1.92
+    },
+    {
+     "t": "los",
+     "inicio": 1.96,
+     "fin": 2.08
+    },
+    {
+     "t": "tamales?",
+     "inicio": 2.12,
+     "fin": 2.8
+    }
+   ]
+  }
+ ]
+}

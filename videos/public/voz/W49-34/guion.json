@@ -1,0 +1,12 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "memo": "compa", "tia": "tia", "mama": "mama" },
+ "escenas": [
+  { "id": "hook", "personaje": "memo", "texto": "[excited] ¡Ya quedó! Posada en mi casa. Yo solo pongo el lugar." },
+  { "id": "pinata", "personaje": "tia", "texto": "¿Y la piñata, mijo?" },
+  { "id": "ponche", "personaje": "mama", "texto": "Mijo, el ponche lo haces tú, ¿verdad?" },
+  { "id": "tamales", "personaje": "tia", "texto": "[mischievously] ¿Y los tamales? Los de rajas, eh." },
+  { "id": "dignidad", "personaje": "memo", "texto": "[sighs] Yo solo puse el lugar, y la lana, y los tamales… y la dignidad." },
+  { "id": "remate", "personaje": "tia", "texto": "Traje hielo, mijo. ¿Ya están los tamales?" }
+ ]
+}
