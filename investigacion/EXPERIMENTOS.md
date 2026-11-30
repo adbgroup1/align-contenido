@@ -16,13 +16,15 @@
 
 ## Estado (lo reescribe Resultados cada día)
 
-*Actualizado: 29 nov 2026 (Resultados). Mediana de Instagram con 6 reels: 182,5 vistas; umbral VIRAL (×5) = 913. **VIRAL: W49-04 «Juicio al gimnasio de Dani» (27 nov): 1.409 vistas (7,7× la mediana), 1.227 de alcance, 18,5 s de tiempo medio y 68,8 % pasa de 3 s.** Anterior: 28 nov.*
+*Actualizado: 30 nov 2026 (Resultados). Mediana de Instagram con 8 reels previos: 201 vistas; umbral VIRAL (×5) = 1.005. **VIRAL (2.º): W49-01 «4 fugas» (28 nov): 1.470 vistas (7,3× la mediana), 1.330 de alcance, 8 guardados, 34 likes, 13,3 s y 69,0 % pasa de 3 s.** Sigue VIRAL W49-04 «Juicio al gimnasio» (27 nov): 1.418 vistas (7,1×), 18,5 s, 68,8 %. Anterior: 29 nov.*
 
-**Lo nuevo:** el primer viral de la cuenta es una **historia con personaje en formato juicio** (Dani, fiscal búho, cálculo 40 € → 20 € por visita; ilustración en código): 1.409 vistas frente a 136–293 de todo lo demás, y la mejor retención (18,5 s, 68,8 %). Pero 1 comentario, 1 guardado y 0 compartidos: gran alcance, nada de interacción (el CTA «mándaselo» no se cumple). «Tres ardillas» (293 vistas, 14,9 s, 68,1 % pasa de 3 s) confirma que los personajes retienen. El contenido de España sigue peor: W47-04 «12 o 14 pagas» 136 vistas, 34,9 % pasa de 3 s. Sin dato todavía de W49-01 (28 nov, <24 h). Los 4 programados siguientes siguen siendo reservas en euros y mezcla: el próximo para México es W49-15 (1 dic).
+**Lo nuevo:** ya son 2 de 9 reels por encima de 1.400 vistas, y los dos son de la misma tanda (27–28 nov) frente a 136–300 de todo lo demás. «4 fugas» (explicativo de cuenta, en euros, sin personaje) rompe la lectura de que solo el personaje funciona: lo que comparten es 68–69 % pasa de 3 s y el mejor alcance; además es el primero con guardados reales (8; el CTA «guárdalo y tapa una fuga» funciona para guardar, 0 compartidos). Tomasa (29 nov, España €, 247 vistas, 64,8 %) retiene bien pero no explota. Sigue habiendo 0 compartidos en todos los reels recientes y 1 comentario fijo en todos (probablemente el nuestro). España/€ no es el freno por sí solo: W49-01 está en euros. Duda abierta: puede que el algoritmo esté repartiendo más por la cuenta en sí (alcance de 1.200+ dos días seguidos) y no por el formato; hay que ver qué hacen los de esta semana (W49-15 el 1 dic, W49-17 el 2 dic).
 
 ### ESCALAR (hacer más, con variaciones)
 - **Historia con personaje + situación-juicio/cuenta absurda (W49-04):** 1.409 vistas, 7,7× la mediana, 18,5 s y 68,8 % pasa de 3 s. Con 1 vídeo es indicio fuerte (diferencia >2×, vale para decidir). Repetir con otro objeto cotidiano y con pesos (H9, H15, H19). Apoyo: W49-03 (personajes) 293 vistas, 68,1 % pasa de 3 s.
 - **REPETIR: CTA que provoque compartir/comentar.** Ninguno de los 7 reels pasa de 1 comentario ni de 1 compartido: el problema no es el alcance sino la acción.
+
+- **Explicativo con lista numerada y CTA de guardar («4 fugas», W49-01):** 1.470 vistas (7,3×), 8 guardados, 69,0 % pasa de 3 s, 13,3 s. Indicio fuerte (1 vídeo, >2×). Probar ya: «3 gastos que no ves» con pesos y CTA de guardar; mismo guion con personaje (H9).
 
 ### Indicios (hay que repetirlos para confirmar)
 - **A/B en pantalla partida con una decisión de edad** («¿Empezar a los 25 o a los 35?»). W47-02: 207 vistas,
@@ -89,4 +91,5 @@
 
 | Fecha | Hipótesis | Veredicto | Evidencia |
 |---|---|---|---|
+| 30 nov | CTA de guardar + lista (H3) | ESCALAR (indicio) | W49-01: 8 guardados (el resto de reels: 0–1), 1.470 vistas 7,3× mediana 201, 69,0 % pasa de 3 s |
 | 29 nov | H9 / personaje | ESCALAR (indicio fuerte) | W49-04: 1.409 vistas (7,7× mediana 182,5), 18,5 s, 68,8 % pasa de 3 s; W49-03 293 vistas, 68,1 % |

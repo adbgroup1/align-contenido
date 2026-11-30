@@ -3,5 +3,11 @@
  "estilo": [],
  "cierre": [],
  "pista": [],
- "formato": []
+ "formato": [
+  {
+   "valor": "juicio",
+   "hipotesis": "H30",
+   "fecha": "2026-11-30"
+  }
+ ]
 }
