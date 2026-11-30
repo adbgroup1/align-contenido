@@ -281,3 +281,9 @@ Son ideas propias: de la referencia solo se toma el patrón.
 - **Cash stuffing (sobres)** aparece en Excélsior como método viral de ahorro; posible portada de carrusel («sobres de la quincena»). Sin dato de rendimiento.
 - Cuentas MX de finanzas con engagement alto según HypeAuditor (@ahorrobonito 16,4 %, 64,9 k): ver sus carruseles en el Mac. Sigue pendiente.
 - **«Se burlaron de él… hasta que» con una compra absurda** — ya 2 fichas (cmis4CPFHx0, tz6-aUWPZ8w, 845 k con 952 subs). Falta una tercera para pasar a técnica «Por implementar».
+
+### Ronda de tarde 30 nov 2026 (WebSearch, solo lo público; Gemini falló → plan B)
+*Fuentes: Forbes MX, Publimetro, Nu México, Canva MX, HypeAuditor (estimaciones de terceros). Sin carruseles MX de finanzas concretos ni cifras de portada/guardados: nada nuevo en estructura.*
+- **Único apunte:** Forbes MX y Publimetro insisten en verificar con Condusef/Banxico/BMV → la fuente oficial visible en el carrusel sigue siendo diferenciador de confianza.
+- **Sigue pendiente:** ver carruseles reales de cuentas MX (@ahorrobonito, @finanzas.conproposito) en el Mac («mira las ideas»).
+- **Creadores MX (plan B, sin ver; todo <40 vistas, señal débil):** «tanda: lo bueno y lo malo» (t7RLZ9gjOBQ), «regla de las 72 horas» (Nnw_8HuDXpA, Rankia; repite YacKygrTn5M), «sigo pagando la Navidad en marzo» (_6Tsq_LSKEI, humor), «meses sin intereses NO son descuento» (MqMoe58gHWg, mito + Black Friday). Útiles como ángulos, no como evidencia de viralidad.

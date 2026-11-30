@@ -34,6 +34,8 @@
   cuenta corriente» y W47-03 «Ahorro lo que me sobra»: el 65–68 % se salta). **Probar ganchos con conflicto
   visual desde el fotograma 0.**
 
+- **Tema caliente: ¿aguinaldo de 30 días? El plazo legal es el 20 dic (art. 87 LFT) y circula la propuesta de subir el mínimo a 30 días; no consta aprobada: verificar antes de afirmarla. Gancho: «calcula tu aguinaldo con 15 y con 30 días» + qué hacer antes de la cuesta de enero (caduca el 20 dic 2026).** Fuente: N+, Xataka México, UnoTV, Por Esto. (30 nov, tarde)
+
 - **Tema caliente: Banxico recortó 25 pb el 5 nov (minutas publicadas, riesgos de inflación «al alza») y falta su última decisión del año; llega el aguinaldo (límite 20 dic) y la cuesta de enero. Gancho: «tu aguinaldo frente a la cuesta de enero» (caduca el 20 dic 2026).** Fuente: Bloomberg Línea y minutas de Banxico. Sin dato de inflación de noviembre 2026: verificar en INEGI antes de usar cifras. (29 nov, tarde)
 
 - **Tema caliente: resaca del Buen Fin (13–17 nov): Profeco reporta 94 inconformidades y 6,206 asesorías (corte 15 nov), la causa principal es «incumplimiento de oferta / precio no respetado», y ya recuperó más de $823 mil; el balance final aún no sale. Gancho: «la oferta que no se cumplió: qué hacer y cómo reclamar» + la cuenta de la tarjeta en enero (caduca el 20 dic 2026, fecha límite del aguinaldo).** Fuente: Crónica (16 nov), Milenio y Publimetro (16 nov). Sin dato de vistas; ángulo de utilidad (reclamar a Profeco) poco cubierto en Shorts MX.
