@@ -62,7 +62,7 @@
   "suscriptores": 985000,
   "ratio": 43.6,
   "consulta": "POV mexicano",
-  "visto": false
+  "visto": true
  },
  {
   "id": "9bFHkMVEUl8",
@@ -75,7 +75,7 @@
   "suscriptores": 99700,
   "ratio": 424.8,
   "consulta": "POV mexicano",
-  "visto": false
+  "visto": true
  },
  {
   "id": "ao2TxEMhBPs",
@@ -88,7 +88,7 @@
   "suscriptores": 18300000,
   "ratio": 1.9,
   "consulta": "POV mexicano",
-  "visto": false
+  "visto": true
  },
  {
   "id": "S-aAcwe7bhw",
@@ -101,7 +101,7 @@
   "suscriptores": 19000000,
   "ratio": 1.6,
   "consulta": "telenovela animada",
-  "visto": false
+  "visto": true
  },
  {
   "id": "V4xH2GtSb7M",
@@ -127,7 +127,7 @@
   "suscriptores": 32300,
   "ratio": 677.7,
   "consulta": "fake news broadcast funny",
-  "visto": false
+  "visto": true
  },
  {
   "id": "H0-uwRtrgRY",
@@ -166,7 +166,7 @@
   "suscriptores": 5010000,
   "ratio": 3.9,
   "consulta": "animación humor México",
-  "visto": false
+  "visto": true
  },
  {
   "id": "QQnblvnZAuc",
@@ -192,7 +192,7 @@
   "suscriptores": 40000,
   "ratio": 448.6,
   "consulta": "POV mexicano",
-  "visto": false
+  "visto": true
  },
  {
   "id": "HeGKXpleZA4",
@@ -218,7 +218,7 @@
   "suscriptores": 1030000,
   "ratio": 16.1,
   "consulta": "POV mexicano",
-  "visto": false
+  "visto": true
  },
  {
   "id": "EC0IttvAN_c",
@@ -231,7 +231,7 @@
   "suscriptores": 417000,
   "ratio": 39.8,
   "consulta": "POV mexicano",
-  "visto": false
+  "visto": true
  },
  {
   "id": "dyS7c5bz_w4",
@@ -247,6 +247,19 @@
   "visto": true
  },
  {
+  "id": "svAcSAvCM5w",
+  "url": "https://www.youtube.com/shorts/svAcSAvCM5w",
+  "titulo": "1s vs 1h 🌭 TF2 Heavy vs Sausage // Team Fortress Funny Animation #tf2 #memes #animation",
+  "canal": "MOLDRY",
+  "publicado": "2026-11-13",
+  "duracion": "PT40S",
+  "vistas": 15941135,
+  "suscriptores": 483000,
+  "ratio": 33,
+  "consulta": "funny animated sketch",
+  "visto": true
+ },
+ {
   "id": "3ncxEbvSOxc",
   "url": "https://www.youtube.com/shorts/3ncxEbvSOxc",
   "titulo": "POV: Si El Mundial 2026 Fueran Estudiantes (Se va Messi , Ronaldo , Neymar) 😂🚀 Paul Ferrer #short",
@@ -257,7 +270,7 @@
   "suscriptores": 18300000,
   "ratio": 0.8,
   "consulta": "POV mexicano",
-  "visto": false
+  "visto": true
  },
  {
   "id": "pQavqJ_8U1o",
@@ -270,7 +283,7 @@
   "suscriptores": 7480000,
   "ratio": 2,
   "consulta": "animación humor México",
-  "visto": false
+  "visto": true
  },
  {
   "id": "zxha7g4Hvss",
@@ -283,7 +296,7 @@
   "suscriptores": 161000,
   "ratio": 93.5,
   "consulta": "POV mexicano",
-  "visto": false
+  "visto": true
  },
  {
   "id": "y2pegJbIt1k",
@@ -296,7 +309,7 @@
   "suscriptores": 7480000,
   "ratio": 2,
   "consulta": "animación humor México",
-  "visto": false
+  "visto": true
  },
  {
   "id": "Av69W3M6Vf8",
@@ -335,7 +348,7 @@
   "suscriptores": 8960000,
   "ratio": 1.4,
   "consulta": "animación humor México",
-  "visto": false
+  "visto": true
  },
  {
   "id": "RRsVqn5IXTM",
@@ -728,6 +741,19 @@
   "visto": false
  },
  {
+  "id": "4WuFkg5gB4c",
+  "url": "https://www.youtube.com/shorts/4WuFkg5gB4c",
+  "titulo": "YEAH DARWIN TELL EM'  #animation #funny #memes #art #drawing #gumball",
+  "canal": "rog art",
+  "publicado": "2026-11-28",
+  "duracion": "PT12S",
+  "vistas": 3144340,
+  "suscriptores": 108000,
+  "ratio": 29.1,
+  "consulta": "funny animated sketch",
+  "visto": false
+ },
+ {
   "id": "5jb1bJ6Ra5g",
   "url": "https://www.youtube.com/shorts/5jb1bJ6Ra5g",
   "titulo": "Tom, jerry & Spike Satisfying Hair Runner Gameplay 😮 #shorts",
@@ -751,6 +777,19 @@
   "suscriptores": 47500,
   "ratio": 61.4,
   "consulta": "POV mexicano",
+  "visto": false
+ },
+ {
+  "id": "poiv6diaiOk",
+  "url": "https://www.youtube.com/shorts/poiv6diaiOk",
+  "titulo": "Why I Fear Women in the kitchen 😈 #relatable #funny #cooking",
+  "canal": "Timmation_Draws",
+  "publicado": "2026-11-27",
+  "duracion": "PT25S",
+  "vistas": 2835849,
+  "suscriptores": 21200,
+  "ratio": 133.8,
+  "consulta": "funny animated sketch",
   "visto": false
  },
  {
@@ -855,6 +894,19 @@
   "suscriptores": 12400,
   "ratio": 174.6,
   "consulta": "telenovela animada",
+  "visto": false
+ },
+ {
+  "id": "TWymwZj8cDM",
+  "url": "https://www.youtube.com/shorts/TWymwZj8cDM",
+  "titulo": "Protect my black cat from the rain! #cute #funny #animation #interactive #meme",
+  "canal": "Hamoudi Animation",
+  "publicado": "2026-11-05",
+  "duracion": "PT20S",
+  "vistas": 2148642,
+  "suscriptores": 483000,
+  "ratio": 4.4,
+  "consulta": "funny animated sketch",
   "visto": false
  },
  {
@@ -1027,6 +1079,19 @@
   "visto": false
  },
  {
+  "id": "fAs0GMYOKmA",
+  "url": "https://www.youtube.com/shorts/fAs0GMYOKmA",
+  "titulo": "CaseOh Reacts To His Art Animation 💀😭 #caseoh #meme #shorts #draw #art",
+  "canal": "More CaseOh Moment",
+  "publicado": "2026-10-31",
+  "duracion": "PT1M22S",
+  "vistas": 1409967,
+  "suscriptores": 297000,
+  "ratio": 4.7,
+  "consulta": "funny animated sketch",
+  "visto": false
+ },
+ {
   "id": "3h8LMAbsuFU",
   "url": "https://www.youtube.com/shorts/3h8LMAbsuFU",
   "titulo": "Draft de Dibujos Animados 😇📺  ¿Quién Gana? #shorts #humor",
@@ -1076,6 +1141,19 @@
   "suscriptores": 543000,
   "ratio": 2.4,
   "consulta": "POV mexicano",
+  "visto": false
+ },
+ {
+  "id": "bycdAbJzQ6M",
+  "url": "https://www.youtube.com/shorts/bycdAbJzQ6M",
+  "titulo": "they're so cool 🥶🖤 #thatmob #funny #art #drawing #animation #verity #memes #minecraft #gangster #fun",
+  "canal": "VerityFan",
+  "publicado": "2026-11-09",
+  "duracion": "PT31S",
+  "vistas": 1288542,
+  "suscriptores": 84000,
+  "ratio": 15.3,
+  "consulta": "funny animated sketch",
   "visto": false
  },
  {
@@ -1196,6 +1274,19 @@
   "visto": false
  },
  {
+  "id": "Ysda0e6y_J4",
+  "url": "https://www.youtube.com/shorts/Ysda0e6y_J4",
+  "titulo": "#funny #comedy #memes #animation #skit",
+  "canal": "Happy Glitch AI",
+  "publicado": "2026-11-23",
+  "duracion": "PT31S",
+  "vistas": 896440,
+  "suscriptores": 67300,
+  "ratio": 13.3,
+  "consulta": "funny animated sketch",
+  "visto": false
+ },
+ {
   "id": "DOyqnGzhsrQ",
   "url": "https://www.youtube.com/shorts/DOyqnGzhsrQ",
   "titulo": "ICH zeichne was ChatGPT sagt, ABER mit SQUISHYS?! 😱 (#shorts)",
@@ -1209,6 +1300,19 @@
   "visto": false
  },
  {
+  "id": "A4wnkzi-uoo",
+  "url": "https://www.youtube.com/shorts/A4wnkzi-uoo",
+  "titulo": "You're grounded #animation #cartoon  #comedy #roast #school",
+  "canal": "Punchline Pending",
+  "publicado": "2026-11-13",
+  "duracion": "PT2M3S",
+  "vistas": 893560,
+  "suscriptores": 77500,
+  "ratio": 11.5,
+  "consulta": "funny animated sketch",
+  "visto": false
+ },
+ {
   "id": "W_FnYUid1OU",
   "url": "https://www.youtube.com/shorts/W_FnYUid1OU",
   "titulo": "Cute Baby Eating Food 😍 | Baby's Adorable Reaction 😂 | Funny Baby Shorts",
@@ -1219,6 +1323,19 @@
   "suscriptores": 16700,
   "ratio": 52.6,
   "consulta": "fake news broadcast funny",
+  "visto": false
+ },
+ {
+  "id": "jzX-VXrCO-M",
+  "url": "https://www.youtube.com/shorts/jzX-VXrCO-M",
+  "titulo": "@RhynoYTB - Mais pourquoi donc ? 🤯 #shorts #animation #humour #drole #sketch",
+  "canal": "Koda",
+  "publicado": "2026-11-11",
+  "duracion": "PT13S",
+  "vistas": 845004,
+  "suscriptores": 1440000,
+  "ratio": 0.6,
+  "consulta": "funny animated sketch",
   "visto": false
  },
  {
@@ -1246,6 +1363,19 @@
   "ratio": 97.7,
   "consulta": "reddit story animated",
   "visto": true
+ },
+ {
+  "id": "S0agCpok_cQ",
+  "url": "https://www.youtube.com/shorts/S0agCpok_cQ",
+  "titulo": "Grim Reaper Vs The Angel. episode 78 #funny #animation #illustration #grimreaper #angel",
+  "canal": "Reapy Toons",
+  "publicado": "2026-11-25",
+  "duracion": "PT24S",
+  "vistas": 798001,
+  "suscriptores": 171000,
+  "ratio": 4.7,
+  "consulta": "funny animated sketch",
+  "visto": false
  },
  {
   "id": "q_lURDkvoq0",
@@ -1284,6 +1414,45 @@
   "suscriptores": 4420,
   "ratio": 172.1,
   "consulta": "satisfying challenge shorts",
+  "visto": false
+ },
+ {
+  "id": "bQWypBFmXZo",
+  "url": "https://www.youtube.com/shorts/bQWypBFmXZo",
+  "titulo": "Daily 100rs #shorts",
+  "canal": "Gullak Tales",
+  "publicado": "2026-11-18",
+  "duracion": "PT1M12S",
+  "vistas": 750462,
+  "suscriptores": 32400,
+  "ratio": 23.2,
+  "consulta": "finance animation story money",
+  "visto": false
+ },
+ {
+  "id": "jvozpoJ-_Ag",
+  "url": "https://www.youtube.com/shorts/jvozpoJ-_Ag",
+  "titulo": "Fini la phrase 🤣😱 #shorts #comedy #acting #video #animation #viral #sketch #acting #xyzbca #funny",
+  "canal": "Alexys Life",
+  "publicado": "2026-11-06",
+  "duracion": "PT21S",
+  "vistas": 747768,
+  "suscriptores": 875000,
+  "ratio": 0.9,
+  "consulta": "funny animated sketch",
+  "visto": false
+ },
+ {
+  "id": "vqFQQ_Smkr0",
+  "url": "https://www.youtube.com/shorts/vqFQQ_Smkr0",
+  "titulo": "Le burger 🤣😱 #shorts #comedy #acting #video #animation #viral #sketch #acting #xyzbca #funny #acting",
+  "canal": "Alexys Life",
+  "publicado": "2026-11-01",
+  "duracion": "PT2M27S",
+  "vistas": 743917,
+  "suscriptores": 875000,
+  "ratio": 0.9,
+  "consulta": "funny animated sketch",
   "visto": false
  },
  {
@@ -1505,6 +1674,19 @@
   "suscriptores": 2240,
   "ratio": 237.1,
   "consulta": "satisfying challenge viral",
+  "visto": false
+ },
+ {
+  "id": "DA1U_clkamg",
+  "url": "https://www.youtube.com/shorts/DA1U_clkamg",
+  "titulo": "मालिक की नौकरी छोड़कर बना ढाबे का मालिक! 🔥 #shorts #finance",
+  "canal": "Decod Grow",
+  "publicado": "2026-11-03",
+  "duracion": "PT2M10S",
+  "vistas": 514872,
+  "suscriptores": 1450,
+  "ratio": 355.1,
+  "consulta": "finance animation story money",
   "visto": false
  },
  {
@@ -1820,6 +2002,19 @@
   "visto": false
  },
  {
+  "id": "-cHv3FLVLZM",
+  "url": "https://www.youtube.com/shorts/-cHv3FLVLZM",
+  "titulo": "🐔 3 बेटों की कहानी जो सिखाएगी Business का असली Mindset! 💰 | Money Mindset #shorts #hindishorts",
+  "canal": "THE STORY VERSE",
+  "publicado": "2026-11-06",
+  "duracion": "PT1M47S",
+  "vistas": 266565,
+  "suscriptores": 7770,
+  "ratio": 34.3,
+  "consulta": "finance animation story money",
+  "visto": false
+ },
+ {
   "id": "E6hjH_ROEE8",
   "url": "https://www.youtube.com/shorts/E6hjH_ROEE8",
   "titulo": "🤯Ai se Animation Video kaise banaye Tutorial | Step By Step AI Method",
@@ -1898,6 +2093,19 @@
   "visto": true
  },
  {
+  "id": "KfJsj-YAZUc",
+  "url": "https://www.youtube.com/shorts/KfJsj-YAZUc",
+  "titulo": "You don't give out tips| #shorts #shortvideo #psychology #finance",
+  "canal": "Learn With Rafid ",
+  "publicado": "2026-11-18",
+  "duracion": "PT2M2S",
+  "vistas": 222743,
+  "suscriptores": 36500,
+  "ratio": 6.1,
+  "consulta": "finance animation story money",
+  "visto": false
+ },
+ {
   "id": "NtQ8Xep5iYg",
   "url": "https://www.youtube.com/shorts/NtQ8Xep5iYg",
   "titulo": "Olympic Gold Rush #animation #maths #creative #shorts #graphs #visualization #history #sports",
@@ -1947,6 +2155,19 @@
   "suscriptores": 2970000,
   "ratio": 0.1,
   "consulta": "fake news broadcast funny",
+  "visto": false
+ },
+ {
+  "id": "PQQvo-ezlio",
+  "url": "https://www.youtube.com/shorts/PQQvo-ezlio",
+  "titulo": "Why Do the Rich Get Richer and the Poor Get Poorer? 🐔💰 | The Chicken Story | Life Lesson",
+  "canal": "Qissa verse",
+  "publicado": "2026-11-13",
+  "duracion": "PT1M28S",
+  "vistas": 207985,
+  "suscriptores": 684,
+  "ratio": 304.1,
+  "consulta": "finance animation story money",
   "visto": false
  },
  {
@@ -2171,6 +2392,19 @@
   "visto": false
  },
  {
+  "id": "g_BX31x2TH4",
+  "url": "https://www.youtube.com/shorts/g_BX31x2TH4",
+  "titulo": "अमीर लोग पैसा कैसे कमाते हैं? 99% लोग नहीं जानते! 🤯💸 |`| #motivation #finance #shorts #youtubeshorts",
+  "canal": "Rahul Karmali",
+  "publicado": "2026-11-25",
+  "duracion": "PT19S",
+  "vistas": 127629,
+  "suscriptores": 955,
+  "ratio": 133.6,
+  "consulta": "finance animation story money",
+  "visto": false
+ },
+ {
   "id": "wkpvWUNM9pI",
   "url": "https://www.youtube.com/shorts/wkpvWUNM9pI",
   "titulo": "Não tem descanso perto da Dona Josefa#funny #shorts #viral #comedy #fyp #foryou #memes #pov",
@@ -2195,6 +2429,19 @@
   "ratio": 0.9,
   "consulta": "compound interest animation",
   "visto": true
+ },
+ {
+  "id": "9M-7ybDegmE",
+  "url": "https://www.youtube.com/shorts/9M-7ybDegmE",
+  "titulo": "You took that risk in your 20s | #shorts #shortvideo #psychology #finance #money",
+  "canal": "Learn With Rafid ",
+  "publicado": "2026-11-12",
+  "duracion": "PT2M42S",
+  "vistas": 120171,
+  "suscriptores": 36500,
+  "ratio": 3.3,
+  "consulta": "finance animation story money",
+  "visto": false
  },
  {
   "id": "kaGP7tuTmeE",
@@ -2340,6 +2587,19 @@
   "visto": false
  },
  {
+  "id": "Y_GtqFMSjpQ",
+  "url": "https://www.youtube.com/shorts/Y_GtqFMSjpQ",
+  "titulo": "You stop like living in the rat rase  | #shorts #shortvideo #psychology #money #finance",
+  "canal": "Learn With Rafid ",
+  "publicado": "2026-11-11",
+  "duracion": "PT1M48S",
+  "vistas": 77445,
+  "suscriptores": 36500,
+  "ratio": 2.1,
+  "consulta": "finance animation story money",
+  "visto": false
+ },
+ {
   "id": "nZXGEm9QJlk",
   "url": "https://www.youtube.com/shorts/nZXGEm9QJlk",
   "titulo": "What’s the dumbest rule your parents made that you secretly broke every day?",
@@ -2402,6 +2662,19 @@
   "suscriptores": 4620,
   "ratio": 15.8,
   "consulta": "money motion graphics animation",
+  "visto": false
+ },
+ {
+  "id": "JkNyZbUbHmI",
+  "url": "https://www.youtube.com/shorts/JkNyZbUbHmI",
+  "titulo": "You choose wealth over looking rich | #shorts #shortvideo #psychology #money #finance",
+  "canal": "Learn With Rafid ",
+  "publicado": "2026-11-11",
+  "duracion": "PT1M55S",
+  "vistas": 72282,
+  "suscriptores": 36500,
+  "ratio": 2,
+  "consulta": "finance animation story money",
   "visto": false
  },
  {
@@ -3718,6 +3991,19 @@
   "visto": false
  },
  {
+  "id": "htD7NcemzDA",
+  "url": "https://www.youtube.com/shorts/htD7NcemzDA",
+  "titulo": "The ATM Gave Him $1,000 Instead of $100... Look What Happened Next 🏧💸 #shorts",
+  "canal": "US Toons",
+  "publicado": "2026-11-23",
+  "duracion": "PT35S",
+  "vistas": 19846,
+  "suscriptores": 38,
+  "ratio": 522.3,
+  "consulta": "finance animation story money",
+  "visto": false
+ },
+ {
   "id": "Cxo_0G6UDfM",
   "url": "https://www.youtube.com/shorts/Cxo_0G6UDfM",
   "titulo": "What Is the Stock Market & How Does It Work? 📈 #stokmarket #shorts #usa",
@@ -3859,6 +4145,19 @@
   "ratio": 86.8,
   "consulta": "animated story money lesson",
   "visto": true
+ },
+ {
+  "id": "lcyEwXHAsyA",
+  "url": "https://www.youtube.com/shorts/lcyEwXHAsyA",
+  "titulo": "El gobierno sobrevive gracias a tu quincena #ISR #Impuestos #EconomiaMexico #Hacienda #SHORTS",
+  "canal": "Buho de las inversiones",
+  "publicado": "2026-08-28",
+  "duracion": "PT1M11S",
+  "vistas": 17100,
+  "suscriptores": 46100,
+  "ratio": 0.4,
+  "consulta": "finanzas personales quincena",
+  "visto": false
  },
  {
   "id": "0SptPvJcPmc",
@@ -4082,6 +4381,19 @@
   "visto": true
  },
  {
+  "id": "jDPobpvxQQc",
+  "url": "https://www.youtube.com/shorts/jDPobpvxQQc",
+  "titulo": "You Get $30,000: Car First or House First?",
+  "canal": "Red step",
+  "publicado": "2026-11-28",
+  "duracion": "PT15S",
+  "vistas": 14313,
+  "suscriptores": 47,
+  "ratio": 304.5,
+  "consulta": "finance animation story money",
+  "visto": false
+ },
+ {
   "id": "S-8BcurDjYE",
   "url": "https://www.youtube.com/shorts/S-8BcurDjYE",
   "titulo": "¡Le pagaron el aguinaldo y ya no sabe que hacer! 💸😂 #comedia #humor #shorts #viral",
@@ -4261,6 +4573,19 @@
   "suscriptores": 242,
   "ratio": 48.6,
   "consulta": "motion graphics explainer",
+  "visto": false
+ },
+ {
+  "id": "miQ9S9GtQMc",
+  "url": "https://www.youtube.com/shorts/miQ9S9GtQMc",
+  "titulo": "My Coworker Retired at 52 on Half My Salary… Here's How #shorts",
+  "canal": "Wealth Avenue",
+  "publicado": "2026-11-29",
+  "duracion": "PT1M36S",
+  "vistas": 11605,
+  "suscriptores": 804,
+  "ratio": 14.4,
+  "consulta": "finance animation story money",
   "visto": false
  },
  {
@@ -4862,6 +5187,19 @@
   "visto": false
  },
  {
+  "id": "SHPrCJuDCmQ",
+  "url": "https://www.youtube.com/shorts/SHPrCJuDCmQ",
+  "titulo": "El préstamo arruinó mi quincena en 3 minutos 😭💸 #shorts #shortvideo  #goldenretriever #gracioso",
+  "canal": "Asi es la vida sonríe",
+  "publicado": "2026-10-05",
+  "duracion": "PT32S",
+  "vistas": 5372,
+  "suscriptores": 1890,
+  "ratio": 2.8,
+  "consulta": "finanzas personales quincena",
+  "visto": false
+ },
+ {
   "id": "t1cYxhQK7VM",
   "url": "https://www.youtube.com/shorts/t1cYxhQK7VM",
   "titulo": "One Grain of Rice Broke a Kingdom",
@@ -5067,6 +5405,19 @@
   "suscriptores": 92,
   "ratio": 46.7,
   "consulta": "explainer animation business",
+  "visto": false
+ },
+ {
+  "id": "b2X32lsPDPw",
+  "url": "https://www.youtube.com/shorts/b2X32lsPDPw",
+  "titulo": "¡El Misterio de la Quincena en México! #shorts",
+  "canal": "R2G",
+  "publicado": "2026-06-05",
+  "duracion": "PT11S",
+  "vistas": 4207,
+  "suscriptores": 8620,
+  "ratio": 0.5,
+  "consulta": "finanzas personales quincena",
   "visto": false
  },
  {
@@ -6107,6 +6458,19 @@
   "suscriptores": 176,
   "ratio": 11,
   "consulta": "kinetic typography motion graphics viral",
+  "visto": false
+ },
+ {
+  "id": "kuZu-6ab4pQ",
+  "url": "https://www.youtube.com/shorts/kuZu-6ab4pQ",
+  "titulo": "¿Ahorras solo si sobra? Págate primero 🐷 #Shorts",
+  "canal": "Sueldo Neto México",
+  "publicado": "2026-08-13",
+  "duracion": "PT21S",
+  "vistas": 1926,
+  "suscriptores": 58,
+  "ratio": 33.2,
+  "consulta": "finanzas personales quincena",
   "visto": false
  },
  {
@@ -7683,6 +8047,19 @@
   "visto": false
  },
  {
+  "id": "Ay5PfY1MSUg",
+  "url": "https://www.youtube.com/shorts/Ay5PfY1MSUg",
+  "titulo": "¿Por qué tu sueldo nunca alcanza?",
+  "canal": "Ramón López | Consultor en Finanzas y Negocios",
+  "publicado": "2026-04-26",
+  "duracion": "PT57S",
+  "vistas": 1377,
+  "suscriptores": 145,
+  "ratio": 9.5,
+  "consulta": "finanzas personales quincena",
+  "visto": false
+ },
+ {
   "id": "XdYxIULau54",
   "url": "https://www.youtube.com/shorts/XdYxIULau54",
   "titulo": "What If You Become A Millionaire?!!! 💸💰           #shorts #animation #whatif #moneyexplained",
@@ -7927,6 +8304,19 @@
   "suscriptores": 142,
   "ratio": 9.5,
   "consulta": "finanzas personales México",
+  "visto": false
+ },
+ {
+  "id": "KuUDgtacCfI",
+  "url": "https://www.youtube.com/shorts/KuUDgtacCfI",
+  "titulo": "¿Cobras y tu dinero desaparece? Haz esto primero 😱💸 #Ahorro #Shorts",
+  "canal": "Tu Beneficio Hoy",
+  "publicado": "2026-09-14",
+  "duracion": "PT25S",
+  "vistas": 1346,
+  "suscriptores": 234,
+  "ratio": 5.8,
+  "consulta": "finanzas personales quincena",
   "visto": false
  },
  {
@@ -8619,6 +9009,19 @@
   "visto": false
  },
  {
+  "id": "mvzaZIsbae4",
+  "url": "https://www.youtube.com/shorts/mvzaZIsbae4",
+  "titulo": "Cuando tu cuota supera tu quincena… y ya no es chiste #shorts",
+  "canal": "Riesgo Inteligente con Rony",
+  "publicado": "2026-02-24",
+  "duracion": "PT12S",
+  "vistas": 1273,
+  "suscriptores": 97,
+  "ratio": 13.1,
+  "consulta": "finanzas personales quincena",
+  "visto": false
+ },
+ {
   "id": "jRdlSkxlt8Q",
   "url": "https://www.youtube.com/shorts/jRdlSkxlt8Q",
   "titulo": "Francia invadió México… por unos pasteles #shorts",
@@ -8850,6 +9253,19 @@
   "suscriptores": 11,
   "ratio": 114.1,
   "consulta": "finanzas personales México",
+  "visto": false
+ },
+ {
+  "id": "s7fWLpSUvtY",
+  "url": "https://www.youtube.com/shorts/s7fWLpSUvtY",
+  "titulo": "¿Qué Pasaría Si Vives De Quincena a Quincena? ⏳ #shorts #finanzas #economia #quincena #quepasariasi",
+  "canal": "FinancieroAdaptable",
+  "publicado": "2026-04-17",
+  "duracion": "PT1M9S",
+  "vistas": 1255,
+  "suscriptores": 51,
+  "ratio": 24.6,
+  "consulta": "finanzas personales quincena",
   "visto": false
  },
  {
@@ -9659,6 +10075,19 @@
   "visto": false
  },
  {
+  "id": "GGCJ3YjB2mE",
+  "url": "https://www.youtube.com/shorts/GGCJ3YjB2mE",
+  "titulo": "El dolor de la quincena que VUELA (¿Te pasa?) 💸 #shorts",
+  "canal": "Javier Pereira El Lobo Financiero",
+  "publicado": "2026-06-07",
+  "duracion": "PT14S",
+  "vistas": 1162,
+  "suscriptores": 20500,
+  "ratio": 0.1,
+  "consulta": "finanzas personales quincena",
+  "visto": false
+ },
+ {
   "id": "E7x6DMJsJ1U",
   "url": "https://www.youtube.com/shorts/E7x6DMJsJ1U",
   "titulo": "La inflación baja… ¿y tu despensa? #shorts",
@@ -10036,6 +10465,19 @@
   "visto": false
  },
  {
+  "id": "IqpBU205-4A",
+  "url": "https://www.youtube.com/shorts/IqpBU205-4A",
+  "titulo": "El préstamo de nómina que le dejaba media quincena",
+  "canal": "Vivir de Quincena",
+  "publicado": "2026-10-22",
+  "duracion": "PT1M21S",
+  "vistas": 1062,
+  "suscriptores": 131,
+  "ratio": 8.1,
+  "consulta": "finanzas personales quincena",
+  "visto": false
+ },
+ {
   "id": "UYvj3lN2sTM",
   "url": "https://www.youtube.com/shorts/UYvj3lN2sTM",
   "titulo": "Pidió $60,000 para ayudar a su hermano… ella terminó pagando $47,000 #Shorts",
@@ -10098,6 +10540,19 @@
   "suscriptores": 53,
   "ratio": 19.5,
   "consulta": "quincena ahorro",
+  "visto": false
+ },
+ {
+  "id": "Qt34xDwM1Qs",
+  "url": "https://www.youtube.com/shorts/Qt34xDwM1Qs",
+  "titulo": "Tu empresa te da dinero gratis cada quincena y lo estás rechazando 💸",
+  "canal": "Finanzas Familiares Personal y Hogar ",
+  "publicado": "2026-07-26",
+  "duracion": "PT1M7S",
+  "vistas": 1034,
+  "suscriptores": 287,
+  "ratio": 3.6,
+  "consulta": "finanzas personales quincena",
   "visto": false
  },
  {
@@ -12373,6 +12828,19 @@
   "suscriptores": 17,
   "ratio": 3.7,
   "consulta": "ahorro tanda México",
+  "visto": false
+ },
+ {
+  "id": "dUoy6Kxg8PY",
+  "url": "https://www.youtube.com/shorts/dUoy6Kxg8PY",
+  "titulo": "¿Dos trabajos? En tu declaración anual te puede tocar pagar #shorts",
+  "canal": "Economía al Pastor",
+  "publicado": "2026-11-01",
+  "duracion": "PT49S",
+  "vistas": 62,
+  "suscriptores": 46,
+  "ratio": 1.3,
+  "consulta": "dinero humor México sueldo",
   "visto": false
  },
  {
