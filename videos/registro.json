@@ -309,6 +309,18 @@
    "leccion": "no",
    "cta": "no",
    "fecha": "2026-11-30"
+  },
+  {
+   "id": "W49-35",
+   "estilo": "grafica",
+   "formato": "trailer",
+   "cierre": "serie",
+   "pista": "minimal-ambient-tech.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-11-30"
   }
  ]
 }

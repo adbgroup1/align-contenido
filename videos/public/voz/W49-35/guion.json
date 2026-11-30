@@ -1,0 +1,14 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "villano", "cunado": "compa" },
+ "escenas": [
+  { "id": "hook", "texto": "[serious] En un mundo donde todos ahorran… un hombre se atrevió." },
+  { "id": "gane", "personaje": "cunado", "texto": "[excited] ¡Le gané al mercado, güey! Treinta por ciento en una semana." },
+  { "id": "martes", "texto": "Pero entonces, llegó el martes." },
+  { "id": "estrategia", "personaje": "cunado", "texto": "[nervous] Es una corrección. Es estrategia, ¿eh?" },
+  { "id": "senora", "texto": "Mientras, la Señora Mercado compró un poquito de todo, y nomás fue subiendo, despacito." },
+  { "id": "navidad", "texto": "Esta Navidad, él sigue enseñando la captura de hace tres años." },
+  { "id": "b15", "texto": "Clasificación B quince: contiene escenas de capturas de pantalla." },
+  { "id": "cierre", "texto": "Basada en hechos reales. Etiqueta a tu cuñado." }
+ ]
+}

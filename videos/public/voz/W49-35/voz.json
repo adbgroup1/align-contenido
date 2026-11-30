@@ -1,0 +1,453 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "YKUjKbMlejgvkOZlnnvt",
+ "reparto": {
+  "narrador": "villano",
+  "cunado": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "En un mundo donde todos ahorran… un hombre se atrevió.",
+   "archivo": "hook.mp3",
+   "segundos": 4.519184,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0.133,
+     "fin": 0.16
+    },
+    {
+     "t": "un",
+     "inicio": 0.213,
+     "fin": 0.32
+    },
+    {
+     "t": "mundo",
+     "inicio": 0.387,
+     "fin": 0.72
+    },
+    {
+     "t": "donde",
+     "inicio": 0.773,
+     "fin": 1.04
+    },
+    {
+     "t": "todos",
+     "inicio": 1.093,
+     "fin": 1.36
+    },
+    {
+     "t": "ahorran…",
+     "inicio": 1.44,
+     "fin": 2.401
+    },
+    {
+     "t": "un",
+     "inicio": 2.453,
+     "fin": 2.56
+    },
+    {
+     "t": "hombre",
+     "inicio": 2.617,
+     "fin": 2.96
+    },
+    {
+     "t": "se",
+     "inicio": 2.987,
+     "fin": 3.04
+    },
+    {
+     "t": "atrevió.",
+     "inicio": 3.093,
+     "fin": 4.48
+    }
+   ]
+  },
+  {
+   "id": "gane",
+   "personaje": "cunado",
+   "texto": "¡Le gané al mercado, güey! Treinta por ciento en una semana.",
+   "archivo": "gane.mp3",
+   "segundos": 4.675918,
+   "palabras": [
+    {
+     "t": "¡Le",
+     "inicio": 0.12,
+     "fin": 0.16
+    },
+    {
+     "t": "gané",
+     "inicio": 0.22,
+     "fin": 0.48
+    },
+    {
+     "t": "al",
+     "inicio": 0.507,
+     "fin": 0.56
+    },
+    {
+     "t": "mercado,",
+     "inicio": 0.64,
+     "fin": 1.28
+    },
+    {
+     "t": "güey!",
+     "inicio": 1.333,
+     "fin": 2.08
+    },
+    {
+     "t": "Treinta",
+     "inicio": 2.12,
+     "fin": 2.48
+    },
+    {
+     "t": "por",
+     "inicio": 2.56,
+     "fin": 2.8
+    },
+    {
+     "t": "ciento",
+     "inicio": 2.88,
+     "fin": 3.28
+    },
+    {
+     "t": "en",
+     "inicio": 3.36,
+     "fin": 3.52
+    },
+    {
+     "t": "una",
+     "inicio": 3.58,
+     "fin": 3.76
+    },
+    {
+     "t": "semana.",
+     "inicio": 3.863,
+     "fin": 4.64
+    }
+   ]
+  },
+  {
+   "id": "martes",
+   "personaje": "narrador",
+   "texto": "Pero entonces, llegó el martes.",
+   "archivo": "martes.mp3",
+   "segundos": 2.194286,
+   "palabras": [
+    {
+     "t": "Pero",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "entonces,",
+     "inicio": 0.276,
+     "fin": 1.32
+    },
+    {
+     "t": "llegó",
+     "inicio": 1.344,
+     "fin": 1.52
+    },
+    {
+     "t": "el",
+     "inicio": 1.547,
+     "fin": 1.6
+    },
+    {
+     "t": "martes.",
+     "inicio": 1.68,
+     "fin": 2.16
+    }
+   ]
+  },
+  {
+   "id": "estrategia",
+   "personaje": "cunado",
+   "texto": "Es una corrección. Es estrategia, ¿eh?",
+   "archivo": "estrategia.mp3",
+   "segundos": 3.239184,
+   "palabras": [
+    {
+     "t": "Es",
+     "inicio": 0.347,
+     "fin": 0.4
+    },
+    {
+     "t": "una",
+     "inicio": 0.48,
+     "fin": 0.72
+    },
+    {
+     "t": "corrección.",
+     "inicio": 0.8,
+     "fin": 1.6
+    },
+    {
+     "t": "Es",
+     "inicio": 1.84,
+     "fin": 2.32
+    },
+    {
+     "t": "estrategia,",
+     "inicio": 2.368,
+     "fin": 2.96
+    },
+    {
+     "t": "¿eh?",
+     "inicio": 3,
+     "fin": 3.2
+    }
+   ]
+  },
+  {
+   "id": "senora",
+   "personaje": "narrador",
+   "texto": "Mientras, la Señora Mercado compró un poquito de todo, y nomás fue subiendo, despacito.",
+   "archivo": "senora.mp3",
+   "segundos": 6.034286,
+   "palabras": [
+    {
+     "t": "Mientras,",
+     "inicio": 0,
+     "fin": 0.6
+    },
+    {
+     "t": "la",
+     "inicio": 0.64,
+     "fin": 0.72
+    },
+    {
+     "t": "Señora",
+     "inicio": 0.8,
+     "fin": 1.04
+    },
+    {
+     "t": "Mercado",
+     "inicio": 1.12,
+     "fin": 1.6
+    },
+    {
+     "t": "compró",
+     "inicio": 1.653,
+     "fin": 2
+    },
+    {
+     "t": "un",
+     "inicio": 2.027,
+     "fin": 2.08
+    },
+    {
+     "t": "poquito",
+     "inicio": 2.16,
+     "fin": 2.64
+    },
+    {
+     "t": "de",
+     "inicio": 2.693,
+     "fin": 2.8
+    },
+    {
+     "t": "todo,",
+     "inicio": 2.864,
+     "fin": 3.28
+    },
+    {
+     "t": "y",
+     "inicio": 3.48,
+     "fin": 3.68
+    },
+    {
+     "t": "nomás",
+     "inicio": 3.76,
+     "fin": 4.16
+    },
+    {
+     "t": "fue",
+     "inicio": 4.2,
+     "fin": 4.32
+    },
+    {
+     "t": "subiendo,",
+     "inicio": 4.38,
+     "fin": 5.16
+    },
+    {
+     "t": "despacito.",
+     "inicio": 5.2,
+     "fin": 6
+    }
+   ]
+  },
+  {
+   "id": "navidad",
+   "personaje": "narrador",
+   "texto": "Esta Navidad, él sigue enseñando la captura de hace tres años.",
+   "archivo": "navidad.mp3",
+   "segundos": 4.127347,
+   "palabras": [
+    {
+     "t": "Esta",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "Navidad,",
+     "inicio": 0.3,
+     "fin": 1.36
+    },
+    {
+     "t": "él",
+     "inicio": 1.387,
+     "fin": 1.44
+    },
+    {
+     "t": "sigue",
+     "inicio": 1.493,
+     "fin": 1.76
+    },
+    {
+     "t": "enseñando",
+     "inicio": 1.808,
+     "fin": 2.24
+    },
+    {
+     "t": "la",
+     "inicio": 2.293,
+     "fin": 2.4
+    },
+    {
+     "t": "captura",
+     "inicio": 2.464,
+     "fin": 2.8
+    },
+    {
+     "t": "de",
+     "inicio": 2.853,
+     "fin": 2.96
+    },
+    {
+     "t": "hace",
+     "inicio": 3.008,
+     "fin": 3.2
+    },
+    {
+     "t": "tres",
+     "inicio": 3.248,
+     "fin": 3.44
+    },
+    {
+     "t": "años.",
+     "inicio": 3.552,
+     "fin": 4.08
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "personaje": "narrador",
+   "texto": "Clasificación B quince: contiene escenas de capturas de pantalla.",
+   "archivo": "b15.mp3",
+   "segundos": 4.597551,
+   "palabras": [
+    {
+     "t": "Clasificación",
+     "inicio": 0,
+     "fin": 0.8
+    },
+    {
+     "t": "B",
+     "inicio": 0.96,
+     "fin": 1.12
+    },
+    {
+     "t": "quince:",
+     "inicio": 1.147,
+     "fin": 2.04
+    },
+    {
+     "t": "contiene",
+     "inicio": 2.08,
+     "fin": 2.4
+    },
+    {
+     "t": "escenas",
+     "inicio": 2.44,
+     "fin": 2.8
+    },
+    {
+     "t": "de",
+     "inicio": 2.827,
+     "fin": 2.88
+    },
+    {
+     "t": "capturas",
+     "inicio": 2.928,
+     "fin": 3.28
+    },
+    {
+     "t": "de",
+     "inicio": 3.333,
+     "fin": 3.44
+    },
+    {
+     "t": "pantalla.",
+     "inicio": 3.511,
+     "fin": 4.56
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "texto": "Basada en hechos reales. Etiqueta a tu cuñado.",
+   "archivo": "cierre.mp3",
+   "segundos": 3.552653,
+   "palabras": [
+    {
+     "t": "Basada",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "en",
+     "inicio": 0.453,
+     "fin": 0.56
+    },
+    {
+     "t": "hechos",
+     "inicio": 0.613,
+     "fin": 0.88
+    },
+    {
+     "t": "reales.",
+     "inicio": 0.96,
+     "fin": 1.52
+    },
+    {
+     "t": "Etiqueta",
+     "inicio": 1.787,
+     "fin": 2.72
+    },
+    {
+     "t": "a",
+     "inicio": 2.76,
+     "fin": 2.8
+    },
+    {
+     "t": "tu",
+     "inicio": 2.827,
+     "fin": 2.88
+    },
+    {
+     "t": "cuñado.",
+     "inicio": 2.96,
+     "fin": 3.52
+    }
+   ]
+  }
+ ]
+}

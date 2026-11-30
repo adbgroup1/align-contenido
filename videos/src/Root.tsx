@@ -43,6 +43,7 @@ import { EXTRA_W4932, W4932 } from "./videos/W49-32";
 import { EXTRA_W4930, W4930 } from "./videos/W49-30";
 import { EXTRA_W4933, W4933 } from "./videos/W49-33";
 import { EXTRA_W4934, W4934 } from "./videos/W49-34";
+import { EXTRA_W4935, W4935 } from "./videos/W49-35";
 import { metadataConVoz } from "./kit";
 
 // 3+7+7+4+5 s a 30 fps = 780 frames, menos 4 transiciones de 12 = 732
@@ -451,6 +452,16 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         defaultProps={{ videoId: "W49-34", voz: null }}
         calculateMetadata={metadataConVoz(EXTRA_W4934)}
+      />
+      <Composition
+        id="W49-35"
+        component={W4935}
+        durationInFrames={900}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ videoId: "W49-35", voz: null }}
+        calculateMetadata={metadataConVoz(EXTRA_W4935)}
       />
       <Composition id="W49-11" component={W4911} durationInFrames={LAMINAS_W4911} fps={30} width={1080} height={1350} />
     </Folder>
