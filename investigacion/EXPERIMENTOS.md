@@ -16,9 +16,9 @@
 
 ## Estado (lo reescribe Resultados cada día)
 
-*Actualizado: 30 nov 2026 (Resultados). Mediana de Instagram con 8 reels previos: 201 vistas; umbral VIRAL (×5) = 1.005. **VIRAL (2.º): W49-01 «4 fugas» (28 nov): 1.470 vistas (7,3× la mediana), 1.330 de alcance, 8 guardados, 34 likes, 13,3 s y 69,0 % pasa de 3 s.** Sigue VIRAL W49-04 «Juicio al gimnasio» (27 nov): 1.418 vistas (7,1×), 18,5 s, 68,8 %. Anterior: 29 nov.*
+*Actualizado: 1 dic 2026 (Resultados). Mediana de Instagram con 9 reels previos: 209 vistas; umbral VIRAL (×5) = 1.045. **Siguen VIRAL: W49-01 «4 fugas» (28 nov): 1.472 vistas (7,0× la mediana), 8 guardados, 69,0 % pasa de 3 s; W49-04 «Juicio al gimnasio» (27 nov): 1.420 (6,8×), 18,5 s, 68,8 %.** Sin VIRAL nuevo hoy. Anterior: 30 nov.*
 
-**Lo nuevo:** ya son 2 de 9 reels por encima de 1.400 vistas, y los dos son de la misma tanda (27–28 nov) frente a 136–300 de todo lo demás. «4 fugas» (explicativo de cuenta, en euros, sin personaje) rompe la lectura de que solo el personaje funciona: lo que comparten es 68–69 % pasa de 3 s y el mejor alcance; además es el primero con guardados reales (8; el CTA «guárdalo y tapa una fuga» funciona para guardar, 0 compartidos). Tomasa (29 nov, España €, 247 vistas, 64,8 %) retiene bien pero no explota. Sigue habiendo 0 compartidos en todos los reels recientes y 1 comentario fijo en todos (probablemente el nuestro). España/€ no es el freno por sí solo: W49-01 está en euros. Duda abierta: puede que el algoritmo esté repartiendo más por la cuenta en sí (alcance de 1.200+ dos días seguidos) y no por el formato; hay que ver qué hacen los de esta semana (W49-15 el 1 dic, W49-17 el 2 dic).
+**Lo nuevo:** los dos reels de euros que seguían a los virales NO flojean: «Ana y Pablo +200 €» (30 nov) 545 vistas (2,6×), 66,1 % pasa de 3 s, 14,5 s; Tomasa (29 nov) pasó de 247 a 454 vistas en un día (2,2×, 65,6 %). Los 4 últimos reels de la cuenta (28–30 nov) están por encima de 450 y los 4 con 65–69 % pasa de 3 s: hay un efecto cuenta (más alcance desde el 27 nov) además del formato. **Se retira el MATAR de «euros/España» como regla general** (ver abajo): lo que pierde son los ganchos de concepto, no los euros. Sigue habiendo 0 compartidos y 1 comentario fijo en todos; los guardados solo salen con CTA de guardar («4 fugas»). YouTube por vídeo: sin dato. Pendientes de medir: W49-15 hormigas (1 dic) y W49-17 intercambio (2 dic).
 
 ### ESCALAR (hacer más, con variaciones)
 - **Historia con personaje + situación-juicio/cuenta absurda (W49-04):** 1.409 vistas, 7,7× la mediana, 18,5 s y 68,8 % pasa de 3 s. Con 1 vídeo es indicio fuerte (diferencia >2×, vale para decidir). Repetir con otro objeto cotidiano y con pesos (H9, H15, H19). Apoyo: W49-03 (personajes) 293 vistas, 68,1 % pasa de 3 s.
@@ -49,7 +49,8 @@
 - **Tema caliente: Banxico bajó la tasa 25 pb a 6,25 % el 5 nov (3 votos a 2, contra el consenso que esperaba pausa) y avisa que la mantendrá «por un periodo prolongado». Gancho: «qué significa para tu tarjeta y tu ahorro (CETES)» (caduca el 18 dic 2026, próxima decisión).** Fuente: Bloomberg Línea y N+ (5 nov). Sin dato de vistas. Los Shorts MX de aguinaldo (4 vistos 25 nov, 519–738 vistas, canales de 13–53 subs) están saturados: otra cifra de aguinaldo no basta, pide personaje o reto (refuerza H12/H9).
 
 ### MATAR (dejar de hacer)
-- **Contenido en euros/España y ganchos de concepto** (W47-01 193, W47-03 149, W47-04 136 vistas; 32–35 % pasa de 3 s, la mitad que W49-04): ya sin excusa, 4 de 4 por debajo de la mediana. No programar más reservas de España cuando haya hueco para México (H1).
+- **Ganchos de concepto sin conflicto ni personaje** (W47-01 193, W47-03 149, W47-04 136 vistas; 32–35 % pasa de 3 s, la mitad que los 65–69 % de los reels del 26–30 nov): 3 de 3 por debajo de la mediana.
+- **Retirado el 1 dic: «contenido en euros/España» como causa.** Tomasa (454) y Ana y Pablo (545) en euros superan 2× la mediana y retienen 65–66 %; «4 fugas» en euros es VIRAL. España/€ queda en REPETIR para H1 (mexicano frente a España sigue sin prueba limpia: aún no hay reel en pesos con ≥3 días medido salvo Dani).
 
 ## Hipótesis abiertas
 
@@ -94,5 +95,6 @@
 
 | Fecha | Hipótesis | Veredicto | Evidencia |
 |---|---|---|---|
+| 1 dic | «Euros/España = MATAR» | RETIRADO | Tomasa 454 vistas (2,2×, 65,6 %) y Ana y Pablo 545 (2,6×, 66,1 %) frente a mediana 209; «4 fugas» (€) 1.472 |
 | 30 nov | CTA de guardar + lista (H3) | ESCALAR (indicio) | W49-01: 8 guardados (el resto de reels: 0–1), 1.470 vistas 7,3× mediana 201, 69,0 % pasa de 3 s |
 | 29 nov | H9 / personaje | ESCALAR (indicio fuerte) | W49-04: 1.409 vistas (7,7× mediana 182,5), 18,5 s, 68,8 % pasa de 3 s; W49-03 293 vistas, 68,1 % |
