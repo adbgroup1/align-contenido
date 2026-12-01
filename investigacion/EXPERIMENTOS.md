@@ -34,6 +34,8 @@
   cuenta corriente» y W47-03 «Ahorro lo que me sobra»: el 65–68 % se salta). **Probar ganchos con conflicto
   visual desde el fotograma 0.**
 
+- **Tema caliente: cargos no reconocidos en diciembre (más compras, más fraude). Un Short de alerta sobre BanCoppel junta 2.902 vistas con 22 subs, pero la noticia no está verificada en prensa; lo comprobado: criterio judicial (ago 2026) que trata como no reconocidas las operaciones que el banco no acredite que autorizaste, y que el banco debe reembolsar si lo denuncias. Gancho: «qué hacer si ves un cargo que no hiciste» (sin nombrar marcas) (caduca el 31 dic 2026).** Fuente: El Imparcial (27 ago 2026), De Dinero y El Financiero. Verificar el criterio exacto antes de afirmarlo; sin dato de inflación de noviembre. (1 dic, tarde)
+
 - **Tema caliente: ¿aguinaldo de 30 días? El plazo legal es el 20 dic (art. 87 LFT) y circula la propuesta de subir el mínimo a 30 días; no consta aprobada: verificar antes de afirmarla. Gancho: «calcula tu aguinaldo con 15 y con 30 días» + qué hacer antes de la cuesta de enero (caduca el 20 dic 2026).** Fuente: N+, Xataka México, UnoTV, Por Esto. (30 nov, tarde)
 
 - **Tema caliente: Banxico recortó 25 pb el 5 nov (minutas publicadas, riesgos de inflación «al alza») y falta su última decisión del año; llega el aguinaldo (límite 20 dic) y la cuesta de enero. Gancho: «tu aguinaldo frente a la cuesta de enero» (caduca el 20 dic 2026).** Fuente: Bloomberg Línea y minutas de Banxico. Sin dato de inflación de noviembre 2026: verificar en INEGI antes de usar cifras. (29 nov, tarde)

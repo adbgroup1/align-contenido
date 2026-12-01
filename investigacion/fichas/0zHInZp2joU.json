@@ -1,0 +1,31 @@
+{
+ "id": "0zHInZp2joU",
+ "url": "https://www.youtube.com/shorts/0zHInZp2joU",
+ "titulo": "ALERTA BanCoppel: ¿Por qué están vaciando cuentas?",
+ "canal": "Código Capital",
+ "vistas": 2902,
+ "suscriptores": 22,
+ "ratio": 131.9,
+ "duracion_s": 68,
+ "formato": "Alerta de noticia + miedo/indignación",
+ "nicho": "Finanzas",
+ "fuente": "claude (sin ver; datos y comentarios de YouTube)",
+ "fecha_ficha": "2026-12-01",
+ "hook": {
+  "texto_y_visual_0_3s": "Hook: «ALERTA» + marca concreta (BanCoppel) + pregunta de misterio.",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Comentarios de indignación y de testimonios (retiros no reconocidos); ratio 132 con 22 subs, pero sin verificar la noticia: puede ser clickbait."
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "idea_para_ALIGN": "Utilidad en lugar de alarma: «qué hacer si ves un cargo que no hiciste» (reclamar al banco, UNE, Condusef) sin nombrar marcas ni acusar.",
+ "apto_align": true,
+ "visto": false
+}
