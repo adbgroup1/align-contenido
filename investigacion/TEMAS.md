@@ -1,10 +1,12 @@
-# Banco de temas · actualizado 28 nov 2026 (agente Temas)
+# Banco de temas · actualizado 28 nov 2026 (agente Temas) · revisión Calientes 1 dic 2026
 
 *Primera edición. 24 temas vivos: 6 de inversión, 8 de vida adulta, 5 generales (3 de ellos también de «preguntas»), el resto de actualidad y calendario. Las cifras son de la fuente citada; antes de ponerlas en un guion hay que comprobarlas en la fuente oficial (varios medios traen fechas descuadradas). Sin dato de vistas: este banco dice **de qué** hablar, no cómo contarlo.*
 
 Campos: `materia` (inversion · finanzas · vida) · `publico` (mexico · general) · fuente con fecha · ángulo de comedia posible (situación, no guion).
 
 ## Calientes (caducan)
+
+*Revisión 1 dic: AHORRO (banco de 3 días, 20 temas sin usar). T-1 sigue vivo: a fecha de hoy no hay cifra oficial del salario mínimo 2027 (Conasami: estimación 10–15 %; límite legal 30 dic; fuente: búsqueda pública nmas.com.mx / Uno TV, nov 2026). Resto sin cambios.*
 
 - **T-1 · Cuánto sube el salario mínimo en 2027** · `finanzas` `mexico` · Se anuncia, según la prensa, en la primera semana de diciembre (plazo legal: 30 dic) y entra en vigor el 1 ene. Hoy $315.04 diarios; propuestas: patrones 6 %, Acción Ciudadana 9.5 % ($345 diarios, ≈$10,350 al mes), sindicatos hasta 18 %, gobierno «al menos 10 %». Fuente: Publimetro y Crónica, 18 nov 2026; Uno TV (Conasami en sesión 23–27 nov). Ángulo: la junta donde cada quien pide un número distinto (la mesa de la quincena). `caduca` 30 dic 2026.
 - **T-2 · La semana de 40 horas: ¿qué cambia en 2027 y qué no?** · `vida` `mexico` · Reforma al art. 123 aprobada y publicada el 3 mar 2026; bajada gradual (2 h por año desde 2027 hasta 40 h en 2030; los tramos intermedios cambian según el medio: comprobar en el decreto). El trabajador pregunta: «¿me pagan lo mismo?». Fuente: Bloomberg Línea (tabla por años y aprobación). Ángulo: el godín que cuenta los minutos de su salida. `caduca` 1 ene 2027.
