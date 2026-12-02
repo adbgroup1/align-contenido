@@ -321,6 +321,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-11-30"
+  },
+  {
+   "id": "W50-01",
+   "estilo": "libreta",
+   "formato": "juicio",
+   "cierre": "remate",
+   "pista": "lay-back.mp3",
+   "tema": "mexico",
+   "materia": "finanzas",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-02"
   }
  ]
 }

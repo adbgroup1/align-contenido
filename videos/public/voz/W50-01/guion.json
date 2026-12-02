@@ -1,0 +1,16 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador", "memo": "compa", "fiscal": "villano" },
+ "escenas": [
+  { "id": "hook", "personaje": "memo", "texto": "[desperate] ¡Es una vez al año, su señoría!" },
+  { "id": "posada", "personaje": "fiscal", "texto": "[sarcastic] ¿Una vez al año? Prueba A: la posada." },
+  { "id": "una", "personaje": "memo", "texto": "[nervous] Pues… sí. Una vez." },
+  { "id": "ritmo", "personaje": "fiscal", "texto": "El intercambio. La cena de Nochebuena. El recalentado." },
+  { "id": "uvas", "personaje": "fiscal", "texto": "Año Nuevo. Las uvas." },
+  { "id": "fruta", "personaje": "memo", "texto": "[offended] ¡Las uvas son fruta, su señoría!" },
+  { "id": "rosca", "personaje": "fiscal", "texto": "La rosca." },
+  { "id": "siete", "personaje": "memo", "texto": "[mumbling] Bueno… una vez al año, su señoría… siete veces." },
+  { "id": "dato", "personaje": "fiscal", "texto": "Y nomás la cena del año pasado salía en unos mil cien pesos por persona." },
+  { "id": "sentencia", "texto": "[solemn] Se le condena… a enero." }
+ ]
+}
