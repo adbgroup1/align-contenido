@@ -24,8 +24,7 @@ con el motivo.
 
 ### 2 · Nota de potencial viral (1–10)
 
-Puntúa cada guion como lo haría el algoritmo y como lo haría alguien de México haciendo scroll. La pregunta de fondo es si
-puede pasar la meta actual de la escalera (`GUIA.md`, «La escalera de metas»: hoy, 10.000 vistas). Un 8 es «sí, puede».
+Puntúa cada guion como lo haría el algoritmo y como lo haría alguien de México haciendo scroll:
 
 | Criterio | Pregunta |
 |---|---|
@@ -162,8 +161,7 @@ Guárdalo en `informes/AAAA-MM-DD.md` y mándalo por correo, en un aviso aparte 
 
 - **Asunto:** `ALIGN · Informe del workflow <dd mmm>: <veredicto en 4-6 palabras>`.
 - **Cuerpo**, en texto plano, sin tablas ni markdown, porque se lee en el móvil. Como mucho 30 líneas:
-  1. **Veredicto**, en 1 o 2 frases: ¿vamos hacia la viralidad o no? Di a cuánto estamos de la meta de la
-     escalera (`GUIA.md`, «La escalera de metas»; hoy 10.000 vistas en un vídeo).
+  1. **Veredicto**, en 1 o 2 frases: ¿vamos hacia la viralidad o no?
   2. **El bucle:** la mejor publicación de los 2 días (con cifras), qué ESCALA, qué se mató y qué se prueba ahora.
   3. **Cada agente**, una línea: `Nombre: OK / A MEDIAS / NO CORRIÓ / NO TOCABA · qué hizo · próxima vez`.
   4. **Publicado y en cola:** días cubiertos, publicaciones del plan que quedan este mes, reserva y «Tu revisión».

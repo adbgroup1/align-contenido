@@ -14,15 +14,13 @@
 - Con 3 o más, o con una diferencia enorme (más del doble), ya vale para decidir.
 - Se compara con la **mediana de nuestras últimas 10 publicaciones** de la misma red.
 
-**Meta actual (escalera de `GUIA.md`): 10.000 vistas en un solo vídeo.** Peldaño de 1.000 superado (27–30 nov).
-Después vienen 100.000 y 1.000.000. «Viral» ya no es el ×5 de la mediana: eso es **DESPEGA**; superar el peldaño es
-**HITO**.
-
 ## Estado (lo reescribe Resultados cada día)
 
-*Actualizado: 2 dic 2026 (Resultados). Mediana de Instagram con 9 reels previos: 209 vistas; umbral VIRAL (×5) = 1.045. **VIRAL nuevo: «Ana y Pablo +200 €» (30 nov): 1.199 vistas (5,7× la mediana; subió de 545 a 1.199 en un día), 68,4 % pasa de 3 s, 15,8 s, 2 guardados.** Siguen VIRAL: W49-01 «4 fugas» 1.474 (7,0×, 8 guardados, 68,9 %) y W49-04 «Juicio al gimnasio» 1.420 (6,8×, 18,4 s, 68,8 %). Anterior: 1 dic.*
+*Actualizado: 2 dic 2026 (Resultados). Mediana de Instagram con 9 reels previos: 209 vistas; umbral DESPEGA (×5) = 1.045. **DESPEGA nuevo: «Ana y Pablo +200 €» (30 nov): 1.199 vistas (5,7× la mediana; subió de 545 a 1.199 en un día), 68,4 % pasa de 3 s, 15,8 s, 2 guardados.** Siguen DESPEGA: W49-01 «4 fugas» 1.474 (7,0×, 8 guardados, 68,9 %) y W49-04 «Juicio al gimnasio» 1.420 (6,8×, 18,4 s, 68,8 %). Anterior: 1 dic.*
 
-**Lo nuevo:** tres virales seguidos en 4 días (27–30 nov) y los tres con 68–69 % pasa de 3 s, frente al 32–35 % de los ganchos de concepto de W47. «Ana y Pablo» (dos personajes + cifra comparada, en €) confirma que el euro no es el problema y que el efecto cuenta sigue vivo. **Pero «hormigas» (W49-15, 1 dic, fábula en pesos) arranca flojo: 166 vistas a <1 día (0,8×), 60,3 % pasa de 3 s**; remedir mañana (Tomasa subió de 247 a 454 en un día, así que no se mata aún; indicio contra H13 si se queda <300). Sigue habiendo 0 compartidos y 1 comentario fijo en todos; guardados solo con CTA de guardar («4 fugas» 8, «Ana y Pablo» 2). YouTube por vídeo: sin dato. Pendiente: W49-17 intercambio (2 dic).
+**Objetivo actual: 10.000 vistas en un vídeo** (1.000 ya cumplido). Mejor hasta hoy: W49-01, 1.474 (15 %).
+
+**Lo nuevo:** tres DESPEGA seguidos en 4 días (27–30 nov) y los tres con 68–69 % pasa de 3 s, frente al 32–35 % de los ganchos de concepto de W47. «Ana y Pablo» (dos personajes + cifra comparada, en €) confirma que el euro no es el problema y que el efecto cuenta sigue vivo. **Pero «hormigas» (W49-15, 1 dic, fábula en pesos) arranca flojo: 166 vistas a <1 día (0,8×), 60,3 % pasa de 3 s**; remedir mañana (Tomasa subió de 247 a 454 en un día, así que no se mata aún; indicio contra H13 si se queda <300). Sigue habiendo 0 compartidos y 1 comentario fijo en todos; guardados solo con CTA de guardar («4 fugas» 8, «Ana y Pablo» 2). YouTube por vídeo: sin dato. Pendiente: W49-17 intercambio (2 dic).
 
 ### ESCALAR (hacer más, con variaciones)
 - **Historia con personaje + situación-juicio/cuenta absurda (W49-04):** 1.409 vistas, 7,7× la mediana, 18,5 s y 68,8 % pasa de 3 s. Con 1 vídeo es indicio fuerte (diferencia >2×, vale para decidir). Repetir con otro objeto cotidiano y con pesos (H9, H15, H19). Apoyo: W49-03 (personajes) 293 vistas, 68,1 % pasa de 3 s.

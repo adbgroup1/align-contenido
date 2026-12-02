@@ -44,16 +44,12 @@ Reescribe la sección «Estado» de `investigacion/EXPERIMENTOS.md`:
      añádelo ahí (`{"valor": "chat", "hipotesis": "H20", "fecha": "AAAA-MM-DD"}`). Desde ese momento el control de
      variedad deja repetirlo todo lo que haga falta. Quítalo cuando lo MATES o cuando deje de ganar a la mediana.
      Andrés: «el formato se puede repetir… ellos son los que deben decidir qué subir». Commit de `escala.json`.
-4. **DESPEGA e HITO** (escalera de metas en `GUIA.md`, «La escalera de metas»; Andrés, 2 dic):
-   - **DESPEGA:** si una publicación consigue más de 5 veces la mediana de vistas, márcala arriba del todo como
-     **DESPEGA**, explica por qué crees que ha funcionado y propón 3 variaciones. **Manda un correo a Andrés** esa
-     misma mañana (regla «Avisar a Andrés»): «ALIGN: ¡<ID> está despegando! <vistas> vistas en <horas> h».
-   - **HITO:** si una publicación supera en una red el **peldaño actual** (hoy 10.000 vistas; luego 100.000 y
-     1.000.000), márcala como **HITO** encima de todo, con lo que tenía (formato, gancho, tema, voz, cierre, hora,
-     compartidos). Correo: «ALIGN: ¡HITO! <ID> pasa de <peldaño> vistas». Después sube la meta al siguiente
-     peldaño en la tabla de `GUIA.md` y en la cabecera del tablero, y commit.
-   - **En cada Estado del tablero** escribe la línea «Meta: <peldaño> vistas · Mejor hasta hoy: <vídeo> con <vistas>
-     (<%> del peldaño)».
+4. **Despega:** si una publicación consigue más de 5 veces la mediana de vistas, márcala arriba del todo como
+   **DESPEGA** (no lo llames viral; Andrés, 2 dic), explica por qué crees que ha funcionado y propón 3 variaciones. **Manda un correo a Andrés** esa misma
+   mañana (regla «Avisar a Andrés»): «ALIGN: ¡<ID> está despegando! <vistas> vistas en <horas> h».
+   **Objetivos en escalera** (`GUIA.md`, «La misión»): si una publicación pasa del objetivo actual de vistas, márcalo
+   arriba como **OBJETIVO CUMPLIDO**, manda correo a Andrés («ALIGN: ¡<ID> pasa de <objetivo> vistas!») y pasa el
+   objetivo actual al siguiente peldaño en `GUIA.md`. En el Estado del tablero di siempre a cuánto estamos del objetivo.
 5. **La voz (H6):** cruza `videos/voces.json` → `asignadas` con las cifras. Cuando cada voz de `rotacion` tenga
    3 vídeos medidos o más, la que gane en % que pasa de 3 s y tiempo visto por 15 % o más pasa a `principal` con
    `"ganadora": true` (y `rotacion` se queda en esa sola). Si no gana ninguna, quita la peor y mete otra
