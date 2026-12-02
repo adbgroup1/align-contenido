@@ -77,6 +77,11 @@ Campos: `materia` (inversion · finanzas · vida) · `publico` (mexico · genera
 - T-6 · Tanda 5 Idea 6 (W49-34, «yo solo pongo el lugar») · 29 nov 2026
 - T-11 · Tanda 5 Idea 5 (W49-35, tráiler del Cuñado) · 29 nov 2026
 - T-3 · Tanda 5 Idea 7 (sin guion, queda en la bolsa) · 29 nov 2026
+- T-8 + T-5 · W50 Tanda 1 Idea 1 (Tribunal caso 3: «es una vez al año») · 2 dic 2026
+- T-9 + T-10 · W50 Tanda 1 Idea 4 (tier list: dónde guarda la lana el mexicano) · 2 dic 2026
+- T-12 · W50 Tanda 1 Idea 5 (mismo dinero, distinta comisión) · 2 dic 2026
+- T-3 · W50 Tanda 1 Idea 6 (cargo que no hice; sin guion, queda en la bolsa) · 2 dic 2026
+- T-1 · W50 Tanda 1 Idea 7 (le dije a mi familia que me subieron el sueldo) · 2 dic 2026
 
 ---
 *Vetas esta noche: Actualidad, Calendario, Inversión, Vida adulta y General dieron material. «Preguntas del público» fue floja (solo comentarios ya guardados; Reddit no devolvió resultados) y «Cultura del momento» solo dio el Mundial. Sin Afore ni declaración anual: no apareció fuente pública fiable en esta ronda.*
