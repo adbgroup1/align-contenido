@@ -1,0 +1,405 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "j7e3J6ksqsziQcIGyAWI",
+ "reparto": {
+  "narrador": "narrador",
+  "pepe": "compa",
+  "mercader": "tia"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Karla y Pepe. Misma lana: cincuenta mil pesos.",
+   "archivo": "hook.mp3",
+   "segundos": 3.63102,
+   "palabras": [
+    {
+     "t": "Karla",
+     "inicio": 0.204,
+     "fin": 0.4
+    },
+    {
+     "t": "y",
+     "inicio": 0.48,
+     "fin": 0.56
+    },
+    {
+     "t": "Pepe.",
+     "inicio": 0.64,
+     "fin": 1.04
+    },
+    {
+     "t": "Misma",
+     "inicio": 1.18,
+     "fin": 1.68
+    },
+    {
+     "t": "lana:",
+     "inicio": 1.76,
+     "fin": 2.32
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 2.36,
+     "fin": 2.8
+    },
+    {
+     "t": "mil",
+     "inicio": 2.86,
+     "fin": 3.04
+    },
+    {
+     "t": "pesos.",
+     "inicio": 3.12,
+     "fin": 3.6
+    }
+   ]
+  },
+  {
+   "id": "pocion",
+   "personaje": "mercader",
+   "texto": "¡La poción más popular, joven! Nomás dos por ciento al año.",
+   "archivo": "pocion.mp3",
+   "segundos": 4.91102,
+   "palabras": [
+    {
+     "t": "¡La",
+     "inicio": 0.22,
+     "fin": 0.24
+    },
+    {
+     "t": "poción",
+     "inicio": 0.32,
+     "fin": 0.88
+    },
+    {
+     "t": "más",
+     "inicio": 0.94,
+     "fin": 1.12
+    },
+    {
+     "t": "popular,",
+     "inicio": 1.19,
+     "fin": 1.76
+    },
+    {
+     "t": "joven!",
+     "inicio": 1.827,
+     "fin": 2.24
+    },
+    {
+     "t": "Nomás",
+     "inicio": 2.4,
+     "fin": 2.96
+    },
+    {
+     "t": "dos",
+     "inicio": 3.08,
+     "fin": 3.44
+    },
+    {
+     "t": "por",
+     "inicio": 3.52,
+     "fin": 3.76
+    },
+    {
+     "t": "ciento",
+     "inicio": 3.8,
+     "fin": 4.08
+    },
+    {
+     "t": "al",
+     "inicio": 4.133,
+     "fin": 4.24
+    },
+    {
+     "t": "año.",
+     "inicio": 4.34,
+     "fin": 4.88
+    }
+   ]
+  },
+  {
+   "id": "trago",
+   "personaje": "pepe",
+   "texto": "¿Dos por ciento? Ni se siente, güey.",
+   "archivo": "trago.mp3",
+   "segundos": 3.866122,
+   "palabras": [
+    {
+     "t": "¿Dos",
+     "inicio": 0.94,
+     "fin": 1.12
+    },
+    {
+     "t": "por",
+     "inicio": 1.18,
+     "fin": 1.36
+    },
+    {
+     "t": "ciento?",
+     "inicio": 1.44,
+     "fin": 2
+    },
+    {
+     "t": "Ni",
+     "inicio": 2.16,
+     "fin": 2.48
+    },
+    {
+     "t": "se",
+     "inicio": 2.587,
+     "fin": 2.8
+    },
+    {
+     "t": "siente,",
+     "inicio": 2.84,
+     "fin": 3.44
+    },
+    {
+     "t": "güey.",
+     "inicio": 3.493,
+     "fin": 4
+    }
+   ]
+  },
+  {
+   "id": "niveles",
+   "personaje": "narrador",
+   "texto": "Nivel cinco…",
+   "archivo": "niveles.mp3",
+   "segundos": 1.07102,
+   "palabras": [
+    {
+     "t": "Nivel",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "cinco…",
+     "inicio": 0.48,
+     "fin": 1.04
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "texto": "Nivel veinte. Karla: ciento setenta y seis mil. Pepe: ciento treinta y dos mil.",
+   "archivo": "wow.mp3",
+   "segundos": 6.19102,
+   "palabras": [
+    {
+     "t": "Nivel",
+     "inicio": 0.072,
+     "fin": 0.32
+    },
+    {
+     "t": "veinte.",
+     "inicio": 0.373,
+     "fin": 0.88
+    },
+    {
+     "t": "Karla:",
+     "inicio": 1.02,
+     "fin": 1.84
+    },
+    {
+     "t": "ciento",
+     "inicio": 1.96,
+     "fin": 2.24
+    },
+    {
+     "t": "setenta",
+     "inicio": 2.3,
+     "fin": 2.72
+    },
+    {
+     "t": "y",
+     "inicio": 2.76,
+     "fin": 2.8
+    },
+    {
+     "t": "seis",
+     "inicio": 2.832,
+     "fin": 2.96
+    },
+    {
+     "t": "mil.",
+     "inicio": 3.06,
+     "fin": 3.64
+    },
+    {
+     "t": "Pepe:",
+     "inicio": 3.733,
+     "fin": 4.4
+    },
+    {
+     "t": "ciento",
+     "inicio": 4.44,
+     "fin": 4.72
+    },
+    {
+     "t": "treinta",
+     "inicio": 4.76,
+     "fin": 5.04
+    },
+    {
+     "t": "y",
+     "inicio": 5.08,
+     "fin": 5.12
+    },
+    {
+     "t": "dos",
+     "inicio": 5.16,
+     "fin": 5.28
+    },
+    {
+     "t": "mil.",
+     "inicio": 5.38,
+     "fin": 6.16
+    }
+   ]
+  },
+  {
+   "id": "sintio",
+   "personaje": "pepe",
+   "texto": "Sí se sintió… y encima le di cinco estrellas.",
+   "archivo": "sintio.mp3",
+   "segundos": 4.91102,
+   "palabras": [
+    {
+     "t": "Sí",
+     "inicio": 0.56,
+     "fin": 0.72
+    },
+    {
+     "t": "se",
+     "inicio": 0.773,
+     "fin": 0.88
+    },
+    {
+     "t": "sintió…",
+     "inicio": 0.96,
+     "fin": 1.68
+    },
+    {
+     "t": "y",
+     "inicio": 2.04,
+     "fin": 2.4
+    },
+    {
+     "t": "encima",
+     "inicio": 2.5,
+     "fin": 2.96
+    },
+    {
+     "t": "le",
+     "inicio": 3.013,
+     "fin": 3.12
+    },
+    {
+     "t": "di",
+     "inicio": 3.173,
+     "fin": 3.28
+    },
+    {
+     "t": "cinco",
+     "inicio": 3.373,
+     "fin": 3.84
+    },
+    {
+     "t": "estrellas.",
+     "inicio": 3.92,
+     "fin": 4.88
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "texto": "Lo único distinto fue la comisión. Guarda esta partida para cuando te ofrezcan un fondo.",
+   "archivo": "cierre.mp3",
+   "segundos": 5.955918,
+   "palabras": [
+    {
+     "t": "Lo",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "único",
+     "inicio": 0.133,
+     "fin": 0.4
+    },
+    {
+     "t": "distinto",
+     "inicio": 0.464,
+     "fin": 0.96
+    },
+    {
+     "t": "fue",
+     "inicio": 1,
+     "fin": 1.12
+    },
+    {
+     "t": "la",
+     "inicio": 1.173,
+     "fin": 1.28
+    },
+    {
+     "t": "comisión.",
+     "inicio": 1.36,
+     "fin": 2.08
+    },
+    {
+     "t": "Guarda",
+     "inicio": 2.293,
+     "fin": 3.44
+    },
+    {
+     "t": "esta",
+     "inicio": 3.488,
+     "fin": 3.68
+    },
+    {
+     "t": "partida",
+     "inicio": 3.74,
+     "fin": 4.16
+    },
+    {
+     "t": "para",
+     "inicio": 4.192,
+     "fin": 4.32
+    },
+    {
+     "t": "cuando",
+     "inicio": 4.366,
+     "fin": 4.64
+    },
+    {
+     "t": "te",
+     "inicio": 4.667,
+     "fin": 4.72
+    },
+    {
+     "t": "ofrezcan",
+     "inicio": 4.773,
+     "fin": 5.2
+    },
+    {
+     "t": "un",
+     "inicio": 5.28,
+     "fin": 5.44
+    },
+    {
+     "t": "fondo.",
+     "inicio": 5.507,
+     "fin": 5.92
+    }
+   ]
+  }
+ ]
+}

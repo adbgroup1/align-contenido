@@ -17,3 +17,4 @@ export * from "./documental";
 export * from "./ticket";
 export * from "./split";
 export * from "./grafica";
+export * from "./rpg";

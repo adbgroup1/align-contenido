@@ -333,6 +333,18 @@
    "leccion": "si",
    "cta": "no",
    "fecha": "2026-12-02"
+  },
+  {
+   "id": "W50-06",
+   "estilo": "meme",
+   "formato": "situacion",
+   "cierre": "silencio",
+   "pista": "quiet-courtyard.mp3",
+   "tema": "general",
+   "materia": "vida",
+   "leccion": "no",
+   "cta": "no",
+   "fecha": "2026-12-02"
   }
  ]
 }

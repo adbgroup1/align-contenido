@@ -1,0 +1,15 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "compa", "tu": "compa", "mama": "mama", "tia": "tia", "primo": "compa", "abuelita": "abuelita" },
+ "escenas": [
+  { "id": "hook", "personaje": "tu", "texto": "[proud] Me subieron el sueldo." },
+  { "id": "licenciado", "personaje": "mama", "texto": "[crying] ¡Mi hijo ya es licenciado!" },
+  { "id": "casa", "personaje": "abuelita", "texto": "¿Ya se casa?" },
+  { "id": "casita", "personaje": "tia", "texto": "[sweetly] ¿Y para cuándo la casita, mijo?" },
+  { "id": "primo", "personaje": "primo", "texto": "[mischievously] Carnal… ¿y si me prestas nomás tantito?" },
+  { "id": "cuanto", "personaje": "mama", "texto": "¿Y cuánto te subieron?" },
+  { "id": "trescientos", "personaje": "tu", "texto": "Trescientos." },
+  { "id": "dia", "personaje": "tia", "texto": "¿Al día?" },
+  { "id": "mes", "personaje": "tu", "texto": "[sheepish] Al mes." }
+ ]
+}

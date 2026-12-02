@@ -1,0 +1,266 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "ewn5JTa3lNPY8QVuZJi6",
+ "reparto": {
+  "narrador": "compa",
+  "tu": "compa",
+  "mama": "mama",
+  "tia": "tia",
+  "primo": "compa",
+  "abuelita": "abuelita"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "tu",
+   "texto": "Me subieron el sueldo.",
+   "archivo": "hook.mp3",
+   "segundos": 2.115918,
+   "palabras": [
+    {
+     "t": "Me",
+     "inicio": 0.133,
+     "fin": 0.16
+    },
+    {
+     "t": "subieron",
+     "inicio": 0.24,
+     "fin": 0.88
+    },
+    {
+     "t": "el",
+     "inicio": 0.907,
+     "fin": 0.96
+    },
+    {
+     "t": "sueldo.",
+     "inicio": 1.067,
+     "fin": 2.08
+    }
+   ]
+  },
+  {
+   "id": "licenciado",
+   "personaje": "mama",
+   "texto": "¡Mi hijo ya es licenciado!",
+   "archivo": "licenciado.mp3",
+   "segundos": 2.76898,
+   "palabras": [
+    {
+     "t": "¡Mi",
+     "inicio": 0.293,
+     "fin": 0.48
+    },
+    {
+     "t": "hijo",
+     "inicio": 0.544,
+     "fin": 0.8
+    },
+    {
+     "t": "ya",
+     "inicio": 0.88,
+     "fin": 1.04
+    },
+    {
+     "t": "es",
+     "inicio": 1.067,
+     "fin": 1.12
+    },
+    {
+     "t": "licenciado!",
+     "inicio": 1.2,
+     "fin": 2.72
+    }
+   ]
+  },
+  {
+   "id": "casa",
+   "personaje": "abuelita",
+   "texto": "¿Ya se casa?",
+   "archivo": "casa.mp3",
+   "segundos": 1.149388,
+   "palabras": [
+    {
+     "t": "¿Ya",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "se",
+     "inicio": 0.32,
+     "fin": 0.48
+    },
+    {
+     "t": "casa?",
+     "inicio": 0.56,
+     "fin": 1.12
+    }
+   ]
+  },
+  {
+   "id": "casita",
+   "personaje": "tia",
+   "texto": "¿Y para cuándo la casita, mijo?",
+   "archivo": "casita.mp3",
+   "segundos": 2.194286,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0.06,
+     "fin": 0.08
+    },
+    {
+     "t": "para",
+     "inicio": 0.128,
+     "fin": 0.32
+    },
+    {
+     "t": "cuándo",
+     "inicio": 0.373,
+     "fin": 0.64
+    },
+    {
+     "t": "la",
+     "inicio": 0.667,
+     "fin": 0.72
+    },
+    {
+     "t": "casita,",
+     "inicio": 0.8,
+     "fin": 1.36
+    },
+    {
+     "t": "mijo?",
+     "inicio": 1.4,
+     "fin": 2.16
+    }
+   ]
+  },
+  {
+   "id": "primo",
+   "personaje": "primo",
+   "texto": "Carnal… ¿y si me prestas nomás tantito?",
+   "archivo": "primo.mp3",
+   "segundos": 5.250612,
+   "palabras": [
+    {
+     "t": "Carnal…",
+     "inicio": 0.496,
+     "fin": 1.52
+    },
+    {
+     "t": "¿y",
+     "inicio": 1.68,
+     "fin": 1.92
+    },
+    {
+     "t": "si",
+     "inicio": 1.973,
+     "fin": 2.08
+    },
+    {
+     "t": "me",
+     "inicio": 2.133,
+     "fin": 2.24
+    },
+    {
+     "t": "prestas",
+     "inicio": 2.347,
+     "fin": 3.2
+    },
+    {
+     "t": "nomás",
+     "inicio": 3.32,
+     "fin": 4.16
+    },
+    {
+     "t": "tantito?",
+     "inicio": 4.256,
+     "fin": 5.2
+    }
+   ]
+  },
+  {
+   "id": "cuanto",
+   "personaje": "mama",
+   "texto": "¿Y cuánto te subieron?",
+   "archivo": "cuanto.mp3",
+   "segundos": 1.306122,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "cuánto",
+     "inicio": 0.187,
+     "fin": 0.48
+    },
+    {
+     "t": "te",
+     "inicio": 0.507,
+     "fin": 0.56
+    },
+    {
+     "t": "subieron?",
+     "inicio": 0.62,
+     "fin": 1.28
+    }
+   ]
+  },
+  {
+   "id": "trescientos",
+   "personaje": "tu",
+   "texto": "Trescientos.",
+   "archivo": "trescientos.mp3",
+   "segundos": 1.227755,
+   "palabras": [
+    {
+     "t": "Trescientos.",
+     "inicio": 0,
+     "fin": 1.2
+    }
+   ]
+  },
+  {
+   "id": "dia",
+   "personaje": "tia",
+   "texto": "¿Al día?",
+   "archivo": "dia.mp3",
+   "segundos": 1.149388,
+   "palabras": [
+    {
+     "t": "¿Al",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "día?",
+     "inicio": 0.26,
+     "fin": 0.64
+    }
+   ]
+  },
+  {
+   "id": "mes",
+   "personaje": "tu",
+   "texto": "Al mes.",
+   "archivo": "mes.mp3",
+   "segundos": 1.802449,
+   "palabras": [
+    {
+     "t": "Al",
+     "inicio": 0.288,
+     "fin": 0.32
+    },
+    {
+     "t": "mes.",
+     "inicio": 0.5,
+     "fin": 1.76
+    }
+   ]
+  }
+ ]
+}

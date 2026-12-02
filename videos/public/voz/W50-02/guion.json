@@ -1,0 +1,41 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "pepe": "compa",
+  "mercader": "tia"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[excited] Karla y Pepe. Misma lana: cincuenta mil pesos."
+  },
+  {
+   "id": "pocion",
+   "personaje": "mercader",
+   "texto": "[mischievously] ¡La poción más popular, joven! Nomás dos por ciento al año."
+  },
+  {
+   "id": "trago",
+   "personaje": "pepe",
+   "texto": "[laughs] ¿Dos por ciento? Ni se siente, güey."
+  },
+  {
+   "id": "niveles",
+   "texto": "Nivel cinco…"
+  },
+  {
+   "id": "wow",
+   "texto": "[dramatic] Nivel veinte. Karla: ciento setenta y seis mil. Pepe: ciento treinta y dos mil."
+  },
+  {
+   "id": "sintio",
+   "personaje": "pepe",
+   "texto": "[sighs] Sí se sintió… y encima le di cinco estrellas."
+  },
+  {
+   "id": "cierre",
+   "texto": "Lo único distinto fue la comisión. Guarda esta partida para cuando te ofrezcan un fondo."
+  }
+ ]
+}
