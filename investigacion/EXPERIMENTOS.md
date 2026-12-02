@@ -16,15 +16,17 @@
 
 ## Estado (lo reescribe Resultados cada día)
 
-*Actualizado: 1 dic 2026 (Resultados). Mediana de Instagram con 9 reels previos: 209 vistas; umbral VIRAL (×5) = 1.045. **Siguen VIRAL: W49-01 «4 fugas» (28 nov): 1.472 vistas (7,0× la mediana), 8 guardados, 69,0 % pasa de 3 s; W49-04 «Juicio al gimnasio» (27 nov): 1.420 (6,8×), 18,5 s, 68,8 %.** Sin VIRAL nuevo hoy. Anterior: 30 nov.*
+*Actualizado: 2 dic 2026 (Resultados). Mediana de Instagram con 9 reels previos: 209 vistas; umbral VIRAL (×5) = 1.045. **VIRAL nuevo: «Ana y Pablo +200 €» (30 nov): 1.199 vistas (5,7× la mediana; subió de 545 a 1.199 en un día), 68,4 % pasa de 3 s, 15,8 s, 2 guardados.** Siguen VIRAL: W49-01 «4 fugas» 1.474 (7,0×, 8 guardados, 68,9 %) y W49-04 «Juicio al gimnasio» 1.420 (6,8×, 18,4 s, 68,8 %). Anterior: 1 dic.*
 
-**Lo nuevo:** los dos reels de euros que seguían a los virales NO flojean: «Ana y Pablo +200 €» (30 nov) 545 vistas (2,6×), 66,1 % pasa de 3 s, 14,5 s; Tomasa (29 nov) pasó de 247 a 454 vistas en un día (2,2×, 65,6 %). Los 4 últimos reels de la cuenta (28–30 nov) están por encima de 450 y los 4 con 65–69 % pasa de 3 s: hay un efecto cuenta (más alcance desde el 27 nov) además del formato. **Se retira el MATAR de «euros/España» como regla general** (ver abajo): lo que pierde son los ganchos de concepto, no los euros. Sigue habiendo 0 compartidos y 1 comentario fijo en todos; los guardados solo salen con CTA de guardar («4 fugas»). YouTube por vídeo: sin dato. Pendientes de medir: W49-15 hormigas (1 dic) y W49-17 intercambio (2 dic).
+**Lo nuevo:** tres virales seguidos en 4 días (27–30 nov) y los tres con 68–69 % pasa de 3 s, frente al 32–35 % de los ganchos de concepto de W47. «Ana y Pablo» (dos personajes + cifra comparada, en €) confirma que el euro no es el problema y que el efecto cuenta sigue vivo. **Pero «hormigas» (W49-15, 1 dic, fábula en pesos) arranca flojo: 166 vistas a <1 día (0,8×), 60,3 % pasa de 3 s**; remedir mañana (Tomasa subió de 247 a 454 en un día, así que no se mata aún; indicio contra H13 si se queda <300). Sigue habiendo 0 compartidos y 1 comentario fijo en todos; guardados solo con CTA de guardar («4 fugas» 8, «Ana y Pablo» 2). YouTube por vídeo: sin dato. Pendiente: W49-17 intercambio (2 dic).
 
 ### ESCALAR (hacer más, con variaciones)
 - **Historia con personaje + situación-juicio/cuenta absurda (W49-04):** 1.409 vistas, 7,7× la mediana, 18,5 s y 68,8 % pasa de 3 s. Con 1 vídeo es indicio fuerte (diferencia >2×, vale para decidir). Repetir con otro objeto cotidiano y con pesos (H9, H15, H19). Apoyo: W49-03 (personajes) 293 vistas, 68,1 % pasa de 3 s.
 - **REPETIR: CTA que provoque compartir/comentar.** Ninguno de los 7 reels pasa de 1 comentario ni de 1 compartido: el problema no es el alcance sino la acción.
 
 - **Explicativo con lista numerada y CTA de guardar («4 fugas», W49-01):** 1.470 vistas (7,3×), 8 guardados, 69,0 % pasa de 3 s, 13,3 s. Indicio fuerte (1 vídeo, >2×). Probar ya: «3 gastos que no ves» con pesos y CTA de guardar; mismo guion con personaje (H9).
+
+- **Comparación de dos personajes con cifra «un año después» (Ana y Pablo +200 €):** 1.199 vistas, 5,7× la mediana, 68,4 % pasa de 3 s, 15,8 s. Indicio fuerte (1 vídeo, >2×). Variaciones ya: la misma comparación en pesos (quincena +$500 / aguinaldo), con tres finales, y con CTA de guardar (H18, H9).
 
 ### Indicios (hay que repetirlos para confirmar)
 - **A/B en pantalla partida con una decisión de edad** («¿Empezar a los 25 o a los 35?»). W47-02: 207 vistas,
@@ -98,6 +100,7 @@
 
 | Fecha | Hipótesis | Veredicto | Evidencia |
 |---|---|---|---|
+| 2 dic | Comparación de dos personajes con cifra (Ana y Pablo) | ESCALAR (indicio fuerte) | 1.199 vistas, 5,7× mediana 209, 68,4 % pasa de 3 s, 15,8 s; tercer VIRAL |
 | 1 dic | «Euros/España = MATAR» | RETIRADO | Tomasa 454 vistas (2,2×, 65,6 %) y Ana y Pablo 545 (2,6×, 66,1 %) frente a mediana 209; «4 fugas» (€) 1.472 |
 | 30 nov | CTA de guardar + lista (H3) | ESCALAR (indicio) | W49-01: 8 guardados (el resto de reels: 0–1), 1.470 vistas 7,3× mediana 201, 69,0 % pasa de 3 s |
 | 29 nov | H9 / personaje | ESCALAR (indicio fuerte) | W49-04: 1.409 vistas (7,7× mediana 182,5), 18,5 s, 68,8 % pasa de 3 s; W49-03 293 vistas, 68,1 % |
