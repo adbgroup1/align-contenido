@@ -75,7 +75,7 @@ const Panel: React.FC<{ x: number; nombre: string; color: string; lana: number; 
         <BarraPixel x={0} y={0} w={330} valor={Math.min(1, lana / MAX)} color={color} parpadea={parpadea} />
       </div>
       {comision && t >= comision.en ? (
-        <div style={{ display: "inline-block", marginTop: 6, background: RPG.noche, border: `4px solid ${comision.color}`, padding: "6px 10px", fontFamily: FR.pixel, fontSize: 20, color: comision.color }}>{comision.texto}</div>
+        <div style={{ display: "inline-block", marginTop: 6, background: RPG.noche, border: `4px solid ${comision.color}`, padding: "2px 10px", fontFamily: FR.vt, fontSize: 36, color: comision.color }}>{comision.texto}</div>
       ) : null}
     </div>
   );
@@ -136,8 +136,8 @@ const Mundo: React.FC<{ nivel: number; karla: number; pepe: number; estado?: Est
     <>
       <FondoRPG sueloY={SUELO} />
       <Hud nivel={nivel} />
-      <Panel x={100} nombre="P1 KARLA" color={RPG.morado} lana={karla} entra={entra[0]} comision={comisiones !== undefined ? { texto: "COMISIÓN −0.5 %", en: comisiones, color: RPG.texto } : undefined} />
-      <Panel x={610} nombre="P2 PEPE" color={verde ? RPG.veneno : RPG.naranja} lana={pepe} entra={entra[1]} parpadea={pepeParpadea} comision={estado.envenenado !== undefined ? { texto: "COMISIÓN −2 %/AÑO", en: estado.envenenado, color: RPG.veneno } : undefined} />
+      <Panel x={100} nombre="P1 KARLA" color={RPG.morado} lana={karla} entra={entra[0]} comision={comisiones !== undefined ? { texto: "COMISIÓN -0.5 %", en: comisiones, color: RPG.texto } : undefined} />
+      <Panel x={610} nombre="P2 PEPE" color={verde ? RPG.veneno : RPG.naranja} lana={pepe} entra={entra[1]} parpadea={pepeParpadea} comision={estado.envenenado !== undefined ? { texto: "COMISIÓN -2 %/AÑO", en: estado.envenenado, color: RPG.veneno } : undefined} />
       <Mascota cx={KX} cuerpo={RPG.morado} lazo semilla={0} />
       {karlaCafe ? <Cafe /> : null}
       <Mascota cx={PEX} cuerpo={verde ? "#7BC86C" : RPG.naranja} cara={estado.cara} semilla={1.3} />
@@ -181,7 +181,7 @@ const Hook: React.FC<{ voz: EscenaVoz }> = ({ voz }) => {
       <Mundo nivel={0} karla={cuenta(2.3)} pepe={cuenta(2.3)} entra={[0.15, 0.6]} />
       <div style={{ position: "absolute", left: 90, right: 120, top: 320, textAlign: "center", fontFamily: FR.pixel, lineHeight: 1.35 }}>
         <div style={{ fontSize: 46, color: RPG.texto, textShadow: `5px 5px 0 ${RPG.noche}` }}>MISMA LANA.</div>
-        <div style={{ fontSize: 40, color: RPG.veneno, textShadow: `5px 5px 0 ${RPG.noche}` }}>UNO ESTÁ ENVENENADO</div>
+        <div style={{ fontSize: 40, color: RPG.veneno, textShadow: `5px 5px 0 ${RPG.noche}` }}>UNO ESTA ENVENENADO</div>
       </div>
       <div style={{ position: "absolute", left: sobre - 52, top: SUELO - 12 * PX - 120 }}>
         <Sprite m={CALAVERA} paleta={{ G: RPG.veneno, K: RPG.noche }} x={0} y={0} px={13} />
@@ -208,10 +208,10 @@ const Pocion: React.FC<{ voz: EscenaVoz }> = ({ voz }) => {
         <div style={{ position: "absolute", left: -10, top: 0, width: 160, height: 160, background: `radial-gradient(circle, ${RPG.veneno}66, transparent 70%)` }} />
         <Sprite m={POCION} paleta={{ W: RPG.texto, B: RPG.noche, L: RPG.veneno }} x={20} y={20} px={14} />
       </div>
-      <div style={{ position: "absolute", left: 90, right: 120, top: 330, textAlign: "center" }}>
-        <div style={{ display: "inline-block", background: RPG.caja, border: `6px solid ${RPG.oro}`, padding: "14px 20px", fontFamily: FR.pixel, fontSize: 30, color: RPG.oro, lineHeight: 1.5 }}>
-          ★★★★★ LA MÁS POPULAR
-          <div style={{ fontSize: 34, color: RPG.veneno, opacity: s2, scale: String(0.6 + 0.4 * s2) }}>{t > 3.0 ? "COMISIÓN: 2 %/AÑO" : " "}</div>
+      <div style={{ position: "absolute", left: 90, right: 120, top: 296, textAlign: "center" }}>
+        <div style={{ display: "inline-block", background: RPG.caja, border: `6px solid ${RPG.oro}`, padding: "8px 20px", fontFamily: FR.pixel, fontSize: 28, color: RPG.oro, lineHeight: 1.3 }}>
+          ★★★★★ LA MAS POPULAR
+          <div style={{ fontFamily: FR.vt, fontSize: 60, color: RPG.veneno, opacity: s2, scale: String(0.6 + 0.4 * s2) }}>{t > 3.0 ? "COMISIÓN: 2 %/AÑO" : " "}</div>
         </div>
       </div>
       <CajaDialogo palabras={voz.palabras} quien="MERCADER" color="#C084FC" />
@@ -234,7 +234,7 @@ const Trago: React.FC<{ voz: EscenaVoz }> = ({ voz }) => {
       <Sprite m={MERCADER} paleta={{ H: "#5D275D", S: RPG.noche, Y: RPG.oro, G: RPG.oro }} x={mx} y={SUELO - 13 * 16} px={16} flip />
       {t < 0.9 ? <Sprite m={POCION} paleta={{ W: RPG.texto, B: RPG.noche, L: RPG.veneno }} x={px} y={py} px={14} style={{ rotate: `${k * 160}deg` }} /> : null}
       <AbsoluteFill style={{ background: RPG.veneno, opacity: flash }} />
-      <NumeroFlotante texto="−2 %/AÑO" en={1.1} x={PEX} y={SUELO - 12 * PX - 60} color={RPG.veneno} />
+      <NumeroFlotante texto="-2 %/ANO" en={1.1} x={PEX} y={SUELO - 12 * PX - 60} color={RPG.veneno} />
       <CajaDialogo palabras={voz.palabras} quien="PEPE" color={RPG.naranja} />
       <Sfx8 s="veneno" en={0.95} volumen={0.45} />
     </Escena>
@@ -261,11 +261,11 @@ const Niveles: React.FC<{ voz: EscenaVoz }> = ({ voz }) => {
       <AbsoluteFill style={{ background: `rgba(26,28,44,${0.55 * k})` }} />
       <div style={{ position: "absolute", left: 0, right: 0, top: 300, textAlign: "center", fontFamily: FR.pixel, fontSize: 84, color: RPG.oro, opacity: k, scale: String(0.8 + 0.2 * k), textShadow: `6px 6px 0 ${RPG.noche}` }}>
         NIVEL {n}
-        <div style={{ fontSize: 30, color: RPG.texto, marginTop: 20 }}>AÑO {n}</div>
+        <div style={{ fontFamily: FR.vt, fontSize: 56, color: RPG.texto, marginTop: 14 }}>AÑO {n}</div>
       </div>
       {NIVELES.map(([s]) => (
         <React.Fragment key={s}>
-          <NumeroFlotante texto="−2 %" en={s + 0.3} x={PEX} y={SUELO - 12 * PX - 30} color={RPG.vida} size={48} />
+          <NumeroFlotante texto="-2 %" en={s + 0.3} x={PEX} y={SUELO - 12 * PX - 30} color={RPG.vida} size={48} />
           <Sfx8 s="nivel" en={s} volumen={0.3} />
           <Sfx8 s="golpe" en={s + 0.3} volumen={0.45} />
         </React.Fragment>
@@ -288,8 +288,8 @@ const Wow: React.FC<{ voz: EscenaVoz }> = ({ voz }) => {
       <div style={{ position: "absolute", left: 0, right: 0, top: 300, textAlign: "center", fontFamily: FR.pixel, fontSize: 84, color: RPG.oro, opacity: banner, textShadow: `6px 6px 0 ${RPG.noche}` }}>NIVEL 20</div>
       {t > 5.7 ? (
         <div style={{ position: "absolute", left: 0, right: 0, top: 290, textAlign: "center", scale: String(d) }}>
-          <div style={{ display: "inline-block", background: RPG.noche, border: `8px solid ${RPG.vida}`, padding: "18px 26px", fontFamily: FR.pixel, fontSize: 64, color: RPG.vida, textShadow: `4px 4px 0 #000` }}>−$43,517</div>
-          <div style={{ fontFamily: FR.pixel, fontSize: 24, color: RPG.texto, marginTop: 14 }}>MISMO DINERO · 20 AÑOS</div>
+          <div style={{ display: "inline-block", background: RPG.noche, border: `8px solid ${RPG.vida}`, padding: "18px 26px", fontFamily: FR.pixel, fontSize: 64, color: RPG.vida, textShadow: `4px 4px 0 #000` }}>-$43,517</div>
+          <div style={{ fontFamily: FR.vt, fontSize: 48, color: RPG.texto, marginTop: 10 }}>MISMO DINERO · 20 AÑOS</div>
         </div>
       ) : null}
       <CajaDialogo palabras={voz.palabras} quien="★ JUEGO" />
@@ -306,7 +306,7 @@ const Sintio: React.FC<{ voz: EscenaVoz }> = ({ voz }) => {
   return (
     <Escena sonidoEntrada="swoosh">
       <Mundo nivel={20} karla={176182} pepe={132665} comisiones={0} estado={{ cara: "mareo", envenenado: -5 }} karlaCafe nota />
-      <div style={{ position: "absolute", left: 90, right: 120, top: 360, textAlign: "center", fontFamily: FR.pixel, fontSize: 56, color: RPG.veneno, scale: String(s), textShadow: `5px 5px 0 ${RPG.noche}` }}>«SÍ SE SINTIÓ»</div>
+      <div style={{ position: "absolute", left: 90, right: 120, top: 360, textAlign: "center", fontFamily: FR.vt, fontSize: 120, color: RPG.veneno, scale: String(s), textShadow: `5px 5px 0 ${RPG.noche}` }}>«SÍ SE SINTIÓ»</div>
       {/* poción vacía tirada */}
       <Sprite m={POCION} paleta={{ W: RPG.texto, B: RPG.noche, L: RPG.caja }} x={PEX + 120} y={SUELO - 90} px={10} style={{ rotate: "90deg" }} />
       {/* cinco estrellitas sobre la cabeza */}

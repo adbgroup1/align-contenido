@@ -345,6 +345,18 @@
    "leccion": "no",
    "cta": "no",
    "fecha": "2026-12-02"
+  },
+  {
+   "id": "W50-02",
+   "estilo": "rpg",
+   "formato": "ab",
+   "cierre": "guardar",
+   "pista": "tech-synthpop.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-02"
   }
  ]
 }

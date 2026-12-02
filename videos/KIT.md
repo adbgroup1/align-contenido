@@ -43,7 +43,7 @@ uno) y algunas voces dejan el vídeo a -18/-20 LUFS. El script rehace esos fotog
 **Ojo (26 nov):** el fallo también puede borrar **un solo elemento** unos fotogramas sueltos (en W49-20 parpadeaba una caja con
 `drop-shadow`), y eso el script no lo detecta. Mira una tira de fotogramas seguidos de cada escena; si algo parpadea,
 renderiza ese tramo con `--frames=<a>-<b> --concurrency=1` y sustituye esos fotogramas (o el vídeo entero con `--concurrency=2`).
-Efectos extra propios (trompetas, bombo, sirena, cumbia, pitido, rebobinado, acorde, claxon): `bash scripts/sfx-extra.sh`
+Efectos extra propios (trompetas, bombo, sirena, cumbia, pitido, rebobinado, acorde, claxon; grillos para el silencio incómodo, W50-06): `bash scripts/sfx-extra.sh`
 → `public/sfx/extra/`. La clave de ElevenLabs no tiene permiso de efectos de sonido (26 nov).
 
 ```
@@ -196,7 +196,8 @@ Un **estilo** es la piel entera del vídeo: fondo, tipografía, subtítulos, son
 | `cinetica` | `Cinetica` (palabra a palabra, fondos planos, `resalta`) | rants, listas rápidas, «matemáticas de quincena» | `ninguno` (ya es el texto) | W49-28 |
 | `meme` | `Meme` (franja blanca con texto + reacción debajo) | «yo cuando…», reacciones | `ninguno` | — |
 | `notas` | `Notas` (se escribe sola, casillas, tachones) | listas, planes, presupuestos | `ninguno` | — |
-| `libreta` | `HojaLibreta`, `Manuscrito`, `Trazo`, `CirculoMano` | cuentas a mano, «te lo explico como a mi abuelita» | `limpio` | — |
+| `libreta` | `HojaLibreta`, `Manuscrito`, `Trazo`, `CirculoMano`; variante pizarrón: `Pizarron` (pizarrón verde con marco, restos de borrado y bandeja; `x`,`y`,`w`,`h`, lo de dentro con color `GIS`) | cuentas a mano, «te lo explico como a mi abuelita», rayitas de un juicio | `limpio` (`subY≈470`: `subY` es la distancia desde abajo) | W50-01 |
+| `rpg` | `FondoRPG` (noche pixel, pasto en `sueloY`), `Sprite` (matriz de caracteres + paleta; `MASCOTA` normal/rie/mareo/triste con `paletaMascota(color)`, `CALAVERA`, `POCION`, `ESTRELLA`, `DISQUETE`), `BarraPixel`, `NumeroFlotante`, `CajaDialogo` (ES el subtítulo: recibe `voz.palabras` de la escena y el nombre en la pestaña), `Mosaico` (transición), `Sfx8` (moneda, golpe, nivel, menu, gameover, veneno en `sfx/extra/8bit/`), paleta `RPG`, fuentes `FR.pixel` (Press Start 2P, **sin mayúsculas acentuadas ni Ñ**: para «AÑO» o «COMISIÓN» usa `FR.vt`) y `FR.vt` (VT323) | la vida como videojuego, dos jugadores, niveles = años, guardar partida | `ninguno` (la caja de diálogo) | W50-02 |
 | `documental` | `CamaraViaje` (mundo más grande que la pantalla, claves de cámara `{t,x,y,z}` con inOutCubic, sin cortes), `PersonaPlana` (cápsula + círculo, dos puntos por ojos; `bigote`, `sombrero`, `lentes`, `cuadros`, `rot` = -90 acostado, brazos en grados), `FormaPlana`, `RotuloCapitulo` (Fraunces), `NotaDoc` (fuente / «Ejemplo hipotético»), `SubtituloDoc` (Nunito en minúscula, discreto) y paleta `DOC` | cuentos y sistemas: «en este pueblo…», adónde va el dinero | `ninguno` en Montaje + `SubtituloDoc` en cada escena | W49-32 |
 | `ticket` | `Ticket` (impresora térmica; `cabecera`, `lineas` con `en` local y `tipo` linea/total/grande/sep/nota, `largoExtra` para que el papel siga saliendo, `sale` para arrancarlo, `sello`) y `SelloTicket`; fuentes `FT` (Space Mono, Archivo Black) | pruebas de un juicio, «lo que de verdad cuesta», desgloses | los del vídeo (en W49-30, `karaoke`) | W49-30 |
 | `split` | `Mitad` (arriba/abajo, 1080×960, recorta), `Divisor`, `ContadorMitad` (cifra grande con etiqueta y golpe) | A/B con dos personajes, el mismo decorado en las dos mitades | `karaoke` con `subY≈905` (encima de la franja) | W49-33 |
