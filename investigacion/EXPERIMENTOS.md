@@ -14,6 +14,10 @@
 - Con 3 o más, o con una diferencia enorme (más del doble), ya vale para decidir.
 - Se compara con la **mediana de nuestras últimas 10 publicaciones** de la misma red.
 
+**Meta actual (escalera de `GUIA.md`): 10.000 vistas en un solo vídeo.** Peldaño de 1.000 superado (27–30 nov).
+Después vienen 100.000 y 1.000.000. «Viral» ya no es el ×5 de la mediana: eso es **DESPEGA**; superar el peldaño es
+**HITO**.
+
 ## Estado (lo reescribe Resultados cada día)
 
 *Actualizado: 2 dic 2026 (Resultados). Mediana de Instagram con 9 reels previos: 209 vistas; umbral VIRAL (×5) = 1.045. **VIRAL nuevo: «Ana y Pablo +200 €» (30 nov): 1.199 vistas (5,7× la mediana; subió de 545 a 1.199 en un día), 68,4 % pasa de 3 s, 15,8 s, 2 guardados.** Siguen VIRAL: W49-01 «4 fugas» 1.474 (7,0×, 8 guardados, 68,9 %) y W49-04 «Juicio al gimnasio» 1.420 (6,8×, 18,4 s, 68,8 %). Anterior: 1 dic.*

@@ -178,6 +178,29 @@ No son reglas de viralidad: protegen a ALIGN de problemas legales y de perder cr
 8. **Sin hablar mal de nadie** (ni bancos ni «gurús» con nombre) y nada de personas reconocibles.
 9. **No se vende en el contenido:** ni curso, ni llamada, ni enlaces, mientras Andrés no diga otra cosa.
 
+## La escalera de metas (Andrés, 2 dic 2026)
+
+**Viral de verdad se mide en vistas por vídeo, no relativo a la cuenta.** Andrés: «está bien que hayamos roto la
+barrera de las 1000 vistas… pero el objetivo debe ser a corto plazo superar la barrera de las 10k, luego 100k y así
+poco a poco».
+
+| Peldaño | Vistas en un solo vídeo | Estado |
+|---|---|---|
+| 1 | 1.000 | **Superado** (27–30 nov: W49-01, W49-04, «Ana y Pablo») |
+| 2 | **10.000** | **Meta actual, a corto plazo** |
+| 3 | 100.000 | Siguiente |
+| 4 | 1.000.000 | Después |
+
+- **Todo el sistema empuja hacia el peldaño actual.** Ideas, guion y manager se preguntan con cada pieza: «¿esto
+  puede llegar a 10.000?». La nota de potencial viral se pone pensando en eso.
+- **Se cuentan las vistas de cada red por separado** (Instagram, YouTube o TikTok), no sumadas.
+- **Al superar un peldaño:** Resultados lo marca como **HITO** en `EXPERIMENTOS.md`, manda correo a Andrés, apunta qué
+  tenía ese vídeo y sube la meta al siguiente peldaño (en esta tabla y en el tablero). Andrés no tiene que hacer nada.
+- **El ×5 de la mediana sigue existiendo, pero se llama «DESPEGA»:** sirve para ver qué funciona mejor que lo nuestro
+  de siempre. No es la meta.
+- **Para llegar a 10.000 hace falta que nos compartan.** Hasta hoy (2 dic) los virales tienen 0 compartidos: el
+  alcance viene solo del algoritmo. Compartidos y envíos por 1.000 vistas son la cifra a vigilar junto a las vistas.
+
 ## El bucle de viralidad (lo hacen todos los agentes)
 
 El tablero del bucle es **`investigacion/EXPERIMENTOS.md`**. Lo leen todos y cada agente escribe su parte:
