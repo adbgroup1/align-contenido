@@ -31,6 +31,8 @@
 - **Comparación de dos personajes con cifra «un año después» (Ana y Pablo +200 €):** 1.199 vistas, 5,7× la mediana, 68,4 % pasa de 3 s, 15,8 s. Indicio fuerte (1 vídeo, >2×). Variaciones ya: la misma comparación en pesos (quincena +$500 / aguinaldo), con tres finales, y con CTA de guardar (H18, H9).
 
 ### Indicios (hay que repetirlos para confirmar)
+- **Tema caliente: fraude del «aguinaldo adelantado» (correos/mensajes de phishing antes del 20 dic, plazo legal del aguinaldo). Gancho: «cómo saber si tu aviso de aguinaldo es falso» + qué hacer (sin nombrar marcas) (caduca el 20 dic 2026).** Fuente: Short de Neuron/Covalto (19 nov, ciberseguridad); sin nota de prensa verificada: verificar con Condusef antes de afirmar cifras. Inflación de noviembre: INEGI la publica el 9 dic (aún sin dato). (2 dic, tarde)
+
 - **A/B en pantalla partida con una decisión de edad** («¿Empezar a los 25 o a los 35?»). W47-02: 207 vistas,
   12,5 s de tiempo medio visto y el 56,3 % pasa de los 3 s, frente al 31–34 % de W47-01 y W47-03. **Repetir con
   otro tema esta semana.**
