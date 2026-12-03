@@ -1,0 +1,51 @@
+{
+ "id": "G_d8klNDc18",
+ "url": "https://www.youtube.com/shorts/G_d8klNDc18",
+ "fuente": "claude",
+ "titulo": "MSI con aguinaldo: $2,400 al mes #shorts",
+ "canal": "Dinero en Fast",
+ "vistas": 145,
+ "suscriptores": 20,
+ "ratio": 7.2,
+ "duracion_s": 49,
+ "formato": "explicativo con cifra",
+ "nicho": "finanzas MX MSI",
+ "mexico": true,
+ "hook": {
+  "texto_y_visual_0_3s": "«MSI con aguinaldo: $2,400 al mes» (título); descripción: «son $28,800 de sueldo ya comprometido» (por título, descripción, miniatura; sin verlo)",
+  "tecnica": "sin dato",
+  "por_que_engancha": "145 vistas, 20 subs: la cifra '28,800 comprometido' es buen giro pero sin formato no sale de la burbuja."
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "no"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [],
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "explicativo",
+ "jerga": "sin dato",
+ "idea_para_ALIGN": "Probar 'meses sin intereses' = sueldo comprometido con contador de meses que se llena de cadenas.",
+ "apto_align": true
+}
