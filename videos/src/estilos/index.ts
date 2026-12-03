@@ -18,3 +18,4 @@ export * from "./ticket";
 export * from "./split";
 export * from "./grafica";
 export * from "./rpg";
+export * from "./ranking";

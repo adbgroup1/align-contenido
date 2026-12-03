@@ -357,6 +357,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-02"
+  },
+  {
+   "id": "W50-03",
+   "estilo": "ranking",
+   "formato": "ranking",
+   "cierre": "comentario",
+   "pista": "sunlight.mp3",
+   "tema": "mexico",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-03"
   }
  ]
 }

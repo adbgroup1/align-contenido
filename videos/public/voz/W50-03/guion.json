@@ -1,0 +1,52 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "abuelita": "abuelita",
+  "primo": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "abuelita",
+   "texto": "[outraged] ¡Ni se te ocurra ponerlo abajo!"
+  },
+  {
+   "id": "colchon",
+   "texto": "[teasing] Perdón, abue. El colchón: C."
+  },
+  {
+   "id": "cochinito",
+   "texto": "El cochinito: C, hasta que alguien lo rompe."
+  },
+  {
+   "id": "tanda",
+   "texto": "La tanda: B. Rendimiento cero, y eso si no eres el número diez."
+  },
+  {
+   "id": "a",
+   "texto": "Lo que te pague más que la inflación: A. Ojo, con su riesgo."
+  },
+  {
+   "id": "dato",
+   "texto": "Porque con la inflación, diez mil pesos quietos valen nueve mil seiscientos en un año."
+  },
+  {
+   "id": "f",
+   "texto": "[whispers] Y en la F…"
+  },
+  {
+   "id": "primo",
+   "texto": "«Se lo presté a mi primo»."
+  },
+  {
+   "id": "viernes",
+   "personaje": "primo",
+   "texto": "[mischievously] ¡El viernes sin falta, carnal!"
+  },
+  {
+   "id": "cta",
+   "texto": "¿En qué tier está tu lana? Sin mentir."
+  }
+ ]
+}
