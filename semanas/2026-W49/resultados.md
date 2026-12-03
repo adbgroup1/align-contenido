@@ -14,3 +14,18 @@
 - Mediana IG de los 9 reels previos a Ana y Pablo: 209; umbral VIRAL ×5 = 1.045. **Ana y Pablo = 5,7× → VIRAL nuevo (correo enviado).** Pasó de 545 a 1.199 vistas en un día.
 - Hormigas (W49-15) a <1 día: 166 vistas, 0,8× la mediana, 60,3 % pasa de 3 s: por ahora flojo, remedir mañana. W49-17 (2 dic 13:30 MX) aún no sale.
 - Retención %, seguidores ganados, compartidos (0) y YouTube por vídeo: sin dato.
+
+## Medida 3 dic 2026 (jueves) · Instagram Reels (Metricool)
+| ID | Subida (MX) | Vistas | Alcance | Likes | Coment. | Guard. | Comp. | Tiempo medio (s) | Pasa 3 s % |
+|---|---|---|---|---|---|---|---|---|---|
+| W49-01 4 fugas (≈5 d) | 28 nov | 1.476 | 1.330 | 34 | 1 | 8 | 0 | 13,3 | 68,9 |
+| W49-04 Juicio al gimnasio (≈6 d) | 27 nov | 1.421 | 1.232 | 24 | 1 | 1 | 0 | 18,4 | 68,7 |
+| Ana y Pablo +200 € (≈3 d) | 30 nov | 1.202 | 1.066 | 26 | 1 | 2 | 0 | 15,8 | 68,5 |
+| Tomasa y la inflación (≈4 d) | 29 nov | 458 | 392 | 6 | 1 | 0 | 0 | 12,9 | 65,1 |
+| W49-03 Tres ardillas (≈7 d) | 26 nov | 301 | 276 | 10 | 1 | 0 | 0 | 14,8 | 68,0 |
+| W49-15 Gastos hormiga (≈2 d) | 1 dic | 178 | 148 | 3 | 1 | 0 | 0 | 11,2 | 61,0 |
+| W49-17 Intercambio $300 (<1 d) | 2 dic | 151 | 123 | 4 | 1 | 0 | 0 | 10,1 | 62,8 |
+
+- Mediana IG de los 10 reels previos al intercambio: 255 (sorted 136, 149, 172, 178, 209, 301, 458, 1.202, 1.421, 1.476); umbral DESPEGA ×5 = 1.275. Nada nuevo lo pasa (Ana y Pablo ya estaba marcado con la mediana anterior; sigue en 1.202).
+- Hormigas: 178 a ≈2 d (0,7× la mediana), casi no crece (166 → 178). Intercambio: 151 a <1 d (0,6×), 62,8 %. Las dos fábulas/historias en pesos no repiten el 68 % de los reels de 26–30 nov.
+- Sin dato: retención %, seguidores ganados, compartidos (0 en todos) y YouTube por vídeo.
