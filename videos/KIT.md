@@ -202,9 +202,11 @@ Un **estilo** es la piel entera del vídeo: fondo, tipografía, subtítulos, son
 | `ticket` | `Ticket` (impresora térmica; `cabecera`, `lineas` con `en` local y `tipo` linea/total/grande/sep/nota, `largoExtra` para que el papel siga saliendo, `sale` para arrancarlo, `sello`) y `SelloTicket`; fuentes `FT` (Space Mono, Archivo Black) | pruebas de un juicio, «lo que de verdad cuesta», desgloses | los del vídeo (en W49-30, `karaoke`) | W49-30 |
 | `split` | `Mitad` (arriba/abajo, 1080×960, recorta), `Divisor`, `ContadorMitad` (cifra grande con etiqueta y golpe) | A/B con dos personajes, el mismo decorado en las dos mitades | `karaoke` con `subY≈905` (encima de la franja) | W49-33 |
 | `grafica` | `RejillaMilimetrada` (papel milimetrado oscuro), `LineaViva` (polilínea que se dibuja sola con estela y punta brillante; `relleno`, `discontinua`), `puntoEn` (dónde va la punta, para subir a alguien encima de la línea), `CifraViva` (JetBrains Mono 800), `Anotacion` (Caveat con flecha: hacen de subtítulos), `PieGrafica` (fuente / «Ejemplo hipotético», fija), `FranjasCine` y `RotuloTrailer` (Anton con zoom lento) para parodias de tráiler; paleta `GRAF`, fuente `FG.mono` | el dato es el vídeo; subidas y desplomes; tráileres | `limpio` (`subY≈440`) o las anotaciones | W49-35 |
+| `ranking` | `EstiloRanking` (tabla S/A/B/C/D o la que pases en `filas`; `fichas` con `aparece`, `cae`, `fila` —`null` = se queda en la zona como CTA—, `duda` [filas que parpadean], `cambia` {aFila, en} = se arrepiente, `tapadaHasta` = «?» que tiembla; `zoom` a una fila; `encima` para personajes y cifras), `TarjetaFicha`, `FILAS_TIER`, `GEO_TIER`, fuentes `FRK` (Lilita One, Rubik). Todo en tiempo absoluto: va en `fondoFijo` | tier lists que se discuten («¿en qué tier está tu lana?»), nunca productos ni marcas | `caja` con `subY≈412` | W50-03 |
 | `blob` | lo de antes (`Personaje`, `Escenario`, `Rotulo`…) | fábulas con personaje | `karaoke` | W49-22 |
 
-**Objetos con cara** (`objetos.tsx`): `Tarjeta`, `Aguinaldo`, `Cochinito`, `Quincena` y `Cara` (ponle cara a lo que
+**Objetos con cara** (`objetos.tsx`): `Tarjeta`, `Aguinaldo`, `Cochinito`, `Quincena`, `MamaMexicana` (chongo, aretes,
+delantal que se quita con `delantal` 1→0 y `chancla` en la mano; la Bolsa en W50-05), `Chancla` (suelta, para lanzarla) y `Cara` (ponle cara a lo que
 sea). Props: `gesto` (feliz, coqueta, sorpresa, llora, enojo, triste, malvada, neutral) y `habla` (mueve la boca).
 Siempre el mismo diseño para el mismo personaje: son la serie.
 

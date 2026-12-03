@@ -1,0 +1,16 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "ewn5JTa3lNPY8QVuZJi6", "mama": "mama", "hijo": "compa" },
+ "escenas": [
+  { "id": "hook", "personaje": "mama", "texto": "[shouting] ¿¡Otra vez me estás viendo!?" },
+  { "id": "mala", "personaje": "mama", "texto": "[annoyed] Hoy amanecí de malas, ¿y qué?" },
+  { "id": "vendo", "personaje": "hijo", "texto": "[panicking] ¡Vendo todo!" },
+  { "id": "tio", "personaje": "mama", "texto": "[outraged] ¡Ni se te ocurra! ¿Quién te crees, tu tío?" },
+  { "id": "pasa", "personaje": "mama", "texto": "[calmer] ¿Ves? Ya se me pasó. Ándale, ve a comer." },
+  { "id": "subiste", "personaje": "hijo", "texto": "[excited] ¡Ya subiste, ma!" },
+  { "id": "salo", "personaje": "mama", "texto": "[whispers] No me celebres, que me salo." },
+  { "id": "frijoles", "personaje": "mama", "texto": "[shouting] ¡Y deja de verme! Así no crece nada, igual que los frijoles." },
+  { "id": "leccion", "texto": "La bolsa sube y baja. Vender en pleno bajón puede convertir un susto en pérdida." },
+  { "id": "parte2", "personaje": "mama", "texto": "¿Quieren la parte dos? Pues coman primero." }
+ ]
+}

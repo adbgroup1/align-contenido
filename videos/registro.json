@@ -369,6 +369,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-03"
+  },
+  {
+   "id": "W50-05",
+   "estilo": "banco",
+   "formato": "sketch",
+   "cierre": "serie",
+   "pista": "long-day.mp3",
+   "tema": "mexico",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-03"
   }
  ]
 }

@@ -142,3 +142,43 @@ export const Quincena: React.FC<PropsObjeto & { lentes?: boolean }> = ({ x, y, e
     ) : null}
   </Svg>
 );
+
+/** La Chancla: el arma de la Mamá (serie «Si X fuera mexicano»). Centro en (x, y). */
+export const Chancla: React.FC<{ x: number; y: number; escala?: number; rot?: number }> = ({ x, y, escala = 1, rot = -20 }) => (
+  <Svg x={x} y={y} w={160} h={260} escala={escala} rot={rot}>
+    <path d="M80 8 C140 8 150 90 140 150 C130 220 120 252 80 252 C40 252 30 220 20 150 C10 90 20 8 80 8 Z" fill="#F97316" stroke="#111" strokeWidth={7} />
+    <path d="M80 30 C120 30 128 90 120 140 C112 200 106 228 80 228 C54 228 48 200 40 140 C32 90 40 30 80 30 Z" fill="#FDBA74" />
+    <path d="M30 120 Q80 60 130 120" stroke="#1D4ED8" strokeWidth={18} fill="none" strokeLinecap="round" />
+    <circle cx={80} cy={78} r={9} fill="#1D4ED8" />
+  </Svg>
+);
+
+/** La Mamá Mexicana (la Bolsa en W50-05): chongo, aretes, delantal y, si quieres, la chancla en la mano. */
+export const MamaMexicana: React.FC<PropsObjeto & { delantal?: number; chancla?: boolean; piel?: string }> = ({ x, y, escala = 1, gesto = "enojo", habla, rot = 0, delantal = 1, chancla = false, piel = "#E0A878" }) => (
+  <Svg x={x} y={y} w={320} h={360} escala={escala} rot={rot}>
+    {/* cuerpo */}
+    <path d="M60 360 Q60 230 160 220 Q260 230 260 360 Z" fill="#DC2626" stroke="#111" strokeWidth={7} />
+    {delantal > 0 ? (
+      <g transform={`translate(0 ${(1 - delantal) * 220}) rotate(${(1 - delantal) * 25} 160 300)`} opacity={delantal > 0.05 ? 1 : 0}>
+        <path d="M105 250 Q160 262 215 250 L228 360 L92 360 Z" fill="#FFFFFF" stroke="#111" strokeWidth={6} />
+        {[0, 1, 2].map((i) => (
+          <circle key={i} cx={130 + i * 30} cy={300 + (i % 2) * 18} r={8} fill="#F472B6" />
+        ))}
+      </g>
+    ) : null}
+    {/* chongo */}
+    <circle cx={160} cy={42} r={40} fill="#3B2416" stroke="#111" strokeWidth={6} />
+    {/* cabeza */}
+    <circle cx={160} cy={140} r={98} fill={piel} stroke="#111" strokeWidth={7} />
+    <path d="M64 120 Q90 46 160 44 Q230 46 256 120 Q210 80 160 84 Q110 80 64 120 Z" fill="#3B2416" />
+    <circle cx={60} cy={168} r={12} fill="#FBBF24" stroke="#111" strokeWidth={4} />
+    <circle cx={260} cy={168} r={12} fill="#FBBF24" stroke="#111" strokeWidth={4} />
+    <Cara x={160} y={140} escala={0.85} gesto={gesto} habla={habla} pestanas semilla={5} />
+    {chancla ? (
+      <g transform="translate(262 150) rotate(-30)">
+        <path d="M0 0 C34 0 40 50 34 84 C28 124 22 140 0 140 C-22 140 -28 124 -34 84 C-40 50 -34 0 0 0 Z" fill="#F97316" stroke="#111" strokeWidth={6} />
+        <path d="M-26 64 Q0 30 26 64" stroke="#1D4ED8" strokeWidth={11} fill="none" strokeLinecap="round" />
+      </g>
+    ) : null}
+  </Svg>
+);

@@ -1,0 +1,472 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "HxRDsm0E8jdUUrG0lqbK",
+ "reparto": {
+  "narrador": "ewn5JTa3lNPY8QVuZJi6",
+  "mama": "mama",
+  "hijo": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "mama",
+   "texto": "¿¡Otra vez me estás viendo!?",
+   "archivo": "hook.mp3",
+   "segundos": 1.959184,
+   "palabras": [
+    {
+     "t": "¿¡Otra",
+     "inicio": 0.072,
+     "fin": 0.4
+    },
+    {
+     "t": "vez",
+     "inicio": 0.46,
+     "fin": 0.64
+    },
+    {
+     "t": "me",
+     "inicio": 0.693,
+     "fin": 0.8
+    },
+    {
+     "t": "estás",
+     "inicio": 0.84,
+     "fin": 1.12
+    },
+    {
+     "t": "viendo!?",
+     "inicio": 1.173,
+     "fin": 1.92
+    }
+   ]
+  },
+  {
+   "id": "mala",
+   "personaje": "mama",
+   "texto": "Hoy amanecí de malas, ¿y qué?",
+   "archivo": "mala.mp3",
+   "segundos": 2.847347,
+   "palabras": [
+    {
+     "t": "Hoy",
+     "inicio": 0.148,
+     "fin": 0.16
+    },
+    {
+     "t": "amanecí",
+     "inicio": 0.213,
+     "fin": 0.72
+    },
+    {
+     "t": "de",
+     "inicio": 0.747,
+     "fin": 0.8
+    },
+    {
+     "t": "malas,",
+     "inicio": 0.88,
+     "fin": 1.44
+    },
+    {
+     "t": "¿y",
+     "inicio": 1.48,
+     "fin": 1.6
+    },
+    {
+     "t": "qué?",
+     "inicio": 1.68,
+     "fin": 2.8
+    }
+   ]
+  },
+  {
+   "id": "vendo",
+   "personaje": "hijo",
+   "texto": "¡Vendo todo!",
+   "archivo": "vendo.mp3",
+   "segundos": 1.48898,
+   "palabras": [
+    {
+     "t": "¡Vendo",
+     "inicio": 0.267,
+     "fin": 0.4
+    },
+    {
+     "t": "todo!",
+     "inicio": 0.496,
+     "fin": 1.44
+    }
+   ]
+  },
+  {
+   "id": "tio",
+   "personaje": "mama",
+   "texto": "¡Ni se te ocurra! ¿Quién te crees, tu tío?",
+   "archivo": "tio.mp3",
+   "segundos": 3.63102,
+   "palabras": [
+    {
+     "t": "¡Ni",
+     "inicio": 0.073,
+     "fin": 0.24
+    },
+    {
+     "t": "se",
+     "inicio": 0.32,
+     "fin": 0.48
+    },
+    {
+     "t": "te",
+     "inicio": 0.533,
+     "fin": 0.64
+    },
+    {
+     "t": "ocurra!",
+     "inicio": 0.736,
+     "fin": 1.68
+    },
+    {
+     "t": "¿Quién",
+     "inicio": 1.84,
+     "fin": 2.16
+    },
+    {
+     "t": "te",
+     "inicio": 2.213,
+     "fin": 2.32
+    },
+    {
+     "t": "crees,",
+     "inicio": 2.36,
+     "fin": 2.88
+    },
+    {
+     "t": "tu",
+     "inicio": 2.907,
+     "fin": 2.96
+    },
+    {
+     "t": "tío?",
+     "inicio": 3.08,
+     "fin": 3.6
+    }
+   ]
+  },
+  {
+   "id": "pasa",
+   "personaje": "mama",
+   "texto": "¿Ves? Ya se me pasó. Ándale, ve a comer.",
+   "archivo": "pasa.mp3",
+   "segundos": 3.395918,
+   "palabras": [
+    {
+     "t": "¿Ves?",
+     "inicio": 0.072,
+     "fin": 0.6
+    },
+    {
+     "t": "Ya",
+     "inicio": 0.667,
+     "fin": 0.8
+    },
+    {
+     "t": "se",
+     "inicio": 0.853,
+     "fin": 0.96
+    },
+    {
+     "t": "me",
+     "inicio": 0.987,
+     "fin": 1.04
+    },
+    {
+     "t": "pasó.",
+     "inicio": 1.12,
+     "fin": 1.52
+    },
+    {
+     "t": "Ándale,",
+     "inicio": 1.8,
+     "fin": 2.64
+    },
+    {
+     "t": "ve",
+     "inicio": 2.667,
+     "fin": 2.72
+    },
+    {
+     "t": "a",
+     "inicio": 2.76,
+     "fin": 2.8
+    },
+    {
+     "t": "comer.",
+     "inicio": 2.867,
+     "fin": 3.36
+    }
+   ]
+  },
+  {
+   "id": "subiste",
+   "personaje": "hijo",
+   "texto": "¡Ya subiste, ma!",
+   "archivo": "subiste.mp3",
+   "segundos": 2.037551,
+   "palabras": [
+    {
+     "t": "¡Ya",
+     "inicio": 0.072,
+     "fin": 0.16
+    },
+    {
+     "t": "subiste,",
+     "inicio": 0.24,
+     "fin": 0.96
+    },
+    {
+     "t": "ma!",
+     "inicio": 1.093,
+     "fin": 1.6
+    }
+   ]
+  },
+  {
+   "id": "salo",
+   "personaje": "mama",
+   "texto": "No me celebres, que me salo.",
+   "archivo": "salo.mp3",
+   "segundos": 2.272653,
+   "palabras": [
+    {
+     "t": "No",
+     "inicio": 0.139,
+     "fin": 0.16
+    },
+    {
+     "t": "me",
+     "inicio": 0.213,
+     "fin": 0.32
+    },
+    {
+     "t": "celebres,",
+     "inicio": 0.4,
+     "fin": 1.04
+    },
+    {
+     "t": "que",
+     "inicio": 1.06,
+     "fin": 1.12
+    },
+    {
+     "t": "me",
+     "inicio": 1.173,
+     "fin": 1.28
+    },
+    {
+     "t": "salo.",
+     "inicio": 1.36,
+     "fin": 2.24
+    }
+   ]
+  },
+  {
+   "id": "frijoles",
+   "personaje": "mama",
+   "texto": "¡Y deja de verme! Así no crece nada, igual que los frijoles.",
+   "archivo": "frijoles.mp3",
+   "segundos": 4.989388,
+   "palabras": [
+    {
+     "t": "¡Y",
+     "inicio": 0.06,
+     "fin": 0.08
+    },
+    {
+     "t": "deja",
+     "inicio": 0.16,
+     "fin": 0.48
+    },
+    {
+     "t": "de",
+     "inicio": 0.533,
+     "fin": 0.64
+    },
+    {
+     "t": "verme!",
+     "inicio": 0.72,
+     "fin": 1.28
+    },
+    {
+     "t": "Así",
+     "inicio": 1.44,
+     "fin": 1.84
+    },
+    {
+     "t": "no",
+     "inicio": 1.867,
+     "fin": 1.92
+    },
+    {
+     "t": "crece",
+     "inicio": 1.98,
+     "fin": 2.32
+    },
+    {
+     "t": "nada,",
+     "inicio": 2.416,
+     "fin": 3.28
+    },
+    {
+     "t": "igual",
+     "inicio": 3.347,
+     "fin": 3.68
+    },
+    {
+     "t": "que",
+     "inicio": 3.72,
+     "fin": 3.84
+    },
+    {
+     "t": "los",
+     "inicio": 3.88,
+     "fin": 4
+    },
+    {
+     "t": "frijoles.",
+     "inicio": 4.08,
+     "fin": 4.96
+    }
+   ]
+  },
+  {
+   "id": "leccion",
+   "personaje": "narrador",
+   "texto": "La bolsa sube y baja. Vender en pleno bajón puede convertir un susto en pérdida.",
+   "archivo": "leccion.mp3",
+   "segundos": 5.407347,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "bolsa",
+     "inicio": 0.128,
+     "fin": 0.48
+    },
+    {
+     "t": "sube",
+     "inicio": 0.52,
+     "fin": 0.72
+    },
+    {
+     "t": "y",
+     "inicio": 0.8,
+     "fin": 0.88
+    },
+    {
+     "t": "baja.",
+     "inicio": 0.96,
+     "fin": 1.76
+    },
+    {
+     "t": "Vender",
+     "inicio": 1.84,
+     "fin": 2.08
+    },
+    {
+     "t": "en",
+     "inicio": 2.107,
+     "fin": 2.16
+    },
+    {
+     "t": "pleno",
+     "inicio": 2.187,
+     "fin": 2.4
+    },
+    {
+     "t": "bajón",
+     "inicio": 2.46,
+     "fin": 2.88
+    },
+    {
+     "t": "puede",
+     "inicio": 2.947,
+     "fin": 3.28
+    },
+    {
+     "t": "convertir",
+     "inicio": 3.32,
+     "fin": 3.68
+    },
+    {
+     "t": "un",
+     "inicio": 3.707,
+     "fin": 3.76
+    },
+    {
+     "t": "susto",
+     "inicio": 3.84,
+     "fin": 4.32
+    },
+    {
+     "t": "en",
+     "inicio": 4.347,
+     "fin": 4.4
+    },
+    {
+     "t": "pérdida.",
+     "inicio": 4.48,
+     "fin": 5.36
+    }
+   ]
+  },
+  {
+   "id": "parte2",
+   "personaje": "mama",
+   "texto": "¿Quieren la parte dos? Pues coman primero.",
+   "archivo": "parte2.mp3",
+   "segundos": 2.847347,
+   "palabras": [
+    {
+     "t": "¿Quieren",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "la",
+     "inicio": 0.347,
+     "fin": 0.4
+    },
+    {
+     "t": "parte",
+     "inicio": 0.453,
+     "fin": 0.72
+    },
+    {
+     "t": "dos?",
+     "inicio": 0.82,
+     "fin": 1.2
+    },
+    {
+     "t": "Pues",
+     "inicio": 1.52,
+     "fin": 2
+    },
+    {
+     "t": "coman",
+     "inicio": 2.04,
+     "fin": 2.32
+    },
+    {
+     "t": "primero.",
+     "inicio": 2.37,
+     "fin": 2.8
+    }
+   ]
+  }
+ ]
+}
