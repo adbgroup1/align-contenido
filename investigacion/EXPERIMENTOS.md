@@ -31,6 +31,8 @@
 - **Comparación de dos personajes con cifra «un año después» (Ana y Pablo +200 €):** 1.199 vistas, 5,7× la mediana, 68,4 % pasa de 3 s, 15,8 s. Indicio fuerte (1 vídeo, >2×). Variaciones ya: la misma comparación en pesos (quincena +$500 / aguinaldo), con tres finales, y con CTA de guardar (H18, H9).
 
 ### Indicios (hay que repetirlos para confirmar)
+- **Tema caliente: aguinaldo y cajeros: fraudes de diciembre (desplazadores, retiros sin tarjeta, smishing). Gancho: «el 20 dic cobras el aguinaldo, estos 3 fraudes también» + qué hacer en 3 pasos (sin nombrar marcas) (caduca el 31 dic 2026).** Fuente: Fox Sports MX/Condusef (16 nov 2025), Uno TV, Publimetro (dic 2025); sin nota de 2026: verificar en condusef.gob.mx antes de dar cifras. (3 dic, tarde)
+
 - **Tema caliente: fraude del «aguinaldo adelantado» (correos/mensajes de phishing antes del 20 dic, plazo legal del aguinaldo). Gancho: «cómo saber si tu aviso de aguinaldo es falso» + qué hacer (sin nombrar marcas) (caduca el 20 dic 2026).** Fuente: Short de Neuron/Covalto (19 nov, ciberseguridad); sin nota de prensa verificada: verificar con Condusef antes de afirmar cifras. Inflación de noviembre: INEGI la publica el 9 dic (aún sin dato). (2 dic, tarde)
 
 - **A/B en pantalla partida con una decisión de edad** («¿Empezar a los 25 o a los 35?»). W47-02: 207 vistas,

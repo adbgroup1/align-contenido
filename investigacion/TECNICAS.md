@@ -298,3 +298,8 @@ Son ideas propias: de la referencia solo se toma el patrón.
 *Fuentes: Adaptly, Arsys, Estrategias de Inversión (guías de blog; ninguna con datos de carruseles virales de finanzas MX).*
 - **Carruseles:** solo recomendaciones genéricas: gancho en la lámina 1 con problema concreto («3 errores con el dinero que te mantienen en bancarrota»), 7–10 láminas, CTA final de guardar/compartir. Sin evidencia propia: no cambia nuestra estructura. Sigue pendiente verlos en el Mac («mira las ideas»).
 - **Creadores MX (plan B, sin ver; todo <40 vistas, señal débil):** «Por qué la quincena te dura 5 días» (OViH3ZXGGps, Keiner Tapia: identificación + CTA guardar); «¿Quién llena tu Afore?, explicado con tacos» (cKj2jQAtFxM: metáfora de comida); «correo de aguinaldo adelantado» (q15YQrNoz-c: alerta de phishing + reenvío).
+
+### Ronda de tarde 3 dic 2026 (WebSearch, solo lo público; Gemini 503 → plan B)
+*Fuentes: Nu México, Forbes MX, De Dinero, HypeAuditor (artículos y estimaciones; ninguno describe portadas ni láminas).*
+- **Carruseles:** nada nuevo en estructura. Pistas: «adiner-hada» (De Dinero) y presupuesto de $1,500 para el hogar que se hizo viral (De Dinero): ángulos de portada con cifra pequeña en pesos, sin dato de rendimiento. Sigue pendiente verlos en el Mac («mira las ideas»).
+- **Creadores MX (plan B, sin ver; todo <40 vistas, canales de 1–21 subs: señal débil):** «repartir la quincena en 3 pasos» (QF4O0a3hsaA, lista numerada), «el aguinaldo se evapora / se va en una semana» (JeUtE2UDCng, BzzLXv7X6v0: verbo de pérdida, 2 canales), tanda lo bueno y lo malo (t7RLZ9gjOBQ), cuesta de enero (_6Tsq_LSKEI).
