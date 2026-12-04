@@ -303,3 +303,8 @@ Son ideas propias: de la referencia solo se toma el patrón.
 *Fuentes: Nu México, Forbes MX, De Dinero, HypeAuditor (artículos y estimaciones; ninguno describe portadas ni láminas).*
 - **Carruseles:** nada nuevo en estructura. Pistas: «adiner-hada» (De Dinero) y presupuesto de $1,500 para el hogar que se hizo viral (De Dinero): ángulos de portada con cifra pequeña en pesos, sin dato de rendimiento. Sigue pendiente verlos en el Mac («mira las ideas»).
 - **Creadores MX (plan B, sin ver; todo <40 vistas, canales de 1–21 subs: señal débil):** «repartir la quincena en 3 pasos» (QF4O0a3hsaA, lista numerada), «el aguinaldo se evapora / se va en una semana» (JeUtE2UDCng, BzzLXv7X6v0: verbo de pérdida, 2 canales), tanda lo bueno y lo malo (t7RLZ9gjOBQ), cuesta de enero (_6Tsq_LSKEI).
+
+### Ronda de tarde 4 dic 2026 (WebSearch, solo lo público; Gemini sin respuesta en 2 min → plan B)
+*Fuentes: Nu México, Excélsior, Forbes MX, Canva MX, HypeAuditor (artículos y estimaciones de terceros; ninguno describe portadas ni láminas).*
+- **Carruseles:** nada nuevo en estructura. @finanzas.conproposito: 1,6 M seguidores y 3,67 % de engagement (HypeAuditor, tercero); no dice qué formato lo causa. Pistas de tema: #GRWM financiero (Nu) y cash stuffing (Excélsior). Sigue pendiente verlos en el Mac («mira las ideas»).
+- **Creadores MX (plan B, sin ver; todo <15 vistas, canales de 1–105 subs: señal débil):** «5 señales antes de la cuesta de enero» (uDg5NvaECI0: autodiagnóstico en lista), «aguinaldo $10,000, haz esto» (GBfjAuHEK0U: cifra redonda, saturado), «aguinaldo a la tarjeta: 20 meses y 25,361 pesos menos» (Aid91DJjGBA: consecuencia con cifra exacta), «la tanda de Toña» (o-pJziqGizo: personaje con nombre + tanda).
