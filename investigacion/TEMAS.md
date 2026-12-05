@@ -1,10 +1,17 @@
-# Banco de temas · actualizado 28 nov 2026 (agente Temas) · revisión Calientes 1 dic 2026
+# Banco de temas · actualizado 5 dic 2026 (agente Temas) · segunda edición
 
 *Primera edición. 24 temas vivos: 6 de inversión, 8 de vida adulta, 5 generales (3 de ellos también de «preguntas»), el resto de actualidad y calendario. Las cifras son de la fuente citada; antes de ponerlas en un guion hay que comprobarlas en la fuente oficial (varios medios traen fechas descuadradas). Sin dato de vistas: este banco dice **de qué** hablar, no cómo contarlo.*
 
 Campos: `materia` (inversion · finanzas · vida) · `publico` (mexico · general) · fuente con fecha · ángulo de comedia posible (situación, no guion).
 
 ## Calientes (caducan)
+
+*Edición 5 dic: T-26 a T-36 son nuevos. Cifras de la fuente citada; verificarlas en INEGI, Banxico, Consar o Condusef antes de ponerlas en un guion. Ya usados (ver «Usados»): T-1, T-3, T-5, T-6, T-8, T-9, T-10, T-11, T-12, T-14, T-15, T-18.*
+
+- **T-26 · La inflación sube a 3.96 % y lo que se encarece es la cocina: luz, jitomate, tomate verde** · `finanzas` `mexico` · 1.ª quincena de nov 2026: 3.96 % anual (3.75 % antes); frutas y verduras +20.05 % anual; electricidad +20.74 % en la quincena; canasta de consumo mínimo +0.83 %. Fuente: El CEO, Zeta Tijuana y Excélsior, 24 nov 2026 (INEGI). Faltan los datos de noviembre completo (INEGI, 9 dic): comprobar. Ángulo: el tomate verde como villano de la quincena. `caduca` 23 dic 2026.
+- **T-27 · Remesas: llegan $426 en promedio por envío, ¿y en qué se gastan en casa?** · `vida` `mexico` · Octubre 2026: 6,069 millones de dólares (+6.3 % anual), récord para un octubre; el peso más débil aumentó los pesos recibidos (BBVA Research, dic 2026; Publimetro, 1 dic 2026). BBVA prevé crecimiento moderado o negativo en nov–dic. Ángulo: la familia que debate qué se hace con «lo que mandó mi primo». `caduca` 31 dic 2026.
+- **T-35 · «Sube el dólar»: ¿a quién le conviene y a quién le duele?** · `inversion` `mexico` · El peso perdió 4.95 % frente al dólar en noviembre 2026 (El CEO, vía remesas, dic 2026). Solo como concepto (importar, viajar, recibir remesas), sin recomendar comprar divisas. Ángulo: el que fue a Disney en septiembre y el que recibe dólares. `caduca` 31 dic 2026.
+
 
 *Revisión 1 dic: AHORRO (banco de 3 días, 20 temas sin usar). T-1 sigue vivo: a fecha de hoy no hay cifra oficial del salario mínimo 2027 (Conasami: estimación 10–15 %; límite legal 30 dic; fuente: búsqueda pública nmas.com.mx / Uno TV, nov 2026). Resto sin cambios.*
 
@@ -20,6 +27,9 @@ Campos: `materia` (inversion · finanzas · vida) · `publico` (mexico · genera
 - **T-7 · Regalo «de $300 máximo» y el que se pasa del tope** · `vida` `mexico` · Presupuesto declarado de regalos muy distinto según quién lo mida: Kantar $6,359 por persona frente a $518–1,554 de ANPEC (Milenio y N+, dic 2025; no son comparables). Ángulo: la persona que rompe el tope acordado en el grupo. `caduca` 24 dic. *(Ojo: cerca del intercambio de W49-17; mismo asunto «Navidad», máx. 3 en total.)*
 - **T-8 · La cena de Nochebuena que sube de precio** · `finanzas` `mexico` · La cena de Navidad y Año Nuevo se encareció 17 % y rondaba $1,400 por persona (ANPEC, 22 dic 2025, ADN40; dato del año pasado). Ángulo: la tía que reparte la lista de «quién trae qué». `caduca` 31 dic.
 
+- **T-32 · Declaración anual 2027: lo que se guarda desde ya (facturas XML de médico y colegiaturas)** · `finanzas` `mexico` · Plazo del ejercicio pasado: 1–30 abr; devoluciones a saldo a favor en ≈5 días hábiles frente a ≈40 antes (SAT, minisitio Declaración Anual; El Imparcial, 8 ene 2026, dato del ciclo 2026); aún sin reglas para 2027 (RMF 2027 por publicarse). Quienes están en RESICO pueden quedar relevados (regla 3.13.7 RMF 2026). Ángulo: el ticket arrugado que «sí era deducible». `caduca` 30 abr 2027.
+- **T-33 · Reyes Magos: la rosca más cara y el «cada quien trae»** · `vida` `mexico` · Temporada anterior: rosca + chocolate para 15 personas ≈ $901 (+21 %) y regalos ≈ $1,350 en un hogar con dos hijos (+18 %), según ANPEC citada por Yucatán (2 ene 2026) y La Razón (5 ene 2026). Dato del año pasado: orden de magnitud. Ángulo: al que le tocó el muñeco y pone los tamales el 2 de febrero. `caduca` 6 ene 2027.
+
 ## Inversión
 
 - **T-9 · Cuando baja la tasa, ¿tu dinero «rinde menos»?** · `inversion` `mexico` · Los CETES pagan menos cuando Banxico recorta (El CEO, 6 nov 2026). Es el T-4 visto como concepto, sin fecha: sirve de reserva si T-4 caduca.
@@ -28,6 +38,11 @@ Campos: `materia` (inversion · finanzas · vida) · `publico` (mexico · genera
 - **T-12 · Comisiones: el costo que no se ve** · `inversion` `general` · Los fondos indexados suelen cobrar menos que los administrados activamente (guías de BBVA y Mercado Pago, 2026). Ángulo: la coladera pequeña que vacía la alberca. Cuidado: dato cualitativo; si se pone cifra, buscar la oficial.
 - **T-13 · CETES a 28 días o a un año: ¿cambia algo?** · `inversion` `mexico` · Qué es un plazo y qué significa que paguen distinto (Expansión, 1 sep 2026, «qué plazo paga más»). Solo concepto.
 - **T-14 · Llegar tarde a invertir cuesta más que empezar con poco** · `inversion` `general` · Condusef: lo que más pesa en el interés compuesto es el tiempo (El Imparcial, 4 jun 2026). Ojo con el asunto «interés compuesto / primera inversión», casi saturado: usar solo con ángulo de **edad** (A/B 25 contra 35, H5), no con «pon $100».
+
+- **T-28 · Retiro por desempleo de la Afore: sacas hoy, pierdes semanas mañana** · `inversion` `mexico` · 1,042,428 personas retiraron por desempleo entre enero y junio de 2026 y la Consar advierte que baja el ahorro y puede restar semanas cotizadas (El Imparcial, 22 jul 2026; Uno TV). Solo concepto de retiro, sin recomendar administradora. Ángulo: el «préstamo a tu yo del futuro» con intereses de arrugas.
+- **T-29 · Tu Afore cobra una comisión: ¿cuánto es 0.538 %?** · `inversion` `general` · Comisión promedio del sistema 0.538 % en 2026 frente a 0.547 % en 2025 (El Contribuyente, nov 2025; El Imparcial, 22 nov 2025). Más: validaciones nuevas de actividad de cuentas desde el 1 ene 2027 (Expansión, 10 nov 2026). Cuidado: nada de comparar administradoras. Ángulo: la mordida pequeña de cada año.
+- **T-30 · ¿Cuántas semanas cotizadas necesito para pensionarme? (Ley 97)** · `inversion` `mexico` · Una fuente de divulgación dice que el requisito sube a 875 semanas en 2026 (consulta de búsqueda pública; **sin fuente oficial leída**: verificar en IMSS/Consar antes de usar la cifra). Ángulo: el joven que nunca revisó cuántas semanas lleva. Marcado «verificar».
+- **T-36 · «Lo hubiera comprado en 2020»: el arrepentimiento que no sirve** · `inversion` `general` · El índice bursátil mexicano subió 30.7 % en 2025 (Monex, dic 2025; dato del año pasado, no es promesa). Solo como concepto sobre el riesgo y el arrepentimiento, sin instrumento concreto ni promesa de rentabilidad. Ángulo: el tío que siempre «sabía» después.
 
 ## Vida adulta con dinero
 
@@ -38,9 +53,12 @@ Campos: `materia` (inversion · finanzas · vida) · `publico` (mexico · genera
 - **T-19 · La tanda: confianza en una lista de nombres** · `vida` `mexico` · Las tandas siguen siendo opción de miles de familias (Milenio, «por qué la quincena ya no alcanza»). Ya hubo W49-09 (tanda de $1,000): usar otro ángulo (la organizadora que cobra último).
 - **T-20 · El Mundial ya pasó: la deuda para ir (o para ver)** · `vida` `mexico` · Boletos de inauguración en reventa a más de $800,000 y encuesta de Bravo: 43 % reconoce posibilidad real de nueva deuda por el gasto mundialista (ESPN Deportes, Fox Sports, Vanguardia, 2025–26; encuesta de una sola firma). Ángulo: la «resaca mundialista» en el estado de cuenta. `caduca` ene 2027 (se enfría).
 - **T-21 · El estrés de Navidad: 52 % lo sufre por los gastos** · `vida` `mexico` · Estudio citado por El Imparcial, 24 dic 2025 (dato de la temporada pasada). Ángulo: sketch de la cola en la caja el 23 de diciembre.
+- **T-34 · Boda o XV años: lo que cuesta ser anfitrión y lo que cuesta ser invitado** · `vida` `mexico` · Boda de 146 invitados ≈ $155 mil (≈$1,062 por persona), datos de 2024 citados por Milenio; calculadora comercial de 2026: XV años de 150 invitados en CDMX ≈ $237 mil (cotizadorhipotecario.mx, 2026; estimación de marketing, no oficial). Ángulo: «¿cuánto pongo en el sobre?» y la tía que pregunta cuánto costó cada cosa.
 - **T-22 · Semana de 40 horas y «¿qué hago con las horas libres?»** · `vida` `mexico` · Mismo hecho que T-2 pero sin lección: comedia de tener un sábado más. Cuenta como el mismo asunto que T-2.
 
 ## Preguntas del público
+
+- **T-31 · «¿Me puedo limpiar el Buró de Crédito?»: no, y quien te lo ofrece te estafa** · `finanzas` `general` · El historial no se borra (Tec de Monterrey); el reporte de crédito especial es gratis una vez cada 12 meses; el score pesa 35 % historial de pagos y 30 % deuda usada (El Imparcial, 24 ene 2026; BBVA «salud financiera»; Nu). Los rangos del score varían según el medio: no dar cifras sin comprobar en Buró de Crédito. Ángulo: el «gestor milagroso» de buró con traje brillante. Pregunta repetida en guías públicas; sin hilo de Reddit (la búsqueda no devolvió Reddit).
 
 - **T-23 · Bola de nieve de deudas: pagar primero la más chica** · `finanzas` `general` · Consejo que repite un comentario en un Short de finanzas MX («anota todo lo que gastas… paga primero la más chica y ve así con bola», video leuRxaiteX4, en `investigacion/datos/`); Rankia lo explica como «bola de nieve» (blog, 2026). Ojo: deuda se usó en W49-13; ángulo nuevo: duelo bola de nieve contra avalancha.
 - **T-24 · «¿Qué harías con un millón de pesos?»** · `inversion` `general` · Pregunta que se discute en comentarios de un Short viral de interés compuesto (video M9pj4LZoxSw, `investigacion/datos/`). Conviene como quiz o POV, sin recomendar nada.
@@ -65,6 +83,8 @@ Campos: `materia` (inversion · finanzas · vida) · `publico` (mexico · genera
 | Meses sin intereses / pagos a plazos | 3 | W49-11, 26, 28 (más W48-03 descartado) |
 | Empezar a invertir con $100 / interés compuesto | 3–4 | W49-08, 19, 20, 23 |
 | Buen Fin / Profeco | 2 (caduca) | W49-11, W49-17 |
+| Navidad: posada, intercambio, regalos, cena | 3 | W49-17, W49-34, W50-01 (T-6, T-7, T-8, T-21 quedan en pausa) |
+| Dónde guardar el dinero (colchón, cuenta) | 2–3 | W49-32, W50-03, W50-02 |
 
 ## Usados
 
@@ -84,4 +104,6 @@ Campos: `materia` (inversion · finanzas · vida) · `publico` (mexico · genera
 - T-1 · W50 Tanda 1 Idea 7 (le dije a mi familia que me subieron el sueldo) · 2 dic 2026
 
 ---
-*Vetas esta noche: Actualidad, Calendario, Inversión, Vida adulta y General dieron material. «Preguntas del público» fue floja (solo comentarios ya guardados; Reddit no devolvió resultados) y «Cultura del momento» solo dio el Mundial. Sin Afore ni declaración anual: no apareció fuente pública fiable en esta ronda.*
+*Vetas 5 dic: Actualidad (inflación, remesas, dólar, Afore), Calendario (declaración anual, Reyes), Inversión, Vida adulta (bodas) y Preguntas (Buró) dieron material. «Cultura del momento» sin novedad (solo la resaca del Mundial); Reddit no devuelve resultados; salario mínimo 2027 sigue sin cifra oficial (T-1 usado).*
+
+*Vetas 28 nov: Actualidad, Calendario, Inversión, Vida adulta y General dieron material. «Preguntas del público» fue floja (solo comentarios ya guardados; Reddit no devolvió resultados) y «Cultura del momento» solo dio el Mundial. Sin Afore ni declaración anual: no apareció fuente pública fiable en esta ronda.*
