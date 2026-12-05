@@ -1,0 +1,117 @@
+{
+ "id": "KQ5Io75WTMc",
+ "url": "https://www.youtube.com/shorts/KQ5Io75WTMc",
+ "fuente": "gemini",
+ "titulo": "A Father's Love Has No Limits ❤️‍🩹A father’s silent sacrifice 🥺❤️ #emotional #shorts #love #song",
+ "canal": "allvibemusic",
+ "vistas": 12300756,
+ "ratio": 140.7,
+ "duracion_s": 89,
+ "formato": "otro",
+ "nicho": "storytelling emocional / animación",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto 'Wait for the ending... 💔🥺' sobre niña golpeando juego de topos.",
+  "tecnica": "Curiosity gap con promesa de giro dramático.",
+  "por_que_engancha": "Genera intriga inmediata al contraponer un juego infantil con un tono desgarrador."
+ },
+ "segundo_gancho": "A los 4s se muestra el interior oscuro donde un topo real recibe los golpes para ganar monedas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Feria exterior y revelación del topo recibiendo martillazos bajo la máquina.",
+   "tecnica_visual": "Plano contraplano y contraste luz/oscuridad."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 13,
+   "que_se_ve": "Topo guardando una moneda en un tarro junto al retrato de su hijo.",
+   "tecnica_visual": "Primer plano de detalle y anclaje emocional."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 27,
+   "que_se_ve": "Regreso al hogar; hijo con problemas graves de vista intentando leer.",
+   "tecnica_visual": "Iluminación cálida íntima y plano subjetivo desenfocado."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 40,
+   "que_se_ve": "Visita al óptico; cuenta las monedas pero no le alcanza el dinero.",
+   "tecnica_visual": "Ritmo pausado con planos detalle de monedas."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 54,
+   "que_se_ve": "Regreso al trabajo sufriendo golpes más brutales para completar el ahorro.",
+   "tecnica_visual": "Montaje dinámico de acción y sufrimiento."
+  },
+  {
+   "desde_s": 54,
+   "hasta_s": 65,
+   "que_se_ve": "Segunda visita a la óptica; el óptico le entrega las gafas.",
+   "tecnica_visual": "Plano medio con gestos de alivio y dolor."
+  },
+  {
+   "desde_s": 65,
+   "hasta_s": 89,
+   "que_se_ve": "Coloca las gafas a su hijo; el hijo enfoca, ve sus heridas y lo abraza con ternura.",
+   "tecnica_visual": "Rack focus simulado a través del cristal y clímax emocional."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 26,
+  "segundos_por_plano_medio": 3.4,
+  "comentario": "Montaje paralelo narrativo que acompasa el arco de esfuerzo y recompensa al compás musical."
+ },
+ "momento_wow": {
+  "segundo": 74,
+  "que_pasa": "El hijo ve nítidamente a través de las gafas el ojo morado del padre y le toca la herida."
+ },
+ "cierre": {
+  "tipo": "Resolución emocional con abrazo en plano medio.",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif genérica centrada en cabecera.",
+  "animacion": "Estática fija.",
+  "subtitulos": "Sin subtítulos."
+ },
+ "color_y_luz": "Contraste marcado entre el frío opresivo del trabajo y la calidez dorada del hogar.",
+ "camara_y_transiciones": [
+  "Corte directo limpio",
+  "Planos macro de detalle",
+  "Punto de vista óptico (POV con blur)"
+ ],
+ "efectos": [
+  "Desenfoque progresivo de lente",
+  "Gradación de color cinematográfica"
+ ],
+ "graficos_y_datos": "Solo overlay de texto inicial con emojis.",
+ "sonido": {
+  "voz": "Sin locución.",
+  "musica": "Balada vocal melancólica en hindi con piano y cuerdas.",
+  "efectos_sonido": [
+   "Golpes y monedas sutilmente integrados"
+  ],
+  "mezcla": "Música predominante marcando la intensidad dramática."
+ },
+ "que_lo_hace_premium": [
+  "Narrativa visual 'show, don't tell' sin necesidad de diálogos.",
+  "Calidad de animación 3D con textura táctil fotorrealista.",
+  "Dirección de arte con lenguaje de color coherente."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Simulación de desenfoque a nitidez (efecto gafas)",
+   "como_hacerlo_en_codigo": "Uso de `interpolate(frame, [0, 30], [15, 0])` aplicado a `filter: blur(${blurVal}px)` dentro de un componente `<Img />` o `<Video />`."
+  },
+  {
+   "tecnica": "Contador visual de ahorro / sacrificio de monedas",
+   "como_hacerlo_en_codigo": "Animar un array de SVG coins acumulándose en un contenedor usando `spring` de Remotion con retardo incremental (`delay`)."
+  }
+ ],
+ "idea_para_ALIGN": "Metáfora del esfuerzo invisible: mostrar mediante animación minimalista cómo pequeños sacrificios mensuales y el ahorro disciplinado garantizan el bienestar futuro de un ser querido."
+}

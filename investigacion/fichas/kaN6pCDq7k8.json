@@ -1,0 +1,113 @@
+{
+ "id": "kaN6pCDq7k8",
+ "url": "https://www.youtube.com/shorts/kaN6pCDq7k8",
+ "fuente": "gemini",
+ "titulo": "Early Bird ☀️",
+ "canal": "Blocko",
+ "vistas": 19565319,
+ "ratio": 89.3,
+ "duracion_s": 150.9,
+ "formato": "otro",
+ "nicho": "Storytelling animado / Gaming Roblox",
+ "hook": {
+  "texto_y_visual_0_3s": "Personajes durmiendo en la calle; uno despierta y empieza a nevar de inmediato bajo la premisa de elegir el clima.",
+  "tecnica": "Planteamiento de regla contraintuitiva y cambio ambiental inmediato",
+  "por_que_engancha": "Establece una premisa fantástica con consecuencias visuales instantáneas y claras."
+ },
+ "segundo_gancho": "Aparece un villano oportunista que despierta a medianoche para provocar huracanes e inundaciones y vender paraguas a 100 dólares.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 25,
+   "que_se_ve": "Reglas de la ciudad, abuela despertando a las 3 AM para cultivar tomates y niños intentando madrugar.",
+   "tecnica_visual": "Cortes rápidos de personajes despertando con cambios climáticos abruptos."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 46,
+   "que_se_ve": "Presentación del protagonista como el dormilón absoluto que solo despierta por su hermana.",
+   "tecnica_visual": "Montaje cómico de siestas en situaciones absurdas (coche, dentista, fila)."
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 116,
+   "que_se_ve": "El villano Grimsby pone alarma a las 12:00, genera huracanes diarios e inunda el pueblo para vender paraguas.",
+   "tecnica_visual": "Escalabilidad del desastre: agua subiendo, calendario marcando tormentas y pueblo en botes."
+  },
+  {
+   "desde_s": 116,
+   "hasta_s": 147,
+   "que_se_ve": "Planes en el tejado, cuenta regresiva al milisegundo y el protagonista despierta a las 12:00:00 diciendo 'sunny'.",
+   "tecnica_visual": "Zoom a cronómetro digital, sincronía milimétrica y despeje dramático de nubes."
+  },
+  {
+   "desde_s": 147,
+   "hasta_s": 150.9,
+   "que_se_ve": "Restablecimiento del orden, siestas cronometradas y cierre cómico.",
+   "tecnica_visual": "Plano general de la familia a salvo y loop temático con la frase inicial."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 68,
+  "segundos_por_plano_medio": 2.2,
+  "comentario": "Montaje hiperdinámico con ritmo constante de 1.5 a 3 segundos por plano, manteniendo la tensión narrativa."
+ },
+ "momento_wow": {
+  "segundo": 127,
+  "que_pasa": "Grito de 'Sunny' a las 12:00:00 exactas: el huracán cesa instantáneamente y las nubes se abren como cortinas mostrando la luna."
+ },
+ "cierre": {
+  "tipo": "Remate narrativo circular",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en minúsculas, blanca con trazo negro grueso y sombra",
+  "animacion": "Pop-in palabra por palabra al centro de la pantalla",
+  "subtitulos": "Una o dos palabras dinámicas sincronizadas perfectamente con la locución"
+ },
+ "color_y_luz": "Contraste extremo entre tonos diurnos saturados y la paleta fría/azulada del huracán nocturno.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Zooms de choque (snap zooms) hacia expresiones y relojes",
+  "Planos generales cenitales para mostrar inundaciones"
+ ],
+ "efectos": [
+  "Partículas de lluvia y nieve",
+  "Efectos climáticos de tormenta y rayos",
+  "Simulación de agua creciente"
+ ],
+ "graficos_y_datos": "Relojes digitales con display LED rojo y cronómetros de pulso como anclajes de tensión temporal.",
+ "sonido": {
+  "voz": "Voz en off masculina estilo narrador hiperactivo y expresivo",
+  "musica": "Banda sonora de suspenso y comedia sutil en segundo plano",
+  "efectos_sonido": [
+   "Campanadas de alarma",
+   "Truenos y lluvia",
+   "Pop de subtítulos",
+   "Salpicaduras de agua"
+  ],
+  "mezcla": "Voz al frente con ducking agresivo sobre lluvia y música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Narrativa impecable con progresión clara de problema, antagonista y clímax milimétrico",
+  "Uso del reloj digital como recurso visual de suspense",
+  "Subtítulos dinámicos de máxima legibilidad y sincronía absoluta"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Temporizador digital milimétrico",
+   "como_hacerlo_en_codigo": "Calcular horas, minutos, segundos y centésimas a partir de 'frame / fps' e interpolar dígitos en un componente tipográfico monospace con glow CSS."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra a palabra",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con marcas de tiempo usando 'interpolate' para una escala pop (de 0.8 a 1.1 y a 1) en cada token."
+  },
+  {
+   "tecnica": "Transición de nubes abriéndose",
+   "como_hacerlo_en_codigo": "Dos capas SVG o PNG de nubes animadas en eje X hacia afuera con 'spring({ frame, fps })' revelando el fondo claro."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el interés compuesto creando un antagonista metafórico (inflación diaria) y un protagonista que gana por automatizar su inversión en el último segundo antes del cierre del mercado."
+}

@@ -1,0 +1,100 @@
+{
+ "id": "yspHG26-fHc",
+ "url": "https://www.youtube.com/shorts/yspHG26-fHc",
+ "fuente": "gemini",
+ "titulo": "Enhorabuena a los mexicanos 👏 #mexico #elmemes #humor #futbol #mundial2026 #memes #football #shorts",
+ "canal": "El Memes",
+ "vistas": 6977055,
+ "ratio": 9.1,
+ "duracion_s": 14.6,
+ "formato": "otro",
+ "nicho": "Fútbol y memes deportivos",
+ "hook": {
+  "texto_y_visual_0_3s": "Marcador '1-0 México vs Corea del Sur' con texto contextual y clip animado de curling.",
+  "tecnica": "Contextualización cómica de una hipótesis deportiva usando un clip de cultura pop.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre la relación entre el marcador y la animación absurda."
+ },
+ "segundo_gancho": "Aparición de Consuela (Family Guy) barriendo el hielo al ritmo de su frase icónica.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Marcador superior estático, clip de Family Guy en pista de curling lanzando la piedra.",
+   "tecnica_visual": "Split layout con overlay fijo arriba y clip centrado."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Consuela barre la pista diciendo 'No, no, no' empujando la piedra.",
+   "tecnica_visual": "Tracking de bandera recortada sobre la ropa del personaje."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 10,
+   "que_se_ve": "La piedra frena en el centro perfecto y Consuela celebra con la bandera de México.",
+   "tecnica_visual": "Impacto sonoro sincronizado y bandera anclada al pecho."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 14.6,
+   "que_se_ve": "Ceremonia de podio con Consuela en el primer lugar con la bandera mexicana.",
+   "tecnica_visual": "Corte a plano general de premiación con superposición de banderas nacionales."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 4.8,
+  "comentario": "Ritmo dictado por el gag cómico original, con remate musical en el podio."
+ },
+ "momento_wow": {
+  "segundo": 7,
+  "que_pasa": "Consuela deja la piedra en el centro exacto al compás del impacto seco de curling."
+ },
+ "cierre": {
+  "tipo": "Remate en podio con fanfarria de premiación",
+  "hace_bucle": false,
+  "cta": "Logo de canal en branding inferior"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en negrita con borde oscuro para lectura rápida.",
+  "animacion": "Estática en marco superior.",
+  "subtitulos": "Sin subtítulos dinámicos de diálogo."
+ },
+ "color_y_luz": "Colores primarios vivos (rojo, verde, blanco) contrastados con el marco temático del Mundial.",
+ "camara_y_transiciones": [
+  "Corte directo entre planos",
+  "Zoom y paneo lateral de la animación original"
+ ],
+ "efectos": [
+  "Chroma/recorte de banderas",
+  "Tracking de elementos gráficos superpuestos",
+  "Marco vertical temático tipo overlay"
+ ],
+ "graficos_y_datos": "Marcador deportivo simulado con banderas y tipografía oficial de torneo.",
+ "sonido": {
+  "voz": "Voz original de doblaje de Consuela ('No, no, no').",
+  "musica": "Fanfarria triunfal de premiación deportiva al final.",
+  "efectos_sonido": [
+   "Deslizamiento en hielo",
+   "Choque de piedras de curling",
+   "Murmullo de público"
+  ],
+  "mezcla": "Audio de comedia limpio con subida de volumen en el clímax musical."
+ },
+ "que_lo_hace_premium": [
+  "Estructura gráfica superior/inferior consistente que simula transmisión oficial",
+  "Edición limpia de superposición de banderas sobre animación existente"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Layout dividido con overlay estático y vídeo central",
+   "como_hacerlo_en_codigo": "Crear un <AbsoluteFill> con grid de tres filas; arriba un componente <HeaderScoreboard />, en el centro un <OffthreadVideo /> escalado con object-fit: cover, y abajo el branding corporativo."
+  },
+  {
+   "tecnica": "Tracking de gráfico superpuesto sobre personaje",
+   "como_hacerlo_en_codigo": "Mapear coordenadas [frame, x, y, scale] usando interpolate() de Remotion y renderizar un <Img /> de la bandera con estilo inline transform: translate(x, y)."
+  }
+ ],
+ "idea_para_ALIGN": "Simular un podio financiero donde el usuario promedio 'gana el primer lugar' aplicando un hábito simple (como automatizar el ahorro) frente a bancos tradicionales representados humorísticamente."
+}

@@ -1,0 +1,115 @@
+{
+ "id": "spDLnTtHYXU",
+ "url": "https://www.youtube.com/shorts/spDLnTtHYXU",
+ "fuente": "gemini",
+ "titulo": "Tipos de PERSONAS VIENDO el ECLIPSE...☀️🔥#humor #comedia #shorts",
+ "canal": "MatWolf16",
+ "vistas": 14799501,
+ "ratio": 1.5,
+ "duracion_s": 58,
+ "formato": "cara + gráficos",
+ "nicho": "Comedia / Entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto 'TIPOS DE PERSONAS VIENDO EL ECLIPSE' con cortes de personajes absurdos y placa de eclipse.",
+  "tecnica": "Curiosidad por categorización (listicle sketch) y ritmo acelerado.",
+  "por_que_engancha": "Alinea una situación viral/tendencia (eclipse) con arquetipos humorísticos identificables."
+ },
+ "segundo_gancho": "Aparición de la primera viñeta 'El que no lleva gafas' sufriendo quemaduras cómicas en los ojos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Introducción de arquetipos con títulos de alto impacto y presentación rápida de personajes.",
+   "tecnica_visual": "Cortes rápidos cada 0.8s sincronizados con bumpers tipográficos."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 12,
+   "que_se_ve": "Arquetipo 1: 'El que no lleva gafas'. Se burla del peligro y se le queman los ojos.",
+   "tecnica_visual": "Overlays de fuego trackeados a la cara con distorsión cómica."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 22,
+   "que_se_ve": "Arquetipo 2: 'El que no se entera'. Confunde el eclipse con la película en TV.",
+   "tecnica_visual": "Grabación de pantalla de smart TV + plano reacción."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 37,
+   "que_se_ve": "Arquetipo 3: 'El miedoso'. Se pone capas de protección absurdas y se quema igual.",
+   "tecnica_visual": "Acumulación de props físicos y remate con VFX de fuego."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 53,
+   "que_se_ve": "Arquetipo 4: 'El conspiranoico'. Gorro de aluminio; el sol se transforma en Sharingan y los ojos en Rinnegan.",
+   "tecnica_visual": "VFX anime superpuesto sobre footage real y tracking de iris."
+  },
+  {
+   "desde_s": 53,
+   "hasta_s": 58,
+   "que_se_ve": "Cierre con perro disfrazado pidiendo comentarios.",
+   "tecnica_visual": "Llamada a la acción con subtítulos dinámicos de una palabra."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 1.8,
+  "comentario": "Montaje dinámico con separadores temáticos recurrentes que reenganchan la atención cada 10 segundos."
+ },
+ "momento_wow": {
+  "segundo": 49,
+  "que_pasa": "El eclipse se transforma en el 'Tsukuyomi Infinito' de Naruto con efectos de sonido característicos del anime."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción humorística",
+  "hace_bucle": false,
+  "cta": "Pregunta a la audiencia sobre su experiencia en comentarios."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra-bold con trazo negro y fondo de alto contraste.",
+  "animacion": "Pop-in escala rápida al inicio de cada sketch.",
+  "subtitulos": "Palabra por palabra en el remate final para maximizar retención."
+ },
+ "color_y_luz": "Luz solar directa muy saturada con contraste alto para simular atmósfera de exterior veraniego.",
+ "camara_y_transiciones": [
+  "Corte directo continuo",
+  "Planos medios y primeros planos alternados",
+  "Ráfagas de placas gráficas a pantalla completa como transiciones de sketch"
+ ],
+ "efectos": [
+  "Animación de fuego 2D/3D superpuesta en cuencas oculares",
+  "VFX Sharingan y Rinnegan en iris",
+  "Motion blur en giros de cabeza"
+ ],
+ "graficos_y_datos": "Placas de título estilo tarjeta de impacto que presentan cada categoría.",
+ "sonido": {
+  "voz": "Doblaje cómico exagerado y diálogos en directo con modulación expresiva.",
+  "musica": "Ausente en sketches; efectos musicales de tensión y banda sonora épica de anime en el clímax.",
+  "efectos_sonido": [
+   "Whoosh de transición",
+   "Fuego ardiendo",
+   "Sonido de Sharingan/jutsu",
+   "Grito distorsionado"
+  ],
+  "mezcla": "Prioridad a diálogos con efectos en picos de intensidad para potenciar los remates cómicos."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización exacta entre el chiste verbal y el efecto visual",
+  "Integración creativa de cultura pop inesperada (referencia a anime)",
+  "Uso de ritmo de sketch clásico adaptado al consumo ultra rápido vertical"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Placas de título con animación elástica de texto",
+   "como_hacerlo_en_codigo": "Crear un componente con <TitleCard> que use spring({ frame, fps, config: { damping: 12 } }) para escalar el texto de 0.8 a 1.0 con interpolación de opacidad."
+  },
+  {
+   "tecnica": "Reemplazo de elemento circular (Eclipse a Sharingan)",
+   "como_hacerlo_en_codigo": "Superponer una composición <Img> con máscara circular CSS ('clip-path: circle()'), sincronizando rotación con interpolate(frame, [0, 30], [0, 360]) y fade in."
+  }
+ ],
+ "idea_para_ALIGN": "Crear 'Tipos de inversores cuando cae la bolsa': El que no mira la app (y se arruina en secreto), el miedoso (vende todo en pánico), y el conspiranoico (compra oro y latas), cerrando con el inversor racional que hace DCA."
+}

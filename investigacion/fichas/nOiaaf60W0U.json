@@ -1,0 +1,108 @@
+{
+ "id": "nOiaaf60W0U",
+ "url": "https://www.youtube.com/shorts/nOiaaf60W0U",
+ "fuente": "gemini",
+ "titulo": "Every Kid He Takes Home D*ES... 😨 #roblox #animation #shorts",
+ "canal": "Tyler",
+ "vistas": 9833101,
+ "ratio": 33.9,
+ "duracion_s": 25.5,
+ "formato": "otro",
+ "nicho": "storytelling y misterio animado",
+ "hook": {
+  "texto_y_visual_0_3s": "Hombre con 10 niños adoptados pasa repentinamente a un primer plano siniestro con iluminación roja anunciando que ninguno salió vivo.",
+  "tecnica": "Contraste narrativo extremo (subversión inmediata de expectativa)",
+  "por_que_engancha": "Genera curiosidad mórbida instantánea y un misterio moral urgente que exige resolución."
+ },
+ "segundo_gancho": "A los 3-4 segundos revela que elegía solo niños que nadie buscaría, intensificando la sospecha de un crimen.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2.5,
+   "que_se_ve": "Foto familiar Roblox feliz que corta a plano cerrado terrorífico con filtro rojo.",
+   "tecnica_visual": "Corte directo con cambio drástico de colorimetría y ambiente sonoro."
+  },
+  {
+   "desde_s": 2.5,
+   "hasta_s": 6.8,
+   "que_se_ve": "El hombre interactuando con niños vulnerables en el parque y un cementerio sombrío bajo la lluvia.",
+   "tecnica_visual": "Alternancia de escenarios brillantes vs. lúgubres con niebla y lluvia volumétrica."
+  },
+  {
+   "desde_s": 6.8,
+   "hasta_s": 15.8,
+   "que_se_ve": "Llegada de una niña ciega/sorda a la cama y el hombre observando desde la puerta con expresión tensa.",
+   "tecnica_visual": "Planos subjetivos, sombras marcadas y encuadres asimétricos estilo thriller."
+  },
+  {
+   "desde_s": 15.8,
+   "hasta_s": 19.5,
+   "que_se_ve": "Reportera y cámara llegan a la casa y muestran reacción de pánico y asombro.",
+   "tecnica_visual": "Punto de vista externo / cámara en mano simulada para elevar el clímax."
+  },
+  {
+   "desde_s": 19.5,
+   "hasta_s": 25.5,
+   "que_se_ve": "Giro final revelando que eran enfermos terminales y él les daba un último momento de cariño.",
+   "tecnica_visual": "Warm glow (iluminación cálida), ritmo decelerado y cambio a calidez emocional."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 1.6,
+  "comentario": "Montaje muy picado y vertiginoso en el desarrollo, con retención basada en revelación escalonada de información."
+ },
+ "momento_wow": {
+  "segundo": 20,
+  "que_pasa": "Giro de guion completo: el supuesto asesino resulta ser un cuidador compasivo en un hospicio improvisado."
+ },
+ "cierre": {
+  "tipo": "Resolución emotiva / final twist",
+  "hace_bucle": false,
+  "cta": "Sin llamada a la acción explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa, bordes negros prominentes y letras compactas en el tercio inferior.",
+  "animacion": "Palabra por palabra con efecto pop/escala suave.",
+  "subtitulos": "Color blanco base con palabras clave destacadas en cian y naranja según el tono emocional."
+ },
+ "color_y_luz": "Contraste dinámico: salta de tonos cálidos diurnos a rojos/oscuros de terror, regresando a luz dorada en la redención.",
+ "camara_y_transiciones": [
+  "Cortes secos al ritmo del habla",
+  "Zooms in dramáticos a expresiones faciales",
+  "Paneos rápidos simulando cámara en mano de reportero"
+ ],
+ "efectos": [
+  "Gradación de color agresiva (tinte rojo de tensión)",
+  "Partículas climáticas (lluvia y niebla 3D)",
+  "Vignette oscuro periférico"
+ ],
+ "graficos_y_datos": "Ninguno, narrativa 100% cinematográfica.",
+ "sonido": {
+  "voz": "Voz en off sintética/doblaje neutral pero con cadencia dramática precisa.",
+  "musica": "Banda sonora de suspenso con arpegios menores que transiciona a tono melancólico/esperanzador.",
+  "efectos_sonido": [
+   "Golpe de impacto / whoosh de transición",
+   "Truenos y lluvia ambiental",
+   "Sonido sordo de tensión en el giro"
+  ],
+  "mezcla": "Voz al frente nítida, música como lecho de tensión constante bajo el diálogo."
+ },
+ "que_lo_hace_premium": [
+  "Uso de narrativa en dos actos con expectativa invertida (plot twist perfecto para retención)",
+  "Sincronización milimétrica de iluminación dramática con la carga semántica de cada frase",
+  "Expresiones faciales y puestas en escena teatralizadas que reemplazan explicaciones complejas"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Tinte de tensión condicional (Flash dramático)",
+   "como_hacerlo_en_codigo": "Interpolar 'backgroundColor' o superponer un '<AbsoluteFill>' con opacidad dependiente de 'interpolate(frame, [start, start + 5], [0, 0.4])' y 'mixBlendMode: \"multiply\"'."
+  },
+  {
+   "tecnica": "Subtítulos con resaltado por emoción",
+   "como_hacerlo_en_codigo": "Mapear array de palabras sincronizadas con timestamps; usar 'spring({ frame })' para la escala (de 0.8 a 1.0) y aplicar clase CSS de color según tag de sentimiento del guion."
+  }
+ ],
+ "idea_para_ALIGN": "Hook de subversión para finanzas: 'Este inversor perdió 9 de cada 10 operaciones y se hizo millonario' (mostrar balance en rojo aterrador, luego revelar la matemática de la asimetría riesgo/beneficio con visuales claros)."
+}

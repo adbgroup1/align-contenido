@@ -1,0 +1,96 @@
+{
+ "id": "MHpx3cPKUfw",
+ "url": "https://www.youtube.com/shorts/MHpx3cPKUfw",
+ "fuente": "gemini",
+ "titulo": "Si Verity fuera mexicano parte 2 🗣️ #verity  #crisestelar #minecraft #veritymexicano",
+ "canal": "Cris Estelar",
+ "vistas": 7374030,
+ "ratio": 17.5,
+ "duracion_s": 31,
+ "formato": "otro",
+ "nicho": "Gaming / Humor cultural",
+ "hook": {
+  "texto_y_visual_0_3s": "Emoji con sombrero charro en un Oxxo de Minecraft y texto 'Si Verity fuera Mexicano parte 2'.",
+  "tecnica": "Incongruencia visual y choque cultural cómico.",
+  "por_que_engancha": "Activa la identidad y curiosidad por situaciones cotidianas reinterpretadas en Minecraft."
+ },
+ "segundo_gancho": "El personaje intenta abrir un mazapán delicadamente, anticipando el desastre.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 13,
+   "que_se_ve": "Compra y ruptura trágica de un mazapán dentro del Oxxo.",
+   "tecnica_visual": "Cámara en primera persona, modelos personalizados y zoom dramático."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 22,
+   "que_se_ve": "Puesto de tacos nocturno pidiendo al pastor con todo.",
+   "tecnica_visual": "Jump cut a escenario exterior nocturno con props temáticos."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 31,
+   "que_se_ve": "Fachada de Farmacias Similares con botarga del Dr. Simi bailando.",
+   "tecnica_visual": "Animación sincronizada de personaje y remate con jingle publicitario."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 10.3,
+  "comentario": "Estructura de tres viñetas cortas e intensas con remates rápidos y sin transiciones lentas."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "El mazapán se desmorona en pedazos seguido de un grito exagerado."
+ },
+ "cierre": {
+  "tipo": "Remate cómico musical",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra bold con contorno negro marcado.",
+  "animacion": "Pop-in palabra por palabra con salto de escala.",
+  "subtitulos": "Una o dos palabras centrales de alto contraste (amarillo y blanco)."
+ },
+ "color_y_luz": "Paleta saturada estándar de Minecraft con iluminación nocturna contrastada al final.",
+ "camara_y_transiciones": [
+  "Corte directo sin transición",
+  "Snap zoom súbito",
+  "Perspectiva subjetiva"
+ ],
+ "efectos": [
+  "Shake de cámara en gritos",
+  "Partículas y fragmentación de props",
+  "Animación esquelética de botarga"
+ ],
+ "graficos_y_datos": "Props y logos de marcas locales integrados directamente en el entorno 3D.",
+ "sonido": {
+  "voz": "Doblaje expresivo, modulado y satírico con jerga local.",
+  "musica": "Jingle corporativo popular al cierre.",
+  "efectos_sonido": [
+   "Desmoronamiento",
+   "Grito saturado",
+   "Ambiente nocturno"
+  ],
+  "mezcla": "Voces al frente con distorsión deliberada para maximizar el humor."
+ },
+ "que_lo_hace_premium": [
+  "Custom assets 3D adaptados perfectamente a la estética voxel",
+  "Animaciones personalizadas de botarga al compás musical",
+  "Sincronía labial y acting de voz dinámico"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Calcular frame de audio con transcripts, aplicar spring() al componente <Text> con scale [0.8 -> 1.1 -> 1.0]."
+  },
+  {
+   "tecnica": "Impacto y screenshake cómico",
+   "como_hacerlo_en_codigo": "Alterar translateXY del contenedor principal usando Math.sin(frame) * decay cuando ocurre el evento clave."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar 'gastos hormiga' recreando pequeñas compras diarias típicas en 3D minimalista, culminando con un remate visual dramático de la cuenta bancaria vacía."
+}
