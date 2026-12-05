@@ -1,20 +1,21 @@
 {
  "id": "0zHInZp2joU",
  "url": "https://www.youtube.com/shorts/0zHInZp2joU",
- "titulo": "ALERTA BanCoppel: ¿Por qué están vaciando cuentas?",
+ "titulo": "ALERTA BanCoppel: Por Qué Están Vaciando Cuentas? #viral #coppel #mexico #finanzas #estafa #shorts",
  "canal": "Código Capital",
  "vistas": 2902,
  "suscriptores": 22,
  "ratio": 131.9,
  "duracion_s": 68,
- "formato": "Alerta de noticia + miedo/indignación",
- "nicho": "Finanzas",
- "fuente": "claude (sin ver; datos y comentarios de YouTube)",
- "fecha_ficha": "2026-12-01",
+ "formato": "alerta de estafa/fraude con #viral",
+ "formato_align": "Reel",
+ "estructura": "sin dato",
+ "nicho": "Finanzas MX",
+ "fuente": "claude",
  "hook": {
-  "texto_y_visual_0_3s": "Hook: «ALERTA» + marca concreta (BanCoppel) + pregunta de misterio.",
+  "texto_y_visual_0_3s": "Alerta con emoji y pregunta («¿Por qué están vaciando cuentas?») sobre banco concreto (por título, miniatura y descripción)",
   "tecnica": "sin dato",
-  "por_que_engancha": "Comentarios de indignación y de testimonios (retiros no reconocidos); ratio 132 con 22 subs, pero sin verificar la noticia: puede ser clickbait."
+  "por_que_engancha": "Miedo + utilidad (blindar tarjeta); noticia sin verificar en prensa; 104 likes, 25 comentarios, 22 subs"
  },
  "segundo_gancho": "sin dato",
  "escenas": [],
@@ -25,7 +26,5 @@
   "hace_bucle": "sin dato",
   "cta": "sin dato"
  },
- "idea_para_ALIGN": "Utilidad en lugar de alarma: «qué hacer si ves un cargo que no hiciste» (reclamar al banco, UNE, Condusef) sin nombrar marcas ni acusar.",
- "apto_align": true,
- "visto": false
+ "idea_para_ALIGN": "Versión ALIGN sin nombrar marcas: qué hacer ante un cargo que no hiciste"
 }

@@ -1,23 +1,30 @@
 {
  "id": "DmOUB9GPtAA",
  "url": "https://www.youtube.com/shorts/DmOUB9GPtAA",
- "titulo": "¿Adiós al EFECTIVO? Ya es ley en México",
+ "titulo": "¿Adiós al EFECTIVO? 😱 Ya es ley en México: pros y contras",
  "canal": "La Tasa Real MX",
  "vistas": 15689,
+ "suscriptores": 194,
  "ratio": 80.9,
  "duracion_s": 101,
- "formato": "Noticia legal en explicador de 1:41 (qué es, qué cambia, pros y contras)",
- "nicho": "Finanzas MX · Noticia/ley",
+ "formato": "explicativo de ley con pros y contras",
+ "formato_align": "Reel",
+ "estructura": "sin dato",
+ "nicho": "Finanzas MX",
  "fuente": "claude",
  "hook": {
-  "texto_y_visual_0_3s": "sin dato (no visto; por título y miniatura)",
-  "por_que_engancha": "Gancho de pregunta alarmista + «ya es ley»; descripción estructurada en QUÉ ES/ pros y contras. Comentarios (50) desvían a política: el tema polariza pero no ayuda a guardar."
+  "texto_y_visual_0_3s": "Pregunta-miedo en el título («¿Adiós al EFECTIVO?») + «ya es ley» + pros y contras en menos de 2 min (por título, miniatura y descripción)",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Miedo a perder el efectivo; ley vigente desde el 5 nov; 336 likes, 50 comentarios, 194 subs"
  },
+ "segundo_gancho": "sin dato",
+ "escenas": [],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
-  "tipo": "sin dato"
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
  },
- "idea_para_ALIGN": "Tema de actualidad con emoji de susto en el título; en ALIGN, versión 15 s «qué cambia para tu quincena» con fuente CONDUSEF/Banxico, no opinión.",
- "ronda": "tarde 26 nov 2026"
+ "idea_para_ALIGN": "Ángulo ALIGN: qué cambia para tu quincena y tus pagos, sin alarmismo"
 }
