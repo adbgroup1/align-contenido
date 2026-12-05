@@ -44,3 +44,19 @@
 - Mediana IG de los 10 reels previos (136, 172, 179, 189, 209, 301, 458, 1.209, 1.421, 1.477): 255; umbral DESPEGA ×5 = 1.275. Sin DESPEGA nuevo.
 - **W49-19 (Don Chema, 3 dic): en Instagram NO se publicó.** Metricool: ERROR, «la cuenta no cumple el requisito de seguidores para Trial Reels». En YouTube sí salió (VZ_d1SedDac, sin dato de vistas). Hay que reprogramarlo como reel normal (Decisiones y publicación).
 - W49-22 (4 dic, 13:30 MX) aún sin salir. Sin dato: seguidores ganados, compartidos (0), YouTube por vídeo.
+
+## Medida 5 dic 2026 (sábado) · Instagram Reels (Metricool)
+| ID | Subida (MX) | Vistas | Alcance | Likes | Coment. | Guard. | Comp. | Tiempo medio (s) | Pasa 3 s % |
+|---|---|---|---|---|---|---|---|---|---|
+| W49-01 4 fugas (≈7 d) | 28 nov | 1.477 | 1.331 | 34 | 1 | 8 | 0 | 13,3 | 68,9 |
+| W49-04 Juicio al gimnasio (≈8 d) | 27 nov | 1.421 | 1.232 | 24 | 1 | 1 | 0 | 18,4 | 68,7 |
+| Ana y Pablo +200 € (≈5 d) | 30 nov | 1.209 | 1.069 | 26 | 1 | 2 | 0 | 15,8 | 68,4 |
+| Tomasa y la inflación (≈6 d) | 29 nov | 458 | 392 | 6 | 1 | 0 | 0 | 12,9 | 65,1 |
+| W49-03 Tres ardillas (≈9 d) | 26 nov | 301 | 276 | 10 | 1 | 0 | 0 | 14,8 | 68,0 |
+| **W49-22 Primo «hasta el lunes» (≈1 d)** | 4 dic | **193** | 156 | 2 | 1 | 0 | 0 | 9,9 | 62,0 |
+| W49-17 Intercambio $300 (≈2,5 d) | 2 dic | 189 | 153 | 5 | 1 | 1 | 0 | 10,3 | 62,7 |
+| W49-15 Gastos hormiga (≈4 d) | 1 dic | 179 | 149 | 3 | 1 | 0 | 0 | 11,1 | 60,5 |
+
+- Mediana IG de los 10 reels previos a W49-22 (136, 172, 179, 189, 209, 301, 458, 1.209, 1.421, 1.477): 255; umbral DESPEGA ×5 = 1.275. **Sin DESPEGA nuevo.** Mejor: W49-01, 1.477 (5,8×).
+- W49-22: 193 vistas a ≈1 d (0,76×), 62,0 % pasa de 3 s, 9,9 s, 0 guardados, 0 compartidos. Tercera historia en pesos seguida bajo el 63 %.
+- W49-19 sigue sin salir en IG (Trial Reel ERROR). Sin dato: seguidores ganados, retención %, YouTube por vídeo.
