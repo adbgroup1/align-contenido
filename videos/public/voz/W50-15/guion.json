@@ -1,0 +1,12 @@
+{
+ "voz": "ewn5JTa3lNPY8QVuZJi6",
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador", "jefe": "YKUjKbMlejgvkOZlnnvt", "tono": "compa", "lupita": "villano" },
+ "escenas": [
+  { "id": "hook", "texto": "[sarcastic] Nunca, NUNCA digas en el grupo del trabajo que ya te cayó el bono." },
+  { "id": "jefe", "personaje": "jefe", "texto": "[cheerful] ¡Qué bien! Ya que andas con lana, ¿te quedas a cerrar el sábado?" },
+  { "id": "tono", "personaje": "tono", "texto": "Compa, ¿me adelantas mi número de la tanda? Nomás tantito." },
+  { "id": "lupita", "personaje": "lupita", "texto": "[sweetly] Ese bono se depositó por error." },
+  { "id": "remate", "texto": "[whispers] El bono me duró lo que tardó en leerlo el jefe." }
+ ]
+}

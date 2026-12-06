@@ -429,6 +429,18 @@
    "leccion": "no",
    "cta": "no",
    "fecha": "2026-12-06"
+  },
+  {
+   "id": "W50-15",
+   "estilo": "chat",
+   "formato": "chat de grupo",
+   "cierre": "remate",
+   "pista": "tech-synthpop.mp3",
+   "tema": "mexico",
+   "materia": "vida",
+   "leccion": "no",
+   "cta": "no",
+   "fecha": "2026-12-06"
   }
  ]
 }

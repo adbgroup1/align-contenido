@@ -1,0 +1,328 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "ewn5JTa3lNPY8QVuZJi6",
+ "reparto": {
+  "narrador": "narrador",
+  "jefe": "YKUjKbMlejgvkOZlnnvt",
+  "tono": "compa",
+  "lupita": "villano"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Nunca, NUNCA digas en el grupo del trabajo que ya te cayó el bono.",
+   "archivo": "hook.mp3",
+   "segundos": 4.91102,
+   "palabras": [
+    {
+     "t": "Nunca,",
+     "inicio": 0.216,
+     "fin": 0.88
+    },
+    {
+     "t": "NUNCA",
+     "inicio": 1.04,
+     "fin": 1.6
+    },
+    {
+     "t": "digas",
+     "inicio": 1.7,
+     "fin": 2.08
+    },
+    {
+     "t": "en",
+     "inicio": 2.133,
+     "fin": 2.24
+    },
+    {
+     "t": "el",
+     "inicio": 2.267,
+     "fin": 2.32
+    },
+    {
+     "t": "grupo",
+     "inicio": 2.373,
+     "fin": 2.64
+    },
+    {
+     "t": "del",
+     "inicio": 2.66,
+     "fin": 2.72
+    },
+    {
+     "t": "trabajo",
+     "inicio": 2.78,
+     "fin": 3.2
+    },
+    {
+     "t": "que",
+     "inicio": 3.26,
+     "fin": 3.44
+    },
+    {
+     "t": "ya",
+     "inicio": 3.52,
+     "fin": 3.68
+    },
+    {
+     "t": "te",
+     "inicio": 3.733,
+     "fin": 3.84
+    },
+    {
+     "t": "cayó",
+     "inicio": 3.88,
+     "fin": 4.12
+    },
+    {
+     "t": "el",
+     "inicio": 4.133,
+     "fin": 4.16
+    },
+    {
+     "t": "bono.",
+     "inicio": 4.22,
+     "fin": 4.88
+    }
+   ]
+  },
+  {
+   "id": "jefe",
+   "personaje": "jefe",
+   "texto": "¡Qué bien! Ya que andas con lana, ¿te quedas a cerrar el sábado?",
+   "archivo": "jefe.mp3",
+   "segundos": 3.160816,
+   "palabras": [
+    {
+     "t": "¡Qué",
+     "inicio": 0.14,
+     "fin": 0.16
+    },
+    {
+     "t": "bien!",
+     "inicio": 0.224,
+     "fin": 0.56
+    },
+    {
+     "t": "Ya",
+     "inicio": 0.667,
+     "fin": 0.88
+    },
+    {
+     "t": "que",
+     "inicio": 0.9,
+     "fin": 0.96
+    },
+    {
+     "t": "andas",
+     "inicio": 1,
+     "fin": 1.2
+    },
+    {
+     "t": "con",
+     "inicio": 1.22,
+     "fin": 1.28
+    },
+    {
+     "t": "lana,",
+     "inicio": 1.36,
+     "fin": 1.76
+    },
+    {
+     "t": "¿te",
+     "inicio": 1.78,
+     "fin": 1.84
+    },
+    {
+     "t": "quedas",
+     "inicio": 1.872,
+     "fin": 2.16
+    },
+    {
+     "t": "a",
+     "inicio": 2.22,
+     "fin": 2.28
+    },
+    {
+     "t": "cerrar",
+     "inicio": 2.304,
+     "fin": 2.56
+    },
+    {
+     "t": "el",
+     "inicio": 2.587,
+     "fin": 2.64
+    },
+    {
+     "t": "sábado?",
+     "inicio": 2.697,
+     "fin": 3.12
+    }
+   ]
+  },
+  {
+   "id": "tono",
+   "personaje": "tono",
+   "texto": "Compa, ¿me adelantas mi número de la tanda? Nomás tantito.",
+   "archivo": "tono.mp3",
+   "segundos": 3.970612,
+   "palabras": [
+    {
+     "t": "Compa,",
+     "inicio": 0,
+     "fin": 0.56
+    },
+    {
+     "t": "¿me",
+     "inicio": 0.72,
+     "fin": 1
+    },
+    {
+     "t": "adelantas",
+     "inicio": 1.024,
+     "fin": 1.44
+    },
+    {
+     "t": "mi",
+     "inicio": 1.493,
+     "fin": 1.6
+    },
+    {
+     "t": "número",
+     "inicio": 1.646,
+     "fin": 1.92
+    },
+    {
+     "t": "de",
+     "inicio": 1.947,
+     "fin": 2
+    },
+    {
+     "t": "la",
+     "inicio": 2.027,
+     "fin": 2.08
+    },
+    {
+     "t": "tanda?",
+     "inicio": 2.16,
+     "fin": 2.64
+    },
+    {
+     "t": "Nomás",
+     "inicio": 2.76,
+     "fin": 3.2
+    },
+    {
+     "t": "tantito.",
+     "inicio": 3.264,
+     "fin": 3.92
+    }
+   ]
+  },
+  {
+   "id": "lupita",
+   "personaje": "lupita",
+   "texto": "Ese bono se depositó por error.",
+   "archivo": "lupita.mp3",
+   "segundos": 2.272653,
+   "palabras": [
+    {
+     "t": "Ese",
+     "inicio": 0.23,
+     "fin": 0.32
+    },
+    {
+     "t": "bono",
+     "inicio": 0.42,
+     "fin": 0.8
+    },
+    {
+     "t": "se",
+     "inicio": 0.827,
+     "fin": 0.88
+    },
+    {
+     "t": "depositó",
+     "inicio": 0.96,
+     "fin": 1.6
+    },
+    {
+     "t": "por",
+     "inicio": 1.64,
+     "fin": 1.76
+    },
+    {
+     "t": "error.",
+     "inicio": 1.84,
+     "fin": 2.24
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "narrador",
+   "texto": "El bono me duró lo que tardó en leerlo el jefe.",
+   "archivo": "remate.mp3",
+   "segundos": 2.76898,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0.213,
+     "fin": 0.24
+    },
+    {
+     "t": "bono",
+     "inicio": 0.3,
+     "fin": 0.56
+    },
+    {
+     "t": "me",
+     "inicio": 0.613,
+     "fin": 0.72
+    },
+    {
+     "t": "duró",
+     "inicio": 0.76,
+     "fin": 0.96
+    },
+    {
+     "t": "lo",
+     "inicio": 1.04,
+     "fin": 1.2
+    },
+    {
+     "t": "que",
+     "inicio": 1.24,
+     "fin": 1.36
+    },
+    {
+     "t": "tardó",
+     "inicio": 1.424,
+     "fin": 1.681
+    },
+    {
+     "t": "en",
+     "inicio": 1.733,
+     "fin": 1.84
+    },
+    {
+     "t": "leerlo",
+     "inicio": 1.888,
+     "fin": 2.16
+    },
+    {
+     "t": "el",
+     "inicio": 2.187,
+     "fin": 2.24
+    },
+    {
+     "t": "jefe.",
+     "inicio": 2.32,
+     "fin": 2.72
+    }
+   ]
+  }
+ ]
+}

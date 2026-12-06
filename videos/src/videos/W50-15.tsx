@@ -7,7 +7,7 @@ import { Aviso, Chat, en, MsgChat } from "../estilos";
 // oficina) · CIERRE remate (sin CTA). DESPEGA · variación de W49-25 sin la Tía Chuy (contraste para H46), misma
 // narradora. El grupo cambia de nombre en el remate. Sin empresa ni marca; $500 de la historia.
 
-export const EXTRA_W5015: Record<string, number> = { hook: 0.3, jefe: 0.4, tono: 0.4, lupita: 3.0, remate: 2.6 };
+export const EXTRA_W5015: Record<string, number> = { hook: 0.1, jefe: 0.3, tono: 0.3, lupita: 3.0, remate: 2.4 };
 
 const MIEMBROS = {
   "Lic. Ramírez": { color: "#1D4ED8", avatar: "👔" },
@@ -77,9 +77,9 @@ export const W5015: React.FC<PropsVoz> = ({ voz, videoId }) =>
           { de: "yo", en: -1, escribe: 0, texto: "¡Ya cayó el bono! 🥳", hora: "15:30" },
           { de: "Lic. Ramírez", en: en(inicios, "jefe", 0), escribe: 0.5, texto: "¡Qué bien! 👏 Ya que andas con lana, ¿te quedas a cerrar el sábado?", hora: "15:31" },
           { de: "Toño", en: en(inicios, "tono", 0), escribe: 0.4, texto: "Compa, ¿me adelantas mi número de la tanda? nomás tantito 🙏", hora: "15:31" },
-          { de: "Lupita (Contabilidad)", en: l, escribe: 0.4, texto: "Ese bono se depositó por error 🙂", hora: "15:32", reaccion: { emoji: "👍", en: l + 2.4 } },
-          { de: "yo", en: l + 1.1, escribe: 0, tipo: "sticker", texto: "😨", hora: "15:32" },
-          { de: "yo", en: l + 1.9, escribe: 0, texto: "¿¿Lupita??", hora: "15:32" },
+          { de: "Lupita (Contabilidad)", en: l, escribe: 0.4, texto: "Ese bono se depositó por error 🙂", hora: "15:32", reaccion: { emoji: "👍", en: l + 0.8 } },
+          { de: "yo", en: l + 1.4, escribe: 0, tipo: "sticker", texto: "😨", hora: "15:32" },
+          { de: "yo", en: l + 2.1, escribe: 0, texto: "¿¿Lupita??", hora: "15:32" },
           { de: "sistema", en: l + 3.0, escribe: 0, tipo: "sistema", texto: "⏱️ 3 min después" },
           { de: "Lupita (Contabilidad)", en: l + 3.5, escribe: 0.4, texto: "Es broma 😂", hora: "15:35" },
           { de: "sistema", en: r, escribe: 0, tipo: "sistema", texto: "Lic. Ramírez cambió el nombre a «Cooperación posada 🎄 $500 c/u»" },
