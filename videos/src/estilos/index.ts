@@ -19,3 +19,4 @@ export * from "./split";
 export * from "./grafica";
 export * from "./rpg";
 export * from "./ranking";
+export * from "./tres-d";

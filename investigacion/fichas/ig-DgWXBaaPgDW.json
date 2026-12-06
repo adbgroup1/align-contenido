@@ -1,0 +1,62 @@
+{
+ "id": "ig-DgWXBaaPgDW",
+ "url": "https://www.instagram.com/reel/DgWXBaaPgDW/",
+ "enlace_original": "https://www.instagram.com/reel/DgWXBaaPgDW/",
+ "origen": "andres",
+ "fuente": "chrome",
+ "visto": true,
+ "visto_en": "Mac, Chrome de Andrés, 6 dic 2026 (fotogramas + pie; sin audio)",
+ "fecha_ficha": "2026-12-06",
+ "sonido": {
+  "voz": "sin dato (no se oye desde Claude)",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "tipo": "inspiracion",
+ "nota_andres": "Andrés (6 dic): «hay algunos que son de recomendaciones para mejorar los vídeos, ya sean skills o cosas de ese estilo, y luego hay algunos para inspirarnos». Este es de inspiración.",
+ "canal": "@elmundoexplicado3",
+ "titulo": "Pobre frente a rico: págate primero",
+ "vistas": "sin dato (19,7 mil me gusta, 4.565 compartidos)",
+ "duracion_s": 94,
+ "nicho": "Finanzas personales",
+ "formato": "pantalla partida pobre/rico con personajes 2D simples, monedas y billetes; texto cinético",
+ "hook": {
+  "texto_y_visual_0_3s": "pantalla partida: dos personajes iguales, uno a cada lado",
+  "tecnica": "contraste visual inmediato",
+  "por_que_engancha": "te preguntas en cuál de los dos lados estás"
+ },
+ "escenas": [
+  {
+   "t": "0-20",
+   "que": "mismo sueldo, uno gasta y otro se paga primero"
+  },
+  {
+   "t": "20-60",
+   "que": "activos frente a pasivos, el reloj «horas = dinero»"
+  },
+  {
+   "t": "60-94",
+   "que": "100 $ al mes durante 30 años, la pila de uno crece"
+  }
+ ],
+ "ritmo": "frase por escena, cifras grandes",
+ "momento_wow": "la diferencia final entre los dos lados",
+ "cierre": {
+  "tipo": "CTA de compartir",
+  "hace_bucle": "no",
+  "cta": "«envíaselo a ese amigo…» + palabra clave en comentarios"
+ },
+ "tipografia": {
+  "estilo": "blanco en negrita con una palabra destacada",
+  "animacion": "palabra a palabra",
+  "subtitulos": "sí"
+ },
+ "color_y_luz": "fondo oscuro, dinero en verde y amarillo",
+ "que_lo_hace_premium": [
+  "contraste lado a lado que se entiende sin sonido",
+  "el amigo al que se lo mandas es el lado «pobre»"
+ ],
+ "idea_para_ALIGN": "Estilo `split` con dos personajes nuestros (p. ej. la Tía Chuy frente a su sobrina): misma quincena, decisiones distintas, cifra final hipotética. El compartido es el gancho: «mándaselo a tu lado izquierdo». Hipótesis H49.",
+ "apto_align": true
+}

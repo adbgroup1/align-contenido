@@ -270,3 +270,22 @@ de imágenes. **Nunca personas reconocibles:** los personajes son figuras redond
   a palabra en el centro: eso es la plantilla de Explicación.
 - Los objetos de la historia (tarro, cesta, móvil, polilla…) se dibujan en el `.tsx` del vídeo. Si uno se
   repite en otro vídeo, súbelo al kit.
+
+## 3D low-poly (estilo `3d`, 6 dic 2026)
+
+Tres de los 7 reels que pasó Andrés el 6 dic eran animación 3D hecha con Claude (habitación 3D cálida con un
+personaje en su mesa, carretera low-poly por niveles, 3D con Blender). Se puede hacer **sin Blender y sin
+descargar nada**, con `@remotion/three` (Three.js), ya instalado.
+
+- **Piezas** (`src/estilos/tres-d.tsx`, se importan desde `../estilos`):
+  - `Escena3D`: lienzo con luz cálida y cámara que gira despacio (`giro`, `distancia`, `altura`);
+  - `Suelo`, `Bloque` (caja que cae con rebote desde el frame `desde`) y `PilaMonedas` (`cuantas` monedas que
+    caen una a una: sirve para ahorro, interés compuesto o inflación);
+  - `PALETA_3D`: colores cálidos (crema, oro, verde, madera).
+- **Ejemplo:** composición `EJ-3d` (`src/videos/EJ-3d.tsx`): tres pilas que crecen a distinto ritmo y texto 2D encima.
+  Es una prueba: no se publica.
+- **Cómo se monta:** el 3D va de fondo y el texto, los subtítulos y los cierres son las piezas 2D de siempre,
+  encima. Formas simples (cajas, cilindros, esferas, `flatShading`): low-poly se ve intencionado, no barato.
+  Personajes: cuerpo de cápsula y ojos de esfera, o un objeto con cara.
+- **Render:** en el Mac, `--gl=angle`. En la nube, la de siempre; si el 3D sale negro, añade `--gl=swangle`.
+- **Cuándo:** es un estilo más, como `chat` o `telenovela`. Lo decide el guion y lo mide el tablero (H48).

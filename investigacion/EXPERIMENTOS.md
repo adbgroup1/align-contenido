@@ -126,6 +126,8 @@
 | H44 | **Serie «Nunca, NUNCA» (H-nunca, 6 dic):** el esqueleto de W49-25 (prohibición en mayúsculas + chat de WhatsApp + grupo mexicano reconocible + remate en el chat) repite más de 2× la mediana con otro grupo y otro tema de dinero | Variaciones de W49-25 con otro grupo (trabajo, tanda, pareja, suegra) | W50-13, W50-14, W50-15, W50-16, W50-18 (Revisión manager OK, 6 dic; W50-13 y W50-16 exprés); W50-17 reserva | Vistas a 48 h, compartidos por 1.000 | Abierta · W49-25: 2.505 (9,8×), 6 compartidos |
 | H45 | **Chat 1 a 1 frente a grupo (6 dic):** el chat de grupo (varios personajes que se pisan) retiene más que el chat 1 a 1 con un solo personaje | Variaciones 1 a 1 (suegra, Tía Chuy) contra las de grupo (bono, tanda, cap. 2) | 1 a 1: W50-13, W50-18 · grupo: W50-14, W50-15, W50-16 | % que pasa de 3 s, tiempo medio | Abierta |
 | H46 | **Tía Chuy personaje fijo (6 dic):** las variaciones donde sale la Tía Chuy rinden más que las de personajes nuevos, porque el público ya la reconoce | Con Tía Chuy (préstamo, tanda, cap. 2) contra sin ella (bono, suegra) | Con: W50-13, W50-14, W50-16 · sin: W50-15, W50-18 | Vistas a 48 h, comentarios que la nombran | Abierta |
+| H48 | El 3D low-poly (estilo `3d`) supera la mediana frente al 2D | Ideas de Andrés del 6 dic: 3 de 7 reels eran 3D hecho con Claude (fichas ig-DfYFaH6NmSe, ig-DfulmKOjWav, ig-Df5ISBSn1UR) | Desde el 7 dic | Vistas y % que pasa de 3 s a 48 h | Abierta |
+| H49 | Comparar dos vidas lado a lado (rico/pobre, empezar a los 20/35) con la cifra al final dispara los compartidos | Fichas ig-DgWXBaaPgDW (4.565 compartidos) e ig-De8GZ0cOv0B (8.315 compartidos) | Desde el 7 dic | Compartidos por cada 1.000 vistas | Abierta |
 
 ## Histórico de veredictos
 

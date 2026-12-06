@@ -1,0 +1,32 @@
+{
+ "id": "ig-Df5ISBSn1UR",
+ "url": "https://www.instagram.com/reel/Df5ISBSn1UR/",
+ "enlace_original": "https://www.instagram.com/reel/Df5ISBSn1UR/",
+ "origen": "andres",
+ "fuente": "chrome",
+ "visto": true,
+ "visto_en": "Mac, Chrome de Andrés, 6 dic 2026 (fotogramas + pie; sin audio)",
+ "fecha_ficha": "2026-12-06",
+ "sonido": {
+  "voz": "sin dato (no se oye desde Claude)",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "tipo": "recomendacion",
+ "nota_andres": "Andrés (6 dic): «hay algunos que son de recomendaciones para mejorar los vídeos, ya sean skills o cosas de ese estilo, y luego hay algunos para inspirarnos». Este es una recomendación de herramienta. También es prueba de que el modelo funciona.",
+ "canal": "@getalgopicks",
+ "titulo": "Reels animados con Claude Code: 40,4 mil seguidores en 3 semanas",
+ "vistas": "sin dato (5.432 me gusta, 6.540 compartidos); dicen 3 M de vistas en la cuenta",
+ "duracion_s": 65,
+ "nicho": "Herramientas de IA",
+ "formato": "fondo azul con texto cinético y capturas; al final la persona a cámara",
+ "herramienta": {
+  "nombre": "HyperFrames (HeyGen), Blender, Earshot y Openverse",
+  "que_hace": "HyperFrames renderiza escenas desde páginas web (como Remotion); Blender, el 3D; Earshot hace que Claude compruebe que cada sonido cae en su corte; Openverse busca efectos con licencia abierta",
+  "estado_en_ALIGN": "HyperFrames: ya lo hacemos con Remotion. Blender: cubierto con @remotion/three. Earshot: nuestros efectos ya se colocan con los tiempos de cada palabra de ElevenLabs. Openverse: la API (api.openverse.org) no está entre los dominios de la nube.",
+  "decision": "Openverse sería la vía para la música y los efectos con más carácter (pendiente de v4), pero hace falta añadir el dominio al entorno de la nube: se le pregunta a Andrés."
+ },
+ "idea_para_ALIGN": "Confirma el plan: una cuenta sin cara, con guion y voz hechos por Claude, llegó a 40 mil seguidores en 3 semanas. El método es el nuestro; la diferencia es el volumen y el 3D.",
+ "apto_align": true
+}

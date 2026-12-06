@@ -1,0 +1,62 @@
+{
+ "id": "ig-DfYFaH6NmSe",
+ "url": "https://www.instagram.com/reel/DfYFaH6NmSe/",
+ "enlace_original": "https://www.instagram.com/reel/DfYFaH6NmSe/",
+ "origen": "andres",
+ "fuente": "chrome",
+ "visto": true,
+ "visto_en": "Mac, Chrome de Andrés, 6 dic 2026 (fotogramas + pie; sin audio)",
+ "fecha_ficha": "2026-12-06",
+ "sonido": {
+  "voz": "sin dato (no se oye desde Claude)",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "tipo": "inspiracion",
+ "nota_andres": "Andrés (6 dic): «hay algunos que son de recomendaciones para mejorar los vídeos, ya sean skills o cosas de ese estilo, y luego hay algunos para inspirarnos». Este es de inspiración.",
+ "canal": "@viktorracks",
+ "titulo": "Cuánto paga AdSense, explicado en una habitación 3D",
+ "vistas": "sin dato (968 me gusta, 516 compartidos)",
+ "duracion_s": 62,
+ "nicho": "Dinero online",
+ "formato": "habitación 3D cálida con un animal personaje en su mesa; texto cinético y maquetas de pantallas",
+ "hook": {
+  "texto_y_visual_0_3s": "personaje animal en su escritorio en una habitación 3D iluminada cálida",
+  "tecnica": "personaje + escenario acogedor",
+  "por_que_engancha": "se ve caro y distinto de lo plano"
+ },
+ "escenas": [
+  {
+   "t": "0-15",
+   "que": "el personaje en su mesa, pregunta"
+  },
+  {
+   "t": "15-45",
+   "que": "maquetas de pantalla: código, navegador con anuncios, cifras de RPM"
+  },
+  {
+   "t": "45-62",
+   "que": "resumen y pregunta"
+  }
+ ],
+ "ritmo": "medio, una idea por pantalla",
+ "momento_wow": "la cifra de RPM resaltada",
+ "cierre": {
+  "tipo": "pregunta al público",
+  "hace_bucle": "no",
+  "cta": "«guárdalo» + «¿tú de qué tema…?»"
+ },
+ "tipografia": {
+  "estilo": "blanco en negrita con una palabra resaltada en amarillo",
+  "animacion": "palabra a palabra",
+  "subtitulos": "sí"
+ },
+ "color_y_luz": "luz cálida de lámpara, 3D suave",
+ "que_lo_hace_premium": [
+  "escenario 3D con luz cálida",
+  "personaje fijo que se puede convertir en serie"
+ ],
+ "idea_para_ALIGN": "Un personaje fijo en su cuarto 3D (estilo `3d`) que hace la cuenta de su quincena: serie con el mismo decorado. Hipótesis H48.",
+ "apto_align": true
+}

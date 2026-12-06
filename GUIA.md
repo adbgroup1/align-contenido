@@ -42,6 +42,13 @@ despegar.»**
   funcionado (Tía Chuy), no una obligación.
 - **Lo único que queda fijo:** los «Límites legales» (protegen a ALIGN y a Alain) y «Qué no hacer» (Atlas, curso,
   landing). Pagar, claves y cuentas siguen siendo cosa de Andrés: avísale solo de eso y de lo que despega.
+- **Ideas de Andrés del 6 dic (7 reels, fichas `ig-*` del 6 dic):**
+  - **3D low-poly, estilo nuevo `3d`** (KIT.md, «3D low-poly»): 3 de los 7 eran animación 3D hecha con Claude.
+    Monedas que caen, cuartos cálidos con un personaje en su mesa, caminos por niveles. Pruébalo (H48).
+  - **Dos vidas lado a lado y la cifra final en el segundo 0** (H49): los dos reels de finanzas tenían 4.565 y
+    8.315 compartidos. El aviso legal puede ser el remate («no es asesoría, solo un dato curioso»), no letra pequeña.
+  - Una cuenta de reels animados por Claude Code, sin cara, llegó a 40 mil seguidores en 3 semanas: el método es
+    el nuestro; lo que cambia es el volumen y lo visual.
 
 *Lo que sigue (v4 y anteriores) es lo que hemos aprendido: úsalo como punto de partida, no como norma.*
 
