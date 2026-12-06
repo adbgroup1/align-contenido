@@ -1,0 +1,364 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "ewn5JTa3lNPY8QVuZJi6",
+ "reparto": {
+  "narrador": "narrador",
+  "suegra": "villano"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Nunca, NUNCA le digas a tu suegra que ya cayó la quincena.",
+   "archivo": "hook.mp3",
+   "segundos": 5.067755,
+   "palabras": [
+    {
+     "t": "Nunca,",
+     "inicio": 0.216,
+     "fin": 1.04
+    },
+    {
+     "t": "NUNCA",
+     "inicio": 1.12,
+     "fin": 1.76
+    },
+    {
+     "t": "le",
+     "inicio": 1.893,
+     "fin": 2.16
+    },
+    {
+     "t": "digas",
+     "inicio": 2.2,
+     "fin": 2.4
+    },
+    {
+     "t": "a",
+     "inicio": 2.44,
+     "fin": 2.48
+    },
+    {
+     "t": "tu",
+     "inicio": 2.533,
+     "fin": 2.64
+    },
+    {
+     "t": "suegra",
+     "inicio": 2.7,
+     "fin": 3.04
+    },
+    {
+     "t": "que",
+     "inicio": 3.12,
+     "fin": 3.36
+    },
+    {
+     "t": "ya",
+     "inicio": 3.413,
+     "fin": 3.52
+    },
+    {
+     "t": "cayó",
+     "inicio": 3.56,
+     "fin": 3.84
+    },
+    {
+     "t": "la",
+     "inicio": 3.867,
+     "fin": 3.92
+    },
+    {
+     "t": "quincena.",
+     "inicio": 3.947,
+     "fin": 5.04
+    }
+   ]
+  },
+  {
+   "id": "error",
+   "personaje": "narrador",
+   "texto": "Era para mi esposa.",
+   "archivo": "error.mp3",
+   "segundos": 2.037551,
+   "palabras": [
+    {
+     "t": "Era",
+     "inicio": 0.204,
+     "fin": 0.24
+    },
+    {
+     "t": "para",
+     "inicio": 0.288,
+     "fin": 0.48
+    },
+    {
+     "t": "mi",
+     "inicio": 0.533,
+     "fin": 0.64
+    },
+    {
+     "t": "esposa.",
+     "inicio": 0.72,
+     "fin": 2
+    }
+   ]
+  },
+  {
+   "id": "bendice",
+   "personaje": "suegra",
+   "texto": "Bendiciones, yerno.",
+   "archivo": "bendice.mp3",
+   "segundos": 1.48898,
+   "palabras": [
+    {
+     "t": "Bendiciones,",
+     "inicio": 0.202,
+     "fin": 0.96
+    },
+    {
+     "t": "yerno.",
+     "inicio": 1,
+     "fin": 1.44
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "personaje": "suegra",
+   "texto": "Oye, ¿no te sobra para el gas? Se acabó.",
+   "archivo": "gas.mp3",
+   "segundos": 3.317551,
+   "palabras": [
+    {
+     "t": "Oye,",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "¿no",
+     "inicio": 0.48,
+     "fin": 0.72
+    },
+    {
+     "t": "te",
+     "inicio": 0.747,
+     "fin": 0.8
+    },
+    {
+     "t": "sobra",
+     "inicio": 0.86,
+     "fin": 1.12
+    },
+    {
+     "t": "para",
+     "inicio": 1.152,
+     "fin": 1.28
+    },
+    {
+     "t": "el",
+     "inicio": 1.307,
+     "fin": 1.36
+    },
+    {
+     "t": "gas?",
+     "inicio": 1.46,
+     "fin": 2.08
+    },
+    {
+     "t": "Se",
+     "inicio": 2.187,
+     "fin": 2.4
+    },
+    {
+     "t": "acabó.",
+     "inicio": 2.48,
+     "fin": 3.28
+    }
+   ]
+  },
+  {
+   "id": "audio",
+   "personaje": "narrador",
+   "texto": "Nota de voz. Tres minutos con cuarenta y siete.",
+   "archivo": "audio.mp3",
+   "segundos": 3.239184,
+   "palabras": [
+    {
+     "t": "Nota",
+     "inicio": 0.52,
+     "fin": 0.72
+    },
+    {
+     "t": "de",
+     "inicio": 0.747,
+     "fin": 0.8
+    },
+    {
+     "t": "voz.",
+     "inicio": 0.9,
+     "fin": 1.4
+    },
+    {
+     "t": "Tres",
+     "inicio": 1.5,
+     "fin": 1.68
+    },
+    {
+     "t": "minutos",
+     "inicio": 1.74,
+     "fin": 2.16
+    },
+    {
+     "t": "con",
+     "inicio": 2.2,
+     "fin": 2.32
+    },
+    {
+     "t": "cuarenta",
+     "inicio": 2.373,
+     "fin": 2.76
+    },
+    {
+     "t": "y",
+     "inicio": 2.78,
+     "fin": 2.8
+    },
+    {
+     "t": "siete.",
+     "inicio": 2.84,
+     "fin": 3.2
+    }
+   ]
+  },
+  {
+   "id": "cena",
+   "personaje": "suegra",
+   "texto": "Y la cena del veinticuatro es en tu casa. Ya les dije a todos.",
+   "archivo": "cena.mp3",
+   "segundos": 3.63102,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "la",
+     "inicio": 0.133,
+     "fin": 0.24
+    },
+    {
+     "t": "cena",
+     "inicio": 0.304,
+     "fin": 0.56
+    },
+    {
+     "t": "del",
+     "inicio": 0.6,
+     "fin": 0.72
+    },
+    {
+     "t": "veinticuatro",
+     "inicio": 0.747,
+     "fin": 1.36
+    },
+    {
+     "t": "es",
+     "inicio": 1.387,
+     "fin": 1.44
+    },
+    {
+     "t": "en",
+     "inicio": 1.493,
+     "fin": 1.6
+    },
+    {
+     "t": "tu",
+     "inicio": 1.653,
+     "fin": 1.76
+    },
+    {
+     "t": "casa.",
+     "inicio": 1.872,
+     "fin": 2.4
+    },
+    {
+     "t": "Ya",
+     "inicio": 2.427,
+     "fin": 2.48
+    },
+    {
+     "t": "les",
+     "inicio": 2.52,
+     "fin": 2.64
+    },
+    {
+     "t": "dije",
+     "inicio": 2.693,
+     "fin": 2.88
+    },
+    {
+     "t": "a",
+     "inicio": 2.92,
+     "fin": 2.96
+    },
+    {
+     "t": "todos.",
+     "inicio": 3.067,
+     "fin": 3.6
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "narrador",
+   "texto": "Y mi esposa todavía no sabe que cayó.",
+   "archivo": "remate.mp3",
+   "segundos": 2.507755,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.15,
+     "fin": 0.16
+    },
+    {
+     "t": "mi",
+     "inicio": 0.213,
+     "fin": 0.32
+    },
+    {
+     "t": "esposa",
+     "inicio": 0.377,
+     "fin": 0.72
+    },
+    {
+     "t": "todavía",
+     "inicio": 0.78,
+     "fin": 1.2
+    },
+    {
+     "t": "no",
+     "inicio": 1.253,
+     "fin": 1.36
+    },
+    {
+     "t": "sabe",
+     "inicio": 1.424,
+     "fin": 1.68
+    },
+    {
+     "t": "que",
+     "inicio": 1.72,
+     "fin": 1.84
+    },
+    {
+     "t": "cayó.",
+     "inicio": 1.88,
+     "fin": 2.48
+    }
+   ]
+  }
+ ]
+}

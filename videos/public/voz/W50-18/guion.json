@@ -1,0 +1,14 @@
+{
+ "voz": "ewn5JTa3lNPY8QVuZJi6",
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador", "suegra": "villano" },
+ "escenas": [
+  { "id": "hook", "texto": "[sarcastic] Nunca, NUNCA le digas a tu suegra que ya cayó la quincena." },
+  { "id": "error", "texto": "[nervous] Era para mi esposa." },
+  { "id": "bendice", "personaje": "suegra", "texto": "[sweetly] Bendiciones, yerno." },
+  { "id": "gas", "personaje": "suegra", "texto": "Oye, ¿no te sobra para el gas? Se acabó." },
+  { "id": "audio", "texto": "[sighs] Nota de voz. Tres minutos con cuarenta y siete." },
+  { "id": "cena", "personaje": "suegra", "texto": "Y la cena del veinticuatro es en tu casa. Ya les dije a todos." },
+  { "id": "remate", "texto": "[whispers] Y mi esposa todavía no sabe que cayó." }
+ ]
+}

@@ -19,6 +19,7 @@ export type MsgChat = {
   nota?: string; // línea pequeña en gris debajo del texto («(Dios, porque ella no)»)
   dibujo?: React.ReactNode; // para tipo foto: dibujo propio en lugar del degradado (560×330 por defecto)
   altoDibujo?: number; // alto del dibujo propio (330)
+  borraEn?: number; // segundo en que el mensaje se borra («Eliminaste este mensaje» si es tuyo); el ✓✓ azul sigue y brilla
 };
 
 export const Chat: React.FC<{
@@ -38,7 +39,9 @@ export const Chat: React.FC<{
   const tinta = oscuro ? "#E9EDEF" : "#111B21";
   const gris = oscuro ? "#8696A0" : "#667781";
 
-  const visibles = mensajes.filter((m) => t >= m.en);
+  const visibles = mensajes
+    .filter((m) => t >= m.en)
+    .map((m): MsgChat => (m.borraEn !== undefined && t >= m.borraEn ? { ...m, tipo: "borrado", texto: m.de === "yo" ? "⊘ Eliminaste este mensaje" : "⊘ Se eliminó este mensaje" } : m));
   const siguiente = mensajes.find((m) => t < m.en && t >= m.en - (m.escribe ?? 0.9));
   const escribiendo = siguiente && siguiente.de !== "yo" ? siguiente.de : null;
 
@@ -127,7 +130,7 @@ export const Chat: React.FC<{
                   </div>
                 ) : null}
                 {m.tipo === "borrado" ? (
-                  <span style={{ color: gris, fontStyle: "italic" }}>⊘ Se eliminó este mensaje</span>
+                  <span style={{ color: gris, fontStyle: "italic" }}>{m.texto ?? "⊘ Se eliminó este mensaje"}</span>
                 ) : m.tipo === "audio" ? (
                   <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
                     <span style={{ fontSize: 50 }}>▶</span>
@@ -152,7 +155,19 @@ export const Chat: React.FC<{
                 )}
                 {m.nota ? <div style={{ fontSize: 32, color: gris, fontStyle: "italic", marginTop: 6 }}>{m.nota}</div> : null}
                 <div style={{ textAlign: "right", fontSize: 28, color: gris, marginTop: 4 }}>
-                  {m.hora ?? "13:30"} {yo ? <span style={{ color: m.visto === false ? gris : "#53BDEB" }}>✓✓</span> : null}
+                  {m.hora ?? "13:30"} {yo ? (
+                    <span
+                      style={{
+                        color: m.visto === false ? gris : "#53BDEB",
+                        display: "inline-block",
+                        ...(m.borraEn !== undefined && t >= m.borraEn
+                          ? { fontSize: 40, fontWeight: 800, textShadow: `0 0 ${8 + 10 * Math.abs(Math.sin((t - m.borraEn) * 5))}px #53BDEB`, scale: String(1 + 0.25 * Math.abs(Math.sin((t - m.borraEn) * 5))) }
+                          : {}),
+                      }}
+                    >
+                      ✓✓
+                    </span>
+                  ) : null}
                 </div>
                 {m.reaccion && t >= m.reaccion.en ? (
                   <div

@@ -199,7 +199,7 @@ Un **estilo** es la piel entera del vídeo: fondo, tipografía, subtítulos, son
 
 | Estilo | Pieza | Para qué | Subtítulos | Ejemplo |
 |---|---|---|---|---|
-| `chat` | `Chat` (mensajes con `en`, tipo texto/audio/sticker/borrado/foto, reacciones, «escribiendo…») | familia, primo, tanda, oficina | `ninguno` (narrador: `caja` arriba, `subY≈1430`) | W49-25 |
+| `chat` | `Chat` (mensajes con `en`, tipo texto/audio/sticker/borrado/foto, `borraEn` (se borra en vivo y el ✓✓ azul brilla), reacciones, «escribiendo…») | familia, primo, tanda, oficina | `ninguno` (narrador: `caja` arriba, `subY≈1430`) | W49-25 |
 | `banco` | `AppBanco` (saldo animado, movimientos, notificaciones) | a dónde se fue la quincena, cargos hormiga, MSI | `caja` | W49-27 |
 | `noticiero` | `Noticiero` (EN VIVO, rótulo, cintillo; `children` en el centro) | lo cotidiano como noticia nacional | `ninguno` o `limpio` | W49-29 |
 | `telenovela` | `MarcoTelenovela`, `TituloCapitulo`, `ZoomDrama` + objetos con cara | drama exagerado, series por capítulos | `limpio` | W49-26 |

@@ -417,6 +417,18 @@
    "leccion": "no",
    "cta": "no",
    "fecha": "2026-12-06"
+  },
+  {
+   "id": "W50-18",
+   "estilo": "chat",
+   "formato": "chat 1 a 1",
+   "cierre": "remate",
+   "pista": "quiet-courtyard.mp3",
+   "tema": "mexico",
+   "materia": "vida",
+   "leccion": "no",
+   "cta": "no",
+   "fecha": "2026-12-06"
   }
  ]
 }
