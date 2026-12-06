@@ -1,0 +1,345 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "ewn5JTa3lNPY8QVuZJi6",
+ "reparto": {
+  "narrador": "narrador",
+  "memo": "compa",
+  "tia": "tia"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Nunca, NUNCA seas el que organiza la tanda.",
+   "archivo": "hook.mp3",
+   "segundos": 3.474286,
+   "palabras": [
+    {
+     "t": "Nunca,",
+     "inicio": 0.284,
+     "fin": 0.96
+    },
+    {
+     "t": "NUNCA",
+     "inicio": 1.04,
+     "fin": 1.52
+    },
+    {
+     "t": "seas",
+     "inicio": 1.648,
+     "fin": 2.16
+    },
+    {
+     "t": "el",
+     "inicio": 2.213,
+     "fin": 2.32
+    },
+    {
+     "t": "que",
+     "inicio": 2.34,
+     "fin": 2.4
+    },
+    {
+     "t": "organiza",
+     "inicio": 2.44,
+     "fin": 2.88
+    },
+    {
+     "t": "la",
+     "inicio": 2.933,
+     "fin": 3.04
+    },
+    {
+     "t": "tanda.",
+     "inicio": 3.08,
+     "fin": 3.44
+    }
+   ]
+  },
+  {
+   "id": "memo1",
+   "personaje": "memo",
+   "texto": "¡Yo el uno, compadre!",
+   "archivo": "memo1.mp3",
+   "segundos": 2.037551,
+   "palabras": [
+    {
+     "t": "¡Yo",
+     "inicio": 0.136,
+     "fin": 0.16
+    },
+    {
+     "t": "el",
+     "inicio": 0.24,
+     "fin": 0.4
+    },
+    {
+     "t": "uno,",
+     "inicio": 0.5,
+     "fin": 0.88
+    },
+    {
+     "t": "compadre!",
+     "inicio": 0.944,
+     "fin": 2
+    }
+   ]
+  },
+  {
+   "id": "tia",
+   "personaje": "tia",
+   "texto": "Yo el uno, mijo. Es por mi salud.",
+   "archivo": "tia.mp3",
+   "segundos": 2.925714,
+   "palabras": [
+    {
+     "t": "Yo",
+     "inicio": 0.213,
+     "fin": 0.24
+    },
+    {
+     "t": "el",
+     "inicio": 0.293,
+     "fin": 0.4
+    },
+    {
+     "t": "uno,",
+     "inicio": 0.5,
+     "fin": 0.88
+    },
+    {
+     "t": "mijo.",
+     "inicio": 0.92,
+     "fin": 1.44
+    },
+    {
+     "t": "Es",
+     "inicio": 1.52,
+     "fin": 1.68
+    },
+    {
+     "t": "por",
+     "inicio": 1.74,
+     "fin": 1.92
+    },
+    {
+     "t": "mi",
+     "inicio": 1.973,
+     "fin": 2.08
+    },
+    {
+     "t": "salud.",
+     "inicio": 2.16,
+     "fin": 2.88
+    }
+   ]
+  },
+  {
+   "id": "semana1",
+   "personaje": "narrador",
+   "texto": "Se lo quedó el compadre. Semana uno: cobró diez mil pesos.",
+   "archivo": "semana1.mp3",
+   "segundos": 4.284082,
+   "palabras": [
+    {
+     "t": "Se",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "lo",
+     "inicio": 0.107,
+     "fin": 0.16
+    },
+    {
+     "t": "quedó",
+     "inicio": 0.192,
+     "fin": 0.4
+    },
+    {
+     "t": "el",
+     "inicio": 0.427,
+     "fin": 0.48
+    },
+    {
+     "t": "compadre.",
+     "inicio": 0.528,
+     "fin": 1.04
+    },
+    {
+     "t": "Semana",
+     "inicio": 1.26,
+     "fin": 2.08
+    },
+    {
+     "t": "uno:",
+     "inicio": 2.16,
+     "fin": 2.8
+    },
+    {
+     "t": "cobró",
+     "inicio": 2.84,
+     "fin": 3.12
+    },
+    {
+     "t": "diez",
+     "inicio": 3.2,
+     "fin": 3.52
+    },
+    {
+     "t": "mil",
+     "inicio": 3.56,
+     "fin": 3.68
+    },
+    {
+     "t": "pesos.",
+     "inicio": 3.76,
+     "fin": 4.24
+    }
+   ]
+  },
+  {
+   "id": "lunes",
+   "personaje": "memo",
+   "texto": "Compadre, el lunes sin falta, neta.",
+   "archivo": "lunes.mp3",
+   "segundos": 4.519184,
+   "palabras": [
+    {
+     "t": "Compadre,",
+     "inicio": 0.535,
+     "fin": 1.44
+    },
+    {
+     "t": "el",
+     "inicio": 1.573,
+     "fin": 1.84
+    },
+    {
+     "t": "lunes",
+     "inicio": 1.88,
+     "fin": 2.24
+    },
+    {
+     "t": "sin",
+     "inicio": 2.34,
+     "fin": 2.64
+    },
+    {
+     "t": "falta,",
+     "inicio": 2.76,
+     "fin": 3.64
+    },
+    {
+     "t": "neta.",
+     "inicio": 3.78,
+     "fin": 4.48
+    }
+   ]
+  },
+  {
+   "id": "abogado",
+   "personaje": "memo",
+   "texto": "¿Alguien sabe de un buen abogado? Es para un amigo.",
+   "archivo": "abogado.mp3",
+   "segundos": 3.317551,
+   "palabras": [
+    {
+     "t": "¿Alguien",
+     "inicio": 0.06,
+     "fin": 0.24
+    },
+    {
+     "t": "sabe",
+     "inicio": 0.304,
+     "fin": 0.56
+    },
+    {
+     "t": "de",
+     "inicio": 0.587,
+     "fin": 0.64
+    },
+    {
+     "t": "un",
+     "inicio": 0.667,
+     "fin": 0.72
+    },
+    {
+     "t": "buen",
+     "inicio": 0.752,
+     "fin": 0.88
+    },
+    {
+     "t": "abogado?",
+     "inicio": 0.933,
+     "fin": 1.44
+    },
+    {
+     "t": "Es",
+     "inicio": 1.733,
+     "fin": 2.32
+    },
+    {
+     "t": "para",
+     "inicio": 2.352,
+     "fin": 2.48
+    },
+    {
+     "t": "un",
+     "inicio": 2.533,
+     "fin": 2.64
+    },
+    {
+     "t": "amigo.",
+     "inicio": 2.693,
+     "fin": 3.28
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "narrador",
+   "texto": "Y aun así… todos quieren el uno.",
+   "archivo": "remate.mp3",
+   "segundos": 2.429388,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.07,
+     "fin": 0.08
+    },
+    {
+     "t": "aun",
+     "inicio": 0.14,
+     "fin": 0.32
+    },
+    {
+     "t": "así…",
+     "inicio": 0.42,
+     "fin": 0.8
+    },
+    {
+     "t": "todos",
+     "inicio": 0.907,
+     "fin": 1.44
+    },
+    {
+     "t": "quieren",
+     "inicio": 1.467,
+     "fin": 1.76
+    },
+    {
+     "t": "el",
+     "inicio": 1.867,
+     "fin": 2.08
+    },
+    {
+     "t": "uno.",
+     "inicio": 2.14,
+     "fin": 2.4
+    }
+   ]
+  }
+ ]
+}

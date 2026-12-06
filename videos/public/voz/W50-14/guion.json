@@ -1,0 +1,14 @@
+{
+ "voz": "ewn5JTa3lNPY8QVuZJi6",
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador", "memo": "compa", "tia": "tia" },
+ "escenas": [
+  { "id": "hook", "texto": "[sarcastic] Nunca, NUNCA seas el que organiza la tanda." },
+  { "id": "memo1", "personaje": "memo", "texto": "[excited] ¡Yo el uno, compadre!" },
+  { "id": "tia", "personaje": "tia", "texto": "[sweetly] Yo el uno, mijo. Es por mi salud." },
+  { "id": "semana1", "texto": "Se lo quedó el compadre. Semana uno: cobró diez mil pesos." },
+  { "id": "lunes", "personaje": "memo", "texto": "[nervous] Compadre, el lunes sin falta, neta." },
+  { "id": "abogado", "personaje": "memo", "texto": "[whispers] ¿Alguien sabe de un buen abogado? Es para un amigo." },
+  { "id": "remate", "texto": "[laughs] Y aun así… todos quieren el uno." }
+ ]
+}

@@ -32,6 +32,7 @@
   vivido. **Exprimir YA (v5):** variaciones con el mismo esqueleto: el grupo del trabajo y el bono, la suegra y la
   quincena, el compadre y la tanda, el grupo de primos y el intercambio, la mamá que se entera del aumento, «Nunca,
   NUNCA le digas a tu pareja…». Serie «Nunca, NUNCA» con la Tía Chuy como personaje fijo.
+  **Producción 6 dic (Aprobados, mismos miembros/colores/narradora que W49-25):** W50-13 (chat 1 a 1, Tía Chuy fija: H44+H45+H46), W50-16 (parte 2 del mismo grupo, sello «PARTE 2», remate en bucle: H22+H44+H46), W50-14 (tanda, grupo nuevo con cameo de la Tía Chuy: H44+H46). Pendientes en «Revisión manager OK»: W50-18 y W50-15.
 - **Historia con personaje + situación-juicio/cuenta absurda (W49-04):** 1.409 vistas, 7,7× la mediana, 18,5 s y 68,8 % pasa de 3 s. Con 1 vídeo es indicio fuerte (diferencia >2×, vale para decidir). Repetir con otro objeto cotidiano y con pesos (H9, H15, H19). Apoyo: W49-03 (personajes) 293 vistas, 68,1 % pasa de 3 s.
 - **REPETIR: CTA que provoque compartir/comentar.** Ninguno de los 7 reels pasa de 1 comentario ni de 1 compartido: el problema no es el alcance sino la acción.
 
