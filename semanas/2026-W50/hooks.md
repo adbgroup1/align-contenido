@@ -128,3 +128,108 @@ remate: la cifra no puede ir en el gancho porque es el chiste.
 - **CTA:** ninguno.
 - **Caption:** «Trescientos… al mes 🦗 #humormexicano #familia #sueldo #vidaadulta · Contenido informativo, no es
   asesoramiento financiero.»
+
+---
+
+# Ganchos · 2026-W50 · Tanda 2
+
+Agente 3 · domingo 6 dic 2026. Regla del tablero: **conflicto o personaje en el fotograma 0** (los ganchos de concepto
+pierden a 2 de cada 3; los virales retienen 68–69 %). Todo se entiende sin sonido: el texto en pantalla dice lo mismo
+que la voz desde el fotograma 0.
+
+## Idea 1 · Tribunal de los Gastos, caso 4: «El tío que siempre supo»
+
+| # | Tipo | Texto en pantalla (0–3 s) | Lo que se ve en el fotograma 0 | Pregunta abierta → se cierra |
+|---|---|---|---|---|
+| A ✅ | Personaje + conflicto | «CASO 4: EL TÍO QUE SIEMPRE SUPO» · Tío: «¡YO SABÍA QUE IBA A SUBIR!» | Martillazo; el Tío Beto se levanta del banquillo con el dedo en alto | ¿De verdad sabía? → s. 14: el mensaje de antes («¿qué es la bolsa?») |
+| B | Ironía | «Todos tenemos un tío que “ya sabía”» | El grupo «Familia 💕» con 47 mensajes «yo sabía» | ¿Qué hizo el tío? → s. 18 |
+| C | Pregunta | «¿Cuánto invirtió el que siempre sabía?» | Fiscal Búho señalando un cero gigante | → s. 18: «mucha seguridad en mí mismo» |
+
+**Ganador: A.** Es el molde exacto de W49-04 (acusado gritando en el banquillo) y todo mexicano tiene ese tío en el
+grupo de la familia: se manda solo.
+- **Segundo gancho (s. 4–7):** la Fiscal: «Prueba A: el grupo de la familia» y aparecen los «yo sabía» con fecha.
+- **Cierre:** sentencia «decir “yo sabía” solo ANTES»; el tío abre la boca… y no sabe qué decir. Martillazo.
+- **CTA:** ninguno (H26). Comentario fijado (sin pedirlo en el vídeo): «Etiqueta al tío que siempre supo 👀».
+- **Caption:** «Usted sabía… siempre el día después 🧐⚖️ #finanzaspersonales #inversion #tio #humormexicano ·
+  Contenido informativo, no es asesoramiento financiero.»
+
+## Idea 2 · El tomate verde y las 3 traiciones de la cocina
+
+| # | Tipo | Texto en pantalla (0–3 s) | Fotograma 0 | Pregunta abierta → se cierra |
+|---|---|---|---|---|
+| A ✅ | Literal visual + número | Buscador: «¿por qué el tomate verde cuesta más que…» → «…mi dignidad» | La barra de búsqueda tecleando sola; la Mamá con la cuchara en alto | ¿Cuánto subió? → s. 4: +39 % en una quincena |
+| B | Número sorprendente | «+39 % EN 15 DÍAS» | El Tomate Verde con lentes oscuros en una alfombra roja | ¿Qué más subió? → la lista |
+| C | Ironía | «Tu quincena: +0 %. El tomate verde: +39 %» | Pantalla partida: sobre de nómina flaco / tomate musculoso | → el final |
+
+**Ganador: A.** El autocompletado es el chiste y el gancho a la vez (se lee en 1 s); el dato llega en el s. 4 como
+segundo gancho, como en «4 fugas».
+- **Segundo gancho (s. 4–7):** «1. TOMATE VERDE: +39 % en una quincena».
+- **Cierre:** la Mamá busca «salsa sin tomate» → «eso se llama agua». «Guárdalo para tu lista del súper.»
+- **CTA:** guardar (el que funcionó en «4 fugas»), dicho por la Mamá: «Guárdalo, mijo, para cuando vayas al mercado».
+- **Caption:** «El tomate verde subió casi 40 % en una quincena 🍅💸 Guárdalo para tu próxima ida al mercado.
+  #inflacion #mexico #salsaverde #finanzaspersonales · Contenido informativo, no es asesoramiento financiero.»
+
+## Idea 3 · Mismo dólar, dos hermanas
+
+| # | Tipo | Texto | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|---|
+| A ✅ | Contraste + personajes | «SUBIÓ EL DÓLAR» · «una llora, otra brinda» | Lupe con copa, Fer llorando, pantalla partida, cortinilla de telenovela | ¿Por qué? → s. 10–18 |
+| B | Pregunta | «¿Te conviene que suba el dólar?» | Billete de dólar con cara de villano | → la respuesta: «depende de en qué cobras» |
+| C | Historia | «Mi hermana y yo, mismo dólar, distinto destino» | Foto de las dos de niñas rota por la mitad | → el final |
+
+**Ganador: A.** Conflicto de dos personajes en el fotograma 0 (H18) y la estructura de Ana y Pablo.
+- **Segundo gancho (s. 4–7):** «Lupe recibe 300 dólares. Fer debe 300 dólares.»
+- **Cierre:** la Abuelita: «Yo cobro en pesos y me da igual, mijas.» Comentario fijado: «¿Eres Lupe o Fer?».
+- **CTA:** comentar con una palabra (H7): «Lupe o Fer».
+- **Caption:** «Mismo dólar, dos destinos 💵🎭 ¿Eres Lupe o Fer? #dolar #tipodecambio #remesas #finanzaspersonales ·
+  Ejemplo hipotético. Contenido informativo, no es asesoramiento financiero.»
+
+## Idea 5 · Tipos de personas cuando baja la bolsa
+
+| # | Tipo | Texto | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|---|
+| A ✅ | Listicle de arquetipos | «TIPOS DE PERSONAS CUANDO BAJA LA BOLSA» | Gráfica roja cayendo y 5 recortes con cara asomando | ¿Cuál soy yo? → todo el vídeo |
+| B | POV | «POV: la bolsa bajó y tú…» | Celular con la app en rojo | → |
+| C | Pregunta | «¿Qué haces tú cuando baja la bolsa?» | Pánico en recortes | → |
+
+**Ganador: A.** Es el molde que hace 14,8 M (spDLnTtHYXU): la gente se busca en la lista y comenta su número.
+- **Segundo gancho (s. 3–6):** «1. El que abre la app cada 5 minutos» (grito).
+- **Cierre:** el abuelo y la polilla. Comentario fijado: «¿Cuál eres? 1, 2, 3, 4 o 5».
+- **CTA:** comentar con un número (H7).
+- **Caption:** «¿Cuál eres tú? 1, 2, 3, 4 o 5 📉😅 #bolsa #inversion #humor #finanzaspersonales · Invertir tiene
+  riesgo. Contenido informativo, no es asesoramiento financiero.»
+
+## Idea 6 · ¿Cuánto pongo en el sobre de la boda?
+
+| # | Tipo | Texto | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|---|
+| A ✅ | Identificación | «La fórmula del sobre en las bodas mexicanas:» | Sobre blanco temblando en la mano del Primo Charly | ¿Cuánto pone? → s. 18: $600 |
+| B | Pregunta | «¿Cuánto se pone en el sobre?» | Sobre con signo de interrogación | → |
+| C | Número | «$500 base. Y de ahí, depende.» | El número escribiéndose solo | → |
+
+**Ganador: A.** «Fórmula» promete un sistema absurdo y todo invitado lo ha hecho en su cabeza.
+- **Segundo gancho (s. 3–6):** «+$200: me sentaron junto a la pista».
+- **Cierre:** «De: Charly y familia» (llevó a 6). Silencio y corte.
+- **CTA:** ninguno.
+- **Caption:** «La fórmula oficial del sobre 💌💃 (no oficial) #boda #humormexicano #invitados #lana · Contenido
+  informativo, no es asesoramiento financiero.»
+
+## Idea 7 · ¡Limpiador de Buró Milagroso!
+
+| # | Tipo | Texto | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|---|
+| A ✅ | Parodia | «¿TE RECHAZARON LA TARJETA? ¡BORRAMOS TU BURÓ EN 24 HORAS!» | Licenciado Milagros con traje brillante, diente de oro y franja «¡LLAME YA!» | ¿Es real? → s. 10: la Abuelita |
+| B | Nadie te dice | «Nadie puede borrar tu Buró. Nadie.» | Goma de borrar gigante rompiéndose | → |
+| C | Error común | «¿Le pagaste a alguien para salir del Buró?» | Billete volando a un agujero | → |
+
+**Ganador: A.** El idioma de la teletienda de madrugada lo reconoce cualquiera y el giro de la Abuelita es la risa.
+- **Segundo gancho (s. 4–7):** «¡Por solo $4,999! ¡Y le regalamos un score de 850!».
+- **Cierre:** la Abuelita: «Mándaselo a tu tío, que ya iba a pagar.»
+- **CTA:** compartir, dicho por la Abuelita (H32).
+- **Caption:** «Nadie puede borrar tu Buró por dinero 🚫🧽 Tu reporte es gratis una vez al año. Mándaselo a quien
+  le hace falta. #burodecredito #fraude #condusef #finanzaspersonales · Contenido informativo, no es asesoramiento
+  financiero.»
+
+## Idea 4 · $99.90 (queda en la bolsa)
+
+Ganador provisional: «¿Por qué nada cuesta cien pesos?» con una etiqueta de $99.90 gigante. Sin guion esta tanda.
