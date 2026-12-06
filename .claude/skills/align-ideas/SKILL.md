@@ -14,17 +14,17 @@ creas que tiene más opciones de explotar y lo que más nos va a enseñar. Lo qu
 
 Andrés: «todos iguales», «solo explicativos», humor «lamentable». Desde ahora:
 - **Cada idea es un sketch, una historia o un chiste de vida adulta y dinero**; la lección va de remate
-  (`GUIA.md`, «v4 · 1»). Explicativo puro, como mucho 1 de cada 7. Fuente principal de ideas:
+  (`GUIA.md`, «v4 · 1»). Explicativo puro ha funcionado peor (pista, no cuota). Fuente principal de ideas:
   `investigacion/MEXICO-VIRAL.md` (formatos B, personajes C, ganchos E) y `investigacion/ESTILOS.md`.
 - **Cada idea declara:** `ESTILO` (piel visual de `ESTILOS.md`), `CIERRE` (remate, bucle, personaje, pregunta,
   comentario, serie, silencio, guardar o tarjeta), `TEMA` (`mexico` o `general`) y `PERSONAJES` (con quién habla:
   narrador, Mamá, Tía Chuy, Primo Charly, Abuelita, la Tarjeta…).
-- **Mira antes lo último producido:** `cd videos && node scripts/variedad.mjs --ver`. En la tanda, **ningún estilo
-  dos veces** salvo lo que esté en `videos/escala.json` (lo que Resultados marcó ESCALAR: eso se repite sin miedo) y al menos 4 estilos distintos de los del último `--ver`.
-- **3 de cada 10 de tema general** (para cualquier hispano, sin referencias solo mexicanas).
+- **Mira antes lo último producido:** `cd videos && node scripts/variedad.mjs --ver`. **v5 (6 dic): sin cuotas.**
+  Si algo DESPEGA o ESCALA, la tanda puede ser casi entera variaciones de eso (otro personaje, otro familiar, otra
+  situación, otra cifra); lo que no tiene datos se explora con el resto.
 - **28 nov (`GUIA.md`, «v4 · 7»):** cada idea declara además `MATERIA` (`inversion`, `finanzas` o `vida`),
-  `LECCION` (`si`/`no`), `CTA` (`si`/`no`) y `FORMATO` (sketch, POV, parodia, quiz, ranking, tráiler…). En cada tanda
-  de 8: **al menos 3 de inversión, al menos 2 sin lección, al menos 2 sin ningún CTA** y el formato lo decide lo que diga `EXPERIMENTOS.md` (repetir lo que ESCALA, explorar el resto).
+  `LECCION` (`si`/`no`), `CTA` (`si`/`no`) y `FORMATO` (sketch, POV, parodia, quiz, ranking, tráiler…).  Se declaran para que
+  Resultados los cruce con las cifras; **no hay mínimos** (v5): lo decide `EXPERIMENTOS.md`.
 - **Las series cuentan:** si una idea es un capítulo (La Tarjeta, cap. 2…), dilo; las series ganan seguidores.
 
 ## Lee primero, en este orden

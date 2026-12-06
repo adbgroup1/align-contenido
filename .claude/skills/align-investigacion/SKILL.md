@@ -201,6 +201,16 @@ Es una ronda corta, de unas 5 fichas, que el mensaje de lanzamiento activa. Tamp
    inflación, la cuesta de enero, una subida de tasas de Banxico…). Si hay un tema caliente que encaje, deja una
    ficha de tipo «Tema del día» en Investigación, con la fuente, y una línea en `EXPERIMENTOS.md`, en «Indicios»:
    «Tema caliente: … (caduca el <fecha>)».
+   **Carril exprés (v5, 6 dic: «si hay algo trending y no está programado, lo puedes colar»):** si el tema es de los
+   que se pasan en 1–3 días (una noticia que todo México comenta hoy, un meme o un audio del momento, una fecha que
+   llega ya) y encaja con ALIGN, **no lo dejes solo en el tablero: conviértelo en vídeo hoy.**
+   - Escribe tú el guion siguiendo `.claude/skills/align-guion/SKILL.md`: corto (15–25 s), un estilo que ya exista en
+     `videos/src/estilos/`, sin `IMAGEN:`, comedia primero y los límites legales de `GUIA.md` (cifras con fuente; si
+     no está verificada, sin cifra).
+   - Crea la fila en Vídeos (ID: el siguiente libre de la semana en curso) con Estado = `Revisión manager OK` y
+     «Nota del manager» empezando por **`EXPRÉS · caduca <fecha> · <tema>`**. Commit y push.
+   - La **Producción exprés de las 17:00** la renderiza y **Decisiones (21:00)** la publica esa misma noche de México.
+   - Como mucho 1 exprés al día, y solo si de verdad caduca: lo atemporal va al banco de temas, no aquí.
 3. **Creadores mexicanos:** 3–5 Shorts de creadores mexicanos de finanzas (`buscar-shorts.mjs`) con su ficha.
 4. Commit y push.
 

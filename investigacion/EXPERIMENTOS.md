@@ -23,6 +23,15 @@
 **Lo nuevo:** **W49-19 (Don Chema, 3 dic) NO se publicó en Instagram:** Metricool da ERROR porque la cuenta no cumple el requisito de seguidores de los Trial Reels (en YouTube sí salió, VZ_d1SedDac, sin dato de vistas). H15 sigue sin prueba en IG: reprogramar como reel normal y no usar más Trial Reel. Intercambio $300 (W49-17) a ≈1,5 d: **189 vistas (0,7×), 62,7 %, 10,3 s**; hormigas (W49-15) a ≈3 d: **179 (0,7×), 60,5 %**, estancado. Las dos historias en pesos de 26–30 nov en adelante no repiten el 68 %: lo que retuvo fue personaje + conflicto con cifra comparada (gimnasio, Ana y Pablo), no la moneda. H9 (contador que crece) con 1 vídeo: indicio en contra, pendiente de W49-22 (4 dic). Sigue habiendo 0 compartidos y 1 comentario fijo en todos; guardados solo con CTA de guardar. YouTube por vídeo: sin dato.
 
 ### ESCALAR (hacer más, con variaciones)
+- **DESPEGA · RÉCORD (visto por Claude en Metricool el 6 dic a las 12:00; el Resultados de las 07:00 aún no tenía
+  datos): W49-25 «Tía Chuy» (chat del grupo de la familia y el aguinaldo, México, 5 dic): 2.505 vistas en ≈1 día
+  (9,8× la mediana de 255), 1.722 de alcance, 63,9 % pasa de 3 s, 20,3 s de tiempo medio, 2 guardados y
+  6 compartidos: los primeros compartidos reales de la cuenta.** Es el primer vídeo hecho para México que despega
+  y va al 25 % del objetivo de 10.000. Qué tiene: gancho de prohibición en mayúsculas («Nunca, NUNCA avises…»),
+  personaje de familia reconocible (la tía que pide), pantalla de chat de WhatsApp y situación que todo mexicano ha
+  vivido. **Exprimir YA (v5):** variaciones con el mismo esqueleto: el grupo del trabajo y el bono, la suegra y la
+  quincena, el compadre y la tanda, el grupo de primos y el intercambio, la mamá que se entera del aumento, «Nunca,
+  NUNCA le digas a tu pareja…». Serie «Nunca, NUNCA» con la Tía Chuy como personaje fijo.
 - **Historia con personaje + situación-juicio/cuenta absurda (W49-04):** 1.409 vistas, 7,7× la mediana, 18,5 s y 68,8 % pasa de 3 s. Con 1 vídeo es indicio fuerte (diferencia >2×, vale para decidir). Repetir con otro objeto cotidiano y con pesos (H9, H15, H19). Apoyo: W49-03 (personajes) 293 vistas, 68,1 % pasa de 3 s.
 - **REPETIR: CTA que provoque compartir/comentar.** Ninguno de los 7 reels pasa de 1 comentario ni de 1 compartido: el problema no es el alcance sino la acción.
 
@@ -111,6 +120,9 @@
 | H38 | **Serie «¿Y si…[época] en México?» (nostalgia 2000s con detalles concretos).** En el canal «El esqueleto cagapalos» (548 mil subs) 4 capítulos seguidos hacen 4,1–6,9 M vistas (ratio 7,6–12,6): la plantilla se repite y escala. Adaptar con dinero: «¿Y si cobraras la quincena en 2005 en México?» con sueldo, renta y tanda de entonces vs hoy | 2 capítulos en W50 con el mismo molde y cifras reales de entonces (verificar fuente) | sin publicar | vistas ≥5× mediana, % que pasa de 3 s, comentarios | Abierta (Investigación, 5 dic; fichas 4qmJFRw3cJ0, GSLIpgGkgSU, _zNluKIiM3A, z0cGZQb8QQQ; refuerzo: «Tipos de personas…» spDLnTtHYXU 14,8 M, pide comentar) |
 | H39 | **Tipos de personas (H-tipos, 6 dic):** un reel de arquetipos de dinero («tipos de personas cuando baja la bolsa») consigue más comentarios por 1.000 vistas que la mediana, porque la gente se etiqueta («soy el 3») | Reel de 5 arquetipos en viñetas con comentario fijado «¿cuál eres? 1–5» | W50-11 (Revisión manager OK, 6 dic) | Comentarios por 1.000 vistas, compartidos | Abierta · Ideas, 6 dic: spDLnTtHYXU (14,8 M, arquetipos por viñetas) |
 | H40 | **Parodia de teletienda (H-teletienda, 6 dic):** el lenguaje de anuncio de madrugada («¡LLAME YA!», precio tachado) para desmontar un fraude retiene en 3 s y se comparte más que un aviso de fraude normal | Reel «Limpiador de Buró Milagroso» con la Abuelita que interrumpe | W50-12 (guion listo, Devuelto por cupo: reserva) | % que pasa de 3 s, compartidos por 1.000 | Abierta · Ideas, 6 dic: T-31 + H32 |
+| H41 | La hora importa: publicar fuera de las 13:30 de México (p. ej. 19:00 o 21:00 MX, cuando se usa el móvil en casa) cambia las vistas a 48 h | Decisiones reparte publicaciones en horas distintas (v5, 6 dic) | Desde el 7 dic | Vistas a 48 h y % que pasa de 3 s por hora | Abierta |
+| H42 | Publicar 2 al día no canibaliza: cada vídeo rinde igual que con 1 al día y la cuenta crece más rápido | Días con 2 publicaciones (separadas ≥ 4 h) frente a días con 1 | Desde el 7 dic | Vistas por vídeo a 48 h y seguidores por día | Abierta |
+| H43 | Lo exprés (tendencia del día, publicada en menos de 24 h) supera la mediana | Carril exprés: Investigación de tarde → Producción 17:00 → Decisiones 21:00 | Desde el 7 dic | Vistas a 48 h | Abierta |
 
 ## Histórico de veredictos
 

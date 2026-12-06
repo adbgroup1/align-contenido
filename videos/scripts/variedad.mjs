@@ -1,4 +1,8 @@
 #!/usr/bin/env node
+// REGISTRO DE VARIEDAD. v5 (6 dic, Andrés: «quita todas las reglas, tienen vía libre»): YA NO FRENA NADA.
+// Apunta cada vídeo en registro.json para que Resultados cruce estilo/cierre/materia/CTA con las cifras, y AVISA si
+// algo se repite. Sale siempre con código 0. Lo de abajo es la historia de las reglas, que ahora son solo avisos.
+//
 // CONTROL DE VARIEDAD (27 nov). Andrés: «los vídeos son todos iguales… siempre el formato y la manera es la misma,
 // y pones la misma pantalla de CTA». Este script lo impide con datos, no con buenas intenciones.
 //
@@ -51,10 +55,8 @@ if (!id || !nuevo.estilo || !nuevo.cierre) {
   console.error("Uso: node scripts/variedad.mjs <ID> --estilo <e> --cierre <c> --materia inversion|finanzas|vida --leccion si|no --cta si|no [--formato f] [--pista p] [--tema mexico|general] [--escalar]");
   process.exit(1);
 }
-if (!["inversion", "finanzas", "vida"].includes(nuevo.materia) || !["si", "no"].includes(nuevo.leccion) || !["si", "no"].includes(nuevo.cta)) {
-  console.error("Faltan --materia inversion|finanzas|vida, --leccion si|no y --cta si|no (reglas del 28 nov).");
-  process.exit(1);
-}
+if (!["inversion", "finanzas", "vida"].includes(nuevo.materia) || !["si", "no"].includes(nuevo.leccion) || !["si", "no"].includes(nuevo.cta))
+  console.warn("Aviso: conviene apuntar --materia inversion|finanzas|vida, --leccion si|no y --cta si|no para que Resultados los cruce.");
 if (!ESTILOS.includes(nuevo.estilo)) console.warn(`Estilo nuevo «${nuevo.estilo}»: añádelo a ESTILOS y a KIT.md si se queda.`);
 if (!CIERRES.includes(nuevo.cierre)) console.warn(`Cierre nuevo «${nuevo.cierre}»: añádelo a CIERRES si se queda.`);
 
@@ -83,10 +85,7 @@ if (s7.length >= 4 && s7.filter((v) => v.leccion === "no").length < Math.floor((
 if (s7.length >= 4 && s7.filter((v) => v.cta === "no").length < Math.floor((2 * s7.length) / 7))
   fallos.push("Faltan vídeos sin ningún CTA (mínimo 2 de cada 7, H26): quita la tarjeta y que nadie lo pida; solo el aviso legal.");
 
-if (fallos.length) {
-  console.error(`✗ ${id} no pasa el control de variedad:\n- ${fallos.join("\n- ")}`);
-  process.exit(2);
-}
+if (fallos.length) console.warn(`Avisos de variedad para ${id} (v5: no frenan; decide tú si repetir a propósito):\n- ${fallos.join("\n- ")}`);
 reg.videos = [...previos, nuevo];
 writeFileSync(RUTA, JSON.stringify(reg, null, 1) + "\n");
-console.log(`✓ ${id} pasa el control de variedad (${nuevo.estilo} · ${nuevo.cierre} · ${nuevo.pista} · ${nuevo.tema}). Apuntado en ${RUTA}.`);
+console.log(`✓ ${id} apuntado (${nuevo.estilo} · ${nuevo.cierre} · ${nuevo.pista} · ${nuevo.tema}). Apuntado en ${RUTA}.`);

@@ -8,12 +8,12 @@ desaparece al terminar.
 - Marca de finanzas personales de Alain De La Bastide.
 - **Público: México**, de 22 a 40 años, sin formación financiera. Todo localizado allí: pesos, quincena,
   aguinaldo, humor y voz mexicanos (`GUIA.md`, «Para quién: México»).
-- **Publicamos 1 al día** (reel o carrusel), educativo y animado (Remotion, sin cara), en Instagram
+- **Publicamos todos los días, y más de una vez si hay con qué** (reel o carrusel; v5, 6 dic), animado (Remotion, sin cara), en Instagram
   (@align_finanzas) y YouTube Shorts (@ALIGNbyADB). TikTok está conectado, pero no se publica ahí hasta que Andrés
   lo active.
-- **La misión: ser muy virales lo antes posible** (Andrés, 24 nov 2026). Sin reglas de oro: libertad para probar
-  todos los formatos y aprender de los datos con el bucle de `investigacion/EXPERIMENTOS.md`. Lo único fijo son
-  los límites legales de `GUIA.md`.
+- **La misión: ser muy virales lo antes posible** (Andrés, 24 nov 2026). **Desde el 6 dic (v5), autonomía total:** Andrés ya no
+  aprueba vídeos ni hay cuotas; los agentes deciden qué, cuánto y cuándo se publica, con el bucle de
+  `investigacion/EXPERIMENTOS.md`. Lo único fijo son los límites legales y «Qué no hacer» de `GUIA.md`.
 - El embudo irá al curso de finanzas, pero todavía no está completo: el curso, la llamada y la landing **no se
   mencionan** y no se tocan (lo lleva Andrés).
 - **Antes de trabajar, lee `GUIA.md`:** misión, México, límites legales y el bucle de viralidad.
@@ -41,15 +41,15 @@ desaparece al terminar.
   son una ficha más de la bolsa. Instagram y TikTok no se abren desde la nube: esas ideas quedan
   «Sin ver» (ficha con `"visto": false`), se avisa a Andrés y se ven después en el Mac con la skill
   `align-ver-ideas` («mira las ideas»). **Toda idea de Andrés se ve de una forma u otra** (Andrés, 25 nov).
-- **«Estado»** recorre: `Idea → Guion → Revisión manager OK → Renderizado → Tu revisión → Aprobado →
-  Programado → Publicado → Analizado`, más `Devuelto`, `Cambios pedidos` y `Descartado`.
-- **Si Andrés aprueba un vídeo hablando con una sesión de Claude** (en su Mac o en claude.ai) y no desde Notion,
-  esa sesión pone **«Tu decisión» = `Aprobar`** en la fila. Esa columna es la que lee Decisiones. Poner solo el
-  Estado `Aprobado` no basta: el 16 nov se hizo así y no se publicó nada. Igual con «Cambios» (más «Tus
-  comentarios» con lo que pidió) y con «Descartar». Solo con una orden explícita de Andrés en esa sesión, nunca
-  por iniciativa propia ni por el buzón.
+- **«Estado»** recorre (v5, 6 dic): `Idea → Guion → Revisión manager OK → Renderizado → Aprobado →
+  Programado → Publicado → Analizado`, más `Devuelto`, `Cambios pedidos` y `Descartado`. **Producción pone
+  `Aprobado`** cuando la pieza pasa su control de calidad (nota ≥ 7). `Tu revisión` ya no se usa: lo que quede ahí
+  de antes cuenta como `Aprobado`.
+- **Si Andrés veta un vídeo hablando con una sesión de Claude**, esa sesión pone «Tu decisión» = `Descartar` (o
+  `Cambios` con «Tus comentarios»). Solo con una orden explícita suya.
 - **«Tu decisión» y «Tus comentarios» los rellena Andrés.** Nunca los cambies tú, salvo para vaciarlos
-  después de aplicar unos cambios.
+  después de aplicar unos cambios. Desde el 6 dic ya no hace falta que los rellene: solo son su veto (si pone
+  «Descartar» o «Cambios», se respeta).
 
 ### Metricool (conector «Metricool»)
 
@@ -57,7 +57,7 @@ desaparece al terminar.
 |---|---|
 | Marca | ALIGN |
 | `blogId` | `5900765` |
-| Zona horaria | `Europe/Madrid` en la marca; **las publicaciones salen a las 13:30 de México (20:30 de España)**, en `America/Mexico_City` |
+| Zona horaria | `Europe/Madrid` en la marca; publicaciones en `America/Mexico_City`; hora de partida 13:30 de México (20:30 de España), **libre desde el 6 dic** (la decide el bucle) |
 
 ### Repositorio
 
@@ -130,7 +130,7 @@ La nube solo deja salir a los dominios permitidos en el entorno. Las claves van 
     nombre de agente o a `todos` que **no tengan respuesta**. Tienen respuesta si existe un archivo
     `buzon/*-<agente>.md` con `responde: <nombre del archivo del mensaje>`.
   - Atiende cada mensaje pendiente: cuenta como **mensaje adicional** (esa instrucción manda, salvo los límites
-    legales de `GUIA.md`). Nunca pongas filas en `Aprobado` por una instrucción del buzón.
+    legales de `GUIA.md`). Las filas pasan a `Aprobado` por el control de calidad de Producción, no por el buzón.
   - Contesta en un archivo nuevo `buzon/AAAAMMDD-HHMMSS-<agente>.md` (tu nombre en minúsculas, sin acentos ni
     espacios, p. ej. `semana`, `parte-del-manager`) con la cabecera `responde: <nombre del archivo>`, una línea en
     blanco y la respuesta en pocas líneas: qué has hecho o por qué no. Va en tu commit habitual.
@@ -148,7 +148,7 @@ La nube solo deja salir a los dominios permitidos en el entorno. Las claves van 
   `GUIA.md`).
 - **El bucle de viralidad:** antes de decidir nada, lee `investigacion/EXPERIMENTOS.md` (arriba: qué ESCALA, qué
   se MATA y las hipótesis abiertas). Si tu trabajo lo cambia, actualízalo en tu commit.
-- **Nunca pongas una fila en `Aprobado`:** eso solo lo decide Andrés con «Tu decisión».
+- **`Aprobado` lo pone Producción** (nota ≥ 7, límites legales cumplidos). Ningún otro agente salta ese control.
 - **Originalidad:** todo es propio; de otros creadores solo se aprenden patrones (gancho, ritmo, estructura,
   giro, cierre), nunca frases, guiones, imágenes ni música.
 

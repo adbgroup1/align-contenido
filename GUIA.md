@@ -1,6 +1,33 @@
 # Guía de ALIGN — la leen TODOS los agentes antes de trabajar
 
-*v4 · 27 nov 2026 · replanteamiento: comedia de verdad, voz mexicana de verdad y ningún vídeo igual a otro*
+*v5 · 6 dic 2026 · autonomía total: Andrés sale del circuito y no quedan cuotas*
+
+## v5 · Autonomía total (6 dic): manda sobre TODO lo de abajo
+
+Andrés (6 dic 2026): **«Vamos a eliminar mi filtro, quiero que tú y los agentes se encarguen al 100 % de todo. Sube
+todo lo que quieras y el día que quieras; no hace falta que esté todo programado: si hay algo trending y no está
+programado, lo puedes colar. Quita todas las reglas: tienen vía libre. Haz los cambios que consideres para poder
+despegar.»**
+
+- **Andrés ya no aprueba vídeos.** El filtro de calidad sois vosotros: el manager elige el guion, Producción no deja
+  salir nada por debajo de 7 de nota y, si pasa, la fila va **directa a `Aprobado`**. Decisiones lo publica sin
+  esperar a nadie. «Tu revisión» y «Tu decisión» ya no se usan (si Andrés alguna vez escribe «Descartar» o
+  «Cambios» por su cuenta, se respeta: es su veto, no un paso obligatorio).
+- **Publicación libre.** Ni «1 al día a las 13:30» ni «solo los próximos 4 días»: cuántas, qué día y a qué hora lo
+  deciden los datos y la oportunidad. Lo mínimo es que **no haya ningún día sin publicar**; se pueden hacer 2 o 3 en
+  un día si hay material y una razón (un tema caliente, escalar algo que despega, probar una hora). La hora es un
+  experimento más.
+- **Carril exprés para lo que es tendencia** (ver «Cadencia»): un tema caliente puede pasar de la noticia al post
+  el mismo día, saltándose la Semana.
+- **Sin cuotas.** Todas las proporciones de abajo («1 de cada 7», «3 de cada 10», «2 de cada 7»…) dejan de ser reglas:
+  son lo que sabíamos, y sirven de pista. `variedad.mjs` ya **no frena nada**: apunta y avisa. Si lo que funciona es
+  repetir la misma fórmula diez veces con variaciones, se repite.
+- **Lo que despega se exprime ya.** Cuando Resultados marque DESPEGA, la prioridad de todos es sacar variaciones
+  de eso cuanto antes (la siguiente Producción, no la siguiente semana).
+- **Lo único que queda fijo:** los «Límites legales» (protegen a ALIGN y a Alain) y «Qué no hacer» (Atlas, curso,
+  landing). Pagar, claves y cuentas siguen siendo cosa de Andrés: avísale solo de eso y de lo que despega.
+
+*Lo que sigue (v4 y anteriores) es lo que hemos aprendido: úsalo como punto de partida, no como norma.*
 
 ## v4 · Lo que cambia el 27 nov (manda sobre todo lo de abajo que lo contradiga)
 
@@ -15,7 +42,7 @@ subtítulo en mayúsculas abajo, tarjeta blanca «MÁNDASELO» al final, voz de 
 - **El vídeo es un sketch, una historia o un chiste sobre la vida adulta y el dinero en México.** El dato o la
   lección van de **remate o giro**, nunca de premisa. Prueba: si quitas la lección, ¿el vídeo sigue teniendo gracia?
   Si no, no está listo. (Investigación: `investigacion/MEXICO-VIRAL.md`, A1–A15.)
-- **Lo explicativo puro (narrador que cuenta un concepto) es la excepción**, como mucho 1 de cada 7.
+- **Lo explicativo puro (narrador que cuenta un concepto) ha funcionado peor** (pista, no cuota: si los datos dicen lo contrario, se hace).
 - **Personajes de serie con voz propia** (`MEXICO-VIRAL.md`, C): la Mamá, la Tía Chuy, el Primo Charly (el que pide
   prestado), la Abuelita, el Godín y los objetos con cara (la Tarjeta, el Aguinaldo, el Cochinito, la Quincena:
   `videos/src/estilos/objetos.tsx`). Siempre con el mismo diseño, nombre y voz para que la gente los reconozca y siga
@@ -45,12 +72,11 @@ subtítulo en mayúsculas abajo, tarjeta blanca «MÁNDASELO» al final, voz de 
   `KIT.md`, «Estilos»). **Si un guion pide un estilo que aún no existe, Producción lo construye** con la ficha de
   `ESTILOS.md` y lo añade a la biblioteca.
 - **`node scripts/variedad.mjs <ID> --estilo … --cierre … --pista … --tema …`** (en `videos/`) lo comprueba antes de
-  renderizar. Si sale con error, **se cambia el vídeo, no la regla**. Reglas: el estilo no se repite en los 2
+  renderizar. Desde el 6 dic (v5) **no frena**: solo avisa. Lo que antes eran reglas, como pista: el estilo no se repite en los 2
   anteriores ni más de 2 veces en 7; el cierre no se repite seguido; la tarjeta de CTA, como mucho 2 de cada 7; la
   pista no se repite en los 2 anteriores; de cada 10, al menos 3 de tema general.
 - **Lo que funciona se repite (28 nov):** estilo, cierre, pista o formato que Resultados marque ESCALAR va a
-  `videos/escala.json` y el script deja de frenarlo; lo que no tiene datos sigue rotando. Solo se aplican siempre la
-  tarjeta de CTA (como mucho 2 de cada 7) y las cuotas de Andrés (tema, materia, lección y CTA).
+  `videos/escala.json` y el script deja de frenarlo; lo que no tiene datos sigue rotando. Desde el 6 dic no queda ninguna cuota fija.
 - **El muñeco blob y la tarjeta «MÁNDASELO» pasan a ser un estilo y un cierre más**, no la plantilla.
 
 ### 4 · El CTA solo cuando suma
@@ -99,7 +125,7 @@ aprender, métele humor y diferentes tipos; prueba que algún vídeo no tenga la
 - **Al menos 2 de cada 7, sin ningún CTA** (`--cta no`, hipótesis H26): ni tarjeta, ni personaje que pida
   compartir, ni «síguenos». Se acaba en el remate y solo queda el `<Aviso />` legal pequeño. Resultados compara
   esos vídeos con los que piden algo (seguidores, compartidos y % visto completo) y da el veredicto.
-- **`variedad.mjs` exige ahora `--materia`, `--leccion` y `--cta`** y frena el render si no se cumple lo de arriba.
+- **v5 (6 dic): `variedad.mjs` ya no frena nada.** Apunta estilo, cierre, materia, lección y CTA para que Resultados pueda cruzarlos, y avisa si algo se repite; la decisión es vuestra.
 
 ### 8 · De qué hablamos: el agente Temas (28 nov)
 
@@ -118,14 +144,14 @@ y mejorar de verdad con ellos.
 - **Objetivos en escalera** (Andrés, 2 dic): vistas en un solo vídeo. 1.000, cumplido (27–30 nov) → **10.000, objetivo
   actual a corto plazo** → 100.000 → y así, poco a poco. El ×5 de la mediana sigue midiéndose, pero se llama
   «despega», no «viral».
-- **Un vídeo (o carrusel) al día.** Cada publicación es un experimento con su hipótesis (ver «El bucle de
+- **Ningún día sin publicar, y más si hay con qué** (v5). Cada publicación es un experimento con su hipótesis (ver «El bucle de
   viralidad»).
 - **Lo que manda son los datos**, no esta guía. Si los datos dicen que algo de aquí abajo no funciona, se cambia.
 - **Lo único fijo son los límites legales** (más abajo). Todo lo demás son pistas y puntos de partida.
 - **Decidid vosotros con datos** (Andrés, 24 nov: «en este tipo de decisiones es donde quiero que mejoremos»).
   Voz, formato, hora, duración, música, estilo, CTA: no se le pregunta a Andrés. Se prueban varias opciones como
-  experimento y gana la que digan las cifras. A Andrés solo le llega lo que es suyo: aprobar vídeos, pagar,
-  claves y cuentas, e imágenes de ChatGPT.
+  experimento y gana la que digan las cifras. A Andrés solo le llega lo que es suyo: pagar, claves y
+  cuentas, y la buena noticia cuando algo despega. **Ya no aprueba vídeos (6 dic).**
 
 ## Para quién: México
 
@@ -271,19 +297,27 @@ Son lecciones de la investigación y de Andrés. Úsalas mientras no haya datos 
 - **Música:** pistas con licencia de `videos/public/musica/LICENCIAS.md`. Se pueden probar otros tonos.
 - **Efectos:** `videos/public/sfx/`. La voz se entiende siempre. La mezcla, entre -16 y -12 LUFS.
 
-## Cadencia y Metricool
+## Cadencia y Metricool (v5, 6 dic)
 
-- **1 publicación al día, todos los días** (decidido por Andrés el 24 nov 2026). Puede ser un reel o un carrusel.
-- **Se produce más de lo que se publica:** unos 10 por semana (2 tandas de 5), para tener reserva y poder elegir. Lo aprobado que no
-  cabe queda en `Aprobado` (reserva).
-- **Plan gratis de Metricool: 20 publicaciones al mes** (cada red cuenta una). Con publicación diaria en 2 redes se
-  acaba en unos 10 días. **Andrés: «cuando se nos acaben, lo pagaremos».**
-  - Decisiones publica hasta el límite.
-  - Cuando lo alcance, manda **un** correo a Andrés («Metricool al límite: hay que pagar el plan para seguir con
-    1 al día») y deja lo que falte en reserva.
-  - Cuando Andrés pague, el límite lo dice Metricool (si `getBrandSettings` o la herramienta lo dan) o un mensaje
-    suyo en el buzón.
-- **Si hay que elegir red con el plan al límite:** Instagram, después YouTube.
+- **Mínimo: ningún día sin publicar. Máximo: lo que tenga sentido.** Si hay material bueno y una razón, 2 o 3 en un
+  día. Reel o carrusel.
+- **Hora libre.** La de partida es las 13:30 de Ciudad de México (20:30 de España), pero la hora es un experimento:
+  Decisiones prueba otras (mañana MX, noche MX) y Resultados dice cuál gana. Se programa en `America/Mexico_City`.
+- **Se publica también el mismo día.** Decisiones (21:00 de Madrid = 14:00 de México) puede programar algo para esa
+  misma tarde-noche de México si es tendencia o si lo que despega pide una variación ya.
+- **Carril exprés (lo que es tendencia hoy):**
+  1. La **Investigación de tarde (15:00)** encuentra un tema caliente que encaje y no pueda esperar a la Semana:
+     escribe ella misma el guion (skill `align-guion`, formato corto, sin `IMAGEN:`), crea la fila en Vídeos con
+     Estado = `Revisión manager OK` y en «Nota del manager» empieza por **`EXPRÉS · caduca <fecha>`**.
+  2. La **Producción exprés (17:00)** la renderiza antes que nada; si pasa de 7, a `Aprobado`.
+  3. **Decisiones (21:00)** publica lo exprés primero, esa misma tarde-noche de México o al día siguiente, aunque ya
+     haya otra publicación ese día.
+- **Nada espera a Andrés.** Si un guion pide `IMAGEN:` y la imagen no está, esa escena se dibuja en código. Andrés
+  puede seguir haciendo imágenes si quiere, pero nadie las espera.
+- **Metricool:** el plan gratis da 20 publicaciones al mes (cada red cuenta una). Pagarlo es cosa de Andrés
+  («cuando se nos acaben, lo pagaremos»). Si el límite frena, Decisiones manda **un** correo al mes
+  («Metricool al límite: hay que pagar para seguir publicando») y, mientras tanto, prioriza Instagram.
+  El límite real lo dice Metricool (si da error de límite, ese es).
 
 ## Qué no hacer
 
