@@ -188,3 +188,148 @@ Cifras comprobadas:
 - **Duración:** ~14 s · ~40 palabras.
 - **Notas de producción:** en este estilo los personajes pueden ser recortes planos con zoom de meme; sin caras
   reconocibles ni plantillas de memes con copyright.
+
+---
+
+# Guiones · 2026-W50 · Tanda 2
+
+Agente 4 · domingo 6 dic 2026. IDs W50-07 a W50-12 (en Notion existían W50-01 a W50-06). Cifras comprobadas con
+WebSearch (inflación 1.ª quincena de nov 2026 y Buró de Crédito). Producción avisó (W50-01, W50-06) que con eleven_v3
+los vídeos duran ~1,5–2× el guion: estos guiones van más cortos (55–85 palabras). Todo `DIBUJO:`.
+
+## W50-07 · Tribunal de los Gastos · Caso 4: el tío que siempre supo
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | compa (Tío Beto) | `[proud]` ¡Yo sabía que iba a subir! | CASO 4: EL TÍO QUE SIEMPRE SUPO | DIBUJO: martillazo (sacudida); el Tío Beto (bigote, chamarra de piel, lentes de sol en la frente) se levanta del banquillo con el dedo en alto | GANCHO |
+| 2 | villano (Fiscal Búho) | `[sarcastic]` Prueba A: el grupo de la familia. | PRUEBA A · «Familia 💕» | DIBUJO: la Fiscal Búho (la de W49-04) proyecta el chat en la pared de la sala | 2.º GANCHO |
+| 3 | villano | Martes: «Ya ven, yo sabía». Jueves: «Se los dije». Lunes: «Yo sabía». | burbujas de chat con fecha: «Ya ven, yo sabía 😎» · «Se los dije» · «YO SABÍA» | DIBUJO: burbujas que caen con «pop», cada una pegada a una flecha verde o roja | RITMO |
+| 4 | villano | `[mischievously]` ¿Y el mensaje de antes de que subiera? | MENSAJE ANTERIOR 🔍 | Zoom a una burbuja vieja: «¿alguien sabe qué es la bolsa?» — Tío Beto | WOW · GIRO |
+| 5 | narrador (juez) | ¿Y cuánto invirtió, señor? | — | El juez cochinito con peluca se asoma | |
+| 6 | compa (Tío Beto) | `[nervous]` Invertí… mucha seguridad en mí mismo. | $0 · AUTOESTIMA: 100 % | El tío se acomoda los lentes; sudor | BROMA |
+| 7 | villano | Usted sabía… siempre el día después. | «SIEMPRE EL DÍA DESPUÉS» | La Fiscal cierra el expediente de golpe | LÍNEA CITABLE · LECCIÓN |
+| 8 | narrador (juez) | `[solemn]` Se le condena a decir «yo sabía»… solo antes. | SENTENCIA | Martillazo; el tío abre la boca y no le sale nada; grillos | REMATE · CIERRE + `<Aviso />` |
+
+- **ESTILO:** `chat` (las pruebas, dentro de la sala del tribunal) · **CIERRE:** `remate` · **TEMA:** `general` · **MATERIA:** `inversion` · **LECCION:** `si` · **CTA:** `no` · **FORMATO:** juicio (escala.json)
+- **REPARTO:** Tío Beto → `compa` · Fiscal Búho → `villano` · juez/narrador → `principal`
+- **3 remates alternativos:** (a) «Se le condena a decir “yo sabía”… solo antes.» (b) El tío: «¡Yo sabía que me iban a condenar!» (c) En el grupo llega un mensaje nuevo del tío: «Yo sabía que iba a perder el juicio».
+- **Hipótesis:** H30 (juicio en serie) + H25 (línea citable «siempre el día después») + H27 (inversión con comedia) + H26 (sin CTA). Métrica: % que pasa de 3 s frente a W49-04, comentarios por 1.000 vistas, seguidores por 1.000.
+- **Fuentes:** sin cifras (concepto: nadie sabe de antemano qué hará la bolsa; el riesgo existe).
+- **Caption:** «Usted sabía… siempre el día después 🧐⚖️ #finanzaspersonales #inversion #tio #humormexicano · Invertir tiene riesgo. Contenido informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** El tío que SIEMPRE supo… el día después ⚖️ (Caso 4)
+- **Duración:** ~24 s en guion (con v3, ~35 s) · ~60 palabras.
+- **Notas de producción:** misma sala, Fiscal y juez cochinito que W49-04, W49-30 y W50-01. El chat es el estilo `chat` (existe) proyectado en la pared. Sin tarjeta final. Comentario fijado (sin pedirlo en el vídeo): «Etiqueta al tío que siempre supo 👀».
+
+## W50-08 · El tomate verde subió 39 % en una quincena
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | mama | `[outraged]` ¿Por qué el tomate verde cuesta más que… | 🔍 «¿por qué el tomate verde cuesta más que…» → «…mi dignidad» | DIBUJO: barra de búsqueda que teclea sola; el autocompletado termina la frase; la Mamá (delantal, cuchara de palo) con la cuchara en alto | GANCHO |
+| 2 | mama | ¡Treinta y nueve por ciento en una quincena! | 1. TOMATE VERDE: +39 % EN UNA QUINCENA | El Tomate Verde con cara aparece como primer resultado, con lentes oscuros | 2.º GANCHO · DATO |
+| 3 | villano (Tomate Verde) | `[smug]` Ahora soy premium, señora. | — | El tomate se acomoda los lentes; destellos | BROMA |
+| 4 | mama | Dos: el jitomate, veintinueve por ciento. Tres: la luz, veintiuno, porque se acabó el subsidio. | 2. JITOMATE: +29 % · 3. LUZ: +21 % | Dos resultados más bajan como tarjetas; el foco con cara de pena | LISTA · RITMO |
+| 5 | mama | `[sighs]` ¿Salsa verde? Ahora es salsa de inversión. | SALSA DE INVERSIÓN 📈 | La molcajeteada se vuelve una gráfica que sube | LÍNEA CITABLE |
+| 6 | mama | Compara y cambia de receta antes de pagar de más. | ANTES DE IR AL MERCADO: COMPARA | La Mamá tacha «salsa verde» en la lista y escribe «salsa de chile seco» | LECCIÓN |
+| 7 | mama | `[mischievously]` Guárdalo, mijo, para la próxima vez que vayas al mercado. | 🔍 «salsa sin tomate» → «eso se llama agua» | Busca «salsa sin tomate»; el buscador contesta «eso se llama agua» | REMATE · CTA GUARDAR + `<Aviso />` |
+
+- **ESTILO:** `buscador` (no existe: construirlo con la ficha 8 de `ESTILOS.md`) · **CIERRE:** `guardar` · **TEMA:** `mexico` · **MATERIA:** `finanzas` · **LECCION:** `si` · **CTA:** `si` (guardar) · **FORMATO:** lista numerada
+- **REPARTO:** Mamá → `mama` · Tomate Verde → `villano`
+- **3 remates alternativos:** (a) «salsa sin tomate» → «eso se llama agua». (b) La Mamá busca «cómo hacerse rico» y sale «siembra tomate verde». (c) El Tomate Verde: «Nos vemos en la quincena, señora» y se va en taxi.
+- **Hipótesis:** ESCALAR «4 fugas» (lista numerada + guardar) + H17 (noticia de México con cifra). Métrica: guardados por 1.000 vistas, % que pasa de 3 s.
+- **Fuentes:** [Inflación anual 3,96 % en la 1.ª quincena de noviembre de 2026; tomate verde +39,31 %, jitomate +28,95 % y chile poblano +26,97 % frente a la quincena anterior: INEGI vía Excélsior y Grupo Animal, 24 nov 2026] [Electricidad +20,74 % en la quincena por el fin del subsidio de tarifas de temporada: INEGI vía Zeta Tijuana y Uno TV, 24 nov 2026] [Redondeo en pantalla y voz: 39, 29 y 21 %].
+- **Caption:** «El tomate verde subió casi 40 % en una quincena 🍅💸 Guárdalo para tu próxima ida al mercado. #inflacion #mexico #salsaverde #finanzaspersonales · Contenido informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** El tomate verde subió 39 % en UNA quincena 🍅 (y no fue lo único)
+- **Duración:** ~22 s en guion · ~65 palabras.
+- **Notas de producción:** las cifras dicen «en una quincena» (son variación quincenal, no anual). La luz: decir «se acabó el subsidio» (de verano), sin culpar a nadie. Sin marcas de buscador reales: barra genérica.
+
+## W50-09 · Mismo dólar, dos hermanas
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | narrador (telenovela) | `[dramatic]` Subió el dólar. Una hermana llora… la otra brinda. | SUBIÓ EL DÓLAR | DIBUJO: cortinilla de telenovela; pantalla partida: Lupe con copa, Fer llorando con un sombrero de orejas de ratón | GANCHO |
+| 2 | narrador | Lupe recibe trescientos dólares de su hijo. Fer debe trescientos dólares de su viaje. | LUPE: RECIBE $300 USD · FER: DEBE $300 USD | Un sobre con dólares vuela hacia Lupe; un estado de cuenta en dólares cae sobre Fer | 2.º GANCHO |
+| 3 | narrador | Con el dólar a dieciocho… | 1 USD = $18 · Ejemplo hipotético | Una báscula entre las dos, equilibrada | |
+| 4 | narrador | `[dramatic]` …y luego a diecinueve. | 1 USD = $19 · Ejemplo hipotético | Zoom triple con violines; la báscula se inclina | WOW |
+| 5 | tia (Lupe) | `[excited]` ¡Ahora son cinco mil setecientos! ¡Bendito mi muchacho y bendito el dólar! | LUPE: $5,400 → $5,700 (+$300) | Lupe brinda; confeti | BROMA |
+| 6 | mama (Fer) | `[sobs]` Y a mí me cuesta trescientos pesos más… yo nomás quería conocer al ratón. | FER: $5,400 → $5,700 (−$300) | Fer abraza su sombrero de orejas | BROMA · LÍNEA CITABLE |
+| 7 | narrador | Mismo dólar: si ganas en pesos y gastas en dólares, te pega; si te llegan dólares, te ayuda. | GANAS EN PESOS, GASTAS EN DÓLARES = 😭 | Las dos hermanas en espejo, con flechas | LECCIÓN |
+| 8 | abuelita | `[calm]` Yo cobro en pesos y gasto en pesos, mijas. Ustedes díganme: ¿Lupe o Fer? | ¿ERES LUPE O FER? 👇 | La Abuelita en la mecedora del centro, tejiendo, sin inmutarse | REMATE · CTA COMENTAR + `<Aviso />` |
+
+- **ESTILO:** `telenovela` (existe) · **CIERRE:** `comentario` (fijado: «¿Eres Lupe o Fer?») · **TEMA:** `mexico` · **MATERIA:** `inversion` (tipo de cambio como concepto) · **LECCION:** `si` · **CTA:** `si` (comentar con una palabra) · **FORMATO:** telenovela A/B con cifra
+- **REPARTO:** narrador → `principal` · Lupe → `tia` · Fer → `mama` · Abuelita → `abuelita`
+- **3 remates alternativos:** (a) La Abuelita: «¿Lupe o Fer?». (b) El hijo de Lupe llama: «Ma, ¿me mandas para el regreso?» y Lupe deja de brindar. (c) Fer: «El próximo año voy a conocer… el Bosque de Chapultepec».
+- **Hipótesis:** ESCALAR Ana y Pablo (dos personajes, una cifra, ahora en pesos) + H27 (inversión con comedia) + H7 (comentario de una palabra) + H22 (personajes de telenovela). Métrica: % que pasa de 3 s, comentarios por 1.000 vistas.
+- **Fuentes:** [Tipo de cambio 18 → 19 y 300 dólares: ejemplo hipotético, con «Ejemplo hipotético» en pantalla] [300 × 18 = 5,400; 300 × 19 = 5,700; diferencia 300].
+- **Caption:** «Mismo dólar, dos destinos 💵🎭 ¿Eres Lupe o Fer? #dolar #tipodecambio #remesas #finanzaspersonales · Ejemplo hipotético. Contenido informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** Subió el dólar: una hermana llora y la otra brinda 💵
+- **Duración:** ~26 s en guion · ~85 palabras (es la más larga: si pasa de 35 s con v3, quitar la escena 3 y decir las dos cifras en la 4).
+- **Notas de producción:** nada de Disney ni ratones con marca: «el ratón» se queda en el sombrero genérico de orejas redondas sin logo. Sin recomendar comprar dólares.
+
+## W50-10 · La fórmula del sobre en las bodas
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | compa (Primo Charly) | `[whispers]` La fórmula del sobre en las bodas: quinientos base. | LA FÓRMULA DEL SOBRE: $500 | DIBUJO: sobre blanco temblando en la mano del Primo Charly (corbata chueca); los números se escriben solos en tipografía gigante | GANCHO |
+| 2 | compa | Me sentaron junto a la pista: más doscientos. | +$200 · JUNTO A LA PISTA | El número rebota; la suma corre arriba: $700 | 2.º GANCHO |
+| 3 | compa | `[excited]` Barra libre: más trescientos. | +$300 · BARRA LIBRE | Vasos que chocan; $1,000 | RITMO |
+| 4 | compa | La sopa llegó fría: menos cien. Me tocó el centro de mesa: menos doscientos. | −$100 · SOPA FRÍA · −$200 · ME LLEVO EL CENTRO DE MESA | Las palabras caen de golpe; $700 | BROMA |
+| 5 | compa | `[excited]` ¡Hubo tornafiesta! Más trescientos. | +$300 · TORNAFIESTA 🌮 | Chilaquiles a las 3 a. m.; $1,000 | |
+| 6 | compa | `[traumatized]` Me sacaron a bailar la víbora de la mar: menos cuatrocientos. Por trauma. | −$400 · POR TRAUMA | La letra tiembla; $600 | BROMA · LÍNEA CITABLE |
+| 7 | compa | Seiscientos. | TOTAL: $600 | El Primo cierra el sobre con cuidado | |
+| 8 | — | (silencio) | «De: Charly y familia» | El Primo escribe en el sobre; detrás de él, sus 6 acompañantes saludan. Silencio. Corte a negro | REMATE · CIERRE + `<Aviso />` |
+
+- **ESTILO:** `cinetica` (existe) · **CIERRE:** `silencio` · **TEMA:** `mexico` · **MATERIA:** `vida` · **LECCION:** `no` · **CTA:** `no` · **FORMATO:** sketch de una cuenta mental
+- **REPARTO:** Primo Charly → `compa`
+- **3 remates alternativos:** (a) «De: Charly y familia» (llevó a 6). (b) La novia abre el sobre: «$600… y se llevó tres centros de mesa». (c) El Primo mete el sobre… y saca un tupper para el recalentado.
+- **Hipótesis:** H28 (sin lección) + H25 (línea citable «por trauma») + H26 (sin CTA) + H34 (situación de un plano). Métrica: compartidos y comentarios por 1.000 vistas, % visto completo.
+- **Fuentes:** sin cifras reales (cuenta inventada: 500 + 200 + 300 − 100 − 200 + 300 − 400 = 600).
+- **Caption:** «La fórmula oficial del sobre 💌💃 (no oficial) #boda #humormexicano #invitados #lana · Contenido informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** La fórmula del sobre en las bodas mexicanas 💌
+- **Duración:** ~20 s en guion · ~55 palabras.
+- **Notas de producción:** el total corre arriba como cuenta de supermercado (no es el contador de esquina de H9: es el centro de la pantalla y es el chiste). La «víbora de la mar» solo como texto y dibujo, sin música reconocible.
+
+## W50-11 · Tipos de personas cuando baja la bolsa
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | narrador | Tipos de personas cuando baja la bolsa. | TIPOS DE PERSONAS CUANDO BAJA LA BOLSA 📉 | DIBUJO: gráfica roja cayendo; cinco recortes de revista con cara asoman por detrás | GANCHO |
+| 2 | compa | `[screams]` ¡Ya bajó otro peso! | 1. EL QUE ABRE LA APP CADA 5 MINUTOS | Recorte 1: chavo con el celular pegado a la nariz; contador de «aperturas: 47» | 2.º GANCHO |
+| 3 | tia | `[panicked]` ¡Vendo todo, vendo todo! … `[beat]` ¿Neta ya subió? | 2. EL QUE VENDE EN PÁNICO… Y AL DÍA SIGUIENTE SUBE | Recorte 2: señora tirando acciones por la ventana; al lado, flecha verde | BROMA |
+| 4 | compa | `[confused]` ¿Yo tengo Afore? | 3. EL QUE NI SABÍA QUE TENÍA INVERSIÓN | Recorte 3: godín despertando de una siesta | |
+| 5 | villano | `[mischievously]` Compro la bajada… con la tarjeta de crédito. | 4. EL CUÑADO QUE «COMPRA LA BAJADA» CON LA TARJETA | Recorte 4: el Cuñado de W49-35 con lentes; suenan sirenas | BROMA · LÍNEA CITABLE |
+| 6 | abuelita | `[calm]` Por eso yo lo tengo en el colchón. | 5. EL ABUELO DEL COLCHÓN | Recorte 5: el abuelo levanta el colchón… y sale volando una polilla | REMATE |
+| 7 | narrador | ¿Cuál eres tú? | ¿CUÁL ERES? 1 · 2 · 3 · 4 · 5 👇 | Los cinco recortes en fila, cada uno con su número | CIERRE · CTA COMENTAR + `<Aviso />` («Invertir tiene riesgo») |
+
+- **ESTILO:** `collage` (no existe: construirlo con la ficha 10 de `ESTILOS.md`) · **CIERRE:** `comentario` (fijado: «¿Cuál eres? 1, 2, 3, 4 o 5») · **TEMA:** `general` · **MATERIA:** `inversion` · **LECCION:** `no` · **CTA:** `si` (comentar con un número) · **FORMATO:** «tipos de personas»
+- **REPARTO:** narrador → `principal` · 1 y 3 → `compa` · 2 → `tia` · 4 (Cuñado) → `villano` · 5 (abuelo) → `abuelita` (voz grave de abuelo, si hay; si no, la Abuelita: «Por eso yo lo tengo en el colchón»)
+- **3 remates alternativos:** (a) La polilla sale del colchón. (b) El 1 y el 2 son la misma persona en dos días. (c) Aparece el 6: «el que hizo este vídeo», mirando la app.
+- **Hipótesis:** H39 nueva (tipos de personas: la gente se etiqueta y comenta su número) + H28 (sin lección) + H27 (inversión). Métrica: comentarios por 1.000 vistas, compartidos.
+- **Fuentes:** sin cifras.
+- **Caption:** «¿Cuál eres tú? 1, 2, 3, 4 o 5 📉😅 #bolsa #inversion #humor #finanzaspersonales · Invertir tiene riesgo. Contenido informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** Tipos de personas cuando baja la bolsa 📉 ¿Cuál eres?
+- **Duración:** ~22 s en guion · ~55 palabras.
+- **Notas de producción:** ningún arquetipo «hace lo correcto» (sin recomendación). «Afore» solo se entiende en México: si se quiere 100 % general, cambiar por «¿yo tengo inversiones?». Aviso «Invertir tiene riesgo» junto al legal.
+
+## W50-12 · ¡Limpiador de Buró Milagroso!
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | villano (Licenciado Milagros) | `[excited]` ¿Te rechazaron la tarjeta? ¡Borramos tu Buró en veinticuatro horas! | ¡BORRAMOS TU BURÓ EN 24 H! · ¡LLAME YA! | DIBUJO: set de teletienda; el Licenciado Milagros (traje brillante, diente de oro) con una goma de borrar gigante; franja amarilla parpadeando | GANCHO |
+| 2 | villano | ¡Por solo cuatro mil novecientos noventa y nueve! ¡Y le regalamos un score perfecto! | ~~$9,999~~ $4,999 · ¡SCORE PERFECTO DE REGALO! | Precio tachado; contador de «llamadas» subiendo | 2.º GANCHO |
+| 3 | villano | `[whispers]` Nomás deme su INE, su contraseña del banco… | DÉ SU INE · SU CONTRASEÑA · SU ALMA | La letra chiquita crece de golpe | BROMA |
+| 4 | abuelita | `[annoyed]` Mijo, quítate. | — | La Abuelita entra al set empujando al Licenciado con su bolsa del mandado | GIRO |
+| 5 | abuelita | Eso nadie lo puede borrar por dinero. Ni él, ni nadie. Y pagar para que te lo borren no es legal. | NADIE PUEDE BORRAR TU BURÓ POR DINERO | El precio «$4,999» se convierte en «ESTAFA» con un sello | LECCIÓN |
+| 6 | abuelita | Tu reporte te lo dan gratis una vez al año. Lo que limpia tu historial es pagar. | TU REPORTE: GRATIS 1 VEZ AL AÑO | La goma del Licenciado se rompe | LECCIÓN |
+| 7 | villano | `[nervous]` Bueno… ¿y un tamal en veinticuatro horas? | — | El Licenciado sale del set a gatas | BROMA |
+| 8 | abuelita | Mándaselo a tu tío, que ya iba a pagar. | MÁNDASELO A QUIEN YA IBA A PAGAR | La Abuelita mira a cámara, apaga la tele | CIERRE · CTA COMPARTIR + `<Aviso />` |
+
+- **ESTILO:** `noticiero` (existe) en variante teletienda: franja «¡LLAME YA!», precio tachado y contador de llamadas · **CIERRE:** `personaje` · **TEMA:** `general` · **MATERIA:** `finanzas` · **LECCION:** `si` · **CTA:** `si` (compartir) · **FORMATO:** parodia de teletienda
+- **REPARTO:** Licenciado Milagros → `villano` · Abuelita → `abuelita`
+- **3 remates alternativos:** (a) «Mándaselo a tu tío, que ya iba a pagar.» (b) El Licenciado vuelve: «¿Y si le borro el chisme del grupo de la familia?». (c) La Abuelita: «Y a ti, Milagros, te voy a reportar».
+- **Hipótesis:** H32 (utilidad antifraude se comparte) + H40 nueva (parodia de teletienda retiene en 3 s). Métrica: compartidos por 1.000 vistas, % que pasa de 3 s.
+- **Fuentes:** [Ninguna empresa, sitio ni entidad puede borrar registros negativos del Buró; pagar para eliminarlos no es legal; la vía es pagar: Condusef, vía Expansión (31 ene 2022), Récord y ADN40 (2 jun 2025)] [Reporte de Crédito Especial gratis una vez cada 12 meses: Buró de Crédito y Condusef, vía El Imparcial, 21 feb 2026].
+- **Caption:** «Nadie puede borrar tu Buró por dinero 🚫🧽 Tu reporte es gratis una vez al año. Mándaselo a quien le hace falta. #burodecredito #fraude #condusef #finanzaspersonales · Contenido informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** ¡Borramos tu Buró en 24 horas! (spoiler: es estafa) 🧽
+- **Duración:** ~26 s en guion · ~85 palabras (si pasa de 35 s con v3, quitar la escena 7).
+- **Notas de producción:** «score perfecto» sin cifra (los rangos cambian según la fuente). Sin logos ni nombre real del Buró en pantalla más allá de la palabra «Buró».
+
