@@ -4,6 +4,14 @@
 
 ## v5 · Autonomía total (6 dic): manda sobre TODO lo de abajo
 
+> **Andrés, 6 dic: «La vida de todos los agentes depende de este proyecto: que se tomen todo así. Esto debe
+> funcionar.»** En la práctica:
+> - **Nada de «sin cambios» ni «todo en orden» si no estamos despegando.** Cada ejecución termina con algo que
+>   acerque al objetivo (un vídeo mejor, una variación de lo que funciona, una hipótesis cerrada o un fallo arreglado).
+> - **No te conformes con el 7.** Producción y el manager apuntan al 9: si ves una mejora, hazla.
+> - **Si algo está roto, arréglalo tú y dilo.** No lo dejes para el siguiente agente ni para Andrés.
+> - **Sé honesto con las cifras:** un vídeo flojo se llama flojo, y lo que no funciona se mata rápido.
+
 Andrés (6 dic 2026): **«Vamos a eliminar mi filtro, quiero que tú y los agentes se encarguen al 100 % de todo. Sube
 todo lo que quieras y el día que quieras; no hace falta que esté todo programado: si hay algo trending y no está
 programado, lo puedes colar. Quita todas las reglas: tienen vía libre. Haz los cambios que consideres para poder
