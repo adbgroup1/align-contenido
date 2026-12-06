@@ -83,6 +83,16 @@ node scripts/sfx.mjs               # regenera los efectos (no hace falta: ya est
 
 **Como mucho 1 efecto por segundo**, aparte de los ticks: si suena todo, no destaca nada.
 
+**Efectos nuevos, reales (6 dic):** los 8 de arriba están sintetizados en código. Cuando un guion pida un sonido
+con carácter (caja registradora, moneda, abucheo, risas grabadas, platillo de chiste, puerta, móvil vibrando…),
+búscalo en Openverse y bájalo de Freesound. Los dos dominios ya están permitidos en la nube; probado el 6 dic.
+1. `curl -s 'https://api.openverse.org/v1/audio/?q=cash+register&license=cc0&page_size=5'`: solo `cc0`. CC BY
+   solo si de verdad no hay otro, y entonces apúntalo en `public/musica/LICENCIAS.md`.
+2. `curl -sL -o public/sfx/<nombre>.mp3 "<url>"`: las `url` son de `cdn.freesound.org` (MP3 de 128 kbps).
+3. Apunta en `public/sfx/FUENTES.md` el nombre, el título, el autor, la licencia y el enlace (`foreign_landing_url`).
+4. Recórtalo con ffmpeg si sobra silencio y úsalo con `<Audio>` como los demás. Nada de canciones: la música
+   sigue siendo la de `public/musica/` (Jamendo tiene subidas de canciones comerciales de otros y no está permitido).
+
 ## Reglas visuales
 
 - Fondo siempre vivo (`Escena` ya lo pone), nunca un color plano.
