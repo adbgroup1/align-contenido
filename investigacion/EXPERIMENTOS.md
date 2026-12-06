@@ -16,7 +16,7 @@
 
 ## Estado (lo reescribe Resultados cada día)
 
-*Actualizado: 5 dic 2026 (Resultados). Mediana de Instagram con los 10 reels previos: 255 vistas; umbral DESPEGA (×5) = 1.275. Sin DESPEGA nuevo hoy. Siguen DESPEGA: W49-01 «4 fugas» 1.477 (5,8×, 8 guardados, 68,9 %), W49-04 «Juicio al gimnasio» 1.421 (5,6×, 18,4 s, 68,7 %) y «Ana y Pablo +200 €» 1.209 (4,7×, 68,4 %). Nuevo: W49-22 «Primo, hasta el lunes» (4 dic) 193 vistas a ≈1 d (0,76×), 62,0 %, 9,9 s, 0 guardados/compartidos: tercera historia en pesos seguida por debajo de la mediana (W49-15 179, W49-17 189, W49-22 193). Anterior: 4 dic.*
+*Actualizado: 6 dic 2026 (Resultados). Mediana de Instagram con los 10 reels previos: 255 vistas; umbral DESPEGA (×5) = 1.275. Sin DESPEGA nuevo hoy y sin cambios en las cifras: W49-01 «4 fugas» 1.477 (5,8×), W49-04 gimnasio 1.421 (5,6×), Ana y Pablo 1.209 (4,7×); las tres historias en pesos (W49-15 179, W49-17 189, W49-22 193; 0,7–0,76×, 60–63 %) están estancadas. «Tía Chuy» (aguinaldo, publicada 5 dic) aún sin métricas en Metricool: se mide mañana. Anterior: 5 dic.*
 
 **Objetivo actual: 10.000 vistas en un vídeo** (1.000 ya cumplido). Mejor hasta hoy: W49-01, 1.477 (15 %); faltan 8.523.
 
