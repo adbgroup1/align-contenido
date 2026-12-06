@@ -1,0 +1,15 @@
+{
+ "voz": "ewn5JTa3lNPY8QVuZJi6",
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador", "tia": "tia", "primo": "compa", "mama": "mama", "abuelita": "abuelita" },
+ "escenas": [
+  { "id": "hook", "texto": "[sarcastic] Nunca, NUNCA dejes el enlace del grupo activo." },
+  { "id": "tia", "personaje": "tia", "texto": "[sweetly] Hola, familia. ¿Ya les cayó a todos? Nomás por saber." },
+  { "id": "primo", "personaje": "primo", "texto": "[mischievously] Primo, lo de los dos mil… ¿sigue en pie?" },
+  { "id": "mama", "personaje": "mama", "texto": "[sighs] Mijo, ¿y los quinientos de la luz? Ya son setecientos." },
+  { "id": "abuelita", "personaje": "abuelita", "texto": "[proud] Ya compré colchón nuevo, mijo. Con candado." },
+  { "id": "giro", "texto": "Pero esta vez vienes preparado." },
+  { "id": "tia2", "personaje": "tia", "texto": "[mischievously] ¿Apartado dónde, mijo? Nomás por saber." },
+  { "id": "remate", "texto": "[laughs] …el enlace, mijo. Te dije del enlace." }
+ ]
+}

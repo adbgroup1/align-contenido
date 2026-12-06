@@ -393,6 +393,18 @@
    "leccion": "no",
    "cta": "no",
    "fecha": "2026-12-06"
+  },
+  {
+   "id": "W50-16",
+   "estilo": "chat",
+   "formato": "secuela-grupo",
+   "cierre": "remate",
+   "pista": "lay-back.mp3",
+   "tema": "mexico",
+   "materia": "finanzas",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-06"
   }
  ]
 }

@@ -1,0 +1,396 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "ewn5JTa3lNPY8QVuZJi6",
+ "reparto": {
+  "narrador": "narrador",
+  "tia": "tia",
+  "primo": "compa",
+  "mama": "mama",
+  "abuelita": "abuelita"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Nunca, NUNCA dejes el enlace del grupo activo.",
+   "archivo": "hook.mp3",
+   "segundos": 4.04898,
+   "palabras": [
+    {
+     "t": "Nunca,",
+     "inicio": 0.435,
+     "fin": 1.12
+    },
+    {
+     "t": "NUNCA",
+     "inicio": 1.28,
+     "fin": 1.92
+    },
+    {
+     "t": "dejes",
+     "inicio": 2.053,
+     "fin": 2.56
+    },
+    {
+     "t": "el",
+     "inicio": 2.587,
+     "fin": 2.64
+    },
+    {
+     "t": "enlace",
+     "inicio": 2.693,
+     "fin": 3.12
+    },
+    {
+     "t": "del",
+     "inicio": 3.2,
+     "fin": 3.44
+    },
+    {
+     "t": "grupo",
+     "inicio": 3.493,
+     "fin": 3.76
+    },
+    {
+     "t": "activo.",
+     "inicio": 3.813,
+     "fin": 4.16
+    }
+   ]
+  },
+  {
+   "id": "tia",
+   "personaje": "tia",
+   "texto": "Hola, familia. ¿Ya les cayó a todos? Nomás por saber.",
+   "archivo": "tia.mp3",
+   "segundos": 4.127347,
+   "palabras": [
+    {
+     "t": "Hola,",
+     "inicio": 0.072,
+     "fin": 0.64
+    },
+    {
+     "t": "familia.",
+     "inicio": 0.68,
+     "fin": 1.2
+    },
+    {
+     "t": "¿Ya",
+     "inicio": 1.32,
+     "fin": 1.52
+    },
+    {
+     "t": "les",
+     "inicio": 1.58,
+     "fin": 1.76
+    },
+    {
+     "t": "cayó",
+     "inicio": 1.8,
+     "fin": 2
+    },
+    {
+     "t": "a",
+     "inicio": 2.04,
+     "fin": 2.08
+    },
+    {
+     "t": "todos?",
+     "inicio": 2.16,
+     "fin": 2.96
+    },
+    {
+     "t": "Nomás",
+     "inicio": 3.04,
+     "fin": 3.36
+    },
+    {
+     "t": "por",
+     "inicio": 3.4,
+     "fin": 3.52
+    },
+    {
+     "t": "saber.",
+     "inicio": 3.6,
+     "fin": 4.08
+    }
+   ]
+  },
+  {
+   "id": "primo",
+   "personaje": "primo",
+   "texto": "Primo, lo de los dos mil… ¿sigue en pie?",
+   "archivo": "primo.mp3",
+   "segundos": 3.709388,
+   "palabras": [
+    {
+     "t": "Primo,",
+     "inicio": 0.151,
+     "fin": 0.64
+    },
+    {
+     "t": "lo",
+     "inicio": 0.773,
+     "fin": 1.04
+    },
+    {
+     "t": "de",
+     "inicio": 1.093,
+     "fin": 1.2
+    },
+    {
+     "t": "los",
+     "inicio": 1.24,
+     "fin": 1.36
+    },
+    {
+     "t": "dos",
+     "inicio": 1.4,
+     "fin": 1.52
+    },
+    {
+     "t": "mil…",
+     "inicio": 1.68,
+     "fin": 2.24
+    },
+    {
+     "t": "¿sigue",
+     "inicio": 2.52,
+     "fin": 2.96
+    },
+    {
+     "t": "en",
+     "inicio": 3.013,
+     "fin": 3.12
+    },
+    {
+     "t": "pie?",
+     "inicio": 3.2,
+     "fin": 3.68
+    }
+   ]
+  },
+  {
+   "id": "mama",
+   "personaje": "mama",
+   "texto": "Mijo, ¿y los quinientos de la luz? Ya son setecientos.",
+   "archivo": "mama.mp3",
+   "segundos": 4.989388,
+   "palabras": [
+    {
+     "t": "Mijo,",
+     "inicio": 0.613,
+     "fin": 1.44
+    },
+    {
+     "t": "¿y",
+     "inicio": 1.48,
+     "fin": 1.64
+    },
+    {
+     "t": "los",
+     "inicio": 1.67,
+     "fin": 1.76
+    },
+    {
+     "t": "quinientos",
+     "inicio": 1.787,
+     "fin": 2.24
+    },
+    {
+     "t": "de",
+     "inicio": 2.267,
+     "fin": 2.32
+    },
+    {
+     "t": "la",
+     "inicio": 2.373,
+     "fin": 2.48
+    },
+    {
+     "t": "luz?",
+     "inicio": 2.58,
+     "fin": 2.96
+    },
+    {
+     "t": "Ya",
+     "inicio": 3.173,
+     "fin": 3.6
+    },
+    {
+     "t": "son",
+     "inicio": 3.64,
+     "fin": 3.76
+    },
+    {
+     "t": "setecientos.",
+     "inicio": 3.82,
+     "fin": 4.96
+    }
+   ]
+  },
+  {
+   "id": "abuelita",
+   "personaje": "abuelita",
+   "texto": "Ya compré colchón nuevo, mijo. Con candado.",
+   "archivo": "abuelita.mp3",
+   "segundos": 3.004082,
+   "palabras": [
+    {
+     "t": "Ya",
+     "inicio": 0.067,
+     "fin": 0.08
+    },
+    {
+     "t": "compré",
+     "inicio": 0.133,
+     "fin": 0.48
+    },
+    {
+     "t": "colchón",
+     "inicio": 0.52,
+     "fin": 0.88
+    },
+    {
+     "t": "nuevo,",
+     "inicio": 0.933,
+     "fin": 1.28
+    },
+    {
+     "t": "mijo.",
+     "inicio": 1.32,
+     "fin": 1.681
+    },
+    {
+     "t": "Con",
+     "inicio": 1.8,
+     "fin": 2.16
+    },
+    {
+     "t": "candado.",
+     "inicio": 2.24,
+     "fin": 2.96
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "personaje": "narrador",
+   "texto": "Pero esta vez vienes preparado.",
+   "archivo": "giro.mp3",
+   "segundos": 1.48898,
+   "palabras": [
+    {
+     "t": "Pero",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "esta",
+     "inicio": 0.192,
+     "fin": 0.32
+    },
+    {
+     "t": "vez",
+     "inicio": 0.36,
+     "fin": 0.48
+    },
+    {
+     "t": "vienes",
+     "inicio": 0.507,
+     "fin": 0.8
+    },
+    {
+     "t": "preparado.",
+     "inicio": 0.846,
+     "fin": 1.44
+    }
+   ]
+  },
+  {
+   "id": "tia2",
+   "personaje": "tia",
+   "texto": "¿Apartado dónde, mijo? Nomás por saber.",
+   "archivo": "tia2.mp3",
+   "segundos": 2.690612,
+   "palabras": [
+    {
+     "t": "¿Apartado",
+     "inicio": 0.331,
+     "fin": 0.56
+    },
+    {
+     "t": "dónde,",
+     "inicio": 0.64,
+     "fin": 1.04
+    },
+    {
+     "t": "mijo?",
+     "inicio": 1.08,
+     "fin": 1.68
+    },
+    {
+     "t": "Nomás",
+     "inicio": 1.74,
+     "fin": 2
+    },
+    {
+     "t": "por",
+     "inicio": 2.04,
+     "fin": 2.16
+    },
+    {
+     "t": "saber.",
+     "inicio": 2.227,
+     "fin": 2.64
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "narrador",
+   "texto": "…el enlace, mijo. Te dije del enlace.",
+   "archivo": "remate.mp3",
+   "segundos": 2.507755,
+   "palabras": [
+    {
+     "t": "…el",
+     "inicio": 0.13,
+     "fin": 0.16
+    },
+    {
+     "t": "enlace,",
+     "inicio": 0.24,
+     "fin": 0.8
+    },
+    {
+     "t": "mijo.",
+     "inicio": 0.84,
+     "fin": 1.2
+    },
+    {
+     "t": "Te",
+     "inicio": 1.227,
+     "fin": 1.28
+    },
+    {
+     "t": "dije",
+     "inicio": 1.36,
+     "fin": 1.6
+    },
+    {
+     "t": "del",
+     "inicio": 1.64,
+     "fin": 1.76
+    },
+    {
+     "t": "enlace.",
+     "inicio": 1.84,
+     "fin": 2.48
+    }
+   ]
+  }
+ ]
+}
