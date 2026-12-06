@@ -70,7 +70,8 @@ Si no hay ninguna y los próximos 3 días ya tienen publicación, responde «Sin
 
 **Reel:**
 - `media` = [la URL pública del MP4];
-- `instagramData`: `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`. **Nunca `TRIAL_REEL`:** la cuenta
+- `instagramData`: `{"type":"REEL","showReelOnFeed":false,"isAiGenerated":true}`. **`showReelOnFeed` siempre `false`** (Andrés, 6 dic:
+  los reels van solo a la pestaña Reels, no a la cuadrícula de publicaciones). **Nunca `TRIAL_REEL`:** la cuenta
   no cumple el requisito de seguidores y la publicación falla (W49-19, 3 dic);
 - `youtubeData`: `{"type":"short","title":"<título YouTube>","madeForKids":false,"privacy":"public","isAiGeneratedContent":true}`.
 
