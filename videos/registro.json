@@ -381,6 +381,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-03"
+  },
+  {
+   "id": "W50-13",
+   "estilo": "chat",
+   "formato": "chat-1a1",
+   "cierre": "remate",
+   "pista": "lay-back.mp3",
+   "tema": "mexico",
+   "materia": "finanzas",
+   "leccion": "no",
+   "cta": "no",
+   "fecha": "2026-12-06"
   }
  ]
 }

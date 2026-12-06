@@ -1,0 +1,394 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "ewn5JTa3lNPY8QVuZJi6",
+ "reparto": {
+  "narrador": "narrador",
+  "tia": "tia",
+  "yo": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Nunca, NUNCA le prestes a la Tía Chuy.",
+   "archivo": "hook.mp3",
+   "segundos": 3.474286,
+   "palabras": [
+    {
+     "t": "Nunca,",
+     "inicio": 0.42,
+     "fin": 0.96
+    },
+    {
+     "t": "NUNCA",
+     "inicio": 1.08,
+     "fin": 1.76
+    },
+    {
+     "t": "le",
+     "inicio": 1.867,
+     "fin": 2.08
+    },
+    {
+     "t": "prestes",
+     "inicio": 2.147,
+     "fin": 2.64
+    },
+    {
+     "t": "a",
+     "inicio": 2.68,
+     "fin": 2.72
+    },
+    {
+     "t": "la",
+     "inicio": 2.747,
+     "fin": 2.8
+    },
+    {
+     "t": "Tía",
+     "inicio": 2.88,
+     "fin": 3.04
+    },
+    {
+     "t": "Chuy.",
+     "inicio": 3.093,
+     "fin": 3.44
+    }
+   ]
+  },
+  {
+   "id": "pide",
+   "personaje": "tia",
+   "texto": "Mijo, ¿me prestas quinientos? Te los pago en la quincena, sin falta.",
+   "archivo": "pide.mp3",
+   "segundos": 4.989388,
+   "palabras": [
+    {
+     "t": "Mijo,",
+     "inicio": 0.144,
+     "fin": 0.8
+    },
+    {
+     "t": "¿me",
+     "inicio": 0.84,
+     "fin": 0.96
+    },
+    {
+     "t": "prestas",
+     "inicio": 1.013,
+     "fin": 1.36
+    },
+    {
+     "t": "quinientos?",
+     "inicio": 1.413,
+     "fin": 2.4
+    },
+    {
+     "t": "Te",
+     "inicio": 2.427,
+     "fin": 2.48
+    },
+    {
+     "t": "los",
+     "inicio": 2.54,
+     "fin": 2.72
+    },
+    {
+     "t": "pago",
+     "inicio": 2.752,
+     "fin": 2.88
+    },
+    {
+     "t": "en",
+     "inicio": 2.907,
+     "fin": 2.96
+    },
+    {
+     "t": "la",
+     "inicio": 2.987,
+     "fin": 3.04
+    },
+    {
+     "t": "quincena,",
+     "inicio": 3.093,
+     "fin": 3.76
+    },
+    {
+     "t": "sin",
+     "inicio": 3.8,
+     "fin": 3.92
+    },
+    {
+     "t": "falta.",
+     "inicio": 4,
+     "fin": 4.96
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "personaje": "narrador",
+   "texto": "Quincena uno: visto.",
+   "archivo": "q1.mp3",
+   "segundos": 1.724082,
+   "palabras": [
+    {
+     "t": "Quincena",
+     "inicio": 0.069,
+     "fin": 0.48
+    },
+    {
+     "t": "uno:",
+     "inicio": 0.56,
+     "fin": 0.88
+    },
+    {
+     "t": "visto.",
+     "inicio": 1,
+     "fin": 1.68
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "personaje": "narrador",
+   "texto": "Quincena dos: subió estado. Desde la playa.",
+   "archivo": "q2.mp3",
+   "segundos": 3.552653,
+   "palabras": [
+    {
+     "t": "Quincena",
+     "inicio": 0,
+     "fin": 0.48
+    },
+    {
+     "t": "dos:",
+     "inicio": 0.58,
+     "fin": 1.28
+    },
+    {
+     "t": "subió",
+     "inicio": 1.34,
+     "fin": 1.6
+    },
+    {
+     "t": "estado.",
+     "inicio": 1.669,
+     "fin": 2.16
+    },
+    {
+     "t": "Desde",
+     "inicio": 2.293,
+     "fin": 2.96
+    },
+    {
+     "t": "la",
+     "inicio": 2.987,
+     "fin": 3.04
+    },
+    {
+     "t": "playa.",
+     "inicio": 3.107,
+     "fin": 3.52
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "personaje": "tia",
+   "texto": "¡Mijo! ¿Me prestas otros quinientos? Es para el bloqueador.",
+   "archivo": "q3.mp3",
+   "segundos": 4.04898,
+   "palabras": [
+    {
+     "t": "¡Mijo!",
+     "inicio": 0.072,
+     "fin": 0.64
+    },
+    {
+     "t": "¿Me",
+     "inicio": 0.76,
+     "fin": 0.96
+    },
+    {
+     "t": "prestas",
+     "inicio": 1.013,
+     "fin": 1.36
+    },
+    {
+     "t": "otros",
+     "inicio": 1.413,
+     "fin": 1.68
+    },
+    {
+     "t": "quinientos?",
+     "inicio": 1.707,
+     "fin": 2.64
+    },
+    {
+     "t": "Es",
+     "inicio": 2.693,
+     "fin": 2.8
+    },
+    {
+     "t": "para",
+     "inicio": 2.848,
+     "fin": 3.04
+    },
+    {
+     "t": "el",
+     "inicio": 3.067,
+     "fin": 3.12
+    },
+    {
+     "t": "bloqueador.",
+     "inicio": 3.166,
+     "fin": 4
+    }
+   ]
+  },
+  {
+   "id": "yo",
+   "personaje": "yo",
+   "texto": "Tía… todavía me debe los otros.",
+   "archivo": "yo.mp3",
+   "segundos": 3.63102,
+   "palabras": [
+    {
+     "t": "Tía…",
+     "inicio": 0.56,
+     "fin": 1.48
+    },
+    {
+     "t": "todavía",
+     "inicio": 1.57,
+     "fin": 2.16
+    },
+    {
+     "t": "me",
+     "inicio": 2.213,
+     "fin": 2.32
+    },
+    {
+     "t": "debe",
+     "inicio": 2.368,
+     "fin": 2.56
+    },
+    {
+     "t": "los",
+     "inicio": 2.62,
+     "fin": 2.8
+    },
+    {
+     "t": "otros.",
+     "inicio": 2.92,
+     "fin": 3.6
+    }
+   ]
+  },
+  {
+   "id": "codo",
+   "personaje": "tia",
+   "texto": "¡Ay, mijo, qué codo! Entre familia no se cobra.",
+   "archivo": "codo.mp3",
+   "segundos": 3.474286,
+   "palabras": [
+    {
+     "t": "¡Ay,",
+     "inicio": 0.072,
+     "fin": 0.32
+    },
+    {
+     "t": "mijo,",
+     "inicio": 0.36,
+     "fin": 0.72
+    },
+    {
+     "t": "qué",
+     "inicio": 0.76,
+     "fin": 0.88
+    },
+    {
+     "t": "codo!",
+     "inicio": 1,
+     "fin": 1.52
+    },
+    {
+     "t": "Entre",
+     "inicio": 1.613,
+     "fin": 2.08
+    },
+    {
+     "t": "familia",
+     "inicio": 2.14,
+     "fin": 2.56
+    },
+    {
+     "t": "no",
+     "inicio": 2.613,
+     "fin": 2.72
+    },
+    {
+     "t": "se",
+     "inicio": 2.773,
+     "fin": 2.88
+    },
+    {
+     "t": "cobra.",
+     "inicio": 2.92,
+     "fin": 3.44
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "narrador",
+   "texto": "Y ahora resulta… que el codo eres tú.",
+   "archivo": "remate.mp3",
+   "segundos": 3.709388,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.304,
+     "fin": 0.336
+    },
+    {
+     "t": "ahora",
+     "inicio": 0.347,
+     "fin": 0.4
+    },
+    {
+     "t": "resulta…",
+     "inicio": 0.503,
+     "fin": 1.36
+    },
+    {
+     "t": "que",
+     "inicio": 2.46,
+     "fin": 2.48
+    },
+    {
+     "t": "el",
+     "inicio": 2.507,
+     "fin": 2.56
+    },
+    {
+     "t": "codo",
+     "inicio": 2.64,
+     "fin": 2.96
+    },
+    {
+     "t": "eres",
+     "inicio": 3.093,
+     "fin": 3.44
+    },
+    {
+     "t": "tú.",
+     "inicio": 3.52,
+     "fin": 3.68
+    }
+   ]
+  }
+ ]
+}

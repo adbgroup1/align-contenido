@@ -16,6 +16,9 @@ export type MsgChat = {
   reaccion?: { emoji: string; en: number };
   hora?: string;
   visto?: boolean;
+  nota?: string; // línea pequeña en gris debajo del texto («(Dios, porque ella no)»)
+  dibujo?: React.ReactNode; // para tipo foto: dibujo propio en lugar del degradado (560×330 por defecto)
+  altoDibujo?: number; // alto del dibujo propio (330)
 };
 
 export const Chat: React.FC<{
@@ -44,9 +47,9 @@ export const Chat: React.FC<{
     if (m.tipo === "sticker") return 250;
     if (m.tipo === "sistema") return 76;
     if (m.tipo === "audio") return 130 + (m.de !== "yo" ? 44 : 0);
-    if (m.tipo === "foto") return 420;
+    if (m.tipo === "foto") return (m.altoDibujo ?? 330) + 90 + (m.de !== "yo" ? 44 : 0);
     const lineas = Math.max(1, Math.ceil((m.texto ?? "").length / 24));
-    return 70 + lineas * 54 + (m.de !== "yo" ? 44 : 0) + (m.reaccion ? 30 : 0);
+    return 70 + lineas * 54 + (m.de !== "yo" ? 44 : 0) + (m.reaccion ? 30 : 0) + (m.nota ? 44 : 0);
   };
   const BASE = base; // borde inferior de la lista (deja libre la zona segura de abajo)
   const GAP = 18;
@@ -138,6 +141,8 @@ export const Chat: React.FC<{
                       {Math.floor((m.segundosAudio ?? 47) / 60)}:{String((m.segundosAudio ?? 47) % 60).padStart(2, "0")}
                     </span>
                   </div>
+                ) : m.tipo === "foto" && m.dibujo ? (
+                  <div style={{ width: 560, height: m.altoDibujo ?? 330, borderRadius: 16, overflow: "hidden", position: "relative" }}>{m.dibujo}</div>
                 ) : m.tipo === "foto" ? (
                   <div style={{ width: 560, height: 330, borderRadius: 16, background: "linear-gradient(135deg,#FDE68A,#F472B6)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 140 }}>
                     {m.texto ?? "🏖️"}
@@ -145,6 +150,7 @@ export const Chat: React.FC<{
                 ) : (
                   <span>{m.texto}</span>
                 )}
+                {m.nota ? <div style={{ fontSize: 32, color: gris, fontStyle: "italic", marginTop: 6 }}>{m.nota}</div> : null}
                 <div style={{ textAlign: "right", fontSize: 28, color: gris, marginTop: 4 }}>
                   {m.hora ?? "13:30"} {yo ? <span style={{ color: m.visto === false ? gris : "#53BDEB" }}>✓✓</span> : null}
                 </div>

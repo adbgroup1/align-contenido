@@ -1,0 +1,47 @@
+{
+ "voz": "ewn5JTa3lNPY8QVuZJi6",
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "tia": "tia",
+  "yo": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[sarcastic] Nunca, NUNCA le prestes a la Tía Chuy."
+  },
+  {
+   "id": "pide",
+   "personaje": "tia",
+   "texto": "[sweetly] Mijo, ¿me prestas quinientos? Te los pago en la quincena, sin falta."
+  },
+  {
+   "id": "q1",
+   "texto": "[deadpan] Quincena uno: visto."
+  },
+  {
+   "id": "q2",
+   "texto": "Quincena dos: subió estado. Desde la playa."
+  },
+  {
+   "id": "q3",
+   "personaje": "tia",
+   "texto": "[excited] ¡Mijo! ¿Me prestas otros quinientos? Es para el bloqueador."
+  },
+  {
+   "id": "yo",
+   "personaje": "yo",
+   "texto": "[sighs] Tía… todavía me debe los otros."
+  },
+  {
+   "id": "codo",
+   "personaje": "tia",
+   "texto": "[offended] ¡Ay, mijo, qué codo! Entre familia no se cobra."
+  },
+  {
+   "id": "remate",
+   "texto": "[whispers] Y ahora resulta… [laughs] que el codo eres tú."
+  }
+ ]
+}
