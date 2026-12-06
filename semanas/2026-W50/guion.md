@@ -333,3 +333,168 @@ los vídeos duran ~1,5–2× el guion: estos guiones van más cortos (55–85 pa
 - **Duración:** ~26 s en guion · ~85 palabras (si pasa de 35 s con v3, quitar la escena 7).
 - **Notas de producción:** «score perfecto» sin cifra (los rangos cambian según la fuente). Sin logos ni nombre real del Buró en pantalla más allá de la palabra «Buró».
 
+
+---
+
+# Guiones · 2026-W50 · Tanda 3 (variaciones de «Tía Chuy»)
+
+Agente 4 · 6 dic 2026. IDs W50-13 a W50-18 (Notion tenía hasta W50-12). Todo chat dibujado en código, sin `IMAGEN:`. Sin cifras externas salvo el plazo del aguinaldo (LFT art. 87) en W50-16; las cantidades son de la historia.
+
+## W50-13 · Nunca, NUNCA le prestes a la Tía Chuy
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | narrador | `[sarcastic]` Nunca, NUNCA le prestes a la Tía Chuy. | NUNCA, **NUNCA** LE PRESTES A LA TÍA CHUY | DIBUJO: chat 1 a 1 «Tía Chuy 💅🏽» (mismo avatar y morado de W49-25), ya con su primer mensaje en el fotograma 0 | GANCHO |
+| 2 | tia | `[sweetly]` Mijo, ¿me prestas quinientos? Te los pago en la quincena, sin falta. | Burbuja: «Mijo, ¿me prestas $500? Te los pago en la quincena, sin falta 🙏» | Tu burbuja: comprobante «Transferencia $500 ✅». Tía: «Dios te lo pague, mijo 🙏» | 2.º GANCHO |
+| 3 | narrador | `[deadpan]` Quincena uno: visto. | Separador «QUINCENA 1» · tu burbuja «Tía, ¿lo de los $500?» | ✓✓ azul; arriba «en línea»… y nada. Grillo | BROMA |
+| 4 | narrador | Quincena dos: subió estado. Desde la playa. | Separador «QUINCENA 2» | DIBUJO: estado de la Tía en la playa con coco: «Bendecida 🌴🥥» | BROMA · WOW |
+| 5 | tia | `[excited]` ¡Mijo! ¿Me prestas otros quinientos? Es para el bloqueador. | Separador «QUINCENA 3» · «¿Me prestas otros $500? Es para el bloqueador 🧴» | La burbuja rebota | BROMA |
+| 6 | compa (tú) | `[sighs]` Tía… todavía me debe los otros. | «Tía, todavía me debe los otros 😐» | — | |
+| 7 | tia | `[offended]` ¡Ay, mijo, qué codo! Entre familia no se cobra. | «¡Ay, mijo, qué codo! Entre familia no se cobra 😤» | Sticker de señora indignada (dibujado) | LÍNEA CITABLE |
+| 8 | narrador | `[whispers]` Y luego… `[laughs]` ahora el que debe una disculpa eres tú. | Sistema: «Tía Chuy te bloqueó» → notificación de Mamá: «Mijo, ¿por qué hiciste llorar a tu tía? 😤» | Golpe de sonido en «te bloqueó»; la notificación baja desde arriba | REMATE + `<Aviso />` |
+
+- **ESTILO:** `chat` · **CIERRE:** `remate` · **TEMA:** `mexico` · **MATERIA:** `finanzas` · **LECCION:** `no` ·
+  **CTA:** `no` · **FORMATO:** chat 1 a 1 con saltos de quincena
+- **REPARTO:** narrador → `narrador` (como W49-25) · Tía Chuy → `tia` · tú → `compa`
+- **3 remates alternativos:** (a) «Tía Chuy te bloqueó» + Mamá: «¿por qué hiciste llorar a tu tía?». (b) La Tía paga… con
+  un audio de 4 min «explicándote». (c) La Tía: «Te los pago en la quincena, mijo»… «¿en cuál?» «En una».
+- **Hipótesis:** H44 (esqueleto «Nunca, NUNCA») + H45 (1 a 1) + H46 (Tía Chuy fija) + H25 + H26. Métrica: vistas a 48 h,
+  compartidos por 1.000, comentarios que la nombran.
+- **Fuentes:** ninguna cifra real ($500 de la historia).
+- **Caption:** «Te los pago en la quincena, mijo 🙏 (spoiler: no) · ¿Quién tiene una Tía Chuy? 👀 #humormexicano #tiachuy
+  #quincena #familia #finanzaspersonales · Contenido informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** Nunca, NUNCA le prestes a la Tía Chuy 💅🏽
+- **Duración:** ~20 s · ~62 palabras.
+- **Notas de producción:** reutiliza `estilos/chat.tsx` y los miembros de W49-25 (Tía Chuy 💅🏽 #7C3AED, Mamá 👩🏽 #E11D48).
+  Separadores de quincena como mensaje `sistema`. Estado de la playa: dibujo en código.
+
+## W50-14 · Nunca, NUNCA seas el que organiza la tanda
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | narrador | `[sarcastic]` Nunca, NUNCA seas el que organiza la tanda. | NUNCA, **NUNCA** SEAS EL QUE ORGANIZA LA TANDA | DIBUJO: grupo «Tanda 🙏 $1,000 por semana» (10 miembros); tu mensaje: «Ya está la tanda, ¿quién quiere qué número?» | GANCHO |
+| 2 | compa (Compadre Memo) | `[excited]` ¡Yo el uno, compadre! | «YO EL 1» ×3 a la vez | Tres burbujas «yo el 1» llegan en ráfaga con «escribiendo…» de 6 personas | 2.º GANCHO · BROMA |
+| 3 | tia | `[sweetly]` Yo el uno, mijo. Es por mi salud. | Tía Chuy: «yo el 1 mijo, es por mi salud 🙏» | Cameo de la Tía Chuy (avatar 💅🏽) | BROMA |
+| 4 | narrador | Se lo quedó el compadre. Semana uno: cobró diez mil pesos. | Separador «SEMANA 1» · Memo manda foto: pantalla nueva 📺 «Gracias tanda 🙏» | DIBUJO: foto de una pantalla gigante con moño | WOW |
+| 5 | compa (Memo) | `[nervous]` Compadre, el lunes sin falta, neta. | Separador «SEMANA 2» · «El lunes sin falta, neta 🙏» | — | LÍNEA CITABLE |
+| 6 | compa (Memo) | `[whispers]` ¿Alguien sabe de un buen abogado? Es para un amigo. | Separador «SEMANA 5» · «¿Alguien sabe de un buen abogado? Es para un amigo» | — | BROMA |
+| 7 | narrador | `[laughs]` Y aun así… | Sistema: «Compadre Memo salió del grupo» → tú: «¿Quién quiere el número 1 de la próxima?» | 9 «¡YO!» llegan al instante (también la Tía Chuy) | REMATE · BUCLE + `<Aviso />` |
+
+- **ESTILO:** `chat` · **CIERRE:** `remate` (bucle: vuelve a empezar la tanda) · **TEMA:** `mexico` · **MATERIA:**
+  `finanzas` · **LECCION:** `no` · **CTA:** `no` · **FORMATO:** chat de grupo con saltos de semana
+- **REPARTO:** narrador → `narrador` · Compadre Memo → `compa` · Tía Chuy → `tia`
+- **3 remates alternativos:** (a) «Memo salió del grupo» + 9 «¡yo!» para la próxima. (b) Memo vuelve a entrar: «¿Ya
+  empezamos la otra? Yo el 1». (c) La Tía Chuy: «Mijo, ¿y si ahora la organizo yo?» — todos salen del grupo.
+- **Hipótesis:** H44 + H46 (cameo) + H25 («el lunes sin falta») + H26. Métrica: vistas a 48 h, compartidos por 1.000.
+- **Fuentes:** ninguna cifra real ($1,000 × 10 = $10,000, de la historia).
+- **Caption:** «Siempre hay un compadre Memo 🙃 Mándaselo al que organiza la tanda. #tanda #humormexicano #compadre #lana
+  · Contenido informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** Nunca, NUNCA seas el que organiza la tanda 🙏
+- **Duración:** ~19 s · ~58 palabras.
+- **Notas de producción:** chat de grupo de W49-25 con otros miembros (Memo 🧔🏽 #059669). Separadores como `sistema`.
+
+## W50-15 · Nunca, NUNCA digas en el grupo del trabajo que ya te cayó el bono
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | narrador | `[sarcastic]` Nunca, NUNCA digas en el grupo del trabajo que ya te cayó el bono. | NUNCA, **NUNCA** DIGAS EN EL GRUPO DEL TRABAJO QUE YA TE CAYÓ EL BONO | DIBUJO: grupo «Equipo Ventas 💼🔥»; tu mensaje: «¡Ya cayó el bono! 🥳» | GANCHO |
+| 2 | principal (el Jefe) | `[cheerful]` ¡Qué bien! Ya que andas con lana, ¿te quedas a cerrar el sábado? | Lic. Ramírez: «¡Qué bien! 👏 Ya que andas con lana, ¿te quedas a cerrar el sábado?» | — | 2.º GANCHO · BROMA |
+| 3 | compa (Godín Toño) | Compa, ¿me adelantas mi número de la tanda? Nomás tantito. | Toño: «Compa, ¿me adelantas mi número de la tanda? nomás tantito 🙏» | — | BROMA |
+| 4 | villano (Lupita de Contabilidad) | `[sweetly]` Ese bono se depositó por error. | Lupita (Contabilidad): «Ese bono se depositó por error 🙂» | Tu sticker 😨; pausa de 1 s; «3 min después»: Lupita: «Es broma 😂» | WOW · BROMA |
+| 5 | narrador | `[whispers]` El bono duró lo que tardó en leer el jefe. | Sistema: «Lic. Ramírez cambió el nombre del grupo a “Cooperación posada 🎄 $500 c/u”» → Jefe: «Tú pones el pozole 😊» | Golpe de sonido en el cambio de nombre | REMATE + `<Aviso />` |
+
+- **ESTILO:** `chat` · **CIERRE:** `remate` · **TEMA:** `mexico` · **MATERIA:** `vida` · **LECCION:** `no` · **CTA:**
+  `no` · **FORMATO:** chat de grupo (oficina)
+- **REPARTO:** narrador → `narrador` · Jefe → `principal` · Toño → `compa` · Lupita → `villano`
+- **3 remates alternativos:** (a) cambio de nombre del grupo + «tú pones el pozole». (b) El Jefe: «Por cierto, el bono
+  es por los 3 meses que te debía» 🫠. (c) Te llega por privado: «Soy de RH, ¿me prestas para el intercambio?».
+- **Hipótesis:** H44 (otro grupo: oficina) + H25 + H26. Métrica: vistas a 48 h, compartidos por 1.000.
+- **Fuentes:** ninguna cifra real ($500 de la historia).
+- **Caption:** «El bono duró lo que tardó en leer el jefe 🫠 Etiqueta al de la oficina que siempre pide cooperación.
+  #godinez #oficina #bono #humormexicano · Contenido informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** Nunca, NUNCA digas en el grupo del trabajo que te cayó el bono 💼
+- **Duración:** ~17 s · ~55 palabras.
+- **Notas de producción:** grupo de oficina con avatares 👔 (Jefe #1D4ED8), 🧑🏽‍💻 (Toño #059669), 🧾 (Lupita #B91C1C).
+  Ninguna empresa ni marca.
+
+## W50-16 · Tía Chuy volvió al grupo (parte 2)
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | narrador | `[sarcastic]` Nunca, NUNCA dejes el enlace del grupo activo. | NUNCA, **NUNCA** DEJES EL ENLACE DEL GRUPO ACTIVO · sello «PARTE 2» | DIBUJO: el mismo grupo «Familia 🇲🇽🎄» de W49-25; sistema: «20 de diciembre» y «Tía Chuy se unió usando el enlace de invitación» | GANCHO |
+| 2 | tia | `[sweetly]` Hola, familia. ¿Ya les cayó a todos? Nomás por saber. | «Hola familia 🥰 ¿ya les cayó a todos? nomás por saber 👀» | — | 2.º GANCHO · CALLBACK |
+| 3 | compa (Primo Charly) | `[mischievously]` Primo, lo de los dos mil… ¿sigue en pie? | «Primo, lo de los $2,000… ¿sigue en pie? 🙏» | — | BROMA |
+| 4 | mama | `[sighs]` Mijo, ¿y los quinientos de la luz? Ya son setecientos. | «¿Y los $500 de la luz? Ya son $700 😩» | — | BROMA |
+| 5 | abuelita | `[proud]` Ya compré colchón nuevo, mijo. Con candado. | Foto: colchón con candado 🔒 | DIBUJO: colchón con candado y moño | BROMA · WOW |
+| 6 | narrador | Pero esta vez vienes preparado. | 📌 Mensaje fijado: «Mi aguinaldo ya está apartado 😇» | El mensaje se fija arriba con un «clic» | GIRO |
+| 7 | tia | `[mischievously]` ¿Apartado dónde, mijo? Nomás por saber. | «¿Apartado dónde, mijo? nomás por saber 👀» | Zoom lento a la burbuja | LÍNEA CITABLE |
+| 8 | narrador | `[laughs]` …el enlace, mijo. Te dije del enlace. | Sistema: «Tú eliminaste a Tía Chuy» → 1 s → «Tía Chuy se unió usando el enlace de invitación» | Golpe de sonido doble | REMATE · BUCLE + `<Aviso />` |
+
+- **ESTILO:** `chat` · **CIERRE:** `remate` (bucle) · **TEMA:** `mexico` · **MATERIA:** `finanzas` · **LECCION:** `si`,
+  mínima (apartarlo el mismo día; está en el mensaje fijado, no en un sermón) · **CTA:** `no` · **FORMATO:** secuela
+  de chat de grupo (serie)
+- **REPARTO:** narrador → `narrador` · Tía Chuy → `tia` · Primo Charly → `compa` · Mamá → `mama` · Abuelita → `abuelita`
+- **3 remates alternativos:** (a) la eliminas y vuelve por el enlace. (b) La Tía: «¿Apartado dónde?» → la Abuelita:
+  «En el colchón, Chuy. Con candado.» (c) La Tía cambia el nombre del grupo a «Aguinaldos 2026 💸».
+- **Hipótesis:** H22 (serie: la parte 2 conserva el público) + H44 + H46 + H25. Métrica: vistas a 48 h frente a W49-25,
+  seguidores ganados por 1.000.
+- **Fuentes:** el aguinaldo se paga antes del 20 de diciembre [Ley Federal del Trabajo, art. 87]. «$500» y «$2,000»
+  son de la historia (W49-25).
+- **Caption:** «Parte 2 · la Tía Chuy siempre vuelve el 20 de diciembre 👀 ¿Ya viste la parte 1? Está en el perfil.
+  #tiachuy #aguinaldo #familia #humormexicano · Contenido informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** Tía Chuy volvió al grupo 👀 (parte 2)
+- **Duración:** ~21 s · ~68 palabras.
+- **Notas de producción:** copia de `W49-25.tsx` (mismos miembros, colores y título del grupo). Publicar después del
+  cap. 1 y, si se puede, cerca del 20 dic.
+
+## W50-17 · Nunca, NUNCA le digas a tu pareja que tienes un ahorro
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | narrador | `[sarcastic]` Nunca, NUNCA le digas a tu pareja que tienes un ahorro. | NUNCA, **NUNCA** LE DIGAS A TU PAREJA QUE TIENES UN AHORRO | DIBUJO: chat «Mi amor 💘»; tu mensaje «Tengo un ahorro 😌» y ya «escribiendo…» | GANCHO |
+| 2 | compa (pareja) | `[shocked]` ¿CUÁNTO? | «¿¿CUÁNTO??» | Llega en 0,2 s; la burbuja tiembla | 2.º GANCHO · BROMA |
+| 3 | compa (pareja) | `[offended]` ¿Y desde cuándo me ocultas cosas? | «¿Y desde cuándo me ocultas cosas? 😡» | — | |
+| 4 | compa (pareja) | `[sweetly]` Oye… ¿y si nos vamos a Cancún? | «Oye… ¿y si nos vamos a Cancún? 🥺🏖️» + 3 fotos de hoteles | DIBUJO: 3 tarjetas de hotel genéricas con «⭐⭐⭐⭐⭐» | BROMA |
+| 5 | narrador | Le dije que era para emergencias. | Tu burbuja: «Es para emergencias» | — | |
+| 6 | compa (pareja) | `[dramatic]` Esto ES una emergencia: no conozco Cancún. | «Esto ES una emergencia: no conozco Cancún 😭» | — | LÍNEA CITABLE · WOW |
+| 7 | narrador | `[whispers]` Y así, mi ahorro se volvió «el nuestro». | Tú: «¿Y con qué dinero?» → Mi amor: «Con el nuestro 🥰» + sticker de maleta | Golpe en «el nuestro» | REMATE + `<Aviso />` |
+
+- **ESTILO:** `chat` · **CIERRE:** `remate` · **TEMA:** `general` · **MATERIA:** `vida` · **LECCION:** `no` · **CTA:** `no`
+  · **FORMATO:** chat 1 a 1
+- **REPARTO:** narrador → `narrador` · pareja → `compa`
+- **3 remates alternativos:** (a) «Con el nuestro 🥰». (b) La pareja te manda el enlace de una tanda de viaje. (c) «Ya
+  le dije a mi mamá que viene» 🧳.
+- **Hipótesis:** H44 (pareja) + H45 (1 a 1) + H28 + H26. Métrica: vistas a 48 h, compartidos por 1.000 (etiquetas).
+- **Fuentes:** ninguna cifra.
+- **Caption:** «Esto ES una emergencia: no conozco Cancún 🏖️ Etiqueta a tu pareja… o mejor no. #parejas #ahorro #humor
+  #finanzaspersonales · Contenido informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** Nunca, NUNCA le digas a tu pareja que tienes un ahorro 💘
+- **Duración:** ~16 s · ~50 palabras.
+- **Notas de producción:** hoteles sin nombre ni logo. Cancún es un destino, no una marca.
+
+## W50-18 · Nunca, NUNCA le digas a tu suegra que ya cayó la quincena
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | narrador | `[sarcastic]` Nunca, NUNCA le digas a tu suegra que ya cayó la quincena. | NUNCA, **NUNCA** LE DIGAS A TU SUEGRA QUE YA CAYÓ LA QUINCENA | DIBUJO: chat «Suegra 🙏🌹»; tu mensaje «¡Ya cayó la quincena, amor! 🥳» (era para tu esposa) | GANCHO |
+| 2 | narrador | `[nervous]` Era para mi esposa. | Tu mensaje se borra: «Eliminaste este mensaje»… pero ya tiene ✓✓ azul | La palomita azul brilla | 2.º GANCHO · BROMA |
+| 3 | villano (Doña Pilar) | `[sweetly]` Bendiciones, yerno. | «Bendiciones, yerno 🙏🌹🌹🌹» | — | |
+| 4 | villano | Oye, ¿no te sobra para el gas? Se acabó. | «Oye, ¿no te sobra para el gas? se acabó 🔥» | — | BROMA |
+| 5 | narrador | `[sighs]` Nota de voz. Tres minutos con cuarenta y siete. | Nota de voz 3:47 | La onda del audio no se acaba | BROMA |
+| 6 | villano | Y la cena del veinticuatro es en tu casa. Ya les dije a todos. | «Y la cena del 24 es en tu casa, ya les dije a todos 😘» | — | WOW |
+| 7 | narrador | `[whispers]` Y mi esposa todavía no sabe que cayó. | Sistema: «Doña Pilar te añadió a “Familia Hernández 🎄 (cooperación cena)”» + «38 mensajes sin leer» | Golpe de sonido | REMATE + `<Aviso />` |
+
+- **ESTILO:** `chat` · **CIERRE:** `remate` · **TEMA:** `mexico` · **MATERIA:** `vida` · **LECCION:** `no` · **CTA:** `no`
+  · **FORMATO:** chat 1 a 1 (mensaje al chat equivocado)
+- **REPARTO:** narrador → `narrador` · Doña Pilar → `villano`
+- **3 remates alternativos:** (a) te añade al grupo de la cena. (b) Llega la esposa: «¿Ya cayó? Mi mamá me dijo». (c)
+  La suegra: «Y no te preocupes por el gas, ya lo pedí a tu nombre».
+- **Hipótesis:** H44 (suegra) + H45 (1 a 1) + H26. Métrica: vistas a 48 h, compartidos por 1.000.
+- **Fuentes:** ninguna cifra.
+- **Caption:** «Mi suegra sabe que es quincena antes que yo 🙏🌹 #suegra #quincena #humormexicano #familia · Contenido
+  informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** Nunca, NUNCA le digas a tu suegra que ya cayó la quincena 🙏
+- **Duración:** ~18 s · ~58 palabras.
+- **Notas de producción:** «Eliminaste este mensaje» con `tipo: "borrado"`; la nota de voz con `tipo: "audio"`,
+  `segundosAudio: 227`.
+
