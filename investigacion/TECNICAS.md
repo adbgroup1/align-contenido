@@ -312,3 +312,7 @@ Son ideas propias: de la referencia solo se toma el patrón.
 ### Ronda de tarde 5 dic 2026 (WebSearch, solo lo público; Gemini falló → plan B)
 - **Carruseles:** búsqueda sin ejemplos reales de carruseles MX virales; solo plantillas (Canva), tasas de engagement por cuenta (HypeAuditor: @ahorrobonito 16 % con 66 k seguidores; @finanzas.conproposito 3,7 % con 1,6 M) y Nu México (#GRWM financiero). No cambia la estructura anotada (portada con cifra, 7–10 láminas, CTA de guardar). Dato útil: las cuentas pequeñas MX de ahorro tienen mucho más engagement que las grandes → nicho concreto + comunidad. Sigue pendiente verlos en el Mac.
 - **Shorts MX de finanzas (30 días):** el que despega (Reynaga Capital MX, 153 k con 829 subs, ratio 185) es una noticia con cifra enorme en pesos y comparación contra el coste. Los de miedo/alerta («¿Adiós al EFECTIVO?», «ALERTA…») logran ratio alto con canales de 20–200 subs pero pocas vistas absolutas.
+
+### Ronda de tarde 6 dic 2026 (WebSearch, solo lo público)
+- **Carruseles:** nada nuevo: solo guías genéricas (portada-gancho, un punto por lámina, CTA a guardar; formato «mito → realidad» sugerido para finanzas, Sked Social). Sin ejemplos reales de cuentas MX ni cifras: no cambia nuestra estructura. Sigue pendiente verlos en el Mac.
+- **Creadores MX:** `buscar-shorts.mjs` (--region MX --idioma es --dias 30) añadió 30 candidatos, ninguno con ≥500 vistas; Gemini (`ver-videos.mjs`) no generó fichas y el plan B no aportó datos nuevos. Sin fichas de creadores hoy (no invento).
