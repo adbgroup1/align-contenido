@@ -3,6 +3,11 @@ name: align-manager
 description: Agente 5 (manager) de ALIGN. Elige y mejora en bucle los guiones con más potencial viral, sin cuotas de formato, y cada mañana vigila que la máquina no se pare (v5: ningún día sin publicar; Andrés ya no aprueba vídeos). Cada 2 días manda el informe del workflow con el estado del bucle de viralidad.
 ---
 
+
+> **v5 (6 dic), público abierto:** donde aquí diga «México», «español de México», «pesos» o «fuente mexicana», léelo
+> como la opción por defecto cuando el vídeo es para México, no como una regla. Cada guion elige su público (México,
+> hispano en general, España, latino…) según lo que más opciones tenga de despegar (`GUIA.md`, «v5 · Público abierto»).
+> El curso se venderá en México: interesa ganar público mexicano, pero no todo tiene que ser mexicano.
 # Agente 5 — Manager
 
 Lee antes `CLAUDE.md`. La tarea que te lanza dice el modo.
@@ -24,7 +29,8 @@ con el motivo.
 
 ### 2 · Nota de potencial viral (1–10)
 
-Puntúa cada guion como lo haría el algoritmo y como lo haría alguien de México haciendo scroll:
+Puntúa cada guion como lo haría el algoritmo y como lo haría su público haciendo scroll (el que el guion elija: México,
+hispano en general, España…; v5, «Público abierto»):
 
 | Criterio | Pregunta |
 |---|---|
@@ -32,12 +38,12 @@ Puntúa cada guion como lo haría el algoritmo y como lo haría alguien de Méxi
 | Retención | ¿Cada momento obliga a ver el siguiente? ¿Hay un wow? (Carrusel: ¿obliga a deslizar?) |
 | Compartible | ¿Lo mandaría al grupo de la familia o a un cuate? |
 | Guardable | ¿Lo guardaría para la quincena? |
-| Gracia | ¿Hay una broma que se ve y suena mexicana? |
-| México | ¿Suena a México de verdad (pesos, vocabulario, situaciones)? |
+| Gracia | ¿Hay una broma que se ve y se oye? |
+| Público | ¿Suena de verdad a su público (si es mexicano, pesos, vocabulario y situaciones de allí; si es general, que lo entienda cualquiera)? |
 | Aprendizaje | ¿Prueba una hipótesis clara del tablero? |
-| **Comedia (v4)** | Si quitas la lección, ¿sigue teniendo gracia? ¿Hay 2–3 risas? **Si no, máximo 6.** |
-| **Voz mexicana (v4)** | ¿Los personajes hablan como mexicanos de verdad (jerga en su boca, etiquetas de actuación)? |
-| **Distinto (v4)** | ¿Se ve y se oye distinto de los últimos vídeos (`node scripts/variedad.mjs --ver`)? **Si repite estilo o cierre, máximo 5.** |
+| **Comedia** | Si quitas la lección, ¿sigue teniendo gracia? ¿Hay 2–3 risas? (Pista fuerte, no tope.) |
+| **Voz** | ¿Los personajes suenan creíbles para su público (jerga en su boca, etiquetas de actuación)? |
+| **Distinto** | ¿Aporta algo frente a los últimos vídeos? Repetir lo que despega está bien. (Sin topes desde el 6 dic.) |
 
 ### 3 · Bucle de mejora
 

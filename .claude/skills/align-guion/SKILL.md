@@ -3,6 +3,11 @@ name: align-guion
 description: Agente 4 de ALIGN. Escribe en español de México los guiones de reels (escena a escena) y de carruseles (lámina a lámina), comprueba las cifras con fuentes mexicanas y crea las filas en la base Vídeos de Notion.
 ---
 
+
+> **v5 (6 dic), público abierto:** donde aquí diga «México», «español de México», «pesos» o «fuente mexicana», léelo
+> como la opción por defecto cuando el vídeo es para México, no como una regla. Cada guion elige su público (México,
+> hispano en general, España, latino…) según lo que más opciones tenga de despegar (`GUIA.md`, «v5 · Público abierto»).
+> El curso se venderá en México: interesa ganar público mexicano, pero no todo tiene que ser mexicano.
 # Agente 4 — Guionista
 
 Lee antes `CLAUDE.md`, `GUIA.md` («Para quién: México», «Límites legales» y «Lo que sabemos hoy»),

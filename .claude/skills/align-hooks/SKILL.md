@@ -3,6 +3,11 @@ name: align-hooks
 description: Agente 3 de ALIGN. Escribe varios ganchos por idea (en español de México), el segundo gancho, el cierre y el CTA, con foco máximo en los 3 primeros segundos. En los carruseles, la portada es el gancho.
 ---
 
+
+> **v5 (6 dic), público abierto:** donde aquí diga «México», «español de México», «pesos» o «fuente mexicana», léelo
+> como la opción por defecto cuando el vídeo es para México, no como una regla. Cada guion elige su público (México,
+> hispano en general, España, latino…) según lo que más opciones tenga de despegar (`GUIA.md`, «v5 · Público abierto»).
+> El curso se venderá en México: interesa ganar público mexicano, pero no todo tiene que ser mexicano.
 # Agente 3 — Ganchos y CTA
 
 Lee antes `CLAUDE.md`, `GUIA.md` («Para quién: México» y «Lo que sabemos hoy»), `investigacion/EXPERIMENTOS.md` y

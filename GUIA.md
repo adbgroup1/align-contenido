@@ -24,6 +24,14 @@ despegar.»**
   repetir la misma fórmula diez veces con variaciones, se repite.
 - **Lo que despega se exprime ya.** Cuando Resultados marque DESPEGA, la prioridad de todos es sacar variaciones
   de eso cuanto antes (la siguiente Producción, no la siguiente semana).
+- **Público abierto (Andrés, 6 dic: «la idea es vender el curso en México, pero no hace falta que todo sea
+  mexicano; si consideras que es bueno, sí, pero que no sea una regla de oro»).** México es **el mercado donde se
+  venderá el curso**, así que interesa que la audiencia acabe teniendo mucho público mexicano. Pero **cada vídeo
+  elige su público y su registro**: mexicano, neutro para cualquier hispano, de España, latino en general o
+  global. Pesos, euros o dólares; voz mexicana, neutra o de España; jerga o no. Lo decide lo que más opciones tenga
+  de despegar, y Resultados mide qué público y qué registro crecen más (y cuántos seguidores de México traen:
+  apúntalo cuando Metricool dé el país). Todo lo de «Para quién: México» y «v4 · 2/5» es una opción que ha
+  funcionado (Tía Chuy), no una obligación.
 - **Lo único que queda fijo:** los «Límites legales» (protegen a ALIGN y a Alain) y «Qué no hacer» (Atlas, curso,
   landing). Pagar, claves y cuentas siguen siendo cosa de Andrés: avísale solo de eso y de lo que despega.
 
@@ -50,7 +58,7 @@ subtítulo en mayúsculas abajo, tarjeta blanca «MÁNDASELO» al final, voz de 
 - **Dos o tres risas por vídeo, no una.** El guionista escribe 3 remates posibles para el final y el manager elige el
   mejor (ver `align-guion` y `align-manager`).
 
-### 2 · Voz mexicana de verdad
+### 2 · Voz mexicana de verdad (cuando el vídeo es mexicano; v5: opción, no regla)
 
 - **Las voces de narrador corporativo se acabaron.** `scripts/casting-voces.mjs` busca voces mexicanas jóvenes y
   coloquiales, diseña voces a medida (chilango, chilanga, mamá, abuelita, compa) y **Gemini escucha cada muestra y
@@ -87,10 +95,10 @@ subtítulo en mayúsculas abajo, tarjeta blanca «MÁNDASELO» al final, voz de 
   anterior ya lo pedía.
 - **Lo único obligatorio al final** es el aviso legal pequeño: `<Aviso />` de `estilos/cierres.tsx`.
 
-### 5 · Público: México en el centro, pero no solo México
+### 5 · Público (v5: sin proporciones; ver «Público abierto» arriba)
 
-- **Unos 7 de cada 10 vídeos, para México** (todo lo de «Para quién: México»).
-- **Unos 3 de cada 10, de tema general** para cualquier hispanohablante: la misma voz mexicana, pero situaciones que
+- **Para México** cuando el vídeo gana con lo local (todo lo de «Para quién: México»).
+- **De tema general** para cualquier hispanohablante: la misma voz mexicana, pero situaciones que
   entiende todo el mundo (la tarjeta, los antojos, el amigo que no paga, las suscripciones) sin referencias que solo
   pillan en México (nada de Afore, Buen Fin ni tandas ahí). Se marca `--tema general` en el control de variedad y en
   el Patrón. Sirve para crecer fuera de México y para comparar (hipótesis H-tema).
@@ -98,7 +106,7 @@ subtítulo en mayúsculas abajo, tarjeta blanca «MÁNDASELO» al final, voz de 
 ### 6 · Investigación de comedia, no solo de finanzas
 
 - La investigación nocturna estudia **también creadores de comedia mexicana sin finanzas** (vida adulta, familia,
-  oficina, sketches animados, frutinovelas, doblajes): de ahí salen las estructuras de humor. Al menos 5 de las 15
+  oficina, sketches animados, frutinovelas, doblajes): de ahí salen las estructuras de humor. Unas 5 de las 15 (orientativo, v5)
   fichas de cada noche son de comedia (ver `align-investigacion`).
 - Cada ficha apunta **el mecanismo del chiste** (identificación, exageración, personaje tipo, giro, lógica absurda,
   remate visual) además del gancho y el formato.
@@ -108,12 +116,12 @@ subtítulo en mayúsculas abajo, tarjeta blanca «MÁNDASELO» al final, voz de 
 Andrés: **«haz más vídeos de inversión también, no solo finanzas; que no siempre tenga que ser todo tanto de
 aprender, métele humor y diferentes tipos; prueba que algún vídeo no tenga la pantalla de los CTA».**
 
-- **Inversión, al menos 3 de cada 10** (`--materia inversion`): bolsa, interés compuesto, inflación que se come el
+- **Inversión, bastante presente** (antes «al menos 3 de cada 10»; v5: pista, no cuota) (`--materia inversion`): bolsa, interés compuesto, inflación que se come el
   ahorro, CETES, fondos indexados, Afore, el riesgo, el miedo a invertir, el cuñado que «invierte» en cripto, el
   pánico cuando baja la bolsa, el «lo hubiera comprado en…». **Con la misma comedia que lo demás**: la Tarjeta tiene
   telenovela; el Interés Compuesto, la Inflación o la Bolsa también pueden ser personajes. Límites legales de siempre:
   nada de «compra X», rentabilidades como ejemplo hipotético y realista, y el riesgo siempre presente.
-  Finanzas del día a día (quincena, tarjeta, aguinaldo), como mucho 6 de cada 10 (`--materia finanzas`); el resto,
+  Finanzas del día a día (quincena, tarjeta, aguinaldo) (`--materia finanzas`); el resto,
   `--materia vida` (comedia de la vida con dinero sin tema financiero concreto).
 - **Al menos 2 de cada 7, sin lección** (`--leccion no`): comedia pura de la vida con dinero, sin enseñar nada; el
   final es solo el chiste. Lo que se busca ahí es que lo compartan y que sigan la cuenta por la gracia.
@@ -121,7 +129,7 @@ aprender, métele humor y diferentes tipos; prueba que algún vídeo no tenga la
   `EXPERIMENTOS.md` (Andrés, 28 nov: «eso depende de la retroalimentación y los agentes que analizan; ellos son los
   que deben decidir qué subir»). Lo que no tenga datos, se explora. Para elegir: sketch, POV, parodia (de anuncio, de
   documental de animales, de tutorial), telenovela, quiz o reto, ranking, «cosas que…», meme animado, historia,
-  mito contra realidad, «qué pasaría si», tráiler de película, entrevista, explicativo (este como mucho 1 de cada 7).
+  mito contra realidad, «qué pasaría si», tráiler de película, entrevista, explicativo (ha funcionado peor; pista, no tope).
 - **Al menos 2 de cada 7, sin ningún CTA** (`--cta no`, hipótesis H26): ni tarjeta, ni personaje que pida
   compartir, ni «síguenos». Se acaba en el remate y solo queda el `<Aviso />` legal pequeño. Resultados compara
   esos vídeos con los que piden algo (seguidores, compartidos y % visto completo) y da el veredicto.
@@ -153,14 +161,15 @@ y mejorar de verdad con ellos.
   experimento y gana la que digan las cifras. A Andrés solo le llega lo que es suyo: pagar, claves y
   cuentas, y la buena noticia cuando algo despega. **Ya no aprueba vídeos (6 dic).**
 
-## Para quién: México
+## Para quién: México (el mercado del curso; v5: una opción, no una obligación)
 
-**Público: hispanohablantes de México, de 22 a 40 años, sin formación financiera.** Cobran por quincena, el dinero
+**Público de partida: hispanohablantes de 22 a 40 años sin formación financiera; el curso se venderá en México.** Si el
+vídeo es para México, esto es lo que funciona. **El perfil mexicano:** Cobran por quincena, el dinero
 se les va en la tarjeta y los meses sin intereses, no saben por dónde empezar y desconfían de los «gurús».
 
-Son consideraciones para el embudo, no reglas de oro:
+Si el vídeo va para México (no es obligatorio):
 
-- **Todo localizado a fondo en México:**
+- **Localizado a fondo en México:**
   - pesos mexicanos («cinco mil pesos», `$5,000 MXN`);
   - vocabulario de allí: quincena, aguinaldo, Afore, meses sin intereses, tandas, Buen Fin, SAT, lana, chamba;
   - situaciones de allí: el Oxxo, la tanda de la oficina, la tarjeta departamental, el aguinaldo que dura una

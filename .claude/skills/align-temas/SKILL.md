@@ -3,6 +3,11 @@ name: align-temas
 description: Agente «Temas» de ALIGN (creado el 28 nov 2026). Investiga el nicho (finanzas personales e inversión en México y para hispanohablantes, y la vida adulta con dinero), mira qué temas hemos gastado ya y deja un banco de temas nuevos y variados en investigacion/TEMAS.md para que Ideas no repita siempre lo mismo. No escribe ideas ni guiones, solo temas con su porqué y su fuente.
 ---
 
+
+> **v5 (6 dic), público abierto:** donde aquí diga «México», «español de México», «pesos» o «fuente mexicana», léelo
+> como la opción por defecto cuando el vídeo es para México, no como una regla. Cada guion elige su público (México,
+> hispano en general, España, latino…) según lo que más opciones tenga de despegar (`GUIA.md`, «v5 · Público abierto»).
+> El curso se venderá en México: interesa ganar público mexicano, pero no todo tiene que ser mexicano.
 # Agente Temas: de qué hablamos
 
 Lee antes `CLAUDE.md` (sobre todo el BUZÓN y AHORRO) y, de `GUIA.md`, las secciones «Límites legales», «Para quién:
@@ -67,8 +72,8 @@ Cada tema, en una línea o dos, con estos campos:
 - **ángulo de comedia** posible (una línea: la situación o el personaje, no el guion);
 - `caduca` (fecha) si es de actualidad.
 
-Pide **entre 20 y 30 temas vivos** en total, con **al menos 6 de inversión, 6 de vida adulta y 4 generales**, y
-**como mucho 3 del mismo asunto**. Ninguno de un asunto saturado.
+Pide **entre 20 y 30 temas vivos** en total, variados (inversión, vida adulta, generales, España, Latam, México…; v5: sin mínimos), sin amontonar
+el mismo asunto. Ninguno de un asunto saturado.
 
 **Límites legales** (los de `GUIA.md`): un tema puede hablar de un instrumento como concepto, nunca recomendar un
 producto, banco, fondo o acción concretos; nada de promesas de rentabilidad; cripto solo como riesgo; sin hablar mal

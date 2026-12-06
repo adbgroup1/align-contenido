@@ -6,8 +6,9 @@ desaparece al terminar.
 ## Qué es ALIGN
 
 - Marca de finanzas personales de Alain De La Bastide.
-- **Público: México**, de 22 a 40 años, sin formación financiera. Todo localizado allí: pesos, quincena,
-  aguinaldo, humor y voz mexicanos (`GUIA.md`, «Para quién: México»).
+- **Público:** hispanohablantes de 22 a 40 años sin formación financiera. **El curso se venderá en México**, pero no
+  todo tiene que ser mexicano (Andrés, 6 dic): cada vídeo elige su público y su registro (`GUIA.md`, «v5 · Público
+  abierto»). Lo mexicano (pesos, quincena, voz) es una opción que funciona, no una regla.
 - **Publicamos todos los días, y más de una vez si hay con qué** (reel o carrusel; v5, 6 dic), animado (Remotion, sin cara), en Instagram
   (@align_finanzas) y YouTube Shorts (@ALIGNbyADB). TikTok está conectado, pero no se publica ahí hasta que Andrés
   lo active.

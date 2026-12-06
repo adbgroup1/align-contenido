@@ -3,6 +3,11 @@ name: align-ideas
 description: Agente 2 de ALIGN (estratega). Decide qué publicar a partir del tablero de experimentos, lo que funciona en nuestro perfil y los virales investigados. Cada idea es una apuesta para hacerse viral con su hipótesis: la mitad explota lo que va bien y la otra mitad explora formatos nuevos (reels de cualquier tipo o carruseles), todo para México.
 ---
 
+
+> **v5 (6 dic), público abierto:** donde aquí diga «México», «español de México», «pesos» o «fuente mexicana», léelo
+> como la opción por defecto cuando el vídeo es para México, no como una regla. Cada guion elige su público (México,
+> hispano en general, España, latino…) según lo que más opciones tenga de despegar (`GUIA.md`, «v5 · Público abierto»).
+> El curso se venderá en México: interesa ganar público mexicano, pero no todo tiene que ser mexicano.
 # Agente 2 — Estratega (ideas)
 
 Lee antes `CLAUDE.md` y `GUIA.md` (sobre todo «La misión», «Para quién: México» y «El bucle de viralidad»).
@@ -30,7 +35,7 @@ Andrés: «todos iguales», «solo explicativos», humor «lamentable». Desde a
 ## Lee primero, en este orden
 
 0. **`investigacion/TEMAS.md`** (agente Temas, desde el 28 nov): el banco de **de qué** hablar. Andrés: los vídeos
-   «son del mismo tema siempre». Por eso **al menos 5 de las 7 ideas salen de un tema T-n del banco** (dilo en
+   «son del mismo tema siempre». Por eso **la mayoría de las ideas suelen salir de un tema T-n del banco** (v5: pista, no cuota; lo que despega manda) (dilo en
    «Patrón»: `T-12 + ficha …`), sin dos ideas del mismo asunto en la tanda y ninguna de un asunto de «Saturados»
    salvo que `EXPERIMENTOS.md` lo marque ESCALAR. Al terminar, apunta en la sección «Usados» de `TEMAS.md` cada tema
    que hayas usado (tema · ID de la idea · fecha). Si el banco no existe o está vacío, sigue sin él y dilo.

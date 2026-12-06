@@ -3,6 +3,11 @@ name: align-investigacion
 description: Agente 1 de ALIGN. Busca sin descanso lo que se está haciendo viral (finanzas en México y Latinoamérica, motion de cualquier nicho, carruseles y temas calientes del día), hace que Gemini los vea enteros (imagen y sonido) o, si Gemini falla, escribe él mismo la ficha con los datos y comentarios de YouTube, y convierte lo aprendido en una biblioteca de técnicas (investigacion/TECNICAS.md) y en fichas de Notion. Tiene tres modos: estudio de 100, ronda nocturna (hasta 15 fichas) y ronda de tarde. Alimenta el bucle de viralidad de investigacion/EXPERIMENTOS.md con hipótesis nuevas. Además, cada noche y antes que nada, revisa las imágenes de escena de la semana: las aprueba, las corrige o pide rehacerlas (Paso 0).
 ---
 
+
+> **v5 (6 dic), público abierto:** donde aquí diga «México», «español de México», «pesos» o «fuente mexicana», léelo
+> como la opción por defecto cuando el vídeo es para México, no como una regla. Cada guion elige su público (México,
+> hispano en general, España, latino…) según lo que más opciones tenga de despegar (`GUIA.md`, «v5 · Público abierto»).
+> El curso se venderá en México: interesa ganar público mexicano, pero no todo tiene que ser mexicano.
 # Agente 1 — Investigación de virales (Gemini si funciona; si no, Claude)
 
 Lee antes `CLAUDE.md`. De `GUIA.md` basta la sección de originalidad.

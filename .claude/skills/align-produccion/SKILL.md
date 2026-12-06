@@ -1,8 +1,13 @@
 ---
 name: align-produccion
-description: Agente 6 de ALIGN. Cada día convierte en reels (Remotion, kit v2, voz mexicana, música y efectos) o en carruseles (láminas de 1080×1350) los guiones aprobados por el manager, hasta 3 por ejecución, pasa control de calidad con nota de viralidad y, si pasa, los deja en Aprobado para que se publiquen (v5: Andrés ya no revisa). Lo EXPRÉS (tendencia) va primero.
+description: Agente 6 de ALIGN. Cada día convierte en reels (Remotion, kit v2, voz, música y efectos) o en carruseles (láminas de 1080×1350) los guiones aprobados por el manager, hasta 3 por ejecución, pasa control de calidad con nota de viralidad y, si pasa, los deja en Aprobado para que se publiquen (v5: Andrés ya no revisa). Lo EXPRÉS (tendencia) va primero.
 ---
 
+
+> **v5 (6 dic), público abierto:** donde aquí diga «México», «español de México», «pesos» o «fuente mexicana», léelo
+> como la opción por defecto cuando el vídeo es para México, no como una regla. Cada guion elige su público (México,
+> hispano en general, España, latino…) según lo que más opciones tenga de despegar (`GUIA.md`, «v5 · Público abierto»).
+> El curso se venderá en México: interesa ganar público mexicano, pero no todo tiene que ser mexicano.
 # Agente 6 — Producción y control de calidad
 
 **v5 (6 dic): eres el último filtro.** Andrés ya no revisa vídeos: lo que tú apruebas se publica. Si la pieza
@@ -72,7 +77,7 @@ Después lee:
    `npx remotion still src/index.ts <ID> ../media/<semana>/<ID>/0<n>.jpg --frame=<n-1> --image-format=jpeg` con los
    flags de navegador de `CLAUDE.md`. Copia la portada también como `media/<semana>/<ID>.jpg`.
 5. **Mira cada lámina con Read:** se lee, no se corta y se entiende sola.
-6. **Nota de viralidad** (portada, deslizar, guardable, gracia, México y acabado). Si es menor de 7, corrige y
+6. **Nota de viralidad** (portada, deslizar, guardable, gracia, público y acabado). Si es menor de 7, corrige y
    vuelve a renderizar (2 vueltas como máximo).
 7. Commit y push. Comprueba con `curl -sI` que la URL raw de cada lámina da 200.
 8. **Notion:** Estado = `Aprobado` (nota ≥ 7) o `Devuelto`; «Enlace vídeo» = la URL de la portada; «Nota viralidad». Dentro de la página,
@@ -88,7 +93,7 @@ Después lee:
      reparte las voces de `rotacion` (H6) y apunta cuál lleva cada vídeo en `asignadas`. **Haz commit de
      `voces.json`** y pon en «Nota del manager» qué voz lleva («Voz: Regina»). Solo si el guion pide una voz
      concreta, `"voz": "<voice_id>"` en su `guion.json`.
-   - **El texto de la voz, en español de México**, tal cual lo dice el guion (pesos, quincena…).
+   - **El texto de la voz**, tal cual lo dice el guion (en el registro que el guion elija).
    - **Si falla** (sin clave o sin red): no hagas un vídeo mudo. Apunta el error exacto en «Nota del
      manager», deja la fila como estaba y pasa al siguiente.
 3. **Imágenes y dibujos.** Las filas `DIBUJO:` se hacen en código (`KIT.md`, «Dibujos en código»). Antes de
