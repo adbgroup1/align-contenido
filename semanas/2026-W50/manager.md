@@ -98,3 +98,41 @@ producidos: ranking y banco) · 4 cierres distintos (remate, silencio, comentari
 `investigacion/ESTILOS.md` (8 y 10). Con eleven_v3 los vídeos salen ~1,5–2× el guion: guiones de 55–75 palabras; si uno
 pasa de 35 s, recortar antes que acelerar la voz. Orden sugerido para no repetir cierre seguido: W50-08 (guardar,
 antes del 23 dic: caduca el dato), W50-07 (remate), W50-11 (comentario), W50-10 (silencio), W50-09 (comentario).
+
+---
+
+# Manager · 2026-W50 · Tanda 3 (variaciones de «Tía Chuy»)
+
+Agente 5 · modo A · 6 dic 2026. Tanda extra pedida por Andrés en el buzón: W49-25 DESPEGA (2.505 vistas, 9,8×,
+6 compartidos). v5: sin cuotas, así que los 5 son variaciones de su esqueleto, a propósito.
+
+## Filtro legal
+
+Los 6 pasan: ninguna cifra real salvo el plazo del aguinaldo (W50-16, LFT art. 87); las cantidades son de la historia;
+sin productos, marcas, empresas ni personas reconocibles; aviso «Contenido informativo…» al final y en el caption; ni
+curso ni enlaces. Hoteles de W50-17 genéricos y sin logo.
+
+## Notas
+
+| ID | Vuelta 1 | Vuelta 2 | Qué cambié | Final |
+|---|---|---|---|---|
+| W50-13 · prestarle a la Tía Chuy | 7,5 | 8,5 | Remate con callback («Y ahora resulta que el codo eres tú») + «(Dios, porque ella no)» | **8,5** |
+| W50-16 · Tía Chuy volvió (parte 2) | 8,5 | — | Nada: secuela con 3 callbacks y remate en bucle | **8,5** |
+| W50-14 · la tanda | 8 | 8,5 | Memo vuelve por el enlace y pide «yo el 1» en el remate | **8,5** |
+| W50-18 · la suegra | 8 | — | Nada: el mensaje al chat equivocado es el mejor 2.º gancho | **8** |
+| W50-15 · el bono | 7,5 | 8 | «¿¿Lupita??» + 👍 del Jefe antes de «es broma»; voz del remate más corta | **8** |
+| W50-17 · la pareja | 7,5 | 8 | Fuera la voz de la escena 5 | 8 · Devuelto (reserva) |
+
+Punch-up: los 6 pasan la prueba de comedia (sin la lección siguen teniendo gracia; 3 o más risas cada uno). Distinto:
+el estilo `chat` se repite **a propósito** (DESPEGA); varía el grupo, el número de personas y si sale la Tía Chuy.
+
+## Los 5 elegidos (Revisión manager OK) y orden de producción
+
+1. **W50-13** · 8,5 · EXPRÉS hoy 17:00 · H44 + H45 + H46 + H25
+2. **W50-16** · 8,5 · EXPRÉS hoy 17:00 · H22 + H44 + H46 + H25
+3. **W50-14** · 8,5 · mañana · H44 + H46 (cameo) + H25
+4. **W50-18** · 8 · mañana · H44 + H45
+5. **W50-15** · 8 · mañana · H44 + H25
+
+**Cartera:** 5 EXPLOTAR (lo pide el tablero: DESPEGA). Dentro, el experimento: grupo (14, 16, 15) frente a 1 a 1 (13,
+18) para H45, y con Tía Chuy (13, 16, 14) frente a sin ella (18, 15) para H46. **Devuelto:** W50-17 (reserva, nota 8).
