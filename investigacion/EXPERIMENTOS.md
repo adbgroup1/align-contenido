@@ -123,6 +123,9 @@
 | H41 | La hora importa: publicar fuera de las 13:30 de México (p. ej. 19:00 o 21:00 MX, cuando se usa el móvil en casa) cambia las vistas a 48 h | Decisiones reparte publicaciones en horas distintas (v5, 6 dic) | Desde el 7 dic | Vistas a 48 h y % que pasa de 3 s por hora | Abierta |
 | H42 | Publicar 2 al día no canibaliza: cada vídeo rinde igual que con 1 al día y la cuenta crece más rápido | Días con 2 publicaciones (separadas ≥ 4 h) frente a días con 1 | Desde el 7 dic | Vistas por vídeo a 48 h y seguidores por día | Abierta |
 | H43 | Lo exprés (tendencia del día, publicada en menos de 24 h) supera la mediana | Carril exprés: Investigación de tarde → Producción 17:00 → Decisiones 21:00 | Desde el 7 dic | Vistas a 48 h | Abierta |
+| H44 | **Serie «Nunca, NUNCA» (H-nunca, 6 dic):** el esqueleto de W49-25 (prohibición en mayúsculas + chat de WhatsApp + grupo mexicano reconocible + remate en el chat) repite más de 2× la mediana con otro grupo y otro tema de dinero | Variaciones de W49-25 con otro grupo (trabajo, tanda, pareja, suegra) | W50-13 a W50-18 (Tanda 3, 6 dic) | Vistas a 48 h, compartidos por 1.000 | Abierta · W49-25: 2.505 (9,8×), 6 compartidos |
+| H45 | **Chat 1 a 1 frente a grupo (6 dic):** el chat de grupo (varios personajes que se pisan) retiene más que el chat 1 a 1 con un solo personaje | Variaciones 1 a 1 (pareja, suegra, Tía Chuy) contra las de grupo (bono, tanda, cap. 2) | W50-13 a W50-18 | % que pasa de 3 s, tiempo medio | Abierta |
+| H46 | **Tía Chuy personaje fijo (6 dic):** las variaciones donde sale la Tía Chuy rinden más que las de personajes nuevos, porque el público ya la reconoce | Con Tía Chuy (préstamo, tanda, cap. 2) contra sin ella (bono, pareja) | W50-13 a W50-18 | Vistas a 48 h, comentarios que la nombran | Abierta |
 
 ## Histórico de veredictos
 
