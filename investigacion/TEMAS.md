@@ -102,6 +102,11 @@ Campos: `materia` (inversion · finanzas · vida) · `publico` (mexico · genera
 - T-12 · W50 Tanda 1 Idea 5 (mismo dinero, distinta comisión) · 2 dic 2026
 - T-3 · W50 Tanda 1 Idea 6 (cargo que no hice; sin guion, queda en la bolsa) · 2 dic 2026
 - T-1 · W50 Tanda 1 Idea 7 (le dije a mi familia que me subieron el sueldo) · 2 dic 2026
+- T-36 · W50 Tanda 2 Idea 1 (Tribunal caso 4: el tío que siempre supo) · 6 dic 2026
+- T-26 · W50 Tanda 2 Idea 2 (el tomate verde y las 3 traiciones de la cocina) · 6 dic 2026
+- T-35 + T-27 · W50 Tanda 2 Idea 3 (mismo dólar, dos hermanas) · 6 dic 2026
+- T-34 · W50 Tanda 2 Idea 6 (¿cuánto pongo en el sobre de la boda?) · 6 dic 2026
+- T-31 · W50 Tanda 2 Idea 7 (Limpiador de Buró Milagroso) · 6 dic 2026
 
 ---
 *Vetas 5 dic: Actualidad (inflación, remesas, dólar, Afore), Calendario (declaración anual, Reyes), Inversión, Vida adulta (bodas) y Preguntas (Buró) dieron material. «Cultura del momento» sin novedad (solo la resaca del Mundial); Reddit no devuelve resultados; salario mínimo 2027 sigue sin cifra oficial (T-1 usado).*

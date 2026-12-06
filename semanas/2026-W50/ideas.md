@@ -190,3 +190,171 @@ hay filas de W50). Buzón: sin mensajes pendientes.
 mexicana) · 7 (Me subieron el sueldo).
 Queda fuera la 6 (cargo que no hice): es la más útil pero la menos sketch y los pasos legales hay que verificarlos con
 calma; queda en la bolsa, con H32, antes del 31 dic.
+
+---
+
+# Ideas · 2026-W50 · Tanda 2
+
+Agente 2 (estratega) · domingo 6 dic 2026 · tanda del domingo. IDs desde **W50-07** (en Notion existen W50-01 a
+W50-06). Buzón: sin mensajes pendientes.
+
+## Contexto (lo que manda el tablero, 6 dic)
+
+- **Mediana IG 255; DESPEGA = 1.275.** Lo único que ha despegado son tres formas muy concretas (68–69 % pasa de 3 s):
+  1. **Juicio con personaje + cuenta absurda** (W49-04, 7,7×; `juicio` en `escala.json`). → Idea 1 (caso 4).
+  2. **Lista numerada con CTA de guardar** («4 fugas», 5,8×, 8 guardados). → Idea 2.
+  3. **Dos personajes con cifra comparada** (Ana y Pablo, 4,7×). Resultados pide repetirlo **en pesos**. → Idea 3.
+- **Lo que no funciona:** las historias en pesos de 1–4 dic (hormigas, intercambio, primo) se quedan en 0,7× y
+  60–63 %: fábula sin conflicto de dos personajes y el **contador en una esquina** (H9, 2 de 2 en contra). Ninguna idea
+  de hoy usa contador en esquina ni fábula de un solo personaje.
+- **La acción sigue en cero** (0 compartidos, 1 comentario en todos). Cada idea lleva una línea citable (H25) o una
+  pregunta que se contesta con una palabra (H7).
+- **Formatos virales nuevos de la investigación (5–6 dic):** «Tipos de personas…» (spDLnTtHYXU, 14,8 M, arquetipos
+  por viñetas) → Idea 5; localizar algo global en México (_5O4hoE90EU) y precio absurdo en el título
+  (GW-N9ELGzOw, 24 M) → Ideas 2 y 4.
+- **Cuotas v4 · 7 (de 7):** inversión 3 (Ideas 1, 3, 5) · sin lección 2 (Ideas 5 y 6) · sin CTA 3 (Ideas 1, 4 y 6)
+  · tema general 4 (Ideas 1, 4, 5, 7; con los 6 de `mexico` del último `--ver`, quedamos ~4 de 10). Explicativo puro:
+  ninguno (la lista de la Idea 2 va en boca de un personaje).
+- **Variedad:** el último `variedad.mjs --ver` trae documental, ticket, split, notas, gráfica, libreta, meme, rpg,
+  ranking y banco. Esta tanda: `chat`, `buscador`, `telenovela`, `pizarra`, `collage`, `cinetica` y `noticiero`: **7
+  estilos distintos, ninguno en los 10 últimos.** Cierres: remate, guardar, comentario, remate, comentario, silencio,
+  personaje.
+- **Temas (TEMAS.md):** 5 de 7 del banco, uno por asunto: T-36, T-26, T-35 (+T-27), T-34 y T-31. Las Ideas 4 y 5 son
+  apuestas de formato (H36 y «Tipos de personas»). Nada de aguinaldo, quincena como tema, MSI, «$100 para empezar»,
+  Buen Fin ni Navidad (saturados; ya hay 3 navideños en cola).
+- **Cartera:** 3 EXPLOTAR (1, 2, 3) + 4 EXPLORAR (4, 5, 6, 7). 7 reels de 18 a 28 s. Sin carrusel: W49-11 (H3) sigue
+  sin datos.
+- **Imagen o dibujo:** todo `DIBUJO:`. Ninguna depende de ChatGPT.
+
+## Idea 1 · Tribunal de los Gastos, caso 4: «El tío que siempre supo»
+
+- **Apuesta:** EXPLOTAR (juicio, ESCALAR) · **Hipótesis:** H30 (juicio en serie) + H25 (línea citable) + H27
+  (inversión con comedia) + H26 (sin CTA)
+- **Pieza:** Reel · **Formato:** juicio/tribunal · **Duración:** ~24 s
+- **ESTILO:** `chat` (las pruebas son capturas del grupo «Familia 💕» que la Fiscal proyecta en la sala) · **CIERRE:**
+  `remate` · **TEMA:** `general` · **MATERIA:** `inversion` · **LECCION:** `si` (nadie sabe qué va a hacer la bolsa;
+  el «yo sabía» siempre llega después) · **CTA:** `no` · **PERSONAJES:** la Fiscal Búho, el Tío Beto (bigote, chamarra
+  de piel, lentes de sol en la frente), el juez cochinito.
+- **Gancho:** fotograma 0: martillazo; el Tío Beto en el banquillo: «¡Yo sabía que iba a subir!». Rótulo «CASO 4: EL
+  TÍO QUE SIEMPRE SUPO».
+- **Wow:** la Fiscal proyecta mensajes del grupo, con fecha: «Ya ven, yo sabía» (después de una subida), «Se los dije»
+  (después de una bajada), «Yo sabía» (después de la otra subida)… y luego el mensaje **anterior**, el de antes de
+  subir: «¿Alguien sabe qué es la bolsa?».
+- **Broma:** «Usted sabía… siempre el día después.» (línea citable). 2.ª: el juez pregunta «¿y cuánto invirtió?»; el
+  tío: «Invertí… mucha seguridad en mí mismo». 3.ª: sentencia: «Se le condena a decir “yo sabía” solo ANTES».
+- **Patrón:** W49-04 (nuestro viral) + T-36 («lo hubiera comprado en 2020», el tío que siempre «sabía» después).
+  Estructura propia.
+- **Datos:** sin cifras de rentabilidad (lo dice el concepto, no un número). Si hiciera falta, el índice mexicano subió
+  30,7 % en 2025 (Monex, dic 2025): **no se usa**, para no sonar a promesa.
+
+## Idea 2 · «En una quincena, el tomate verde subió casi 40 %»: las 3 cosas de tu cocina que te traicionaron
+
+- **Apuesta:** EXPLOTAR (lista numerada + guardar) · **Hipótesis:** ESCALAR «4 fugas» (lista + guardar) + H17 (noticia
+  de México de esta semana con cifra) + localizar en México (_5O4hoE90EU)
+- **Pieza:** Reel · **Formato:** lista numerada en búsquedas · **Duración:** ~22 s
+- **ESTILO:** `buscador` (la Mamá teclea en el buscador del celular y el autocompletado se burla) · **CIERRE:**
+  `guardar` · **TEMA:** `mexico` · **MATERIA:** `finanzas` · **LECCION:** `si` (lo que sube es lo de la cocina: compara
+  y cambia de receta antes de pagar de más) · **CTA:** `si` (guardar) · **PERSONAJES:** la Mamá (delantal, cuchara de
+  palo), el Tomate Verde con cara (objeto, presumido, lentes oscuros).
+- **Gancho:** fotograma 0: el buscador escribe solo «¿por qué el tomate verde cuesta más que…» y autocompleta «…mi
+  dignidad». La Mamá con la cuchara en alto.
+- **Lista (3 «traidores», uno cada 5 s, con su cifra):** 1. tomate verde +39 % en una quincena; 2. jitomate +29 %;
+  3. la luz +21 % (se acabó el subsidio de verano). Cada uno aparece como resultado de búsqueda con su cara.
+- **Broma:** la Mamá: «¿Salsa verde? Ahora es salsa de inversión.» 2.ª: el Tomate Verde se acomoda los lentes: «Ahora
+  soy premium, señora». 3.ª: busca «salsa sin tomate» y el buscador contesta «eso se llama agua».
+- **Patrón:** «4 fugas» (lista numerada + guardar) + T-26 (inflación de la cocina). Propio.
+- **Datos:** INPC 1.ª quincena de nov 2026: inflación anual 3,96 %; tomate verde +39,31 %, jitomate +28,95 % y chile
+  poblano +26,97 % respecto a la quincena anterior; electricidad +20,74 % por el fin del subsidio de temporada [INEGI vía
+  Excélsior, Grupo Animal, Uno TV y Zeta Tijuana, 24 nov 2026]. Noviembre completo: INEGI el 9 dic (Producción, si sale
+  antes del render, no cambia nada: es la cifra de la quincena).
+
+## Idea 3 · Mismo dólar, dos hermanas (telenovela)
+
+- **Apuesta:** EXPLOTAR (dos personajes con cifra comparada, en pesos) · **Hipótesis:** ESCALAR Ana y Pablo (en pesos)
+  + H27 (inversión con comedia) + H7 (comentario de una palabra) + H22 (personaje de serie)
+- **Pieza:** Reel · **Formato:** telenovela con comparación final · **Duración:** ~25 s
+- **ESTILO:** `telenovela` (cortinilla, zoom dramático, violines) · **CIERRE:** `comentario` (fijado: «¿Eres Lupe o
+  Fer?») · **TEMA:** `mexico` · **MATERIA:** `inversion` (tipo de cambio como concepto) · **LECCION:** `si` (el mismo
+  dólar le pega distinto a quien gana en pesos y gasta en dólares que a quien recibe dólares) · **CTA:** `si` (comentar)
+  · **PERSONAJES:** Lupe (recibe dinero de su hijo en EE. UU.), Fer (su hermana, paga su viaje y sus apps en dólares),
+  narrador de telenovela.
+- **Gancho:** fotograma 0: dos hermanas frente a frente, una llorando y otra brindando; rótulo «SUBIÓ EL DÓLAR».
+  Narrador: «Mismo dólar… dos destinos.»
+- **Wow:** la comparación en pantalla partida con la misma cifra: Lupe recibe 300 dólares: con el dólar a 18 eran
+  $5,400; a 19 son $5,700 (+$300). Fer debe 300 dólares de su viaje: le cuestan $300 más. **Mismos $300, uno sonríe y
+  otro llora** (Ejemplo hipotético).
+- **Broma:** Lupe: «¡Bendito sea mi muchacho y bendito el dólar!» Fer: «[sobs] Yo nomás quería conocer a Mickey.» 3.ª:
+  la abuelita, al fondo: «Yo cobro en pesos y me da igual, mijas.»
+- **Patrón:** Ana y Pablo (dos personajes, una cifra) + T-35 («sube el dólar: a quién le conviene») + T-27 (remesas).
+  Propio.
+- **Datos:** todo como ejemplo hipotético (tipo de cambio 18 → 19, 300 dólares). Sin recomendar comprar divisas.
+
+## Idea 4 · ¿Por qué todo cuesta $99.90? (la fábula del tendero)
+
+- **Apuesta:** EXPLORAR · **Hipótesis:** H36 (pregunta de precio cotidiano en fábula) + H26 (sin CTA)
+- **Pieza:** Reel · **Formato:** fábula/historia del tendero «al que se rieron» · **Duración:** ~20 s
+- **ESTILO:** `pizarra` (dibujado a mano en libreta de cuadros) · **CIERRE:** `remate` · **TEMA:** `general` ·
+  **MATERIA:** `vida` · **LECCION:** `si` (el cerebro lee el primer número) · **CTA:** `no` · **PERSONAJES:** Don Rafa
+  (tendero, mandil), la clientela.
+- **Gancho:** «¿Por qué nada cuesta cien pesos?» con una etiqueta de $99.90 gigante.
+- **Remate:** Don Rafa pone $100 y nadie compra; pone $99.90 y hay fila. «¿Y los diez centavos?» — «No traigo cambio,
+  ¿se los debo?» (los 10 centavos nunca vuelven).
+- **Patrón:** H36 + GW-N9ELGzOw (precio absurdo en el título). Sin dato oficial: «el efecto del primer dígito» como
+  concepto, sin cifra.
+
+## Idea 5 · Tipos de personas cuando baja la bolsa
+
+- **Apuesta:** EXPLORAR · **Hipótesis:** nueva **H39** («Tipos de personas…» con arquetipos de dinero se comenta más:
+  la gente se etiqueta) + H28 (sin lección) + H27 (inversión)
+- **Pieza:** Reel · **Formato:** «tipos de personas» (viñetas de arquetipos) · **Duración:** ~26 s
+- **ESTILO:** `collage` (recortes de revista, cada arquetipo en su recorte con cinta) · **CIERRE:** `comentario`
+  (fijado: «¿Cuál eres? 1, 2, 3, 4 o 5») · **TEMA:** `general` · **MATERIA:** `inversion` · **LECCION:** `no` · **CTA:**
+  `si` (comentar con un número) · **PERSONAJES:** 5 arquetipos con rótulo.
+- **Gancho:** rótulo «TIPOS DE PERSONAS CUANDO BAJA LA BOLSA» + gráfica roja cayendo en el fotograma 0.
+- **Arquetipos (uno cada 4–5 s):** 1. El que abre la app cada 5 minutos («ya bajó otro peso… [screams]»). 2. El que
+  vende todo en pánico y al día siguiente sube («¿neta?»). 3. El que ni sabía que tenía inversión («¿yo tengo
+  Afore?»). 4. El cuñado que «compra la bajada» con la tarjeta de crédito (sirenas). 5. El abuelo: «Por eso yo lo tengo
+  en el colchón» — y del colchón sale una polilla.
+- **Patrón:** spDLnTtHYXU (14,8 M; arquetipos que se reconocen) + T-36 como mundo. Propio.
+- **Datos:** ninguno (sin lección). Ojo legal: ningún arquetipo es «el que hace lo correcto»; nada de recomendar.
+
+## Idea 6 · ¿Cuánto pongo en el sobre de la boda?
+
+- **Apuesta:** EXPLORAR · **Hipótesis:** H28 (sin lección) + H25 (línea citable) + H26 (sin CTA) + H34 (situación
+  de un plano)
+- **Pieza:** Reel · **Formato:** sketch de una sola cuenta mental · **Duración:** ~20 s
+- **ESTILO:** `cinetica` (tipografía cinética: la cuenta mental se escribe sola en pantalla grande) · **CIERRE:**
+  `silencio` · **TEMA:** `mexico` · **MATERIA:** `vida` · **LECCION:** `no` · **CTA:** `no` · **PERSONAJES:** el Primo
+  Charly (el invitado, corbata chueca) y su voz interior.
+- **Gancho:** «Regla de las bodas en México:» + un sobre blanco vacío temblando.
+- **La cuenta (sumas y restas que se escriben solas):** base $500 · «me sentaron junto a la pista» +$200 · «hubo
+  barra libre» +$300 · «la sopa llegó fría» −$100 · «me tocó el centro de mesa» −$200 · «hubo tornafiesta» +$300 · «me
+  sacaron a bailar la víbora de la mar» −$400 (por trauma). Total: $600.
+- **Remate:** el Primo cierra el sobre… y le escribe «De: Charly y familia» (llevó a 6). Silencio, corte.
+- **Patrón:** T-34 (boda/XV: «¿cuánto pongo en el sobre?») + rqhYXADDS-c (situación de un plano). Propio.
+- **Datos:** ninguno (ejemplo propio, sin lección).
+
+## Idea 7 · ¡Limpiador de Buró Milagroso! (parodia de teletienda)
+
+- **Apuesta:** EXPLORAR · **Hipótesis:** H32 (utilidad antifraude se comparte) + nueva **H40** (parodia de
+  infomercial: el formato de anuncio de madrugada retiene en 3 s)
+- **Pieza:** Reel · **Formato:** parodia de teletienda · **Duración:** ~26 s
+- **ESTILO:** `noticiero` en variante teletienda (franja «¡LLAME YA!», precio tachado, contador de llamadas) ·
+  **CIERRE:** `personaje` (la Abuelita: «mándaselo a tu tío, que ya iba a pagar») · **TEMA:** `general` · **MATERIA:**
+  `finanzas` · **LECCION:** `si` (nadie puede borrar tu historial a cambio de dinero; tu reporte es gratis una vez al
+  año) · **CTA:** `si` (compartir) · **PERSONAJES:** el Licenciado Milagros (vendedor de traje brillante y diente de
+  oro), la Abuelita (que interrumpe la transmisión).
+- **Gancho:** «¿TE RECHAZARON LA TARJETA? ¡BORRAMOS TU BURÓ EN 24 HORAS!» con brillo y voz de teletienda.
+- **Giro:** la Abuelita se mete al set: «Mijo, eso no se puede borrar», y el precio «$4,999» se convierte en
+  «ESTAFA».
+- **Patrón:** T-31 («¿me puedo limpiar el Buró?») + H32. Propio.
+- **Datos:** Condusef: ninguna empresa puede borrar registros negativos del Buró; pagar a alguien por hacerlo no es
+  legal; el Reporte de Crédito Especial es gratis una vez cada 12 meses [Condusef vía Expansión; El Imparcial, 21 feb
+  2026; Récord].
+
+## Prioridad para el guion (las 6)
+
+1 (Tribunal caso 4) · 2 (Tomate verde) · 3 (Mismo dólar, dos hermanas) · 6 (Sobre de la boda) · 5 (Tipos de personas)
+· 7 (Limpiador de Buró).
+Queda fuera la 4 ($99.90): buena pregunta, pero sin dato oficial y con remate más flojo que las otras; queda en la bolsa
+para H36.
