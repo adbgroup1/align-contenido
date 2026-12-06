@@ -233,3 +233,92 @@ segundo gancho, como en «4 fugas».
 ## Idea 4 · $99.90 (queda en la bolsa)
 
 Ganador provisional: «¿Por qué nada cuesta cien pesos?» con una etiqueta de $99.90 gigante. Sin guion esta tanda.
+
+---
+
+# Ganchos · 2026-W50 · Tanda 3 (variaciones de «Tía Chuy»)
+
+Agente 3 · 6 dic 2026. Indicio que manda: W49-25 retuvo 63,9 % a los 3 s con prohibición + chat desde el fotograma 0,
+y los ganchos de concepto pierden a 2 de cada 3 (MATAR). **Regla de la tanda:** el fotograma 0 ya es el chat con el
+primer mensaje escrito; el rótulo «Nunca, NUNCA…» va arriba en caja, con «NUNCA» en mayúsculas y rojo; la voz lo dice
+con `[sarcastic]` en el segundo 0. Todo se entiende sin sonido (los chistes están en las burbujas).
+
+## Idea 6 · Nunca, NUNCA le prestes a la Tía Chuy
+
+| Tipo | Texto 0–3 s | Fotograma 0 | Pregunta abierta → se cierra |
+|---|---|---|---|
+| Prohibición ✅ | NUNCA, NUNCA LE PRESTES A LA TÍA CHUY | Chat «Tía Chuy 💅🏽»: «Mijo, ¿me prestas 500? Te los pago en la quincena, sin falta 🙏» | ¿Qué pasa si le prestas? → quincena 3 |
+| POV | POV: le prestaste a tu tía «hasta la quincena» | Igual | ¿Paga? → nunca |
+| Contador | Día 1 de 47 esperando a la Tía Chuy | Calendario + chat | Menos bueno: contador en esquina (H9 en contra) |
+
+**Gana prohibición:** es el gancho del récord y el personaje ya es conocido por 2.505 personas. **2.º gancho (s 4–6):**
+separador «QUINCENA 1» y el «visto» azul sin respuesta. **Cierre:** «Tía Chuy te bloqueó». Caption: «Te los pago en
+la quincena, mijo 🙏 (spoiler: no) · ¿Quién tiene una Tía Chuy? 👀 #humormexicano #tiachuy #quincena #familia
+#finanzaspersonales · Contenido informativo, no es asesoramiento financiero.»
+
+## Idea 3 · Nunca, NUNCA seas el que organiza la tanda
+
+| Tipo | Texto 0–3 s | Fotograma 0 | Pregunta abierta → se cierra |
+|---|---|---|---|
+| Prohibición ✅ | NUNCA, NUNCA SEAS EL QUE ORGANIZA LA TANDA | Grupo «Tanda 🙏 $1,000 por semana», 3 mensajes «yo el 1» llegando a la vez | ¿Quién se queda el 1 y qué pasa? → semana 5 |
+| Pregunta | ¿Quién se pidió el número 1 en tu tanda? | Igual | Pide comentario; menos tensión |
+| Error común | El error de todas las tandas | Igual | Concepto: descartado |
+
+**Gana prohibición.** 2.º gancho: el Compadre «gana» el 1 (s 5) y aparece «SEMANA 2». Cierre: «Compadre Memo salió
+del grupo». Caption: «Siempre hay un compadre Memo 🙃 Mándaselo al que organiza la tanda. #tanda #humormexicano
+#compadre #lana · Contenido informativo, no es asesoramiento financiero.»
+
+## Idea 1 · Nunca, NUNCA digas en el grupo del trabajo que ya te cayó el bono
+
+| Tipo | Texto 0–3 s | Fotograma 0 | Pregunta abierta → se cierra |
+|---|---|---|---|
+| Prohibición ✅ | NUNCA, NUNCA DIGAS EN EL GRUPO DEL TRABAJO QUE YA TE CAYÓ EL BONO | Grupo «Equipo Ventas 💼🔥», tu mensaje «¡Ya cayó el bono! 🥳» | ¿Qué te piden? → cambio de nombre del grupo |
+| POV | POV: el Godín presume su bono | Igual | Más débil |
+| Contraste | Lo que crees / lo que pasa | Pantalla partida | Rompe el esqueleto: descartado |
+
+**Gana prohibición.** 2.º gancho: el Jefe pide que cierres el sábado. Cierre: «El Jefe cambió el nombre del grupo a
+“Cooperación posada 🎄 $500 c/u”». Caption: «El bono duró lo que tardó en leer el jefe 🫠 Etiqueta al de la oficina
+que siempre pide cooperación. #godinez #oficina #bono #humormexicano · Contenido informativo, no es asesoramiento
+financiero.»
+
+## Idea 7 · Tía Chuy volvió al grupo (cap. 2)
+
+| Tipo | Texto 0–3 s | Fotograma 0 | Pregunta abierta → se cierra |
+|---|---|---|---|
+| Prohibición ✅ | NUNCA, NUNCA DEJES EL ENLACE DEL GRUPO ACTIVO | Sistema «Tía Chuy se unió usando el enlace de invitación» · «20 de diciembre» | ¿A qué volvió? → «¿apartado dónde?» |
+| Serie | TÍA CHUY VOLVIÓ (parte 2) | Igual | Bueno para quien vio la 1; peor para nuevos |
+| Pregunta | ¿Adivinen quién volvió al grupo? | Igual | Más flojo |
+
+**Gana prohibición** con un sello pequeño «PARTE 2» en la esquina (sirve a los dos públicos). 2.º gancho: el Primo
+reclama los 2,000. Cierre: «Tú eliminaste a Tía Chuy». Caption: «Parte 2 · la Tía Chuy siempre vuelve el 20 de
+diciembre 👀 ¿Ya viste la parte 1? Está en el perfil. #tiachuy #aguinaldo #familia #humormexicano · Contenido
+informativo, no es asesoramiento financiero.»
+
+## Idea 5 · Nunca, NUNCA le digas a tu pareja que tienes un ahorro
+
+| Tipo | Texto 0–3 s | Fotograma 0 | Pregunta abierta → se cierra |
+|---|---|---|---|
+| Prohibición ✅ | NUNCA, NUNCA LE DIGAS A TU PAREJA QUE TIENES UN AHORRO | Chat «Mi amor 💘», tu mensaje «Tengo un ahorro 😌» y ya «escribiendo…» | ¿Qué hace? → Cancún |
+| Ironía | Le conté a mi pareja que ahorré. Error. | Igual | Bueno; menos esqueleto |
+| POV | POV: tu pareja se entera de tu ahorro | Igual | Más débil |
+
+**Gana prohibición.** 2.º gancho: «¿CUÁNTO?» en mayúsculas, al instante. Cierre: el contacto pasa a «Mi Fondo de
+Emergencia 💘». Caption: «Esto ES una emergencia: no conozco Cancún 🏖️ Etiqueta a tu pareja… o mejor no.
+#parejas #ahorro #humor #finanzaspersonales · Contenido informativo, no es asesoramiento financiero.»
+
+## Idea 2 · Nunca, NUNCA le digas a tu suegra que ya cayó la quincena
+
+| Tipo | Texto 0–3 s | Fotograma 0 | Pregunta abierta → se cierra |
+|---|---|---|---|
+| Prohibición ✅ | NUNCA, NUNCA LE DIGAS A TU SUEGRA QUE YA CAYÓ LA QUINCENA | Chat «Suegra 🙏🌹»: «Bendiciones, yerno 🙏🌹🌹» | ¿Qué te pide? → te mete al grupo de la cena |
+| Ironía | Mi suegra sabe que es quincena antes que yo | Igual | Buena alternativa para el caption |
+| POV | POV: tu suegra huele la quincena | Igual | Más débil |
+
+**Gana prohibición.** 2.º gancho: la nota de voz de 3:47. Cierre: sistema «Doña Pilar te añadió a “Familia Hernández
+🎄 (cooperación cena)”». Caption: «Mi suegra sabe que es quincena antes que yo 🙏🌹 #suegra #quincena #humormexicano
+#familia · Contenido informativo, no es asesoramiento financiero.»
+
+## Idea 4 · Estado de viaje (queda en la bolsa)
+
+Gancho ganador si se rescata: «NUNCA, NUNCA SUBAS A TU ESTADO QUE TE FUISTE DE VIAJE», fotograma 0 el estado con la
+playa; cierre «Ah, entonces sí tienes 👀».
