@@ -1,0 +1,456 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "j7e3J6ksqsziQcIGyAWI",
+ "reparto": {
+  "narrador": "narrador",
+  "lupe": "tia",
+  "fer": "mama",
+  "abuelita": "abuelita"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Subió el dólar. Una hermana llora… la otra brinda.",
+   "archivo": "hook.mp3",
+   "segundos": 3.866122,
+   "palabras": [
+    {
+     "t": "Subió",
+     "inicio": 0.204,
+     "fin": 0.4
+    },
+    {
+     "t": "el",
+     "inicio": 0.453,
+     "fin": 0.56
+    },
+    {
+     "t": "dólar.",
+     "inicio": 0.64,
+     "fin": 1.32
+    },
+    {
+     "t": "Una",
+     "inicio": 1.39,
+     "fin": 1.6
+    },
+    {
+     "t": "hermana",
+     "inicio": 1.64,
+     "fin": 2
+    },
+    {
+     "t": "llora…",
+     "inicio": 2.053,
+     "fin": 2.8
+    },
+    {
+     "t": "la",
+     "inicio": 2.853,
+     "fin": 2.96
+    },
+    {
+     "t": "otra",
+     "inicio": 3.04,
+     "fin": 3.36
+    },
+    {
+     "t": "brinda.",
+     "inicio": 3.387,
+     "fin": 3.84
+    }
+   ]
+  },
+  {
+   "id": "planteo",
+   "personaje": "narrador",
+   "texto": "Lupe recibe trescientos dólares de su hijo. Fer debe trescientos de su viaje.",
+   "archivo": "planteo.mp3",
+   "segundos": 5.877551,
+   "palabras": [
+    {
+     "t": "Lupe",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "recibe",
+     "inicio": 0.36,
+     "fin": 0.8
+    },
+    {
+     "t": "trescientos",
+     "inicio": 0.864,
+     "fin": 1.44
+    },
+    {
+     "t": "dólares",
+     "inicio": 1.52,
+     "fin": 1.92
+    },
+    {
+     "t": "de",
+     "inicio": 1.973,
+     "fin": 2.08
+    },
+    {
+     "t": "su",
+     "inicio": 2.133,
+     "fin": 2.24
+    },
+    {
+     "t": "hijo.",
+     "inicio": 2.304,
+     "fin": 2.72
+    },
+    {
+     "t": "Fer",
+     "inicio": 3.02,
+     "fin": 3.92
+    },
+    {
+     "t": "debe",
+     "inicio": 4,
+     "fin": 4.32
+    },
+    {
+     "t": "trescientos",
+     "inicio": 4.384,
+     "fin": 5.04
+    },
+    {
+     "t": "de",
+     "inicio": 5.067,
+     "fin": 5.12
+    },
+    {
+     "t": "su",
+     "inicio": 5.173,
+     "fin": 5.28
+    },
+    {
+     "t": "viaje.",
+     "inicio": 5.34,
+     "fin": 5.84
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "texto": "Con el dólar de dieciocho… a diecinueve…",
+   "archivo": "wow.mp3",
+   "segundos": 3.787755,
+   "palabras": [
+    {
+     "t": "Con",
+     "inicio": 0.068,
+     "fin": 0.08
+    },
+    {
+     "t": "el",
+     "inicio": 0.133,
+     "fin": 0.24
+    },
+    {
+     "t": "dólar",
+     "inicio": 0.32,
+     "fin": 0.64
+    },
+    {
+     "t": "de",
+     "inicio": 0.693,
+     "fin": 0.8
+    },
+    {
+     "t": "dieciocho…",
+     "inicio": 0.88,
+     "fin": 2.2
+    },
+    {
+     "t": "a",
+     "inicio": 2.3,
+     "fin": 2.4
+    },
+    {
+     "t": "diecinueve…",
+     "inicio": 2.46,
+     "fin": 3.76
+    }
+   ]
+  },
+  {
+   "id": "lupe",
+   "personaje": "lupe",
+   "texto": "¡Ahora son cinco mil setecientos! ¡Bendito el dólar!",
+   "archivo": "lupe.mp3",
+   "segundos": 4.519184,
+   "palabras": [
+    {
+     "t": "¡Ahora",
+     "inicio": 0.072,
+     "fin": 0.48
+    },
+    {
+     "t": "son",
+     "inicio": 0.58,
+     "fin": 0.88
+    },
+    {
+     "t": "cinco",
+     "inicio": 0.987,
+     "fin": 1.52
+    },
+    {
+     "t": "mil",
+     "inicio": 1.6,
+     "fin": 1.84
+    },
+    {
+     "t": "setecientos!",
+     "inicio": 1.92,
+     "fin": 2.88
+    },
+    {
+     "t": "¡Bendito",
+     "inicio": 3,
+     "fin": 3.76
+    },
+    {
+     "t": "el",
+     "inicio": 3.787,
+     "fin": 3.84
+    },
+    {
+     "t": "dólar!",
+     "inicio": 3.947,
+     "fin": 4.48
+    }
+   ]
+  },
+  {
+   "id": "fer",
+   "personaje": "fer",
+   "texto": "Y a mí me cuesta trescientos pesos más… yo nomás quería conocer al ratón.",
+   "archivo": "fer.mp3",
+   "segundos": 5.564082,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.07,
+     "fin": 0.08
+    },
+    {
+     "t": "a",
+     "inicio": 0.12,
+     "fin": 0.16
+    },
+    {
+     "t": "mí",
+     "inicio": 0.213,
+     "fin": 0.32
+    },
+    {
+     "t": "me",
+     "inicio": 0.347,
+     "fin": 0.4
+    },
+    {
+     "t": "cuesta",
+     "inicio": 0.48,
+     "fin": 0.8
+    },
+    {
+     "t": "trescientos",
+     "inicio": 0.864,
+     "fin": 1.44
+    },
+    {
+     "t": "pesos",
+     "inicio": 1.52,
+     "fin": 1.92
+    },
+    {
+     "t": "más…",
+     "inicio": 2,
+     "fin": 2.32
+    },
+    {
+     "t": "yo",
+     "inicio": 2.8,
+     "fin": 3.76
+    },
+    {
+     "t": "nomás",
+     "inicio": 3.82,
+     "fin": 4.08
+    },
+    {
+     "t": "quería",
+     "inicio": 4.128,
+     "fin": 4.4
+    },
+    {
+     "t": "conocer",
+     "inicio": 4.46,
+     "fin": 4.88
+    },
+    {
+     "t": "al",
+     "inicio": 4.907,
+     "fin": 4.96
+    },
+    {
+     "t": "ratón.",
+     "inicio": 5.02,
+     "fin": 5.52
+    }
+   ]
+  },
+  {
+   "id": "leccion",
+   "personaje": "narrador",
+   "texto": "Si ganas en pesos y gastas en dólares, te pega.",
+   "archivo": "leccion.mp3",
+   "segundos": 3.082449,
+   "palabras": [
+    {
+     "t": "Si",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "ganas",
+     "inicio": 0.14,
+     "fin": 0.4
+    },
+    {
+     "t": "en",
+     "inicio": 0.453,
+     "fin": 0.56
+    },
+    {
+     "t": "pesos",
+     "inicio": 0.64,
+     "fin": 1.04
+    },
+    {
+     "t": "y",
+     "inicio": 1.12,
+     "fin": 1.2
+    },
+    {
+     "t": "gastas",
+     "inicio": 1.264,
+     "fin": 1.6
+    },
+    {
+     "t": "en",
+     "inicio": 1.653,
+     "fin": 1.76
+    },
+    {
+     "t": "dólares,",
+     "inicio": 1.84,
+     "fin": 2.44
+    },
+    {
+     "t": "te",
+     "inicio": 2.48,
+     "fin": 2.56
+    },
+    {
+     "t": "pega.",
+     "inicio": 2.64,
+     "fin": 3.04
+    }
+   ]
+  },
+  {
+   "id": "abuelita",
+   "personaje": "abuelita",
+   "texto": "Yo cobro en pesos, gasto en pesos y sufro en pesos, mijas. ¿Lupe o Fer?",
+   "archivo": "abuelita.mp3",
+   "segundos": 7.314286,
+   "palabras": [
+    {
+     "t": "Yo",
+     "inicio": 0.147,
+     "fin": 0.16
+    },
+    {
+     "t": "cobro",
+     "inicio": 0.24,
+     "fin": 0.56
+    },
+    {
+     "t": "en",
+     "inicio": 0.587,
+     "fin": 0.64
+    },
+    {
+     "t": "pesos,",
+     "inicio": 0.747,
+     "fin": 1.44
+    },
+    {
+     "t": "gasto",
+     "inicio": 1.52,
+     "fin": 1.92
+    },
+    {
+     "t": "en",
+     "inicio": 1.947,
+     "fin": 2
+    },
+    {
+     "t": "pesos",
+     "inicio": 2.107,
+     "fin": 2.64
+    },
+    {
+     "t": "y",
+     "inicio": 2.76,
+     "fin": 2.88
+    },
+    {
+     "t": "sufro",
+     "inicio": 2.98,
+     "fin": 3.44
+    },
+    {
+     "t": "en",
+     "inicio": 3.467,
+     "fin": 3.52
+    },
+    {
+     "t": "pesos,",
+     "inicio": 3.6,
+     "fin": 4.08
+    },
+    {
+     "t": "mijas.",
+     "inicio": 4.14,
+     "fin": 4.64
+    },
+    {
+     "t": "¿Lupe",
+     "inicio": 4.92,
+     "fin": 5.52
+    },
+    {
+     "t": "o",
+     "inicio": 5.6,
+     "fin": 5.68
+    },
+    {
+     "t": "Fer?",
+     "inicio": 5.76,
+     "fin": 7.28
+    }
+   ]
+  }
+ ]
+}

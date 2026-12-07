@@ -1,0 +1,408 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "HxRDsm0E8jdUUrG0lqbK",
+ "reparto": {
+  "narrador": "narrador",
+  "tio": "compa",
+  "fiscal": "villano"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "tio",
+   "texto": "¡Yo sabía que iba a subir!",
+   "archivo": "hook.mp3",
+   "segundos": 2.35102,
+   "palabras": [
+    {
+     "t": "¡Yo",
+     "inicio": 0.18,
+     "fin": 0.24
+    },
+    {
+     "t": "sabía",
+     "inicio": 0.34,
+     "fin": 0.96
+    },
+    {
+     "t": "que",
+     "inicio": 1.02,
+     "fin": 1.2
+    },
+    {
+     "t": "iba",
+     "inicio": 1.253,
+     "fin": 1.44
+    },
+    {
+     "t": "a",
+     "inicio": 1.54,
+     "fin": 1.64
+    },
+    {
+     "t": "subir!",
+     "inicio": 1.69,
+     "fin": 2.32
+    }
+   ]
+  },
+  {
+   "id": "pruebaA",
+   "personaje": "fiscal",
+   "texto": "Prueba A: el grupo de la familia.",
+   "archivo": "pruebaA.mp3",
+   "segundos": 2.847347,
+   "palabras": [
+    {
+     "t": "Prueba",
+     "inicio": 0.142,
+     "fin": 0.64
+    },
+    {
+     "t": "A:",
+     "inicio": 1,
+     "fin": 1.44
+    },
+    {
+     "t": "el",
+     "inicio": 1.467,
+     "fin": 1.52
+    },
+    {
+     "t": "grupo",
+     "inicio": 1.587,
+     "fin": 1.92
+    },
+    {
+     "t": "de",
+     "inicio": 1.947,
+     "fin": 2
+    },
+    {
+     "t": "la",
+     "inicio": 2.053,
+     "fin": 2.16
+    },
+    {
+     "t": "familia.",
+     "inicio": 2.24,
+     "fin": 2.8
+    }
+   ]
+  },
+  {
+   "id": "ritmo",
+   "personaje": "fiscal",
+   "texto": "Martes: «Ya ven, yo sabía». Jueves: «Se los dije». Lunes: «Yo sabía».",
+   "archivo": "ritmo.mp3",
+   "segundos": 8.045714,
+   "palabras": [
+    {
+     "t": "Martes:",
+     "inicio": 0,
+     "fin": 0.88
+    },
+    {
+     "t": "«Ya",
+     "inicio": 1.04,
+     "fin": 1.28
+    },
+    {
+     "t": "ven,",
+     "inicio": 1.4,
+     "fin": 1.84
+    },
+    {
+     "t": "yo",
+     "inicio": 1.867,
+     "fin": 1.92
+    },
+    {
+     "t": "sabía».",
+     "inicio": 2,
+     "fin": 2.56
+    },
+    {
+     "t": "Jueves:",
+     "inicio": 2.96,
+     "fin": 4.04
+    },
+    {
+     "t": "«Se",
+     "inicio": 4.18,
+     "fin": 4.4
+    },
+    {
+     "t": "los",
+     "inicio": 4.46,
+     "fin": 4.64
+    },
+    {
+     "t": "dije».",
+     "inicio": 4.72,
+     "fin": 5.2
+    },
+    {
+     "t": "Lunes:",
+     "inicio": 5.68,
+     "fin": 6.84
+    },
+    {
+     "t": "«Yo",
+     "inicio": 6.98,
+     "fin": 7.28
+    },
+    {
+     "t": "sabía».",
+     "inicio": 7.38,
+     "fin": 8
+    }
+   ]
+  },
+  {
+   "id": "antes",
+   "personaje": "fiscal",
+   "texto": "¿Y el mensaje de antes de que subiera?",
+   "archivo": "antes.mp3",
+   "segundos": 2.115918,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0.074,
+     "fin": 0.16
+    },
+    {
+     "t": "el",
+     "inicio": 0.187,
+     "fin": 0.24
+    },
+    {
+     "t": "mensaje",
+     "inicio": 0.31,
+     "fin": 0.8
+    },
+    {
+     "t": "de",
+     "inicio": 0.853,
+     "fin": 0.96
+    },
+    {
+     "t": "antes",
+     "inicio": 1.013,
+     "fin": 1.28
+    },
+    {
+     "t": "de",
+     "inicio": 1.307,
+     "fin": 1.36
+    },
+    {
+     "t": "que",
+     "inicio": 1.4,
+     "fin": 1.52
+    },
+    {
+     "t": "subiera?",
+     "inicio": 1.6,
+     "fin": 2.08
+    }
+   ]
+  },
+  {
+   "id": "actas",
+   "personaje": "narrador",
+   "texto": "Que no conste en actas.",
+   "archivo": "actas.mp3",
+   "segundos": 1.227755,
+   "palabras": [
+    {
+     "t": "Que",
+     "inicio": 0.145,
+     "fin": 0.16
+    },
+    {
+     "t": "no",
+     "inicio": 0.213,
+     "fin": 0.32
+    },
+    {
+     "t": "conste",
+     "inicio": 0.373,
+     "fin": 0.68
+    },
+    {
+     "t": "en",
+     "inicio": 0.693,
+     "fin": 0.72
+    },
+    {
+     "t": "actas.",
+     "inicio": 0.78,
+     "fin": 1.2
+    }
+   ]
+  },
+  {
+   "id": "cuanto",
+   "personaje": "narrador",
+   "texto": "¿Y cuánto invirtió, señor?",
+   "archivo": "cuanto.mp3",
+   "segundos": 1.306122,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "cuánto",
+     "inicio": 0.187,
+     "fin": 0.48
+    },
+    {
+     "t": "invirtió,",
+     "inicio": 0.5,
+     "fin": 0.92
+    },
+    {
+     "t": "señor?",
+     "inicio": 0.95,
+     "fin": 1.28
+    }
+   ]
+  },
+  {
+   "id": "invirtio",
+   "personaje": "tio",
+   "texto": "Invertí… mucha seguridad en mí mismo.",
+   "archivo": "invirtio.mp3",
+   "segundos": 4.205714,
+   "palabras": [
+    {
+     "t": "Invertí…",
+     "inicio": 0.36,
+     "fin": 1.8
+    },
+    {
+     "t": "mucha",
+     "inicio": 1.92,
+     "fin": 2.48
+    },
+    {
+     "t": "seguridad",
+     "inicio": 2.56,
+     "fin": 3.28
+    },
+    {
+     "t": "en",
+     "inicio": 3.333,
+     "fin": 3.44
+    },
+    {
+     "t": "mí",
+     "inicio": 3.493,
+     "fin": 3.6
+    },
+    {
+     "t": "mismo.",
+     "inicio": 3.693,
+     "fin": 4.16
+    }
+   ]
+  },
+  {
+   "id": "despues",
+   "personaje": "fiscal",
+   "texto": "Usted sabía… siempre el día después.",
+   "archivo": "despues.mp3",
+   "segundos": 2.507755,
+   "palabras": [
+    {
+     "t": "Usted",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "sabía…",
+     "inicio": 0.38,
+     "fin": 1.12
+    },
+    {
+     "t": "siempre",
+     "inicio": 1.16,
+     "fin": 1.44
+    },
+    {
+     "t": "el",
+     "inicio": 1.493,
+     "fin": 1.6
+    },
+    {
+     "t": "día",
+     "inicio": 1.66,
+     "fin": 1.84
+    },
+    {
+     "t": "después.",
+     "inicio": 1.92,
+     "fin": 2.48
+    }
+   ]
+  },
+  {
+   "id": "sentencia",
+   "personaje": "narrador",
+   "texto": "Se le condena a decir «yo sabía»… solo antes.",
+   "archivo": "sentencia.mp3",
+   "segundos": 4.04898,
+   "palabras": [
+    {
+     "t": "Se",
+     "inicio": 0.213,
+     "fin": 0.24
+    },
+    {
+     "t": "le",
+     "inicio": 0.293,
+     "fin": 0.4
+    },
+    {
+     "t": "condena",
+     "inicio": 0.46,
+     "fin": 0.88
+    },
+    {
+     "t": "a",
+     "inicio": 0.92,
+     "fin": 0.96
+    },
+    {
+     "t": "decir",
+     "inicio": 1.107,
+     "fin": 1.84
+    },
+    {
+     "t": "«yo",
+     "inicio": 1.92,
+     "fin": 2.08
+    },
+    {
+     "t": "sabía»…",
+     "inicio": 2.16,
+     "fin": 3.12
+    },
+    {
+     "t": "solo",
+     "inicio": 3.184,
+     "fin": 3.44
+    },
+    {
+     "t": "antes.",
+     "inicio": 3.533,
+     "fin": 4
+    }
+   ]
+  }
+ ]
+}

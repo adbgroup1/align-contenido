@@ -441,6 +441,42 @@
    "leccion": "no",
    "cta": "no",
    "fecha": "2026-12-06"
+  },
+  {
+   "id": "W50-07",
+   "estilo": "chat",
+   "formato": "juicio",
+   "cierre": "remate",
+   "pista": "lay-back.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-07"
+  },
+  {
+   "id": "W50-09",
+   "estilo": "telenovela",
+   "formato": "telenovela A/B con cifra",
+   "cierre": "comentario",
+   "pista": "piano-strings-light.mp3",
+   "tema": "mexico",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-07"
+  },
+  {
+   "id": "W50-08",
+   "estilo": "buscador",
+   "formato": "lista numerada",
+   "cierre": "guardar",
+   "pista": "quiet-courtyard.mp3",
+   "tema": "mexico",
+   "materia": "finanzas",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-07"
   }
  ]
 }

@@ -1,0 +1,42 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "lupe": "tia",
+  "fer": "mama",
+  "abuelita": "abuelita"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[dramatic] Subió el dólar. Una hermana llora… la otra brinda."
+  },
+  {
+   "id": "planteo",
+   "texto": "Lupe recibe trescientos dólares de su hijo. Fer debe trescientos de su viaje."
+  },
+  {
+   "id": "wow",
+   "texto": "[dramatic] Con el dólar de dieciocho… a diecinueve…"
+  },
+  {
+   "id": "lupe",
+   "personaje": "lupe",
+   "texto": "[excited] ¡Ahora son cinco mil setecientos! ¡Bendito el dólar!"
+  },
+  {
+   "id": "fer",
+   "personaje": "fer",
+   "texto": "[sobs] Y a mí me cuesta trescientos pesos más… yo nomás quería conocer al ratón."
+  },
+  {
+   "id": "leccion",
+   "texto": "Si ganas en pesos y gastas en dólares, te pega."
+  },
+  {
+   "id": "abuelita",
+   "personaje": "abuelita",
+   "texto": "[calm] Yo cobro en pesos, gasto en pesos y sufro en pesos, mijas. ¿Lupe o Fer?"
+  }
+ ]
+}

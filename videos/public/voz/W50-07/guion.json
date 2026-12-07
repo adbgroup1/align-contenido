@@ -1,0 +1,15 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador", "tio": "compa", "fiscal": "villano" },
+ "escenas": [
+  { "id": "hook", "personaje": "tio", "texto": "[proud] ¡Yo sabía que iba a subir!" },
+  { "id": "pruebaA", "personaje": "fiscal", "texto": "[sarcastic] Prueba A: el grupo de la familia." },
+  { "id": "ritmo", "personaje": "fiscal", "texto": "Martes: «Ya ven, yo sabía». Jueves: «Se los dije». Lunes: «Yo sabía»." },
+  { "id": "antes", "personaje": "fiscal", "texto": "[mischievously] ¿Y el mensaje de antes de que subiera?" },
+  { "id": "actas", "texto": "[coughs] Que no conste en actas." },
+  { "id": "cuanto", "texto": "¿Y cuánto invirtió, señor?" },
+  { "id": "invirtio", "personaje": "tio", "texto": "[nervous] Invertí… mucha seguridad en mí mismo." },
+  { "id": "despues", "personaje": "fiscal", "texto": "Usted sabía… siempre el día después." },
+  { "id": "sentencia", "texto": "[solemn] Se le condena a decir «yo sabía»… solo antes." }
+ ]
+}

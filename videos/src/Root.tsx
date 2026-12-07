@@ -43,6 +43,9 @@ import { EXTRA_W4929, W4929 } from "./videos/W49-29";
 import { EXTRA_W4932, W4932 } from "./videos/W49-32";
 import { EXTRA_W4930, W4930 } from "./videos/W49-30";
 import { EXTRA_W5001, W5001 } from "./videos/W50-01";
+import { EXTRA_W5007, W5007 } from "./videos/W50-07";
+import { EXTRA_W5008, W5008 } from "./videos/W50-08";
+import { EXTRA_W5009, W5009 } from "./videos/W50-09";
 import { EXTRA_W5002, W5002 } from "./videos/W50-02";
 import { EXTRA_W5006, W5006 } from "./videos/W50-06";
 import { EXTRA_W5013, W5013 } from "./videos/W50-13";
@@ -473,6 +476,36 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         defaultProps={{ videoId: "W49-35", voz: null }}
         calculateMetadata={metadataConVoz(EXTRA_W4935)}
+      />
+      <Composition
+        id="W50-09"
+        component={W5009}
+        durationInFrames={900}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ videoId: "W50-09", voz: null }}
+        calculateMetadata={metadataConVoz(EXTRA_W5009)}
+      />
+      <Composition
+        id="W50-08"
+        component={W5008}
+        durationInFrames={900}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ videoId: "W50-08", voz: null }}
+        calculateMetadata={metadataConVoz(EXTRA_W5008)}
+      />
+      <Composition
+        id="W50-07"
+        component={W5007}
+        durationInFrames={900}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ videoId: "W50-07", voz: null }}
+        calculateMetadata={metadataConVoz(EXTRA_W5007)}
       />
       <Composition
         id="W50-01"

@@ -1,0 +1,445 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "YKUjKbMlejgvkOZlnnvt",
+ "reparto": {
+  "narrador": "narrador",
+  "mama": "mama",
+  "tomate": "villano",
+  "foco": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "mama",
+   "texto": "¿Por qué el tomate verde cuesta más que…",
+   "archivo": "hook.mp3",
+   "segundos": 3.317551,
+   "palabras": [
+    {
+     "t": "¿Por",
+     "inicio": 0.126,
+     "fin": 0.16
+    },
+    {
+     "t": "qué",
+     "inicio": 0.22,
+     "fin": 0.4
+    },
+    {
+     "t": "el",
+     "inicio": 0.48,
+     "fin": 0.64
+    },
+    {
+     "t": "tomate",
+     "inicio": 0.7,
+     "fin": 1.2
+    },
+    {
+     "t": "verde",
+     "inicio": 1.28,
+     "fin": 1.68
+    },
+    {
+     "t": "cuesta",
+     "inicio": 1.76,
+     "fin": 2.24
+    },
+    {
+     "t": "más",
+     "inicio": 2.34,
+     "fin": 2.64
+    },
+    {
+     "t": "que…",
+     "inicio": 2.72,
+     "fin": 3.28
+    }
+   ]
+  },
+  {
+   "id": "dato",
+   "personaje": "mama",
+   "texto": "¡Treinta y nueve por ciento en una quincena!",
+   "archivo": "dato.mp3",
+   "segundos": 3.552653,
+   "palabras": [
+    {
+     "t": "¡Treinta",
+     "inicio": 0,
+     "fin": 0.48
+    },
+    {
+     "t": "y",
+     "inicio": 0.52,
+     "fin": 0.56
+    },
+    {
+     "t": "nueve",
+     "inicio": 0.62,
+     "fin": 0.88
+    },
+    {
+     "t": "por",
+     "inicio": 1,
+     "fin": 1.36
+    },
+    {
+     "t": "ciento",
+     "inicio": 1.4,
+     "fin": 1.84
+    },
+    {
+     "t": "en",
+     "inicio": 1.973,
+     "fin": 2.24
+    },
+    {
+     "t": "una",
+     "inicio": 2.3,
+     "fin": 2.48
+    },
+    {
+     "t": "quincena!",
+     "inicio": 2.56,
+     "fin": 3.52
+    }
+   ]
+  },
+  {
+   "id": "tomate",
+   "personaje": "tomate",
+   "texto": "Ahora soy premium, señora. Y ya no me digan tomatillo.",
+   "archivo": "tomate.mp3",
+   "segundos": 3.970612,
+   "palabras": [
+    {
+     "t": "Ahora",
+     "inicio": 0.208,
+     "fin": 0.4
+    },
+    {
+     "t": "soy",
+     "inicio": 0.48,
+     "fin": 0.72
+    },
+    {
+     "t": "premium,",
+     "inicio": 0.8,
+     "fin": 1.56
+    },
+    {
+     "t": "señora.",
+     "inicio": 1.61,
+     "fin": 2.28
+    },
+    {
+     "t": "Y",
+     "inicio": 2.42,
+     "fin": 2.56
+    },
+    {
+     "t": "ya",
+     "inicio": 2.587,
+     "fin": 2.64
+    },
+    {
+     "t": "no",
+     "inicio": 2.693,
+     "fin": 2.8
+    },
+    {
+     "t": "me",
+     "inicio": 2.827,
+     "fin": 2.88
+    },
+    {
+     "t": "digan",
+     "inicio": 2.92,
+     "fin": 3.2
+    },
+    {
+     "t": "tomatillo.",
+     "inicio": 3.227,
+     "fin": 3.92
+    }
+   ]
+  },
+  {
+   "id": "lista",
+   "personaje": "mama",
+   "texto": "Dos: el jitomate, veintinueve por ciento. Tres: la luz, veintiuno.",
+   "archivo": "lista.mp3",
+   "segundos": 6.844082,
+   "palabras": [
+    {
+     "t": "Dos:",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "el",
+     "inicio": 0.507,
+     "fin": 0.72
+    },
+    {
+     "t": "jitomate,",
+     "inicio": 0.78,
+     "fin": 1.6
+    },
+    {
+     "t": "veintinueve",
+     "inicio": 1.627,
+     "fin": 2.08
+    },
+    {
+     "t": "por",
+     "inicio": 2.14,
+     "fin": 2.32
+    },
+    {
+     "t": "ciento.",
+     "inicio": 2.4,
+     "fin": 3.76
+    },
+    {
+     "t": "Tres:",
+     "inicio": 3.8,
+     "fin": 4.24
+    },
+    {
+     "t": "la",
+     "inicio": 4.4,
+     "fin": 4.72
+    },
+    {
+     "t": "luz,",
+     "inicio": 4.82,
+     "fin": 5.2
+    },
+    {
+     "t": "veintiuno.",
+     "inicio": 5.307,
+     "fin": 6.08
+    }
+   ]
+  },
+  {
+   "id": "foco",
+   "personaje": "foco",
+   "texto": "A mí no me vean, se acabó el verano.",
+   "archivo": "foco.mp3",
+   "segundos": 2.586122,
+   "palabras": [
+    {
+     "t": "A",
+     "inicio": 0.072,
+     "fin": 0.08
+    },
+    {
+     "t": "mí",
+     "inicio": 0.16,
+     "fin": 0.32
+    },
+    {
+     "t": "no",
+     "inicio": 0.373,
+     "fin": 0.48
+    },
+    {
+     "t": "me",
+     "inicio": 0.533,
+     "fin": 0.64
+    },
+    {
+     "t": "vean,",
+     "inicio": 0.747,
+     "fin": 1.28
+    },
+    {
+     "t": "se",
+     "inicio": 1.307,
+     "fin": 1.36
+    },
+    {
+     "t": "acabó",
+     "inicio": 1.424,
+     "fin": 1.72
+    },
+    {
+     "t": "el",
+     "inicio": 1.733,
+     "fin": 1.76
+    },
+    {
+     "t": "verano.",
+     "inicio": 1.82,
+     "fin": 2.56
+    }
+   ]
+  },
+  {
+   "id": "salsa",
+   "personaje": "mama",
+   "texto": "¿Salsa verde? Ahora es salsa de inversión.",
+   "archivo": "salsa.mp3",
+   "segundos": 4.04898,
+   "palabras": [
+    {
+     "t": "¿Salsa",
+     "inicio": 0.64,
+     "fin": 1.12
+    },
+    {
+     "t": "verde?",
+     "inicio": 1.2,
+     "fin": 1.68
+    },
+    {
+     "t": "Ahora",
+     "inicio": 1.92,
+     "fin": 2.56
+    },
+    {
+     "t": "es",
+     "inicio": 2.613,
+     "fin": 2.72
+    },
+    {
+     "t": "salsa",
+     "inicio": 2.8,
+     "fin": 3.2
+    },
+    {
+     "t": "de",
+     "inicio": 3.227,
+     "fin": 3.28
+    },
+    {
+     "t": "inversión.",
+     "inicio": 3.337,
+     "fin": 4
+    }
+   ]
+  },
+  {
+   "id": "leccion",
+   "personaje": "mama",
+   "texto": "Compara y cambia de receta antes de pagar de más.",
+   "archivo": "leccion.mp3",
+   "segundos": 2.925714,
+   "palabras": [
+    {
+     "t": "Compara",
+     "inicio": 0,
+     "fin": 0.48
+    },
+    {
+     "t": "y",
+     "inicio": 0.52,
+     "fin": 0.56
+    },
+    {
+     "t": "cambia",
+     "inicio": 0.592,
+     "fin": 0.8
+    },
+    {
+     "t": "de",
+     "inicio": 0.853,
+     "fin": 0.96
+    },
+    {
+     "t": "receta",
+     "inicio": 1.02,
+     "fin": 1.44
+    },
+    {
+     "t": "antes",
+     "inicio": 1.52,
+     "fin": 1.92
+    },
+    {
+     "t": "de",
+     "inicio": 1.947,
+     "fin": 2
+    },
+    {
+     "t": "pagar",
+     "inicio": 2.067,
+     "fin": 2.4
+    },
+    {
+     "t": "de",
+     "inicio": 2.427,
+     "fin": 2.48
+    },
+    {
+     "t": "más.",
+     "inicio": 2.56,
+     "fin": 2.88
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "mama",
+   "texto": "Guárdalo, mijo, para la próxima vez que vayas al mercado.",
+   "archivo": "remate.mp3",
+   "segundos": 3.709388,
+   "palabras": [
+    {
+     "t": "Guárdalo,",
+     "inicio": 0.222,
+     "fin": 0.68
+    },
+    {
+     "t": "mijo,",
+     "inicio": 0.7,
+     "fin": 1.36
+    },
+    {
+     "t": "para",
+     "inicio": 1.392,
+     "fin": 1.52
+    },
+    {
+     "t": "la",
+     "inicio": 1.6,
+     "fin": 1.76
+    },
+    {
+     "t": "próxima",
+     "inicio": 1.81,
+     "fin": 2.16
+    },
+    {
+     "t": "vez",
+     "inicio": 2.2,
+     "fin": 2.32
+    },
+    {
+     "t": "que",
+     "inicio": 2.38,
+     "fin": 2.56
+    },
+    {
+     "t": "vayas",
+     "inicio": 2.64,
+     "fin": 2.88
+    },
+    {
+     "t": "al",
+     "inicio": 2.907,
+     "fin": 2.96
+    },
+    {
+     "t": "mercado.",
+     "inicio": 3.03,
+     "fin": 3.68
+    }
+   ]
+  }
+ ]
+}

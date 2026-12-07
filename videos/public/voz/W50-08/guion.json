@@ -1,0 +1,51 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "mama": "mama",
+  "tomate": "villano",
+  "foco": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "mama",
+   "texto": "[outraged] ¿Por qué el tomate verde cuesta más que…"
+  },
+  {
+   "id": "dato",
+   "personaje": "mama",
+   "texto": "¡Treinta y nueve por ciento en una quincena!"
+  },
+  {
+   "id": "tomate",
+   "personaje": "tomate",
+   "texto": "[smug] Ahora soy premium, señora. Y ya no me digan tomatillo."
+  },
+  {
+   "id": "lista",
+   "personaje": "mama",
+   "texto": "Dos: el jitomate, veintinueve por ciento. Tres: la luz, veintiuno."
+  },
+  {
+   "id": "foco",
+   "personaje": "foco",
+   "texto": "[defensive] A mí no me vean, se acabó el verano."
+  },
+  {
+   "id": "salsa",
+   "personaje": "mama",
+   "texto": "[sighs] ¿Salsa verde? Ahora es salsa de inversión."
+  },
+  {
+   "id": "leccion",
+   "personaje": "mama",
+   "texto": "Compara y cambia de receta antes de pagar de más."
+  },
+  {
+   "id": "remate",
+   "personaje": "mama",
+   "texto": "[mischievously] Guárdalo, mijo, para la próxima vez que vayas al mercado."
+  }
+ ]
+}
