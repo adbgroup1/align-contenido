@@ -316,3 +316,8 @@ Son ideas propias: de la referencia solo se toma el patrón.
 ### Ronda de tarde 6 dic 2026 (WebSearch, solo lo público)
 - **Carruseles:** nada nuevo: solo guías genéricas (portada-gancho, un punto por lámina, CTA a guardar; formato «mito → realidad» sugerido para finanzas, Sked Social). Sin ejemplos reales de cuentas MX ni cifras: no cambia nuestra estructura. Sigue pendiente verlos en el Mac.
 - **Creadores MX:** `buscar-shorts.mjs` (--region MX --idioma es --dias 30) añadió 30 candidatos, ninguno con ≥500 vistas; Gemini (`ver-videos.mjs`) no generó fichas y el plan B no aportó datos nuevos. Sin fichas de creadores hoy (no invento).
+
+### Ronda de tarde 7 dic 2026 (WebSearch, solo lo público; Gemini 503 → plan B)
+*Fuentes: Tiendanube, Adaptly, Spurnow (guías de blog; ninguna con datos de carruseles virales de finanzas).*
+- **Carruseles:** nada nuevo: la portada frena el scroll, cada lámina empuja a la siguiente, Instagram recorta todo al formato de la primera (usar 1080×1350 en todas). Sin evidencia de rendimiento: no cambia nuestra estructura.
+- **Creadores MX (plan B, sin ver; 3 fichas en `investigacion/fichas/`):** (1) Búho de las inversiones, «Pagar tu tarjeta con efectivo te puede generar impuestos» (cziiDVdRpPQ, 292 k, 5.542 likes): titular de consecuencia inesperada sobre un gesto común; (2) Mono de oficio, «El asalto en plena quincena» (3a1GxbZC-hs, 24 k con 7 k subs, ratio 3,4): sketch de 23 s con giro cómico de quincena, engancha por el chiste; (3) InvierteConPepe, «Tu DEUDA ya es GRINGA» (iEJ5RBFB-5A, 493 k, 24,7 k likes): titular de alarma en mayúsculas con una palabra cargada. Solo patrón (gancho), nunca frases.
