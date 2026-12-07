@@ -1,0 +1,114 @@
+{
+ "id": "REhKe50JEBA",
+ "url": "https://www.youtube.com/shorts/REhKe50JEBA",
+ "fuente": "gemini",
+ "titulo": "Ser MEXICANO esta PROHIBIDO 🥹 @DonaSuegra  #humor #méxico #futbol #shorts",
+ "canal": "Dan Sonrics",
+ "vistas": 3811402,
+ "ratio": 4.4,
+ "duracion_s": 114,
+ "formato": "otro",
+ "nicho": "Comedia / Deportes y actualidad",
+ "hook": {
+  "texto_y_visual_0_3s": "Joven entra emocionado con camiseta de fútbol preguntando '¿Mamá ya estás lista?' con título superior 'Mexicanos en México 🇲🇽'.",
+  "tecnica": "In media res con pregunta directa y temática cultural hiperidentificable.",
+  "por_que_engancha": "Apela de inmediato al fervor futbolístico y crea expectativa sobre un evento cotidiano."
+ },
+ "segundo_gancho": "La madre pregunta ilusionada por los boletos y el hijo revela los precios astronómicos ($18,000 MXN).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 12,
+   "que_se_ve": "Hijo entra y habla con la mamá sobre los boletos del estadio y sus precios disparatados.",
+   "tecnica_visual": "Plano y contraplano dinámico con subtítulos palabra por palabra."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 31,
+   "que_se_ve": "La mamá sugiere ir a las inmediaciones del estadio; el hijo explica la prohibición del perímetro sin boleto.",
+   "tecnica_visual": "Gestualidad cómica exagerada, corte rápido en diálogo."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 49,
+   "que_se_ve": "Proponen ir a un restaurante; se descarta por derechos de transmisión ilegales y multas.",
+   "tecnica_visual": "Zoom sutil al rostro y remate dramático con SFX de impacto."
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 106,
+   "que_se_ve": "Intentan ver el partido en casa pero casi todo es PPV; el hijo propone usar 'la imaginación'.",
+   "tecnica_visual": "Gesto paródico de Bob Esponja con arcoíris conceptual y cambio de tono absurdo."
+  },
+  {
+   "desde_s": 106,
+   "hasta_s": 127,
+   "que_se_ve": "Se toman de las manos e imaginan la jugada con efectos de sonido de estadio.",
+   "tecnica_visual": "Ambiente sonoro envolvente y miradas soñadoras."
+  },
+  {
+   "desde_s": 127,
+   "hasta_s": 154,
+   "que_se_ve": "Tocan la puerta fuertemente: la policía les impone cadena perpetua por imaginar el partido.",
+   "tecnica_visual": "Cortes caóticos y grito cómico final como remate de humor absurdo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 4.1,
+  "comentario": "Montaje picado alternando caras con remates humorísticos y subidas de tensión progresivas."
+ },
+ "momento_wow": {
+  "segundo": 109,
+  "que_pasa": "El hijo saca las manos diciendo '¡Imaginación!' parodiando el meme clásico, rompiendo la lógica del conflicto."
+ },
+ "cierre": {
+  "tipo": "Remate cómico surrealista con orden de arresto por imaginar.",
+  "hace_bucle": false,
+  "cta": "No hay llamada a la acción explícita."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con borde negro grueso y sombra dura.",
+  "animacion": "Aparición instantánea sincronizada a la voz con resaltado en amarillo.",
+  "subtitulos": "Subtítulos centrados en zona inferior con alta legibilidad móvil."
+ },
+ "color_y_luz": "Iluminación cálida de interiores domésticos con contraste marcado en los verdes de las camisetas.",
+ "camara_y_transiciones": [
+  "Corte directo continuo",
+  "Whip pan leve para simular cámara en mano",
+  "Zooms digitales rápidos en reacciones faciales"
+ ],
+ "efectos": [
+  "Subtítulos dinámicos auto-generados",
+  "SFX cómicos de tensión y golpe",
+  "Efecto de audio extradiegético (estadio de fútbol ficticio)"
+ ],
+ "graficos_y_datos": "Rótulo superior contextualizador permanente 'Mexicanos en México 🇲🇽'.",
+ "sonido": {
+  "voz": "Doblaje / captura clara con modulación exagerada para comedia.",
+  "musica": "Fondo sutil de tensión que desaparece para dar paso al sonido de estadio.",
+  "efectos_sonido": [
+   "Golpes secos de remate",
+   "Murmullo y cánticos de estadio de fútbol",
+   "Toques violentos a la puerta"
+  ],
+  "mezcla": "Voz en primer plano absoluto; efectos de fondo realzan la ilusión sonora."
+ },
+ "que_lo_hace_premium": [
+  "Excelente timing cómico en los diálogos",
+  "Escalada narrativa bien estructurada (estadio -> bar -> casa -> imaginación)",
+  "Diseño de sonido diegético inmersivo en la escena de la imaginación"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos reactivos con borde y palabra clave destacada",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con timestamp, aplicar spring() en scale cuando currentTime entra en el rango y cambiar color a amarillo (#FFDE59)."
+  },
+  {
+   "tecnica": "Badge superior fijo contextual",
+   "como_hacerlo_en_codigo": "Componente absoluto con top: '8%', justifyContent: 'center', texto en fontWeight 800 y emoji renderizado nativo."
+  }
+ ],
+ "idea_para_ALIGN": "Sketch animado o con presentador sobre la 'inflación invisible': el usuario intenta ahorrar recortando gastos paso a paso hasta que llega al absurdo de 'apagar la respiración para no gastar oxígeno'."
+}

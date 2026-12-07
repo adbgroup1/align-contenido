@@ -1,0 +1,101 @@
+{
+ "id": "I7gxAnimPHY",
+ "url": "https://www.youtube.com/shorts/I7gxAnimPHY",
+ "fuente": "gemini",
+ "titulo": "Novela das frutas",
+ "canal": "Nova ISP",
+ "vistas": 3744389,
+ "ratio": 202.4,
+ "duracion_s": 16,
+ "formato": "otro",
+ "nicho": "Comercial / Telecomunicaciones",
+ "hook": {
+  "texto_y_visual_0_3s": "Chica con cabeza de fresa hiperrealista mira el móvil aterrada diciendo 'Él no puede ver esto'.",
+  "tecnica": "In media res con shock visual surrealista y misterio inmediato.",
+  "por_que_engancha": "El contraste grotesco del personaje 3D y la tensión narrativa de ocultar un secreto."
+ },
+ "segundo_gancho": "La fresa esconde el teléfono apresuradamente antes de que aparezca una figura amenazante.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Chica fresa nerviosa en el sofá escondiendo el móvil tras la espalda.",
+   "tecnica_visual": "Plano medio, animación de personajes 3D hiperrealista, iluminación suave."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 9,
+   "que_se_ve": "Entra un hombre intimidante con cabeza de aguacate/pepino exigiendo explicaciones.",
+   "tecnica_visual": "Corte a plano general/medio de dos personajes, contraste de escala y hostilidad."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 12,
+   "que_se_ve": "El personaje verde le arrebata el teléfono y revisa la pantalla.",
+   "tecnica_visual": "Acción física directa, cambio de plano a plano medio cerrado del invasor."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 16,
+   "que_se_ve": "Primer plano del personaje verde pasando de ceño fruncido a una enorme risa maníaca.",
+   "tecnica_visual": "Zoom sutil a primer plano dramático, deformación facial cómica."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 4,
+  "comentario": "Ritmo teatral clásico sustentado en la expresividad de los personajes y el suspense."
+ },
+ "momento_wow": {
+  "segundo": 14,
+  "que_pasa": "Transformación súbita de ira a una risa desorbitada y caricaturesca."
+ },
+ "cierre": {
+  "tipo": "Remate cómico abierto",
+  "hace_bucle": false,
+  "cta": "Mención indirecta de marca (Nova ISP)"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold condensada, color amarillo brillante con grueso trazo negro.",
+  "animacion": "Pop-in palabra por palabra estilo karaoke.",
+  "subtitulos": "Una o dos palabras centrales en el tercio inferior, alta legibilidad."
+ },
+ "color_y_luz": "Paleta cálida doméstica (tonos tierra, madera), iluminación realista con sombras suaves y contraste medio.",
+ "camara_y_transiciones": [
+  "Cortes directos limpios",
+  "Plano medio fijo con sutil balanceo orgánico",
+  "Primer plano frontal para clímax expresivo"
+ ],
+ "efectos": [
+  "CGI/3D hiperrealista fotorrealista",
+  "Filtros de iluminación global",
+  "Subtítulos dinámicos sincronizados"
+ ],
+ "graficos_y_datos": "Ninguno; narrativa puramente visual y actoral.",
+ "sonido": {
+  "voz": "Doblaje expresivo, actuación cómica y dramática con cambios bruscos de registro.",
+  "musica": "Ausente o ambiente mínimo para priorizar las voces.",
+  "efectos_sonido": [
+   "Foley de movimientos en sofá",
+   "Sonidos vocales y risa exagerada"
+  ],
+  "mezcla": "Voces al frente con presencia total y balance limpio."
+ },
+ "que_lo_hace_premium": [
+  "Calidad del render y shaders fotorrealistas de frutas sobre cuerpos humanos",
+  "Animación facial orgánica y creíble",
+  "Dirección de arte cinematográfica y creíble en entorno cotidiano"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos de alto impacto",
+   "como_hacerlo_en_codigo": "Mapear marcas de tiempo con `useCurrentFrame()` y aplicar `spring()` en `scale` (de 0.8 a 1.0) en cada cambio de palabra con estilo amarillo y `-webkit-text-stroke`."
+  },
+  {
+   "tecnica": "Zoom punch reactivo para remate",
+   "como_hacerlo_en_codigo": "Interpolar `scale` del contenedor de 1.0 a 1.15 usando `interpolate(frame, [start, end], [1, 1.15], { extrapolateRight: 'clamp' })` con easing 'ease-out'."
+  }
+ ],
+ "idea_para_ALIGN": "Parodiar el miedo a revisar el extracto bancario: mostrar a un personaje ocultando la app de su banco con culpa, para luego revelar que descubrió el ahorro automático y soltar la carcajada de alivio."
+}

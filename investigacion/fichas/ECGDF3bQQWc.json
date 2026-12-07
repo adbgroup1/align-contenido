@@ -1,0 +1,104 @@
+{
+ "id": "ECGDF3bQQWc",
+ "url": "https://www.youtube.com/shorts/ECGDF3bQQWc",
+ "fuente": "gemini",
+ "titulo": "ASMR What is this blue liquid? 💉 #asmr  #satisfying #shorts",
+ "canal": "TOM ASMR GAMING ",
+ "vistas": 3528444,
+ "ratio": 7.8,
+ "duracion_s": 92.5,
+ "formato": "cara + gráficos",
+ "nicho": "Entretenimiento / Retos virales / ASMR",
+ "hook": {
+  "texto_y_visual_0_3s": "Los creadores señalan jeringas gigantes con líquido azul asignando iconos de 'bebé'.",
+  "tecnica": "Curiosidad visual y planteamiento de juego con apuestas.",
+  "por_que_engancha": "La escala exagerada de los objetos y la regla rápida generan intriga inmediata."
+ },
+ "segundo_gancho": "La chica elimina una opción poniendo una señal de prohibido ('No baby').",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Selección de jeringas y asignación de stickers sobre cada una.",
+   "tecnica_visual": "Overlays gráficos fijos asociados a objetos físicos."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 27,
+   "que_se_ve": "El chico prueba la primera jeringa pequeña y experimenta sabor amargo/ácido.",
+   "tecnica_visual": "Primer plano del objeto hacia cámara y reacción expresiva."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 47,
+   "que_se_ve": "Juego de piedra, papel o tijera; el chico bebe de la segunda jeringa mediana.",
+   "tecnica_visual": "Corte de acción rápida y juego competitivo en pantalla."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 70,
+   "que_se_ve": "Tercera ronda ganada de nuevo por la chica; el chico consume la jeringa de 500cc.",
+   "tecnica_visual": "Escalada de dificultad por tamaño creciente de elementos."
+  },
+  {
+   "desde_s": 70,
+   "hasta_s": 92.5,
+   "que_se_ve": "Última jeringa gigante, la chica pierde y le toca beber mientras él pide suscripción.",
+   "tecnica_visual": "Clímax de contenido, cambio de rol y CTA directo a cámara."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 7.7,
+  "comentario": "Tomas largas apoyadas en dinamismo gestual y sonido directo para mantener tensión continua."
+ },
+ "momento_wow": {
+  "segundo": 72,
+  "que_pasa": "Aparece la jeringa colosal que supera el tamaño del torso de los participantes."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción y cliffhanger antes del sorbo final.",
+  "hace_bucle": false,
+  "cta": "'Like and follow me'"
+ },
+ "tipografia": {
+  "estilo": "Sin texto tipográfico en pantalla, solo emojis/stickers ilustrados.",
+  "animacion": "Pop-in estático para los stickers.",
+  "subtitulos": "Sin subtítulos."
+ },
+ "color_y_luz": "Iluminación de estudio con fondo en gradiente rojo/negro y líquido azul neón de alto contraste.",
+ "camara_y_transiciones": [
+  "Plano fijo frontal continuo con cortes directos para omitir pausas",
+  "Acercamientos manuales de los objetos a la lente"
+ ],
+ "efectos": [
+  "Stickers animados superpuestos con seguimiento manual aproximado",
+  "Efecto de líquido ASMR"
+ ],
+ "graficos_y_datos": "Iconos visuales de estado (bebé vs no-bebé) para seguir las reglas del reto sin texto explicativo.",
+ "sonido": {
+  "voz": "Voz en directo con susurros ASMR y gritos reactivos para contraste dinámico.",
+  "musica": "Sin música de fondo, enfoque total en foley y voz.",
+  "efectos_sonido": [
+   "Sonidos reales de succión, plástico y trago amplificados."
+  ],
+  "mezcla": "Audio directo microfoneado cercano priorizando frecuencias vocales y ruidos de boca."
+ },
+ "que_lo_hace_premium": [
+  "Iluminación controlada que resalta la saturación del líquido azul",
+  "Uso de utilería sobredimensionada inusual",
+  "Gestión del suspense mediante reglas de juego simples"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Marcadores de estado flotantes tipo sticker",
+   "como_hacerlo_en_codigo": "Usar <Img /> dentro de un contenedor posicionado absolutamente. Animar su entrada con spring({frame, fps, config: {damping: 12}}) para efecto rebote sobre coordenadas fijas asociadas a cada columna de datos."
+  },
+  {
+   "tecnica": "Barras de progreso de escala ascendente (emulando las jeringas de menor a mayor)",
+   "como_hacerlo_en_codigo": "Crear componentes de barras verticales donde height interpole de 0 a un valor proporcional a la métrica financiera mediante interpolate(frame, [start, end], [0, targetHeight], {extrapolateRight: 'clamp'})."
+  }
+ ],
+ "idea_para_ALIGN": "Comparar visualmente 4 niveles de deuda o fondos de emergencia usando recipientes que se llenan progresivamente de color según el riesgo financiero, usando stickers claros de 'Peligro' o 'Seguro'."
+}

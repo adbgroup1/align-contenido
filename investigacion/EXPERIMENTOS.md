@@ -131,6 +131,7 @@
 | H46 | **Tía Chuy personaje fijo (6 dic):** las variaciones donde sale la Tía Chuy rinden más que las de personajes nuevos, porque el público ya la reconoce | Con Tía Chuy (préstamo, tanda, cap. 2) contra sin ella (bono, suegra) | Con: W50-13, W50-14, W50-16 · sin: W50-15, W50-18 | Vistas a 48 h, comentarios que la nombran | Abierta |
 | H48 | El 3D low-poly (estilo `3d`) supera la mediana frente al 2D | Ideas de Andrés del 6 dic: 3 de 7 reels eran 3D hecho con Claude (fichas ig-DfYFaH6NmSe, ig-DfulmKOjWav, ig-Df5ISBSn1UR) | Desde el 7 dic | Vistas y % que pasa de 3 s a 48 h | Abierta |
 | H49 | Comparar dos vidas lado a lado (rico/pobre, empezar a los 20/35) con la cifra al final dispara los compartidos | Fichas ig-DgWXBaaPgDW (4.565 compartidos) e ig-De8GZ0cOv0B (8.315 compartidos) | Desde el 7 dic | Compartidos por cada 1.000 vistas | Abierta |
+| H50 | **«Espera al final» + remate en 12–25 s (H-espera, 7 dic):** avisar en el fotograma 0 que el remate llega al final («Espera al final», «Parte 2») retiene más que el mismo vídeo sin aviso. Evidencia (plan B, sin ver): poiv6diaiOk (11,5 M con 21 mil subs, 25 s, «Wait for the ending!»), 4WuFkg5gB4c (7,5 M, 12 s, un solo gag con frase), xViGC8ZUsB4 (4,8 M, 10 s) y 7h-mfk9OxJU (3,1 M con 12,6 mil subs, serie «strikes back») | Una variación de la Tía Chuy con el texto «Espera al final» en el fotograma 0 frente a otra igual sin él | Sin vídeo asignado | % que pasa de 3 s y tiempo medio | Abierta · refuerza H4, H21, H25 y H22 |
 
 ## Histórico de veredictos
 
