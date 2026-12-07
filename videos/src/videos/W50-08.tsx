@@ -130,7 +130,7 @@ const Hook: React.FC = () => {
   const t = useSeg();
   return (
     <PantallaBuscador pestana="por qué el tomate…">
-      <BarraBusqueda pasos={[{ en: 0, texto: "por qué el ", cps: 400 }, { en: 0.45, texto: "tomate verde cuesta más que", cps: 13 }]} y={330} />
+      <BarraBusqueda pasos={[{ en: 0, texto: "por qué el tomate verde ", cps: 100000 }, { en: 1.3, texto: "cuesta más que", cps: 11 }]} y={330} />
       <Sugerencias
         lista={[
           { texto: `${CONSULTA}… la carne`, en: 2.35, tecleado: CONSULTA.length },
@@ -209,8 +209,6 @@ const Lista: React.FC = () => {
       <ResultadoBuscador titulo={<>3. Luz: <span style={{ color: "#DC2626" }}>+21 %</span></>} texto="se acabó el subsidio de verano · INEGI" en={3.7} y={RESULTADOS_Y[2]} destaca>
         <Foco x={100} y={70} escala={0.55} gesto="triste" />
       </ResultadoBuscador>
-      <Cifra texto="+29 %" color="#DC2626" en={1.6} x={560} y={690} tam={90} rot={6} />
-      <Cifra texto="+21 %" color="#DC2626" en={5.3} x={560} y={920} tam={90} rot={6} />
       <Mama gesto="triste" habla={t < 6.0} cuchara={0.3} />
       <Sfx s="pop" volumen={0.35} en={1.6} />
       <Sfx s="pop" volumen={0.35} en={5.3} />
@@ -276,7 +274,7 @@ const Leccion: React.FC = () => {
       <div style={{ position: "absolute", left: 120, right: 180, top: 360, height: 760, background: "#FFFDF5", border: `3px solid ${BUSCA.borde}`, borderRadius: 20, boxShadow: "0 10px 30px rgba(0,0,0,0.12)", padding: "30px 40px", rotate: "-2deg", backgroundImage: "repeating-linear-gradient(180deg, transparent 0 78px, #BFDBFE 78px 81px)" }}>
         <div style={{ fontFamily: F.marker, fontSize: 60, color: "#1D4ED8" }}>Mercado 🛒</div>
         {["tortillas", "frijol", "salsa verde"].map((w, i) => (
-          <div key={w} style={{ position: "relative", fontFamily: F.caveat, fontWeight: 700, fontSize: 70, color: BUSCA.texto, marginTop: 6, display: "inline-block", minWidth: 300 }}>
+          <div key={w} style={{ position: "relative", fontFamily: F.caveat, fontWeight: 700, fontSize: 70, color: BUSCA.texto, marginTop: 6, display: "block", width: "fit-content" }}>
             · {w}
             {i === 2 ? <span style={{ position: "absolute", left: 30, right: -10, top: "52%", height: 10, background: "#DC2626", borderRadius: 5, transformOrigin: "left", scale: `${tacha} 1` }} /> : null}
           </div>
@@ -324,4 +322,4 @@ const ESCENAS: DefEscena[] = [
 ];
 
 export const W5008: React.FC<PropsVoz> = ({ voz, videoId }) =>
-  voz ? <Montaje videoId={videoId} voz={voz} escenas={ESCENAS} extra={EXTRA_W5008} pista="quiet-courtyard.mp3" nivelMusica={0.6} subtitulos="limpio" subY={470} /> : null;
+  voz ? <Montaje videoId={videoId} voz={voz} escenas={ESCENAS} extra={EXTRA_W5008} pista="quiet-courtyard.mp3" nivelMusica={0.6} subtitulos="caja" subY={430} /> : null;

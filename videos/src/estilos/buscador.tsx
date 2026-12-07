@@ -31,7 +31,7 @@ export const textoTecleado = (pasos: PasoTecleo[], t: number) => {
     if (t < p.en) break;
     const dt = t - p.en;
     if ("texto" in p) {
-      const n = Math.min(p.texto.length, Math.floor(dt * (p.cps ?? 18)) + 1);
+      const n = (p.cps ?? 18) >= 1000 ? p.texto.length : Math.min(p.texto.length, Math.floor(dt * (p.cps ?? 18)) + 1); // cps ≥ 1000: ya escrito
       s += p.texto.slice(0, n);
     } else {
       const total = p.borrar === "todo" ? s.length : p.borrar;
