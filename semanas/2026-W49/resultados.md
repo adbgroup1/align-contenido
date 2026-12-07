@@ -74,3 +74,20 @@
 - Sin cambios desde ayer: W49-22 se queda en 193 (0,76× la mediana de 255), todo el lote está estancado. Umbral DESPEGA 1.275: nada nuevo.
 - **Tía Chuy (aguinaldo, publicada 5 dic 13:30 MX en IG y YouTube 8q5k7CFFUJk, IG DglCRvAiZWM): Metricool aún no da métricas** (sin dato; se mide mañana, a ≈2 d). «La tarjeta cap. 1» (6 dic) aún no consta publicada.
 - Sin dato: seguidores ganados, retención %, YouTube por vídeo.
+
+## Medida 7 dic 2026 (lunes) · Instagram Reels (Metricool)
+| ID | Subida (MX) | Vistas | Alcance | Likes | Coment. | Guard. | Comp. | Tiempo medio (s) | Pasa 3 s % |
+|---|---|---|---|---|---|---|---|---|---|
+| **W49-25 Tía Chuy / aguinaldo (≈2 d)** | 5 dic | **2.505** | 1.722 | sin dato | 1 | 2 | 6 | 20,3 | 63,9 |
+| W49-01 4 fugas (≈9 d) | 28 nov | 1.477 | 1.331 | | 1 | 8 | 0 | 13,3 | 68,9 |
+| W49-04 Juicio al gimnasio | 27 nov | 1.421 | 1.232 | | 1 | 1 | 0 | 18,4 | 68,7 |
+| Ana y Pablo +200 € | 30 nov | 1.209 | 1.069 | | 1 | 2 | 0 | 15,8 | 68,4 |
+| W49-22 Primo «hasta el lunes» (≈3 d) | 4 dic | 222 | 183 | | 1 | 0 | 0 | 9,8 | 61,5 |
+| W49-17 Intercambio $300 | 2 dic | 189 | 153 | | 1 | 1 | 0 | 10,3 | 62,7 |
+| W49-15 Gastos hormiga | 1 dic | 179 | 149 | | 1 | 0 | 0 | 11,0 | 60,5 |
+
+- Mediana IG (10 reels previos a W49-25): 255; umbral DESPEGA 1.275. Tía Chuy = 9,8× (ya marcada DESPEGA el 6 dic); sigue siendo la mejor. Quedan 7.495 para 10.000.
+- W49-22 sube a 222 a ≈3 d (0,87×): no pasa de 255 → H9 (contador en esquina) 2 de 2 en contra: MATAR.
+- **Sin datos aún (publicados el 6 dic, Metricool los da PUBLISHED pero el análisis aún no los trae):** W49-26 «La tarjeta cap. 1» (6 dic 13:30 MX, IG DgnnBKhK_o_, YT agmLeXMlS_Y) y W50-13 Tía Chuy préstamo (6 dic 19:30 MX, IG DgoQO6_ybI-, YT xJCnrKSYjnc; primera prueba de franja 19:30 y de 2 al día, H41/H42). Se miran mañana a ≈2 d.
+- H41/H42: sin veredicto (1 publicación en 19:30 y 1 día con 2; hacen falta 3 de cada).
+- Sin dato: seguidores ganados, retención %, YouTube por vídeo.
