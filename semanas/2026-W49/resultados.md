@@ -91,3 +91,19 @@
 - **Sin datos aún (publicados el 6 dic, Metricool los da PUBLISHED pero el análisis aún no los trae):** W49-26 «La tarjeta cap. 1» (6 dic 13:30 MX, IG DgnnBKhK_o_, YT agmLeXMlS_Y) y W50-13 Tía Chuy préstamo (6 dic 19:30 MX, IG DgoQO6_ybI-, YT xJCnrKSYjnc; primera prueba de franja 19:30 y de 2 al día, H41/H42). Se miran mañana a ≈2 d.
 - H41/H42: sin veredicto (1 publicación en 19:30 y 1 día con 2; hacen falta 3 de cada).
 - Sin dato: seguidores ganados, retención %, YouTube por vídeo.
+
+## Medida 8 dic 2026 (martes) · Instagram Reels (Metricool, métricas por reel)
+| ID | Subida (MX) | Vistas | Alcance | Coment. | Guard. | Comp. | Tiempo medio (s) | Pasa 3 s % |
+|---|---|---|---|---|---|---|---|---|
+| **W49-25 Tía Chuy / aguinaldo (≈3 d)** | 5 dic 13:30 | **2.646** | 1.814 | 1 | 2 | 6 | 20,4 | 64,0 |
+| W49-22 Primo «hasta el lunes» (≈4 d) | 4 dic | 222 | 183 | 0 | 0 | 0 | 9,7 | 61,5 |
+| W49-26 La tarjeta cap. 1 (≈1,8 d) | 6 dic 13:30 | 162 | 145 | 0 | 0 | 0 | 10,7 | 63,4 |
+| W50-13 Tía Chuy préstamo (≈15 h, franja 19:30) | 6 dic 19:30 | 190 | 139 | 0 | 0 | 0 | 12,0 | 59,7 |
+| W49-17 Intercambio $300 | 2 dic | 189 | 153 | 1 | 0 | 0 | 10,2 | 62,7 |
+| W49-15 Gastos hormiga | 1 dic | 179 | 149 | 1 | 0 | 0 | 10,9 | 60,5 |
+
+- Referencia fija: mediana de 255 (10 reels previos a Tía Chuy), umbral DESPEGA 1.275. Mediana móvil de los 10 últimos (incluida Tía Chuy): 340. **Sin DESPEGA nuevo.** Tía Chuy sube a 2.646 (10,4×; 26,5 % del objetivo de 10.000).
+- **W49-26 (cap. 1 telenovela): 162 a ≈1,8 d = 0,64×**, 63,4 %, 0 guardados/compartidos. Mal.
+- **W50-13 (Tía Chuy préstamo, el clon directo): 190 a ≈15 h = 0,75×**, 59,7 % (el peor % de la serie), 0 compartidos. A la misma edad (<1 d) W49-22 tenía 193 y W49-17 151: está en la línea base, no en la de Tía Chuy. Se vuelve a medir a 48 h.
+- **Sin datos aún (Metricool los da PUBLISHED, análisis aún sin filas):** reto de ahorro «Para ahorrar necesito tener dinero» (7 dic 13:30 MX, IG DgqNTM-irfL, YT auOSNcrR-e8) y W50-18 suegra/quincena (7 dic 19:30 MX, IG Dgq1FiZzmO_, YT zVjEeDoBEx4). Se miran mañana.
+- H41/H42: 19:30 = 2 casos (W50-13 190, suegra sin dato); sin veredicto (hacen falta 3). Sin dato: seguidores ganados, retención %, YouTube por vídeo.
