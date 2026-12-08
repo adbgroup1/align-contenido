@@ -489,6 +489,18 @@
    "leccion": "no",
    "cta": "no",
    "fecha": "2026-12-08"
+  },
+  {
+   "id": "W50-11",
+   "estilo": "collage",
+   "formato": "tipos de personas",
+   "cierre": "comentario",
+   "pista": "lofi-polaroids.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "no",
+   "cta": "si",
+   "fecha": "2026-12-08"
   }
  ]
 }

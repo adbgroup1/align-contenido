@@ -1,0 +1,14 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador", "compa": "compa", "tia": "tia", "villano": "villano", "abuelita": "abuelita" },
+ "escenas": [
+  { "id": "hook", "texto": "Tipos de personas cuando baja la bolsa." },
+  { "id": "uno", "personaje": "compa", "texto": "[screams] ¡Ya bajó otro peso!" },
+  { "id": "dos", "personaje": "tia", "texto": "[panicked] ¡Vendo todo, vendo todo! … [beat] ¿Neta ya subió?" },
+  { "id": "tres", "personaje": "compa", "texto": "[confused] ¿Yo tengo inversiones? ¿Desde cuándo?" },
+  { "id": "cuatro", "personaje": "villano", "texto": "[mischievously] Compro la bajada… con la tarjeta de crédito." },
+  { "id": "cinco", "personaje": "abuelita", "texto": "[calm] Por eso yo lo tengo en el colchón." },
+  { "id": "seis", "texto": "[nervous] Y el que hizo este video." },
+  { "id": "cual", "texto": "¿Cuál eres tú?" }
+ ]
+}

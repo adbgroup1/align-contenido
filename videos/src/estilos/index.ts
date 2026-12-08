@@ -21,3 +21,4 @@ export * from "./rpg";
 export * from "./ranking";
 export * from "./tres-d";
 export * from "./buscador";
+export * from "./collage";

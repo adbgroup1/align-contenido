@@ -1,0 +1,331 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "j7e3J6ksqsziQcIGyAWI",
+ "reparto": {
+  "narrador": "narrador",
+  "compa": "compa",
+  "tia": "tia",
+  "villano": "villano",
+  "abuelita": "abuelita"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Tipos de personas cuando baja la bolsa.",
+   "archivo": "hook.mp3",
+   "segundos": 2.586122,
+   "palabras": [
+    {
+     "t": "Tipos",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "de",
+     "inicio": 0.293,
+     "fin": 0.4
+    },
+    {
+     "t": "personas",
+     "inicio": 0.462,
+     "fin": 0.96
+    },
+    {
+     "t": "cuando",
+     "inicio": 1.006,
+     "fin": 1.28
+    },
+    {
+     "t": "baja",
+     "inicio": 1.36,
+     "fin": 1.68
+    },
+    {
+     "t": "la",
+     "inicio": 1.707,
+     "fin": 1.76
+    },
+    {
+     "t": "bolsa.",
+     "inicio": 1.824,
+     "fin": 2.56
+    }
+   ]
+  },
+  {
+   "id": "uno",
+   "personaje": "compa",
+   "texto": "¡Ya bajó otro peso!",
+   "archivo": "uno.mp3",
+   "segundos": 4.675918,
+   "palabras": [
+    {
+     "t": "¡Ya",
+     "inicio": 1.08,
+     "fin": 1.36
+    },
+    {
+     "t": "bajó",
+     "inicio": 1.44,
+     "fin": 1.84
+    },
+    {
+     "t": "otro",
+     "inicio": 1.92,
+     "fin": 2.24
+    },
+    {
+     "t": "peso!",
+     "inicio": 2.464,
+     "fin": 4.64
+    }
+   ]
+  },
+  {
+   "id": "dos",
+   "personaje": "tia",
+   "texto": "¡Vendo todo, vendo todo! … ¿Neta ya subió?",
+   "archivo": "dos.mp3",
+   "segundos": 3.160816,
+   "palabras": [
+    {
+     "t": "¡Vendo",
+     "inicio": 0.06,
+     "fin": 0.24
+    },
+    {
+     "t": "todo,",
+     "inicio": 0.304,
+     "fin": 0.64
+    },
+    {
+     "t": "vendo",
+     "inicio": 0.7,
+     "fin": 0.88
+    },
+    {
+     "t": "todo!",
+     "inicio": 0.96,
+     "fin": 1.36
+    },
+    {
+     "t": "…",
+     "inicio": 1.72,
+     "fin": 2.079
+    },
+    {
+     "t": "¿Neta",
+     "inicio": 2.124,
+     "fin": 2.324
+    },
+    {
+     "t": "ya",
+     "inicio": 2.404,
+     "fin": 2.564
+    },
+    {
+     "t": "subió?",
+     "inicio": 2.624,
+     "fin": 3.124
+    }
+   ]
+  },
+  {
+   "id": "tres",
+   "personaje": "compa",
+   "texto": "¿Yo tengo inversiones? ¿Desde cuándo?",
+   "archivo": "tres.mp3",
+   "segundos": 2.925714,
+   "palabras": [
+    {
+     "t": "¿Yo",
+     "inicio": 0.072,
+     "fin": 0.16
+    },
+    {
+     "t": "tengo",
+     "inicio": 0.2,
+     "fin": 0.4
+    },
+    {
+     "t": "inversiones?",
+     "inicio": 0.472,
+     "fin": 1.64
+    },
+    {
+     "t": "¿Desde",
+     "inicio": 1.78,
+     "fin": 2.16
+    },
+    {
+     "t": "cuándo?",
+     "inicio": 2.213,
+     "fin": 2.88
+    }
+   ]
+  },
+  {
+   "id": "cuatro",
+   "personaje": "villano",
+   "texto": "Compro la bajada… con la tarjeta de crédito.",
+   "archivo": "cuatro.mp3",
+   "segundos": 3.082449,
+   "palabras": [
+    {
+     "t": "Compro",
+     "inicio": 0.29,
+     "fin": 0.48
+    },
+    {
+     "t": "la",
+     "inicio": 0.533,
+     "fin": 0.64
+    },
+    {
+     "t": "bajada…",
+     "inicio": 0.72,
+     "fin": 1.6
+    },
+    {
+     "t": "con",
+     "inicio": 1.62,
+     "fin": 1.68
+    },
+    {
+     "t": "la",
+     "inicio": 1.733,
+     "fin": 1.84
+    },
+    {
+     "t": "tarjeta",
+     "inicio": 1.88,
+     "fin": 2.24
+    },
+    {
+     "t": "de",
+     "inicio": 2.293,
+     "fin": 2.4
+    },
+    {
+     "t": "crédito.",
+     "inicio": 2.464,
+     "fin": 3.04
+    }
+   ]
+  },
+  {
+   "id": "cinco",
+   "personaje": "abuelita",
+   "texto": "Por eso yo lo tengo en el colchón.",
+   "archivo": "cinco.mp3",
+   "segundos": 1.880816,
+   "palabras": [
+    {
+     "t": "Por",
+     "inicio": 0.068,
+     "fin": 0.08
+    },
+    {
+     "t": "eso",
+     "inicio": 0.16,
+     "fin": 0.4
+    },
+    {
+     "t": "yo",
+     "inicio": 0.453,
+     "fin": 0.56
+    },
+    {
+     "t": "lo",
+     "inicio": 0.613,
+     "fin": 0.72
+    },
+    {
+     "t": "tengo",
+     "inicio": 0.76,
+     "fin": 0.96
+    },
+    {
+     "t": "en",
+     "inicio": 0.987,
+     "fin": 1.04
+    },
+    {
+     "t": "el",
+     "inicio": 1.093,
+     "fin": 1.2
+    },
+    {
+     "t": "colchón.",
+     "inicio": 1.26,
+     "fin": 1.84
+    }
+   ]
+  },
+  {
+   "id": "seis",
+   "personaje": "narrador",
+   "texto": "Y el que hizo este video.",
+   "archivo": "seis.mp3",
+   "segundos": 1.645714,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.144,
+     "fin": 0.16
+    },
+    {
+     "t": "el",
+     "inicio": 0.24,
+     "fin": 0.4
+    },
+    {
+     "t": "que",
+     "inicio": 0.44,
+     "fin": 0.56
+    },
+    {
+     "t": "hizo",
+     "inicio": 0.608,
+     "fin": 0.8
+    },
+    {
+     "t": "este",
+     "inicio": 0.848,
+     "fin": 1.04
+    },
+    {
+     "t": "video.",
+     "inicio": 1.133,
+     "fin": 1.6
+    }
+   ]
+  },
+  {
+   "id": "cual",
+   "personaje": "narrador",
+   "texto": "¿Cuál eres tú?",
+   "archivo": "cual.mp3",
+   "segundos": 0.992653,
+   "palabras": [
+    {
+     "t": "¿Cuál",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "eres",
+     "inicio": 0.373,
+     "fin": 0.56
+    },
+    {
+     "t": "tú?",
+     "inicio": 0.64,
+     "fin": 0.96
+    }
+   ]
+  }
+ ]
+}
