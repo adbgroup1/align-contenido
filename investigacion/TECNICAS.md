@@ -321,3 +321,8 @@ Son ideas propias: de la referencia solo se toma el patrón.
 *Fuentes: Tiendanube, Adaptly, Spurnow (guías de blog; ninguna con datos de carruseles virales de finanzas).*
 - **Carruseles:** nada nuevo: la portada frena el scroll, cada lámina empuja a la siguiente, Instagram recorta todo al formato de la primera (usar 1080×1350 en todas). Sin evidencia de rendimiento: no cambia nuestra estructura.
 - **Creadores MX (plan B, sin ver; 3 fichas en `investigacion/fichas/`):** (1) Búho de las inversiones, «Pagar tu tarjeta con efectivo te puede generar impuestos» (cziiDVdRpPQ, 292 k, 5.542 likes): titular de consecuencia inesperada sobre un gesto común; (2) Mono de oficio, «El asalto en plena quincena» (3a1GxbZC-hs, 24 k con 7 k subs, ratio 3,4): sketch de 23 s con giro cómico de quincena, engancha por el chiste; (3) InvierteConPepe, «Tu DEUDA ya es GRINGA» (iEJ5RBFB-5A, 493 k, 24,7 k likes): titular de alarma en mayúsculas con una palabra cargada. Solo patrón (gancho), nunca frases.
+
+### Ronda de tarde 8 dic 2026 (WebSearch, solo lo público; sin Gemini → plan B)
+*Fuentes: Luzzi Digital, Ciclicko, Kalend (guías de blog; sin carruseles reales de finanzas MX).*
+- **Carruseles:** nada nuevo en estructura. Patrones citados: lista numerada con giro en el último ítem y «mito desmontado» (portada = mito, láminas = datos). Ya los tenemos; no cambian nada.
+- **Creadores MX (plan B, sin ver; todo <90 vistas, canales de 1–9 subs: señal débil):** MSI con consecuencia en el crédito (ibI_EDdxsEE), «aguinaldo después del 20 dic es ilegal» (kQpytb7EGGM: derecho con fecha + reenvío), Navidad sin deudas (ytcdhcJEeQ4, saturado).
