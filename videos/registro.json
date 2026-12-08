@@ -477,6 +477,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-07"
+  },
+  {
+   "id": "W50-10",
+   "estilo": "cinetica",
+   "formato": "sketch cuenta mental",
+   "cierre": "silencio",
+   "pista": "sunlight.mp3",
+   "tema": "mexico",
+   "materia": "vida",
+   "leccion": "no",
+   "cta": "no",
+   "fecha": "2026-12-08"
   }
  ]
 }

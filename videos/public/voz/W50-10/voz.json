@@ -1,0 +1,392 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "HxRDsm0E8jdUUrG0lqbK",
+ "reparto": {
+  "narrador": "compa",
+  "primo": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "primo",
+   "texto": "La fórmula del sobre en las bodas: quinientos base.",
+   "archivo": "hook.mp3",
+   "segundos": 4.127347,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0.069,
+     "fin": 0.08
+    },
+    {
+     "t": "fórmula",
+     "inicio": 0.2,
+     "fin": 0.72
+    },
+    {
+     "t": "del",
+     "inicio": 0.76,
+     "fin": 0.88
+    },
+    {
+     "t": "sobre",
+     "inicio": 0.947,
+     "fin": 1.28
+    },
+    {
+     "t": "en",
+     "inicio": 1.307,
+     "fin": 1.36
+    },
+    {
+     "t": "las",
+     "inicio": 1.42,
+     "fin": 1.6
+    },
+    {
+     "t": "bodas:",
+     "inicio": 1.66,
+     "fin": 2.8
+    },
+    {
+     "t": "quinientos",
+     "inicio": 2.827,
+     "fin": 3.44
+    },
+    {
+     "t": "base.",
+     "inicio": 3.536,
+     "fin": 4.08
+    }
+   ]
+  },
+  {
+   "id": "pista",
+   "personaje": "primo",
+   "texto": "Me sentaron junto a la pista: más doscientos.",
+   "archivo": "pista.mp3",
+   "segundos": 3.395918,
+   "palabras": [
+    {
+     "t": "Me",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "sentaron",
+     "inicio": 0.128,
+     "fin": 0.48
+    },
+    {
+     "t": "junto",
+     "inicio": 0.533,
+     "fin": 0.8
+    },
+    {
+     "t": "a",
+     "inicio": 0.84,
+     "fin": 0.88
+    },
+    {
+     "t": "la",
+     "inicio": 0.907,
+     "fin": 0.96
+    },
+    {
+     "t": "pista:",
+     "inicio": 1,
+     "fin": 2.08
+    },
+    {
+     "t": "más",
+     "inicio": 2.14,
+     "fin": 2.32
+    },
+    {
+     "t": "doscientos.",
+     "inicio": 2.42,
+     "fin": 3.36
+    }
+   ]
+  },
+  {
+   "id": "barra",
+   "personaje": "primo",
+   "texto": "Barra libre: más trescientos.",
+   "archivo": "barra.mp3",
+   "segundos": 2.429388,
+   "palabras": [
+    {
+     "t": "Barra",
+     "inicio": 0.204,
+     "fin": 0.32
+    },
+    {
+     "t": "libre:",
+     "inicio": 0.4,
+     "fin": 1.04
+    },
+    {
+     "t": "más",
+     "inicio": 1.08,
+     "fin": 1.2
+    },
+    {
+     "t": "trescientos.",
+     "inicio": 1.28,
+     "fin": 2.4
+    }
+   ]
+  },
+  {
+   "id": "sopa",
+   "personaje": "primo",
+   "texto": "La sopa llegó fría: menos cien.",
+   "archivo": "sopa.mp3",
+   "segundos": 3.160816,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "sopa",
+     "inicio": 0.24,
+     "fin": 0.72
+    },
+    {
+     "t": "llegó",
+     "inicio": 0.784,
+     "fin": 1.12
+    },
+    {
+     "t": "fría:",
+     "inicio": 1.2,
+     "fin": 2.08
+    },
+    {
+     "t": "menos",
+     "inicio": 2.133,
+     "fin": 2.4
+    },
+    {
+     "t": "cien.",
+     "inicio": 2.52,
+     "fin": 3.12
+    }
+   ]
+  },
+  {
+   "id": "centro",
+   "personaje": "primo",
+   "texto": "Me tocó el centro de mesa: menos doscientos.",
+   "archivo": "centro.mp3",
+   "segundos": 3.709388,
+   "palabras": [
+    {
+     "t": "Me",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "tocó",
+     "inicio": 0.14,
+     "fin": 0.4
+    },
+    {
+     "t": "el",
+     "inicio": 0.427,
+     "fin": 0.48
+    },
+    {
+     "t": "centro",
+     "inicio": 0.537,
+     "fin": 0.88
+    },
+    {
+     "t": "de",
+     "inicio": 0.907,
+     "fin": 0.96
+    },
+    {
+     "t": "mesa:",
+     "inicio": 1.072,
+     "fin": 2.4
+    },
+    {
+     "t": "menos",
+     "inicio": 2.44,
+     "fin": 2.64
+    },
+    {
+     "t": "doscientos.",
+     "inicio": 2.72,
+     "fin": 3.68
+    }
+   ]
+  },
+  {
+   "id": "solito",
+   "personaje": "primo",
+   "texto": "…bueno, me lo tocó a mí solito.",
+   "archivo": "solito.mp3",
+   "segundos": 2.586122,
+   "palabras": [
+    {
+     "t": "…bueno,",
+     "inicio": 0.154,
+     "fin": 0.72
+    },
+    {
+     "t": "me",
+     "inicio": 0.853,
+     "fin": 1.12
+    },
+    {
+     "t": "lo",
+     "inicio": 1.147,
+     "fin": 1.2
+    },
+    {
+     "t": "tocó",
+     "inicio": 1.28,
+     "fin": 1.6
+    },
+    {
+     "t": "a",
+     "inicio": 1.64,
+     "fin": 1.68
+    },
+    {
+     "t": "mí",
+     "inicio": 1.733,
+     "fin": 1.84
+    },
+    {
+     "t": "solito.",
+     "inicio": 1.92,
+     "fin": 2.56
+    }
+   ]
+  },
+  {
+   "id": "torna",
+   "personaje": "primo",
+   "texto": "¡Hubo tornafiesta! Más trescientos.",
+   "archivo": "torna.mp3",
+   "segundos": 3.552653,
+   "palabras": [
+    {
+     "t": "¡Hubo",
+     "inicio": 0.12,
+     "fin": 0.24
+    },
+    {
+     "t": "tornafiesta!",
+     "inicio": 0.32,
+     "fin": 1.92
+    },
+    {
+     "t": "Más",
+     "inicio": 2.02,
+     "fin": 2.32
+    },
+    {
+     "t": "trescientos.",
+     "inicio": 2.4,
+     "fin": 3.52
+    }
+   ]
+  },
+  {
+   "id": "vibora",
+   "personaje": "primo",
+   "texto": "Me sacaron a bailar la víbora de la mar: menos cuatrocientos. Por trauma.",
+   "archivo": "vibora.mp3",
+   "segundos": 6.844082,
+   "palabras": [
+    {
+     "t": "Me",
+     "inicio": 0.071,
+     "fin": 0.08
+    },
+    {
+     "t": "sacaron",
+     "inicio": 0.18,
+     "fin": 0.8
+    },
+    {
+     "t": "a",
+     "inicio": 0.84,
+     "fin": 0.88
+    },
+    {
+     "t": "bailar",
+     "inicio": 0.96,
+     "fin": 1.44
+    },
+    {
+     "t": "la",
+     "inicio": 1.52,
+     "fin": 1.68
+    },
+    {
+     "t": "víbora",
+     "inicio": 1.76,
+     "fin": 2.16
+    },
+    {
+     "t": "de",
+     "inicio": 2.187,
+     "fin": 2.24
+    },
+    {
+     "t": "la",
+     "inicio": 2.293,
+     "fin": 2.4
+    },
+    {
+     "t": "mar:",
+     "inicio": 2.52,
+     "fin": 2.96
+    },
+    {
+     "t": "menos",
+     "inicio": 3.107,
+     "fin": 3.84
+    },
+    {
+     "t": "cuatrocientos.",
+     "inicio": 3.92,
+     "fin": 5.2
+    },
+    {
+     "t": "Por",
+     "inicio": 5.38,
+     "fin": 5.92
+    },
+    {
+     "t": "trauma.",
+     "inicio": 6.023,
+     "fin": 6.8
+    }
+   ]
+  },
+  {
+   "id": "total",
+   "personaje": "primo",
+   "texto": "Seiscientos.",
+   "archivo": "total.mp3",
+   "segundos": 1.149388,
+   "palabras": [
+    {
+     "t": "Seiscientos.",
+     "inicio": 0,
+     "fin": 1.12
+    }
+   ]
+  }
+ ]
+}

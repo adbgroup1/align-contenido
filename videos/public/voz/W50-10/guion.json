@@ -1,0 +1,15 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "compa", "primo": "compa" },
+ "escenas": [
+  { "id": "hook", "personaje": "primo", "texto": "[whispers] La fórmula del sobre en las bodas: quinientos base." },
+  { "id": "pista", "personaje": "primo", "texto": "Me sentaron junto a la pista: más doscientos." },
+  { "id": "barra", "personaje": "primo", "texto": "[excited] Barra libre: más trescientos." },
+  { "id": "sopa", "personaje": "primo", "texto": "La sopa llegó fría: menos cien." },
+  { "id": "centro", "personaje": "primo", "texto": "Me tocó el centro de mesa: menos doscientos." },
+  { "id": "solito", "personaje": "primo", "texto": "[whispers] …bueno, me lo tocó a mí solito." },
+  { "id": "torna", "personaje": "primo", "texto": "[excited] ¡Hubo tornafiesta! Más trescientos." },
+  { "id": "vibora", "personaje": "primo", "texto": "[traumatized] Me sacaron a bailar la víbora de la mar: menos cuatrocientos. Por trauma." },
+  { "id": "total", "personaje": "primo", "texto": "Seiscientos." }
+ ]
+}
