@@ -1,0 +1,54 @@
+{
+ "id": "bsAWr3aroKg",
+ "url": "https://www.youtube.com/shorts/bsAWr3aroKg",
+ "titulo": "POV: your neighbor wants the elevator too 😐 #shorts",
+ "canal": "Hedgegie",
+ "vistas": 2043155,
+ "suscriptores": 616,
+ "ratio": 3315.2,
+ "duracion_s": 0,
+ "formato": "POV silencioso con contador de distancia (40 m → 33 → 25) y personaje que nunca pulsa el botón del ascensor",
+ "formato_align": "sin dato",
+ "estructura": "contador regresivo + POV mudo",
+ "nicho": "animación sin diálogo (otro nicho)",
+ "fuente": "claude",
+ "hook": {
+  "texto_y_visual_0_3s": "Rótulo en pantalla con distancia que baja («5 m») + dilema social universal; sin voz; remata con «¿esperarías?» (por título, miniatura y descripción)",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Mejor ratio absoluto de la ronda. Contador que baja = suspense sin diálogo; sirve para vídeos de 15–19 s (nuestros vídeos ahora duran 37–40 s)."
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "pregunta a comentarios (según descripción)"
+ },
+ "tipografia": {
+  "estilo": "rótulo grande en miniatura",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "Mejor ratio absoluto de la ronda. Contador que baja = suspense sin diálogo; sirve para vídeos de 15–19 s (nuestros vídeos ahora duran 37–40 s)."
+ ],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [],
+ "mecanismo_humor": "ironía / incomodidad compartida (exageración de lo cotidiano)",
+ "estilo_visual": "Cartoon plano con contorno, expresiones mínimas; cámara fija",
+ "jerga": "—",
+ "idea_para_ALIGN": "2 M vistas con 616 subs (ratio 3.315). Receta: situación cotidiana incómoda + contador visible + final en pregunta binaria. En finanzas: «el cobro automático llega en 3 días… 2… 1» con personaje que no cancela la suscripción.",
+ "apto_align": true
+}

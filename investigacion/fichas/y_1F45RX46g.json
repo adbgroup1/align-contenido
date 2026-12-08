@@ -1,0 +1,54 @@
+{
+ "id": "y_1F45RX46g",
+ "url": "https://www.youtube.com/shorts/y_1F45RX46g",
+ "titulo": "La forma correcta de usar tu aguinaldo para no deber en enero ✅",
+ "canal": "Monetoon",
+ "vistas": 38379,
+ "suscriptores": 32,
+ "ratio": 1156.5,
+ "duracion_s": 0,
+ "formato": "Dos personajes comparados (el responsable y el compadre) con cifra de aguinaldo, animación 2D stick+fondo detallado",
+ "formato_align": "sin dato",
+ "estructura": "dos personajes A/B + sobre de enero",
+ "nicho": "finanzas animadas MX",
+ "fuente": "claude",
+ "hook": {
+  "texto_y_visual_0_3s": "Rótulo grande «TU AGUINALDO SIN DEUDAS» + etiqueta roja de acción en la miniatura; compadre con posada (identificación) (por título, miniatura y descripción)",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Canal de 32 subs con 38 k vistas en 5 días: el tema aguinaldo + cuesta de enero tiene demanda (H aguinaldo). Los comentarios apenas dicen nada: no hay conversación, solo vistas."
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "pregunta a comentarios (según descripción)"
+ },
+ "tipografia": {
+  "estilo": "rótulo grande en miniatura",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "Canal de 32 subs con 38 k vistas en 5 días: el tema aguinaldo + cuesta de enero tiene demanda (H aguinaldo). Los comentarios apenas dicen nada: no hay conversación, solo vistas."
+ ],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [],
+ "mecanismo_humor": "ninguno (humor ligero: el compadre que se va de posada)",
+ "estilo_visual": "Estilo cartoon con contornos gruesos, cocina mexicana con azulejos y piñata/posada",
+ "jerga": "compadre, posada, sobre, predial, colegiaturas (suena natural)",
+ "idea_para_ALIGN": "Mismo esqueleto que Ana y Pablo/Mismo dólar: personaje A vs B. Nuestro ángulo: añadir chat o conflicto con la tía; hay que acortar 58 s a ≤40 s",
+ "apto_align": true
+}
