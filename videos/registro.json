@@ -501,6 +501,18 @@
    "leccion": "no",
    "cta": "si",
    "fecha": "2026-12-08"
+  },
+  {
+   "id": "W51-04",
+   "estilo": "objetos",
+   "formato": "literal visual",
+   "cierre": "remate",
+   "pista": "lay-back.mp3",
+   "tema": "mexico",
+   "materia": "vida",
+   "leccion": "no",
+   "cta": "no",
+   "fecha": "2026-12-09"
   }
  ]
 }

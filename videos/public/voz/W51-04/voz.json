@@ -1,0 +1,272 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "YKUjKbMlejgvkOZlnnvt",
+ "reparto": {
+  "narrador": "narrador",
+  "mama": "mama",
+  "primo": "compa",
+  "abuelita": "abuelita",
+  "tia": "tia"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Me cayó el aguinaldo y lo partí con la familia.",
+   "archivo": "hook.mp3",
+   "segundos": 2.194286,
+   "palabras": [
+    {
+     "t": "Me",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "cayó",
+     "inicio": 0.12,
+     "fin": 0.36
+    },
+    {
+     "t": "el",
+     "inicio": 0.373,
+     "fin": 0.4
+    },
+    {
+     "t": "aguinaldo",
+     "inicio": 0.453,
+     "fin": 0.88
+    },
+    {
+     "t": "y",
+     "inicio": 0.92,
+     "fin": 0.96
+    },
+    {
+     "t": "lo",
+     "inicio": 0.987,
+     "fin": 1.04
+    },
+    {
+     "t": "partí",
+     "inicio": 1.088,
+     "fin": 1.36
+    },
+    {
+     "t": "con",
+     "inicio": 1.38,
+     "fin": 1.44
+    },
+    {
+     "t": "la",
+     "inicio": 1.467,
+     "fin": 1.52
+    },
+    {
+     "t": "familia.",
+     "inicio": 1.59,
+     "fin": 2.16
+    }
+   ]
+  },
+  {
+   "id": "mama",
+   "personaje": "mama",
+   "texto": "Esta es para la cena, mijo.",
+   "archivo": "mama.mp3",
+   "segundos": 2.35102,
+   "palabras": [
+    {
+     "t": "Esta",
+     "inicio": 0.192,
+     "fin": 0.24
+    },
+    {
+     "t": "es",
+     "inicio": 0.267,
+     "fin": 0.32
+    },
+    {
+     "t": "para",
+     "inicio": 0.352,
+     "fin": 0.48
+    },
+    {
+     "t": "la",
+     "inicio": 0.533,
+     "fin": 0.64
+    },
+    {
+     "t": "cena,",
+     "inicio": 0.72,
+     "fin": 1.12
+    },
+    {
+     "t": "mijo.",
+     "inicio": 1.16,
+     "fin": 2.32
+    }
+   ]
+  },
+  {
+   "id": "primo",
+   "personaje": "primo",
+   "texto": "Yo nomás un cachito… te lo pago en febrero.",
+   "archivo": "primo.mp3",
+   "segundos": 3.239184,
+   "palabras": [
+    {
+     "t": "Yo",
+     "inicio": 0.232,
+     "fin": 0.24
+    },
+    {
+     "t": "nomás",
+     "inicio": 0.32,
+     "fin": 0.64
+    },
+    {
+     "t": "un",
+     "inicio": 0.693,
+     "fin": 0.8
+    },
+    {
+     "t": "cachito…",
+     "inicio": 0.88,
+     "fin": 1.76
+    },
+    {
+     "t": "te",
+     "inicio": 1.84,
+     "fin": 2
+    },
+    {
+     "t": "lo",
+     "inicio": 2.053,
+     "fin": 2.16
+    },
+    {
+     "t": "pago",
+     "inicio": 2.208,
+     "fin": 2.4
+    },
+    {
+     "t": "en",
+     "inicio": 2.427,
+     "fin": 2.48
+    },
+    {
+     "t": "febrero.",
+     "inicio": 2.533,
+     "fin": 3.2
+    }
+   ]
+  },
+  {
+   "id": "abuelita",
+   "personaje": "abuelita",
+   "texto": "Esta me la guardo para luego.",
+   "archivo": "abuelita.mp3",
+   "segundos": 1.802449,
+   "palabras": [
+    {
+     "t": "Esta",
+     "inicio": 0.269,
+     "fin": 0.32
+    },
+    {
+     "t": "me",
+     "inicio": 0.373,
+     "fin": 0.48
+    },
+    {
+     "t": "la",
+     "inicio": 0.507,
+     "fin": 0.56
+    },
+    {
+     "t": "guardo",
+     "inicio": 0.613,
+     "fin": 1.04
+    },
+    {
+     "t": "para",
+     "inicio": 1.072,
+     "fin": 1.2
+    },
+    {
+     "t": "luego.",
+     "inicio": 1.267,
+     "fin": 1.76
+    }
+   ]
+  },
+  {
+   "id": "tia",
+   "personaje": "tia",
+   "texto": "Jijiji.",
+   "archivo": "tia.mp3",
+   "segundos": 1.880816,
+   "palabras": [
+    {
+     "t": "Jijiji.",
+     "inicio": 0.71,
+     "fin": 1.84
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "personaje": "narrador",
+   "texto": "Y para mí… esto.",
+   "archivo": "giro.mp3",
+   "segundos": 1.880816,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.144,
+     "fin": 0.16
+    },
+    {
+     "t": "para",
+     "inicio": 0.208,
+     "fin": 0.4
+    },
+    {
+     "t": "mí…",
+     "inicio": 0.48,
+     "fin": 1.16
+    },
+    {
+     "t": "esto.",
+     "inicio": 1.264,
+     "fin": 1.84
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "narrador",
+   "texto": "…Ni la miga.",
+   "archivo": "remate.mp3",
+   "segundos": 3.082449,
+   "palabras": [
+    {
+     "t": "…Ni",
+     "inicio": 0.6,
+     "fin": 0.72
+    },
+    {
+     "t": "la",
+     "inicio": 0.773,
+     "fin": 0.88
+    },
+    {
+     "t": "miga.",
+     "inicio": 0.92,
+     "fin": 3.04
+    }
+   ]
+  }
+ ]
+}

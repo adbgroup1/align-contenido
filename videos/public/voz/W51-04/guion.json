@@ -1,0 +1,13 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador", "mama": "mama", "primo": "compa", "abuelita": "abuelita", "tia": "tia" },
+ "escenas": [
+  { "id": "hook", "texto": "Me cayó el aguinaldo y lo partí con la familia." },
+  { "id": "mama", "personaje": "mama", "texto": "[sweet] Esta es para la cena, mijo." },
+  { "id": "primo", "personaje": "primo", "texto": "[mischievously] Yo nomás un cachito… te lo pago en febrero." },
+  { "id": "abuelita", "personaje": "abuelita", "texto": "[whispers] Esta me la guardo para luego." },
+  { "id": "tia", "personaje": "tia", "texto": "[giggles] Jijiji." },
+  { "id": "giro", "texto": "[proudly] Y para mí… esto." },
+  { "id": "remate", "texto": "[sighs] …Ni la miga." }
+ ]
+}
