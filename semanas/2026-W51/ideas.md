@@ -39,7 +39,7 @@ Publicación prevista: 14–20 dic (el aguinaldo se paga como tarde el 20 dic; L
 - **Datos:** dos pagas extraordinarias al año, una en Navidad [Estatuto de los Trabajadores, art. 31]. 1.400 € es
   cifra de la historia (no estadística).
 
-## Idea 2 · «El ticket del pago mínimo» (México)
+## Idea 2 · «El ticket que nunca se acaba» (pagar poquito a la tarjeta, México)
 
 - **Apuesta:** EXPLORAR · **Hipótesis:** H52 (cifra absurda + objeto gigante) + H3 (guardar)
 - **Público:** México · **Pieza:** Reel · **Formato:** objeto absurdo que crece + cuenta · **Duración:** ~25 s ·
@@ -118,10 +118,10 @@ Publicación prevista: 14–20 dic (el aguinaldo se paga como tarde el 20 dic; L
   rótulo «El 22 de diciembre en mi oficina».
 - **Wow / bromas:** todos pagan con Bizum dibujado; tú: «yo paso, tengo 1 entre 100.000»; silencio; Elena manda una
   foto de una casa en la playa «por si acaso»; el Jefe: «el que no juegue, que el 23 venga a abrir»; salto «22 DIC ·
-  9:47»: Paco manda un audio gritando… era la pedrea: «¡100 € por décimo!»; tú: «¿y cuánto pusisteis?»: «20». Remate:
+  9:47»: Paco manda un audio gritando «¡NOS HA TOCADO!»… era el reintegro: les devuelven los 20 €; tú: «pues yo también tengo mis 20». Remate:
   sistema «Paco cambió el nombre del grupo a "Curro 🎄 Lotería del Niño"».
 - **Patrón:** W49-25 (chat de grupo) llevado a otro país y otro tema. T-42.
-- **Datos:** décimo a 20 €; probabilidad de El Gordo con un décimo, 1 entre 100.000; pedrea de 100 € por décimo
+- **Datos:** décimo a 20 €; probabilidad de El Gordo con un décimo, 1 entre 100.000; el reintegro devuelve los 20 € (1 entre 10)
   [Loterías y Apuestas del Estado, dossier Navidad 2026; Bankinter, «probabilidades Lotería de Navidad»].
 
 ## Idea 7 · «En enero trabajas 2 horas menos. ¿Te pagan lo mismo?» (40 horas, México)
