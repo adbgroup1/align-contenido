@@ -111,7 +111,7 @@ de su público. El texto completo va también dentro de cada fila de Notion.
 | 3 | primo | [mischievously] Yo nomás un cachito… te lo pago en febrero. | 🎮 Charly | DIBUJO: el Primo Charly se lleva la otra mitad en la cabeza | BROMA |
 | 4 | abuelita | [whispers] Esta me la guardo para luego. | 👵 «Para luego» | DIBUJO: la Abuelita envuelve una rebanada en servilleta y la mete en el bolso | |
 | 5 | — | (risita) | 💅🏽 | DIBUJO: la Tía Chuy (morada, uñas largas) asoma por la ventana, corta y desaparece en un segundo | WOW |
-| 6 | narrador | [sighs] Y para mí… esto. | ENERO | DIBUJO: queda una miga; tú le clavas una velita con el rótulo «ENERO» | GIRO |
+| 6 | narrador | [proudly] Y para mí… esto. | ENERO | DIBUJO: queda una miga; tú le clavas una velita con el rótulo «ENERO» | GIRO |
 | 7 | narrador | [sighs] …Ni la miga. | Contenido informativo, no es asesoramiento financiero | DIBUJO: vas a soplar… y las uñas moradas de la Tía Chuy entran por la ventana y se llevan la miga con todo y velita | CIERRE · CALLBACK |
 
 - **Hipótesis:** H50 («Espera al final» en el fotograma 0) + H19 + H28 (sin lección). Contraste con los clones del
