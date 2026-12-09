@@ -1,0 +1,32 @@
+{
+ "modelo": "eleven_v3",
+ "voz": "YKUjKbMlejgvkOZlnnvt",
+ "reparto": {
+  "narrador": "narrador",
+  "narradora": "j7e3J6ksqsziQcIGyAWI"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[dramatic] Última hora: el INEGI acaba de publicar la inflación de noviembre. Tres punto ochenta y ocho por ciento."
+  },
+  {
+   "id": "culpables",
+   "personaje": "narradora",
+   "texto": "[serious] Los expertos señalan a los culpables: la luz… y el jitomate."
+  },
+  {
+   "id": "quincena",
+   "texto": "[deadpan] Mientras tanto, en tu quincena…"
+  },
+  {
+   "id": "analistas",
+   "personaje": "narradora",
+   "texto": "[sarcastic] Los analistas siguen sin explicar por qué el dinero se acaba el día tres."
+  },
+  {
+   "id": "cierre",
+   "texto": "[whispers] Si el jitomate sube, tú lo notas. Si el INEGI lo dice, también."
+  }
+ ]
+}

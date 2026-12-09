@@ -537,6 +537,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-09"
+  },
+  {
+   "id": "W50-19",
+   "estilo": "noticiero",
+   "formato": "noticiero de mentira",
+   "cierre": "remate",
+   "pista": "tech-synthpop.mp3",
+   "tema": "mexico",
+   "materia": "finanzas",
+   "leccion": "no",
+   "cta": "no",
+   "fecha": "2026-12-09"
   }
  ]
 }

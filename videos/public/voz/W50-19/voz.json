@@ -1,0 +1,361 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "YKUjKbMlejgvkOZlnnvt",
+ "reparto": {
+  "narrador": "narrador",
+  "narradora": "j7e3J6ksqsziQcIGyAWI"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Última hora: el INEGI acaba de publicar la inflación de noviembre. Tres punto ochenta y ocho por ciento.",
+   "archivo": "hook.mp3",
+   "segundos": 5.720816,
+   "palabras": [
+    {
+     "t": "Última",
+     "inicio": 0.144,
+     "fin": 0.4
+    },
+    {
+     "t": "hora:",
+     "inicio": 0.448,
+     "fin": 0.96
+    },
+    {
+     "t": "el",
+     "inicio": 0.987,
+     "fin": 1.04
+    },
+    {
+     "t": "INEGI",
+     "inicio": 1.093,
+     "fin": 1.44
+    },
+    {
+     "t": "acaba",
+     "inicio": 1.493,
+     "fin": 1.68
+    },
+    {
+     "t": "de",
+     "inicio": 1.707,
+     "fin": 1.76
+    },
+    {
+     "t": "publicar",
+     "inicio": 1.817,
+     "fin": 2.24
+    },
+    {
+     "t": "la",
+     "inicio": 2.267,
+     "fin": 2.32
+    },
+    {
+     "t": "inflación",
+     "inicio": 2.368,
+     "fin": 2.8
+    },
+    {
+     "t": "de",
+     "inicio": 2.827,
+     "fin": 2.88
+    },
+    {
+     "t": "noviembre.",
+     "inicio": 2.92,
+     "fin": 3.44
+    },
+    {
+     "t": "Tres",
+     "inicio": 3.6,
+     "fin": 3.84
+    },
+    {
+     "t": "punto",
+     "inicio": 3.893,
+     "fin": 4.16
+    },
+    {
+     "t": "ochenta",
+     "inicio": 4.2,
+     "fin": 4.48
+    },
+    {
+     "t": "y",
+     "inicio": 4.52,
+     "fin": 4.56
+    },
+    {
+     "t": "ocho",
+     "inicio": 4.64,
+     "fin": 4.8
+    },
+    {
+     "t": "por",
+     "inicio": 4.84,
+     "fin": 4.96
+    },
+    {
+     "t": "ciento.",
+     "inicio": 5.04,
+     "fin": 5.68
+    }
+   ]
+  },
+  {
+   "id": "culpables",
+   "personaje": "narradora",
+   "texto": "Los expertos señalan a los culpables: la luz… y el jitomate.",
+   "archivo": "culpables.mp3",
+   "segundos": 5.146122,
+   "palabras": [
+    {
+     "t": "Los",
+     "inicio": 0.195,
+     "fin": 0.24
+    },
+    {
+     "t": "expertos",
+     "inicio": 0.309,
+     "fin": 0.8
+    },
+    {
+     "t": "señalan",
+     "inicio": 0.88,
+     "fin": 1.28
+    },
+    {
+     "t": "a",
+     "inicio": 1.32,
+     "fin": 1.36
+    },
+    {
+     "t": "los",
+     "inicio": 1.4,
+     "fin": 1.52
+    },
+    {
+     "t": "culpables:",
+     "inicio": 1.568,
+     "fin": 2.6
+    },
+    {
+     "t": "la",
+     "inicio": 2.72,
+     "fin": 2.96
+    },
+    {
+     "t": "luz…",
+     "inicio": 3.08,
+     "fin": 3.92
+    },
+    {
+     "t": "y",
+     "inicio": 4.04,
+     "fin": 4.16
+    },
+    {
+     "t": "el",
+     "inicio": 4.213,
+     "fin": 4.32
+    },
+    {
+     "t": "jitomate.",
+     "inicio": 4.4,
+     "fin": 5.12
+    }
+   ]
+  },
+  {
+   "id": "quincena",
+   "personaje": "narrador",
+   "texto": "Mientras tanto, en tu quincena…",
+   "archivo": "quincena.mp3",
+   "segundos": 2.272653,
+   "palabras": [
+    {
+     "t": "Mientras",
+     "inicio": 0.15,
+     "fin": 0.56
+    },
+    {
+     "t": "tanto,",
+     "inicio": 0.627,
+     "fin": 1.2
+    },
+    {
+     "t": "en",
+     "inicio": 1.253,
+     "fin": 1.36
+    },
+    {
+     "t": "tu",
+     "inicio": 1.413,
+     "fin": 1.52
+    },
+    {
+     "t": "quincena…",
+     "inicio": 1.573,
+     "fin": 2.24
+    }
+   ]
+  },
+  {
+   "id": "analistas",
+   "personaje": "narradora",
+   "texto": "Los analistas siguen sin explicar por qué el dinero se acaba el día tres.",
+   "archivo": "analistas.mp3",
+   "segundos": 4.127347,
+   "palabras": [
+    {
+     "t": "Los",
+     "inicio": 0.216,
+     "fin": 0.24
+    },
+    {
+     "t": "analistas",
+     "inicio": 0.304,
+     "fin": 0.96
+    },
+    {
+     "t": "siguen",
+     "inicio": 1,
+     "fin": 1.28
+    },
+    {
+     "t": "sin",
+     "inicio": 1.32,
+     "fin": 1.44
+    },
+    {
+     "t": "explicar",
+     "inicio": 1.497,
+     "fin": 2
+    },
+    {
+     "t": "por",
+     "inicio": 2.04,
+     "fin": 2.16
+    },
+    {
+     "t": "qué",
+     "inicio": 2.2,
+     "fin": 2.32
+    },
+    {
+     "t": "el",
+     "inicio": 2.347,
+     "fin": 2.4
+    },
+    {
+     "t": "dinero",
+     "inicio": 2.457,
+     "fin": 2.8
+    },
+    {
+     "t": "se",
+     "inicio": 2.853,
+     "fin": 2.96
+    },
+    {
+     "t": "acaba",
+     "inicio": 3.04,
+     "fin": 3.28
+    },
+    {
+     "t": "el",
+     "inicio": 3.307,
+     "fin": 3.36
+    },
+    {
+     "t": "día",
+     "inicio": 3.42,
+     "fin": 3.6
+    },
+    {
+     "t": "tres.",
+     "inicio": 3.68,
+     "fin": 4.08
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "texto": "Si el jitomate sube, tú lo notas. Si el INEGI lo dice, también.",
+   "archivo": "cierre.mp3",
+   "segundos": 4.597551,
+   "palabras": [
+    {
+     "t": "Si",
+     "inicio": 0.069,
+     "fin": 0.08
+    },
+    {
+     "t": "el",
+     "inicio": 0.107,
+     "fin": 0.16
+    },
+    {
+     "t": "jitomate",
+     "inicio": 0.22,
+     "fin": 0.72
+    },
+    {
+     "t": "sube,",
+     "inicio": 0.8,
+     "fin": 1.52
+    },
+    {
+     "t": "tú",
+     "inicio": 1.573,
+     "fin": 1.68
+    },
+    {
+     "t": "lo",
+     "inicio": 1.707,
+     "fin": 1.76
+    },
+    {
+     "t": "notas.",
+     "inicio": 1.84,
+     "fin": 2.8
+    },
+    {
+     "t": "Si",
+     "inicio": 2.827,
+     "fin": 2.88
+    },
+    {
+     "t": "el",
+     "inicio": 2.907,
+     "fin": 2.96
+    },
+    {
+     "t": "INEGI",
+     "inicio": 3.013,
+     "fin": 3.28
+    },
+    {
+     "t": "lo",
+     "inicio": 3.333,
+     "fin": 3.44
+    },
+    {
+     "t": "dice,",
+     "inicio": 3.504,
+     "fin": 4.08
+    },
+    {
+     "t": "también.",
+     "inicio": 4.14,
+     "fin": 4.56
+    }
+   ]
+  }
+ ]
+}
