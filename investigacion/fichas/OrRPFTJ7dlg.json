@@ -1,0 +1,110 @@
+{
+ "id": "OrRPFTJ7dlg",
+ "url": "https://www.youtube.com/shorts/OrRPFTJ7dlg",
+ "fuente": "gemini",
+ "titulo": "POV: GTA 6 Animations",
+ "canal": "Radoukens",
+ "vistas": 8583653,
+ "ratio": 4.1,
+ "duracion_s": 21,
+ "formato": "otro",
+ "nicho": "Gaming / Humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto superior 'POV: recreating GTA VI Animations' mientras un hombre forcejea físicamente en un pasillo intentando robar una silla.",
+  "tecnica": "In media res con alta energía física y temática viral de tendencia.",
+  "por_que_engancha": "Genera curiosidad inmediata por ver cómo replicará la física absurda de videojuegos en la vida real."
+ },
+ "segundo_gancho": "Corte al clip real del juego a los 3s, confirmando la precisión de la parodia.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Sujeto forcejea cómicamente y expulsa a alguien de un taburete.",
+   "tecnica_visual": "Cámara fija vertical en plano general, actuación exagerada."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Clip de GTA V robando un scooter de movilidad eléctrica.",
+   "tecnica_visual": "Gameplay directo en tercera persona."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 10,
+   "que_se_ve": "Sujeto intenta recoger un paquete del suelo, levita y vibra en el aire como un bug.",
+   "tecnica_visual": "Efecto de salto congelado/vibración simulando glitch."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 12,
+   "que_se_ve": "Clip de gameplay donde el personaje sufre un glitch similar con una caja.",
+   "tecnica_visual": "Gameplay acelerado con cámara cenital/perspectiva."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 16,
+   "que_se_ve": "Sujeto ve un peluche de Pikachu y en vez de acariciarlo le da una patada.",
+   "tecnica_visual": "Corte de acción con remate cómico físico."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 21,
+   "que_se_ve": "Streamer jugando GTA intentando acariciar un animal y pateándolo por error.",
+   "tecnica_visual": "Picture-in-picture con webcam y gameplay."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Estructura binaria repetitiva: sketch IRL corto seguido del clip original como remate explicativo."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "La recreación física del glitch flotando en el marco de la puerta desafiando la física de forma convincente."
+ },
+ "cierre": {
+  "tipo": "Corte abrupto tras el grito del streamer al patear el perro.",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Texto centrado superior con fondo translúcido y emojis temáticos.",
+  "animacion": "Estático con actualización de subtítulo por sección ('Stealing', 'Glitching', 'Petting').",
+  "subtitulos": "Sin subtítulos de voz hablada, solo rótulos temáticos."
+ },
+ "color_y_luz": "Luz doméstica plana en los sketches e iluminación saturada de videojuegos en las referencias.",
+ "camara_y_transiciones": [
+  "Cámara fija en trípode para sketches",
+  "Corte directo seco entre vida real y juego"
+ ],
+ "efectos": [
+  "Levitación/salto sostenido con apoyo disimulado",
+  "Temblores mecánicos corporales para simular bugs de colisión"
+ ],
+ "graficos_y_datos": "Rótulo superior contextual estilo meme 'POV:'.",
+ "sonido": {
+  "voz": "Exclamaciones exageradas del actor y gritos del streamer.",
+  "musica": "Sin música de fondo constante.",
+  "efectos_sonido": [
+   "SFX cómico 'Damn' de meme",
+   "Sonidos de gameplay integrados"
+  ],
+  "mezcla": "Volumen alto, enfocado en remates de comedia."
+ },
+ "que_lo_hace_premium": [
+  "Excelente timing cómico gestual",
+  "Correspondencia visual exacta entre la acción real y el clip del videojuego"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Estructura de comparación secuencial 'Expectativa vs Realidad'",
+   "como_hacerlo_en_codigo": "Alternar dos componentes en la línea de tiempo usando 'Series.Sequence': el primero muestra una animación financiera simulando un error común (ej. pánico bursátil) y el segundo muestra el dato estadístico real de mercado como remate."
+  },
+  {
+   "tecnica": "Glitch/Shake simulado en UI",
+   "como_hacerlo_en_codigo": "Aplicar un transform con offset aleatorio usando 'Math.sin(frame) * factor' combinado con interpolación de opacidad o escala rápida para enfatizar errores en presupuestos o caídas de saldo."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un formato 'Expectativa vs Realidad de las Finanzas': recrear con un personaje animado 3D torpe un error financiero absurdo (ej. gastar todo en rebajas creyendo que 'ahorró dinero') y contrastarlo inmediatamente con una tarjeta gráfica de flujo de caja real mostrando la pérdida neta."
+}

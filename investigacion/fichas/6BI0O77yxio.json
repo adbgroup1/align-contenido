@@ -1,0 +1,102 @@
+{
+ "id": "6BI0O77yxio",
+ "url": "https://www.youtube.com/shorts/6BI0O77yxio",
+ "fuente": "gemini",
+ "titulo": "When your childhood friend turns out to be.. #roblox #robloxanimation",
+ "canal": "YourNoobDude",
+ "vistas": 23763810,
+ "ratio": 36.5,
+ "duracion_s": 19.33,
+ "formato": "otro",
+ "nicho": "Gaming / Animación Roblox / Meme",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto 'When your childhood friend turns out to be...' con personaje corriendo y flash forwards de su amigo de la infancia.",
+  "tecnica": "Curiosity gap con narrativa de revelación y cortes rápidos al ritmo del beat.",
+  "por_que_engancha": "Plantea una premisa intrigante incompleta sincronizada con música enérgica."
+ },
+ "segundo_gancho": "Corte a una publicación de Instagram que data de 6 años atrás antes de revelar la identidad actual.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4.5,
+   "que_se_ve": "Secuencia inicial con recuerdos de infancia y poses divertidas entre dos amigos Roblox.",
+   "tecnica_visual": "Cortes rítmicos acelerados con zoom punches sincronizados al beat."
+  },
+  {
+   "desde_s": 4.5,
+   "hasta_s": 8.5,
+   "que_se_ve": "Montaje de recuerdos: jugando a caballito, compartiendo comida y empujando a la piscina.",
+   "tecnica_visual": "Montaje rápido con partículas flotantes y cambios rápidos de set."
+  },
+  {
+   "desde_s": 8.5,
+   "hasta_s": 10,
+   "que_se_ve": "Mano sosteniendo un teléfono con foto antigua en Instagram y transición con texto 'a GIRL'.",
+   "tecnica_visual": "Mockup 3D de smartphone con revelación de texto mediante bounce."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 19.33,
+   "que_se_ve": "Revelación del personaje femenino bailando con gafas de sol; reacción en shock del protagonista.",
+   "tecnica_visual": "Animación de baile sincronizada, freeze/shock face meme y zooms dramáticos."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 1.6,
+  "comentario": "Rápido al inicio para establecer contexto con música, más pausado en el desenlace para enfatizar el chiste."
+ },
+ "momento_wow": {
+  "segundo": 9.8,
+  "que_pasa": "Aparece la palabra 'a GIRL' y el personaje femenino empieza a bailar con estilo frente al amigo atónito."
+ },
+ "cierre": {
+  "tipo": "Cierre humorístico con zoom a la cara del personaje.",
+  "hace_bucle": false,
+  "cta": "Marca de agua fija @YourNoobDude."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada con contorno negro y texto destacado en degradado morado.",
+  "animacion": "Aparición fija con pop para la palabra clave.",
+  "subtitulos": "Texto superior estático durante el video."
+ },
+ "color_y_luz": "Iluminación 3D natural diurna, paleta vibrante típica de Roblox, toques de bloom suave.",
+ "camara_y_transiciones": [
+  "Zooms dinámicos sincronizados con la percusión",
+  "Cortes directos rápidos en los recuerdos",
+  "Plano detalle del mockup de teléfono",
+  "Paneo dinámico siguiendo el baile"
+ ],
+ "efectos": [
+  "Partículas de hojas/sakura flotando",
+  "Efecto de impacto (camera shake ligero)",
+  "Profundidad de campo y blur en transiciones"
+ ],
+ "graficos_y_datos": "Mockup interactivo de interfaz de feed de Instagram en pantalla de smartphone.",
+ "sonido": {
+  "voz": "Voz musicalizada ('My milkshake brings all the boys to the yard / Damn right, it's better than yours').",
+  "musica": "Remix rítmico urbano con beat marcado.",
+  "efectos_sonido": [
+   "Splash de piscina",
+   "Whoosh de transición"
+  ],
+  "mezcla": "Música predominante que guía el tempo visual."
+ },
+ "que_lo_hace_premium": [
+  "Animación fluida de personajes que supera la rigidez básica de Roblox.",
+  "Sincronización milimétrica entre cortes de cámara y beats del audio.",
+  "Integración realista de UI de app móvil dentro del entorno 3D."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Montaje rítmico con frame-sync",
+   "como_hacerlo_en_codigo": "Calcular los frames exactos con useCurrentFrame() y 배열 de timestamps del audio; alternar componentes de escena con interpolaciones de escala spring() en cada beat."
+  },
+  {
+   "tecnica": "Mockup de smartphone en perspectiva 3D",
+   "como_hacerlo_en_codigo": "Crear un contenedor con CSS 3D transform (rotateX, rotateY, perspective) que envuelva un feed de finanzas interactivo animando scroll con interpolate()."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el meme a finanzas: 'When your high school friend turns out to be... financially free at 25'. Mostrar recuerdos de malas decisiones financieras del pasado y contrastar con un panel moderno de inversiones automatizadas."
+}

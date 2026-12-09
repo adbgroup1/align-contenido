@@ -1,0 +1,99 @@
+{
+ "id": "syzIEMBT6DI",
+ "url": "https://www.youtube.com/shorts/syzIEMBT6DI",
+ "fuente": "gemini",
+ "titulo": "When you meet your bro after 10 years #roblox #robloxanimation",
+ "canal": "YourNoobDude",
+ "vistas": 7295960,
+ "ratio": 11.2,
+ "duracion_s": 22,
+ "formato": "otro",
+ "nicho": "Gaming / Animación Roblox / Memes",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto superior 'When you meet your Bro after 10 years' mientras el personaje juega videojuegos y la cámara hace paneo hacia una foto nostálgica.",
+  "tecnica": "Planteamiento de premisa meme con narrativa rápida y corte musical rítmico.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el giro cómico tras una separación de 10 años."
+ },
+ "segundo_gancho": "A los 3-4 segundos aparece un personaje inesperado saludando, cambiando la expectativa dramática a comedia absurda.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Personaje jugando en el sofá y paneo hacia foto enmarcada de dos amigos.",
+   "tecnica_visual": "Paneo de cámara 3D y cambio de encuadre en plano corto."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 10,
+   "que_se_ve": "Aparición de personajes, entrega de regalo de Navidad y reacción de shock cómico con zoom.",
+   "tecnica_visual": "Jump cuts rápidos al ritmo musical con caras exageradas (anime meme faces)."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 15,
+   "que_se_ve": "Flashback o contraste bailando en la escuela con chicas coreografiadas.",
+   "tecnica_visual": "Plano medio exterior con animación de baile sincronizado y paneo lateral."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 22,
+   "que_se_ve": "Cena familiar incómoda con babero, miradas cruzadas y múltiples cambios de caras deformadas.",
+   "tecnica_visual": "Montaje en plano y contraplano veloz con morphing facial cómico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 1.38,
+  "comentario": "Montaje ultra picado sincronizado al beat; mantiene al espectador enganchado mediante micro-reacciones constantes."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "Giro absurdo en la cara del protagonista con manos en la cabeza y expresión grotesca animada."
+ },
+ "cierre": {
+  "tipo": "Corte abrupto en plano de reacción cómica.",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito, solo marca de agua @YourNoobDude."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada blanca con borde negro (estilo meme/TikTok).",
+  "animacion": "Estática en la parte superior.",
+  "subtitulos": "No incluye subtítulos de diálogo, solo el título principal."
+ },
+ "color_y_luz": "Iluminación plana estándar de Roblox Studio, paleta cálida en interiores y saturada en exteriores.",
+ "camara_y_transiciones": [
+  "Cortes directos al ritmo del bombo/bajo",
+  "Paneos rápidos tipo whip pan",
+  "Primeros planos agresivos para rematar chistes"
+ ],
+ "efectos": [
+  "Texturas faciales cambiantes por frame",
+  "Zoom in repentino de impacto cómico"
+ ],
+ "graficos_y_datos": "Ninguno, contenido puramente narrativo en 3D.",
+ "sonido": {
+  "voz": "Sin locución, solo tema musical con voces de fondo y sampleos rítmicos.",
+  "musica": "Pista estilo pop/hip-hop rítmica con cortes marcados que guían la edición.",
+  "efectos_sonido": [
+   "No contiene SFX adicionales notables, todo el timing recae en el beat musical."
+  ],
+  "mezcla": "Música centrada a volumen total constante."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización milimétrica entre la animación y el tempo musical",
+  "Uso de expresiones faciales anime muy contrastadas para amplificar el humor",
+  "Narrativa visual clara sin necesidad de una sola línea de diálogo"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Cortes rítmicos en beat drops (Fast Cross-Cutting)",
+   "como_hacerlo_en_codigo": "Calcular los frames por beat (tempo BPM convertido a fps) y usar <Series.Sequence durationInFrames={beatLength}> alternando componentes de escena."
+  },
+  {
+   "tecnica": "Cambio de textura o expresión instantánea (Meme Face Switch)",
+   "como_hacerlo_en_codigo": "Controlar el source de una imagen o modelo con useCurrentFrame(): `const face = frame > shockFrame ? 'shocked.png' : 'normal.png'`."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar el ritmo de planos y contraplanos de 1 segundo para mostrar el shock de comparar dos estilos de ahorro: cara de calma ahorrando a interés compuesto versus cara de pánico al ver las deudas con zoom agresivo al compás del beat."
+}

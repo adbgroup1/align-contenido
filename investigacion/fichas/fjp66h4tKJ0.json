@@ -1,0 +1,108 @@
+{
+ "id": "fjp66h4tKJ0",
+ "url": "https://www.youtube.com/shorts/fjp66h4tKJ0",
+ "fuente": "gemini",
+ "titulo": "Poor father mouse saves every coin to buy glasses for his family! II PART 2 II",
+ "canal": "Kanshi Khunte",
+ "vistas": 12089082,
+ "ratio": 10.2,
+ "duracion_s": 58,
+ "formato": "otro",
+ "nicho": "Storytelling emotivo y animación narrativa",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto superior contextualizando el sacrificio de un padre topo mientras cuenta monedas frente a un óptico.",
+  "tecnica": "Curiosidad emocional y empatía inmediata mediante storytelling de sacrificio.",
+  "por_que_engancha": "Genera compasión instantánea al contrastar la fragilidad del personaje con su esfuerzo económico."
+ },
+ "segundo_gancho": "A los 10s se revela su duro trabajo: recibir golpes en un juego de feria para ganar dinero.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 9,
+   "que_se_ve": "El topo intenta pagar unas gafas con pocas monedas y no le alcanza.",
+   "tecnica_visual": "Planos y contraplanos cinematográficos con profundidad de campo reducida."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 23,
+   "que_se_ve": "Trabaja como topo en un juego de feria recibiendo martillazos; ahorra cada moneda en un frasco.",
+   "tecnica_visual": "Montaje paralelo narrativo que explica el origen del dinero y el costo físico."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 34,
+   "que_se_ve": "Regresa herido con el dinero completo a la óptica y recibe el estuche con las gafas.",
+   "tecnica_visual": "Encuadre dramático del rostro lastimado contrastado con la entrega del objeto."
+  },
+  {
+   "desde_s": 34,
+   "hasta_s": 49,
+   "que_se_ve": "Llega a casa y le coloca las gafas a su hijo, quien finalmente puede leer con nitidez.",
+   "tecnica_visual": "POV subjetivo a través del lente borroso a nítido con efecto de refracción."
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 58,
+   "que_se_ve": "El hijo acaricia la herida del padre en agradecimiento y ambos se abrazan leyendo juntos.",
+   "tecnica_visual": "Iluminación cálida intimista y cierre emocional reconfortante."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 19,
+  "segundos_por_plano_medio": 3.05,
+  "comentario": "Pausa narrativa cinematográfica sincronizada con la progresión armónica de la música."
+ },
+ "momento_wow": {
+  "segundo": 44,
+  "que_pasa": "Transición subjetiva donde el espectador ve a través de la lente cómo las letras borrosas cobran nitidez."
+ },
+ "cierre": {
+  "tipo": "Clímax emocional con abrazo familiar",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito; foco 100% en retención y compartibilidad emocional."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif condensada simple en franja fija superior",
+  "animacion": "Estática",
+  "subtitulos": "No contiene subtítulos dinámicos; solo titular contextual superior."
+ },
+ "color_y_luz": "Contraste entre tonos fríos/oscuros durante el trabajo y paleta ámbar cálida hogareña al final.",
+ "camara_y_transiciones": [
+  "Cortes directos al ritmo de compases musicales",
+  "Primeros planos con desenfoque de fondo",
+  "Punto de vista (POV) óptico a través de lentes"
+ ],
+ "efectos": [
+  "Profundidad de campo y bokeh",
+  "Desenfoque gaussiano para simular miopía",
+  "Efecto de refracción y aumento de lente"
+ ],
+ "graficos_y_datos": "No aplica gráficos numéricos directos; la narrativa visual comunica ahorro y coste.",
+ "sonido": {
+  "voz": "Voz en off mínima tipo audio trend decorativo en el tercio final",
+  "musica": "Banda sonora instrumental emotiva con crescendo melódico",
+  "efectos_sonido": [
+   "Campanilla de mostrador",
+   "Monedas cayendo",
+   "Foley sutil de pasos y cristales"
+  ],
+  "mezcla": "Música predominante en primer plano con efectos diegéticos sincronizados."
+ },
+ "que_lo_hace_premium": [
+  "Renderizado 3D con texturas fotorrealistas de pelaje e iluminación volumétrica",
+  "Arco narrativo clásico concentrado en menos de un minuto",
+  "Excelente uso del POV para transmitir el beneficio directo de la compra"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto de lente graduada (Miopía a Nitidez)",
+   "como_hacerlo_en_codigo": "Animar `filter: blur(${interpolate(...)})` sincronizado con una máscara circular SVG con escala y borde refractivo."
+  },
+  {
+   "tecnica": "Contador de ahorro en tarro",
+   "como_hacerlo_en_codigo": "Mapear un array de monedas cayendo con `spring()` dentro de un contenedor SVG translúcido con incremento numérico."
+  }
+ ],
+ "idea_para_ALIGN": "Narrar el esfuerzo del ahorro invisible: mostrar cómo pequeños sacrificios diarios de inversión cambian radicalmente el futuro de la familia, usando la metáfora visual de 'ponerse las gafas' para ver claro el patrimonio a largo plazo."
+}

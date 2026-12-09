@@ -1,0 +1,95 @@
+{
+ "id": "0CSCZbTyZp8",
+ "url": "https://www.youtube.com/shorts/0CSCZbTyZp8",
+ "fuente": "gemini",
+ "titulo": "Learning Spanish 😎 Orig: @MeloLingo  (Animation Meme) Anim: Thatry_Guy #shorts",
+ "canal": "Nutshell Animations",
+ "vistas": 10137142,
+ "ratio": 0.9,
+ "duracion_s": 27,
+ "formato": "motion sin cara",
+ "nicho": "Educación de idiomas y entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Encabezado 'LEARNING SPANISH' con personaje animado respondiendo palabras a ritmo rápido de hip-hop.",
+  "tecnica": "Call-and-response acelerado con beat musical marcado.",
+  "por_que_engancha": "Genera curiosidad inmediata y establece un ritmo de dopamina alto con cortes rápidos por palabra."
+ },
+ "segundo_gancho": "A los 13s dice 'Try this...', elevando el reto al combinar todas las palabras aprendidas en una sola frase.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 13,
+   "que_se_ve": "Secuencia rápida de palabras en inglés/español ilustradas con gags visuales del stickman.",
+   "tecnica_visual": "Cortes al golpe de caja/bombo con micro-animaciones lineales y cambios de expresión."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 20,
+   "que_se_ve": "Construcción de la frase larga en inglés mientras baja una araña animada sobre un fondo montañoso.",
+   "tecnica_visual": "Pausa rítmica y animación lineal continua descendente para generar anticipación."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 27,
+   "que_se_ve": "Stickman cantando en un micrófono con gafas de sol, fondos de color pulsando al compás del rap.",
+   "tecnica_visual": "Sincronización labial/baile en bucle con flashes de fondo por cada compás del trabalenguas."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 1.7,
+  "comentario": "Ultra acelerado en la primera mitad, respiro de setup en medio y clímax musical ultra sincopado al final."
+ },
+ "momento_wow": {
+  "segundo": 21,
+  "que_pasa": "El cambio de tono a modo videoclip musical/rap fluido recitando el trabalenguas completo con beat drop."
+ },
+ "cierre": {
+  "tipo": "Remate rítmico musical",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold y condensada, roja para encabezado y negra para subtítulos.",
+  "animacion": "Pop instantáneo al corte de voz.",
+  "subtitulos": "Fijos en la parte superior, alternando pregunta y respuesta."
+ },
+ "color_y_luz": "Predominio de blanco y negro minimalista en la intro; colores pastel dinámicos en flashes durante el clímax.",
+ "camara_y_transiciones": [
+  "Cortes directos al beat",
+  "Zoom in sutil en remates",
+  "Paneo vertical descendente continuo"
+ ],
+ "efectos": [
+  "Líneas de movimiento dibujadas a mano",
+  "Flashes de color estroboscópicos sincronizados con la percusión",
+  "Deformaciones elásticas (squash & stretch)"
+ ],
+ "graficos_y_datos": "Minimalismo gráfico basado en doodle 2D y un mapa vectorizado simple de España.",
+ "sonido": {
+  "voz": "Voz masculina profunda y rítmica estilo MC/rapero.",
+  "musica": "Boom-bap lo-fi clásico que evoluciona a un beat dinámico.",
+  "efectos_sonido": [
+   "Whoosh de movimiento",
+   "Sonido de impacto de flecha"
+  ],
+  "mezcla": "Voz al frente, beat con pegada en frecuencias bajas marcando cada corte visual."
+ },
+ "que_lo_hace_premium": [
+  "Sincronía milimétrica entre animación, rima fonética y beat musical.",
+  "Estructura pedagógica disfrazada de meme musical ultra compartible.",
+  "Animación expresiva con economía extrema de trazos."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Cambio de escena sincronizado por beat (BPM)",
+   "como_hacerlo_en_codigo": "Calcular los frames por beat con (fps * 60) / bpm y alternar componentes de escena mediante un índice derivado de Math.floor(frame / framesPerBeat)."
+  },
+  {
+   "tecnica": "Fondo que cambia de color por compás",
+   "como_hacerlo_en_codigo": "Crear un array de colores y mapear frame % framesPerBeat === 0 para ciclar el color de fondo usando interpolateColors de Remotion."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar términos confusos que suenan parecido (ej. TAE, TIN, IPC, IBEX) en una ronda rápida y cerrar con un rap/rimas ultra fluidas explicando cómo interactúan en una inversión."
+}

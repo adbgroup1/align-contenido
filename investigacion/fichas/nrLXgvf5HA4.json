@@ -1,0 +1,110 @@
+{
+ "id": "nrLXgvf5HA4",
+ "url": "https://www.youtube.com/shorts/nrLXgvf5HA4",
+ "fuente": "gemini",
+ "titulo": "Grandpa and grandma old belongings.. #roblox #robloxanimation",
+ "canal": "YourNoobDude",
+ "vistas": 13251198,
+ "ratio": 20.4,
+ "duracion_s": 22.6,
+ "formato": "otro",
+ "nicho": "Animación 3D / Memes / Entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto 'Grandma and grandpa old belongings' mientras el personaje explora la casa y entra al garaje.",
+  "tecnica": "Curiosidad por descubrimiento de objetos antiguos.",
+  "por_que_engancha": "Genera intriga inmediata sobre el pasado oculto de los abuelos."
+ },
+ "segundo_gancho": "Corte rápido al abuelo en moto haciendo trucos con música pop enérgica.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Protagonista recorre la casa, ve al abuelo durmiendo y entra al garaje.",
+   "tecnica_visual": "Cámara en tercera persona y corte seco hacia la puerta."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 11,
+   "que_se_ve": "Flashback cinemático del abuelo joven en moto haciendo acrobacias.",
+   "tecnica_visual": "Ángulos dinámicos de cámara, cámara lenta y rotación 3D."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 14,
+   "que_se_ve": "El nieto emocionado sobre la moto encontrada en el garaje.",
+   "tecnica_visual": "Corte cómico de vuelta a la realidad."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 16,
+   "que_se_ve": "Caja con una bufanda vieja junto a la abuela en el presente.",
+   "tecnica_visual": "Transición de objeto que detona el siguiente recuerdo."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 21,
+   "que_se_ve": "Flashback nevado de la abuela joven siendo recogida por el abuelo.",
+   "tecnica_visual": "Partículas de nieve, etalonaje frío y movimiento de cámara vehicular."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 22.6,
+   "que_se_ve": "Primer plano del nieto con cara de meme exagerada.",
+   "tecnica_visual": "Zoom punch-in y textura de rostro cómico 2D sobre modelo 3D."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 11,
+  "segundos_por_plano_medio": 2.05,
+  "comentario": "Pacing rápido con alternancia constante entre presente mundano y pasado idealizado sincronizado con la música."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "El abuelo hace un salto acrobático en la moto mirando fijamente a la cámara."
+ },
+ "cierre": {
+  "tipo": "Gag visual / Cara de meme",
+  "hace_bucle": false,
+  "cta": "Ninguno explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada estilo cómic con borde negro.",
+  "animacion": "Estática superpuesta en pantalla.",
+  "subtitulos": "Texto temático fijo en la parte superior ('Grandma and grandpa old belongings')."
+ },
+ "color_y_luz": "Contraste entre interiores cálidos y neutros del presente versus flashbacks estilizados con iluminación fría y nieve.",
+ "camara_y_transiciones": [
+  "Cortes secos al ritmo del beat",
+  "Seguimiento vehicular dinámico",
+  "Zoom digital rápido en el remate final"
+ ],
+ "efectos": [
+  "Sistema de partículas de nieve",
+  "Motion blur simulado en vehículos",
+  "Sustitución de textura facial para gag humorístico"
+ ],
+ "graficos_y_datos": "Ninguno.",
+ "sonido": {
+  "voz": "Pista musical cantada (versión acelerada de Sia - Snowman).",
+  "musica": "Pop melódico acelerado con percusión marcada.",
+  "efectos_sonido": [],
+  "mezcla": "Música en primer plano continuo guiando toda la narrativa."
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D fluida y expresiva de personajes tipo bloque.",
+  "Composición cinematográfica en escenas de acción.",
+  "Excelente timing del gag entre fantasía y realidad."
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Transición temporal pasado/presente detonada por objeto",
+   "como_hacerlo_en_codigo": "Renderizar un componente 2D/3D del activo financiero (ej. una libreta de ahorros vieja) con `interpolate` de escala; al llegar al pico, disparar un corte que cambie el layout de colores sepia a modernos usando variables de estado sincronizadas con `frame`."
+  },
+  {
+   "tecnica": "Punch-in cómico en remate",
+   "como_hacerlo_en_codigo": "Calcular `transform: scale(...)` mediante `spring` en los últimos 20 frames sobre el elemento del avatar para enfatizar la sorpresa o error financiero."
+  }
+ ],
+ "idea_para_ALIGN": "Mostrar a un joven encontrando un extracto bancario de los abuelos de los años 80: corte a flashback épico del abuelo invirtiendo agresivamente en fondos indexados mientras otros gastaban, volviendo al presente al ver el patrimonio acumulado actual."
+}

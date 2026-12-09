@@ -1,0 +1,125 @@
+{
+ "id": "mmFAyjVa5nk",
+ "url": "https://www.youtube.com/shorts/mmFAyjVa5nk",
+ "fuente": "gemini",
+ "titulo": "POV: GTA 4 Animations",
+ "canal": "Radoukens",
+ "vistas": 7903606,
+ "ratio": 3.8,
+ "duracion_s": 28.5,
+ "formato": "otro",
+ "nicho": "Gaming y comedia",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto superior 'POV: recreating GTA IV Animations - Firing' con el creador sacudiéndose frenéticamente en llamas imaginarias.",
+  "tecnica": "Acción física de alta energía inmediata con premisa clara.",
+  "por_que_engancha": "Genera curiosidad instantánea al comparar la torpe física ragdoll de un videojuego clásico con la vida real."
+ },
+ "segundo_gancho": "Corte rápido al clip original del videojuego confirmando la fidelidad de la parodia.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2.5,
+   "que_se_ve": "Creador sacudiéndose simulando estar quemándose en GTA IV.",
+   "tecnica_visual": "Plano fijo con actuación física exagerada y título superior fijo."
+  },
+  {
+   "desde_s": 2.5,
+   "hasta_s": 6.5,
+   "que_se_ve": "Clip original de Niko Bellic prendido fuego en un tejado.",
+   "tecnica_visual": "Gameplay directo verticalizado."
+  },
+  {
+   "desde_s": 6.5,
+   "hasta_s": 11.5,
+   "que_se_ve": "Creador simulando conducir en un taburete giratorio y cayéndose.",
+   "tecnica_visual": "Slapstick práctico con caída controlada."
+  },
+  {
+   "desde_s": 11.5,
+   "hasta_s": 15.5,
+   "que_se_ve": "Clip del juego saliendo expulsado por el parabrisas contra una barandilla.",
+   "tecnica_visual": "Corte de contraste visual causa-efecto."
+  },
+  {
+   "desde_s": 15.5,
+   "hasta_s": 19.5,
+   "que_se_ve": "Creador caminando, recibiendo un disparo y colapsando en el suelo.",
+   "tecnica_visual": "Parodia de animación de muerte NPC."
+  },
+  {
+   "desde_s": 19.5,
+   "hasta_s": 23.5,
+   "que_se_ve": "Clip del peatón de GTA recibiendo un disparo y cayendo igual.",
+   "tecnica_visual": "Validación cómica de la animación."
+  },
+  {
+   "desde_s": 23.5,
+   "hasta_s": 26.5,
+   "que_se_ve": "Creador apuntando con pistola de juguete y aparece un recorte de coche PNG deslizándose.",
+   "tecnica_visual": "Animación 2D cut-out por encima de acción real."
+  },
+  {
+   "desde_s": 26.5,
+   "hasta_s": 28.5,
+   "que_se_ve": "Clip del policía en GTA atropellado repentinamente en un paso de cebra.",
+   "tecnica_visual": "Corte abrupto con remate humorístico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Estructura A/B fija (humano -> juego) que mantiene un ritmo predecible pero adictivo."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "La caída aparatosa hacia atrás desde el taburete emulando la inercia del parabrisas."
+ },
+ "cierre": {
+  "tipo": "Corte en seco en el remate del último gag.",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif con borde negro grueso y sombra, estilo meme clásico.",
+  "animacion": "Estática, cambia solo la etiqueta temática por bloque.",
+  "subtitulos": "Sin subtítulos hablados, solo títulos superiores contextuales."
+ },
+ "color_y_luz": "Luz interior doméstica simple combinada con la paleta grisácea y desaturada de GTA IV.",
+ "camara_y_transiciones": [
+  "Cámara fija en trípode para la parte real",
+  "Corte directo sin transiciones artificiales"
+ ],
+ "efectos": [
+  "Inserción de imagen recortada de coche deslizándose con interpolación lineal",
+  "Filtros de sonido integrados"
+ ],
+ "graficos_y_datos": "Overlay de texto superior centrado y sticker de coche PNG.",
+ "sonido": {
+  "voz": "Gritos y expresiones vocales del creador superpuestos a voces originales del juego.",
+  "musica": "Sin música de fondo constante; domina el audio ambiental y SFX.",
+  "efectos_sonido": [
+   "Efectos de fuego",
+   "Frenazos y choque",
+   "Disparos de pistola",
+   "Líneas de voz originales de GTA IV"
+  ],
+  "mezcla": "Volumen alto y directo para maximizar el impacto cómico."
+ },
+ "que_lo_hace_premium": [
+  "Precisión milimétrica al imitar el motor de físicas Euphoria",
+  "Sincronización exacta entre la versión real y el metraje del juego",
+  "Economía de recursos con alto valor de entretenimiento"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Estructura Comparativa A/B (Premisa vs Realidad)",
+   "como_hacerlo_en_codigo": "Crear un array de pares `{ real: VideoA, game: VideoB, label: string }` y mapear en `<Series>` alternando cada segmento con un timer sincronizado."
+  },
+  {
+   "tecnica": "Desplazamiento de objeto plano (PNG Car Crash)",
+   "como_hacerlo_en_codigo": "Usar `interpolate(frame, [start, end], [1000, -200])` para trasladar horizontalmente un asset PNG en `<Img />` sobre el canvas."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato 'Expectativa vs Realidad': Mostrar primero un cliché financiero ('Cómo crees que funciona el interés compuesto') con motion graphics idealizados y cortar en seco a la realidad cómica con datos crudos sobre inflación y comisiones."
+}
