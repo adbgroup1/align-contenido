@@ -326,3 +326,5 @@ Son ideas propias: de la referencia solo se toma el patrón.
 *Fuentes: Luzzi Digital, Ciclicko, Kalend (guías de blog; sin carruseles reales de finanzas MX).*
 - **Carruseles:** nada nuevo en estructura. Patrones citados: lista numerada con giro en el último ítem y «mito desmontado» (portada = mito, láminas = datos). Ya los tenemos; no cambian nada.
 - **Creadores MX (plan B, sin ver; todo <90 vistas, canales de 1–9 subs: señal débil):** MSI con consecuencia en el crédito (ibI_EDdxsEE), «aguinaldo después del 20 dic es ilegal» (kQpytb7EGGM: derecho con fecha + reenvío), Navidad sin deudas (ytcdhcJEeQ4, saturado).
+
+- **Carruseles (ronda de tarde, 9 dic):** búsqueda sin carruseles MX virales concretos; solo Nu México (formatos «antes y después» y «un día en la vida» sin deudas, como ángulo de portada). Sin evidencia de rendimiento: no cambia nuestra estructura.

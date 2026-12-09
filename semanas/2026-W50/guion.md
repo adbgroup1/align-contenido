@@ -498,3 +498,32 @@ Agente 4 · 6 dic 2026. IDs W50-13 a W50-18 (Notion tenía hasta W50-12). Todo c
 - **Notas de producción:** «Eliminaste este mensaje» con `tipo: "borrado"`; la nota de voz con `tipo: "audio"`,
   `segundosAudio: 227`.
 
+
+---
+
+# EXPRÉS · 9 dic 2026 (ronda de tarde, Investigación)
+
+## W50-19 · ÚLTIMA HORA: la inflación de noviembre (3,88 %) y tu quincena
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | narrador | `[dramatic]` Última hora: el INEGI acaba de publicar la inflación de noviembre. Tres punto ochenta y ocho por ciento. | ÚLTIMA HORA · INFLACIÓN NOVIEMBRE: 3.88 % | Noticiero (rótulo ÚLTIMA HORA, EN VIVO): cifra enorme en el centro | GANCHO |
+| 2 | narradora | `[serious]` Los expertos señalan a los culpables: la luz… y el jitomate. | «Culpables: la luz y el jitomate» | Un jitomate dibujado con corbata y lentes de sol, rodeado de flashes | BROMA |
+| 3 | narrador | `[deadpan]` Mientras tanto, en tu quincena… | EN TU QUINCENA… | Corte a un sobre de quincena que se encoge | |
+| 4 | narradora | `[sarcastic]` Los analistas siguen sin explicar por qué el dinero se acaba el día tres. | «Los analistas no se lo explican» | Cintillo: «Se acaba la quincena el día 3» | GIRO · LÍNEA CITABLE |
+| 5 | narrador | `[whispers]` Si el jitomate sube, tú lo notas. Si el INEGI lo dice, también. | — · Contenido informativo, no es asesoramiento financiero | Corte en seco | CIERRE |
+
+- **EXPRÉS · caduca 11 dic 2026** (la noticia se queda vieja en 2 días; el próximo dato, la quincena, sale ~24 dic).
+- **ESTILO:** `noticiero` · **CIERRE:** `remate` · **TEMA:** `mexico` · **MATERIA:** `finanzas` · **LECCION:** `no` ·
+  **CTA:** `no` · **FORMATO:** noticiero de mentira
+- **REPARTO:** narrador → `narrador` · narradora → `narradora`
+- **Hipótesis:** H9/H19 no; prueba tema caliente + noticiero (W49-29 fue el precedente) con dato oficial del día.
+  Métrica: vistas a 24 h frente a la mediana (255) y % que pasa de 3 s.
+- **Fuentes:** inflación general anual de noviembre 2026 = 3,88 % [INEGI, 9 dic 2026, vía La Razón, TV Azteca,
+  Imagen de Veracruz, NX Noticias]; presión de electricidad y jitomate [mismas notas]. Sin otras cifras (nada de
+  comparar con octubre: las notas no coinciden en la cifra).
+- **Caption:** «La inflación de noviembre: 3.88 % 📺🍅 ¿Tu quincena también lo notó? #inflacion #inegi #quincena
+  #humormexicano · Contenido informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** Última hora: la inflación de noviembre (y tu quincena) 🍅
+- **Duración:** ~16 s · ~48 palabras.
+- **Notas de producción:** sin `IMAGEN:`, todo dibujo en código. Publicar el 9 o 10 dic.
