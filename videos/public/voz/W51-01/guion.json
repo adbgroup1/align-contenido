@@ -1,0 +1,14 @@
+{
+ "modelo": "eleven_v3",
+ "voz": "WWVK6dYMrl0ZHnHT7cRj",
+ "reparto": { "narrador": "WWVK6dYMrl0ZHnHT7cRj", "marta": "OvG3ld31AQ6IRXW4ojTa", "lucia": "tXgbXPnsMpKXkuTgvE3h" },
+ "escenas": [
+  { "id": "hook", "texto": "Lucía y Marta cobran la misma paga extra." },
+  { "id": "cena", "personaje": "marta", "texto": "[excited] ¡Cena de empresa!" },
+  { "id": "amigo", "personaje": "marta", "texto": "Amigo invisible, que era de veinte… [laughs] bueno, de cuarenta y cinco." },
+  { "id": "lucia", "personaje": "lucia", "texto": "[calm] Este, para enero. Este, para mí. Y este…" },
+  { "id": "enero", "texto": "Siete de enero." },
+  { "id": "presta", "personaje": "marta", "texto": "[nervous] Lucía… ¿me prestas?" },
+  { "id": "remate", "personaje": "lucia", "texto": "[mischievously] Ya contaba con esto." }
+ ]
+}

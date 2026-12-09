@@ -513,6 +513,18 @@
    "leccion": "no",
    "cta": "no",
    "fecha": "2026-12-09"
+  },
+  {
+   "id": "W51-01",
+   "estilo": "split",
+   "formato": "A/B",
+   "cierre": "remate",
+   "pista": "tech-synthpop.mp3",
+   "tema": "general",
+   "materia": "finanzas",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-09"
   }
  ]
 }

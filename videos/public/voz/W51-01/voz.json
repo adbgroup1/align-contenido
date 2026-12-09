@@ -1,0 +1,275 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "WWVK6dYMrl0ZHnHT7cRj",
+ "reparto": {
+  "narrador": "WWVK6dYMrl0ZHnHT7cRj",
+  "marta": "OvG3ld31AQ6IRXW4ojTa",
+  "lucia": "tXgbXPnsMpKXkuTgvE3h"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Lucía y Marta cobran la misma paga extra.",
+   "archivo": "hook.mp3",
+   "segundos": 3.082449,
+   "palabras": [
+    {
+     "t": "Lucía",
+     "inicio": 0,
+     "fin": 0.48
+    },
+    {
+     "t": "y",
+     "inicio": 0.52,
+     "fin": 0.56
+    },
+    {
+     "t": "Marta",
+     "inicio": 0.624,
+     "fin": 0.96
+    },
+    {
+     "t": "cobran",
+     "inicio": 1.04,
+     "fin": 1.44
+    },
+    {
+     "t": "la",
+     "inicio": 1.493,
+     "fin": 1.6
+    },
+    {
+     "t": "misma",
+     "inicio": 1.667,
+     "fin": 2
+    },
+    {
+     "t": "paga",
+     "inicio": 2.08,
+     "fin": 2.32
+    },
+    {
+     "t": "extra.",
+     "inicio": 2.413,
+     "fin": 3.04
+    }
+   ]
+  },
+  {
+   "id": "cena",
+   "personaje": "marta",
+   "texto": "¡Cena de empresa!",
+   "archivo": "cena.mp3",
+   "segundos": 2.115918,
+   "palabras": [
+    {
+     "t": "¡Cena",
+     "inicio": 0.06,
+     "fin": 0.24
+    },
+    {
+     "t": "de",
+     "inicio": 0.267,
+     "fin": 0.32
+    },
+    {
+     "t": "empresa!",
+     "inicio": 0.4,
+     "fin": 2.08
+    }
+   ]
+  },
+  {
+   "id": "amigo",
+   "personaje": "marta",
+   "texto": "Amigo invisible, que era de veinte… bueno, de cuarenta y cinco.",
+   "archivo": "amigo.mp3",
+   "segundos": 5.485714,
+   "palabras": [
+    {
+     "t": "Amigo",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "invisible,",
+     "inicio": 0.296,
+     "fin": 0.88
+    },
+    {
+     "t": "que",
+     "inicio": 1.1,
+     "fin": 1.76
+    },
+    {
+     "t": "era",
+     "inicio": 1.8,
+     "fin": 1.92
+    },
+    {
+     "t": "de",
+     "inicio": 1.947,
+     "fin": 2
+    },
+    {
+     "t": "veinte…",
+     "inicio": 2.053,
+     "fin": 2.8
+    },
+    {
+     "t": "bueno,",
+     "inicio": 3.505,
+     "fin": 4.085
+    },
+    {
+     "t": "de",
+     "inicio": 4.245,
+     "fin": 4.565
+    },
+    {
+     "t": "cuarenta",
+     "inicio": 4.592,
+     "fin": 4.965
+    },
+    {
+     "t": "y",
+     "inicio": 5.005,
+     "fin": 5.045
+    },
+    {
+     "t": "cinco.",
+     "inicio": 5.085,
+     "fin": 5.445
+    }
+   ]
+  },
+  {
+   "id": "lucia",
+   "personaje": "lucia",
+   "texto": "Este, para enero. Este, para mí. Y este…",
+   "archivo": "lucia.mp3",
+   "segundos": 4.205714,
+   "palabras": [
+    {
+     "t": "Este,",
+     "inicio": 0.47,
+     "fin": 0.64
+    },
+    {
+     "t": "para",
+     "inicio": 0.704,
+     "fin": 0.96
+    },
+    {
+     "t": "enero.",
+     "inicio": 1.013,
+     "fin": 1.8
+    },
+    {
+     "t": "Este,",
+     "inicio": 1.888,
+     "fin": 2.32
+    },
+    {
+     "t": "para",
+     "inicio": 2.368,
+     "fin": 2.56
+    },
+    {
+     "t": "mí.",
+     "inicio": 2.64,
+     "fin": 2.88
+    },
+    {
+     "t": "Y",
+     "inicio": 3.04,
+     "fin": 3.2
+    },
+    {
+     "t": "este…",
+     "inicio": 3.312,
+     "fin": 4.16
+    }
+   ]
+  },
+  {
+   "id": "enero",
+   "personaje": "narrador",
+   "texto": "Siete de enero.",
+   "archivo": "enero.mp3",
+   "segundos": 1.227755,
+   "palabras": [
+    {
+     "t": "Siete",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "de",
+     "inicio": 0.4,
+     "fin": 0.56
+    },
+    {
+     "t": "enero.",
+     "inicio": 0.64,
+     "fin": 1.2
+    }
+   ]
+  },
+  {
+   "id": "presta",
+   "personaje": "marta",
+   "texto": "Lucía… ¿me prestas?",
+   "archivo": "presta.mp3",
+   "segundos": 2.35102,
+   "palabras": [
+    {
+     "t": "Lucía…",
+     "inicio": 0.272,
+     "fin": 0.8
+    },
+    {
+     "t": "¿me",
+     "inicio": 1.12,
+     "fin": 1.52
+    },
+    {
+     "t": "prestas?",
+     "inicio": 1.587,
+     "fin": 2.32
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "lucia",
+   "texto": "Ya contaba con esto.",
+   "archivo": "remate.mp3",
+   "segundos": 1.802449,
+   "palabras": [
+    {
+     "t": "Ya",
+     "inicio": 0.151,
+     "fin": 0.16
+    },
+    {
+     "t": "contaba",
+     "inicio": 0.224,
+     "fin": 0.64
+    },
+    {
+     "t": "con",
+     "inicio": 0.7,
+     "fin": 0.88
+    },
+    {
+     "t": "esto.",
+     "inicio": 0.944,
+     "fin": 1.36
+    }
+   ]
+  }
+ ]
+}
