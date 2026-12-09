@@ -62,6 +62,7 @@ import { EXTRA_W4934, W4934 } from "./videos/W49-34";
 import { EXTRA_W4935, W4935 } from "./videos/W49-35";
 import { EXTRA_W5104, W5104 } from "./videos/W51-04";
 import { EXTRA_W5101, W5101 } from "./videos/W51-01";
+import { EXTRA_W5102, W5102 } from "./videos/W51-02";
 import { metadataConVoz } from "./kit";
 
 // 3+7+7+4+5 s a 30 fps = 780 frames, menos 4 transiciones de 12 = 732
@@ -652,6 +653,16 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         defaultProps={{ videoId: "W51-01", voz: null }}
         calculateMetadata={metadataConVoz(EXTRA_W5101)}
+      />
+      <Composition
+        id="W51-02"
+        component={W5102}
+        durationInFrames={600}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ videoId: "W51-02", voz: null }}
+        calculateMetadata={metadataConVoz(EXTRA_W5102)}
       />
     </Folder>
   );

@@ -1,0 +1,350 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "HxRDsm0E8jdUUrG0lqbK",
+ "reparto": {
+  "narrador": "narrador",
+  "primo": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "Mi primo debía veinte mil pesos en la tarjeta y decidió pagar novecientos al mes.",
+   "archivo": "hook.mp3",
+   "segundos": 4.832653,
+   "palabras": [
+    {
+     "t": "Mi",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "primo",
+     "inicio": 0.2,
+     "fin": 0.4
+    },
+    {
+     "t": "debía",
+     "inicio": 0.46,
+     "fin": 0.8
+    },
+    {
+     "t": "veinte",
+     "inicio": 0.827,
+     "fin": 1.12
+    },
+    {
+     "t": "mil",
+     "inicio": 1.16,
+     "fin": 1.28
+    },
+    {
+     "t": "pesos",
+     "inicio": 1.347,
+     "fin": 1.68
+    },
+    {
+     "t": "en",
+     "inicio": 1.707,
+     "fin": 1.76
+    },
+    {
+     "t": "la",
+     "inicio": 1.787,
+     "fin": 1.84
+    },
+    {
+     "t": "tarjeta",
+     "inicio": 1.88,
+     "fin": 2.64
+    },
+    {
+     "t": "y",
+     "inicio": 2.72,
+     "fin": 2.8
+    },
+    {
+     "t": "decidió",
+     "inicio": 2.84,
+     "fin": 3.2
+    },
+    {
+     "t": "pagar",
+     "inicio": 3.28,
+     "fin": 3.68
+    },
+    {
+     "t": "novecientos",
+     "inicio": 3.76,
+     "fin": 4.32
+    },
+    {
+     "t": "al",
+     "inicio": 4.347,
+     "fin": 4.4
+    },
+    {
+     "t": "mes.",
+     "inicio": 4.48,
+     "fin": 4.8
+    }
+   ]
+  },
+  {
+   "id": "primo",
+   "personaje": "primo",
+   "texto": "Tranqui, primo, yo nunca dejo de pagar.",
+   "archivo": "primo.mp3",
+   "segundos": 3.004082,
+   "palabras": [
+    {
+     "t": "Tranqui,",
+     "inicio": 0.336,
+     "fin": 0.56
+    },
+    {
+     "t": "primo,",
+     "inicio": 0.653,
+     "fin": 1.28
+    },
+    {
+     "t": "yo",
+     "inicio": 1.333,
+     "fin": 1.44
+    },
+    {
+     "t": "nunca",
+     "inicio": 1.507,
+     "fin": 1.84
+    },
+    {
+     "t": "dejo",
+     "inicio": 1.893,
+     "fin": 2.08
+    },
+    {
+     "t": "de",
+     "inicio": 2.107,
+     "fin": 2.16
+    },
+    {
+     "t": "pagar.",
+     "inicio": 2.28,
+     "fin": 2.96
+    }
+   ]
+  },
+  {
+   "id": "problema",
+   "personaje": "narrador",
+   "texto": "El problema: los intereses eran más que su pago.",
+   "archivo": "problema.mp3",
+   "segundos": 3.395918,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "problema:",
+     "inicio": 0.178,
+     "fin": 1.04
+    },
+    {
+     "t": "los",
+     "inicio": 1.08,
+     "fin": 1.2
+    },
+    {
+     "t": "intereses",
+     "inicio": 1.26,
+     "fin": 2.08
+    },
+    {
+     "t": "eran",
+     "inicio": 2.133,
+     "fin": 2.4
+    },
+    {
+     "t": "más",
+     "inicio": 2.46,
+     "fin": 2.64
+    },
+    {
+     "t": "que",
+     "inicio": 2.68,
+     "fin": 2.8
+    },
+    {
+     "t": "su",
+     "inicio": 2.853,
+     "fin": 2.96
+    },
+    {
+     "t": "pago.",
+     "inicio": 3.04,
+     "fin": 3.36
+    }
+   ]
+  },
+  {
+   "id": "viejo",
+   "personaje": "primo",
+   "texto": "¿Ya mero, mijo?",
+   "archivo": "viejo.mp3",
+   "segundos": 1.959184,
+   "palabras": [
+    {
+     "t": "¿Ya",
+     "inicio": 0.21,
+     "fin": 0.24
+    },
+    {
+     "t": "mero,",
+     "inicio": 0.32,
+     "fin": 0.88
+    },
+    {
+     "t": "mijo?",
+     "inicio": 0.92,
+     "fin": 1.92
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "personaje": "narrador",
+   "texto": "Con mil al mes, sí se acaba… en seis años. Y pagas setenta y dos mil.",
+   "archivo": "giro.mp3",
+   "segundos": 5.877551,
+   "palabras": [
+    {
+     "t": "Con",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "mil",
+     "inicio": 0.14,
+     "fin": 0.32
+    },
+    {
+     "t": "al",
+     "inicio": 0.347,
+     "fin": 0.4
+    },
+    {
+     "t": "mes,",
+     "inicio": 0.48,
+     "fin": 1
+    },
+    {
+     "t": "sí",
+     "inicio": 1.093,
+     "fin": 1.28
+    },
+    {
+     "t": "se",
+     "inicio": 1.333,
+     "fin": 1.44
+    },
+    {
+     "t": "acaba…",
+     "inicio": 1.493,
+     "fin": 2.12
+    },
+    {
+     "t": "en",
+     "inicio": 2.213,
+     "fin": 2.4
+    },
+    {
+     "t": "seis",
+     "inicio": 2.448,
+     "fin": 2.64
+    },
+    {
+     "t": "años.",
+     "inicio": 2.736,
+     "fin": 3.44
+    },
+    {
+     "t": "Y",
+     "inicio": 3.6,
+     "fin": 3.76
+    },
+    {
+     "t": "pagas",
+     "inicio": 3.84,
+     "fin": 4.4
+    },
+    {
+     "t": "setenta",
+     "inicio": 4.46,
+     "fin": 4.88
+    },
+    {
+     "t": "y",
+     "inicio": 4.94,
+     "fin": 5
+    },
+    {
+     "t": "dos",
+     "inicio": 5.03,
+     "fin": 5.12
+    },
+    {
+     "t": "mil.",
+     "inicio": 5.2,
+     "fin": 5.84
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "primo",
+   "texto": "Ahora lo paga mi nieto. Guárdalo, mijo.",
+   "archivo": "cierre.mp3",
+   "segundos": 3.970612,
+   "palabras": [
+    {
+     "t": "Ahora",
+     "inicio": 0.2,
+     "fin": 0.4
+    },
+    {
+     "t": "lo",
+     "inicio": 0.48,
+     "fin": 0.64
+    },
+    {
+     "t": "paga",
+     "inicio": 0.72,
+     "fin": 1.12
+    },
+    {
+     "t": "mi",
+     "inicio": 1.173,
+     "fin": 1.28
+    },
+    {
+     "t": "nieto.",
+     "inicio": 1.36,
+     "fin": 1.92
+    },
+    {
+     "t": "Guárdalo,",
+     "inicio": 2.267,
+     "fin": 3.4
+    },
+    {
+     "t": "mijo.",
+     "inicio": 3.42,
+     "fin": 3.92
+    }
+   ]
+  }
+ ]
+}

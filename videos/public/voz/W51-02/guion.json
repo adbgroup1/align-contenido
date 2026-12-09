@@ -1,0 +1,12 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador", "primo": "compa" },
+ "escenas": [
+  { "id": "hook", "texto": "Mi primo debía veinte mil pesos en la tarjeta y decidió pagar novecientos al mes." },
+  { "id": "primo", "personaje": "primo", "texto": "[confident] Tranqui, primo, yo nunca dejo de pagar." },
+  { "id": "problema", "texto": "El problema: los intereses eran más que su pago." },
+  { "id": "viejo", "personaje": "primo", "texto": "[old, wheezing] ¿Ya mero, mijo?" },
+  { "id": "giro", "texto": "Con mil al mes, sí se acaba… en seis años. Y pagas setenta y dos mil." },
+  { "id": "cierre", "personaje": "primo", "texto": "[old] Ahora lo paga mi nieto. Guárdalo, mijo." }
+ ]
+}

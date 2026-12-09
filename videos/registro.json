@@ -525,6 +525,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-09"
+  },
+  {
+   "id": "W51-02",
+   "estilo": "ticket",
+   "formato": "objeto absurdo que crece",
+   "cierre": "guardar",
+   "pista": "minimal-ambient-tech.mp3",
+   "tema": "mexico",
+   "materia": "finanzas",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-09"
   }
  ]
 }
