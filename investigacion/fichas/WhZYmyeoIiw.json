@@ -1,0 +1,119 @@
+{
+ "id": "WhZYmyeoIiw",
+ "url": "https://www.youtube.com/shorts/WhZYmyeoIiw",
+ "fuente": "gemini",
+ "titulo": "Knee Replacement में पूरा घुटना नहीं निकालते? 😱🦿 (3D Animation) #Shorts #ytshorts #kneereplacement",
+ "canal": "eSaral Science",
+ "vistas": 2582784,
+ "ratio": 15.9,
+ "duracion_s": 58,
+ "formato": "cara + gráficos",
+ "nicho": "Divulgación médica / Salud y anatomía",
+ "hook": {
+  "texto_y_visual_0_3s": "Destello óptico sobre prótesis metálica montada en rodilla ósea mientras la presentadora desmiente que se cambie la rodilla completa.",
+  "tecnica": "Contraste visual de alto brillo + desmontaje de mito inmediato",
+  "por_que_engancha": "Rompe una creencia popular errónea con un elemento metálico impactante y quirúrgico."
+ },
+ "segundo_gancho": "A los 6-9 segundos muestra al maniquí anatómico completo en camilla prometiendo que el paciente camina al día siguiente.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Presentadora en quirófano mostrando prótesis metálica sobre modelo óseo con destello brillante.",
+   "tecnica_visual": "Lens flare artificial superpuesto, plano medio a primer plano con fondo oscuro."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 16,
+   "que_se_ve": "Presentación del modelo anatómico muscular en camilla y explicación del desgaste de cartílago.",
+   "tecnica_visual": "Plano general de set quirúrgico a plano detalle de frotamiento entre huesos con virutas."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 24,
+   "que_se_ve": "Apertura de rodilla, desplazamiento de rótula y vista de superficie erosionada.",
+   "tecnica_visual": "Interacción práctica con atrezo anatómico hiperrealista y primeros planos cenitales."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 32,
+   "que_se_ve": "Colocación de guía quirúrgica y rasurado milimétrico del hueso dañado.",
+   "tecnica_visual": "Demostración con instrumental real sobre el modelo."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 42,
+   "que_se_ve": "Inserción de componentes metálicos femoral y tibial con fijación de cemento óseo.",
+   "tecnica_visual": "Acción mecánica paso a paso combinando planos detalle y medios."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 51,
+   "que_se_ve": "Colocación del inserto plástico intermedio y prueba de articulación flexible fluida.",
+   "tecnica_visual": "Demostración de movimiento articular mecánico continuo."
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 58,
+   "que_se_ve": "Radiografía animada sobrepuesta en la pierna del maniquí y llamada a la acción.",
+   "tecnica_visual": "Efecto de superposición de rayos X animado (HUD médico) y CTA final."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 19,
+  "segundos_por_plano_medio": 3,
+  "comentario": "Alternancia dinámica de planos cerrados demostrativos y planos medios explicativos para sostener la atención didáctica."
+ },
+ "momento_wow": {
+  "segundo": 52,
+  "que_pasa": "Superposición transparente estilo rayos X 3D de la articulación sobre la pierna anatómica."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción + overlay de suscripción",
+  "hace_bucle": false,
+  "cta": "Pregunta a la audiencia si conocen a alguien operado y pide seguir el canal."
+ },
+ "tipografia": {
+  "estilo": "Minimalista en branding (logo Saral Science superior).",
+  "animacion": "Sin subtítulos en pantalla; únicamente tarjeta emergente de seguimiento animada al final.",
+  "subtitulos": "No incluye subtítulos integrados en pantalla."
+ },
+ "color_y_luz": "Fondo negro dramático con iluminación quirúrgica cenital dirigida; metales cromados con reflejos intensos.",
+ "camara_y_transiciones": [
+  "Corte directo continuo",
+  "Insertos de macro detalle",
+  "Ángulo cenital descendente en camilla"
+ ],
+ "efectos": [
+  "Optical lens flare al inicio",
+  "Superposición gráfica semitransparente de rayos X",
+  "Overlay animado de botón Follow"
+ ],
+ "graficos_y_datos": "Animación médica transparente en rayos X al cierre para comprobar el resultado final.",
+ "sonido": {
+  "voz": "Voz femenina explicativa, firme y enérgica en idioma hindi.",
+  "musica": "Banda sonora de suspenso/tecnológica suave en segundo plano.",
+  "efectos_sonido": [
+   "Whoosh de entrada con destello",
+   "Foley sutil de manipulación metálica y ósea"
+  ],
+  "mezcla": "Voz al frente con compresión clara y lecho musical bajo."
+ },
+ "que_lo_hace_premium": [
+  "Set temático inmersivo estilo quirófano real",
+  "Atrezo anatómico médico hiperrealista y funcional",
+  "Excelente iluminación de estudio con alto contraste"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Destello óptico de impacto inicial",
+   "como_hacerlo_en_codigo": "Crear un componente con SVG radial gradient animado en scale y opacity usando interpolate(frame, [0, 10, 20], [0, 1.5, 0], {extrapolateRight: 'clamp'})."
+  },
+  {
+   "tecnica": "Efecto escáner / Rayos X sobre elemento",
+   "como_hacerlo_en_codigo": "Montar dos capas idénticas de imagen (normal e ilustración radiográfica), animando una máscara de recorte clipPath con interpolate(frame, [0, 30], [0, 100]) junto a una línea horizontal luminosa con mixBlendMode: 'screen'."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar 'Cómo rebalancear una cartera dañada': mostrar un gráfico financiero erosionado, recortar las pérdidas mecánicamente con una barra guía y encajar un 'implante' de activos diversificados que devuelvan el rendimiento suave."
+}

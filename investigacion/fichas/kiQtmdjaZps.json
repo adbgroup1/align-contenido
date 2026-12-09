@@ -1,0 +1,111 @@
+{
+ "id": "kiQtmdjaZps",
+ "url": "https://www.youtube.com/shorts/kiQtmdjaZps",
+ "fuente": "gemini",
+ "titulo": "Why This Man Pays for Torn Notes? #shorts  #factsinhindi #3danimation",
+ "canal": "Fando",
+ "vistas": 2645388,
+ "ratio": 853.4,
+ "duracion_s": 82,
+ "formato": "otro",
+ "nicho": "Educación financiera y cambio de divisas/efectivo",
+ "hook": {
+  "texto_y_visual_0_3s": "Billetes rotos cayendo y un personaje sonriente comprándolos en un puesto callejero con texto 'फटे नोट'.",
+  "tecnica": "Curiosidad por paradoja: ganar dinero comprando algo aparentemente inservible.",
+  "por_que_engancha": "Plantea un misterio comercial inmediato y relatable: qué hacer con dinero roto."
+ },
+ "segundo_gancho": "A los 14s pregunta directamente cómo alguien puede mantener un hogar comprando billetes rotos, abriendo el storytelling del origen.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 15,
+   "que_se_ve": "Puesto callejero donde se compran billetes rotos; burla del vecino y libreta de cuentas.",
+   "tecnica_visual": "Animación de personajes 2.5D estilizados con planos medios y zooms rápidos."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 29,
+   "que_se_ve": "Flashback a 2008 en un autobús: anciano expulsado por billete roto y protagonista ayudándolo.",
+   "tecnica_visual": "Transición temporal de calendario, iluminación narrativa dramática."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 42,
+   "que_se_ve": "Comerciantes rechazando billetes; el protagonista vende lotes a un intermediario que va al RBI.",
+   "tecnica_visual": "Montaje rítmico de rechazos cotidianos y desplazamiento en ciclomotor."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 59,
+   "que_se_ve": "Demostración gráfica de las reglas del banco central según el porcentaje conservado del billete.",
+   "tecnica_visual": "Plano cenital explicativo con sellos de validación e infografía animada."
+  },
+  {
+   "desde_s": 59,
+   "hasta_s": 82,
+   "que_se_ve": "Explicación del canje bancario gratuito; reacción de sorpresa del comerciante y moraleja final.",
+   "tecnica_visual": "Animación de ventanilla bancaria con conteo de dinero y cierre con reencuadre."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Dinámico y narrativo, combina storytelling emocional con infografía financiera práctica."
+ },
+ "momento_wow": {
+  "segundo": 51,
+  "que_pasa": "Los dos fragmentos del bilete roto se unen magnéticamente con destellos y reciben el sello oficial de valor completo."
+ },
+ "cierre": {
+  "tipo": "Moraleja pedagógica abierta",
+  "hace_bucle": false,
+  "cta": "Recordatorio pedagógico sobre no rechazar billetes deteriorados."
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif con bordes contrastados para cartelería e infografía.",
+  "animacion": "Pop-in y sellos de aprobación con rebote elástico.",
+  "subtitulos": "No usa subtítulos quemados, solo textos diegéticos e infográficos."
+ },
+ "color_y_luz": "Paleta saturada y cálida de animación india con tonos complementarios azul y naranja.",
+ "camara_y_transiciones": [
+  "Cortes directos rítmicos",
+  "Whip pans rápidos entre locaciones",
+  "Zoom in de impacto dramático",
+  "Plano cenital para despiece de billetes"
+ ],
+ "efectos": [
+  "Destellos luminosos (glints)",
+  "Efecto rasgado en assets 2D",
+  "Partículas de emoción estilo cómic/anime",
+  "Lágrimas exageradas animadas"
+ ],
+ "graficos_y_datos": "Infografía de proporciones de billetes y etiquetas de valor (100% y 50%) animadas sobre la mesa.",
+ "sonido": {
+  "voz": "Locución narrativa expresiva en hindi con cambios de tono según el personaje.",
+  "musica": "Fondo instrumental alegre y rítmico con percusión ligera.",
+  "efectos_sonido": [
+   "Rasgado de papel",
+   "Monedas chocando",
+   "Sello bancario contundente",
+   "Campanilla de máquina registradora"
+  ],
+  "mezcla": "Voz al frente limpia con foley cartoon sincronizado a cada acción."
+ },
+ "que_lo_hace_premium": [
+  "Consistencia estética en diseño de personajes y entornos",
+  "Sincronización impecable de efectos sonoros cartoon",
+  "Simplificación visual excelente de una normativa bancaria compleja"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Unión y sellado de billete rasgado",
+   "como_hacerlo_en_codigo": "Interpolar 'transform: translateX' de dos mitades SVG con 'spring', disparar rotación de un sello SVG y activar partículas con 'useCurrentFrame'."
+  },
+  {
+   "tecnica": "Hoja de balance / contabilidad con palotes",
+   "como_hacerlo_en_codigo": "Renderizar matriz de marcas de conteo con 'opacity' secuencial según frame y aplicar 'strokeDashoffset' para simular el trazo a mano del total."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este concepto para explicar qué hacer con billetes de euro manchados, mutilados o quemados y cómo cambiarlos gratis en el Banco de España."
+}

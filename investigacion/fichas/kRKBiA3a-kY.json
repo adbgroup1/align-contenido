@@ -1,0 +1,127 @@
+{
+ "id": "kRKBiA3a-kY",
+ "url": "https://www.youtube.com/shorts/kRKBiA3a-kY",
+ "fuente": "gemini",
+ "titulo": "Sheruuu bhai red diamond auction ah 🤯🤯 ….# #animation #shere #podcast #pov #horror #funny",
+ "canal": "Mama cinema ",
+ "vistas": 3416071,
+ "ratio": 157.4,
+ "duracion_s": 90,
+ "formato": "otro",
+ "nicho": "Narrativa animada IA / Entretenimiento de lujo y poder",
+ "hook": {
+  "texto_y_visual_0_3s": "León antropomórfico blanco con traje y gafas sentado en sillón de lujo; entra pantera negra a advertirle.",
+  "tecnica": "Impacto visual hiperrealista e intriga inmediata de personajes de poder.",
+  "por_que_engancha": "Personajes zoomorfos cinematográficos generan curiosidad y estatus visual instantáneo."
+ },
+ "segundo_gancho": "Aparición de un jet privado dorado descendiendo en un evento de gala nocturno a los 17s.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "León mafioso recibe reporte sobre subasta de un diamante rojo.",
+   "tecnica_visual": "Plano medio cinematográfico IA con lip-sync"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 16,
+   "que_se_ve": "León da órdenes dentro de cabina de avión privado.",
+   "tecnica_visual": "Gesticulación exagerada y travelling frontal"
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 25,
+   "que_se_ve": "Llegada en avión dorado y entrada triunfal a la casa de subastas.",
+   "tecnica_visual": "Efectos de humo, alfombra roja e iluminación dramática"
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 30,
+   "que_se_ve": "Primer plano del enorme diamante rojo brillante.",
+   "tecnica_visual": "Macro focal con glow y refracción"
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 50,
+   "que_se_ve": "Guerra de pujas entre animales millonarios.",
+   "tecnica_visual": "Montaje dinámico de planos alternos y lluvia de confeti"
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 60,
+   "que_se_ve": "El león impone su puja multimillonaria.",
+   "tecnica_visual": "Primer plano intenso con gestos de autoridad"
+  },
+  {
+   "desde_s": 61,
+   "hasta_s": 70,
+   "que_se_ve": "Subastador declara ganador al león ante ovación.",
+   "tecnica_visual": "Celebración con confeti dorado y luces de escenario"
+  },
+  {
+   "desde_s": 71,
+   "hasta_s": 90,
+   "que_se_ve": "Regalo de un Bugatti brillante a la pantera por su cumpleaños.",
+   "tecnica_visual": "Fuegos artificiales de fondo, destape de vehículo cubierto de joyas"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "Montaje ágil estilo cortometraje con cambios frecuentes de ángulo y reacción constante."
+ },
+ "momento_wow": {
+  "segundo": 119,
+  "que_pasa": "Destape del Bugatti Chiron completamente cubierto de diamantes bajo fuegos artificiales."
+ },
+ "cierre": {
+  "tipo": "Agradecimiento narrativo y resolución de estatus",
+  "hace_bucle": false,
+  "cta": "No tiene CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "No utiliza tipografía en pantalla",
+  "animacion": "Ninguna",
+  "subtitulos": "Sin subtítulos quemados en video"
+ },
+ "color_y_luz": "Paleta de lujo: dorados, negros profundos, blanco puro y destellos brillantes cálidos.",
+ "camara_y_transiciones": [
+  "Cortes directos al ritmo del habla",
+  "Travellings frontales de entrada",
+  "Planos contraplano dramáticos"
+ ],
+ "efectos": [
+  "Partículas de confeti",
+  "Fuegos artificiales CGI",
+  "Destellos de lente (lens flare) y refracción de gemas"
+ ],
+ "graficos_y_datos": "Carteles de números físicos animados en la puja de subasta.",
+ "sonido": {
+  "voz": "Doblaje expresivo en telugu con múltiples timbres dramáticos",
+  "musica": "Banda sonora cinemática orquestal de tensión y celebración",
+  "efectos_sonido": [
+   "Martilleo de subasta",
+   "Turbinas de jet",
+   "Fuegos artificiales",
+   "Aplausos multitudinarios"
+  ],
+  "mezcla": "Voces al frente con efectos diegéticos realistas y música de soporte emocional"
+ },
+ "que_lo_hace_premium": [
+  "Consistencia estética y de personajes generados por IA",
+  "Renderizado de iluminación fotorrealista en texturas de joyas y metal",
+  "Dirección de arte cohesionada de alta opulencia"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Flash de puja con números dinámicos",
+   "como_hacerlo_en_codigo": "Crear un componente con spring() que escale una paleta con texto numérico interpolate(frame, [0, 5], [0.8, 1]) sincronizado con un SFX de golpe."
+  },
+  {
+   "tecnica": "Lluvia de confeti de billetes dorados",
+   "como_hacerlo_en_codigo": "Array de partículas con posiciones Y mapeadas con linear() y rotación 3D en rotateX/rotateZ moduladas por ruido o Math.sin(frame)."
+  }
+ ],
+ "idea_para_ALIGN": "Representar batallas de inversión (e.g., Bienes Raíces vs Indexados) como una subasta dramática entre personajes emblemáticos donde cada puja es un dato de rentabilidad real."
+}

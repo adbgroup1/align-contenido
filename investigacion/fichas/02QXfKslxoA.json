@@ -1,0 +1,108 @@
+{
+ "id": "02QXfKslxoA",
+ "url": "https://www.youtube.com/shorts/02QXfKslxoA",
+ "fuente": "gemini",
+ "titulo": "Every time I see my crush 🕷️ #spiderverse #funny #relatable #shorts",
+ "canal": "minimadmatt",
+ "vistas": 2628199,
+ "ratio": 30.7,
+ "duracion_s": 22.5,
+ "formato": "otro",
+ "nicho": "Fan edit / Entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto central estático 'me and my crush: *one day...*' mientras Gwen revisa el cuaderno de dibujos.",
+  "tecnica": "Relatable meme caption sobre metraje dinámico con música viral.",
+  "por_que_engancha": "Apela a la empatía romántica/aspiracional combinada con una escena cinematográfica de alta calidad visual."
+ },
+ "segundo_gancho": "Corte rítmico en 0:03 hacia la página llena de retratos con transición de flash y texto '*bro is THIRSTYY*'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Gwen hojea el cuaderno en la habitación de Miles.",
+   "tecnica_visual": "Plano medio con glow suave y corrección de color saturada."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Primer plano del cuaderno lleno de dibujos de Gwen.",
+   "tecnica_visual": "Transición de zoom in con aberración cromática e impacto sonoro."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 14,
+   "que_se_ve": "Diálogo entre Miles y Gwen, Gwen se acerca a la ventana.",
+   "tecnica_visual": "Montaje plano/contraplano rápido con subtítulos dinámicos de dos colores."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 17,
+   "que_se_ve": "Drop musical: Gwen salta y flota en pose superheroica invertida.",
+   "tecnica_visual": "Cámara lenta sincronizada al beat con shake sutil y desenfoque de movimiento."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 22.5,
+   "que_se_ve": "Gwen se pone la máscara boca abajo; Miles sonríe asomado a la ventana.",
+   "tecnica_visual": "Cortes al ritmo de la percusión, chromatic aberration y fade out."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 11,
+  "segundos_por_plano_medio": 2.04,
+  "comentario": "Montaje rápido en el diálogo inicial que desacelera en el drop para maximizar el impacto visual."
+ },
+ "momento_wow": {
+  "segundo": 14,
+  "que_pasa": "Sincronización del salto de Gwen hacia la ventana con el drop de la canción y paneo vertical invertido."
+ },
+ "cierre": {
+  "tipo": "Corte en suspenso / Sonrisa cómplice",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa con sombra y borde suave.",
+  "animacion": "Pop up con scale bounce al ritmo de la voz.",
+  "subtitulos": "Color blanco y amarillo entre corchetes, ubicados en tercio superior e inferior."
+ },
+ "color_y_luz": "Paleta cálida e hiperestilizada (magenta, azul neón, naranjas) con glow difuso en altas luces.",
+ "camara_y_transiciones": [
+  "Zooms digitales rápidos",
+  "Transiciones por corte directo al beat",
+  "Aberración cromática en cortes clave"
+ ],
+ "efectos": [
+  "Chromatic aberration",
+  "Glow / Bloom difuso",
+  "Screen shake sutil",
+  "Motion blur"
+ ],
+ "graficos_y_datos": "Sin datos gráficos; uso exclusivo de overlays de texto tipo meme.",
+ "sonido": {
+  "voz": "Diálogo original de la película limpio y nítido.",
+  "musica": "Remix R&B/trap ralentizado con drop sincronizado a las acciones.",
+  "efectos_sonido": [
+   "Whoosh sutil en transiciones",
+   "Foley ambiental de la película"
+  ],
+  "mezcla": "Voces al frente con música comprimida en ducking cuando hay diálogo."
+ },
+ "que_lo_hace_premium": [
+  "Animación cinematográfica base de nivel estudio",
+  "Sincronización impecable entre beat drop y punto de giro visual",
+  "Color grading estilizado que unifica el tono emotivo"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Camera Shake / Impact Bounce",
+   "como_hacerlo_en_codigo": "Calcular `interpolate(frame, [0, 5, 10], [1, 1.05, 1])` para scale y un offset senoidal en `translateX` amortiguado con `spring()`."
+  },
+  {
+   "tecnica": "Aberración cromática en cortes de énfasis",
+   "como_hacerlo_en_codigo": "Duplicar la capa de video/elemento 3 veces con blend-mode 'screen', desplazando los canales R y B mediante `transform: translateX(xOffset)` durante 4-6 frames."
+  }
+ ],
+ "idea_para_ALIGN": "Formato 'Mi cartera de inversión y yo': empezar con un diálogo relajado sobre metas de ahorro y meter un beat drop explosivo mostrando el interés compuesto disparándose tras años de constancia."
+}

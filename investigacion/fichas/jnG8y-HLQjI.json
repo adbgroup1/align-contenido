@@ -1,0 +1,115 @@
+{
+ "id": "jnG8y-HLQjI",
+ "url": "https://www.youtube.com/shorts/jnG8y-HLQjI",
+ "fuente": "gemini",
+ "titulo": "¿Y si fueras a una posada en los 2000 en México? #shorts #nostalgia",
+ "canal": "El esqueleto cagapalos",
+ "vistas": 2484269,
+ "ratio": 4.6,
+ "duracion_s": 158.5,
+ "formato": "otro",
+ "nicho": "Storytelling cultural / Nostalgia mexicana",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano detalle de vela goteando en plato de cartón con el texto: '¿Y si te tocara pedir posada en los 2000 en México?'.",
+  "tecnica": "Planteamiento hipotético nostálgico + contraste visual insólito del personaje.",
+  "por_que_engancha": "Apela a la memoria sensorial de la infancia mexicana con un diseño estético llamativo."
+ },
+ "segundo_gancho": "La advertencia materna sobre la cera caliente y la inevitable desobediencia del niño acercándose la flama a la cara (0:05-0:10).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 18,
+   "que_se_ve": "Preparación de la vela con plato de papel, advertencias maternas y espera en el frío callejero.",
+   "tecnica_visual": "Planos medios y de detalle con iluminación cálida de fuego sobre fondo frío."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 46,
+   "que_se_ve": "Organización de la tía repartiendo roles entre los de afuera y adentro.",
+   "tecnica_visual": "Contracampo entre la calle oscura y el interior iluminado y acogedor."
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 78,
+   "que_se_ve": "Canto de la posada, olvido de las letras, bromas entre primos y vela apagada.",
+   "tecnica_visual": "Plano coral frontal con encuadre simétrico y primeros planos cómicos."
+  },
+  {
+   "desde_s": 78,
+   "hasta_s": 98,
+   "que_se_ve": "La cera caliente derretida enfriándose en las manos y desprendiéndose como piel.",
+   "tecnica_visual": "Macro plano subjetivo con énfasis en textura y foley táctil."
+  },
+  {
+   "desde_s": 98,
+   "hasta_s": 129,
+   "que_se_ve": "Entrada a la casa, entrega del aguinaldo tradicional y comida de tamales calientes.",
+   "tecnica_visual": "POV cenital hacia la comida y planos de reacción expresivos."
+  },
+  {
+   "desde_s": 129,
+   "hasta_s": 158,
+   "que_se_ve": "Regreso nocturno en el coche, manos con residuos de cera y el remate cómico sobre cuántas posadas faltan.",
+   "tecnica_visual": "Iluminación volumétrica automovilística nocturna y cierre con golpe dramático cómico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 4.9,
+  "comentario": "Pacing pausado y cinematográfico; prioriza la inmersión sensorial y el tempo del diálogo sobre el corte frenético."
+ },
+ "momento_wow": {
+  "segundo": 85,
+  "que_pasa": "Primer plano despegando la película de cera de los dedos esqueléticos con realismo hiperdetallado y sonido envolvente."
+ },
+ "cierre": {
+  "tipo": "Remate humorístico anticlimático",
+  "hace_bucle": false,
+  "cta": "Sin CTA directo, enfocado en viralidad por identificación emocional"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold en mayúsculas, texto blanco con palabras clave en amarillo y reborde negro.",
+  "animacion": "Pop-up sutil palabra por palabra sincronizado con la locución.",
+  "subtitulos": "Ubicados en tercio inferior, fragmentados en frases breves de 2 a 4 palabras."
+ },
+ "color_y_luz": "Fuerte dualidad entre luz cálida de velas/interiores y tonos fríos azulados de la noche en la calle.",
+ "camara_y_transiciones": [
+  "Cortes limpios en continuidad dramática",
+  "Planos subjetivos en primera persona (manos)",
+  "Lentos zooms digitales para acentuar expresiones"
+ ],
+ "efectos": [
+  "Simulación de cera líquida y vapor de comida",
+  "Bokeh pronunciado en luces de fondo",
+  "Humo volumétrico al apagar la vela"
+ ],
+ "graficos_y_datos": "No utiliza elementos gráficos informativos; estética 100% diegética y narrativa.",
+ "sonido": {
+  "voz": "Narración principal nostálgica combinada con actuaciones de voz familiares y matizadas.",
+  "musica": "Ambiente musical navideño melancólico y coros populares diegéticos.",
+  "efectos_sonido": [
+   "Crujido de cera",
+   "Soplido de vela",
+   "Murmullo de calle",
+   "Goteo caliente"
+  ],
+  "mezcla": "Voces centradas y nítidas; efectos foley muy presentes para inducir respuesta sensorial táctil."
+ },
+ "que_lo_hace_premium": [
+  "Coherencia visual y de personajes fotorrealistas a lo largo de 2 minutos y medio.",
+  "Dirección de arte que captura minuciosamente objetos nostálgicos reales.",
+  "Diseño sonoro foley hiperrealista que detona recuerdos físicos específicos."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado",
+   "como_hacerlo_en_codigo": "Mapear marcas de tiempo de Whisper en React; usar useCurrentFrame() para aplicar 'color: frame >= word.start ? \"#FACC15\" : \"#FFFFFF\"' y transform scale con spring()."
+  },
+  {
+   "tecnica": "Efecto de respiración/cámara viva en renders fijos",
+   "como_hacerlo_en_codigo": "Interpolar sutilmente scale (1 a 1.05) y translateY (-5px a 5px) usando interpolate(sin(frame * 0.05), [-1, 1], [0.99, 1.01]) en el contenedor de imagen/video."
+  }
+ ],
+ "idea_para_ALIGN": "Recrear la nostalgia de recibir el primer aguinaldo en los 2000 vs. qué habría pasado si se hubiera invertido en fondos indexados desde ese año, usando el mismo tono de storytelling generacional."
+}

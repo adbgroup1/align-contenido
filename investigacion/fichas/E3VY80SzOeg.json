@@ -1,0 +1,104 @@
+{
+ "id": "E3VY80SzOeg",
+ "url": "https://www.youtube.com/shorts/E3VY80SzOeg",
+ "fuente": "gemini",
+ "titulo": "POV: Zero gates, full Bihari jugad, and a loco pilot playing traffic cop 🚩🚆#Shorts#2danimation",
+ "canal": "Hindustan 2D",
+ "vistas": 2737967,
+ "ratio": 64.4,
+ "duracion_s": 22.84,
+ "formato": "otro",
+ "nicho": "Comedia / Memes animados",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto 'BIHARI AURA DAY BY DAY' con dos personajes animados en la cabina de un tren señalando hacia las vías.",
+  "tecnica": "Planteamiento de conflicto absurdo",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el obstáculo en la vía mediante diálogo expresivo."
+ },
+ "segundo_gancho": "El maquinista decide bajar del tren en marcha con una bandera roja para dirigir el tráfico.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2.2,
+   "que_se_ve": "Cabina de tren en animación 2D, conductor sorprendido señalando hacia adelante.",
+   "tecnica_visual": "Plano general de cabina con lip-sync básico y parallax de fondo."
+  },
+  {
+   "desde_s": 2.2,
+   "hasta_s": 4.5,
+   "que_se_ve": "Primer plano del copiloto hablando y gesticulando.",
+   "tecnica_visual": "Corte a plano medio con animación facial 2D."
+  },
+  {
+   "desde_s": 4.5,
+   "hasta_s": 9.5,
+   "que_se_ve": "El maquinista sonríe, apunta al panel y propone una solución cómica.",
+   "tecnica_visual": "Plano medio con movimiento de brazo articulado."
+  },
+  {
+   "desde_s": 9.5,
+   "hasta_s": 15.5,
+   "que_se_ve": "El personaje baja del tren y detiene vehículos con una bandera roja en el cruce.",
+   "tecnica_visual": "Animación de personajes en corte lateral con fondo estático."
+  },
+  {
+   "desde_s": 15.5,
+   "hasta_s": 22.8,
+   "que_se_ve": "Grabación real de un hombre subiendo a una locomotora en movimiento como meme remate.",
+   "tecnica_visual": "Corte abrupto a metraje real con música rítmica de meme."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 4.5,
+  "comentario": "Ritmo narrativo pausado en la animación que culmina en un golpe rápido con clip real."
+ },
+ "momento_wow": {
+  "segundo": 16,
+  "que_pasa": "Transición de la caricatura a la grabación viral real del sujeto trepando al tren en marcha."
+ },
+ "cierre": {
+  "tipo": "Remate cómico con corte abrupto",
+  "hace_bucle": false,
+  "cta": "Ninguno explícito"
+ },
+ "tipografia": {
+  "estilo": "Banner superior redondeado con fuente sans-serif en negrita y emojis.",
+  "animacion": "Estática",
+  "subtitulos": "Sin subtítulos sincronizados, solo titular fijo superior."
+ },
+ "color_y_luz": "Animación saturada con paleta diurna; clip real con iluminación natural sin etalonar.",
+ "camara_y_transiciones": [
+  "Cortes directos entre planos",
+  "Ausencia de movimientos de cámara complejos"
+ ],
+ "efectos": [
+  "Animación 2D por huesos/recortes",
+  "Loop de vías en movimiento",
+  "Superposición de marcas de agua"
+ ],
+ "graficos_y_datos": "Ninguno, contenido puramente narrativo y humorístico.",
+ "sonido": {
+  "voz": "Doblaje expresivo en hindi/bhojpuri con acting humorístico.",
+  "musica": "Tema viral bailable tradicional que entra en el remate de la acción real.",
+  "efectos_sonido": [
+   "Ruido ambiente de tren"
+  ],
+  "mezcla": "Prioridad a las voces durante la animación, entrada contundente de música en el clip real."
+ },
+ "que_lo_hace_premium": [
+  "Ilustración estilizada de personajes",
+  "Remate efectivo uniendo animación ficcionada con clip real viral"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Fondo en movimiento infinito (carril/tren)",
+   "como_hacerlo_en_codigo": "Crear un <Img> o <svg> con `interpolate(frame % loopFrames, [0, loopFrames], [0, -offset])` para ciclar texturas o vías."
+  },
+  {
+   "tecnica": "Corte de animación a vídeo real",
+   "como_hacerlo_en_codigo": "Usar `<Series>` colocando primero la escena animada y luego `<Series.Sequence>` con `<Video src='meme.mp4' />`."
+  }
+ ],
+ "idea_para_ALIGN": "Representar un escenario absurdo animado (ej. alguien intentando parar la inflación con la mano) y cortar a un clip real humorístico para introducir un concepto de inversión defensiva."
+}

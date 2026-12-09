@@ -1,0 +1,106 @@
+{
+ "id": "328aBiiFGD8",
+ "url": "https://www.youtube.com/shorts/328aBiiFGD8",
+ "fuente": "gemini",
+ "titulo": "Atrapadas #hazbinhotel #alastor #voxhazbinhotel #radiostatic #glamspear #shipping",
+ "canal": "DubsFeos",
+ "vistas": 2613011,
+ "ratio": 20.7,
+ "duracion_s": 20.8,
+ "formato": "otro",
+ "nicho": "Comic dub / Animación fanart",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta cotidiana inocente del personaje Vox buscando su corbatín, seguida de una mirada incómoda hacia fuera de plano.",
+  "tecnica": "Curiosity gap mediante corte rápido a situación imprevista",
+  "por_que_engancha": "Establece una duda simple que se rompe de golpe con humor visual inesperado."
+ },
+ "segundo_gancho": "Corte visual a una escena comprometedora con sonido de disco rayado a los 4 segundos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 1.2,
+   "que_se_ve": "Crédito del artista en círculo con fondo negro.",
+   "tecnica_visual": "Placa introductoria estática"
+  },
+  {
+   "desde_s": 1.2,
+   "hasta_s": 4.5,
+   "que_se_ve": "Vox en viñetas preguntando por su corbata y cambiando a expresión de shock.",
+   "tecnica_visual": "Aparición secuencial de viñetas estilo tira cómica"
+  },
+  {
+   "desde_s": 4.5,
+   "hasta_s": 7.8,
+   "que_se_ve": "Remate visual revelando la situación privada de otros personajes en una cama.",
+   "tecnica_visual": "Smash cut con encuadre panorámico central"
+  },
+  {
+   "desde_s": 7.8,
+   "hasta_s": 15.5,
+   "que_se_ve": "Vox alejándose por un pasillo mientras le arrojan objetos y le gritan.",
+   "tecnica_visual": "Montaje en dos paneles con sonido de impacto"
+  },
+  {
+   "desde_s": 15.5,
+   "hasta_s": 20.8,
+   "que_se_ve": "Vox malherido entregando flores con ramo a otro personaje que reacciona atónito.",
+   "tecnica_visual": "Primer plano final con efectos de estática y remate de punchline"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 3.9,
+  "comentario": "Ritmo comedido basado en el tempo teatral del chiste: preparación, revelación rápida, conflicto y resolución cómica."
+ },
+ "momento_wow": {
+  "segundo": 4.5,
+  "que_pasa": "Corte abrupto con sonido sfx que desvela el gag visual inesperado."
+ },
+ "cierre": {
+  "tipo": "Remate cómico abierto sin llamada a la acción explícita",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Rotulación manual estilo cómic en globos de diálogo",
+  "animacion": "Aparición fija junto con la viñeta",
+  "subtitulos": "Sin subtítulos dinámicos; texto integrado en ilustración"
+ },
+ "color_y_luz": "Paleta monocromática azul y blanco con acentos puntuales en rosa pastel y rojo.",
+ "camara_y_transiciones": [
+  "Corte directo (smash cut)",
+  "Encuadres estáticos tipo tira cómica",
+  "Desplazamiento horizontal de viñeta"
+ ],
+ "efectos": [
+  "Glitch y estática digital en pantalla del personaje",
+  "Líneas cinéticas de expresión de cómic"
+ ],
+ "graficos_y_datos": "Viñetas de cómic rectangulares con globos de diálogo manuales.",
+ "sonido": {
+  "voz": "Doblaje actuado en español con modulación cómica y efectos de radio",
+  "musica": "Ausente, dando protagonismo absoluto a las voces y silencios dramáticos",
+  "efectos_sonido": [
+   "Record scratch",
+   "Golpe de impacto",
+   "Fricción de dibujo"
+  ],
+  "mezcla": "Voces al frente con silencios marcados para potenciar el timing cómico."
+ },
+ "que_lo_hace_premium": [
+  "Excelente timing actoral en el doblaje de voces",
+  "Uso inteligente del contraste cromático para dirigir la atención"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Smash Cut para punchline financiero",
+   "como_hacerlo_en_codigo": "Alternar entre dos componentes de React sin transición usando un condicional ternario sobre 'frame', sincronizado exactamente con un 'Audio' de corte sonoro."
+  },
+  {
+   "tecnica": "Secuencia de paneles tipo cómic",
+   "como_hacerlo_en_codigo": "Renderizar paneles dentro de un contenedor flex usando 'interpolate' con 'spring' en Remotion para animar la opacidad y escala progresiva de cada viñeta."
+  }
+ ],
+ "idea_para_ALIGN": "Estructurar un hook financiero con pregunta inocente ('¿Dónde está mi sueldo?'), corte abrupto al estado real de las suscripciones bancarias, y remate cómico con el saldo resultante."
+}

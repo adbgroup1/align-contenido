@@ -1,0 +1,51 @@
+{
+ "id": "GZiJ0E80Wpw",
+ "url": "https://www.youtube.com/shorts/GZiJ0E80Wpw",
+ "fuente": "claude",
+ "titulo": "Cuando faltan 10 días para cobrar y solo queda 🤣😭 #shorts  #findemes  #humorcolombiano  #quincena",
+ "canal": "Santitube90",
+ "vistas": 30057,
+ "suscriptores": 516,
+ "ratio": 58.3,
+ "duracion_s": 10,
+ "formato": "gag de 10 s sobre quedarse sin dinero",
+ "nicho": "comedia",
+ "mexico": false,
+ "hook": {
+  "texto_y_visual_0_3s": "«Cuando faltan 10 días para cobrar y solo queda…» (título; 10 s) (por título, descripción, miniatura; sin verlo)",
+  "tecnica": "'Cuando…' + cuenta atrás de días hasta cobrar",
+  "por_que_engancha": "30 k vistas con 516 subs (ratio 58). Duración 10 s: el remate es un objeto (spaghetti con pan, según un comentario). Humor colombiano, pero la escena es mexicana igual (quincena)."
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "no"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [],
+ "mecanismo_humor": "identificación + remate visual",
+ "estilo_visual": "gag corto con cara",
+ "jerga": "humor colombiano",
+ "idea_para_ALIGN": "Gag de 10 s con cuenta atrás visible hasta la quincena y un único objeto sobrante en la mesa (refuerza H51 contador que baja y H4 <15 s).",
+ "apto_align": true
+}
