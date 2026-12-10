@@ -1,0 +1,96 @@
+{
+ "id": "kTI-ATKewec",
+ "url": "https://www.youtube.com/shorts/kTI-ATKewec",
+ "fuente": "gemini",
+ "titulo": "#cartoon #drawing #shorts #paperart #satisfying #viral",
+ "canal": "Paper Art",
+ "vistas": 15394558,
+ "ratio": 938.7,
+ "duracion_s": 24,
+ "formato": "otro",
+ "nicho": "Arte / Storytelling emocional",
+ "hook": {
+  "texto_y_visual_0_3s": "Mano dibujando con rotulador rojo un rayo de furia entre una anciana que grita y un anciano cabizbajo.",
+  "tecnica": "Intervención física en vivo y tensión dramática instantánea",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el conflicto de la pareja y la interacción manual con recortes."
+ },
+ "segundo_gancho": "A los 8s usa pinzas para retirar piezas de la cabeza como si fuesen recuerdos ocultos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Mano dibujando detalles de enojo con rotulador rojo entre dos figuras de papel recortadas.",
+   "tecnica_visual": "Stop-motion interactivo con dibujo en tiempo real"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 8,
+   "que_se_ve": "Ajuste de capas con herramienta fina en las cabezas de las ilustraciones.",
+   "tecnica_visual": "Manipulación de cut-outs con precisión quirúrgica"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Extracción con pinzas de un fragmento de la cabeza de la anciana, revelando el recuerdo de cuando eran jóvenes.",
+   "tecnica_visual": "Layering físico / reveal por recorte oculto"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 24,
+   "que_se_ve": "Apertura de la cabeza del anciano revelando su recuerdo de trabajo duro en el supermercado.",
+   "tecnica_visual": "Revelado narrativo simétrico con pinzas"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 24,
+  "comentario": "Plano secuencia continuo, el ritmo lo marcan los movimientos manuales precisos y la progresión musical."
+ },
+ "momento_wow": {
+  "segundo": 14,
+  "que_pasa": "La extracción del recorte de la cabeza descubre un dibujo emotivo de su juventud, transformando el tono de la historia."
+ },
+ "cierre": {
+  "tipo": "Final abierto / poético",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sin texto tipográfico",
+  "animacion": "Ninguna",
+  "subtitulos": "No contiene subtítulos"
+ },
+ "color_y_luz": "Fondo blanco neutro e iluminación cenital difusa que resalta el trazo de lápiz de color y las texturas del papel.",
+ "camara_y_transiciones": [
+  "Cámara cenital fija (top-down)",
+  "Transición mediante micro-movimientos físicos y cambios de capas"
+ ],
+ "efectos": [
+  "Efecto cut-out de papel",
+  "Profundidad real mediante sombras arrojadas físicas"
+ ],
+ "graficos_y_datos": "Ilustraciones realistas coloreadas a mano con técnica mixta de lápiz y tinta.",
+ "sonido": {
+  "voz": "Voz femenina cantada ('A Thousand Years')",
+  "musica": "Balada emotiva de piano y cuerdas",
+  "efectos_sonido": [],
+  "mezcla": "Música pura en primer plano sin voz en off ni ruidos de sala"
+ },
+ "que_lo_hace_premium": [
+  "Nivel de detalle y realismo en el dibujo tradicional",
+  "Precisión milimétrica al operar con pinzas mecánicas",
+  "Narrativa visual profunda sin necesidad de palabras"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto recorte 'cut-out' y revelado de pensamientos",
+   "como_hacerlo_en_codigo": "Crear un SVG mask sobre el personaje principal y animar translateY con interpolate() y spring() para simular la pieza que sale, revelando una capa inferior con opacity y escala."
+  },
+  {
+   "tecnica": "Sombra arrojada de papel (paper elevation)",
+   "como_hacerlo_en_codigo": "Aplicar filter: drop-shadow con desplazamiento dinámico condicionado al frame para simular que un elemento se levanta del plano base."
+  }
+ ],
+ "idea_para_ALIGN": "Mostrar a dos socios discutiendo por dinero y usar un reveal tipo máscara de papel que extraiga de sus mentes sus verdaderas metas financieras o miedos pasados, humanizando el conflicto de ahorro."
+}
