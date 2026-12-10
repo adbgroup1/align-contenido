@@ -13,3 +13,18 @@
 - Reto de ahorro: 0,48×, 50,0 %, 6,7 s → MATAR formato.
 - **Sin datos aún (publicados 8 dic, sin filas en el análisis):** CETES $100 (13:30 MX, IG Dgswr1chLS2, YT deIr9Jfsz_I) y Tía Chuy parte 2 (19:30 MX, IG DgtZ0P1BShm, YT XKmtmIcicQo). Programados sin publicar: 9 dic 13:30 (quincena «Los Antojitos») y 19:30 (bono).
 - H41/H42: 19:30 = 2 casos; 2/día = 2 días (6 y 7 dic), ambos bajos. Sin veredicto. YouTube por vídeo: sin dato. Seguidores ganados y retención %: sin dato.
+
+## Medida 10 dic 2026 (jueves) · Instagram Reels (Metricool, por reel)
+| ID | Subida (MX) | Vistas | Alcance | Coment. | Guard. | Comp. | Tiempo medio (s) | Pasa 3 s % |
+|---|---|---|---|---|---|---|---|---|
+| W50-16 Tía Chuy parte 2 (≈1,1 d) | 8 dic 19:30 | 1.648 | 1.076 | 1 | 1 | 1 | 17,6 | 58,0 |
+| CETES $100 (≈1,6 d) | 8 dic 13:30 | 124 | 112 | 1 | 0 | 0 | 8,2 | 51,4 |
+| W50-18 Suegra (≈2,6 d) | 7 dic 19:30 | 176 | 126 | 1 | 0 | 0 | 14,7 | 66,4 |
+| Reto de ahorro (≈2,6 d) | 7 dic 13:30 | 128 | 110 | 1 | 1 | 0 | 6,8 | 50,0 |
+| W50-13 Tía Chuy préstamo (≈3,6 d) | 7 dic | 198 | 144 | 1 | 0 | 0 | 11,9 | 60,4 |
+| W49-26 Tarjeta cap. 1 | 6 dic | 168 | 150 | 1 | 0 | 0 | 10,4 | 62,0 |
+| W49-25 Tía Chuy original | 5 dic | 2.649 | 1.817 | 1 | 2 | 6 | 20,4 | 64,1 |
+
+- **DESPEGA: parte 2 = 1.648 (6,5× la mediana fija 255; umbral 1.275).** 0,66× del original a la misma edad.
+- Sin datos aún (publicados 9 dic): Antojitos 13:30 (DgvVcKyBvl8), inflación 17:30 (Dgvw6pMSEbN), bono 21:30 (DgwMVXTxxFP). Se miran mañana.
+- YouTube por vídeo, seguidores ganados: sin dato.
