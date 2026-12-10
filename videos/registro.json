@@ -549,6 +549,18 @@
    "leccion": "no",
    "cta": "no",
    "fecha": "2026-12-09"
+  },
+  {
+   "id": "W51-03",
+   "estilo": "notas",
+   "formato": "POV mudo con contador",
+   "cierre": "comentario",
+   "pista": "long-day.mp3",
+   "tema": "general",
+   "materia": "vida",
+   "leccion": "no",
+   "cta": "si",
+   "fecha": "2026-12-10"
   }
  ]
 }
