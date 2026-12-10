@@ -1,0 +1,14 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador", "godin": "compa" },
+ "escenas": [
+  { "id": "hook", "texto": "[excited] ¡Ya es oficial! El salario mínimo sube diez punto cinco por ciento en dos mil veintisiete." },
+  { "id": "dia", "texto": "[clears throat] Permítame sacar la cuenta. Treinta y tres pesos con ocho centavos más… al día." },
+  { "id": "hora", "texto": "[mischievously] En una jornada de ocho horas: cuatro pesos con trece centavos más por hora." },
+  { "id": "aguacate", "personaje": "godin", "texto": "[gasps] ¿Por hora? ¡Ya me alcanza para el extra de aguacate!" },
+  { "id": "minuto", "texto": "[deadpan] Por minuto: casi siete centavos." },
+  { "id": "segundo", "personaje": "godin", "texto": "[whispers] No me digas por segundo." },
+  { "id": "quincena", "texto": "[calm] Por quincena son cuatrocientos noventa y seis pesos. Desde el uno de enero." },
+  { "id": "remate", "personaje": "godin", "texto": "[sighs] Justo a tiempo para la cuesta de enero." }
+ ]
+}

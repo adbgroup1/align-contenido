@@ -573,6 +573,18 @@
    "leccion": "no",
    "cta": "no",
    "fecha": "2026-12-10"
+  },
+  {
+   "id": "W50-20",
+   "estilo": "objetos",
+   "formato": "personaje que saca la cuenta",
+   "cierre": "remate",
+   "pista": "sunlight.mp3",
+   "tema": "mexico",
+   "materia": "finanzas",
+   "leccion": "no",
+   "cta": "no",
+   "fecha": "2026-12-10"
   }
  ]
 }
