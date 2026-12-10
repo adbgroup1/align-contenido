@@ -1,0 +1,135 @@
+{
+ "id": "fnkCqSZkmPA",
+ "url": "https://www.youtube.com/shorts/fnkCqSZkmPA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El que se reía del arriendo #shorts",
+ "canal": "Mecánica del Dinero",
+ "vistas": 35336,
+ "ratio": 156.4,
+ "duracion_s": 71,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales e inmobiliarias",
+ "hook": {
+  "texto_y_visual_0_3s": "Hombre de rojo señalando y riéndose de otro con gorra, texto 'SE BURLA' grande.",
+  "tecnica": "conflicto social inmediato y contraste de estilos de vida",
+  "por_que_engancha": "genera curiosidad sobre quién tiene la razón en un debate muy común (comprar vs alquilar)"
+ },
+ "segundo_gancho": "A los 25s plantea la pregunta desafiante '¿Y cuándo seas viejo, Lucho? ¡No vas a tener nada!'",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Dos amigos stickman, uno compra casa a 30 años y se burla del que alquila",
+   "tecnica_visual": "personajes vectoriales 2D sobre fondo urbano animado"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 12,
+   "que_se_ve": "Asado entre amigos con diálogo sobre tirar la plata",
+   "tecnica_visual": "fondo radial naranja con grill y humo animado"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 18,
+   "que_se_ve": "Documento de hipoteca con cifras de 200,000 dólares y cuota mensual",
+   "tecnica_visual": "papel flotante realista con desglose financiero resaltado en rojo"
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 24,
+   "que_se_ve": "Frasco de ahorros de Lucho acumulando dinero mes a mes",
+   "tecnica_visual": "animación de conteo temporal y crecimiento de fajos de billetes"
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 31,
+   "que_se_ve": "Discusión sobre el futuro y Lucho sonriendo con su frasco",
+   "tecnica_visual": "zoom in a la expresión de confianza de Lucho"
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 39,
+   "que_se_ve": "Gastos imprevistos: techo roto, impuestos, seguros",
+   "tecnica_visual": "lista de gastos restándose con iconos flotantes sobre la casa dañada"
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 55,
+   "que_se_ve": "Calculadora mostrando el costo total real de la hipoteca a 30 años",
+   "tecnica_visual": "pantalla de calculadora grande con números animados y revelación de intereses"
+  },
+  {
+   "desde_s": 55,
+   "hasta_s": 63,
+   "que_se_ve": "Lucho enseña sus llaves y explica su estrategia de cuota inicial grande",
+   "tecnica_visual": "aparición de llave dorada brillante girando"
+  },
+  {
+   "desde_s": 63,
+   "hasta_s": 71,
+   "que_se_ve": "Conclusión sobre el mito de alquilar y la calculadora final",
+   "tecnica_visual": "texto final destacado sobre fondo radial y calculadora estática"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "ritmo dinámico sincronizado perfectamente con cada dato financiero y cambio de argumento"
+ },
+ "momento_wow": {
+  "segundo": 51,
+  "que_pasa": "la revelación de que pagará casi 300 mil dólares solo en intereses (2.5 veces la casa)"
+ },
+ "cierre": {
+  "tipo": "reflexión contundente con moraleja financiera",
+  "hace_bucle": false,
+  "cta": "arrendar no es botar la plata, botarla es firmar 30 años sin sacar la cuenta"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo meme/explicativo con bordes negros",
+  "animacion": "aparición dinámica palabra por palabra centrada en pantalla",
+  "subtitulos": "sí, subtitulado completo palabra por palabra con palabras clave en amarillo y rojo"
+ },
+ "color_y_luz": "paleta vibrante con fondos radiales de alto contraste (azul, naranja, verde)",
+ "camara_y_transiciones": [
+  "cortes directos rápidos",
+  "zooms in sutiles de énfasis",
+  "desplazamientos verticales de elementos"
+ ],
+ "efectos": [
+  "humo de asado",
+  "billetes apilándose en frasco",
+  "grieta en el techo",
+  "brillo en llave dorada"
+ ],
+ "graficos_y_datos": "hipotecas detalladas, calculadoras con números incrementales, frascos de ahorro y comparativas de costos",
+ "sonido": {
+  "voz": "narrador masculino profesional, seguro, dinámico y con excelente dicción",
+  "musica": "beat de fondo corporativo-inspirador con tensión leve que sube en momentos de revelación",
+  "efectos_sonido": [
+   "clics de calculadora",
+   "escribir",
+   "monedas",
+   "whooshes en transiciones"
+  ],
+  "mezcla": "voz muy nítida al 100%, música al 25% y efectos perfectamente sincronizados"
+ },
+ "que_lo_hace_premium": [
+  "animación vectorial fluida y expresiva sin recargar",
+  "visualización matemática extremadamente clara con números grandes",
+  "narrativa de 'giro de trama' muy bien estructurada"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "conteo incremental de números en calculadora",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion combinado con spring() para animar el valor numérico desde 0 hasta 488700 con formato de moneda en tiempo real."
+  },
+  {
+   "tecnica": "aparición palabra por palabra de subtítulos dinámicos",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con sus timestamps de audio, aplicando una escala de opacidad y translateY con spring() al frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video similar en Remotion comparando el costo real de comprar un coche nuevo vs uno usado con gráficos interactivos y cuenta regresiva."
+}

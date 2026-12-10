@@ -332,3 +332,8 @@ Son ideas propias: de la referencia solo se toma el patrón.
 - **Creadores MX (plan B, sin ver; todo <90 vistas, canales de 1–9 subs: señal débil):** MSI con consecuencia en el crédito (ibI_EDdxsEE), «aguinaldo después del 20 dic es ilegal» (kQpytb7EGGM: derecho con fecha + reenvío), Navidad sin deudas (ytcdhcJEeQ4, saturado).
 
 - **Carruseles (ronda de tarde, 9 dic):** búsqueda sin carruseles MX virales concretos; solo Nu México (formatos «antes y después» y «un día en la vida» sin deudas, como ángulo de portada). Sin evidencia de rendimiento: no cambia nuestra estructura.
+
+### Ronda de tarde 10 dic 2026 (WebSearch, solo lo público)
+*Fuentes: imagine.art («15 Best Carousel Hooks», 2026), Upgrow («25 Finance Carousel Post Ideas»), instantdm (blogs de marketing que venden plantillas; sin carruseles MX de finanzas concretos ni datos de plataforma).*
+- **Carruseles:** nada nuevo en estructura: portada = miniatura con 5–10 palabras y contraste fuerte, hueco de curiosidad que solo se cierra deslizando, una lección y una cifra por lámina, CTA final. La cifra de «3× más deslizamientos con buen gancho» es de un blog y no está verificada. Lo único aprovechable: en finanzas, **láminas cortas con números sencillos**, lo que ya hacemos. Sigue pendiente ver carruseles MX reales en el Mac.
+- **Tema del día en Shorts (salario mínimo 2027):** las noticias puras del anuncio (cifra por día y por mes) hacen 73–134 mil vistas en 3 días con canales pequeños (I3ateHLpM7U r 60, 6I2q_SFsj90 r 156): **la cifra oficial nueva + «así queda por día y por mes»** es el gancho que se comparte. Nadie lo hace con humor → EXPRÉS W50-20 (H57).

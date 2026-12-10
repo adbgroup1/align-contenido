@@ -12,6 +12,8 @@ cada vídeo con 915 suscriptores), el tópico mexicano «cuantificado» por un p
 este pueblo…». **Sube:** el aguinaldo como tema de humor (6 cuentas mexicanas, caduca el 20 dic). **Baja:** es el
 primer radar, así que aún no hay comparación con el de ayer.
 
+**Ronda de tarde 10 dic:** 7 fichas nuevas vistas por Gemini. Suben #7 (regla absurda, 7 cuentas) y #8 («se rieron de él», 4 cuentas). Tema caliente: salario mínimo 2027 → EXPRÉS W50-20 con RADAR #5 (la Calcu, H57).
+
 **Ideas: cita el número** («Patrón: RADAR #3 · fichas IgTNXTefuR0, BHP3pevPi9U»). Vistas = las de YouTube en la fecha de
 la ficha. «r» = vistas / suscriptores.
 
@@ -130,6 +132,7 @@ la ficha. «r» = vistas / suscriptores.
   [LMyunZYfuyA](https://www.youtube.com/shorts/LMyunZYfuyA) «everything you text comes true» 10,9 mil (r 121) · Rookie
   Clips [AzuD4ULgbKI](https://www.youtube.com/shorts/AzuD4ULgbKI) «laughing costs money» con contador $1.700 (r 152) ·
   Pueblo Cuadrado [8jsC2CBjBCk](https://www.youtube.com/shorts/8jsC2CBjBCk) «en este pueblo, si te gastas la quincena…».
+- **Ronda de tarde 10 dic (Gemini, visto entero):** +2 cuentas: ComoSobrevives? [ZVrFrX0BgG8](https://www.youtube.com/shorts/ZVrFrX0BgG8) «En este pueblo llueven billetes» 31,9 mil (r 95; antagonista que roba la lluvia, wow a los 20 s: la nube es una alcancía) y ¿Qué me pasa? [N7S2e69Zl00](https://www.youtube.com/shorts/N7S2e69Zl00) «¿Y si tus notas fueran tu sueldo?» 28 mil (r 56; contador negativo y ticket kilométrico de la mamá como wow). Las dos a 2,2–2,5 s por plano. **Sube: 7 cuentas.**
 - **Lo que enseñan los fotogramas (10 dic):** el número va en un **marcador tipo videojuego (HUD) arriba**, grande,
   que cambia de color: rojo cuando baja, verde cuando sube («MY BANK $1,700 · GARY LAUGHED: 0» → «$50,900 · 492»;
   «CHANCES WITH MAYA 15 %» → «999 %»). Lo mismo en otras 3 cuentas de esta noche: barras de «AGUANTE» en
@@ -144,6 +147,7 @@ la ficha. «r» = vistas / suscriptores.
 
 - **Mecanismo:** una pregunta que nadie se había hecho sobre algo que todos tocan, contada como historia con un
   personaje «al que se burlaron… hasta que».
+- **Ronda de tarde 10 dic (Gemini):** +1 cuenta latina: Mecánica del Dinero [fnkCqSZkmPA](https://www.youtube.com/shorts/fnkCqSZkmPA) «El que se reía del arriendo» 35 mil (r 156): «SE BURLA» en el fotograma 0, burla en pregunta a los 25 s y la cifra de intereses como wow a los 51 s. **4 cuentas.**
 - **Evidencia (3 cuentas, ratios enormes):** NINE DONG [cmis4CPFHx0](https://www.youtube.com/shorts/cmis4CPFHx0) «Why
   your coins have ridges» 1,6 M con 652 subs (r 2.489) · [kU3gSueYXrc](https://www.youtube.com/shorts/kU3gSueYXrc) «Why
   prices end in 99» 320 mil con 130 subs (r 2.466) · [tz6-aUWPZ8w](https://www.youtube.com/shorts/tz6-aUWPZ8w) 845 mil

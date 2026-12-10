@@ -1,0 +1,114 @@
+{
+ "id": "I3ateHLpM7U",
+ "url": "https://www.youtube.com/shorts/I3ateHLpM7U",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "💰 Salario mínimo 2027 sube 10.5%: así queda por día y mes #Shorts",
+ "canal": "La Corona del Rey Noticias",
+ "vistas": 73094,
+ "ratio": 60.4,
+ "duracion_s": 79,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales / economía en México",
+ "hook": {
+  "texto_y_visual_0_3s": "Primer plano de la presidenta Claudia Sheinbaum con texto en pantalla 'YA ES OFICIAL'",
+  "tecnica": "Autoridad institucional y urgencia con tipografía de alto contraste",
+  "por_que_engancha": "Usa una figura política central de México para captar atención inmediata vinculada al bolsillo del espectador"
+ },
+ "segundo_gancho": "A los 30 segundos se introduce el dato clave: 'Por primera vez, el mínimo rebasa los 10 mil', generando contraste con billetes y gráficos de evolución",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Primer plano Claudia Sheinbaum hablando de salario mínimo y billetes de 500 pesos",
+   "tecnica_visual": "Alternancia rápida de rostros e inserción de b-roll de dinero con texto dinámico"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 16,
+   "que_se_ve": "Palacio Nacional y atril oficial con anuncio de aumento salarial",
+   "tecnica_visual": "Zoom sutil sobre metraje de rueda de prensa y subtítulos resaltados en amarillo"
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 30,
+   "que_se_ve": "Infografía de salarios mínimos vigentes con mapa de México",
+   "tecnica_visual": "Gráfico animado comparando años 2026 vs 2027 y desglose de montos diarios y mensuales"
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 51,
+   "que_se_ve": "Billetes de 500, imágenes de ciudades fronterizas y funcionario en atril",
+   "tecnica_visual": "B-roll con fotos de archivo y transiciones rápidas de texto resaltando cifras clave"
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 70,
+   "que_se_ve": "Fábrica, gráficos de poder adquisitivo y declaraciones de líderes empresariales",
+   "tecnica_visual": "Split visual entre metraje industrial y gráficos de barras ascendentes"
+  },
+  {
+   "desde_s": 70,
+   "hasta_s": 79,
+   "que_se_ve": "Cierre con Claudia Sheinbaum hablando a la cámara y pregunta final",
+   "tecnica_visual": "Plano medio con CTA textual integrada en subtítulos"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 4.3,
+  "comentario": "Ritmo muy ágil apoyado en subtítulos dinámicos palabra por palabra y cambios constantes entre talking head y gráficos financieros"
+ },
+ "momento_wow": {
+  "segundo": 26,
+  "que_pasa": "Se revela la cifra redonda de $10,588 pesos al mes, rompiendo la barrera psicológica de los 10k con gráficos de barras animados"
+ },
+ "cierre": {
+  "tipo": "Pregunta interactiva para comentarios",
+  "hace_bucle": false,
+  "cta": "¿Te alcanza con este aumento? Te leemos en los comentarios. Sigue a La Corona del Rey Noticias."
+ },
+ "tipografia": {
+  "estilo": "Palo seco bold (Montserrat/Inter)",
+  "animacion": "Aparición de subtítulos palabra por palabra con resaltado en amarillo corporativo",
+  "subtitulos": "Centrales, alta legibilidad, sombra paralela fuerte"
+ },
+ "color_y_luz": "Paleta institucional formal con acentos en amarillo brillante y rojo corporativo para destacar datos",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Zoom in digital en rostros clave",
+  "Desplazamiento lateral de gráficos estadísticos"
+ ],
+ "efectos": [
+  "Aparición fluida de cuadros de texto informativos",
+  "Efecto de brillo en cifras monetarias",
+  "Mapas interactivos con animación vectorial"
+ ],
+ "graficos_y_datos": "Infografías claras de mapas regionales, barras de evolución salarial desde 2018 y comparativas de jornada laboral",
+ "sonido": {
+  "voz": "Locución masculina clara y enérgica superpuesta a los audios originales de conferencias",
+  "musica": "Fondo instrumental corporativo con tensión y ritmo dinámico",
+  "efectos_sonido": [
+   "Whooshes en cada cambio de plano o texto",
+   "Clicks sutiles al aparecer cifras"
+  ],
+  "mezcla": "Voz alta y clara, música a volumen medio sin opujar la locución"
+ },
+ "que_lo_hace_premium": [
+  "Uso impecable de subtítulos dinámicos estilo Alex Hormozi adaptados al contenido institucional",
+  "Integración fluida de gráficos de datos financieros complejos en formato vertical",
+  "Estructura narrativa clara que responde al 'qué', 'cuánto' y 'cómo afecta al espectador'"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos resaltados por palabra",
+   "como_hacerlo_en_codigo": "Usar un componente de Remotion que reciba un array de palabras con timestamps, renderizando el texto activo con color amarillo y fondo oscuro semitransparente."
+  },
+  {
+   "tecnica": "Gráfico de barras animado para evolución salarial",
+   "como_hacerlo_en_codigo": "Utilizar interpolaciones de Remotion (interpolate) para animar la altura y opacidad de las barras de un gráfico estadístico basado en un JSON de datos anuales."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un short automatizado en Remotion que compare el poder adquisitivo del salario mínimo en México frente a la inflación usando gráficos de barras 3D flotantes y subtítulos dinámicos."
+}

@@ -1,0 +1,111 @@
+{
+ "id": "N7S2e69Zl00",
+ "url": "https://www.youtube.com/shorts/N7S2e69Zl00",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Y si tus NOTAS fueran tu SUELDO? 💸📚 #shorts #viralshorts #humor #quepasariasi #notas #dinero",
+ "canal": "¿Qué me pasa?",
+ "vistas": 28021,
+ "ratio": 55.7,
+ "duracion_s": 40,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y humor",
+ "hook": {
+  "texto_y_visual_0_3s": "El protagonista recibe una nota baja y un banquero con traje aparece de repente para exigirle dinero.",
+  "tecnica": "Conflicto inmediato y situación absurda combinada con números negativos grandes en pantalla.",
+  "por_que_engancha": "Genera curiosidad instantánea al mezclar el colegio con deudas bancarias reales y visuales llamativos."
+ },
+ "segundo_gancho": "La transformación de las notas en sueldo en el segundo 4 y el giro cuando le cobran por comer desde que nació.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "El alumno saca un 2 en mates y el banquero le reclama 800 euros.",
+   "tecnica_visual": "Zoom rápido al texto y bocadillo de diálogo rojo de alerta."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 10,
+   "que_se_ve": "Se explica la regla de notas = sueldo con un cartel en la pizarra.",
+   "tecnica_visual": "Gráficos flotantes con símbolos de euro y cambios de saldo en la parte superior."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 20,
+   "que_se_ve": "El alumno sufre bajas y compras impulsivas, mientras el empollón llega en limusina.",
+   "tecnica_visual": "Panorámicas laterales rápidas y cambio de escenarios escolares a calle."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 30,
+   "que_se_ve": "Vende apuntes, se hace millonario con dieces y su padre le pide un préstamo.",
+   "tecnica_visual": "Lluvia de billetes en 2D sobre el salón y gráficos flotantes de notas."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 40,
+   "que_se_ve": "La madre le presenta un ticket acumulado de 16 años por toda la comida consumida.",
+   "tecnica_visual": "Ticket gigante que se despliega verticalmente hacia el suelo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 2.2,
+  "comentario": "Ritmo hiperactivo constante, sin espacios muertos, diseñado para retener la atención en formato vertical."
+ },
+ "momento_wow": {
+  "segundo": 38,
+  "que_pasa": "La madre saca un ticket kilométrico con el coste exacto de cada biberón y potito desde su nacimiento."
+ },
+ "cierre": {
+  "tipo": "Giro humorístico final con el saldo en negativo masivo",
+  "hace_bucle": false,
+  "cta": "Sin llamada a la acción explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa estilo cómic, bold y con trazo negro exterior",
+  "animacion": "Texto flotante con ligero rebote y aparición sincronizada con la voz",
+  "subtitulos": "Dinámicos, palabra por palabra, con cambios de color en palabras clave (rojo para deudas, verde para dinero)"
+ },
+ "color_y_luz": "Paleta brillante de tonos escolares (azul, verde pizarra, amarillo) con contraste muy alto y HUD flotante estilo videojuego",
+ "camara_y_transiciones": [
+  "Zooms in y out dramáticos",
+  "Cortes directos sin transiciones suaves",
+  "Paneos laterales rápidos"
+ ],
+ "efectos": [
+  "Monedas volando",
+  "Billetes cayendo",
+  "Pantallas rojas de alerta",
+  "Tickets enrollables"
+ ],
+ "graficos_y_datos": "HUD superior persistente con el saldo en euros, globos de diálogo flotantes y carteles escolares animados",
+ "sonido": {
+  "voz": "Locución masculina express, dinámica y muy expresiva con tonos humorísticos",
+  "musica": "Beat de fondo electrónico rápido y cómico con tensión ascendente",
+  "efectos_sonido": [
+   "Ding de caja registradora",
+   "Bocinas de error",
+   "Silbidos",
+   "Monedas"
+  ],
+  "mezcla": "Efectos de sonido muy altos y adelantados al plano visual para reforzar el humor"
+ },
+ "que_lo_hace_premium": [
+  "Animación vectorial fluida estilo cartoon moderno",
+  "Sincronización milimétrica entre audio, gráficos y expresiones faciales",
+  "Uso constante de elementos de gamificación (barra de saldo, deudas, contadores)"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Ticket gigante desplegable verticalmente",
+   "como_hacerlo_en_codigo": "Usar un div con overflow hidden y animar la propiedad translateY de la lista de elementos hijos desde 0 hasta la altura total usando spring physics."
+  },
+  {
+   "tecnica": "HUD superior persistente con saldo variable",
+   "como_hacerlo_en_codigo": "Crear un componente React absoluto en la parte superior que lea un estado global interpolado con useSpring para contar los números de forma fluida."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar esta misma mecánica de 'factura retroactiva de padres a hijos' para explicar el concepto de interés compuesto y deuda acumulada en finanzas personales."
+}

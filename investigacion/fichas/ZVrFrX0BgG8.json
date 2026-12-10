@@ -1,0 +1,116 @@
+{
+ "id": "ZVrFrX0BgG8",
+ "url": "https://www.youtube.com/shorts/ZVrFrX0BgG8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "EN ESTE PUEBLO LLUEVEN BILLETES 💸",
+ "canal": "ComoSobrevives?",
+ "vistas": 31897,
+ "ratio": 94.9,
+ "duracion_s": 32,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y fábula animada",
+ "hook": {
+  "texto_y_visual_0_3s": "En este pueblo los lunes llueven billetes con personajes corriendo entre dinero",
+  "tecnica": "planteamiento de situación insólita y visual impactante de dinero cayendo",
+  "por_que_engancha": "activa la curiosidad inmediata del espectador con una fantasía financiera exagerada"
+ },
+ "segundo_gancho": "El alcalde pone un techo gigante para robarse toda la lluvia de dinero",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Lluvia de billetes en el pueblo y gente atrapándolos",
+   "tecnica_visual": "animación 3D estilo Roblox con partículas de billetes cayendo"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 9,
+   "que_se_ve": "Personas usando paraguas al revés y perros con carteras",
+   "tecnica_visual": "zoom in con subtítulos grandes resaltados en amarillo y blanco"
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 14,
+   "que_se_ve": "El alcalde instalando un techo negro gigante sobre todo el pueblo",
+   "tecnica_visual": "plano contrapicado con gráfico de cartel rojo de CERRADO"
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 21,
+   "que_se_ve": "Tony subiendo a la torre del reloj y descubriendo que la nube es una alcancía gigante",
+   "tecnica_visual": "movimiento rápido de cámara vertical siguiendo al personaje"
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 28,
+   "que_se_ve": "La alcancía se rompe, cae el dinero y destruye el techo del alcalde",
+   "tecnica_visual": "explosión de partículas de dinero y colapso de estructura"
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 32,
+   "que_se_ve": "Tony sobre la gran alcancía rosa controlando la lluvia",
+   "tecnica_visual": "plano general final con título de dueño del cielo"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "ritmo dinámico con cortes constantes y cambios de escala que evitan el aburrimiento"
+ },
+ "momento_wow": {
+  "segundo": 20,
+  "que_pasa": "se revela que la supuesta nube es en realidad una alcancía de cerdo gigante en el cielo"
+ },
+ "cierre": {
+  "tipo": "resolución de la fábula con moraleja de empoderamiento",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, prioriza retención y viralidad"
+ },
+ "tipografia": {
+  "estilo": "fuente gruesa sans-serif estilo cartoon o gaming (bold block)",
+  "animacion": "aparición palabra por palabra sincronizada con la voz",
+  "subtitulos": "palabras clave resaltadas en amarillo brillante sobre negro"
+ },
+ "color_y_luz": "colores vivos y saturados estilo videojuego 3D diurno con alto contraste",
+ "camara_y_transiciones": [
+  "zoom in dinámico",
+  "panorámicas verticales rápidas",
+  "cortes directos sin transiciones suaves"
+ ],
+ "efectos": [
+  "partículas de billetes flotantes",
+  "carteles flotantes de texto 3D con bordes rojos",
+  "efecto de impacto o temblor de cámara"
+ ],
+ "graficos_y_datos": "carteles estilo UI de videojuego con bordes redondeados y texto de impacto",
+ "sonido": {
+  "voz": "narración masculina enérgica, rápida y expresiva",
+  "musica": "beats de fondo estilo arcade o juego casual con tensión ascendente",
+  "efectos_sonido": [
+   "sonido de monedas",
+   "impactos",
+   "explosiones",
+   "crujidos de estructuras"
+  ],
+  "mezcla": "voces y efectos de sonido muy altos sobre la música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "narrativa visual clara con arquetipos de personajes reconocibles",
+  "animación 3D estilo Roblox muy pulida",
+  "escalado de conflicto rápido y satisfactorio"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "partículas de dinero cayendo en bucle",
+   "como_hacerlo_en_codigo": "Usar un componente de React con useCurrentFrame() para generar un array de divs con iconos de billetes animados en el eje Y con diferentes velocidades y opacidades."
+  },
+  {
+   "tecnica": "subtitulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con tiempos de inicio y fin, aplicando una escala de 0.8 a 1 con interpolation en Remotion al activarse la palabra actual."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una mini-fábula animada en Remotion donde un personaje descubre cómo funciona el interés compuesto usando una máquina de duplicar monedas que parece mágica pero es matemática pura."
+}

@@ -1,0 +1,123 @@
+{
+ "id": "6I2q_SFsj90",
+ "url": "https://www.youtube.com/shorts/6I2q_SFsj90",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El salario mínimo sube 10.5% en 2027 y la jornada baja a 46 horas: lo anuncia Sheinbaum",
+ "canal": "Antes De Que Pase",
+ "vistas": 29654,
+ "ratio": 156.1,
+ "duracion_s": 121,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales y política económica en México",
+ "hook": {
+  "texto_y_visual_0_3s": "El salario mínimo sube 10.5% en 2027. Lo anunció Sheinbaum este lunes.",
+  "tecnica": "Afirmación directa con cifra clave y autoridad política",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el impacto económico personal y presenta una noticia oficial de alto interés nacional."
+ },
+ "segundo_gancho": "La reducción de la jornada laboral a 46 horas combinada con el aumento salarial.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Titular de salario mínimo 2027 y fragmento de conferencia de Sheinbaum.",
+   "tecnica_visual": "Texto superior e inferior resaltado en bloques de color."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 18,
+   "que_se_ve": "Claudia Sheinbaum en tribuna anunciando el incremento del 10.5%.",
+   "tecnica_visual": "Subtítulos dinámicos palabra por palabra con intérprete de señas a la derecha."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 24,
+   "que_se_ve": "Infografía con montos diarios de 348 y 463 pesos.",
+   "tecnica_visual": "Gráfico animado superpuesto sobre plano de la conferencia."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 34,
+   "que_se_ve": "Marath Bolaños explicando ingresos mensuales de más de 10,500 pesos.",
+   "tecnica_visual": "Zoom sutil en orador con recuadro informativo estático."
+  },
+  {
+   "desde_s": 34,
+   "hasta_s": 44,
+   "que_se_ve": "Gráfica de evolución del salario mínimo desde 2018 y aumento del 173%.",
+   "tecnica_visual": "Gráfico de barras verticales crecientes."
+  },
+  {
+   "desde_s": 44,
+   "hasta_s": 57,
+   "que_se_ve": "Sheinbaum anunciando la reducción de la jornada laboral a 46 horas.",
+   "tecnica_visual": "Destacados tipográficos rojos y amarillos."
+  },
+  {
+   "desde_s": 57,
+   "hasta_s": 117,
+   "que_se_ve": "Presidente del CCE hablando sobre la informalidad laboral.",
+   "tecnica_visual": "Corte a plano medio de empresario con gestos enfáticos."
+  },
+  {
+   "desde_s": 117,
+   "hasta_s": 121,
+   "que_se_ve": "Presentador final invitando a comentar sobre el poder adquisitivo.",
+   "tecnica_visual": "Plano frontal con llamada a la acción estática."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 6.7,
+  "comentario": "Ritmo sostenido con alternancia frecuente entre conferencias oficiales y gráficos animados."
+ },
+ "momento_wow": {
+  "segundo": 46,
+  "que_pasa": "Se revela la reducción de la jornada laboral a 46 horas semanales."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción",
+  "hace_bucle": false,
+  "cta": "¿Te alcanza con 10.5? Te leo en los comentarios."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con alta legibilidad en bloques sólidos",
+  "animacion": "Pop-in dinámico con cambio de color amarillo y blanco",
+  "subtitulos": "Palabra por palabra centrado con fondo contrastado"
+ },
+ "color_y_luz": "Paleta institucional roja y blanca con acentos amarillos brillantes",
+ "camara_y_transiciones": [
+  "Cortes directos sincrónicos con la voz",
+  "Zooms in/out digitales sutiles para dar dinamismo"
+ ],
+ "efectos": [
+  "Destellos tipográficos",
+  "Sombreado en textos flotantes"
+ ],
+ "graficos_y_datos": "Gráficos de barras comparativas y mapas con zonas salariales destacados en alta resolución",
+ "sonido": {
+  "voz": "Locución profesional masculina con tono analítico y ritmo ágil",
+  "musica": "Fondo instrumental corporativo de tensión leve",
+  "efectos_sonido": [
+   "Whooshes en entradas de texto"
+  ],
+  "mezcla": "Voz principal alta y clara sobre música moderada"
+ },
+ "que_lo_hace_premium": [
+  "Integración fluida de datos estadísticos complejos en motion graphics",
+  "Sincronización milimétrica entre subtítulos y locución",
+  "Diseño visual consistente con la identidad informativa"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado de color",
+   "como_hacerlo_en_codigo": "Usar useVideoConfig y interpolate para calcular el tiempo exacto de aparición de cada palabra en un array de strings, aplicándoles un estilo condicional con scale."
+  },
+  {
+   "tecnica": "Gráfica de barras animada estilo financiero",
+   "como_hacerlo_en_codigo": "Animar la propiedad height de componentes div usando spring() de Remotion basado en el valor porcentual de cada barra."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un gráfico interactivo en código donde el usuario visualice el desglose de su propio salario mínimo regional con barras de progreso animadas."
+}

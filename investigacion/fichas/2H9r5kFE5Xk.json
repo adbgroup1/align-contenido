@@ -1,0 +1,111 @@
+{
+ "id": "2H9r5kFE5Xk",
+ "url": "https://www.youtube.com/shorts/2H9r5kFE5Xk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El amigo que NUNCA tiene dinero 💸 (pero vive mejor que tú) #shorts #humor",
+ "canal": "Curiosidades y Datos",
+ "vistas": 67383,
+ "ratio": 42.4,
+ "duracion_s": 40,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje animado triste mostrando una cartera vacía con telarañas y texto sobre amigos sin dinero",
+  "tecnica": "Identificación inmediata con un dolor social común (amigos caradura)",
+  "por_que_engancha": "Toca un tema universal y molesto de forma visual y humorística en menos de 3 segundos"
+ },
+ "segundo_gancho": "La escena del Bizum roto a los 13 segundos que genera frustración inmediata",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Presentación del amigo tieso pero que vive mejor que tú",
+   "tecnica_visual": "Plano medio con animación de cartera con telarañas"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 11,
+   "que_se_ve": "Excusas para no salir y luego historias comiendo sushi",
+   "tecnica_visual": "Split de situaciones con bocadillos de texto flotantes"
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 19,
+   "que_se_ve": "El Bizum que no funciona vs compra de GTA 6 edición coleccionista",
+   "tecnica_visual": "Interfaz simulada de móvil y pantalla de videojuego"
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 32,
+   "que_se_ve": "Comer fuera, robar patatas y la clásica frase Paga tú que luego te lo paso",
+   "tecnica_visual": "Transiciones rápidas de restaurante y mockups de app de banco"
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 40,
+   "que_se_ve": "Cierre pidiendo enviar el vídeo al amigo caradura",
+   "tecnica_visual": "Bucle narrativo con el mismo personaje viendo el vídeo en bucle"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Ritmo muy dinámico con cambios constantes de escenario y elementos interactivos en pantalla"
+ },
+ "momento_wow": {
+  "segundo": 29,
+  "que_pasa": "La animación del movimiento bancario transformando la cena en una 'donación' oficial"
+ },
+ "cierre": {
+  "tipo": "Llamada a compartir con moraleja en bucle",
+  "hace_bucle": true,
+  "cta": "Envíale este vídeo a ver si así se acuerda de pagarte"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold blanca con trazo negro y palabras clave destacadas en color",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz en off",
+  "subtitulos": "Dinámicos centrados en la parte superior/media"
+ },
+ "color_y_luz": "Paleta vibrante estilo cartoon 3D moderno con iluminación nocturna cálida y contraste alto",
+ "camara_y_transiciones": [
+  "Zooms sutiles constantes",
+  "Cortes directos al ritmo de la música",
+  "Desplazamientos laterales de elementos UI"
+ ],
+ "efectos": [
+  "Telarañas animadas",
+  "Notificaciones pop-up de móvil",
+  "Lágrimas de dibujo animado",
+  "Billetes volando"
+ ],
+ "graficos_y_datos": "Mockups ultra detallados de interfaces reales (Bizum, app bancaria, store de videojuegos)",
+ "sonido": {
+  "voz": "Locución masculina dinámica, expresiva y con tono irónico",
+  "musica": "Beat hip-hop lo-fi cómico y ligero",
+  "efectos_sonido": [
+   "Notificación",
+   "Error de sistema",
+   "Caja registradora",
+   "Suspiro"
+  ],
+  "mezcla": "Voces y efectos muy frontales sobre música a volumen medio"
+ },
+ "que_lo_hace_premium": [
+  "Personajes 3D propios con rigging expresivo",
+  "Integración perfecta de interfaces de usuario animadas",
+  "Guion milimétricamente sincronizado con gags visuales"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Mockup de móvil interactivo con error de Bizum",
+   "como_hacerlo_en_codigo": "Usar un contenedor absolute con AbsoluteFill, animando la opacidad del popup de error con spring() de Remotion y componentes SVG para la interfaz"
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Array de objetos con timestamps y texto, interpolando el color de blanco a amarillo brillante usando useCurrentFrame()"
+  }
+ ],
+ "idea_para_ALIGN": "Crear un short animado en Remotion sobre cómo los gastos hormiga en suscripciones digitales silenciosas te roban un viaje al año, usando la misma estética de UI simuladas"
+}
