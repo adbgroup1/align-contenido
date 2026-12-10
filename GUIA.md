@@ -2,6 +2,35 @@
 
 *v5 · 6 dic 2026 · autonomía total: Andrés sale del circuito y no quedan cuotas*
 
+## v5 · 1 · Se aprende de fuera, no de nosotros (10 dic): manda sobre todo lo de abajo que lo contradiga
+
+Andrés, 10 dic: **«Necesito que le des más importancia a los agentes de investigación, y que aprendamos más de los
+vídeos de fuera que de los nuestros: los últimos días solo subimos Tía Chuy».**
+
+**Por qué:** nuestra mediana es de 255 vistas. Uno de nuestros vídeos que hace 1.600 es **una sola muestra**, y
+mucho de eso es ruido (hora, empujón del algoritmo, suerte). Un formato que ha hecho millones en 20 cuentas distintas
+es una prueba mucho más fuerte. Del 6 al 10 dic, «lo que despega se exprime ya» acabó en 5 clones seguidos del chat
+«Nunca, NUNCA» a las 19:30 (suegra 176, bono, tanda 128…): una sola apuesta repetida, sin aprender nada nuevo.
+
+**Desde hoy:**
+- **La fuente principal de ideas son los virales de fuera** que ha visto Investigación: `investigacion/RADAR.md`
+  (lo nuevo, ver abajo) y las fichas de los últimos 14 días. **Al menos 5 de cada 7 ideas salen de un patrón de
+  fuera** y lo citan («Patrón: RADAR #3 · fichas abc, def»). Nuestros datos sirven para **elegir entre** patrones de
+  fuera y para matar lo que no va, no para fabricar la tanda.
+- **Lo que despega en nuestro perfil se aprovecha con medida:** como mucho **2 ideas por tanda** son variaciones de
+  algo nuestro (de la misma serie, personaje o fórmula), y en la cola **como mucho 2 de cada 7 publicaciones**
+  de la misma serie o fórmula, **nunca dos días seguidos**. Antes de hacer la parte 3 de algo, Investigación busca
+  quién de fuera hace ese mecanismo a lo grande y qué variantes le funcionan: así una racha nuestra se convierte en
+  formatos nuevos y no en clones.
+- **Investigación es el agente más importante del sistema.** Corre con Opus, hace hasta 25 fichas por noche y tiene
+  que **ver** los vídeos (Gemini) siempre que se pueda. Su entrega clave es el radar.
+- **`investigacion/RADAR.md`, lo que funciona fuera ahora:** lo reescribe Investigación cada noche. Son los 10
+  patrones de fuera con más fuerza de las últimas 2–3 semanas, ordenados por evidencia (cuántas cuentas distintas,
+  cuántas vistas y vistas/suscriptores), cada uno con sus enlaces, el mecanismo (por qué engancha), cómo se haría en
+  ALIGN con el kit y si ya lo hemos probado. **Ideas, el manager y Producción lo leen antes que `EXPERIMENTOS.md`.**
+- **El manager devuelve la tanda** si menos de 5 ideas de 7 citan un patrón de fuera, o si más de 2 son variaciones
+  de algo nuestro.
+
 ## v5 · Autonomía total (6 dic): manda sobre TODO lo de abajo
 
 > **Andrés, 6 dic: «La vida de todos los agentes depende de este proyecto: que se tomen todo así. Esto debe
@@ -31,7 +60,8 @@ despegar.»**
   son lo que sabíamos, y sirven de pista. `variedad.mjs` ya **no frena nada**: apunta y avisa. Si lo que funciona es
   repetir la misma fórmula diez veces con variaciones, se repite.
 - **Lo que despega se exprime ya.** Cuando Resultados marque DESPEGA, la prioridad de todos es sacar variaciones
-  de eso cuanto antes (la siguiente Producción, no la siguiente semana).
+  de eso cuanto antes (la siguiente Producción, no la siguiente semana). **10 dic (v5 · 1): con tope.** Como mucho
+  2 variaciones por tanda, 2 de cada 7 publicaciones y nunca dos días seguidos.
 - **Público abierto (Andrés, 6 dic: «la idea es vender el curso en México, pero no hace falta que todo sea
   mexicano; si consideras que es bueno, sí, pero que no sea una regla de oro»).** México es **el mercado donde se
   venderá el curso**, así que interesa que la audiencia acabe teniendo mucho público mexicano. Pero **cada vídeo

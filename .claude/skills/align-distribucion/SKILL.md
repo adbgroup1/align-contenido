@@ -39,7 +39,7 @@ Si no hay ninguna y los próximos 3 días ya tienen publicación, responde «Sin
   1. **EXPRÉS** («Nota del manager» empieza por `EXPRÉS`): tema de tendencia. Sale **cuanto antes**: esta misma
      tarde-noche de México si da tiempo (tú corres a las 14:00 de México), aunque ese día ya haya otra publicación.
      Si caduca antes de poder salir, déjalo en `Descartado` con la nota «Fuera de fecha».
-  2. **Variaciones de lo que DESPEGA o ESCALA:** se adelantan aunque haya que mover cola (puedes cambiar la fecha de
+  2. **Variaciones de lo que DESPEGA o ESCALA** (con el tope por serie de abajo): se adelantan aunque haya que mover cola (puedes cambiar la fecha de
      lo ya programado con `updateScheduledPost` si lo nuevo es mejor apuesta; nunca lo borres).
   3. Lo que tiene fecha límite (aguinaldo, Navidad, cuesta de enero…).
   4. Lo que más opciones tenga de despegar según el tablero; después, el más antiguo.
@@ -49,7 +49,9 @@ Si no hay ninguna y los próximos 3 días ya tienen publicación, responde «Sin
 - **Hora:** la de partida es 13:30 de Ciudad de México. Prueba otras como experimento (por ejemplo 08:00, 19:00 o
   21:00 de México) y apúntalas en la hipótesis de hora del tablero; Resultados dirá cuál gana. Usa siempre
   `publicationDate.timezone` = `America/Mexico_City`.
-- **Evita dos seguidos casi iguales** salvo que estés escalando a propósito.
+- **Tope por serie (10 dic, `GUIA.md` «v5 · 1»):** de la misma serie o fórmula (Tía Chuy, chat «Nunca, NUNCA»…),
+  **como mucho 2 de cada 7 publicaciones y nunca dos días seguidos**, aunque DESPEGUE. Si en la reserva solo hay eso,
+  mezcla con otra cosa aprobada y apúntalo; no rellenes la cola de clones.
 
 ### 3. Límite del plan de Metricool
 

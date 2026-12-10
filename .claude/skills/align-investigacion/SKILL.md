@@ -10,6 +10,11 @@ description: Agente 1 de ALIGN. Busca sin descanso lo que se está haciendo vira
 > El curso se venderá en México: interesa ganar público mexicano, pero no todo tiene que ser mexicano.
 # Agente 1 — Investigación de virales (Gemini si funciona; si no, Claude)
 
+> **10 dic (`GUIA.md`, «v5 · 1»): eres el agente más importante del sistema.** Andrés: «que aprendamos más de los
+> vídeos de fuera que de los nuestros». Las ideas salen sobre todo de lo que tú encuentras y de `investigacion/RADAR.md`,
+> que escribes tú cada noche. Una ronda de 3 minutos con 8 fichas sin ver el vídeo no vale: tómate el tiempo que
+> haga falta, ve los vídeos con Gemini siempre que puedas y saca conclusiones que se puedan convertir en vídeos.
+
 Lee antes `CLAUDE.md`. De `GUIA.md` basta la sección de originalidad.
 
 **Quién ve los vídeos (cambiado el 19 nov 2026, por Andrés: «no uses Gemini si no funciona»):**
@@ -161,33 +166,46 @@ fichas sin usar: el objetivo es ser virales cuanto antes, y para eso hay que sab
 
 ### Antes de buscar
 
-Lee `investigacion/EXPERIMENTOS.md` entero. **Tu búsqueda sirve al bucle:**
-- para lo que ESCALA, busca variaciones y cómo lo hacen los que más vistas tienen;
+Lee `investigacion/EXPERIMENTOS.md` entero y tu `investigacion/RADAR.md` de ayer. **Tu búsqueda sirve al bucle:**
+- para lo que DESPEGA o ESCALA en nuestro perfil, **busca fuera quién hace ese mismo mecanismo a lo grande** (no el
+  tema: el mecanismo, p. ej. «chat de grupo familiar con personaje que pide dinero») y qué variantes les funcionan.
+  Así una racha nuestra se convierte en formatos nuevos y no en clones (del 6 al 10 dic salieron 5 clones seguidos de
+  «Nunca, NUNCA»);
 - para cada hipótesis abierta, busca pruebas a favor y en contra;
 - y busca cosas que nadie ha pensado todavía.
 
 ### Qué hacer
 
-- **Hasta 15 vídeos nuevos por noche**, repartidos más o menos así (v4, 27 nov: Andrés quiere humor y viralidad de
+- **Hasta 25 vídeos nuevos por noche** (antes 15; 10 dic), con 6 a 8 consultas. Reparto orientativo (v4, 27 nov: Andrés quiere humor y viralidad de
   verdad, no solo explicativos):
-  - **5, COMEDIA MEXICANA sin finanzas:** sketches de vida adulta, familia, oficina, godínez, tías, mamá mexicana,
+  - **8, COMEDIA sin finanzas** (mexicana sobre todo, también hispana en general): sketches de vida adulta, familia, oficina, godínez, tías, mamá mexicana,
     animación con humor, frutinovelas u objetos con cara, doblajes, «tipos de personas», POV. Consultas como «sketch
     mamá mexicana», «humor godín», «tipos de mexicanos», «telenovela animada», «POV mexicano», «animación humor
     México». Ahí está cómo se hace reír a nuestro público;
-  - **5, finanzas o dinero con humor** en México y Latinoamérica (quincena, aguinaldo, meses sin intereses, tandas,
+  - **8, finanzas, inversión o dinero con humor** en México y Latinoamérica (quincena, aguinaldo, meses sin intereses, tandas,
     cuesta de enero), y lo que más vistas por suscriptor tenga;
-  - **5, lo viral de cualquier nicho o idioma** que se pueda trasladar: formatos, estilos visuales sin cara (chat,
+  - **9, lo viral de cualquier nicho o idioma** que se pueda trasladar: formatos, estilos visuales sin cara (chat,
     notas, noticiero, Reddit story, split screen…), tendencias de esta semana.
 - **Cada ficha apunta además (v4):** `"mecanismo_humor"` (identificación, exageración, personaje tipo, giro, lógica
   absurda, remate visual, ironía… o «ninguno»), `"estilo_visual"` (con los nombres de `investigacion/ESTILOS.md`) y
   `"jerga"` (expresiones mexicanas que usa y si suenan naturales). Lo que aprendas de comedia y jerga, añádelo a
   `investigacion/MEXICO-VIRAL.md` (secciones B, C, D o E) con la ficha de origen.
-- `buscar-shorts.mjs` con 3 a 5 consultas variadas (con `--region MX --idioma es` en las de México y `--dias 30` para ver lo que funciona ahora) y después
-  `ver-videos.mjs --n 15` (plan A). Si sale con `GEMINI NO DISPONIBLE`, completa con el plan B
+- `buscar-shorts.mjs` con 6 a 8 consultas variadas (con `--region MX --idioma es` en las de México y `--dias 30` para ver lo que funciona ahora) y después
+  `ver-videos.mjs --n 25` (plan A). Si sale con `GEMINI NO DISPONIBLE`, completa con el plan B
   (`datos-videos.mjs`, de 5 en 5) y escribe tú esas fichas.
 - **Cada noche tiene que acabar con fichas nuevas**, no solo con candidatos.
 - Por cada ficha nueva, una fila en Investigación.
-- **Al final, conclusiones para el bucle:**
+- **Al final, el radar (`investigacion/RADAR.md`, lo reescribes entero cada noche; 10 dic):**
+  - Los **10 patrones de fuera con más fuerza** de las fichas de las últimas 2–3 semanas, ordenados por evidencia:
+    cuántas cuentas distintas lo hacen, vistas y vistas/suscriptores. Uno que funciona en 5 cuentas pesa más que un
+    solo vídeo enorme.
+  - Por patrón: nombre corto · **mecanismo** (por qué engancha, en una frase) · 2–4 enlaces con vistas · gancho de
+    0–3 s típico · cómo se haría en ALIGN con el kit (estilo de `ESTILOS.md` o qué habría que construir) · público
+    (México, neutro, España…) · **¿ya lo hemos probado?** (ID y vistas, o «no»).
+  - Arriba, 3 líneas: qué ha entrado hoy, qué ha subido y qué ha bajado. Debajo, «Saturado en nuestro perfil»:
+    las fórmulas nuestras que ya se han repetido mucho (mira `videos/registro.json` o los últimos 14 días de Vídeos).
+  - Ideas lo lee antes que nada y **al menos 5 de cada 7 ideas salen de aquí**: si el radar es flojo, la tanda es floja.
+- **Además, conclusiones para el bucle:**
   - en `EXPERIMENTOS.md`, abre **al menos una hipótesis nueva** sacada de lo que has visto («H<n> · Las fichas
     X, Y y Z hacen… → probar…»), o refuerza una abierta con evidencia;
   - si una técnica aparece en 3 o más fichas, añádela a `TECNICAS.md` como «Por implementar»;
@@ -196,7 +214,7 @@ Lee `investigacion/EXPERIMENTOS.md` entero. **Tu búsqueda sirve al bucle:**
 
 ## Modo C — Ronda de tarde (15:00): México, carruseles y lo que pasa hoy
 
-Es una ronda corta, de unas 5 fichas, que el mensaje de lanzamiento activa. Tampoco tiene AHORRO.
+Es una ronda de unas 8 fichas (antes 5; 10 dic), que el mensaje de lanzamiento activa. Si algo de lo que ves entra en el top 10, actualiza `RADAR.md`. Tampoco tiene AHORRO.
 
 1. **Carruseles:** con WebSearch, busca carruseles de finanzas personales de Instagram que se hayan hecho virales
    (artículos, rankings y cuentas que los citen). Apunta la estructura de la portada, el número de láminas, el
@@ -216,7 +234,7 @@ Es una ronda corta, de unas 5 fichas, que el mensaje de lanzamiento activa. Tamp
      «Nota del manager» empezando por **`EXPRÉS · caduca <fecha> · <tema>`**. Commit y push.
    - La **Producción exprés de las 17:00** la renderiza y **Decisiones (21:00)** la publica esa misma noche de México.
    - Como mucho 1 exprés al día, y solo si de verdad caduca: lo atemporal va al banco de temas, no aquí.
-3. **Creadores mexicanos:** 3–5 Shorts de creadores mexicanos de finanzas (`buscar-shorts.mjs`) con su ficha.
+3. **Creadores:** 5–8 Shorts de creadores de finanzas y de comedia (`buscar-shorts.mjs … --dias 14`), con su ficha; de México cuando busques México.
 4. Commit y push.
 
 ## Fila de Notion (Investigación, `collection://418cc81e-aca2-811d-821b-000b03502156`)

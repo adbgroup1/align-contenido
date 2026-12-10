@@ -52,8 +52,11 @@ Reescribe la sección «Estado» de `investigacion/EXPERIMENTOS.md`:
      variedad deja repetirlo todo lo que haga falta. Quítalo cuando lo MATES o cuando deje de ganar a la mediana.
      Andrés: «el formato se puede repetir… ellos son los que deben decidir qué subir». Commit de `escala.json`.
 4. **Despega:** si una publicación consigue más de 5 veces la mediana de vistas, márcala arriba del todo como
-   **DESPEGA** (no lo llames viral; Andrés, 2 dic), explica por qué crees que ha funcionado y propón 3 variaciones **y déjalas como ideas listas para la siguiente Producción** (v5: lo que despega se exprime ya,
-   no la semana que viene): escribe el mensaje en `buzon/` para `semana` y `produccion` con las 3 variaciones. **Manda un correo a Andrés** esa misma
+   **DESPEGA** (no lo llames viral; Andrés, 2 dic), explica por qué crees que ha funcionado y propón **como mucho 2 variaciones** (10 dic, `GUIA.md` «v5 · 1»: una
+   muestra nuestra pesa poco; del 6 al 10 dic salieron 5 clones seguidos). Escríbelas en `buzon/` para `semana` y
+   `produccion`, y **en el mismo mensaje, para `investigacion`**, pide que busque fuera quién hace ese mecanismo a lo
+   grande y qué variantes le funcionan. Si la serie ya lleva 2 publicaciones en los últimos 7 días, no pidas más:
+   pide solo la búsqueda fuera. **Manda un correo a Andrés** esa misma
    mañana (regla «Avisar a Andrés»): «ALIGN: ¡<ID> está despegando! <vistas> vistas en <horas> h».
    **Objetivos en escalera** (`GUIA.md`, «La misión»): si una publicación pasa del objetivo actual de vistas, márcalo
    arriba como **OBJETIVO CUMPLIDO**, manda correo a Andrés («ALIGN: ¡<ID> pasa de <objetivo> vistas!») y pasa el
@@ -67,6 +70,9 @@ Reescribe la sección «Estado» de `investigacion/EXPERIMENTOS.md`:
    publicación (México) y por días con 1 frente a 2 publicaciones; cuando haya 3 o más de cada, da el veredicto y
    apúntalo arriba del tablero para que Decisiones lo use.
 7. **Abre hipótesis nuevas** si los datos sugieren algo que nadie ha probado.
+8. **Fuera frente a dentro (10 dic):** cruza con `investigacion/RADAR.md`. En el Estado di qué patrones del radar
+   hemos probado y cómo han ido. Un patrón que funciona en muchas cuentas de fuera y nos sale flojo una vez es
+   REPETIR (otra ejecución mejor), no MATAR. Nunca des ESCALAR a una serie nuestra con una sola publicación.
 
 Cada punto, con su evidencia (IDs y cifras). **Sé brutal:** si algo no funciona, dilo y mátalo.
 

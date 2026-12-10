@@ -60,8 +60,11 @@ mexicano. Escribe 3 remates nuevos para el final y 1 chiste más a mitad; quéda
 ### 4 · Elige 5
 
 - Los **5 con más nota** pasan a `Revisión manager OK`, con la nota, la hipótesis y el porqué en «Nota del manager».
-- **v5 (6 dic): sin cuotas de variedad.** Elige los 5 que más opciones tienen de despegar. Si algo DESPEGA o ESCALA
-  en `EXPERIMENTOS.md`, la mayoría pueden ser variaciones de eso; el resto, apuestas nuevas. `variedad.mjs --ver`
+- **10 dic (`GUIA.md`, «v5 · 1»): se aprende de fuera.** De los 5 elegidos, **al menos 4 citan un patrón de fuera**
+  (`RADAR.md` o fichas recientes) y **como mucho 2 son variaciones de algo nuestro** (Tía Chuy, «Nunca, NUNCA»…). Si
+  la tanda de Ideas no lo permite (menos de 5 de 7 con patrón de fuera), **devuélvela**: pide por el buzón a Ideas
+  una tanda nueva desde `RADAR.md` y apúntalo en `manager.md`.
+- Elige los que más opciones tienen de despegar dentro de eso. `variedad.mjs --ver`
   sirve para ver qué se ha hecho, no para frenar.
 - **No hay cuotas de formato.** Solo comprueba la cartera: más o menos la mitad EXPLOTAR y la mitad EXPLORAR. Si
   algo ESCALA en el tablero, prioriza sus variaciones. Si los 5 prueban lo mismo sin que el tablero lo pida, cambia

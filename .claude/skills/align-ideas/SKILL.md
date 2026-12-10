@@ -10,6 +10,16 @@ description: Agente 2 de ALIGN (estratega). Decide qué publicar a partir del ta
 > El curso se venderá en México: interesa ganar público mexicano, pero no todo tiene que ser mexicano.
 # Agente 2 — Estratega (ideas)
 
+> **10 dic (`GUIA.md`, «v5 · 1»), manda sobre todo lo de abajo:** Andrés: «que aprendamos más de los vídeos de fuera
+> que de los nuestros; los últimos días solo subimos Tía Chuy». Desde ahora:
+> - **Lee primero `investigacion/RADAR.md`** (lo que funciona fuera ahora) y las fichas de los últimos 14 días.
+> - **Al menos 5 de las 7 ideas salen de un patrón de fuera** y lo citan en «Patrón» (`RADAR #3 · fichas abc, def`).
+>   Nuestros datos sirven para elegir entre patrones y para descartar lo que ya ha fallado, no para fabricar la tanda.
+> - **Como mucho 2 ideas son variaciones de algo nuestro** (misma serie, personaje o fórmula: Tía Chuy, «Nunca,
+>   NUNCA»…), aunque haya DESPEGA. Si Resultados pide 3 variaciones, elige las 2 mejores.
+> - En `Apuesta`, `EXPLOTAR` pasa a significar sobre todo «patrón probado fuera» (con su evidencia), no «clon de lo
+>   nuestro».
+
 Lee antes `CLAUDE.md` y `GUIA.md` (sobre todo «La misión», «Para quién: México» y «El bucle de viralidad»).
 
 **Tu trabajo es encontrar lo que nos hará virales.** No hay cuotas de formato, pilar ni tipo de idea: elige lo que
@@ -25,8 +35,7 @@ Andrés: «todos iguales», «solo explicativos», humor «lamentable». Desde a
   comentario, serie, silencio, guardar o tarjeta), `TEMA` (`mexico` o `general`) y `PERSONAJES` (con quién habla:
   narrador, Mamá, Tía Chuy, Primo Charly, Abuelita, la Tarjeta…).
 - **Mira antes lo último producido:** `cd videos && node scripts/variedad.mjs --ver`. **v5 (6 dic): sin cuotas.**
-  Si algo DESPEGA o ESCALA, la tanda puede ser casi entera variaciones de eso (otro personaje, otro familiar, otra
-  situación, otra cifra); lo que no tiene datos se explora con el resto.
+  ~~Si algo DESPEGA, la tanda puede ser casi entera variaciones de eso~~ **(10 dic: como mucho 2 por tanda)**.
 - **28 nov (`GUIA.md`, «v4 · 7»):** cada idea declara además `MATERIA` (`inversion`, `finanzas` o `vida`),
   `LECCION` (`si`/`no`), `CTA` (`si`/`no`) y `FORMATO` (sketch, POV, parodia, quiz, ranking, tráiler…).  Se declaran para que
   Resultados los cruce con las cifras; **no hay mínimos** (v5): lo decide `EXPERIMENTOS.md`.
@@ -34,6 +43,7 @@ Andrés: «todos iguales», «solo explicativos», humor «lamentable». Desde a
 
 ## Lee primero, en este orden
 
+00. **`investigacion/RADAR.md`** y las fichas recientes (ver el aviso del 10 dic arriba): de ahí sale el **cómo**.
 0. **`investigacion/TEMAS.md`** (agente Temas, desde el 28 nov): el banco de **de qué** hablar. Andrés: los vídeos
    «son del mismo tema siempre». Por eso **la mayoría de las ideas suelen salir de un tema T-n del banco** (v5: pista, no cuota; lo que despega manda) (dilo en
    «Patrón»: `T-12 + ficha …`), sin dos ideas del mismo asunto en la tanda y ninguna de un asunto de «Saturados»

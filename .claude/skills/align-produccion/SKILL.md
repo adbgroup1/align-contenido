@@ -18,7 +18,7 @@ flojo publicado baja la mediana y la cuenta.
 **Orden de trabajo:**
 1. Filas cuya «Nota del manager» empieza por **`EXPRÉS`** (tendencia que caduca): primero, y si caducan hoy o
    mañana, solo esas.
-2. Variaciones de lo que Resultados marque **DESPEGA** o ESCALAR en `EXPERIMENTOS.md`.
+2. Variaciones de lo que Resultados marque **DESPEGA** o ESCALAR en `EXPERIMENTOS.md` (10 dic: **como mucho 2 por ronda** de la misma serie; lo demás, ideas con patrón de `RADAR.md`).
 3. El resto, por ID.
 
 ## AHORRO, primero
