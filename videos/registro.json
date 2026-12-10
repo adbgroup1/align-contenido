@@ -561,6 +561,18 @@
    "leccion": "no",
    "cta": "si",
    "fecha": "2026-12-10"
+  },
+  {
+   "id": "W51-05",
+   "estilo": "telenovela",
+   "formato": "frutinovela por capitulos",
+   "cierre": "serie",
+   "pista": "piano-strings-light.mp3",
+   "tema": "general",
+   "materia": "finanzas",
+   "leccion": "no",
+   "cta": "no",
+   "fecha": "2026-12-10"
   }
  ]
 }
