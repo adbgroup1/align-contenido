@@ -1,7 +1,7 @@
 {
  "id": "_f1wbxH0_A8",
  "url": "https://www.youtube.com/shorts/_f1wbxH0_A8",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-11-28",
  "titulo": "Doña Florinda cobrando el aguinaldo 💸😂",
@@ -16,12 +16,17 @@
  "nicho": "comedia · aguinaldo",
  "mexico": true,
  "hook": {
-  "texto_y_visual_0_3s": "«Doña Florinda cobrando el aguinaldo» (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«Doña Florinda cobrando el aguinaldo» (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "personaje conocido + dinero",
   "por_que_engancha": "12 k con 116 subs (ratio 107). Usa un personaje de TV con derechos: no aplicable."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25–75 %",
+   "pantalla": "abanica billetes"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +35,11 @@
   "cta": "pregunta «¿tú qué harías con ese fajo?»"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Sin texto",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "real",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +50,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "4 (por la miniatura)",
+ "nota_calidad_visual_1_10": "3 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "personaje conocido",
- "estilo_visual": "parodia (no aplicable)",
+ "estilo_visual": "vídeo real de una mujer con fajos de billetes",
  "jerga": "México",
  "idea_para_ALIGN": "Solo como señal de tema: el aguinaldo con personaje reconocible funciona aunque el canal sea minúsculo.",
  "apto_align": true,

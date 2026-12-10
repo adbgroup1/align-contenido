@@ -14,6 +14,16 @@
  "suscriptores": 2070,
  "ratio": 41.1,
  "miniatura": "investigacion/datos/1gHoUxQNreg.jpg",
+ "hoja_fotogramas": {
+  "archivo": "investigacion/datos/1gHoUxQNreg-hoja.jpg",
+  "fotogramas": 4,
+  "orden": [
+   "portada",
+   "fotograma 1",
+   "fotograma 2",
+   "fotograma 3"
+  ]
+ },
  "comentarios_top": [
   {
    "texto": "Pobre mosquito que culpa tiene 😂😂😂😂😂",

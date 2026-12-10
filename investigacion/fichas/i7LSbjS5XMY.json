@@ -1,7 +1,7 @@
 {
  "id": "i7LSbjS5XMY",
  "url": "https://www.youtube.com/shorts/i7LSbjS5XMY",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-12-08",
  "titulo": "Así muchos cuando les den el aguinaldo #diversion #humor #diversionsinlimites #shorts",
@@ -16,12 +16,17 @@
  "nicho": "comedia · aguinaldo",
  "mexico": true,
  "hook": {
-  "texto_y_visual_0_3s": "«Así muchos cuando les den el aguinaldo»: chico con billetes y móvil (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«Así muchos cuando les den el aguinaldo»: chico con billetes y móvil (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "presumir el aguinaldo",
   "por_que_engancha": "13 k con 57 subs (ratio 234). Comentarios cerrados (403)."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25–75 %",
+   "pantalla": "el chico con billetes y su hermana"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +35,11 @@
   "cta": "no"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Rótulo blanco arriba",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "real",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +50,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "3 (por la miniatura)",
+ "nota_calidad_visual_1_10": "3 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "exageración",
- "estilo_visual": "sketch con cara",
+ "estilo_visual": "sketch real casero con selfie",
  "jerga": "México",
  "idea_para_ALIGN": "Señal de tema: 6 de 6 vídeos de aguinaldo de humor de este mes superan 10 k; el tema está caliente hasta el 20 dic.",
  "apto_align": true,

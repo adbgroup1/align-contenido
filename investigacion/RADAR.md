@@ -2,7 +2,9 @@
 
 *Lo reescribe Investigación cada noche (GUIA.md, «v5 · 1»). Última: **10 dic 2026, noche**. Base: las 401 fichas de
 `investigacion/fichas/` (el sistema arrancó el 19 nov, así que son las de los últimos 21 días; 25 nuevas esta noche,
-todas de Claude por plan B: Gemini dio 503). Solo 29 de las 401 fichas son de Gemini (vio el vídeo): **lo visual y el
+de Claude por plan B: Gemini dio 503, pero **las 25 se escribieron mirando la hoja de 3 fotogramas reales de cada
+vídeo** (nuevo del 10 dic)). Solo 29 de las 401 fichas son de Gemini (vio el vídeo entero): **el sonido y el ritmo de
+este radar no están vistos, y lo visual de las fichas anteriores al 10 dic sale de miniaturas, títulos y comentarios.** Lo visual y el
 sonido de este radar salen casi siempre de miniaturas, títulos, descripciones y comentarios, no de ver el vídeo.***
 
 **Hoy entra:** el chat familiar en serie (8 cuentas nuevas esta noche, incluida una de España que hace 20–34 mil en
@@ -34,8 +36,12 @@ la ficha. «r» = vistas / suscriptores.
     [UESbE5ZgX_g](https://www.youtube.com/shorts/UESbE5ZgX_g) 14,5 mil con 22 subs (cierra con «¿quién es peor?»).
 - **Gancho de 0–3 s típico:** la situación en una línea en mayúsculas encima del chat («LE PIDIÓ DINERO A TODA LA
   FAMILIA»), con el nombre del grupo y los miembros visibles.
-- **Dos detalles que no hemos probado:** (a) Leidochats pone el chat **encima de un parkour de Minecraft en
-  movimiento** (el fondo nunca está quieto); (b) cierran pidiendo bando con nombres («¿Team Mamá o Team Linda?»).
+- **Lo que enseñan los fotogramas y no hemos probado:** (a) **4 de las 8 cuentas ponen el chat encima de un fondo
+  que nunca para**: Leidochats sobre parkour de Minecraft o manos cortando salmón, Chat Histories sobre una tarta
+  decorándose, StephanyxLeal con slime al lado (split vertical) y YetleWhats sobre un POV de parque acuático con un
+  sticker de gato que reacciona (H56); (b) el gancho de Leidochats es a veces **«Se eliminó este mensaje»** en el
+  fotograma 0; (c) título fijo arriba en 2 líneas, blanco con la palabra clave en amarillo; (d) cierran pidiendo bando
+  con nombres («Who was the real fake friend? Emma or Sarah?», «Team Mom or Team Linda?»).
 - **En ALIGN:** estilo `chat` y, encima de un fondo en movimiento, el `split` (bucle hipnótico abajo, o el chat a
   pantalla completa con el bucle detrás). Personajes nuevos en situaciones nuevas, no la parte N de la misma historia.
 - **Público:** neutro; funciona en España (Leidochats) y en México.
@@ -124,6 +130,11 @@ la ficha. «r» = vistas / suscriptores.
   [LMyunZYfuyA](https://www.youtube.com/shorts/LMyunZYfuyA) «everything you text comes true» 10,9 mil (r 121) · Rookie
   Clips [AzuD4ULgbKI](https://www.youtube.com/shorts/AzuD4ULgbKI) «laughing costs money» con contador $1.700 (r 152) ·
   Pueblo Cuadrado [8jsC2CBjBCk](https://www.youtube.com/shorts/8jsC2CBjBCk) «en este pueblo, si te gastas la quincena…».
+- **Lo que enseñan los fotogramas (10 dic):** el número va en un **marcador tipo videojuego (HUD) arriba**, grande,
+  que cambia de color: rojo cuando baja, verde cuando sube («MY BANK $1,700 · GARY LAUGHED: 0» → «$50,900 · 492»;
+  «CHANCES WITH MAYA 15 %» → «999 %»). Lo mismo en otras 3 cuentas de esta noche: barras de «AGUANTE» en
+  «Batalla de mamás» (cvwZjshwEPQ), «15 → 102 new messages» (MRzhzqQGzU8) y el reloj gigante «00:00 → 23:05»
+  (ZSpBZ1kjHjE). Son 5 cuentas con el marcador como protagonista. Para nosotros: el estilo `rpg` ya tiene HUD.
 - **En ALIGN:** «En mi colonia cada “ahorita” cuesta 10 pesos» con el contador arriba y giro final. Estilo `3d` o
   `objetos`; contador a pantalla, no en una esquina.
 - **Público:** México o neutro. **¿Probado?** El contador pequeño en una esquina, sí, y se MATÓ (H9: W49-17 189,

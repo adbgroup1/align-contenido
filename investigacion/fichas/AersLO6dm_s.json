@@ -1,7 +1,7 @@
 {
  "id": "AersLO6dm_s",
  "url": "https://www.youtube.com/shorts/AersLO6dm_s",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-12-03",
  "titulo": "أول مرة يكتب الوالد في القروب… والتصحيح التلقائي قلب الرسالة 😂",
@@ -16,12 +16,25 @@
  "nicho": "comedia familiar",
  "mexico": false,
  "hook": {
-  "texto_y_visual_0_3s": "«La primera vez que papá escribe en el grupo… y el corrector cambió el mensaje» (miniatura: «¡crimen!») (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«La primera vez que papá escribe en el grupo… y el corrector cambió el mensaje» (miniatura: «¡crimen!») (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "el autocorrector transforma una invitación en un escándalo",
   "por_que_engancha": "146 k con 128 k subs, 115 comentarios. Episodio elegido por votación de la comunidad (45 votos) y los comentarios piden «parte 2»: serie de personaje con ideas del público."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "pantalla": "la familia reacciona con etiquetas"
+  },
+  {
+   "momento": "~50 %",
+   "pantalla": "el padre con el móvil y el mensaje autocorregido"
+  },
+  {
+   "momento": "~75 %",
+   "pantalla": "el padre levanta el dedo, ya contento"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +43,11 @@
   "cta": "no"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Subtítulo blanco con palabra amarilla; etiquetas rojas («¡crimen!», «¡escándalo!»)",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "cálido, naranja y crema",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +58,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "7 (por la miniatura)",
+ "nota_calidad_visual_1_10": "7 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "malentendido (autocorrector) + personaje tipo (papá)",
- "estilo_visual": "cartoon 2D con chat",
+ "estilo_visual": "cartoon 2D plano: salón de una familia del Golfo, etiquetas de diálogo rojas y el móvil con el chat en primer plano",
  "jerga": "Golfo (árabe)",
  "idea_para_ALIGN": "El autocorrector del papá en el grupo: «les deposito el aguinaldo» → «les deposito el agujero». Personaje dibujado + burbujas, 25–35 s.",
  "apto_align": true,

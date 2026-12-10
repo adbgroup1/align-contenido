@@ -30,6 +30,16 @@
  "suscriptores": 48,
  "ratio": 611,
  "miniatura": "investigacion/datos/rX-PZuQN7Vs.jpg",
+ "hoja_fotogramas": {
+  "archivo": "investigacion/datos/rX-PZuQN7Vs-hoja.jpg",
+  "fotogramas": 4,
+  "orden": [
+   "portada",
+   "fotograma 1",
+   "fotograma 2",
+   "fotograma 3"
+  ]
+ },
  "comentarios_top": [
   {
    "texto": "DANG UR TYPING FAST",

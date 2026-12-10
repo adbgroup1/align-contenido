@@ -1,7 +1,7 @@
 {
  "id": "czOdqyqqgQA",
  "url": "https://www.youtube.com/shorts/czOdqyqqgQA",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-12-04",
  "titulo": "POV: pagan el aguinaldo😮‍💨👀 #humor #youtubeshorts #comedia #comedy #funny #shorts #youtube #like",
@@ -16,12 +16,21 @@
  "nicho": "comedia · aguinaldo",
  "mexico": false,
  "hook": {
-  "texto_y_visual_0_3s": "«POV: pagan el aguinaldo»: señora en rulos con fajo de billetes (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«POV: pagan el aguinaldo»: señora en rulos con fajo de billetes (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "reacción exagerada de una señora",
   "por_que_engancha": "294 k con 218 k subs. 5.443 likes. Argentina. Los comentarios alaban la actuación de «la doña» (31 y 27 likes). Con cara: solo sirve como tema."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "pantalla": "la doña tras la reja"
+  },
+  {
+   "momento": "~50–75 %",
+   "pantalla": "el chico al otro lado"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +39,11 @@
   "cta": "no"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Rótulo fino blanco «Pov: pagan el aguinaldo»",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "real",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +54,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "4 (por la miniatura)",
+ "nota_calidad_visual_1_10": "4 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "personaje tipo (la doña)",
- "estilo_visual": "sketch con cara",
+ "estilo_visual": "sketch real tras una reja de tienda",
  "jerga": "Argentina",
  "idea_para_ALIGN": "La «doña» que cobra el aguinaldo como personaje: confirma que la señora mayor exagerada es el personaje que más funciona en el humor del aguinaldo (como nuestra Tía Chuy).",
  "apto_align": true,

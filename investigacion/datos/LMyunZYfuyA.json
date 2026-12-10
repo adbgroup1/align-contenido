@@ -16,6 +16,16 @@
  "suscriptores": 90,
  "ratio": 120.8,
  "miniatura": "investigacion/datos/LMyunZYfuyA.jpg",
+ "hoja_fotogramas": {
+  "archivo": "investigacion/datos/LMyunZYfuyA-hoja.jpg",
+  "fotogramas": 4,
+  "orden": [
+   "portada",
+   "fotograma 1",
+   "fotograma 2",
+   "fotograma 3"
+  ]
+ },
  "comentarios_top": [
   {
    "texto": "Maya: green flag or red flag? Answer in ONE word. 👇",

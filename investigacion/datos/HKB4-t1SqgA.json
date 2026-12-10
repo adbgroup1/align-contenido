@@ -14,6 +14,16 @@
  "suscriptores": 915,
  "ratio": 33.3,
  "miniatura": "investigacion/datos/HKB4-t1SqgA.jpg",
+ "hoja_fotogramas": {
+  "archivo": "investigacion/datos/HKB4-t1SqgA-hoja.jpg",
+  "fotogramas": 4,
+  "orden": [
+   "portada",
+   "fotograma 1",
+   "fotograma 2",
+   "fotograma 3"
+  ]
+ },
  "comentarios_top": [
   {
    "texto": "Me lo esperaba",

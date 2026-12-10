@@ -1,7 +1,7 @@
 {
  "id": "1gHoUxQNreg",
  "url": "https://www.youtube.com/shorts/1gHoUxQNreg",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-11-22",
  "titulo": "Cuando llegue el aguinaldo 😏 #humor #humorvibes #memes #fyp #funny #empleados #aguinaldos #shorts",
@@ -16,12 +16,17 @@
  "nicho": "comedia · aguinaldo",
  "mexico": true,
  "hook": {
-  "texto_y_visual_0_3s": "«Cuando llegue el aguinaldo habrá señales»: alguien abanicándose con billetes (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«Cuando llegue el aguinaldo habrá señales»: alguien abanicándose con billetes (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "«Cuando…» + presumir dinero",
   "por_que_engancha": "85 k con 2.070 subs (ratio 41), 8 s. El aguinaldo como tema de humor rinde en México esta semana (6 vídeos de «aguinaldo humor» entre 12 k y 294 k)."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25–75 %",
+   "pantalla": "el mismo plano y un fajo de billetes"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +35,11 @@
   "cta": "no"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Caja blanca con texto negro",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "real",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +50,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "3 (por la miniatura)",
+ "nota_calidad_visual_1_10": "2 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "exageración (presumir)",
- "estilo_visual": "meme con texto",
+ "estilo_visual": "meme: vídeo ajeno con subtítulo en caja blanca",
  "jerga": "México",
  "idea_para_ALIGN": "Tema caliente: el aguinaldo cae el 20 dic. Gag de 8 s animado: el aguinaldo llega y se va en una sola toma (H4 <15 s).",
  "apto_align": true,

@@ -14,6 +14,16 @@
  "suscriptores": 2880,
  "ratio": 27.4,
  "miniatura": "investigacion/datos/fySOG2S8jM0.jpg",
+ "hoja_fotogramas": {
+  "archivo": "investigacion/datos/fySOG2S8jM0-hoja.jpg",
+  "fotogramas": 4,
+  "orden": [
+   "portada",
+   "fotograma 1",
+   "fotograma 2",
+   "fotograma 3"
+  ]
+ },
  "comentarios_top": [
   {
    "texto": "Saludame porfa te lo ruego 😊",

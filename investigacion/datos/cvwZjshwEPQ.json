@@ -35,12 +35,22 @@
   "humor familiar",
   "chistes en familia"
  ],
- "vistas": 50712,
+ "vistas": 50714,
  "likes": 295,
  "comentarios_total": 5,
  "suscriptores": 340,
  "ratio": 149.2,
  "miniatura": "investigacion/datos/cvwZjshwEPQ.jpg",
+ "hoja_fotogramas": {
+  "archivo": "investigacion/datos/cvwZjshwEPQ-hoja.jpg",
+  "fotogramas": 4,
+  "orden": [
+   "portada",
+   "fotograma 1",
+   "fotograma 2",
+   "fotograma 3"
+  ]
+ },
  "comentarios_top": [
   {
    "texto": "Jajaja se imaginan uno de Argentina contra México",

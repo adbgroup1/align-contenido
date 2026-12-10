@@ -1,7 +1,7 @@
 {
  "id": "Wka7bbGHtPg",
  "url": "https://www.youtube.com/shorts/Wka7bbGHtPg",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-12-05",
  "titulo": "Mom roasted Aunt Linda's salad. Linda heard 💀 | Family group chat ep. 4",
@@ -16,12 +16,25 @@
  "nicho": "comedia familiar",
  "mexico": false,
  "hook": {
-  "texto_y_visual_0_3s": "«Mom roasted Aunt Linda's salad. Linda heard» (ep. 4) (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«Mom roasted Aunt Linda's salad. Linda heard» (ep. 4) (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "nota de voz que escucha la persona criticada (papá la añadió al grupo el martes)",
   "por_que_engancha": "8,4 k con 48 subs (ratio 174). Personajes fijos y número de episodio: la serie rinde menos que el ep. 1 (29 k), pero mucho más que el tamaño del canal. Pide bando: «Team Mom or Team Linda?»."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "pantalla": "«grandma STOP»"
+  },
+  {
+   "momento": "~50 %",
+   "pantalla": "tarjeta de capítulo"
+  },
+  {
+   "momento": "~75 %",
+   "pantalla": "Linda contesta con audio: «I bought it at the gas station»"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +43,11 @@
   "cta": "pide elegir bando («Team Mom or Team Linda?»)"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Tarjeta de título en bloque amarillo/negro",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "claro",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +58,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "6 (por la miniatura)",
+ "nota_calidad_visual_1_10": "6 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "chisme que llega a la persona criticada",
- "estilo_visual": "chat sobre b-roll",
+ "estilo_visual": "chat + split: iMessage claro arriba, b-roll satisfying (tarta, bordado) abajo; tarjeta de título «CHAT STORIES #108 · LINDA CAN HEAR»",
  "jerga": "EE. UU.; música Kevin MacLeod CC BY",
  "idea_para_ALIGN": "Pedir bando en el cierre («¿Team Mamá o Team Tía Chuy?») convierte el remate en comentarios; probarlo en la próxima pieza de chat sin crear otra parte.",
  "apto_align": true,

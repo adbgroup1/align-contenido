@@ -18,6 +18,16 @@
  "suscriptores": 128000,
  "ratio": 1.1,
  "miniatura": "investigacion/datos/AersLO6dm_s.jpg",
+ "hoja_fotogramas": {
+  "archivo": "investigacion/datos/AersLO6dm_s-hoja.jpg",
+  "fotogramas": 4,
+  "orden": [
+   "portada",
+   "fotograma 1",
+   "fotograma 2",
+   "fotograma 3"
+  ]
+ },
  "comentarios_top": [
   {
    "texto": "شكراً سهيل على فكرة هالحلقة 🌟\nواختارها 45 من أهل المجلس بالتصويت 🗳️\nشكر خاص: تركي، ام مريم محتوقي، ديمو، خالد، عمر، مريم الرمزاني، راعي الماسه، مؤمل و37 غيرهم\n\nعندك سالفة؟ أرسلها وصوّت على الحلقة الجاية الرابط في الوصف",

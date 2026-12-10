@@ -1,7 +1,7 @@
 {
  "id": "QsdAA9oXNvY",
  "url": "https://www.youtube.com/shorts/QsdAA9oXNvY",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-11-19",
  "titulo": "When Dad Forgets His Phone 😂🤣 | Funny Family WhatsApp Moment #Shorts",
@@ -16,12 +16,25 @@
  "nicho": "comedia familiar",
  "mexico": false,
  "hook": {
-  "texto_y_visual_0_3s": "«When Dad Forgets His Phone»: chat familiar en el que todos le escriben a papá (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«When Dad Forgets His Phone»: chat familiar en el que todos le escriben a papá (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "el móvil del padre olvidado y la familia escribiendo al vacío",
   "por_que_engancha": "157 k con 26,5 k subs (ratio 5,9), 2.037 likes, 18 comentarios. Los comentarios son en español (abuelita, «el menos distraído»): el público latino consume el chat familiar aunque el título sea en inglés."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "pantalla": "el chat familiar «Papá, se te olvidó tu celular»"
+  },
+  {
+   "momento": "~50 %",
+   "pantalla": "foto real del coche saliendo («Broma a mi papá “se te olvidó tu celular”»)"
+  },
+  {
+   "momento": "~75 %",
+   "pantalla": "papá vuelve a casa (foto real)"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +43,11 @@
   "cta": "«Watch till the end»"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Subtítulo pequeño en caja blanca",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "real, rosado del slime",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +58,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "5 (por la miniatura)",
+ "nota_calidad_visual_1_10": "4 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "identificación (papá despistado)",
- "estilo_visual": "chat",
+ "estilo_visual": "split vertical: grabación de pantalla de WhatsApp a la izquierda, slime/arena kinética a la derecha",
  "jerga": "neutro; comentarios latinos",
  "idea_para_ALIGN": "Grupo familiar donde todos buscan a papá… que dejó el celular en el súper con la tarjeta. Remate: el cargo del banco llega al grupo.",
  "apto_align": true,

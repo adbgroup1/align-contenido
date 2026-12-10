@@ -1,7 +1,7 @@
 {
  "id": "i8Flrqflgz4",
  "url": "https://www.youtube.com/shorts/i8Flrqflgz4",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-12-09",
  "titulo": "LA ABUELA GUARDÓ SU SECRETO… EN EL GRUPO FAMILIAR 🎙️💀",
@@ -16,12 +16,25 @@
  "nicho": "comedia familiar",
  "mexico": false,
  "hook": {
-  "texto_y_visual_0_3s": "«LA ABUELA GUARDÓ SU SECRETO… EN EL GRUPO FAMILIAR» sobre captura con barra de nota de voz (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«LA ABUELA GUARDÓ SU SECRETO… EN EL GRUPO FAMILIAR» sobre captura con barra de nota de voz (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "secreto confiado a la abuela que acaba en el grupo por un audio",
   "por_que_engancha": "29,7 k con 915 subs (ratio 32). El comentario top (6 likes) enlaza con otro vídeo del canal («lo de mates en el grupo»): la gente sigue a los personajes de vídeo en vídeo (universo compartido: Hugo, papá, abuela)."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "pantalla": "la abuela manda un audio de 0:06"
+  },
+  {
+   "momento": "~50 %",
+   "pantalla": "«Abuela, no le digas a nadie que he suspendido mates»"
+  },
+  {
+   "momento": "~75 %",
+   "pantalla": "aviso del sistema «Estás en el grupo “Familia” desde las 21:14»: el secreto se lo contó al grupo"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +43,11 @@
   "cta": "no"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Mismo título fijo blanco/amarillo «(O NO)»; nota de voz de la abuela visible",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "saturado, chat oscuro",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +58,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "6 (por la miniatura)",
+ "nota_calidad_visual_1_10": "7 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "giro (la confidente lo cuenta en el grupo) + personaje tipo (abuela con audios)",
- "estilo_visual": "chat + split (gameplay de fondo)",
+ "estilo_visual": "chat + split: grupo «Familia» (Abuela, Mamá, Papá, tú) sobre parkour de Minecraft",
  "jerga": "España",
  "idea_para_ALIGN": "La abuela que no sabe usar el grupo y manda por audio a todos lo que le contaste en privado: «mijo, ¿ya pagaste la tarjeta que me dijiste que no le dijera a tu mamá?». Mismo esqueleto de la Tía Chuy sin repetir personaje: la indiscreción como remate.",
  "apto_align": true,

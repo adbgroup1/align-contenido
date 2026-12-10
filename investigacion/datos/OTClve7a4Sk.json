@@ -37,12 +37,22 @@
   "comedia sarcástica",
   "humor pesado"
  ],
- "vistas": 50249,
+ "vistas": 50251,
  "likes": 1445,
  "comentarios_total": 14,
  "suscriptores": 5150,
  "ratio": 9.8,
  "miniatura": "investigacion/datos/OTClve7a4Sk.jpg",
+ "hoja_fotogramas": {
+  "archivo": "investigacion/datos/OTClve7a4Sk-hoja.jpg",
+  "fotogramas": 4,
+  "orden": [
+   "portada",
+   "fotograma 1",
+   "fotograma 2",
+   "fotograma 3"
+  ]
+ },
  "comentarios_top": [
   {
    "texto": "En diciembre todos son tus primos, tus compas y tus mejores amigos… nomás por el aguinaldo 😂 Shrueko ya ni quiere abrir la puerta",

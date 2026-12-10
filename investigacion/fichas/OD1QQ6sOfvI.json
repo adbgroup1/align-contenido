@@ -1,7 +1,7 @@
 {
  "id": "OD1QQ6sOfvI",
  "url": "https://www.youtube.com/shorts/OD1QQ6sOfvI",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-11-18",
  "titulo": "MAMA COCO DOBLAJE MEXICANO❤️",
@@ -16,12 +16,17 @@
  "nicho": "comedia de doblaje",
  "mexico": true,
  "hook": {
-  "texto_y_visual_0_3s": "«MAMÁ COCO DOBLAJE MEXICANO» (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«MAMÁ COCO DOBLAJE MEXICANO» (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "redoblaje grosero de una escena tierna",
   "por_que_engancha": "156 k con 24,5 k subs (ratio 6,4), 6.132 likes (3,9 %: muy alto), 110 comentarios. Los comentarios top (74 y 71 likes) citan la frase grosera del remate: la línea citable es el motor. Usa una película con derechos: solo aprendemos el patrón."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "sin dato útil",
+   "pantalla": "escenas de la película"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +35,11 @@
   "cta": "no"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Título en mayúsculas finas blancas",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "oscuro",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +50,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "5 (por la miniatura)",
+ "nota_calidad_visual_1_10": "3 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "contraste (escena tierna + voz grosera)",
- "estilo_visual": "doblaje sobre animación ajena (no aplicable tal cual)",
+ "estilo_visual": "recorte de película ajena con letterbox negro y título fijo",
  "jerga": "México, groserías («ALV»)",
  "idea_para_ALIGN": "No se puede usar material ajeno. Patrón aprovechable: escena tierna nuestra (Tía Chuy abrazando a los sobrinos) con una línea final brutal y citable. La frase del remate es lo que la gente copia en comentarios.",
  "apto_align": true,

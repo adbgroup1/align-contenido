@@ -37,6 +37,16 @@
  "suscriptores": 391,
  "ratio": 43.2,
  "miniatura": "investigacion/datos/0CmcfvC4JLE.jpg",
+ "hoja_fotogramas": {
+  "archivo": "investigacion/datos/0CmcfvC4JLE-hoja.jpg",
+  "fotogramas": 4,
+  "orden": [
+   "portada",
+   "fotograma 1",
+   "fotograma 2",
+   "fotograma 3"
+  ]
+ },
  "comentarios_top": [
   {
    "texto": "Subscribe before the bathroom sink holds Tuesday hostage again. the toilet has read your message",

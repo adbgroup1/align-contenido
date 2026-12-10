@@ -24,11 +24,21 @@
   "rookie clips",
   "animated story"
  ],
- "vistas": 5459,
+ "vistas": 5490,
  "likes": 45,
  "comentarios_total": 0,
  "suscriptores": 36,
  "ratio": 151.6,
  "miniatura": "investigacion/datos/AzuD4ULgbKI.jpg",
+ "hoja_fotogramas": {
+  "archivo": "investigacion/datos/AzuD4ULgbKI-hoja.jpg",
+  "fotogramas": 4,
+  "orden": [
+   "portada",
+   "fotograma 1",
+   "fotograma 2",
+   "fotograma 3"
+  ]
+ },
  "comentarios_top": []
 }

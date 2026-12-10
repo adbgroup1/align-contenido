@@ -1,7 +1,7 @@
 {
  "id": "BHP3pevPi9U",
  "url": "https://www.youtube.com/shorts/BHP3pevPi9U",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-11-23",
  "titulo": "¿Qué pasa cuando una mamá mexicana llega al tres? 🤖 | Maxi, ep. 20 #shorts",
@@ -16,12 +16,25 @@
  "nicho": "comedia mexicana · datos",
  "mexico": true,
  "hook": {
-  "texto_y_visual_0_3s": "«MAMÁ LLEGA AL TRES… EN 2087»: robot con pantalla que muestra «2087» (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«MAMÁ LLEGA AL TRES… EN 2087»: robot con pantalla que muestra «2087» (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "pregunta «¿qué pasa cuando…?» + respuesta con un número absurdo",
   "por_que_engancha": "83 k con 2.880 subs (ratio 29). Serie numerada (ep. 14–36 en 30 días, 22–83 k cada uno): el robot Maxi cuantifica tópicos de mamá mexicana. Comentario top (16): «el papá bien traumado»: hay personajes secundarios que la gente sigue."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "pantalla": "primer plano de la mamá: «…Hace mucho no llegaba al tres»"
+  },
+  {
+   "momento": "~50 %",
+   "pantalla": "la mamá, el hijo y Maxi en la mesa de mantel de cuadros"
+  },
+  {
+   "momento": "~75 %",
+   "pantalla": "Maxi: «Actualización: el tres sí existe…»"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +43,11 @@
   "cta": "«suscríbete y el próximo…»"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Subtítulo arriba blanco con palabras en amarillo («no llegaba al tres»)",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "cálido, rojo y azul talavera, limpio",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +58,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "7 (por la miniatura)",
+ "nota_calidad_visual_1_10": "8 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "tópico cuantificado con un número absurdo + personaje fijo",
- "estilo_visual": "3D (robot) + cifra gigante",
+ "estilo_visual": "3D de personajes sencillos (tipo low-poly suave): cocina mexicana con talavera; robot-bocina Maxi",
  "jerga": "México: «doña Lupe», chancla, «tantito»",
  "idea_para_ALIGN": "ESTE es el puente comedia → finanzas: un personaje que «saca la cuenta» de un tópico mexicano. «¿Cuánto cuesta un “ahorita” de tu jefe?» «¿Cuánto gasta tu tía en “nomás vine a ver”?» Número gigante en pantalla, el personaje hace la cuenta. Serie numerada.",
  "apto_align": true,

@@ -1,7 +1,7 @@
 {
  "id": "rnhiVANqt34",
  "url": "https://www.youtube.com/shorts/rnhiVANqt34",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-12-08",
  "titulo": "MI SUEGRA CENA CON SU EX 🍗😳 #divertido #shorts #mensajes #historias",
@@ -16,12 +16,25 @@
  "nicho": "comedia familiar",
  "mexico": false,
  "hook": {
-  "texto_y_visual_0_3s": "«MI SUEGRA CENA CON SU EX» (título y miniatura con foto de pollo) (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«MI SUEGRA CENA CON SU EX» (título y miniatura con foto de pollo) (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "situación escandalosa con la suegra",
   "por_que_engancha": "35,9 k con 14,6 k subs (ratio 2,5), 1.051 likes (2,9 %). Mexicano. Comentarios vacíos."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "pantalla": "«¿¿POR QUÉ TU EX ESTÁ CENANDO CON TU MADRE??»"
+  },
+  {
+   "momento": "~50 %",
+   "pantalla": "foto de la cena en el chat"
+  },
+  {
+   "momento": "~75 %",
+   "pantalla": "«Y mi madre dice que en Nochebuena te sientas en la cocina, que no cabemos»"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +43,11 @@
   "cta": "pregunta"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Burbujas de WhatsApp; sticker meme del gato",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "colores vivos del POV",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +58,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "5 (por la miniatura)",
+ "nota_calidad_visual_1_10": "6 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "escándalo familiar + suegra",
- "estilo_visual": "chat",
+ "estilo_visual": "chat + split: tarjeta de WhatsApp oscura sobre un POV en primera persona (parque acuático, jardín) con un sticker de gato que reacciona",
  "jerga": "México (canal YetleWhats)",
  "idea_para_ALIGN": "La suegra mexicana como personaje que ya funciona en chat: nuestro W50-18 (suegra 176) falló, así que no es el personaje: fue el clon. No repetir.",
  "apto_align": true,

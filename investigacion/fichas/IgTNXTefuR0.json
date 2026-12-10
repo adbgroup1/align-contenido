@@ -1,7 +1,7 @@
 {
  "id": "IgTNXTefuR0",
  "url": "https://www.youtube.com/shorts/IgTNXTefuR0",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-12-07",
  "titulo": "LE PIDIÓ 30€ A TODA LA FAMILIA… A LA VEZ 💸💀",
@@ -16,12 +16,25 @@
  "nicho": "comedia familiar · dinero",
  "mexico": false,
  "hook": {
-  "texto_y_visual_0_3s": "«LE PIDIÓ DINERO A TODA LA FAMILIA» en la miniatura, encima de la captura del grupo (Mamá ❤️, Papá) sobre parkour de Minecraft (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«LE PIDIÓ DINERO A TODA LA FAMILIA» en la miniatura, encima de la captura del grupo (Mamá ❤️, Papá) sobre parkour de Minecraft (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "pedir dinero a la vez a papá, mamá y abuela en el mismo grupo: el pillado se ve venir",
   "por_que_engancha": "28 k vistas con 915 subs (ratio 31). Es el mismo mecanismo que nuestra Tía Chuy (pedir dinero en el grupo), pero contado desde el que pide (Hugo, personaje fijo del canal) y en España (30 €, Bizum). El canal hace 20–34 k en TODOS sus vídeos (11 vistos en la búsqueda): es la plantilla, no un golpe de suerte. Comentarios: casi nulos (4): se ve, no se comenta."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "pantalla": "«Se eliminó este mensaje» de Mamá (el gancho es un mensaje borrado)"
+  },
+  {
+   "momento": "~50 %",
+   "pantalla": "«Mamá, ¿me das 30 €? Es para el regalo del cumple de Raúl»"
+  },
+  {
+   "momento": "~75 %",
+   "pantalla": "Mamá: «Los 90 € van a la hucha. Y el regalo de Raúl lo pagas tú… con tu paga»"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +43,11 @@
   "cta": "no"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Título fijo arriba en 2 líneas, blanco con la palabra clave en amarillo («FAMILIA»); burbujas de WhatsApp reales",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "colores saturados del juego debajo; el chat oscuro en contraste",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +58,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "6 (por la miniatura)",
+ "nota_calidad_visual_1_10": "7 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "personaje tipo (el hijo gorrón) + pillado en el grupo",
- "estilo_visual": "chat + split (chat encima de gameplay de fondo)",
+ "estilo_visual": "chat + split: tarjeta de WhatsApp oscura en el tercio superior, parkour de Minecraft en primera persona debajo",
  "jerga": "España: Bizum, 30 €; no mexicana",
  "idea_para_ALIGN": "Chat del grupo donde un sobrino pide 500 pesos «a cada uno por privado»… pero manda el mismo mensaje copiado a todos en el grupo. Encima de un fondo hipnótico en movimiento (estilo split con el chat ocupando la pantalla), 20–30 s, remate: la abuela responde con un audio. Nuevo personaje, no Tía Chuy.",
  "apto_align": true,

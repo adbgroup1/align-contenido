@@ -1,7 +1,7 @@
 {
  "id": "AzuD4ULgbKI",
  "url": "https://www.youtube.com/shorts/AzuD4ULgbKI",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-12-09",
  "titulo": "In my Town, Laughing costs Money!😂💰",
@@ -16,12 +16,25 @@
  "nicho": "comedia · regla absurda",
  "mexico": false,
  "hook": {
-  "texto_y_visual_0_3s": "«In my town, laughing costs money»: contador «$1,700 · GARY LAUGHED: 0» (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«In my town, laughing costs money»: contador «$1,700 · GARY LAUGHED: 0» (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "regla absurda del pueblo + contador de dinero en pantalla",
   "por_que_engancha": "5,5 k con 36 subs (ratio 152), 27 s. Formato «In this town…» con 3 canales en la búsqueda (LMyunZYfuyA 10,9 k con 90 subs; MVkNkMEJKKk 1,1 k). Giro en la letra pequeña: el dinero va a quien te hizo reír."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "pantalla": "Gary riéndose, banco $1.700"
+  },
+  {
+   "momento": "~50 %",
+   "pantalla": "«1 LAUGH = −$100», −$100 flotando"
+  },
+  {
+   "momento": "~75 %",
+   "pantalla": "banco $50.900 en verde, «GARY LAUGHED: 492», «+$100» en cascada: el giro (el dinero va a quien hace reír)"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +43,11 @@
   "cta": "no"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Cifra blanca en caja roja (baja) o verde (sube); subtítulo con la palabra clave",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "3D limpio, nieve navideña",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +58,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "6 (por la miniatura)",
+ "nota_calidad_visual_1_10": "8 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "lógica absurda (regla del mundo) + contador + giro",
- "estilo_visual": "3D bloques + contador",
+ "estilo_visual": "3D de bloques con HUD de videojuego arriba: «MY BANK $1,700 · GARY LAUGHED: 0 · GARY PAYS $0»",
  "jerga": "EE. UU.",
  "idea_para_ALIGN": "«En mi colonia cada “ahorita” cuesta 10 pesos»: regla absurda + contador de dinero arriba + giro en la letra pequeña. Mundo con regla de dinero = finanzas sin explicar.",
  "apto_align": true,

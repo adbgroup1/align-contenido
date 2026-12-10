@@ -1,7 +1,7 @@
 {
  "id": "cvwZjshwEPQ",
  "url": "https://www.youtube.com/shorts/cvwZjshwEPQ",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-12-08",
  "titulo": "Mamá mexicana vs mamá española 😂 ¿Quién gana? #shorts #mamás",
@@ -16,12 +16,25 @@
  "nicho": "comedia",
  "mexico": true,
  "hook": {
-  "texto_y_visual_0_3s": "«MAMÁ GPS»: dos mamás caricatura (México vs España) con chancla (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«MAMÁ GPS»: dos mamás caricatura (México vs España) con chancla (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "enfrentamiento de países por rondas",
   "por_que_engancha": "50,7 k con 340 subs (ratio 149). Comentarios piden más países («Argentina contra México», «Perú contra Chile»): el formato se pide solo. «Son tan malos que son buenos»."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "pantalla": "las dos mamás con sus barras llenas"
+  },
+  {
+   "momento": "~50 %",
+   "pantalla": "la barra de la española baja"
+  },
+  {
+   "momento": "~75 %",
+   "pantalla": "aparece un reloj: «ya nos vamos…»"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +43,11 @@
   "cta": "pregunta «¿quién gana?»"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Rótulo grande amarillo/verde abajo («¡TODO!», «DE UNA MAMÁ»)",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "naranja y azul, papel picado",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +58,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "6 (por la miniatura)",
+ "nota_calidad_visual_1_10": "7 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "rivalidad entre países + personaje tipo",
- "estilo_visual": "2D cartoon, versus",
+ "estilo_visual": "2D plano en versus con HUD de juego de peleas: «BATALLA DE MAMÁS 🇲🇽 VS 🇪🇸», dos barras de «AGUANTE»",
  "jerga": "México vs España",
  "idea_para_ALIGN": "«Aguinaldo mexicano vs paga extra española»: dos personajes por rondas (cuánto es, cuándo llega, en qué se va). Sirve a la vez a México y España (H54). Los comentarios pedirán otros países.",
  "apto_align": true,

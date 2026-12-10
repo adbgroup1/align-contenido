@@ -30,5 +30,15 @@
  "suscriptores": 48,
  "ratio": 174.4,
  "miniatura": "investigacion/datos/Wka7bbGHtPg.jpg",
+ "hoja_fotogramas": {
+  "archivo": "investigacion/datos/Wka7bbGHtPg-hoja.jpg",
+  "fotogramas": 4,
+  "orden": [
+   "portada",
+   "fotograma 1",
+   "fotograma 2",
+   "fotograma 3"
+  ]
+ },
  "comentarios_top": []
 }

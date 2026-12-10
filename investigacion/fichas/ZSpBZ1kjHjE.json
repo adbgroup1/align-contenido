@@ -1,7 +1,7 @@
 {
  "id": "ZSpBZ1kjHjE",
  "url": "https://www.youtube.com/shorts/ZSpBZ1kjHjE",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-11-27",
  "titulo": "218 mensajes por un buzo azul 😂",
@@ -16,12 +16,25 @@
  "nicho": "comedia relatable",
  "mexico": false,
  "hook": {
-  "texto_y_visual_0_3s": "«218 mensajes por un buzo azul» (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«218 mensajes por un buzo azul» (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "cifra absurda en el título (218 mensajes por una nimiedad)",
   "por_que_engancha": "29,7 k con 1.200 subs (ratio 25), 38 s. Rioplatense («buzo»). La cifra en el título es el gancho: la escalada del grupo hasta formar «comisión»."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "pantalla": "«alguien mandó un audio»"
+  },
+  {
+   "momento": "~50 %",
+   "pantalla": "«A las 11:05»"
+  },
+  {
+   "momento": "~75 %",
+   "pantalla": "«Estaba en el lavarropas»"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +43,11 @@
   "cta": "pregunta «¿Estás en un grupo de padres así?»"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "Reloj en dígitos amarillos enormes («00:00», «23:05»); subtítulos blancos con palabra clave amarilla",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "morado/amarillo, 3D limpio",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +58,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "6 (por la miniatura)",
+ "nota_calidad_visual_1_10": "7 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "escalada absurda + identificación",
- "estilo_visual": "chat con contador de mensajes",
+ "estilo_visual": "3D de bloques: fachada de edificio con personajes en las ventanas y un reloj gigante arriba",
  "jerga": "Argentina/Uruguay",
  "idea_para_ALIGN": "«347 mensajes para juntar 150 pesos del regalo de la maestra»: grupo de mamás con contador de mensajes que sube y la cifra recaudada que no se mueve. Encaja con estilo chat + contador grande.",
  "apto_align": true,

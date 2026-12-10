@@ -1,7 +1,7 @@
 {
  "id": "rX-PZuQN7Vs",
  "url": "https://www.youtube.com/shorts/rX-PZuQN7Vs",
- "fuente": "claude",
+ "fuente": "claude+fotogramas",
  "fecha": "2026-12-10",
  "publicado": "2026-11-20",
  "titulo": "I told my husband I'm pregnant… in the family group chat 😭 | Family text story",
@@ -16,12 +16,25 @@
  "nicho": "comedia familiar",
  "mexico": false,
  "hook": {
-  "texto_y_visual_0_3s": "«I told my husband I'm pregnant… in the family group chat» sobre burbujas de iMessage y vídeo de b-roll de cocina debajo (por título, descripción y miniatura; sin verlo)",
+  "texto_y_visual_0_3s": "«I told my husband I'm pregnant… in the family group chat» sobre burbujas de iMessage y vídeo de b-roll de cocina debajo (por título, descripción y hoja de 3 fotogramas; sin sonido)",
   "tecnica": "mensaje al grupo equivocado",
   "por_que_engancha": "29,3 k con 48 subs (ratio 611): el canal empieza de cero y la plantilla sola lo distribuye. Serie «Family group chat ep. 2, 3, 4, 5» (Wka7bbGHtPg, _5CT-ya4hh0, SrKDQ8ZTlpA, tY7VaJwenGE): episodios con los mismos miembros. Los siguientes caen a 1,5–8 k: el primero despegó por el tema (embarazo), no por la serie."
  },
  "segundo_gancho": "sin dato",
- "escenas": [],
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "pantalla": "«he never reads this chat, hes muted it for sure» + audio"
+  },
+  {
+   "momento": "~50 %",
+   "pantalla": "«WRONG CHAT», Mom «AAAAAAAAA», Grandma «Finally»"
+  },
+  {
+   "momento": "~75 %",
+   "pantalla": "«forget the cake im coming home»"
+  }
+ ],
  "ritmo": "sin dato",
  "momento_wow": "sin dato",
  "cierre": {
@@ -30,11 +43,11 @@
   "cta": "pregunta al público («How did you announce yours?»)"
  },
  "tipografia": {
-  "estilo": "sin dato",
+  "estilo": "iMessage nativo, etiquetas de color por personaje (Mom, Grandma, Ben, Chris)",
   "animacion": "sin dato",
   "subtitulos": "sin dato"
  },
- "color_y_luz": "sin dato",
+ "color_y_luz": "claro, pastel",
  "camara_y_transiciones": [],
  "efectos": [],
  "graficos_y_datos": "sin dato",
@@ -45,10 +58,10 @@
   "mezcla": "sin dato"
  },
  "que_lo_hace_premium": [],
- "nota_calidad_visual_1_10": "6 (por la miniatura)",
+ "nota_calidad_visual_1_10": "6 (por la hoja de fotogramas)",
  "recetas_remotion": [],
  "mecanismo_humor": "mensaje al chat equivocado + reacción en cadena",
- "estilo_visual": "chat sobre b-roll (manos, cocina)",
+ "estilo_visual": "chat + split: iMessage claro (grupo «Family») en la mitad de arriba, tarta decorándose (b-roll satisfying) abajo",
  "jerga": "EE. UU.",
  "idea_para_ALIGN": "Plantilla de «mensaje al grupo equivocado» con dinero: «ya transferí los 3.000 de la tanda… a quien no era». Cerrar con pregunta binaria a los comentarios.",
  "apto_align": true,
