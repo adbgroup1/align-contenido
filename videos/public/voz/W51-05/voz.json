@@ -1,0 +1,291 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "j7e3J6ksqsziQcIGyAWI",
+ "reparto": {
+  "narrador": "ewn5JTa3lNPY8QVuZJi6",
+  "platano": "YKUjKbMlejgvkOZlnnvt",
+  "fresa": "tia",
+  "pina": "j7e3J6ksqsziQcIGyAWI",
+  "tarjeta": "villano"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "texto": "¿Quién es el verdadero padre… de este interés?",
+   "archivo": "hook.mp3",
+   "segundos": 3.395918,
+   "palabras": [
+    {
+     "t": "¿Quién",
+     "inicio": 0.072,
+     "fin": 0.24
+    },
+    {
+     "t": "es",
+     "inicio": 0.293,
+     "fin": 0.4
+    },
+    {
+     "t": "el",
+     "inicio": 0.453,
+     "fin": 0.56
+    },
+    {
+     "t": "verdadero",
+     "inicio": 0.608,
+     "fin": 1.12
+    },
+    {
+     "t": "padre…",
+     "inicio": 1.213,
+     "fin": 2.16
+    },
+    {
+     "t": "de",
+     "inicio": 2.187,
+     "fin": 2.24
+    },
+    {
+     "t": "este",
+     "inicio": 2.32,
+     "fin": 2.64
+    },
+    {
+     "t": "interés?",
+     "inicio": 2.707,
+     "fin": 3.36
+    }
+   ]
+  },
+  {
+   "id": "antes",
+   "personaje": "narrador",
+   "texto": "Hace tres meses.",
+   "archivo": "antes.mp3",
+   "segundos": 1.802449,
+   "palabras": [
+    {
+     "t": "Hace",
+     "inicio": 0,
+     "fin": 0.56
+    },
+    {
+     "t": "tres",
+     "inicio": 0.656,
+     "fin": 1.04
+    },
+    {
+     "t": "meses.",
+     "inicio": 1.133,
+     "fin": 1.76
+    }
+   ]
+  },
+  {
+   "id": "prestamo",
+   "personaje": "platano",
+   "texto": "Quinientos, Piña. Sin intereses… ¡somos familia!",
+   "archivo": "prestamo.mp3",
+   "segundos": 3.395918,
+   "palabras": [
+    {
+     "t": "Quinientos,",
+     "inicio": 0.067,
+     "fin": 0.64
+    },
+    {
+     "t": "Piña.",
+     "inicio": 0.667,
+     "fin": 1.2
+    },
+    {
+     "t": "Sin",
+     "inicio": 1.22,
+     "fin": 1.28
+    },
+    {
+     "t": "intereses…",
+     "inicio": 1.35,
+     "fin": 2.481
+    },
+    {
+     "t": "¡somos",
+     "inicio": 2.54,
+     "fin": 2.8
+    },
+    {
+     "t": "familia!",
+     "inicio": 2.87,
+     "fin": 3.36
+    }
+   ]
+  },
+  {
+   "id": "fresa",
+   "personaje": "fresa",
+   "texto": "¿Y lo pusieron por escrito?",
+   "archivo": "fresa.mp3",
+   "segundos": 2.35102,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0.136,
+     "fin": 0.16
+    },
+    {
+     "t": "lo",
+     "inicio": 0.213,
+     "fin": 0.32
+    },
+    {
+     "t": "pusieron",
+     "inicio": 0.4,
+     "fin": 0.88
+    },
+    {
+     "t": "por",
+     "inicio": 0.92,
+     "fin": 1.04
+    },
+    {
+     "t": "escrito?",
+     "inicio": 1.12,
+     "fin": 2.32
+    }
+   ]
+  },
+  {
+   "id": "crece",
+   "personaje": "narrador",
+   "texto": "Cada mes, el interés crecía.",
+   "archivo": "crece.mp3",
+   "segundos": 1.880816,
+   "palabras": [
+    {
+     "t": "Cada",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "mes,",
+     "inicio": 0.32,
+     "fin": 0.64
+    },
+    {
+     "t": "el",
+     "inicio": 0.693,
+     "fin": 0.8
+    },
+    {
+     "t": "interés",
+     "inicio": 0.84,
+     "fin": 1.2
+    },
+    {
+     "t": "crecía.",
+     "inicio": 1.26,
+     "fin": 1.84
+    }
+   ]
+  },
+  {
+   "id": "ofendido",
+   "personaje": "platano",
+   "texto": "¡Yo no cobro intereses!",
+   "archivo": "ofendido.mp3",
+   "segundos": 1.48898,
+   "palabras": [
+    {
+     "t": "¡Yo",
+     "inicio": 0.072,
+     "fin": 0.16
+    },
+    {
+     "t": "no",
+     "inicio": 0.187,
+     "fin": 0.24
+    },
+    {
+     "t": "cobro",
+     "inicio": 0.32,
+     "fin": 0.64
+    },
+    {
+     "t": "intereses!",
+     "inicio": 0.71,
+     "fin": 1.44
+    }
+   ]
+  },
+  {
+   "id": "pina",
+   "personaje": "pina",
+   "texto": "No fuiste tú…",
+   "archivo": "pina.mp3",
+   "segundos": 1.567347,
+   "palabras": [
+    {
+     "t": "No",
+     "inicio": 0.204,
+     "fin": 0.24
+    },
+    {
+     "t": "fuiste",
+     "inicio": 0.32,
+     "fin": 0.88
+    },
+    {
+     "t": "tú…",
+     "inicio": 1.04,
+     "fin": 1.52
+    }
+   ]
+  },
+  {
+   "id": "tarjeta",
+   "personaje": "tarjeta",
+   "texto": "Hola, Piña. Te traje… a los gemelos.",
+   "archivo": "tarjeta.mp3",
+   "segundos": 3.552653,
+   "palabras": [
+    {
+     "t": "Hola,",
+     "inicio": 0.22,
+     "fin": 0.64
+    },
+    {
+     "t": "Piña.",
+     "inicio": 0.693,
+     "fin": 1.44
+    },
+    {
+     "t": "Te",
+     "inicio": 1.467,
+     "fin": 1.52
+    },
+    {
+     "t": "traje…",
+     "inicio": 1.6,
+     "fin": 2.44
+    },
+    {
+     "t": "a",
+     "inicio": 2.46,
+     "fin": 2.48
+    },
+    {
+     "t": "los",
+     "inicio": 2.54,
+     "fin": 2.72
+    },
+    {
+     "t": "gemelos.",
+     "inicio": 2.8,
+     "fin": 3.52
+    }
+   ]
+  }
+ ]
+}

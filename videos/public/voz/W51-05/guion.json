@@ -1,0 +1,20 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "ewn5JTa3lNPY8QVuZJi6",
+  "platano": "YKUjKbMlejgvkOZlnnvt",
+  "fresa": "tia",
+  "pina": "j7e3J6ksqsziQcIGyAWI",
+  "tarjeta": "villano"
+ },
+ "escenas": [
+  { "id": "hook", "texto": "[dramatic] ¿Quién es el verdadero padre… de este interés?" },
+  { "id": "antes", "texto": "Hace tres meses." },
+  { "id": "prestamo", "personaje": "platano", "texto": "[warm] Quinientos, Piña. Sin intereses… ¡somos familia!" },
+  { "id": "fresa", "personaje": "fresa", "texto": "[suspicious] ¿Y lo pusieron por escrito?" },
+  { "id": "crece", "texto": "Cada mes, el interés crecía." },
+  { "id": "ofendido", "personaje": "platano", "texto": "[offended] ¡Yo no cobro intereses!" },
+  { "id": "pina", "personaje": "pina", "texto": "[crying] No fuiste tú…" },
+  { "id": "tarjeta", "personaje": "tarjeta", "texto": "[evil, smooth] Hola, Piña. Te traje… a los gemelos." }
+ ]
+}
