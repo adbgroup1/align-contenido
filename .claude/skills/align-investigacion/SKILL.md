@@ -19,12 +19,17 @@ Lee antes `CLAUDE.md`. De `GUIA.md` basta la sección de originalidad.
 
 **Quién ve los vídeos (cambiado el 19 nov 2026, por Andrés: «no uses Gemini si no funciona»):**
 
-- **Plan A, Gemini:** lo ve por API, entero, con imagen y sonido, y devuelve una ficha técnica. Se intenta
-  **una vez por noche**. Al primer error de Gemini (503, 500, 429 o sin red), `ver-videos.mjs` para solo y
-  sale con el código 3 y el mensaje `GEMINI NO DISPONIBLE`. **Esa noche no vuelvas a llamar a Gemini.**
-- **Plan B, tú (Claude):** `datos-videos.mjs` baja de la YouTube Data API todo lo que se puede saber sin ver
-  el vídeo: título, descripción, etiquetas, duración, vistas, likes, los 20 comentarios más votados y la
-  miniatura. Con eso escribes tú la ficha (abajo, «Ficha con el plan B»).
+- **Plan A, Gemini:** lo ve por API, entero, con imagen y sonido, y devuelve una ficha técnica. **Desde el 10 dic
+  ya no se rinde al primer 503:** prueba todos los modelos de Gemini que admite la clave (flash, flash-lite, pro…) con
+  reintentos, y solo sale con el código 3 (`GEMINI NO DISPONIBLE`) si 3 vídeos seguidos fallan en todos. Si sale
+  con 3, no lo relances esa ronda: pasa al plan B. Si al final de la ronda te sobra tiempo, puedes intentarlo una
+  vez más con 5 vídeos (la saturación suele ser pasajera).
+- **Plan B, tú (Claude) VIENDO FOTOGRAMAS:** `datos-videos.mjs` baja de la YouTube Data API todo lo que se puede
+  saber del vídeo (título, descripción, etiquetas, duración, cifras y los 20 comentarios más votados) **y, desde el
+  10 dic, una hoja de fotogramas** (`investigacion/datos/<id>-hoja.jpg`): la portada vertical y 3 fotogramas reales
+  del vídeo, a un cuarto, a la mitad y a tres cuartos, que YouTube publica en `i.ytimg.com`. **Mírala siempre con
+  Read:** es ver el vídeo, aunque sea a saltos (el 10 dic, la hoja enseñó que un chat de 28 mil vistas iba montado
+  sobre un vídeo de Minecraft, cosa que el título no decía). Con eso escribes tú la ficha (abajo).
 - ChatGPT no entra aquí: no hay API de OpenAI con saldo, y ChatGPT web solo se usa en el Mac con Andrés.
 - Tú buscas, eliges, cruzas las fichas y sacas conclusiones. **No descargues vídeos** (además, la red de la
   nube bloquea youtube.com).
@@ -43,9 +48,10 @@ final y termina. Que falle Gemini ya no es motivo para parar: pasa al plan B.
 
 Por cada `investigacion/datos/<id>.json`:
 
-1. Léelo y **mira la miniatura con Read** si existe (`miniatura` no es `null`).
+1. Léelo y **mira con Read la hoja de fotogramas** (`hoja_fotogramas.archivo`); si no hay hoja, la miniatura.
+   Puedes poner varias hojas en una sola imagen con ffmpeg (`vstack`) para mirarlas de 4 en 4.
 2. Escribe `investigacion/fichas/<id>.json` con **el mismo formato que las de Gemini**, más
-   `"fuente": "claude"`. Rellena solo lo que se deduce de verdad:
+   `"fuente": "claude+fotogramas"` (o `"claude"` si no hubo hoja). Rellena solo lo que se deduce de verdad:
    - **`hook`:** sale del título, la miniatura y el arranque de la descripción;
    - **`formato` y `nicho`:** de la miniatura, el canal y las etiquetas;
    - **`duracion_s`:** de la duración;
@@ -53,15 +59,18 @@ Por cada `investigacion/datos/<id>.json`:
    - **`por_que_engancha` y `que_lo_hace_premium`:** de lo que repiten los comentarios (qué citan, qué
      aprendieron, qué piden). Es la mejor pista que tienes de qué retiene.
    - **`idea_para_ALIGN`:** tu propia idea, nunca una copia.
-3. Lo que solo se sabe viendo el vídeo (`escenas`, `ritmo`, `momento_wow`, `sonido`, `camara_y_transiciones`,
-   `efectos`, `tipografia.animacion`, `recetas_remotion`) va como `"sin dato"`, o `[]` si es una lista.
-   **No lo inventes.** `nota_calidad_visual_1_10` solo se pone si hay miniatura, y se apunta que es «por la
+   - **con la hoja:** `estilo_visual` (pantalla de chat, fondo de gameplay, dibujo, 3D, texto grande…),
+     `tipografia.estilo` y `subtitulos`, `color_y_luz`, cómo cambia la escena entre los 3 fotogramas (`escenas`
+     con «~25 %», «~50 %», «~75 %» en vez de segundos) y qué hay en pantalla a la vez (capas).
+3. Lo que solo se sabe con el vídeo en marcha (`ritmo` exacto, `momento_wow`, `sonido`, `camara_y_transiciones`,
+   `efectos`, `tipografia.animacion`) va como `"sin dato"`, o `[]` si es una lista. **No lo inventes.** `nota_calidad_visual_1_10` solo se pone si hay miniatura, y se apunta que es «por la
    miniatura».
 4. Marca `"visto": true` en ese candidato de `candidatos.json`.
 5. Commit de `investigacion/datos/` junto con las fichas.
 
 **Al cruzar fichas para `TECNICAS.md`:** las técnicas visuales y de sonido salen solo de las fichas con
-`"fuente": "gemini"`. Las de `"fuente": "claude"` cuentan para hooks, temas, formato y lo que pide el público.
+`"fuente": "gemini"`. Las de `"fuente": "claude"` cuentan para hooks, temas, formato y lo que pide el público, y las de
+`"fuente": "claude+fotogramas"` también para el estilo visual, la composición y las capas.
 
 ## Paso 0 — Revisión de imágenes (cada noche, antes de investigar)
 

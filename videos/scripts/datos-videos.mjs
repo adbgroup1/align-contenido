@@ -6,9 +6,53 @@
 // Salida por vídeo:
 //   ../investigacion/datos/<id>.json  título, descripción, etiquetas, duración, cifras y 20 comentarios top
 //   ../investigacion/datos/<id>.jpg   miniatura (si la red de la nube deja bajar de i.ytimg.com)
+//   ../investigacion/datos/<id>-hoja.jpg  HOJA DE FOTOGRAMAS (10 dic): portada vertical + 3 fotogramas reales del
+//                                      vídeo (a ~25 %, 50 % y 75 %) que YouTube publica en i.ytimg.com. Míralos con Read:
+//                                      así el plan B ve el vídeo, no solo sus datos. Necesita ffmpeg.
 // No marca «visto»: eso lo hace el agente al escribir la ficha.
 // Requiere GOOGLE_API_KEY (o GEMINI_API_KEY) con «YouTube Data API v3».
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync, rmSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+
+// Baja la primera variante que exista de un fotograma de i.ytimg.com.
+const bajar = async (id, nombres, destino) => {
+  for (const n of nombres) {
+    try {
+      const r = await fetch(`https://i.ytimg.com/vi/${id}/${n}.jpg`);
+      if (!r.ok) continue;
+      const b = Buffer.from(await r.arrayBuffer());
+      if (b.length < 2500) continue; // la imagen gris de «no existe»
+      writeFileSync(destino, b);
+      return true;
+    } catch {}
+  }
+  return false;
+};
+// Portada (oardefault, vertical) + fotogramas 1, 2 y 3, recortados al centro en 9:16, en una sola hoja de 1440×640.
+const hojaDeFotogramas = async (id) => {
+  const dir = `../investigacion/datos/.tmp-${id}`;
+  mkdirSync(dir, { recursive: true });
+  const piezas = [];
+  if (await bajar(id, ["oardefault", "oar2"], `${dir}/0.jpg`)) piezas.push({ f: `${dir}/0.jpg`, vertical: true });
+  for (const k of [1, 2, 3]) {
+    if (await bajar(id, [`maxres${k}`, `sd${k}`, `hq${k}`], `${dir}/${k}.jpg`)) piezas.push({ f: `${dir}/${k}.jpg`, vertical: false });
+  }
+  let hoja = null;
+  if (piezas.length) {
+    const entradas = piezas.flatMap((p) => ["-i", p.f]);
+    const filtros = piezas.map((p, i) =>
+      `[${i}:v]${p.vertical ? "" : "crop=w=ih*0.5625:h=ih,"}scale=360:640,setsar=1[v${i}]`).join(";");
+    const pila = piezas.map((_, i) => `[v${i}]`).join("") + (piezas.length > 1 ? `hstack=inputs=${piezas.length}` : "null");
+    try {
+      execFileSync("ffmpeg", ["-loglevel", "error", "-y", ...entradas, "-filter_complex", `${filtros};${pila}`,
+        "-q:v", "6", `../investigacion/datos/${id}-hoja.jpg`]);
+      hoja = { archivo: `investigacion/datos/${id}-hoja.jpg`, fotogramas: piezas.length,
+        orden: piezas.map((p, i) => (p.vertical ? "portada" : `fotograma ${i}`)) };
+    } catch (e) { console.log(`  (sin hoja: ffmpeg ${String(e.message).slice(0, 80)})`); }
+  }
+  rmSync(dir, { recursive: true, force: true });
+  return hoja;
+};
 
 const KEY = process.env.GOOGLE_API_KEY ?? process.env.GEMINI_API_KEY;
 if (!KEY) throw new Error("Falta GOOGLE_API_KEY o GEMINI_API_KEY.");
@@ -32,6 +76,7 @@ mkdirSync("../investigacion/datos", { recursive: true });
 
 let ok = 0;
 let miniaturas = 0;
+let hojas = 0;
 for (const id of ids) {
   try {
     const v = (await get("videos", { part: "snippet,contentDetails,statistics", id })).items?.[0];
@@ -59,6 +104,8 @@ for (const id of ids) {
         }
       } catch {}
     }
+    const hoja = await hojaDeFotogramas(id);
+    if (hoja) hojas++;
     const c = cand.find((x) => x.id === id);
     writeFileSync(`../investigacion/datos/${id}.json`, JSON.stringify({
       id,
@@ -76,13 +123,14 @@ for (const id of ids) {
       suscriptores: c?.suscriptores ?? null,
       ratio: c?.ratio ?? null,
       miniatura,
+      hoja_fotogramas: hoja,
       comentarios_top: comentarios,
     }, null, 1));
     ok++;
-    console.log(`OK ${id}${miniatura ? " · con miniatura" : " · sin miniatura"}`);
+    console.log(`OK ${id}${miniatura ? " · con miniatura" : " · sin miniatura"}${hoja ? ` · hoja de ${hoja.fotogramas} fotogramas` : " · SIN HOJA"}`);
   } catch (e) {
     console.log(`FALLO ${id}: ${e.message}`);
     if (/YouTube 403|quota/i.test(e.message)) break; // cuota del día de YouTube agotada
   }
 }
-console.log(`Datos nuevos: ${ok} · miniaturas: ${miniaturas}`);
+console.log(`Datos nuevos: ${ok} · miniaturas: ${miniaturas} · hojas de fotogramas: ${hojas}`);
