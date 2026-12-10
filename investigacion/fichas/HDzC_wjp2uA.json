@@ -1,0 +1,119 @@
+{
+ "id": "HDzC_wjp2uA",
+ "url": "https://www.youtube.com/shorts/HDzC_wjp2uA",
+ "fuente": "gemini",
+ "titulo": "Which year had the best song? 👇 #shorts #satisfying",
+ "canal": "Marble Music 4D",
+ "vistas": 7148605,
+ "ratio": 65.6,
+ "duracion_s": 57,
+ "formato": "motion sin cara",
+ "nicho": "Música y simulación 3D satisfactoria",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto 'Songs That Defined Every Year' con lista de años y canica rodando por rieles 3D.",
+  "tecnica": "Curiosidad por predicción/nostalgia y satisfacción visual inmediata.",
+  "por_que_engancha": "El movimiento físico de la canica genera anticipación constante hacia qué canción y año sonará al tocar cada tubo."
+ },
+ "segundo_gancho": "Aparición de años futuros (2026, 2025) que despiertan intriga inmediata sobre qué música sonará.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 11,
+   "que_se_ve": "Canica recorre rieles y tubos de neón; se revela 2026: Dead Inside.",
+   "tecnica_visual": "Simulación física 3D con iluminación emisiva y cámara en travelling continuo."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 16,
+   "que_se_ve": "Recorrido dinámico y se revela 2025: Dia Delícia al compás del ritmo.",
+   "tecnica_visual": "Sincronización rítmica audiovisual entre impactos en tubos y beats."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 25,
+   "que_se_ve": "Caída a velocidad media y desbloqueo de 2023: Fluxxwave.",
+   "tecnica_visual": "Transición de color en tubos y estela visual de movimiento."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 34,
+   "que_se_ve": "Curvas cerradas y revelación de 2022: GigaChad Theme.",
+   "tecnica_visual": "Aceleración por gravedad simulada y luces ambientales reactivas."
+  },
+  {
+   "desde_s": 34,
+   "hasta_s": 42,
+   "que_se_ve": "Tramo vertical y revelación de 2020: Savage Love.",
+   "tecnica_visual": "Seguimiento vertical de cámara en plano picado inclinado."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 50,
+   "que_se_ve": "Aparece botón 3D de 'Subscribe' y se desbloquea 2018: Sicko Mode.",
+   "tecnica_visual": "Integración diegética de CTA dentro del circuito 3D."
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 57,
+   "que_se_ve": "Tramo final con revelación de 1995: Gangsta's Paradise.",
+   "tecnica_visual": "Clímax nostálgico con recorrido extendido por tubos cian y magenta."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 57,
+  "comentario": "Plano secuencia continuo generado en 3D; el dinamismo lo marca la velocidad de la canica y los cambios musicales cada 8-10 segundos."
+ },
+ "momento_wow": {
+  "segundo": 43,
+  "que_pasa": "La canica esquiva e interactúa visualmente con un botón tridimensional de 'Subscribe' situado sobre los rieles."
+ },
+ "cierre": {
+  "tipo": "Final de lista sin bucle cerrado",
+  "hace_bucle": false,
+  "cta": "Botón tridimensional de suscripción integrado en el circuito en el segundo 43."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en negrita con sombra sutil.",
+  "animacion": "Aparición instantánea de texto en sincronía con el cambio de canción.",
+  "subtitulos": "Lista estática con items que se completan progresivamente."
+ },
+ "color_y_luz": "Fondo mate oscuro neutro con tubos de colores saturados (neón pastel, cian, rosa, lima) con brillo interior emisivo.",
+ "camara_y_transiciones": [
+  "Cámara virtual continua que orbita y sigue a la canica",
+  "Sin cortes directos (one-shot virtual)",
+  "Movimiento suave con amortiguación física"
+ ],
+ "efectos": [
+  "Bloom/Glow en los tubos fluorescentes",
+  "Motion blur cinemático en la esfera",
+  "Oclusión ambiental suave y reflejos en rieles metálicos"
+ ],
+ "graficos_y_datos": "UI tipo checklist / tabla de hitos cronológicos a la izquierda de la pantalla.",
+ "sonido": {
+  "voz": "Sin locución",
+  "musica": "Medley de temas virales mezclados secuencialmente según la sección",
+  "efectos_sonido": [
+   "Foley de impacto de canica sobre metal y plástico hueco",
+   "Efecto de rodadura continuo"
+  ],
+  "mezcla": "Música en primer plano con SFX mecánicos integrados a nivel medio-bajo."
+ },
+ "que_lo_hace_premium": [
+  "Render 3D limpio con materiales creíbles y shaders emisivos cuidados.",
+  "Física de simulación fluida sin tirones de framerate.",
+  "Perfecta sincronía entre la posición espacial de la canica y los cortes de pista musical."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Lista cronológica sincronizada con eventos clave",
+   "como_hacerlo_en_codigo": "Definir un array de timestamps y estados. Usar useCurrentFrame() con interpolate o spring para desvelar el texto cuando frame >= eventFrame."
+  },
+  {
+   "tecnica": "Seguimiento y recorrido dinámico 2D/3D con Three.js (@remotion/three)",
+   "como_hacerlo_en_codigo": "Montar una escena Three.js usando un CurvePath para la trayectoria de la cámara y de la esfera; animar el progreso con useCurrentFrame() normalizado."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato de marble run o circuito financiero: una moneda o activo desciende por diferentes etapas de la vida (20 años, 30 años, retiro) o crisis económicas históricas, desbloqueando en cada estación el retorno de inversión y el saldo acumulado con sonidos satisfactorios."
+}

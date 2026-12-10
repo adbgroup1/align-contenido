@@ -1,0 +1,54 @@
+{
+ "id": "vWuu6rIQYiY",
+ "url": "https://www.youtube.com/shorts/vWuu6rIQYiY",
+ "titulo": "¿Por qué nunca te alcanza la quincena?",
+ "canal": "HistoriaOanecdota",
+ "vistas": 1303,
+ "suscriptores": 34,
+ "ratio": 38.3,
+ "duracion_s": 64,
+ "formato": "explicativo de gastos hormiga con ejemplo ($33,600 al año)",
+ "formato_align": "Reel",
+ "estructura": "sin dato",
+ "nicho": "Finanzas MX",
+ "fuente": "claude",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta universal «¿por qué nunca te alcanza?» + cifra anual en la descripción",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Pregunta con la que todo mexicano se identifica; el comentario fijado pide confesar qué te deja más pobre (lista de 4). Ratio 38 con 34 subs"
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "Comentario fijado: «Confiesen, ¿qué les deja más pobres?»"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "Pregunta de identificación + comentario fijado con lista"
+ ],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Refuerza H12/H13: gastos hormiga sale en MX sin pasar de 1,4 k. Nada nuevo salvo el comentario fijado con lista, que ya usamos.",
+ "mecanismo_humor": "identificación",
+ "estilo_visual": "sin dato",
+ "jerga": "«no te alcanza la quincena»",
+ "apto_align": true
+}

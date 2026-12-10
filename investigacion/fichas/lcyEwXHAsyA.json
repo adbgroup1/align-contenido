@@ -1,0 +1,54 @@
+{
+ "id": "lcyEwXHAsyA",
+ "url": "https://www.youtube.com/shorts/lcyEwXHAsyA",
+ "titulo": "El gobierno sobrevive gracias a tu quincena #ISR",
+ "canal": "Buho de las inversiones",
+ "vistas": 17102,
+ "suscriptores": 46100,
+ "ratio": 0.4,
+ "duracion_s": 71,
+ "formato": "explicativo hablado con cara (impuestos)",
+ "formato_align": "Reel",
+ "estructura": "sin dato",
+ "nicho": "Finanzas MX",
+ "fuente": "claude",
+ "hook": {
+  "texto_y_visual_0_3s": "Título de acusación al gobierno + quincena (por título); 71 s, 17 k vistas con 46 k subs (ratio 0,4)",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Los comentarios (19) son política (chairos, Salinas Pliego, «comunismo»): el tema polariza pero no se comparte ni se cita; el top tiene 3 likes"
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "Referencia negativa: el tema fiscal en bruto no escala ni con canal de 46 k"
+ ],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Contraejemplo: ISR/impuestos sin personaje ni humor se queda en ratio 0,4. Si hacemos impuestos, que sea sketch (la quincena que llega «con mordida» del SAT) y sin política.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "cara hablada",
+ "jerga": "«chairos», «PRIAN» en comentarios (política, evitar)",
+ "apto_align": true
+}
