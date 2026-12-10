@@ -1,0 +1,86 @@
+{
+ "id": "jgIs75fWxXQ",
+ "url": "https://www.youtube.com/shorts/jgIs75fWxXQ",
+ "fuente": "gemini",
+ "modelo": "gemini-flash-lite-latest",
+ "duracion_s": 7,
+ "formato": "cara + gráficos",
+ "nicho": "comparativas de animaciones / entretenimiento viral",
+ "hook": {
+  "texto_y_visual_0_3s": "Pantalla dividida en 4 cuadrantes con un tubo rojo y morado que se estira rápidamente hacia la cámara mientras suena un grito y un texto central parpadeante 'BEST?'.",
+  "tecnica": "Split-screen cuádruple con movimiento caótico simultáneo y texto interrogativo gigante.",
+  "por_que_engancha": "Satura la pantalla de estímulos visuales en movimiento desde el frame 0, generando curiosidad inmediata sobre qué animación ganará."
+ },
+ "segundo_gancho": "A los 3 segundos las tuberías cambian de dirección y se extienden al unísono hacia los bordes, acelerando la tensión visual.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Pantalla dividida en 4 animaciones distintas (niño, panda, patito, baño) con tubos saliendo de la pantalla.",
+   "tecnica_visual": "Split screen 2x2 con zoom in continuo y texto central de título en degradado."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Los tubos continúan creciendo en cada cuadrante, revelando personajes interactuando con ellos y una pequeña cara en la esquina inferior derecha que reacciona.",
+   "tecnica_visual": "Efecto de extrusión 3D acelerada de formas geométricas hacia el espectador."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 7,
+  "comentario": "Plano continuo sin cortes, el dinamismo se logra mediante animación interna y cambio de escala."
+ },
+ "momento_wow": {
+  "segundo": 6,
+  "que_pasa": "El personaje del cuadrante inferior derecho sale disparado del inodoro con una explosión y sonido caricaturesco."
+ },
+ "cierre": {
+  "tipo": "Reacción con pulgar arriba y corte abrupto",
+  "hace_bucle": true,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Bubble font gruesa, color amarillo con borde marrón oscuro y sombra paralela tridimensional.",
+  "animacion": "Escala rítmica pulsante sincronizada con el ritmo de la música.",
+  "subtitulos": "sin subtítulos de texto hablado"
+ },
+ "color_y_luz": "Paleta de colores hiper saturados, primarios y brillantes (magenta, rojo, verde, azul) con iluminación cenital plana tipo caricatura.",
+ "camara_y_transiciones": [
+  "Zoom in digital constante en toda la composición",
+  "Sin transiciones de corte, plano único continuo"
+ ],
+ "efectos": [
+  "Vibración de pantalla (camera shake) al compás de la música",
+  "Efecto de profundidad 3D en los tubos",
+  "Gritos y efectos de sonido acelerados"
+ ],
+ "graficos_y_datos": "Grid 2x2 de vídeos animados independientes con elemento superpuesto de texto central.",
+ "sonido": {
+  "voz": "Efectos vocales agudos y gritos exagerados tipo anime/meme sin voz en off explicativa",
+  "musica": "Tema musical de meme hiperactivo con percusión fuerte y melodía pegadiza",
+  "efectos_sonido": [
+   "Gritos agudos",
+   "Sonido de estiramiento elástico",
+   "Explosión cómica al final"
+  ],
+  "mezcla": "Efectos de sonido muy altos sobre la música, compresión agresiva para máxima presencia."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización milimétrica entre el movimiento del tubo y el ritmo musical",
+  "Diseño de interfaz cuádruple limpio sin bordes molestos",
+  "Expresiones faciales exageradas que capturan la atención periférica"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Split-screen 2x2 con zoom coordinado",
+   "como_hacerlo_en_codigo": "Usa AbsoluteFill y CSS Grid de 2x2. Aplica interpolación linear o spring en la propiedad 'scale' usando frame para lograr el zoom in continuo en los 4 contenedores a la vez."
+  },
+  {
+   "tecnica": "Texto de gancho con efecto pulso (bounce)",
+   "como_hacerlo_en_codigo": "Utiliza interpolate() combinado con math.sin(frame) para alterar la escala del título central de 1.0 a 1.1 continuamente, simulando latidos sincronizados con el BPM del audio."
+  }
+ ],
+ "idea_para_ALIGN": "Crea un comparativo de 4 formas diferentes de invertir 100 dólares (Cripto, CETES, Acciones, Colchón) usando un split-screen 2x2 similar donde cada cuadrante muestre la simulación de crecimiento de dinero en tiempo real con la misma energía visual."
+}
