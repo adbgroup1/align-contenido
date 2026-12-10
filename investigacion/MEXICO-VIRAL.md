@@ -145,6 +145,17 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
 - **Costumbre doméstica con giro al abrir** (HRQo7bTLNCY, bote de helado con frijoles, 2,3 M con 23 k subs).
 - **Lo que NO funcionó:** cifra de oferta suelta (PGlHWZgFvMU, 254 vistas con 617 k subs) y «La quincena…» sin conflicto (ZxoWmsxzPbs, 228 k con 1,19 M subs).
 
+### Aprendido en la ronda del 10 dic, noche (25 fichas, plan B: sin ver el vídeo)
+- **El tópico de mamá mexicana cuantificado** (Maxi, BHP3pevPi9U 83 mil y fySOG2S8jM0 79 mil con 2.880 subs): «uno, dos,
+  dos y medio, dos y tres cuartos…», «no tengo hambre» = 12 probaditas, «nomás prueba tantito». La mamá se llama
+  **doña Lupe** y el comentario top es para el papá («el papá bien traumado»): los secundarios también enganchan.
+- **«En diciembre todos son tus primos… nomás por el aguinaldo»** (comentario en OTClve7a4Sk, El Shrueko, 50 mil): el
+  desfile de gente que pide el «aguinaldito» en la puerta es la misma mecánica que la Tía Chuy, sin chat.
+- **Mamá mexicana vs mamá española** (cvwZjshwEPQ, 51 mil con 340 subs): los comentarios piden otros países
+  («Argentina contra México», «Perú contra Chile»); el versus de países se pide solo.
+- **La línea grosera citable** (OD1QQ6sOfvI, 156 mil, 3,9 % de likes): los comentarios top repiten el remate
+  («Resumen: ALV»). Para nosotros, sin groserías fuertes: una línea final corta y citable.
+
 ## C. Personajes tipo mexicanos reutilizables
 
 Hay que hacerlos **serie**: siempre el mismo diseño, la misma voz y sus frases propias. Las frases de abajo son

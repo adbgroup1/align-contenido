@@ -177,6 +177,9 @@ comentarios o del título. Estado según `videos/src/kit.tsx`.
 | 9 | **Lluvia u objetos que caen y se acumulan** (facturas, monedas) | 1 G + 1 (bolas satisfying) | G, M | Es satisfying y da sensación de exceso | `<Lluvia>` con rotación aleatoria y rebote | En el kit (`Lluvia`) |
 | 10 | **Bucle perfecto** (el último frame enlaza con el primero) | 3 (loops satisfying, 0,5–46 M) | C | Repetición involuntaria: más tiempo de visionado | Que la escena final repita la composición del hook; que el audio termine en el pie de la frase del inicio | **Por implementar** (regla de guion) |
 
+| 11 | **Chat a pantalla completa sobre un fondo que nunca para** (gameplay o bucle hipnótico detrás de las burbujas) | 5 (Leidochats ×4: IgTNXTefuR0, i8Flrqflgz4, HKB4-t1SqgA, A8JgD1Ddvac; Chat Histories rX-PZuQN7Vs sobre manos cocinando) · 10 dic | M | El fondo en movimiento llena los huecos entre mensaje y mensaje: el ojo nunca ve una pantalla quieta (H56) | Estilo `chat` encima del bucle de `split` a pantalla completa, con las burbujas en una tarjeta semitransparente en el centro; el bucle es propio (nunca gameplay ajeno) | Por implementar |
+| 12 | **Número gigante como remate de un tópico** (un personaje «saca la cuenta») | 4 (BHP3pevPi9U, fySOG2S8jM0, MRzhzqQGzU8, ZSpBZ1kjHjE) · 10 dic | M, C | El chiste es la cifra exacta y absurda; se lee en mudo (H57) | `<Cifra>` a pantalla completa con `spring` y un personaje de `objetos` al lado; la cuenta en 2–3 líneas | Por implementar |
+
 ### Ritmo y sonido
 
 - **Ritmo:** solo hay dato de una ficha de Gemini, con **6 planos en 43 s (≈7 s por plano)** y bloques de 5–8 s.
