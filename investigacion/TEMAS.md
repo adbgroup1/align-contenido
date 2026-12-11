@@ -1,5 +1,7 @@
 # Banco de temas · actualizado 8 dic 2026 (agente Temas) · tercera edición
 
+*11 dic 2026 (Director de temas): desde v5 · 2 este banco es la reserva de largo plazo; el encargo diario está en `PARRILLA.md`. Casi todo lo de abajo es de México y de finanzas personales: antes de pasarlo a la parrilla, llévalo a neutro y búscale el puente a la inversión o al mundo.*
+
 *Tercera edición (8 dic). 28 temas vivos sin usar: 18 heredados + 10 nuevos (T-37 a T-46). Cifras de la fuente citada; verifícalas en INEGI, Banxico, Consar, Condusef, DOF o Profeco antes de ponerlas en un guion. Este banco dice **de qué** hablar, no cómo contarlo. Los temas ya gastados (T-1, 3, 5, 6, 8–12, 14, 15, 18, 26, 27, 31, 34–36) solo están en «Usados».*
 
 Campos: `materia` (inversion · finanzas · vida) · `publico` (mexico · general) · fuente con fecha · ángulo de comedia posible (situación, no guion).
