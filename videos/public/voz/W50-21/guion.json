@@ -1,0 +1,44 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "htFfPSZGJwjBv1CL0aMD",
+  "tito": "U9TSK9KHMlMU2qkeXlQP"
+ },
+ "escenas": [
+  {
+   "id": "boton",
+   "texto": "[excited] Alguien en Washington apretó un botón… y te va a llegar a ti."
+  },
+  {
+   "id": "tasa",
+   "texto": "La Fed de Estados Unidos subió su tasa un cuarto de punto."
+  },
+  {
+   "id": "dolar",
+   "texto": "[calm] Cuando eso pasa, el dólar suele ponerse más fuerte."
+  },
+  {
+   "id": "peso",
+   "texto": "En México, ayer rozó los veinte pesos."
+  },
+  {
+   "id": "yaqui",
+   "personaje": "tito",
+   "texto": "[confused] ¿Y a mí qué? Yo ni vivo allá."
+  },
+  {
+   "id": "fichas",
+   "texto": "[deadpan] Tu viaje, lo importado y lo que compras en dólares también son fichas."
+  },
+  {
+   "id": "parar",
+   "personaje": "tito",
+   "texto": "[nervous] Bueno, pero alguien lo va a parar, ¿no?"
+  },
+  {
+   "id": "remate",
+   "personaje": "tito",
+   "texto": "[sighs] Ah. Yo era la última ficha."
+  }
+ ]
+}

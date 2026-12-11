@@ -1,0 +1,463 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "htFfPSZGJwjBv1CL0aMD",
+ "reparto": {
+  "narrador": "htFfPSZGJwjBv1CL0aMD",
+  "tito": "U9TSK9KHMlMU2qkeXlQP"
+ },
+ "escenas": [
+  {
+   "id": "boton",
+   "personaje": "narrador",
+   "texto": "Alguien en Washington apretó un botón… y te va a llegar a ti.",
+   "archivo": "boton.mp3",
+   "segundos": 4.127347,
+   "palabras": [
+    {
+     "t": "Alguien",
+     "inicio": 0.139,
+     "fin": 0.32
+    },
+    {
+     "t": "en",
+     "inicio": 0.373,
+     "fin": 0.48
+    },
+    {
+     "t": "Washington",
+     "inicio": 0.531,
+     "fin": 1.04
+    },
+    {
+     "t": "apretó",
+     "inicio": 1.12,
+     "fin": 1.52
+    },
+    {
+     "t": "un",
+     "inicio": 1.547,
+     "fin": 1.6
+    },
+    {
+     "t": "botón…",
+     "inicio": 1.68,
+     "fin": 2.6
+    },
+    {
+     "t": "y",
+     "inicio": 2.82,
+     "fin": 3.04
+    },
+    {
+     "t": "te",
+     "inicio": 3.093,
+     "fin": 3.2
+    },
+    {
+     "t": "va",
+     "inicio": 3.227,
+     "fin": 3.28
+    },
+    {
+     "t": "a",
+     "inicio": 3.32,
+     "fin": 3.36
+    },
+    {
+     "t": "llegar",
+     "inicio": 3.406,
+     "fin": 3.68
+    },
+    {
+     "t": "a",
+     "inicio": 3.76,
+     "fin": 3.84
+    },
+    {
+     "t": "ti.",
+     "inicio": 3.893,
+     "fin": 4.08
+    }
+   ]
+  },
+  {
+   "id": "tasa",
+   "personaje": "narrador",
+   "texto": "La Fed de Estados Unidos subió su tasa un cuarto de punto.",
+   "archivo": "tasa.mp3",
+   "segundos": 3.239184,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "Fed",
+     "inicio": 0.12,
+     "fin": 0.24
+    },
+    {
+     "t": "de",
+     "inicio": 0.267,
+     "fin": 0.32
+    },
+    {
+     "t": "Estados",
+     "inicio": 0.36,
+     "fin": 0.64
+    },
+    {
+     "t": "Unidos",
+     "inicio": 0.697,
+     "fin": 1.04
+    },
+    {
+     "t": "subió",
+     "inicio": 1.1,
+     "fin": 1.36
+    },
+    {
+     "t": "su",
+     "inicio": 1.413,
+     "fin": 1.52
+    },
+    {
+     "t": "tasa",
+     "inicio": 1.56,
+     "fin": 1.92
+    },
+    {
+     "t": "un",
+     "inicio": 2.027,
+     "fin": 2.24
+    },
+    {
+     "t": "cuarto",
+     "inicio": 2.267,
+     "fin": 2.56
+    },
+    {
+     "t": "de",
+     "inicio": 2.613,
+     "fin": 2.72
+    },
+    {
+     "t": "punto.",
+     "inicio": 2.787,
+     "fin": 3.2
+    }
+   ]
+  },
+  {
+   "id": "dolar",
+   "personaje": "narrador",
+   "texto": "Cuando eso pasa, el dólar suele ponerse más fuerte.",
+   "archivo": "dolar.mp3",
+   "segundos": 3.317551,
+   "palabras": [
+    {
+     "t": "Cuando",
+     "inicio": 0.199,
+     "fin": 0.24
+    },
+    {
+     "t": "eso",
+     "inicio": 0.28,
+     "fin": 0.4
+    },
+    {
+     "t": "pasa,",
+     "inicio": 0.496,
+     "fin": 1.28
+    },
+    {
+     "t": "el",
+     "inicio": 1.333,
+     "fin": 1.44
+    },
+    {
+     "t": "dólar",
+     "inicio": 1.493,
+     "fin": 1.76
+    },
+    {
+     "t": "suele",
+     "inicio": 1.82,
+     "fin": 2.08
+    },
+    {
+     "t": "ponerse",
+     "inicio": 2.133,
+     "fin": 2.56
+    },
+    {
+     "t": "más",
+     "inicio": 2.6,
+     "fin": 2.72
+    },
+    {
+     "t": "fuerte.",
+     "inicio": 2.773,
+     "fin": 3.28
+    }
+   ]
+  },
+  {
+   "id": "peso",
+   "personaje": "narrador",
+   "texto": "En México, ayer rozó los veinte pesos.",
+   "archivo": "peso.mp3",
+   "segundos": 2.690612,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "México,",
+     "inicio": 0.229,
+     "fin": 0.72
+    },
+    {
+     "t": "ayer",
+     "inicio": 0.8,
+     "fin": 1.04
+    },
+    {
+     "t": "rozó",
+     "inicio": 1.1,
+     "fin": 1.36
+    },
+    {
+     "t": "los",
+     "inicio": 1.4,
+     "fin": 1.52
+    },
+    {
+     "t": "veinte",
+     "inicio": 1.573,
+     "fin": 1.84
+    },
+    {
+     "t": "pesos.",
+     "inicio": 1.947,
+     "fin": 2.64
+    }
+   ]
+  },
+  {
+   "id": "yaqui",
+   "personaje": "tito",
+   "texto": "¿Y a mí qué? Yo ni vivo allá.",
+   "archivo": "yaqui.mp3",
+   "segundos": 1.802449,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0.06,
+     "fin": 0.08
+    },
+    {
+     "t": "a",
+     "inicio": 0.12,
+     "fin": 0.16
+    },
+    {
+     "t": "mí",
+     "inicio": 0.187,
+     "fin": 0.24
+    },
+    {
+     "t": "qué?",
+     "inicio": 0.34,
+     "fin": 0.72
+    },
+    {
+     "t": "Yo",
+     "inicio": 0.773,
+     "fin": 0.88
+    },
+    {
+     "t": "ni",
+     "inicio": 0.933,
+     "fin": 1.04
+    },
+    {
+     "t": "vivo",
+     "inicio": 1.088,
+     "fin": 1.28
+    },
+    {
+     "t": "allá.",
+     "inicio": 1.32,
+     "fin": 1.76
+    }
+   ]
+  },
+  {
+   "id": "fichas",
+   "personaje": "narrador",
+   "texto": "Tu viaje, lo importado y lo que compras en dólares también son fichas.",
+   "archivo": "fichas.mp3",
+   "segundos": 5.250612,
+   "palabras": [
+    {
+     "t": "Tu",
+     "inicio": 0.069,
+     "fin": 0.08
+    },
+    {
+     "t": "viaje,",
+     "inicio": 0.14,
+     "fin": 0.96
+    },
+    {
+     "t": "lo",
+     "inicio": 0.987,
+     "fin": 1.04
+    },
+    {
+     "t": "importado",
+     "inicio": 1.097,
+     "fin": 1.76
+    },
+    {
+     "t": "y",
+     "inicio": 1.88,
+     "fin": 2
+    },
+    {
+     "t": "lo",
+     "inicio": 2.053,
+     "fin": 2.16
+    },
+    {
+     "t": "que",
+     "inicio": 2.2,
+     "fin": 2.32
+    },
+    {
+     "t": "compras",
+     "inicio": 2.36,
+     "fin": 2.64
+    },
+    {
+     "t": "en",
+     "inicio": 2.693,
+     "fin": 2.8
+    },
+    {
+     "t": "dólares",
+     "inicio": 2.827,
+     "fin": 3.28
+    },
+    {
+     "t": "también",
+     "inicio": 3.39,
+     "fin": 4.16
+    },
+    {
+     "t": "son",
+     "inicio": 4.22,
+     "fin": 4.4
+    },
+    {
+     "t": "fichas.",
+     "inicio": 4.48,
+     "fin": 5.2
+    }
+   ]
+  },
+  {
+   "id": "parar",
+   "personaje": "tito",
+   "texto": "Bueno, pero alguien lo va a parar, ¿no?",
+   "archivo": "parar.mp3",
+   "segundos": 2.037551,
+   "palabras": [
+    {
+     "t": "Bueno,",
+     "inicio": 0.336,
+     "fin": 0.64
+    },
+    {
+     "t": "pero",
+     "inicio": 0.672,
+     "fin": 0.8
+    },
+    {
+     "t": "alguien",
+     "inicio": 0.85,
+     "fin": 1.2
+    },
+    {
+     "t": "lo",
+     "inicio": 1.227,
+     "fin": 1.28
+    },
+    {
+     "t": "va",
+     "inicio": 1.307,
+     "fin": 1.36
+    },
+    {
+     "t": "a",
+     "inicio": 1.4,
+     "fin": 1.44
+    },
+    {
+     "t": "parar,",
+     "inicio": 1.48,
+     "fin": 1.761
+    },
+    {
+     "t": "¿no?",
+     "inicio": 1.8,
+     "fin": 2
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "tito",
+   "texto": "Ah. Yo era la última ficha.",
+   "archivo": "remate.mp3",
+   "segundos": 2.272653,
+   "palabras": [
+    {
+     "t": "Ah.",
+     "inicio": 0.471,
+     "fin": 0.64
+    },
+    {
+     "t": "Yo",
+     "inicio": 0.747,
+     "fin": 0.96
+    },
+    {
+     "t": "era",
+     "inicio": 1,
+     "fin": 1.12
+    },
+    {
+     "t": "la",
+     "inicio": 1.173,
+     "fin": 1.28
+    },
+    {
+     "t": "última",
+     "inicio": 1.349,
+     "fin": 1.76
+    },
+    {
+     "t": "ficha.",
+     "inicio": 1.824,
+     "fin": 2.24
+    }
+   ]
+  }
+ ]
+}
