@@ -2,6 +2,24 @@
 
 *v5 · 2 · 11 dic 2026 · español neutro, más mundo y más inversión, director de temas (sobre v5 · 6 dic, autonomía total)*
 
+## v5 · 5 · Alain narra (11 dic): manda sobre «sin cara» y sobre la voz del narrador cuando el guion lo elige
+
+Andrés, 11 dic: Alain (el dueño de ALIGN) **narra bastante, no todos los vídeos**, como mini personaje animado con su
+propia voz clonada. Alain dio su permiso; su voz se aprobó el 11 dic («suena muy bien»).
+- **Cuánto:** unos **3 de cada 7** vídeos para empezar; el resto con el narrador de la rotación o con personajes. Lo
+  ajusta el bucle con **H65** (Alain contra narrador anónimo): si Alain retiene o se comparte más, sube.
+- **Quién es en pantalla:** un tipo cercano que sabe de inversión y lo cuenta con gracia, en primera persona («yo
+  también metí la pata con…», «te cuento un secreto»). Venezolano con poco acento: encaja con el neutro; nada de
+  jerga de un país. **Nunca da consejos personales ni dice qué comprar**: explica y opina como divulgador.
+- **Cómo se pide:** en el guion, `REPARTO: narrador → alain` y, en la columna «Quién», `alain`. Las escenas con él en
+  pantalla dicen su pose en «Animación / visual» (`POSE: movil`, `POSE: panico`…; lista en `KIT.md`, «Alain, el
+  narrador»). Producción lo monta con `<Alain pose=… palabras=…>`: la boca sigue a la voz.
+- **Voz:** `personajes.alain` de `videos/voces.json`. Modelo `eleven_v3` (con etiquetas `[laughs]`, `[excited]`…);
+  `eleven_v4` sonó muy bien en la web y se puede probar con `"modelo": "eleven_v4"` en el guion (si no devuelve los
+  tiempos de las palabras, `voz.mjs` los estima y la boca va algo menos fina).
+- **Sus temas:** sobre todo los de inversión del reparto «v5 · 4», que son los suyos.
+- **Su imagen y su voz solo para él:** nunca otra voz con su cara ni su voz con otra cara.
+
 ## v5 · 4 · El reparto de Alain: 60 % inversión, 20 % macro y noticias, 20 % finanzas personales (11 dic): manda sobre las proporciones de v5 · 2
 
 Alain De La Bastide (el dueño de ALIGN), en un audio del 11 dic con feedback de los vídeos: hay demasiado de

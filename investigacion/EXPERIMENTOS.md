@@ -37,6 +37,8 @@
   (ficha `ig-DfFi__Pxx1M`, 19 mil compartidos). Se mide con `ESTRUCTURA:` del guion.
 - **H64 · Progreso visible:** con contador o estaciones numeradas en pantalla (`PROGRESO: sí`) el tiempo visto sube
   frente a la misma estructura sin progreso.
+- **H65 · Alain narra:** los vídeos narrados por Alain (personaje y voz propia) retienen (% que pasa de 3 s, tiempo visto)
+  y ganan seguidores más que los del narrador anónimo con el mismo pilar. Arranque: ~3 de cada 7. Si gana, sube.
 
 ### ESCALAR (hacer más, con variaciones)
 - **DESPEGA · RÉCORD (visto por Claude en Metricool el 6 dic a las 12:00; el Resultados de las 07:00 aún no tenía

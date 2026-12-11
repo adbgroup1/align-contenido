@@ -36,6 +36,13 @@ Lee antes `CLAUDE.md`, `GUIA.md` («Para quién: México», «Límites legales»
   `videos/src/videos/W49-2*.tsx`): chat de la familia, telenovela «La Tarjeta», POV de la app del banco, matemáticas
   de quincena y noticiero de la quincena desaparecida.
 
+## Alain narra (v5 · 5, 11 dic)
+
+Unos 3 de cada 7 guiones los narra **Alain**, el dueño de ALIGN, como personaje animado con su voz real (`GUIA.md`,
+«v5 · 5»). Debajo de la tabla, `REPARTO: narrador → alain`; en «Quién», `alain`; en «Animación / visual», su pose
+(`POSE: idea`, `POSE: billetes`…; lista en `videos/KIT.md`, «Alain, el narrador»). Habla en primera persona, cercano y
+con gracia, en neutro; explica y opina, **nunca dice qué comprar ni da consejos personales**.
+
 ## Las 8 piezas (v5 · 3, 11 dic): el orden de todo reel
 
 Lee `GUIA.md`, «v5 · 3». Cada reel se escribe en este orden: **1 gancho → 2 promesa → 3 cuerpo → 4 bucle abierto →

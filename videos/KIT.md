@@ -351,5 +351,5 @@ Personaje v2 (caricatura 3D) elegido por Andrés. Componente `Alain` en `src/est
   escena) alterna 4 bocas según las vocales; entre palabras, cerrada. Solo en la pose `habla`; las demás llevan su
   propia cara.
 - **Voz:** clonada el 11 dic, `personajes.alain` en `voces.json` (`2MReRxwHryPADP3eO7Va`). Suena bien con
-  `eleven_v4` (en la web). **Hasta que se avise por el buzón, no se usa en vídeos publicados.**
+  `eleven_v4` (en la web). **Activa desde el 11 dic** (Andrés la aprobó). Se pide con `REPARTO: narrador → alain` (`GUIA.md`, «v5 · 5»).
 - Narra **bastante, no todos** los vídeos (Andrés, 11 dic). Venezolano con poco acento: encaja con el neutro.

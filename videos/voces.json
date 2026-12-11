@@ -136,7 +136,7 @@
     "alain": {
       "id": "2MReRxwHryPADP3eO7Va",
       "nombre": "Alain (ALIGN narrador) · clon instantáneo de su voz, 11 dic",
-      "nota": "voz real de Alain De La Bastide, con su permiso. Solo para el personaje Alain (src/estilos/alain.tsx). NO usar en vídeos publicados hasta que se avise por el buzón."
+      "nota": "Voz real de Alain De La Bastide (clon instantáneo, con su permiso). ACTIVA desde el 11 dic: Andrés la aprobó («suena muy bien»). Solo para el narrador Alain (REPARTO: narrador → alain) con el personaje de src/estilos/alain.tsx; nunca para otros personajes."
     }
   },
   "modelo": "eleven_v3",

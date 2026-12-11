@@ -75,7 +75,7 @@ const vozDe = (personaje) => {
 // Etiquetas de actuación [así]: se quitan para los subtítulos (y del audio si el modelo no es v3)
 const ETIQUETA = /\[[^\]]*\]\s*/g;
 const sinEtiquetas = (x) => x.replace(ETIQUETA, "").replace(/\s+/g, " ").trim();
-const esV3 = (m) => /v3/.test(m);
+const esV3 = (m) => /v[34]/.test(m); // eleven_v3 y eleven_v4 admiten etiquetas de actuación
 
 // Duración: WAV por cabecera; MP3 con ffprobe (en la nube) o, si no hay, con el de Remotion
 const duracion = (archivo) => {

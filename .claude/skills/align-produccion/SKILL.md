@@ -46,6 +46,14 @@ Después lee:
   tiempo a hacer se queda en `Revisión manager OK` para mañana.
 
 
+## v5 · 5 (11 dic): Alain, el narrador
+
+Si el guion dice `REPARTO: narrador → alain`: en `guion.json`, `"reparto": { "narrador": "alain" }` (la voz sale de
+`personajes.alain` en `voces.json`) y móntalo con `<Alain pose=… palabras={escena.palabras} />` de
+`src/estilos/alain.tsx` (ejemplo `EJ-alain`; manual en `KIT.md`). En las escenas en que habla y está en pantalla,
+pose `habla` (la boca sigue a la voz); para reaccionar, la pose que pida el guion. Puede compartir pantalla con
+cifras, gráficos o el estilo que toque: es un narrador, no un estilo.
+
 ## v5 · 3 (11 dic): que la estructura se vea
 
 El guion marca sus piezas en «Nota» (`GUIA.md`, «v5 · 3»). Al montar:
