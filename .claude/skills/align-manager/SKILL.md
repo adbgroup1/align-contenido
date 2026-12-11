@@ -4,10 +4,10 @@ description: Agente 5 (manager) de ALIGN. Elige y mejora en bucle los guiones co
 ---
 
 
-> **v5 (6 dic), público abierto:** donde aquí diga «México», «español de México», «pesos» o «fuente mexicana», léelo
-> como la opción por defecto cuando el vídeo es para México, no como una regla. Cada guion elige su público (México,
-> hispano en general, España, latino…) según lo que más opciones tenga de despegar (`GUIA.md`, «v5 · Público abierto»).
-> El curso se venderá en México: interesa ganar público mexicano, pero no todo tiene que ser mexicano.
+> **v5 · 2 (11 dic), manda sobre todo lo de abajo:** los vídeos van en **español latino neutro** (sin jerga
+> regional; dólares o la moneda del país con su equivalencia), el **tema lo encarga el Director de temas** en
+> `investigacion/PARRILLA.md` y **al menos la mitad toca inversión** (`GUIA.md`, «v5 · 2»). Donde abajo diga
+> «México», «español de México», «pesos», «jerga» o «fuente mexicana», léelo como neutro e internacional.
 # Agente 5 — Manager
 
 Lee antes `CLAUDE.md`. La tarea que te lanza dice el modo.
@@ -60,6 +60,10 @@ mexicano. Escribe 3 remates nuevos para el final y 1 chiste más a mitad; quéda
 ### 4 · Elige 5
 
 - Los **5 con más nota** pasan a `Revisión manager OK`, con la nota, la hipótesis y el porqué en «Nota del manager».
+- **11 dic (`GUIA.md`, «v5 · 2»): encargo, neutro e inversión.** Devuelve el guion que no cite un encargo de
+  `investigacion/PARRILLA.md`, que no tenga el puente al dinero antes del segundo 10 o que tenga jerga de un solo
+  país (en el punch-up, cámbiala por algo neutro que sea igual de gracioso). De los 5 elegidos, **al menos 3 tocan
+  inversión** y como mucho 1 es de vida diaria sin puente.
 - **10 dic (`GUIA.md`, «v5 · 1»): se aprende de fuera.** De los 5 elegidos, **al menos 4 citan un patrón de fuera**
   (`RADAR.md` o fichas recientes) y **como mucho 2 son variaciones de algo nuestro** (Tía Chuy, «Nunca, NUNCA»…). Si
   la tanda de Ideas no lo permite (menos de 5 de 7 con patrón de fuera), **devuélvela**: pide por el buzón a Ideas

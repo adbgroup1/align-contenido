@@ -301,3 +301,33 @@ descargar nada**, con `@remotion/three` (Three.js), ya instalado.
   Personajes: cuerpo de cápsula y ojos de esfera, o un objeto con cara.
 - **Render:** en el Mac, `--gl=angle`. En la nube, la de siempre; si el 3D sale negro, añade `--gl=swangle`.
 - **Cuándo:** es un estilo más, como `chat` o `telenovela`. Lo decide el guion y lo mide el tablero (H48).
+
+## remocn: piezas listas de Remotion (11 dic 2026)
+
+[remocn](https://github.com/Remocn/remocn) (MIT) tiene unas 900 piezas: subtítulos (karaoke, máquina de escribir,
+resaltado…), contadores y cifras que ruedan, transiciones, fondos con shader, gráficas, móviles y chats. **No se pasa
+por su web ni su MCP** (la nube no llega a remocn.dev): el script copia el código del repo de GitHub, fijado a un
+commit revisado.
+
+```
+node scripts/remocn-add.mjs --lista caption        # buscar por nombre
+node scripts/remocn-add.mjs number-wheel caption-karaoke   # copia a src/remocn/ con sus dependencias
+```
+
+- Las piezas quedan en `src/remocn/components/remocn/<nombre>` y se importan desde ahí. Si el script dice que faltan
+  paquetes npm, instálalos con la misma versión de Remotion que el proyecto (`@remotion/xxx@4.0.543`).
+- **Cómo se usa cada una:** su página de documentación está en el clon, `/tmp/remocn/content/docs/**/<nombre>.mdx`
+  (props, duración en fotogramas, cuándo usarla y cuándo no).
+- **Probado (11 dic, `EJ-remocn`):** `number-wheel`, `counter-reveal` y `caption-karaoke` renderizan bien con nuestro
+  Remotion y sin red. Ojo:
+  - las duraciones de las piezas vienen pensadas a 60 fps: a 30 fps dales más fotogramas (o el prop `speed`), o la
+    cifra se corta antes de llegar (en la prueba, `number-wheel` iba por 122.097 de 121.997 a los 3 s);
+  - `number-wheel` separa los miles con coma (formato inglés); para cifras en español usa `slot-machine-roll` con
+    el texto ya formateado;
+  - a los subtítulos dales la fuente (`style={{fontFamily: 'Inter, sans-serif'}}`), o salen con serifa.
+- **Reglas de oficio de remocn (las adoptamos):** nada de halos de brillo ni texto con degradado; un solo color de
+  acento; la palabra importante se marca con peso o resaltado; nada que aparezca todo en el mismo fotograma; nada de
+  `Math.random()` sin semilla.
+- **No usar** las piezas que imitan una marca real (`chat-gpt`, `claude-chat`, `claude-code`, `opencode`, `app-store-listing`…)
+  como si fueran la app de verdad: para un chat usa nuestro estilo `chat`.
+- Para subir de versión: revisar el código nuevo y cambiar `REMOCN_COMMIT` en el script.

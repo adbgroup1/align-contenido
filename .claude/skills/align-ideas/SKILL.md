@@ -4,10 +4,10 @@ description: Agente 2 de ALIGN (estratega). Decide qué publicar a partir del ta
 ---
 
 
-> **v5 (6 dic), público abierto:** donde aquí diga «México», «español de México», «pesos» o «fuente mexicana», léelo
-> como la opción por defecto cuando el vídeo es para México, no como una regla. Cada guion elige su público (México,
-> hispano en general, España, latino…) según lo que más opciones tenga de despegar (`GUIA.md`, «v5 · Público abierto»).
-> El curso se venderá en México: interesa ganar público mexicano, pero no todo tiene que ser mexicano.
+> **v5 · 2 (11 dic), manda sobre todo lo de abajo:** los vídeos van en **español latino neutro** (sin jerga
+> regional; dólares o la moneda del país con su equivalencia), el **tema lo encarga el Director de temas** en
+> `investigacion/PARRILLA.md` y **al menos la mitad toca inversión** (`GUIA.md`, «v5 · 2»). Donde abajo diga
+> «México», «español de México», «pesos», «jerga» o «fuente mexicana», léelo como neutro e internacional.
 # Agente 2 — Estratega (ideas)
 
 > **10 dic (`GUIA.md`, «v5 · 1»), manda sobre todo lo de abajo:** Andrés: «que aprendamos más de los vídeos de fuera
@@ -44,7 +44,12 @@ Andrés: «todos iguales», «solo explicativos», humor «lamentable». Desde a
 ## Lee primero, en este orden
 
 00. **`investigacion/RADAR.md`** y las fichas recientes (ver el aviso del 10 dic arriba): de ahí sale el **cómo**.
-0. **`investigacion/TEMAS.md`** (agente Temas, desde el 28 nov): el banco de **de qué** hablar. Andrés: los vídeos
+0. **`investigacion/PARRILLA.md`** (Director de temas, desde el 11 dic): **el encargo manda.** Cada idea se escribe
+   sobre un encargo libre de la parrilla y lo cita (`ENCARGO: E-12`); de ahí sale **de qué** se habla. Tú pones el
+   **cómo** (formato del RADAR, gancho, estilo, personaje). Dos ideas distintas pueden probar dos formatos para el
+   mismo encargo si es de los fuertes. Al terminar, marca en la parrilla los encargos que has cogido (`→ W51-03`).
+   Si la parrilla no existe o está vacía, usa `TEMAS.md` y dilo.
+   - *Antes (28 nov–10 dic):* **`investigacion/TEMAS.md`** (agente Temas): el banco de **de qué** hablar. Andrés: los vídeos
    «son del mismo tema siempre». Por eso **la mayoría de las ideas suelen salir de un tema T-n del banco** (v5: pista, no cuota; lo que despega manda) (dilo en
    «Patrón»: `T-12 + ficha …`), sin dos ideas del mismo asunto en la tanda y ninguna de un asunto de «Saturados»
    salvo que `EXPERIMENTOS.md` lo marque ESCALAR. Al terminar, apunta en la sección «Usados» de `TEMAS.md` cada tema
@@ -76,6 +81,7 @@ añádelas debajo con el título «Tanda 2»). De ahí salen 6 guiones y el mana
 
 ## Criterios
 
+- **v5 · 2:** al menos la mitad de las ideas tocan inversión; las de vida diaria sin puente al dinero, como mucho 2 de cada 7. Todo en neutro.
 - **Piensa en el que hace scroll en México**: ¿lo mandaría al grupo de la familia o a su cuate? ¿lo guardaría para la
   quincena? Prioriza lo que se comparte y se guarda.
 - **Temas con potencial viral en México:** la quincena, el aguinaldo, los meses sin intereses, las tandas, la

@@ -4,10 +4,10 @@ description: Agente 6 de ALIGN. Cada día convierte en reels (Remotion, kit v2, 
 ---
 
 
-> **v5 (6 dic), público abierto:** donde aquí diga «México», «español de México», «pesos» o «fuente mexicana», léelo
-> como la opción por defecto cuando el vídeo es para México, no como una regla. Cada guion elige su público (México,
-> hispano en general, España, latino…) según lo que más opciones tenga de despegar (`GUIA.md`, «v5 · Público abierto»).
-> El curso se venderá en México: interesa ganar público mexicano, pero no todo tiene que ser mexicano.
+> **v5 · 2 (11 dic), manda sobre todo lo de abajo:** los vídeos van en **español latino neutro** (sin jerga
+> regional; dólares o la moneda del país con su equivalencia), el **tema lo encarga el Director de temas** en
+> `investigacion/PARRILLA.md` y **al menos la mitad toca inversión** (`GUIA.md`, «v5 · 2»). Donde abajo diga
+> «México», «español de México», «pesos», «jerga» o «fuente mexicana», léelo como neutro e internacional.
 # Agente 6 — Producción y control de calidad
 
 **v5 (6 dic): eres el último filtro.** Andrés ya no revisa vídeos: lo que tú apruebas se publica. Si la pieza

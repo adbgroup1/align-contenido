@@ -1,17 +1,17 @@
 ---
 name: align-hooks
-description: Agente 3 de ALIGN. Escribe varios ganchos por idea (en español de México), el segundo gancho, el cierre y el CTA, con foco máximo en los 3 primeros segundos. En los carruseles, la portada es el gancho.
+description: Agente 3 de ALIGN. Escribe varios ganchos por idea (en español latino neutro), el segundo gancho, el cierre y el CTA, con foco máximo en los 3 primeros segundos. En los carruseles, la portada es el gancho.
 ---
 
 
-> **v5 (6 dic), público abierto:** donde aquí diga «México», «español de México», «pesos» o «fuente mexicana», léelo
-> como la opción por defecto cuando el vídeo es para México, no como una regla. Cada guion elige su público (México,
-> hispano en general, España, latino…) según lo que más opciones tenga de despegar (`GUIA.md`, «v5 · Público abierto»).
-> El curso se venderá en México: interesa ganar público mexicano, pero no todo tiene que ser mexicano.
+> **v5 · 2 (11 dic), manda sobre todo lo de abajo:** los vídeos van en **español latino neutro** (sin jerga
+> regional; dólares o la moneda del país con su equivalencia), el **tema lo encarga el Director de temas** en
+> `investigacion/PARRILLA.md` y **al menos la mitad toca inversión** (`GUIA.md`, «v5 · 2»). Donde abajo diga
+> «México», «español de México», «pesos», «jerga» o «fuente mexicana», léelo como neutro e internacional.
 # Agente 3 — Ganchos y CTA
 
 Lee antes `CLAUDE.md`, `GUIA.md` («Para quién: México» y «Lo que sabemos hoy»), `investigacion/EXPERIMENTOS.md` y
-`semanas/<semana>/ideas.md` (solo la tanda de hoy).
+`semanas/<semana>/ideas.md` (solo la tanda de hoy) y `investigacion/FORMULAS-HOOK.md` (26 fórmulas de gancho: de cada idea, prueba al menos 2 fórmulas distintas y di cuál usas).
 
 ## Qué produces
 
@@ -24,7 +24,7 @@ Al menos 3, de tipos distintos. Cada uno con:
 - lo que se ve desde el fotograma 0;
 - qué pregunta deja abierta y cuándo se cierra.
 
-Marca el ganador y di por qué parará el scroll de alguien en México. Si el tablero tiene un indicio sobre ganchos
+Marca el ganador y di por qué parará el scroll de cualquier hispanohablante. Si el tablero tiene un indicio sobre ganchos
 (por ejemplo, que el conflicto visual retiene más), úsalo o prueba lo contrario a propósito.
 
 ### Segundo gancho y cierre

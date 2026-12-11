@@ -25,6 +25,14 @@
 
 **Lo nuevo:** **W49-19 (Don Chema, 3 dic) NO se publicó en Instagram:** Metricool da ERROR porque la cuenta no cumple el requisito de seguidores de los Trial Reels (en YouTube sí salió, VZ_d1SedDac, sin dato de vistas). H15 sigue sin prueba en IG: reprogramar como reel normal y no usar más Trial Reel. Intercambio $300 (W49-17) a ≈1,5 d: **189 vistas (0,7×), 62,7 %, 10,3 s**; hormigas (W49-15) a ≈3 d: **179 (0,7×), 60,5 %**, estancado. Las dos historias en pesos de 26–30 nov en adelante no repiten el 68 %: lo que retuvo fue personaje + conflicto con cifra comparada (gimnasio, Ana y Pablo), no la moneda. H9 (contador que crece) con 1 vídeo: indicio en contra, pendiente de W49-22 (4 dic). Sigue habiendo 0 compartidos y 1 comentario fijo en todos; guardados solo con CTA de guardar. YouTube por vídeo: sin dato.
 
+### Abiertas el 11 dic (v5 · 2, Andrés)
+- **H60 · Neutro contra mexicano:** los vídeos en español neutro retienen y se comparten igual o más que los mexicanos
+  (compara con la mediana de los mexicanos de 1–10 dic). Si a los 7 vídeos neutros van claramente peor, se avisa a Andrés.
+- **H61 · Puente del mundo:** un tema de actualidad general cruzado con el dinero (P2/P3) supera la mediana más que uno
+  de finanzas personales sin puente.
+- **H62 · Inversión con enganche:** los de inversión (P1) contados con una historia o una cifra que sorprende superan a
+  los explicativos de inversión (CETES 141 fue explicativo con CTA).
+
 ### ESCALAR (hacer más, con variaciones)
 - **DESPEGA · RÉCORD (visto por Claude en Metricool el 6 dic a las 12:00; el Resultados de las 07:00 aún no tenía
   datos): W49-25 «Tía Chuy» (chat del grupo de la familia y el aguinaldo, México, 5 dic): 2.505 vistas en ≈1 día

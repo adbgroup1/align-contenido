@@ -1,6 +1,66 @@
 # Guía de ALIGN — la leen TODOS los agentes antes de trabajar
 
-*v5 · 6 dic 2026 · autonomía total: Andrés sale del circuito y no quedan cuotas*
+*v5 · 2 · 11 dic 2026 · español neutro, más mundo y más inversión, director de temas (sobre v5 · 6 dic, autonomía total)*
+
+## v5 · 2 · Español neutro, más mundo y más inversión, y un director de temas (11 dic): manda sobre todo lo de abajo que lo contradiga
+
+Andrés, 11 dic: **«Las finanzas al final son muy aburridas, entonces tenemos que hablar de más temas y relacionarlo
+un poco a las finanzas o inversiones. Las inversiones tienen más enganche e interés, así que hay que empezar a
+tocarlo más. El funnel del curso va a ser para México, pero los vídeos que sean en neutro. Quiero que el agente que
+haga los guiones tenga alguien que le diga el tema que debe seguir, puede ser también de cosas de actualidad, no solo
+en el mundo de inversiones sino el mundo general.»**
+
+**1 · Español neutro, siempre.** Se acaba el «cada vídeo elige su público» de v5 y la jerga de v4 · 2:
+- Voz, texto y personajes en **español latino neutro**, que entienda igual alguien de México, Colombia, Argentina o
+  España. Nada de «no manches», «neta», «lana», «chamba», «guay» o «pasta». Tuteo, sin «vosotros».
+- **Moneda:** dólares (US$) cuando haga falta una cifra genérica; si el dato es de un país, la moneda de ese país
+  con su equivalencia en dólares al lado. Nada de pesos o euros sin decir de dónde son.
+- **Datos:** de fuentes internacionales o del país que corresponda (Banco Mundial, FMI, OCDE, bancos centrales,
+  bolsas, empresas), siempre con fuente y fecha.
+- **Voz:** narradores con acento latino neutro. Producción hace el casting neutro en su próxima ejecución (buzón del
+  11 dic) y cambia la «rotacion» de `videos/voces.json`; la ganadora la deciden los datos, como siempre. Las voces
+  mexicanas quedan para un personaje que *sea* mexicano en la historia, no para narrar.
+- **Las series que funcionan siguen** (Tía Chuy, el de la oficina…), pero hablando en neutro.
+- **México sigue siendo el mercado del curso:** eso lo lleva Andrés por separado; el contenido no se adapta a México.
+
+**2 · Más mundo, más inversión, menos finanzas de manual.** Las finanzas personales «de libro» (presupuesto, ahorro,
+gastos hormiga) aburren. Desde hoy, el **puente**: se habla de lo que le interesa a la gente y se cruza con el dinero
+o la inversión. Los cuatro **pilares** (idea tomada de `marketingskills`, «content pillars»):
+
+| Pilar | Qué es | Ejemplos |
+|---|---|---|
+| **P1 · Inversión y mercados** | Bolsa, interés compuesto, índices, inflación contra ahorro, burbujas, crisis, «si hubieras invertido en…» | El S&P 500 en 30 años; qué es una burbuja con tulipanes y con IA |
+| **P2 · El mundo, con su lado de dinero** | Actualidad general (tecnología, IA, deporte, cine, música, política económica, catástrofes, récords) y cuánto dinero hay detrás | Cuánto cuesta un Mundial; qué pasó con la acción de X tras la noticia; el precio del oro esta semana |
+| **P3 · Empresas, marcas y famosos** | Cómo gana dinero una empresa, un deportista o un creador; las decisiones buenas y las ruinosas | Cómo gana dinero Netflix; el futbolista que invirtió y el que lo perdió todo |
+| **P4 · La vida con dinero** | La comedia del día a día (oficina, familia, pareja, amigos) con el dinero de fondo | Tía Chuy, el bono, el que organiza el regalo |
+
+- **Inversión: al menos la mitad de los vídeos la tocan** (P1, o P2/P3 con ángulo de inversión). Es lo que pide
+  Andrés y lo que más engancha. Siempre con los límites legales: concepto, nunca «compra X»; rentabilidades pasadas
+  con fecha y «no garantiza nada»; ejemplos futuros, «hipotético».
+- **P4 como mucho 2 de cada 7.** Las finanzas personales básicas sin puente, solo si el tablero dice que funcionan.
+- **Lo compartible antes que lo «educativo»** (`marketingskills`, «searchable vs shareable»): una idea nueva o a la
+  contra, una cifra que sorprende, algo del momento. Si nadie lo mandaría a un amigo, no entra.
+
+**3 · El Director de temas manda el tema; Ideas y el guionista eligen cómo contarlo.** El agente Temas pasa a ser el
+**Director de temas** (`align-temas`) y corre **cada día a las 09:30** (antes de la Semana de las 11:00 y de
+Producción). Cada día deja **`investigacion/PARRILLA.md`**: el **encargo** de los próximos 7 días, un tema por hueco
+de publicación (E-número), con pilar, tema, el puente al dinero, la fuente y por qué ahora. Incluye **actualidad del
+mundo**, no solo de inversiones ni de México.
+- **Ideas** escribe cada idea sobre un encargo de la parrilla (`ENCARGO: E-12`) y elige el formato en `RADAR.md`
+  (v5 · 1 sigue: el cómo sale de los virales de fuera; el qué, de la parrilla).
+- **El guionista** escribe sobre el encargo: no cambia de tema. Si el encargo no da para un buen vídeo, lo dice en la
+  nota y escribe la siguiente de la parrilla.
+- **El manager devuelve** el guion que no cite un encargo, que no esté en neutro o que no tenga puente al dinero.
+- **El carril exprés** (Investigación de tarde) sigue para lo que caduca en horas; lo apunta en la parrilla como
+  `E-X · exprés`.
+
+**4 · Herramientas nuevas (11 dic, a petición de Andrés):**
+- **remocn** (MIT): 900 piezas de Remotion (subtítulos karaoke, contadores, transiciones, fondos). Se instalan con
+  `node videos/scripts/remocn-add.mjs <nombre>` (`KIT.md`, «remocn»). Úsalas cuando ahorren trabajo o mejoren el
+  vídeo; nada de colorines: sus reglas de oficio están en `KIT.md`.
+- **26 fórmulas de gancho** en `investigacion/FORMULAS-HOOK.md` (de `instagram-agent-skill`, MIT): las lee Ganchos.
+  Su puntuador automático **no se usa**: solo entiende inglés (probado: puntuaba igual «Nadie te dice esto del
+  aguinaldo» que «Hola chicos, hoy les voy a hablar…»).
 
 ## v5 · 1 · Se aprende de fuera, no de nosotros (10 dic): manda sobre todo lo de abajo que lo contradiga
 
