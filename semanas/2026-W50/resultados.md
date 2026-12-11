@@ -28,3 +28,18 @@
 - **DESPEGA: parte 2 = 1.648 (6,5× la mediana fija 255; umbral 1.275).** 0,66× del original a la misma edad.
 - Sin datos aún (publicados 9 dic): Antojitos 13:30 (DgvVcKyBvl8), inflación 17:30 (Dgvw6pMSEbN), bono 21:30 (DgwMVXTxxFP). Se miran mañana.
 - YouTube por vídeo, seguidores ganados: sin dato.
+
+## Medida 11 dic 2026 (viernes) · Instagram Reels (Metricool, por reel)
+| ID | Subida (MX) | Vistas | Alcance | Coment. | Guard. | Comp. | Tiempo medio (s) | Pasa 3 s % |
+|---|---|---|---|---|---|---|---|---|
+| Bono / oficina (≈1,2 d) | 9 dic 21:30 | 583 | 401 | 1 | 1 | 0 | 12,4 | 53,8 |
+| Inflación 3,88 % exprés (≈1,7 d) | 9 dic 17:30 | 127 | 108 | 1 | 0 | 0 | 6,4 | 48,1 |
+| Quincena «Los Antojitos» (≈1,9 d) | 9 dic 13:30 | 137 | 121 | 1 | 0 | 0 | 7,7 | 60,5 |
+| W50-16 Tía Chuy parte 2 (≈2,4 d) | 8 dic 19:30 | 1.655 | 1.088 | 1 | 1 | 1 | 17,5 | 58,0 |
+| CETES $100 (≈2,6 d) | 8 dic 13:30 | 141 | 127 | 1 | 0 | 0 | 8,0 | 51,2 |
+| W49-25 Tía Chuy original | 5 dic 19:30 | 2.649 | 1.817 | 1 | 2 | 6 | 20,4 | 64,1 |
+
+- Mediana fija 255; móvil (10 últimas) 172,5. **Sin DESPEGA nuevo** (el de parte 2 sigue vigente, ya avisado). Objetivo 10.000: mejor 2.649 (26,5 %).
+- Bono: 2,3× la fija, mejor no-Tía-Chuy; retención baja. Inflación exprés: 0,50×, 48,1 %, la peor → MATAR.
+- **Sin datos aún (publicados 10 dic):** tanda 13:30 (Dgx6PMJAPsR), salario mínimo 17:30 (DgyVrD0PEWJ), «Usted sabía» Caso 4 21:30 (DgyxIBpBVq2). Programados 11 dic: dólar 13:30, tomate verde 19:30.
+- H41/H42: sin veredicto (21:30 y 17:30 con 1 caso). YouTube por vídeo y seguidores: sin dato.
