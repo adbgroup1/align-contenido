@@ -1,5 +1,5 @@
 // Alain, el narrador animado (personaje v2, caricatura 3D; elegido por Andrés el 11 dic 2026).
-// Imágenes en public/personaje/alain/: poses (habla, senala, sorpresa, piensa, celebra, encoge) y bocas de la pose
+// Imágenes en public/personaje/alain/: 19 poses (ver PoseAlain) y bocas de la pose
 // «habla» (boca-cerrada, boca-entre, boca-a, boca-o). Todas en lienzos del mismo tamaño con los pies abajo, así que
 // cambiar de pose o de boca no hace saltar al personaje.
 //
@@ -9,7 +9,12 @@ import React from "react";
 import { Img, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import type { Palabra } from "../kit";
 
-export type PoseAlain = "habla" | "senala" | "sorpresa" | "piensa" | "celebra" | "encoge";
+export type PoseAlain =
+  // de la hoja de 6 (más pequeñas: no pasar de alto ≈ 1100)
+  | "habla" | "senala" | "sorpresa" | "piensa" | "celebra" | "encoge"
+  // sueltas a tamaño completo (11 dic): sirven para planos grandes
+  | "sentado" | "caminando" | "billetes" | "pulgar" | "movil" | "idea" | "enfadado" | "triste"
+  | "carcajada" | "salta" | "brazos-cruzados" | "presenta" | "panico";
 type Boca = "boca-cerrada" | "boca-entre" | "boca-a" | "boca-o";
 
 const ruta = (n: string) => staticFile(`personaje/alain/${n}.png`);

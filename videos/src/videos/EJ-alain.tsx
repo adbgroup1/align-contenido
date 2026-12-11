@@ -17,8 +17,9 @@ const PLANOS: Plano[] = [
   { pose: "senala", frase: "hoy tendrías unos trescientos veinte.", dur: 75, cifra: true },
   { pose: "sorpresa", frase: "¡Más del triple!", dur: 45, cifra: true },
   { pose: "habla", frase: "Pero eso no es lo más loco…", dur: 70 },
-  { pose: "piensa", frase: "", dur: 40 },
-  { pose: "celebra", frase: "", dur: 50 },
+  { pose: "movil", frase: "", dur: 40 },
+  { pose: "panico", frase: "", dur: 40 },
+  { pose: "billetes", frase: "", dur: 50 },
 ];
 export const DURACION_EJALAIN = PLANOS.reduce((s, p) => s + p.dur, 0);
 

@@ -340,12 +340,16 @@ Personaje v2 (caricatura 3D) elegido por Andrés. Componente `Alain` en `src/est
 <Alain pose="habla" palabras={escena.palabras} alto={1000} x={-90} />
 ```
 
-- **Poses:** `habla` (con boca al ritmo de la voz), `senala`, `sorpresa`, `piensa`, `celebra`, `encoge`. Imágenes en
-  `public/personaje/alain/`, todas de 640×1000 con los pies a la misma altura: cambiar de pose no mueve el cuerpo.
+- **Poses (19):** `habla` (con boca al ritmo de la voz), `senala`, `sorpresa`, `piensa`, `celebra`, `encoge` (de una
+  hoja, más pequeñas) y, a tamaño completo, `sentado` (en taburete), `caminando` y `presenta` (de perfil/tres cuartos,
+  hacia la derecha; `espejo` para la izquierda), `billetes`, `pulgar` (guiño), `movil` (asombro mirando el móvil),
+  `idea`, `enfadado`, `triste` (bolsillo vacío), `carcajada`, `salta`, `brazos-cruzados`, `panico` (manos a la cabeza).
+  Imágenes en `public/personaje/alain/`, con el personaje del mismo alto y los pies abajo. Falta «corriendo».
+- **Más poses:** se piden en el chat de ChatGPT «Generar personaje animado de Alain», una por mensaje, con las mismas
+  reglas (lo hace Claude en el Mac; la nube no puede).
 - **Boca:** con `palabras` (los tiempos de cada palabra que devuelve `voz.mjs`, en segundos desde el inicio de la
   escena) alterna 4 bocas según las vocales; entre palabras, cerrada. Solo en la pose `habla`; las demás llevan su
   propia cara.
-- **Voz:** la clonada de Alain cuando llegue su audio. **Hasta que se avise, no se usa en vídeos publicados.**
-- Calidad: las poses salen de una hoja de 1536×1024 (escaladas ~1,8×). Si un plano lo lleva muy grande, pedir esa
-  pose suelta a tamaño completo en el chat de ChatGPT «Generar personaje animado de Alain».
+- **Voz:** clonada el 11 dic, `personajes.alain` en `voces.json` (`2MReRxwHryPADP3eO7Va`). Suena bien con
+  `eleven_v4` (en la web). **Hasta que se avise por el buzón, no se usa en vídeos publicados.**
 - Narra **bastante, no todos** los vídeos (Andrés, 11 dic). Venezolano con poco acento: encaja con el neutro.
