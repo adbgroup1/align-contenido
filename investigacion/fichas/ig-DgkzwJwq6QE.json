@@ -1,0 +1,48 @@
+{
+ "id": "ig-DgkzwJwq6QE",
+ "url": "https://www.instagram.com/reel/DgkzwJwq6QE/",
+ "enlace_original": "https://www.instagram.com/reel/DgkzwJwq6QE/",
+ "origen": "andres",
+ "fuente": "chrome",
+ "visto": true,
+ "visto_en": "Mac, Chrome de Andrés, 11 dic 2026 (10 fotogramas + pie; sin audio)",
+ "fecha_ficha": "2026-12-11",
+ "nota_andres": "sin nota: deciden los datos",
+ "tipo": "recomendacion",
+ "canal": "@modoexpertoia",
+ "titulo": "No subas ni un reel más sin estas 5 skills gratis de Claude",
+ "vistas": "sin dato (1.347 me gusta, 1.157 comentarios, 990 compartidos)",
+ "duracion_s": 56,
+ "nicho": "Herramientas de IA",
+ "formato": "lista con contador de colección: 5 casillas vacías que se llenan con cartas («0/5 instaladas»); cada skill sale como tarjeta de repositorio de GitHub con estrellas",
+ "hook": "0 s: «No subas ni un reel más sin estas 5 skills gratis de Claude» + 5 casillas vacías y el contador 0/5: promesa de lista y barra de progreso desde el primer fotograma",
+ "segundo_gancho": "3 s: las cartas vuelan a las casillas; cada una se tapa con «?» hasta que toca",
+ "escenas": [
+  "~9 s: 1/5 instagram-agent-skill: 13 skills para una cuenta de Instagram (26 fórmulas de hook puntuadas, investigación viral, revisor de pies, humanizador). Demo: terminal con `hookscore.py` que da 94.8 a su propio gancho",
+  "~23 s: 2/5 marketingskills (coreyhaines31): CRO, copywriting, SEO, analítica, crecimiento; la cifra de estrellas en grande (64.384)",
+  "~30 s: 3/5 skills oficiales de Remotion (remotion-dev/skills)",
+  "~38 s: 4/5 remocn: animaciones, transiciones, fondos y escenas listas para Remotion (cuadrícula de nombres: caption-karaoke, chat-gpt, bloom-ring, block-city…)",
+  "~46 s: 5/5 skill-creator de Anthropic: «haz una skill que escriba con mi voz»; fondo pasa a oscuro",
+  "~54 s: cierre: «Comenta INSTALA» + maqueta del DM con los 5 enlaces"
+ ],
+ "ritmo": "un elemento cada ~8 s; la cifra grande de estrellas como golpe en cada uno",
+ "cierre": "CTA de palabra clave por DM, con el DM ya dibujado (enseña la recompensa)",
+ "tipografia": "sans negra muy gruesa; palabra clave en dorado; subtítulo en píldora gris con la palabra actual en negro",
+ "color": "fondo hueso con píxeles grises; dorado y negro; el último pasa a fondo negro",
+ "camara": "plana, 2D; zooms a las tarjetas",
+ "sonido": {"voz": "sin dato (voz en off por los subtítulos)", "musica": "sin dato", "efectos_sonido": [], "mezcla": "sin dato"},
+ "herramienta": {
+  "nombre": "instagram-agent-skill, marketingskills, remotion-dev/skills, remocn, skill-creator",
+  "estado_en_ALIGN": "Remotion skills y skill-creator: ya instaladas. marketingskills: CRO y SEO, no aporta al contenido. instagram-agent-skill (MIT): su puntuador de hooks y el revisor de pies se solapan con align-hooks y el manager, pero pueden traer fórmulas nuevas. remocn (MIT, 2,1 mil estrellas): biblioteca de escenas y transiciones para Remotion que podría ahorrar a Producción construir estilos a mano.",
+  "decision": "Sin instalar: es código de terceros y entra en el repo y en la nube, así que se le pregunta a Andrés. Si dice que sí: revisar el código de remocn y del puntuador de hooks, y probarlos en una rutina de mantenimiento."
+ },
+ "por_que_funciona": "La colección vacía (0/5) es un bucle abierto que obliga a ver hasta el 5. Las estrellas de GitHub en cifra enorme dan autoridad. El DM dibujado al final hace que comentar parezca un trámite: 1.157 comentarios para 1.347 me gusta.",
+ "recetas_remotion": [
+  "barra de colección: N casillas vacías + contador «0/N» fijo arriba que avanza con cada elemento",
+  "cartas que vuelan a su casilla (spring) y «?» en las que faltan",
+  "cifra gigante con `CuentaAtras`/contador que sube hasta el número",
+  "cambio a fondo oscuro para el último elemento (el mejor)"
+ ],
+ "idea_para_ALIGN": "Formato «colecciónalas»: «No cobres tu aguinaldo sin estos 5 movimientos» o «5 apps del banco que deberías tener activadas», con casillas 0/5 que se llenan, cada elemento con una cifra gigante con fuente y el mejor al final en fondo oscuro. Sin CTA de palabra clave (no vendemos): cierre con PreguntaFinal o comentario fijado.",
+ "apto_align": true
+}

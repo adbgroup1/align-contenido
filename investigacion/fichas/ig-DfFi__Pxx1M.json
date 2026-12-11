@@ -1,0 +1,51 @@
+{
+ "id": "ig-DfFi__Pxx1M",
+ "url": "https://www.instagram.com/reel/DfFi__Pxx1M/",
+ "enlace_original": "https://www.instagram.com/reel/DfFi__Pxx1M/",
+ "origen": "andres",
+ "fuente": "chrome",
+ "visto": true,
+ "visto_en": "Mac, Chrome de Andrés, 11 dic 2026 (11 fotogramas + pie; sin audio)",
+ "fecha_ficha": "2026-12-11",
+ "nota_andres": "sin nota: deciden los datos",
+ "tipo": "inspiracion+recomendacion",
+ "canal": "@datosmotion (etiqueta «Contenido de IA»)",
+ "titulo": "¿Cómo se construye un vídeo que se ve hasta el final? Las 8 piezas, en una montaña rusa 3D",
+ "vistas": "sin dato (28,1 mil me gusta, 6.012 comentarios, 640 guardados, 19,3 mil compartidos)",
+ "duracion_s": 61,
+ "nicho": "Herramientas de IA / motion graphics",
+ "formato": "metáfora 3D continua: una montaña rusa low-poly cuyo recorrido es la estructura del vídeo; voz en off con subtítulo palabra a palabra",
+ "hook": "0 s: «¿Cómo… que… final?» sobre la vagoneta en lo alto de la primera bajada; la pregunta y el vértigo a la vez",
+ "segundo_gancho": "~10 s: el circuito entero visto desde arriba con 8 estaciones numeradas: promete un recorrido y lo enseña de golpe (bucle abierto: ¿qué es la 8?)",
+ "escenas": [
+  "0–3 s: vagoneta en la cima, cámara baja; plano general del circuito",
+  "~10 s: cenital con chapas numeradas 2→8; «Y la más importante no…»",
+  "~18 s: grúa coloca la pieza 2 sobre la vagoneta en un taller: «Luego, la introducción»",
+  "~26 s: bucle morado con la bombilla (idea) y la gente con los brazos arriba",
+  "~34 s: bucle grande: «…es lo más loco»; bombillas que se encienden",
+  "~42 s: «otro bucle y un último…», trofeo al final",
+  "~50 s: vagoneta en la vía verde final (pieza 8)",
+  "~57 s: el circuito se convierte en la pantalla de un móvil; la chapa «tú» en la meta",
+  "61 s: cierre: «el enlace de mi bio» con la tarjeta «Hazme un vídeo de las 8 piezas»"
+ ],
+ "ritmo": "plano continuo sin cortes duros: la cámara viaja por la misma maqueta; cambia de pieza cada 6–8 s",
+ "cierre": "el escenario 3D se encoge dentro de un móvil (bucle visual con el vídeo que estás viendo) + CTA de palabra clave «CARPETA»",
+ "tipografia": "subtítulo de 1–3 palabras, negro sobre fondo claro, la palabra clave en negrita o con recuadro de selección (como en un editor)",
+ "color": "blanco y gris claro de fondo; amarillo, morado, verde y rojo saturados para las vías y las chapas",
+ "camara": "dron que sigue a la vagoneta, cenitales de mapa, acercamientos a cada estación",
+ "sonido": {"voz": "sin dato (no se oye desde Claude); hay voz en off por los subtítulos", "musica": "sin dato", "efectos_sonido": [], "mezcla": "sin dato"},
+ "herramienta": {
+  "nombre": "«carpeta» de skills de Claude para motion graphics (no se dice cuál; se pide por DM con CARPETA)",
+  "estado_en_ALIGN": "No hace falta: el estilo `3d` del kit (@remotion/three) ya hace maquetas low-poly en la nube.",
+  "decision": "Se adopta el patrón, no la herramienta."
+ },
+ "por_que_funciona": "Una sola metáfora física para un proceso abstracto: el espectador va dentro de la vagoneta y quiere llegar a la estación 8. Los números en pantalla son un contador de progreso que retiene. Compartidos (19 mil) muy por encima de los guardados: se manda como «mira qué chulo».",
+ "recetas_remotion": [
+  "estilo `3d`: una maqueta única (circuito) y una cámara que la recorre por keyframes; nada de cortes",
+  "chapas numeradas tipo `Sello` que se iluminan al pasar",
+  "subtítulo cinético de 1–3 palabras con la palabra clave en recuadro de selección",
+  "cierre: zoom out hasta que la maqueta queda dentro de un marco de móvil"
+ ],
+ "idea_para_ALIGN": "«Tu dinero en una montaña rusa»: la vida de 1.000 pesos/euros invertidos a 30 años como un circuito 3D: bajadas = crisis (2008, 2020), bucles = interés compuesto, estaciones numeradas por década, la meta = cifra final hipotética. Otra variante: «las 7 estaciones de la quincena» (llega, renta, súper, antojo… y la vagoneta se queda sin vía). Contador de progreso visible para retener. Rentabilidades marcadas como hipotéticas.",
+ "apto_align": true
+}
