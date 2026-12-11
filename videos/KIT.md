@@ -331,3 +331,21 @@ node scripts/remocn-add.mjs number-wheel caption-karaoke   # copia a src/remocn/
 - **No usar** las piezas que imitan una marca real (`chat-gpt`, `claude-chat`, `claude-code`, `opencode`, `app-store-listing`…)
   como si fueran la app de verdad: para un chat usa nuestro estilo `chat`.
 - Para subir de versión: revisar el código nuevo y cambiar `REMOCN_COMMIT` en el script.
+
+## Alain, el narrador (11 dic 2026)
+
+Personaje v2 (caricatura 3D) elegido por Andrés. Componente `Alain` en `src/estilos/alain.tsx`; ejemplo `EJ-alain`.
+
+```tsx
+<Alain pose="habla" palabras={escena.palabras} alto={1000} x={-90} />
+```
+
+- **Poses:** `habla` (con boca al ritmo de la voz), `senala`, `sorpresa`, `piensa`, `celebra`, `encoge`. Imágenes en
+  `public/personaje/alain/`, todas de 640×1000 con los pies a la misma altura: cambiar de pose no mueve el cuerpo.
+- **Boca:** con `palabras` (los tiempos de cada palabra que devuelve `voz.mjs`, en segundos desde el inicio de la
+  escena) alterna 4 bocas según las vocales; entre palabras, cerrada. Solo en la pose `habla`; las demás llevan su
+  propia cara.
+- **Voz:** la clonada de Alain cuando llegue su audio. **Hasta que se avise, no se usa en vídeos publicados.**
+- Calidad: las poses salen de una hoja de 1536×1024 (escaladas ~1,8×). Si un plano lo lleva muy grande, pedir esa
+  pose suelta a tamaño completo en el chat de ChatGPT «Generar personaje animado de Alain».
+- Narra **bastante, no todos** los vídeos (Andrés, 11 dic). Venezolano con poco acento: encaja con el neutro.
