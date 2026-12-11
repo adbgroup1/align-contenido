@@ -1,6 +1,4 @@
 {
- "modelo": "eleven_v3",
- "voz": "2MReRxwHryPADP3eO7Va",
  "reparto": {
   "narrador": "alain"
  },
@@ -27,7 +25,7 @@
   },
   {
    "id": "top10",
-   "texto": "Las diez más grandes, juntas: treinta y nueve dólares."
+   "texto": "Las diez más grandes: treinta y nueve dólares."
   },
   {
    "id": "bucle2",
@@ -35,11 +33,11 @@
   },
   {
    "id": "resto",
-   "texto": "Parte tres: unos doce centavos cada una, en promedio. [laughs] Ni para un chicle."
+   "texto": "Parte tres: unos doce centavos cada una. [laughs] Ni para un chicle."
   },
   {
    "id": "remate",
-   "texto": "Tu fondo de quinientas baila al ritmo de diez. Así funciona."
+   "texto": "Tu fondo de quinientas baila al ritmo de diez."
   },
   {
    "id": "cierre",

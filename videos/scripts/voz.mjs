@@ -37,6 +37,8 @@ const guion = JSON.parse(readFileSync(join(dir, "guion.json"), "utf8"));
 const voces = existsSync("voces.json") ? JSON.parse(readFileSync("voces.json", "utf8")) : {};
 const elegirVoz = () => {
   if (guion.voz) return guion.voz;
+  const fijo = voces.personajes?.[guion.reparto?.narrador]?.id;
+  if (fijo) return fijo; // narrador con voz fija (p. ej. Alain): no entra en la rotación
   voces.asignadas ??= {};
   if (voces.asignadas[id]) return voces.asignadas[id];
   let rot = voces.principal?.ganadora ? [] : voces.rotacion ?? [];
@@ -54,7 +56,8 @@ const elegirVoz = () => {
 const VOICE_ID = elegirVoz();
 console.log(`Voz del narrador: ${VOICE_ID}`);
 const MODEL_ID = guion.modelo ?? voces.modelo ?? process.env.ELEVENLABS_MODEL_ID ?? "eleven_multilingual_v2";
-console.log(`Modelo: ${MODEL_ID}`);
+if (voces.personajes?.[guion.reparto?.narrador]?.modelo) console.log(`Narrador «${guion.reparto.narrador}»: modelo propio ${voces.personajes[guion.reparto.narrador].modelo}`);
+else console.log(`Modelo: ${MODEL_ID}`);
 const vozDe = (personaje) => {
   if (!personaje || personaje === "narrador") {
     // el narrador puede ser un voice_id, un rol de voces.json → «personajes» o «narrador»/«narradora» (= la rotación)
@@ -179,13 +182,13 @@ const elevenlabs = async (texto, anterior, siguiente, voiceId = VOICE_ID, modelo
   const j = await res.json();
   const al = j.alignment ?? j.normalized_alignment;
   const audio = Buffer.from(j.audio_base64, "base64");
-  if (al) return { audio, palabras: palabrasDesdeCaracteres(al) };
+  if (al) return { audio, palabras: palabrasDesdeCaracteres(al), tiempos: "elevenlabs" };
   // sin tiempos: alineación forzada; si también falla, se estiman por longitud de palabra
   try {
-    return { audio, palabras: await alinear(audio, sinEtiquetas(texto)) };
+    return { audio, palabras: await alinear(audio, sinEtiquetas(texto)), tiempos: "alineacion-forzada" };
   } catch (err) {
     console.warn(`Sin tiempos con ${modelo} (${err.message.slice(0, 100)}): tiempos estimados`);
-    return { audio, palabras: null };
+    return { audio, palabras: null, tiempos: "estimados" };
   }
 };
 
@@ -195,6 +198,8 @@ for (const [i, e] of guion.escenas.entries()) {
   const archivo = `${e.id}.${usarSay ? "wav" : "mp3"}`;
   const ruta = join(dir, archivo);
   let palabras;
+  let modeloUsado = usarSay ? "say" : MODEL_ID;
+  let tiempos = "estimados";
   const limpio = sinEtiquetas(e.texto);
   const personaje = e.personaje ?? "narrador";
   if (usarSay) {
@@ -209,6 +214,7 @@ for (const [i, e] of guion.escenas.entries()) {
     for (const [k, m] of modelos.entries()) {
       try {
         r = await elevenlabs(e.texto, guion.escenas[i - 1]?.texto, guion.escenas[i + 1]?.texto, vozDe(personaje), m, ajustesDe(personaje));
+        modeloUsado = m;
         if (k) console.warn(`${e.id}: hecho con ${m}`);
         break;
       } catch (err) {
@@ -218,15 +224,16 @@ for (const [i, e] of guion.escenas.entries()) {
     }
     writeFileSync(ruta, r.audio);
     palabras = r.palabras;
+    tiempos = r.tiempos;
   }
   const segundos = duracion(ruta);
-  escenas.push({ id: e.id, personaje, texto: limpio, archivo, segundos, palabras: palabras ?? palabrasEstimadas(limpio, segundos) });
-  console.log(`${e.id} (${personaje}): ${segundos.toFixed(2)} s`);
+  escenas.push({ id: e.id, personaje, voz: usarSay ? "say" : vozDe(personaje), modelo: modeloUsado, tiempos, texto: limpio, archivo, segundos, palabras: palabras ?? palabrasEstimadas(limpio, segundos) });
+  console.log(`${e.id} (${personaje}): ${segundos.toFixed(2)} s · ${modeloUsado} · tiempos ${tiempos}`);
 }
 
 writeFileSync(
   join(dir, "voz.json"),
-  JSON.stringify({ proveedor: usarSay ? "say (prueba)" : "elevenlabs", modelo: usarSay ? "say" : MODEL_ID, voz: usarSay ? "Paulina" : VOICE_ID, reparto: guion.reparto ?? null, escenas }, null, 1),
+  JSON.stringify({ proveedor: usarSay ? "say (prueba)" : "elevenlabs", modelo: usarSay ? "say" : [...new Set(escenas.map((x) => x.modelo))].join(" + "), voz: usarSay ? "Paulina" : [...new Set(escenas.map((x) => x.voz))].join(" + "), reparto: guion.reparto ?? null, escenas }, null, 1),
 );
 if (!existsSync(join(dir, "voz.json"))) process.exit(1);
 console.log(`Listo: ${join(dir, "voz.json")}`);

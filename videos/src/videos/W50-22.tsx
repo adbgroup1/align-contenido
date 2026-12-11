@@ -224,19 +224,28 @@ const Fuente: React.FC<{ t: number; desde: number; hasta: number }> = ({ t, desd
 };
 
 /* ---------- Toda la escena, continua ---------- */
-type Tramo = { id: string; poses: [number, PoseAlain][] }; // [segundo de la voz de esa escena, pose]
+// Poses atadas a palabras de la voz real (voz de Alain a velocidad normal, sin atempo):
+// número = segundo de la voz de esa escena; "ini:x" / "fin:x" = cuando empieza / acaba la palabra que empieza por x
+type Ancla = number | `${"ini" | "fin"}:${string}`;
+type Tramo = { id: string; poses: [Ancla, PoseAlain][] };
 const TRAMOS: Tramo[] = [
   { id: "hook", poses: [[0, "habla"]] },
-  { id: "promesa", poses: [[0, "habla"], [1.95, "carcajada"], [2.6, "habla"]] },
+  { id: "promesa", poses: [[0, "habla"], ["fin:centavos", "carcajada"], ["ini:ni", "habla"]] },
   { id: "regla", poses: [[0, "habla"]] },
-  { id: "nvidia", poses: [[0, "habla"], [3.25, "sorpresa"]] },
-  { id: "bucle1", poses: [[0, "habla"], [1.0, "piensa"], [2.15, "habla"]] },
-  { id: "top10", poses: [[0, "habla"], [4.15, "movil"]] },
-  { id: "bucle2", poses: [[0, "habla"], [1.85, "panico"], [2.9, "panico"]] },
-  { id: "resto", poses: [[0, "habla"], [4.85, "carcajada"], [5.7, "habla"], [7.0, "carcajada"]] },
-  { id: "remate", poses: [[0, "habla"], [4.85, "brazos-cruzados"]] },
-  { id: "cierre", poses: [[0, "habla"], [3.2, "pulgar"]] },
+  { id: "nvidia", poses: [[0, "habla"], ["fin:cuarenta", "sorpresa"]] },
+  { id: "bucle1", poses: [[0, "habla"], ["fin:sola", "piensa"], ["ini:espera", "habla"]] },
+  { id: "top10", poses: [[0, "habla"], ["fin:dólares", "movil"]] },
+  { id: "bucle2", poses: [[0, "habla"], ["fin:noventa", "panico"]] },
+  { id: "resto", poses: [[0, "habla"], ["fin:una", "carcajada"], ["ini:ni", "habla"], ["fin:chicle", "carcajada"]] },
+  { id: "remate", poses: [[0, "habla"], ["fin:diez", "brazos-cruzados"]] },
+  { id: "cierre", poses: [[0, "habla"], ["fin:diversificado", "pulgar"]] },
 ];
+const segAncla = (a: Ancla, palabras: Palabra[]) => {
+  if (typeof a === "number") return a;
+  const [lado, pre] = a.split(":");
+  const p = palabras.find((x) => x.t.replace(/[¡¿«»…!?:.,]/g, "").toLowerCase().startsWith(pre));
+  return p ? (lado === "ini" ? p.inicio : p.fin) : 0;
+};
 
 const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) => {
   const t = useSeg();
@@ -261,8 +270,12 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
   const ev = voz.escenas.find((e) => e.id === actual)!;
   const v0 = en(inicios, actual, 0);
   const tramo = TRAMOS.find((x) => x.id === actual)!;
-  const pose = [...tramo.poses].reverse().find(([s]) => t - v0 >= s / 1.08) // tiempos medidos a 1.0; la voz va a 1.08
-   ?.[1] ?? "habla";
+  // en la pausa antes de que arranque la voz de la escena, sigue la última pose de la anterior
+  const previo = TRAMOS[TRAMOS.indexOf(tramo) - 1];
+  const pose =
+    t < v0 && previo
+      ? previo.poses[previo.poses.length - 1][1]
+      : [...tramo.poses].reverse().find(([a]) => t - v0 >= segAncla(a, ev.palabras))?.[1] ?? "habla";
   const palabrasAbs = ev.palabras.map((p) => ({ ...p, inicio: p.inicio + v0, fin: p.fin + v0 }));
   const siguiente = ids[ids.indexOf(actual) + 1];
   const finEscena = siguiente ? inicios[siguiente].escena / fps : fin;

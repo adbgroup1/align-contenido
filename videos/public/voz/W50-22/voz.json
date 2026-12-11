@@ -1,6 +1,6 @@
 {
  "proveedor": "elevenlabs",
- "modelo": "eleven_v3",
+ "modelo": "eleven_v4",
  "voz": "2MReRxwHryPADP3eO7Va",
  "reparto": {
   "narrador": "alain"
@@ -9,583 +9,587 @@
   {
    "id": "hook",
    "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
    "texto": "Cien dólares en el S&P quinientos. ¿Cuánto le toca a cada empresa?",
    "archivo": "hook.mp3",
-   "segundos": 4.362449,
+   "segundos": 4.284082,
    "palabras": [
     {
      "t": "Cien",
-     "inicio": 0.167,
-     "fin": 0.222
+     "inicio": 0.16,
+     "fin": 0.32
     },
     {
      "t": "dólares",
-     "inicio": 0.271,
-     "fin": 0.667
+     "inicio": 0.4,
+     "fin": 0.8
     },
     {
      "t": "en",
-     "inicio": 0.766,
-     "fin": 0.963
+     "inicio": 0.84,
+     "fin": 0.88
     },
     {
      "t": "el",
-     "inicio": 0.988,
-     "fin": 1.037
+     "inicio": 0.96,
+     "fin": 1.04
     },
     {
      "t": "S&P",
-     "inicio": 1.148,
-     "fin": 1.407
+     "inicio": 1.12,
+     "fin": 1.52
     },
     {
      "t": "quinientos.",
-     "inicio": 1.432,
-     "fin": 2.407
+     "inicio": 1.6,
+     "fin": 2.4
     },
     {
      "t": "¿Cuánto",
-     "inicio": 2.611,
-     "fin": 3.037
+     "inicio": 2.64,
+     "fin": 2.933
     },
     {
      "t": "le",
-     "inicio": 3.062,
-     "fin": 3.111
+     "inicio": 2.987,
+     "fin": 3.04
     },
     {
      "t": "toca",
-     "inicio": 3.16,
-     "fin": 3.407
+     "inicio": 3.08,
+     "fin": 3.28
     },
     {
      "t": "a",
-     "inicio": 3.519,
-     "fin": 3.63
+     "inicio": 3.32,
+     "fin": 3.36
     },
     {
      "t": "cada",
-     "inicio": 3.674,
-     "fin": 3.852
+     "inicio": 3.44,
+     "fin": 3.52
     },
     {
      "t": "empresa?",
-     "inicio": 3.898,
-     "fin": 4.296
+     "inicio": 3.6,
+     "fin": 4.32
     }
    ]
   },
   {
    "id": "promesa",
    "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
    "texto": "Yo creía que veinte centavos. Ni cerca. Va en tres partes.",
    "archivo": "promesa.mp3",
-   "segundos": 5.537959,
+   "segundos": 5.485714,
    "palabras": [
     {
      "t": "Yo",
-     "inicio": 0.0,
-     "fin": 0.148
+     "inicio": 0,
+     "fin": 0.16
     },
     {
      "t": "creía",
-     "inicio": 0.204,
-     "fin": 0.519
+     "inicio": 0.24,
+     "fin": 0.56
     },
     {
      "t": "que",
-     "inicio": 0.556,
-     "fin": 0.667
+     "inicio": 0.64,
+     "fin": 0.72
     },
     {
      "t": "veinte",
-     "inicio": 0.692,
-     "fin": 0.889
+     "inicio": 0.88,
+     "fin": 1.12
     },
     {
      "t": "centavos.",
-     "inicio": 0.948,
-     "fin": 1.778
+     "inicio": 1.2,
+     "fin": 2.16
     },
     {
      "t": "Ni",
-     "inicio": 2.469,
-     "fin": 2.963
+     "inicio": 2.96,
+     "fin": 3.12
     },
     {
      "t": "cerca.",
-     "inicio": 3.049,
-     "fin": 4.0
+     "inicio": 3.2,
+     "fin": 3.76
     },
     {
      "t": "Va",
-     "inicio": 4.173,
-     "fin": 4.519
+     "inicio": 4.16,
+     "fin": 4.32
     },
     {
      "t": "en",
-     "inicio": 4.544,
-     "fin": 4.593
+     "inicio": 4.4,
+     "fin": 4.48
     },
     {
      "t": "tres",
-     "inicio": 4.622,
-     "fin": 4.741
+     "inicio": 4.56,
+     "fin": 4.72
     },
     {
      "t": "partes.",
-     "inicio": 4.836,
-     "fin": 5.481
+     "inicio": 4.8,
+     "fin": 5.52
     }
    ]
   },
   {
    "id": "regla",
    "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
    "texto": "Parte uno: se reparte según lo que vale cada empresa.",
    "archivo": "regla.mp3",
-   "segundos": 3.160816,
+   "segundos": 3.552653,
    "palabras": [
     {
      "t": "Parte",
-     "inicio": 0.0,
-     "fin": 0.333
+     "inicio": 0,
+     "fin": 0.32
     },
     {
      "t": "uno:",
-     "inicio": 0.361,
-     "fin": 1.037
+     "inicio": 0.4,
+     "fin": 1.12
     },
     {
      "t": "se",
-     "inicio": 1.062,
-     "fin": 1.111
+     "inicio": 1.2,
+     "fin": 1.28
     },
     {
      "t": "reparte",
-     "inicio": 1.167,
-     "fin": 1.63
+     "inicio": 1.36,
+     "fin": 1.76
     },
     {
      "t": "según",
-     "inicio": 1.692,
-     "fin": 2.0
+     "inicio": 1.88,
+     "fin": 2.08
     },
     {
      "t": "lo",
-     "inicio": 2.025,
-     "fin": 2.074
+     "inicio": 2.16,
+     "fin": 2.24
     },
     {
      "t": "que",
-     "inicio": 2.111,
-     "fin": 2.222
+     "inicio": 2.28,
+     "fin": 2.32
     },
     {
      "t": "vale",
-     "inicio": 2.252,
-     "fin": 2.37
+     "inicio": 2.4,
+     "fin": 2.56
     },
     {
      "t": "cada",
-     "inicio": 2.415,
-     "fin": 2.593
+     "inicio": 2.64,
+     "fin": 2.8
     },
     {
      "t": "empresa.",
-     "inicio": 2.648,
-     "fin": 3.111
+     "inicio": 3.08,
+     "fin": 3.6
     }
    ]
   },
   {
    "id": "nvidia",
    "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
    "texto": "Solo Nvidia se lleva seis dólares con cuarenta.",
    "archivo": "nvidia.mp3",
-   "segundos": 3.004082,
+   "segundos": 3.395918,
    "palabras": [
     {
      "t": "Solo",
-     "inicio": 0.187,
-     "fin": 0.222
+     "inicio": 0.16,
+     "fin": 0.32
     },
     {
      "t": "Nvidia",
-     "inicio": 0.306,
-     "fin": 0.815
+     "inicio": 0.4,
+     "fin": 0.88
     },
     {
      "t": "se",
-     "inicio": 0.914,
-     "fin": 1.111
+     "inicio": 0.96,
+     "fin": 1.04
     },
     {
      "t": "lleva",
-     "inicio": 1.156,
-     "fin": 1.407
+     "inicio": 1.093,
+     "fin": 1.36
     },
     {
      "t": "seis",
-     "inicio": 1.481,
-     "fin": 1.778
+     "inicio": 1.44,
+     "fin": 1.68
     },
     {
      "t": "dólares",
-     "inicio": 1.852,
-     "fin": 2.148
+     "inicio": 1.84,
+     "fin": 2.16
     },
     {
      "t": "con",
-     "inicio": 2.204,
-     "fin": 2.37
+     "inicio": 2.24,
+     "fin": 2.4
     },
     {
      "t": "cuarenta.",
-     "inicio": 2.419,
-     "fin": 2.963
+     "inicio": 2.48,
+     "fin": 3.36
     }
    ]
   },
   {
    "id": "bucle1",
    "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
    "texto": "Y es una sola… espera a la parte dos.",
    "archivo": "bucle1.mp3",
-   "segundos": 3.004082,
+   "segundos": 3.317551,
    "palabras": [
     {
      "t": "Y",
-     "inicio": 0.0,
-     "fin": 0.074
+     "inicio": 0,
+     "fin": 0.16
     },
     {
      "t": "es",
-     "inicio": 0.148,
-     "fin": 0.296
+     "inicio": 0.28,
+     "fin": 0.4
     },
     {
      "t": "una",
-     "inicio": 0.333,
-     "fin": 0.444
+     "inicio": 0.56,
+     "fin": 0.72
     },
     {
      "t": "sola…",
-     "inicio": 0.519,
-     "fin": 0.889
+     "inicio": 0.8,
+     "fin": 1.76
     },
     {
      "t": "espera",
-     "inicio": 1.047,
-     "fin": 2.0
+     "inicio": 1.96,
+     "fin": 2.24
     },
     {
      "t": "a",
-     "inicio": 2.074,
-     "fin": 2.148
+     "inicio": 2.28,
+     "fin": 2.32
     },
     {
      "t": "la",
-     "inicio": 2.173,
-     "fin": 2.222
+     "inicio": 2.36,
+     "fin": 2.4
     },
     {
      "t": "parte",
-     "inicio": 2.271,
-     "fin": 2.519
+     "inicio": 2.48,
+     "fin": 2.72
     },
     {
      "t": "dos.",
-     "inicio": 2.593,
-     "fin": 2.963
+     "inicio": 2.8,
+     "fin": 3.36
     }
    ]
   },
   {
    "id": "top10",
    "personaje": "narrador",
-   "texto": "Las diez más grandes, juntas: treinta y nueve dólares.",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Las diez más grandes: treinta y nueve dólares.",
    "archivo": "top10.mp3",
-   "segundos": 3.84,
+   "segundos": 3.004082,
    "palabras": [
     {
      "t": "Las",
-     "inicio": 0.0,
-     "fin": 0.148
+     "inicio": 0,
+     "fin": 0.24
     },
     {
      "t": "diez",
-     "inicio": 0.204,
-     "fin": 0.481
+     "inicio": 0.32,
+     "fin": 0.44
     },
     {
      "t": "más",
-     "inicio": 0.509,
-     "fin": 0.593
+     "inicio": 0.48,
+     "fin": 0.6
     },
     {
-     "t": "grandes,",
-     "inicio": 0.657,
-     "fin": 1.185
-    },
-    {
-     "t": "juntas:",
-     "inicio": 1.333,
-     "fin": 2.593
+     "t": "grandes:",
+     "inicio": 0.64,
+     "fin": 1.52
     },
     {
      "t": "treinta",
-     "inicio": 2.63,
-     "fin": 2.889
+     "inicio": 1.6,
+     "fin": 1.84
     },
     {
      "t": "y",
-     "inicio": 2.926,
-     "fin": 2.963
+     "inicio": 1.92,
+     "fin": 1.96
     },
     {
      "t": "nueve",
-     "inicio": 3.0,
-     "fin": 3.185
+     "inicio": 2,
+     "fin": 2.16
     },
     {
      "t": "dólares.",
-     "inicio": 3.234,
-     "fin": 3.778
+     "inicio": 2.32,
+     "fin": 3.04
     }
    ]
   },
   {
    "id": "bucle2",
    "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
    "texto": "¿Y las otras cuatrocientas noventa? Agárrate.",
    "archivo": "bucle2.mp3",
-   "segundos": 3.369796,
+   "segundos": 3.239184,
    "palabras": [
     {
      "t": "¿Y",
-     "inicio": 0.0,
-     "fin": 0.074
+     "inicio": 0,
+     "fin": 0.08
     },
     {
      "t": "las",
-     "inicio": 0.111,
-     "fin": 0.222
+     "inicio": 0.16,
+     "fin": 0.24
     },
     {
      "t": "otras",
-     "inicio": 0.259,
-     "fin": 0.444
+     "inicio": 0.32,
+     "fin": 0.56
     },
     {
      "t": "cuatrocientas",
-     "inicio": 0.497,
-     "fin": 1.111
+     "inicio": 0.6,
+     "fin": 1.12
     },
     {
      "t": "noventa?",
-     "inicio": 1.16,
-     "fin": 1.63
+     "inicio": 1.2,
+     "fin": 1.92
     },
     {
      "t": "Agárrate.",
-     "inicio": 2.722,
-     "fin": 3.34
+     "inicio": 2.24,
+     "fin": 3.28
     }
    ]
   },
   {
    "id": "resto",
    "personaje": "narrador",
-   "texto": "Parte tres: unos doce centavos cada una, en promedio. Ni para un chicle.",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Parte tres: unos doce centavos cada una. Ni para un chicle.",
    "archivo": "resto.mp3",
-   "segundos": 6.50449,
+   "segundos": 5.407347,
    "palabras": [
     {
      "t": "Parte",
-     "inicio": 0.0,
-     "fin": 0.296
+     "inicio": 0,
+     "fin": 0.28
     },
     {
      "t": "tres:",
-     "inicio": 0.37,
-     "fin": 0.889
+     "inicio": 0.32,
+     "fin": 1.12
     },
     {
      "t": "unos",
-     "inicio": 1.067,
-     "fin": 1.778
+     "inicio": 1.2,
+     "fin": 1.44
     },
     {
      "t": "doce",
-     "inicio": 1.877,
-     "fin": 2.259
+     "inicio": 1.52,
+     "fin": 1.68
     },
     {
      "t": "centavos",
-     "inicio": 2.296,
-     "fin": 2.667
+     "inicio": 1.76,
+     "fin": 2.24
     },
     {
      "t": "cada",
-     "inicio": 2.726,
-     "fin": 2.963
+     "inicio": 2.32,
+     "fin": 2.56
     },
     {
-     "t": "una,",
-     "inicio": 3.019,
-     "fin": 3.259
-    },
-    {
-     "t": "en",
-     "inicio": 3.382,
-     "fin": 3.63
-    },
-    {
-     "t": "promedio.",
-     "inicio": 3.689,
-     "fin": 4.444
+     "t": "una.",
+     "inicio": 2.64,
+     "fin": 3.12
     },
     {
      "t": "Ni",
-     "inicio": 5.284,
-     "fin": 5.556
+     "inicio": 4.08,
+     "fin": 4.16
     },
     {
      "t": "para",
-     "inicio": 5.585,
-     "fin": 5.704
+     "inicio": 4.24,
+     "fin": 4.48
     },
     {
      "t": "un",
-     "inicio": 5.753,
-     "fin": 5.852
+     "inicio": 4.56,
+     "fin": 4.64
     },
     {
      "t": "chicle.",
-     "inicio": 5.901,
-     "fin": 6.444
+     "inicio": 4.72,
+     "fin": 5.44
     }
    ]
   },
   {
    "id": "remate",
    "personaje": "narrador",
-   "texto": "Tu fondo de quinientas baila al ritmo de diez. Así funciona.",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Tu fondo de quinientas baila al ritmo de diez.",
    "archivo": "remate.mp3",
-   "segundos": 4.493061,
+   "segundos": 3.160816,
    "palabras": [
     {
      "t": "Tu",
-     "inicio": 0.0,
-     "fin": 0.074
+     "inicio": 0,
+     "fin": 0.16
     },
     {
      "t": "fondo",
-     "inicio": 0.136,
-     "fin": 0.444
+     "inicio": 0.2,
+     "fin": 0.4
     },
     {
      "t": "de",
-     "inicio": 0.469,
-     "fin": 0.519
+     "inicio": 0.48,
+     "fin": 0.56
     },
     {
      "t": "quinientas",
-     "inicio": 0.544,
-     "fin": 1.185
+     "inicio": 0.68,
+     "fin": 1.28
     },
     {
      "t": "baila",
-     "inicio": 1.333,
-     "fin": 2.074
+     "inicio": 1.44,
+     "fin": 1.76
     },
     {
      "t": "al",
-     "inicio": 2.148,
-     "fin": 2.296
+     "inicio": 1.84,
+     "fin": 1.92
     },
     {
      "t": "ritmo",
-     "inicio": 2.352,
-     "fin": 2.667
+     "inicio": 2,
+     "fin": 2.24
     },
     {
      "t": "de",
-     "inicio": 2.692,
-     "fin": 2.741
+     "inicio": 2.32,
+     "fin": 2.4
     },
     {
      "t": "diez.",
-     "inicio": 2.796,
-     "fin": 3.704
-    },
-    {
-     "t": "Así",
-     "inicio": 3.753,
-     "fin": 3.926
-    },
-    {
-     "t": "funciona.",
-     "inicio": 3.975,
-     "fin": 4.444
+     "inicio": 2.52,
+     "fin": 3.2
     }
    ]
   },
   {
    "id": "cierre",
    "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
    "texto": "Mándaselo al amigo que dice que está súper diversificado.",
    "archivo": "cierre.mp3",
-   "segundos": 2.951837,
+   "segundos": 3.395918,
    "palabras": [
     {
      "t": "Mándaselo",
-     "inicio": 0.0,
-     "fin": 0.444
+     "inicio": 0,
+     "fin": 0.56
     },
     {
      "t": "al",
-     "inicio": 0.469,
-     "fin": 0.519
+     "inicio": 0.6,
+     "fin": 0.64
     },
     {
      "t": "amigo",
-     "inicio": 0.568,
-     "fin": 0.815
+     "inicio": 0.72,
+     "fin": 1.04
     },
     {
      "t": "que",
-     "inicio": 0.852,
-     "fin": 0.963
+     "inicio": 1.12,
+     "fin": 1.2
     },
     {
      "t": "dice",
-     "inicio": 1.007,
-     "fin": 1.185
+     "inicio": 1.32,
+     "fin": 1.44
     },
     {
      "t": "que",
-     "inicio": 1.222,
-     "fin": 1.333
+     "inicio": 1.52,
+     "fin": 1.6
     },
     {
      "t": "está",
-     "inicio": 1.378,
-     "fin": 1.556
+     "inicio": 1.68,
+     "fin": 1.84
     },
     {
      "t": "súper",
-     "inicio": 1.667,
-     "fin": 2.0
+     "inicio": 2,
+     "fin": 2.32
     },
     {
      "t": "diversificado.",
-     "inicio": 2.053,
-     "fin": 2.889
+     "inicio": 2.4,
+     "fin": 3.36
     }
    ]
   }
- ],
- "nota": "Voz acelerada x1.08 con ffmpeg atempo (mismo tono) para quedar en ~45 s; originales de ElevenLabs a 1.0."
+ ]
 }
