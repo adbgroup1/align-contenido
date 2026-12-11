@@ -186,3 +186,5 @@
 | 1 dic | «Euros/España = MATAR» | RETIRADO | Tomasa 454 vistas (2,2×, 65,6 %) y Ana y Pablo 545 (2,6×, 66,1 %) frente a mediana 209; «4 fugas» (€) 1.472 |
 | 30 nov | CTA de guardar + lista (H3) | ESCALAR (indicio) | W49-01: 8 guardados (el resto de reels: 0–1), 1.470 vistas 7,3× mediana 201, 69,0 % pasa de 3 s |
 | 29 nov | H9 / personaje | ESCALAR (indicio fuerte) | W49-04: 1.409 vistas (7,7× mediana 182,5), 18,5 s, 68,8 % pasa de 3 s; W49-03 293 vistas, 68,1 % |
+
+- **Decisiones 11 dic (hora de México):** W50-21 EXPRÉS (Fed/dólar, H61, caduca 14 dic) hoy 17:30; tomate verde movido de 19:30 a 21:30 (separar ≥4 h; H41/H42: 3 publicaciones hoy); W50-22 (Alain narra, H65, inversión) 12 dic 19:30; W51-05 (frutinovela PARTE 1, H53) 17 dic 13:30; W51-03 (POV contador, H51) 18 dic 13:30. Cola cubierta hasta el 18 dic.
