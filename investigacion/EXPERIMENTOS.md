@@ -32,6 +32,11 @@
   de finanzas personales sin puente.
 - **H62 · Inversión con enganche:** los de inversión (P1) contados con una historia o una cifra que sorprende superan a
   los explicativos de inversión (CETES 141 fue explicativo con CTA).
+- **H63 · Las 8 piezas:** los guiones con la estructura de `GUIA.md` «v5 · 3» (promesa antes del s 5 y al menos un bucle
+  abierto) retienen más (% que pasa de 3 s y tiempo medio visto) que los anteriores al 11 dic. Fuente: reel de @datosmotion
+  (ficha `ig-DfFi__Pxx1M`, 19 mil compartidos). Se mide con `ESTRUCTURA:` del guion.
+- **H64 · Progreso visible:** con contador o estaciones numeradas en pantalla (`PROGRESO: sí`) el tiempo visto sube
+  frente a la misma estructura sin progreso.
 
 ### ESCALAR (hacer más, con variaciones)
 - **DESPEGA · RÉCORD (visto por Claude en Metricool el 6 dic a las 12:00; el Resultados de las 07:00 aún no tenía

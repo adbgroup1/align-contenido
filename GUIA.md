@@ -2,6 +2,40 @@
 
 *v5 · 2 · 11 dic 2026 · español neutro, más mundo y más inversión, director de temas (sobre v5 · 6 dic, autonomía total)*
 
+## v5 · 3 · La estructura de 8 piezas (11 dic): manda sobre cómo se ordena un guion
+
+Andrés, 11 dic, sobre el reel de @datosmotion (la montaña rusa, ficha `ig-DfFi__Pxx1M`): **«No solo quiero que
+tomemos la idea de vídeo llevada a ALIGN, sino que aprendamos la estructura que él dice; me parece muy útil aplicar
+este tipo de estructura de vídeos.»** El reel explica cómo se hace un vídeo corto que se ve hasta el final, y está
+hecho él mismo con esa estructura (19 mil compartidos). Desde hoy, **todo guion de reel se ordena en estas piezas**:
+
+| # | Pieza | Qué hace | Cómo se nota que está |
+|---|---|---|---|
+| 1 | **Gancho** | Rompe con lo que venían viendo y hace frenar el pulgar | Segundo 0: imagen o frase que no encaja con el scroll |
+| 2 | **Promesa** (introducción) | Dice qué se llevan si se quedan: «el cinturón» | Antes del segundo 5: «en 30 segundos vas a saber…», «hay 3 razones…», una cifra que se va a explicar |
+| 3 | **Cuerpo 1** | Algo útil o sorprendente que no sabían: se enciende la bombilla | Un dato, un giro o un chiste que se entiende solo |
+| 4 | **Bucle abierto** | **La pieza que de verdad atrapa:** una frase que deja una pregunta colgando («pero eso no es lo más loco», «y aquí viene lo raro», «espera a ver el tercero») | Se oye y se ve; la respuesta llega después |
+| 5 | **Cuerpo 2** | Cierra ese bucle y da la siguiente recompensa | |
+| 6 | **Bucle 2** | Otra pregunta colgando, más fuerte que la primera | |
+| 7 | **Cuerpo 3** | La mejor recompensa al final (la cifra, el giro, el remate) | Lo más fuerte va aquí, no al principio |
+| 8 | **Cierre** | A los que llegan (los más interesados) se les da el siguiente paso | CTA de crecimiento, pregunta, o el remate si `CTA: no`; siempre el aviso legal |
+
+- **Mismo orden siempre.** Si falta una, la gente se va a la mitad. **La más importante no es el gancho: es el bucle
+  abierto.** Un guion sin al menos un bucle abierto no está terminado.
+- **Versión corta (15–25 s):** gancho → promesa → cuerpo → bucle → cuerpo final → cierre (6 piezas; se juntan 5–7).
+  La versión larga de 8, cuando el tema da para 3 recompensas (listas, historias, «si hubieras invertido…»).
+- **Con la comedia (v4) no choca:** en un sketch, la promesa es la situación («mi tía descubrió la bolsa»), los
+  cuerpos son las risas y los bucles son «y ahí no acabó…». El remate va en la pieza 7.
+- **El progreso, visible cuando se pueda:** el reel numera sus estaciones (2…8) y el espectador quiere llegar a la
+  última. Un contador, unas chapas numeradas, una barra o «3 de 5» en pantalla es un bucle abierto que no necesita
+  voz. Y, si encaja, **una sola metáfora física** para todo el vídeo (una montaña rusa, una carretera, un edificio
+  que se construye), recorrida en plano continuo.
+- **El guiño final que sí se puede copiar como patrón:** revelar al final que el vídeo estaba hecho con lo que
+  contaba («¿te diste cuenta? llegaste hasta aquí»). Con moderación: como mucho 1 de cada 10.
+- **Cada fila del guion lleva su pieza en «Nota»** (`1 GANCHO`, `2 PROMESA`, `4 BUCLE`…). El manager lo comprueba.
+- Hipótesis **H63** (guiones con 8 piezas y 2 bucles frente a los de antes) y **H64** (progreso visible en pantalla)
+  en `EXPERIMENTOS.md`.
+
 ## v5 · 2 · Español neutro, más mundo y más inversión, y un director de temas (11 dic): manda sobre todo lo de abajo que lo contradiga
 
 Andrés, 11 dic: **«Las finanzas al final son muy aburridas, entonces tenemos que hablar de más temas y relacionarlo

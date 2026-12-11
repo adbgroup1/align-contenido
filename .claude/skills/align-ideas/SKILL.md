@@ -41,6 +41,13 @@ Andrés: «todos iguales», «solo explicativos», humor «lamentable». Desde a
   Resultados los cruce con las cifras; **no hay mínimos** (v5): lo decide `EXPERIMENTOS.md`.
 - **Las series cuentan:** si una idea es un capítulo (La Tarjeta, cap. 2…), dilo; las series ganan seguidores.
 
+
+## v5 · 3 (11 dic): piensa la idea en piezas
+
+Cada idea tiene que dar para la estructura de `GUIA.md`, «v5 · 3»: un gancho, una promesa, **al menos dos
+recompensas** y un bucle abierto entre ellas. Si solo hay un dato, no es una idea: es una frase. Si encaja, propón
+**una metáfora física única** y el **progreso visible** (estaciones, contador) como el reel de la montaña rusa.
+
 ## Lee primero, en este orden
 
 00. **`investigacion/RADAR.md`** y las fichas recientes (ver el aviso del 10 dic arriba): de ahí sale el **cómo**.

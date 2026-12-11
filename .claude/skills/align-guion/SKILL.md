@@ -36,6 +36,20 @@ Lee antes `CLAUDE.md`, `GUIA.md` («Para quién: México», «Límites legales»
   `videos/src/videos/W49-2*.tsx`): chat de la familia, telenovela «La Tarjeta», POV de la app del banco, matemáticas
   de quincena y noticiero de la quincena desaparecida.
 
+## Las 8 piezas (v5 · 3, 11 dic): el orden de todo reel
+
+Lee `GUIA.md`, «v5 · 3». Cada reel se escribe en este orden: **1 gancho → 2 promesa → 3 cuerpo → 4 bucle abierto →
+5 cuerpo → 6 bucle → 7 cuerpo final (lo más fuerte) → 8 cierre.** Corto (15–25 s): gancho, promesa, cuerpo, bucle,
+cuerpo final, cierre.
+- En la columna **«Nota»** de cada fila pon su pieza (`1 GANCHO`, `2 PROMESA`, `3 CUERPO`, `4 BUCLE`…), además de
+  `BROMA`, `GIRO`, etc.
+- **La promesa llega antes del segundo 5** y dice qué se llevan por quedarse.
+- **Al menos un bucle abierto** con frase propia (nunca copiada): deja una pregunta colgando y se responde después.
+  Lo mejor, en la pieza 7, nunca al principio.
+- Si se puede, **progreso visible** (contador, «2 de 3», estaciones numeradas) y **una sola metáfora** para todo el
+  vídeo. Apúntalo en las notas de producción.
+- Debajo de la tabla, `ESTRUCTURA: 8` o `ESTRUCTURA: 6` y `PROGRESO: sí/no` (para H63 y H64).
+
 ## El encargo manda (v5 · 2, 11 dic)
 
 - Cada guion se escribe sobre **un encargo de `investigacion/PARRILLA.md`** (`ENCARGO: E-n`, debajo de la tabla, junto
@@ -69,9 +83,11 @@ Lee antes `CLAUDE.md`, `GUIA.md` («Para quién: México», «Límites legales»
 
 | # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
 |---|---|---|---|---|---|
-| 1 | narrador | La frase que se oye desde el segundo 0, con etiquetas si actúa (números en letra) | … | … | GANCHO |
-| … | mama | `[sighs] Yo le dije que no saliera sola.` | … | … | BROMA · GIRO |
-| n | … | Remate o cierre | … + aviso legal pequeño | … | CIERRE |
+| 1 | narrador | La frase que se oye desde el segundo 0, con etiquetas si actúa (números en letra) | … | … | 1 GANCHO |
+| 2 | narrador | Qué se llevan si se quedan | … | … | 2 PROMESA |
+| … | mama | `[sighs] Yo le dije que no saliera sola.` | … | … | 3 CUERPO · BROMA |
+| … | narrador | «Pero eso no es lo más raro…» | … | … | 4 BUCLE |
+| n | … | Remate o cierre | … + aviso legal pequeño | … | 8 CIERRE |
 
 ## Guion de un carrusel
 

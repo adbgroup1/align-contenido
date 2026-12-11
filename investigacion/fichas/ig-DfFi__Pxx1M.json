@@ -5,7 +5,7 @@
  "origen": "andres",
  "fuente": "chrome",
  "visto": true,
- "visto_en": "Mac, Chrome de Andrés, 11 dic 2026 (11 fotogramas + pie; sin audio)",
+ "visto_en": "Mac, Chrome de Andrés, 11 dic 2026 (11 fotogramas + pie; sin audio); subtítulos leídos entero el 11 dic (fotograma cada 0,45 s)",
  "fecha_ficha": "2026-12-11",
  "nota_andres": "sin nota: deciden los datos",
  "tipo": "inspiracion+recomendacion",
@@ -33,7 +33,12 @@
  "tipografia": "subtítulo de 1–3 palabras, negro sobre fondo claro, la palabra clave en negrita o con recuadro de selección (como en un editor)",
  "color": "blanco y gris claro de fondo; amarillo, morado, verde y rojo saturados para las vías y las chapas",
  "camara": "dron que sigue a la vagoneta, cenitales de mapa, acercamientos a cada estación",
- "sonido": {"voz": "sin dato (no se oye desde Claude); hay voz en off por los subtítulos", "musica": "sin dato", "efectos_sonido": [], "mezcla": "sin dato"},
+ "sonido": {
+  "voz": "sin dato (no se oye desde Claude); hay voz en off por los subtítulos",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
  "herramienta": {
   "nombre": "«carpeta» de skills de Claude para motion graphics (no se dice cuál; se pide por DM con CARPETA)",
   "estado_en_ALIGN": "No hace falta: el estilo `3d` del kit (@remotion/three) ya hace maquetas low-poly en la nube.",
@@ -47,5 +52,21 @@
   "cierre: zoom out hasta que la maqueta queda dentro de un marco de móvil"
  ],
  "idea_para_ALIGN": "«Tu dinero en una montaña rusa»: la vida de 1.000 pesos/euros invertidos a 30 años como un circuito 3D: bajadas = crisis (2008, 2020), bucles = interés compuesto, estaciones numeradas por década, la meta = cifra final hipotética. Otra variante: «las 7 estaciones de la quincena» (llega, renta, súper, antojo… y la vagoneta se queda sin vía). Contador de progreso visible para retener. Rentabilidades marcadas como hipotéticas.",
- "apto_align": true
+ "apto_align": true,
+ "estructura": {
+  "resumen": "El reel enseña su propia estructura y está hecho con ella: 8 piezas en el mismo orden; si falta una, la gente se va a la mitad. Dice que la más importante no es el gancho sino el bucle abierto.",
+  "piezas": [
+   "1 gancho: algo que rompe con lo que venían viendo y hace frenar",
+   "2 introducción: qué se llevan si se quedan («se abrochan el cinturón»)",
+   "3 primer cuerpo: algo útil que no sabían (bombilla)",
+   "4 bucle abierto: una frase que deja una pregunta colgando; se quedan para ver cómo se cierra",
+   "5 segundo cuerpo",
+   "6 segundo bucle",
+   "7 último cuerpo",
+   "8 llamada a la acción: a los que llegan, los más interesados, el siguiente paso"
+  ],
+  "guiño_final": "~52 s: revela que el propio vídeo está hecho igual y que has llegado al final",
+  "tiempos": "gancho 0–3 s; promesa 3–9 s; anuncio «la más importante no es el gancho» 9–11 s; piezas cada 6–8 s; CTA 43–52 s; guiño 52–56 s; cierre 56–61 s",
+  "aplicado_en": "GUIA.md «v5 · 3» (11 dic); H63 y H64"
+ }
 }

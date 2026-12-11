@@ -4,6 +4,7 @@ import { EXTRA_W5105, W5105 } from "./videos/W51-05";
 import { InteresCompuesto } from "./InteresCompuesto";
 import { EJ3d } from "./videos/EJ-3d";
 import { DURACION_EJREMOCN, EJRemocn } from "./videos/EJ-remocn";
+import { DURACION_EJALAIN, EJAlain } from "./videos/EJ-alain";
 import { W4702 } from "./videos/W47-02";
 import { W4703 } from "./videos/W47-03";
 import { W4704 } from "./videos/W47-04";
@@ -649,6 +650,7 @@ export const RemotionRoot: React.FC = () => {
       />
       <Composition id="W49-11" component={W4911} durationInFrames={LAMINAS_W4911} fps={30} width={1080} height={1350} />
       <Composition id="EJ-3d" component={EJ3d} durationInFrames={180} fps={30} width={1080} height={1920} />
+      <Composition id="EJ-alain" component={EJAlain} durationInFrames={DURACION_EJALAIN} fps={30} width={1080} height={1920} />
       <Composition id="EJ-remocn" component={EJRemocn} durationInFrames={DURACION_EJREMOCN} fps={30} width={1080} height={1920} />
       <Composition
         id="W50-20"

@@ -45,6 +45,16 @@ Después lee:
 - Haz commit y push después de cada pieza, no al final, para no perder trabajo si la sesión se corta. Lo que no te dé
   tiempo a hacer se queda en `Revisión manager OK` para mañana.
 
+
+## v5 · 3 (11 dic): que la estructura se vea
+
+El guion marca sus piezas en «Nota» (`GUIA.md`, «v5 · 3»). Al montar:
+- **El bucle abierto también se ve**, no solo se oye: un rótulo, un «?» que queda en pantalla, una caja cerrada,
+  una estación que aún no se ha encendido.
+- Si el guion pide `PROGRESO: sí`, numera las recompensas en pantalla (chapas, «2 de 3», barra) y que el número
+  avance con cada pieza.
+- La pieza 7 es la más fuerte también en lo visual (la cifra grande, el impacto, el remate).
+
 ## v4 (27 nov): estilos, personajes y control de variedad
 
 - **El estilo y el cierre son los que pone el guion** (`ESTILO`, `CIERRE`). Usa la biblioteca `videos/src/estilos/`

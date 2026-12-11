@@ -43,6 +43,7 @@ hispano en general, España…; v5, «Público abierto»):
 | Aprendizaje | ¿Prueba una hipótesis clara del tablero? |
 | **Comedia** | Si quitas la lección, ¿sigue teniendo gracia? ¿Hay 2–3 risas? (Pista fuerte, no tope.) |
 | **Voz** | ¿Los personajes suenan creíbles para su público (jerga en su boca, etiquetas de actuación)? |
+| **Estructura** (v5 · 3) | ¿Están las piezas en orden (gancho, promesa antes del s 5, cuerpos, **al menos un bucle abierto**, lo mejor en la 7, cierre)? Si no hay bucle abierto o falta la promesa, **devuélvelo o arréglalo tú**: no pasa de 7. |
 | **Distinto** | ¿Aporta algo frente a los últimos vídeos? Repetir lo que despega está bien. (Sin topes desde el 6 dic.) |
 
 ### 3 · Bucle de mejora

@@ -13,6 +13,11 @@ description: Agente 3 de ALIGN. Escribe varios ganchos por idea (en español lat
 Lee antes `CLAUDE.md`, `GUIA.md` («Para quién: México» y «Lo que sabemos hoy»), `investigacion/EXPERIMENTOS.md` y
 `semanas/<semana>/ideas.md` (solo la tanda de hoy) y `investigacion/FORMULAS-HOOK.md` (26 fórmulas de gancho: de cada idea, prueba al menos 2 fórmulas distintas y di cuál usas).
 
+
+**v5 · 3 (11 dic):** el gancho es la pieza 1 de 8 (`GUIA.md`, «v5 · 3»). Con cada gancho escribe también su
+**promesa** (pieza 2, antes del segundo 5: qué se llevan si se quedan) y **un bucle abierto** para la mitad del
+vídeo. El gancho que no deja una promesa clara pierde frente al que sí.
+
 ## Qué produces
 
 Escribe (o amplía con «Tanda 2») `semanas/<semana>/hooks.md`. Por cada idea:
