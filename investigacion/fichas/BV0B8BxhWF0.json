@@ -1,0 +1,97 @@
+{
+  "id": "BV0B8BxhWF0",
+  "url": "https://www.youtube.com/shorts/BV0B8BxhWF0",
+  "fuente": "gemini",
+  "modelo": "gemini-flash-lite-latest",
+  "titulo": "What's the craziest thing that's ever happened in your family group chat?",
+  "canal": "Luffy ",
+  "vistas": 185183,
+  "ratio": 21.8,
+  "duracion_s": 74,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales y anécdotas familiares humorísticas",
+  "hook": {
+    "texto_y_visual_0_3s": "Pregunta en Twitter sobre la locura familiar y un vídeo ASMR de comida.",
+    "tecnica": "Curiosidad extrema + visual satisfactorio simultáneo",
+    "por_que_engancha": "Combina una premisa narrativa muy relatable con un estímulo visual que retiene la atención instantáneamente."
+  },
+  "segundo_gancho": "A los 14 segundos explica el pánico masivo en el chat familiar por un mensaje críptico.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 15,
+      "que_se_ve": "Captura de tweet y vídeos ASMR de manualidades y cocina.",
+      "tecnica_visual": "Pantalla dividida con texto grande centrado y vídeos en bucle de fondo."
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 45,
+      "que_se_ve": "Desarrollo de la anécdota de la abuela y la llegada de todos a la casa.",
+      "tecnica_visual": "Cortes rápidos de cocina y manualidades en primer plano."
+    },
+    {
+      "desde_s": 45,
+      "hasta_s": 74,
+      "que_se_ve": "Resolución de la falsa emergencia y el nuevo hábito familiar.",
+      "tecnica_visual": "Secuencia acelerada de procesos manuales y artesanales."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 74,
+    "segundos_por_plano_medio": 1,
+    "comentario": "Ritmo frenético de un corte por segundo exacto para mantener la retención al máximo."
+  },
+  "momento_wow": {
+    "segundo": 39,
+    "que_pasa": "La abuela esperando con cronómetro y nombre en las sillas tras una falsa emergencia."
+  },
+  "cierre": {
+    "tipo": "Reflexión final humorística",
+    "hace_bucle": true,
+    "cta": "No hay CTA explícita, se basa en la viralidad y retención orgánica."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold con borde oscuro",
+    "animacion": "Palabra por palabra central en pantalla",
+    "subtitulos": "Dinámicos y de gran tamaño"
+  },
+  "color_y_luz": "Colores muy saturados y brillantes en los fondos de cocina y manualidades.",
+  "camara_y_transiciones": [
+    "Cortes directos sin transiciones elaboradas",
+    "Planos cenitales y macros constantes"
+  ],
+  "efectos": [
+    "Zoom in sutil en texto",
+    "Efecto ASMR visual en cada cambio de plano"
+  ],
+  "graficos_y_datos": "Tweet embebido al inicio",
+  "sonido": {
+    "voz": "Narración en off con tono de storytelling cómico",
+    "musica": "Lo-fi relajante de fondo",
+    "efectos_sonido": [
+      "Clicks",
+      "Sonidos ASMR de corte y cocina"
+    ],
+    "mezcla": "Voz alta y clara sobre música y efectos"
+  },
+  "que_lo_hace_premium": [
+    "Sincronización perfecta entre la narración y los estímulos visuales ASMR",
+    "Edición extremadamente dinámica con cortes al ritmo de la voz"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Texto centralizado palabra por palabra",
+      "como_hacerlo_en_codigo": "Usar useCurrentFrame() para calcular el índice de la palabra activa en un array de strings y renderizar con escala elástica usando spring()."
+    },
+    {
+      "tecnica": "Split-screen con tuit superior",
+      "como_hacerlo_en_codigo": "Contenedor flex column con AbsoluteFill para el tuit arriba y video de fondo abajo animado con opacity y transform."
+    }
+  ],
+  "idea_para_ALIGN": "Aplicar esta estructura de storytelling de anécdotas familiares con fondo ASMR para explicar conceptos complejos de presupuestos o ahorro en formato vertical.",
+  "mecanismo_humor": "historia de chat familiar con falsa emergencia (la abuela con cronómetro)",
+  "estilo_visual": "tuit/Reddit story sobre fondo ASMR de comida (split)",
+  "jerga": "ninguna (inglés)",
+  "fecha_ficha": "2026-12-11"
+}

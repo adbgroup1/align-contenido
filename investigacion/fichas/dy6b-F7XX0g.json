@@ -1,0 +1,123 @@
+{
+  "id": "dy6b-F7XX0g",
+  "url": "https://www.youtube.com/shorts/dy6b-F7XX0g",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "La tía en la cena de Navidad 🎄😂 #shorts",
+  "canal": "La Neta en Monitos",
+  "vistas": 4079,
+  "ratio": 453.2,
+  "duracion_s": 27,
+  "formato": "motion sin cara",
+  "nicho": "Humor y cultura popular",
+  "hook": {
+    "texto_y_visual_0_3s": "Stickman con icono de árbol y texto 'Navidad en México'.",
+    "tecnica": "Identificación cultural e interacción de personajes minimalistas.",
+    "por_que_engancha": "Plantea una situación familiar cotidiana y cómica en fiestas."
+  },
+  "segundo_gancho": "La tía haciendo preguntas incómodas sobre peso y pareja.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Introducción de la cena navideña y la tía.",
+      "tecnica_visual": "Fondo amarillo pastel y pop de emojis sobre personajes."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 8,
+      "que_se_ve": "La tía cuestionando el peso y la pareja.",
+      "tecnica_visual": "Cambio a fondo azul y animación de anillo/emoji."
+    },
+    {
+      "desde_s": 8,
+      "hasta_s": 12,
+      "que_se_ve": "Excusa #1: Enfoque en los estudios.",
+      "tecnica_visual": "Fondo rosa y aparición de etiqueta superior."
+    },
+    {
+      "desde_s": 12,
+      "hasta_s": 16,
+      "que_se_ve": "Comparación con 'El Primo Perfecto'.",
+      "tecnica_visual": "Fondo verde e iconos secuenciales de casa y perro."
+    },
+    {
+      "desde_s": 16,
+      "hasta_s": 19,
+      "que_se_ve": "Contraataque revelando la edad del primo.",
+      "tecnica_visual": "Fondo morado y efecto visual de fuego."
+    },
+    {
+      "desde_s": 19,
+      "hasta_s": 23,
+      "que_se_ve": "Cambio de tema ofreciendo pozole.",
+      "tecnica_visual": "Fondo crema e icono de olla de pozole."
+    },
+    {
+      "desde_s": 23,
+      "hasta_s": 27,
+      "que_se_ve": "Llamado a la acción para etiquetar.",
+      "tecnica_visual": "Personaje señalando con la mano hacia abajo."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 7,
+    "segundos_por_plano_medio": 3.8,
+    "comentario": "Dinámico y rápido, marcado por remates cómicos y cambios de color."
+  },
+  "momento_wow": {
+    "segundo": 17,
+    "que_pasa": "Aparición de fuego al lanzar el contraataque contra la tía."
+  },
+  "cierre": {
+    "tipo": "CTA de interacción",
+    "hace_bucle": false,
+    "cta": "Etiqueta a la tía que te hace esto"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold dentro de cajas rectangulares coloridas.",
+    "animacion": "Aparición tipo pop en sincronía con el audio.",
+    "subtitulos": "Texto resaltado con palabras clave en colores contrastantes."
+  },
+  "color_y_luz": "Paleta pastel variada que cambia en cada escena para marcar transición.",
+  "camara_y_transiciones": [
+    "Cortes directos por cambio de tema",
+    "Transiciones por cambio de fondo"
+  ],
+  "efectos": [
+    "Emojis animados emergentes",
+    "Cajas de texto dinámicas",
+    "Partículas de fuego"
+  ],
+  "graficos_y_datos": "Ilustraciones vectoriales ultra simples estilo stickman con iconografía emoji.",
+  "sonido": {
+    "voz": "Doblaje de voces actuadas con modulación cómica.",
+    "musica": "Pista alegre y ligera en segundo plano.",
+    "efectos_sonido": [
+      "Pops de aparición de elementos",
+      "Efecto de fuego"
+    ],
+    "mezcla": "Voz prominente con efectos puntuales marcando chistes."
+  },
+  "que_lo_hace_premium": [
+    "Estilo gráfico limpio y coherente",
+    "Ritmo de subtitulado perfectamente sincronizado",
+    "Uso efectivo del color para separar bloques narrativos"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Pop-in de emojis con rebote",
+      "como_hacerlo_en_codigo": "Calcular escala usando `spring(frame, fps, {config: {damping: 12}})` sobre la posición Y del personaje."
+    },
+    {
+      "tecnica": "Cambio de fondo temático",
+      "como_hacerlo_en_codigo": "Interpolar color de fondo en la propiedad `backgroundColor` mediante `interpolateColors` al cambiar de sección."
+    }
+  ],
+  "idea_para_ALIGN": "Recrear la escena familiar pero respondiendo a la tía sobre finanzas: '¿Y el ahorro/inversión para cuándo?' utilizando gráficos de dinero e interés compuesto.",
+  "mecanismo_humor": "personaje tipo (la tía de las preguntas incómodas) + contraataque",
+  "estilo_visual": "stickman minimalista 2D",
+  "jerga": "«Navidad en México»; neutro-mexicano",
+  "fecha_ficha": "2026-12-11"
+}

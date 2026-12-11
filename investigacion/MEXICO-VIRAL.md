@@ -156,6 +156,18 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
 - **La línea grosera citable** (OD1QQ6sOfvI, 156 mil, 3,9 % de likes): los comentarios top repiten el remate
   («Resumen: ALV»). Para nosotros, sin groserías fuertes: una línea final corta y citable.
 
+### Aprendido en la ronda del 11 dic, noche (25 fichas, **las 25 vistas por Gemini**)
+- **La animación doblada con «wey» funciona larga** (Black Bodoke 541 y 291 mil, ¡Ay, Juanito! 572 mil, No es normal
+  195 mil): 70–120 s, pero cortan cada 2–3 s. Se arranca en pleno pánico, con el personaje hablando a cámara: «¡NO SACASTE EL POLLO, WEY!», «¡te está entrando una llamada,
+  wey!». El «wey» va en el grito, no de relleno (fichas 6Pa0z5LJxFo, Wa0ltH1NcYE).
+- **Personajes tipo nuevos:** el **vecino vivales que organiza la posada** y cobra «mil pesos por cabeza» (5ipmGeNAoFk,
+  915 mil); el **estafador «tío del gabacho»** que acaba dándote lana porque tu saldo da pena (6Pa0z5LJxFo); la **tía de
+  la cena** de las preguntas incómodas (dy6b-F7XX0g); la **mamá de los ojos rojos** con la chancla teledirigida (ZOxUEmcRKUE).
+- **Frases de mamá que todos reconocen** (ZOxUEmcRKUE, V8EhV-zCLdY): «la frase que más miedo te daba» y «¿cuánto es 7×8?»; en dinero: «¿y el
+  ahorro pa' cuándo?», «¿otra vez sin lana?».
+- **Detalles de época que disparan la nostalgia** (fzump98LY_k, 758 mil): «noche de quincena», el menú de imán del
+  refri, la Valentina. El detalle concreto vale más que el dato.
+
 ## C. Personajes tipo mexicanos reutilizables
 
 Hay que hacerlos **serie**: siempre el mismo diseño, la misma voz y sus frases propias. Las frases de abajo son

@@ -1,0 +1,120 @@
+{
+  "id": "l--OwGwASEc",
+  "url": "https://www.youtube.com/shorts/l--OwGwASEc",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "Can you unsend a photo from the family group chat? #shorts",
+  "canal": "Semigenius",
+  "vistas": 2136639,
+  "ratio": 9.6,
+  "duracion_s": 27,
+  "formato": "motion sin cara",
+  "nicho": "Humor / Animación 3D absurda",
+  "hook": {
+    "texto_y_visual_0_3s": "Personaje 3D low poly sorprendido diciendo que mandaste una foto íntima por error al chat familiar",
+    "tecnica": "Problema escandaloso planteado de inmediato en el segundo 0",
+    "por_que_engancha": "Genera curiosidad instantánea y empatía por la situación vergonzosa"
+  },
+  "segundo_gancho": "El giro constante de situaciones cada vez más absurdas para evitar que la abuela envíe la foto",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Primer plano del personaje preocupado hablando a cámara",
+      "tecnica_visual": "Zoom in rápido con subtítulos dinámicos"
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 6,
+      "que_se_ve": "El personaje sale corriendo en toalla hacia la casa de la abuela",
+      "tecnica_visual": "Plano general lateral con movimiento rápido"
+    },
+    {
+      "desde_s": 6,
+      "hasta_s": 10,
+      "que_se_ve": "La toalla sale volando frente a los vecinos y entra por la ventana",
+      "tecnica_visual": "Acción caótica con saltos de plano rápidos"
+    },
+    {
+      "desde_s": 10,
+      "hasta_s": 15,
+      "que_se_ve": "Intenta quitarle el teléfono a la abuela y termina tirándolo a la pecera",
+      "tecnica_visual": "Cambios de plano interior habitación con humor visual"
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 21,
+      "que_se_ve": "Vuela en avioneta, perfora una nube de tormenta y cae un rayo",
+      "tecnica_visual": "Escena de acción exagerada en el cielo"
+    },
+    {
+      "desde_s": 21,
+      "hasta_s": 27,
+      "que_se_ve": "Cae calcinado frente a la abuela, que termina enviando la foto al grupo",
+      "tecnica_visual": "Desenlace cómico con cierre rápido"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 12,
+    "segundos_por_plano_medio": 2.2,
+    "comentario": "Ritmo frenético y constante que no permite un segundo de aburrimiento"
+  },
+  "momento_wow": {
+    "segundo": 20,
+    "que_pasa": "El personaje golpea una nube con un plumero y se convierte en un trueno gigante"
+  },
+  "cierre": {
+    "tipo": "Remate cómico",
+    "hace_bucle": false,
+    "cta": "Ninguna"
+  },
+  "tipografia": {
+    "estilo": "Bold sans-serif en mayúsculas estilo meme",
+    "animacion": "Aparece palabra por palabra con escala y rebote",
+    "subtitulos": "Palabra clave resaltada en color brillante"
+  },
+  "color_y_luz": "Paleta pastel brillante con iluminación cenital limpia y estilo 3D minimalista",
+  "camara_y_transiciones": [
+    "Cortes directos rápidos",
+    "Zooms in agresivos",
+    "Panorámicas laterales de seguimiento"
+  ],
+  "efectos": [
+    "Partículas de agua",
+    "Efecto de rayo y humo",
+    "Burbujas de chat flotantes"
+  ],
+  "graficos_y_datos": "Interfaz flotante de chat con burbujas de escritura animadas",
+  "sonido": {
+    "voz": "Narración masculina rápida, expresiva y cómica con tono de urgencia",
+    "musica": "Beat de fondo instrumental dinámico y cómico",
+    "efectos_sonido": [
+      "Silbidos de viento",
+      "Golpes secos",
+      "Sonido de trueno",
+      "Burbujas"
+    ],
+    "mezcla": "Efectos y voz muy destacados sobre la música para máxima claridad"
+  },
+  "que_lo_hace_premium": [
+    "Animación 3D fluida y expresiva con estilo propio",
+    "Narrativa altamente absurda pero coherente",
+    "Sincronización perfecta entre efectos de sonido y acciones visuales"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado",
+      "como_hacerlo_en_codigo": "Usar useCurrentFrame() para calcular el tiempo de cada palabra y aplicar scale y color condicional con CSS."
+    },
+    {
+      "tecnica": "Burbuja de chat animada con puntos suspensivos",
+      "como_hacerlo_en_codigo": "Crear un componente SVG con animación de opacidad escalonada usando interpolate en Remotion."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar esta narrativa de 'solución absurda a un problema financiero cotidiano' usando los mismos gráficos 3D low poly.",
+  "mecanismo_humor": "escalada absurda de soluciones a un pánico del chat familiar",
+  "estilo_visual": "3d low-poly con narrador rápido",
+  "jerga": "ninguna (inglés)",
+  "fecha_ficha": "2026-12-11"
+}

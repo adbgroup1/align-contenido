@@ -1,0 +1,117 @@
+{
+  "id": "B66XDn7dG1k",
+  "url": "https://www.youtube.com/shorts/B66XDn7dG1k",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "Sheru Bought the ENTIRE Cinema Hall After Being Insulted! 😂🦁 | Sheru Bhai  #Shorts #shortsfeed",
+  "canal": "Moon Animation ",
+  "vistas": 1241196,
+  "ratio": 100.1,
+  "duracion_s": 65,
+  "formato": "otro",
+  "nicho": "Animación IA / Storytelling de ficción",
+  "hook": {
+    "texto_y_visual_0_3s": "Cachorro de león pide ir al cine a su padre, un león magnate en traje blanco dentro de un palacio.",
+    "tecnica": "Contraste de escala y opulencia inmediata",
+    "por_que_engancha": "Presenta personajes antropomórficos hiperrealistas de estatus extremo y curiosidad narrativa."
+  },
+  "segundo_gancho": "A los 10s el león rechaza el coche y pide el helicóptero solo para ir al cine.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 10,
+      "que_se_ve": "Mansión de lujo: cachorro león conversa con su padre millonario.",
+      "tecnica_visual": "Plano medio con iluminación cinematográfica y detalles dorados."
+    },
+    {
+      "desde_s": 10,
+      "hasta_s": 20,
+      "que_se_ve": "Explanada con helicóptero; el león da órdenes a su chofer tigre.",
+      "tecnica_visual": "Cámara en movimiento exterior, personajes en escala de poder."
+    },
+    {
+      "desde_s": 20,
+      "hasta_s": 39,
+      "que_se_ve": "Taquilla de cine: taquillero zorro es insolente y el león se enfurece.",
+      "tecnica_visual": "Plano contraplano tenso con expresiones dramáticas generadas por IA."
+    },
+    {
+      "desde_s": 39,
+      "hasta_s": 49,
+      "que_se_ve": "Despacho del gerente lobo; el león firma la compra de todo el cine.",
+      "tecnica_visual": "Composición de autoridad, firma de documentos en primer plano."
+    },
+    {
+      "desde_s": 49,
+      "hasta_s": 55,
+      "que_se_ve": "Sala de cine privada: el zorro le sirve palomitas humillado mientras ríen.",
+      "tecnica_visual": "Iluminación teatral cálida con contraste de actitudes."
+    },
+    {
+      "desde_s": 55,
+      "hasta_s": 65,
+      "que_se_ve": "Montaje 'sigma/flex' de planos del león con gafas, coches y mansiones.",
+      "tecnica_visual": "Cortes al ritmo de la música, flashes y zooms agresivos."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 22,
+    "segundos_por_plano_medio": 2.9,
+    "comentario": "Narrativa pausada de diálogo que detona en un montaje ultrarrápido al final para retener dopamina."
+  },
+  "momento_wow": {
+    "segundo": 43,
+    "que_pasa": "El león estrella el contrato sobre el escritorio para comprar el edificio entero."
+  },
+  "cierre": {
+    "tipo": "Edit musical de estatus (sigma edit)",
+    "hace_bucle": false,
+    "cta": "Sin CTA explícito, busca compartir por sorpresa y humor exagerado"
+  },
+  "tipografia": {
+    "estilo": "Sin subtítulos en la narrativa; texto de marca de agua mínimo al final",
+    "animacion": "Nula",
+    "subtitulos": "No incluye subtítulos integrados"
+  },
+  "color_y_luz": "Paleta cálida, dorados y blancos pulcros transmitiendo riqueza extrema.",
+  "camara_y_transiciones": [
+    "Cortes limpios en la fase narrativa",
+    "Zooms digitales rápidos y cortes por beat en el clímax"
+  ],
+  "efectos": [
+    "Lip-sync IA sobre modelos 3D hiperrealistas",
+    "Flashes de brillo y transiciones tipo whip pan al final"
+  ],
+  "graficos_y_datos": "No utiliza motion graphics informativos, solo elementos narrativos (contrato de compra).",
+  "sonido": {
+    "voz": "Doblaje multi-personaje con modulación expresiva",
+    "musica": "Banda sonora orquestal de tensión que cambia a beat urbano/drill acelerado",
+    "efectos_sonido": [
+      "Rotor de helicóptero",
+      "Golpe en mesa",
+      "Risas exageradas"
+    ],
+    "mezcla": "Voces al frente con música incidental reactiva a la trama"
+  },
+  "que_lo_hace_premium": [
+    "Diseño de personajes antropomórficos consistente",
+    "Render 3D con texturas de pelaje y ropa de alta gama",
+    "Estructura clásica de 'humillación y venganza millonaria'"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Montaje rítmico final estilo Sigma/Beat-Drop",
+      "como_hacerlo_en_codigo": "Interpolar 'useCurrentFrame()' con arrays de timestamps de audio para cambiar el frame/clip activo cada 6-8 frames aplicando scale con spring()."
+    },
+    {
+      "tecnica": "Impacto de contrato / compra de activo en pantalla",
+      "como_hacerlo_en_codigo": "Animar una tarjeta de datos financieros usando spring({damping: 12, stiffness: 200}) sobre translateY y rotateZ con ligero camera shake en el landing."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar la parábola de estatus a finanzas: 'No gastes en aparentar, compra el activo'. Mostrar a dos inversores donde uno compra el billete y el otro compra acciones de la empresa de transporte.",
+  "mecanismo_humor": "fantasía de revancha de estatus (se burlan → compra el edificio entero)",
+  "estilo_visual": "3d IA animales con traje (serie Sheru)",
+  "jerga": "ninguna (hindi)",
+  "fecha_ficha": "2026-12-11"
+}

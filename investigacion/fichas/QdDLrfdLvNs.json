@@ -1,0 +1,113 @@
+{
+  "id": "QdDLrfdLvNs",
+  "url": "https://www.youtube.com/shorts/QdDLrfdLvNs",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "Mandó el audio al grupo familiar y lo escuchó el suegro",
+  "canal": "La Trampa del Detalle",
+  "vistas": 5239,
+  "ratio": 873.2,
+  "duracion_s": 57,
+  "formato": "motion sin cara",
+  "nicho": "narración y humor",
+  "hook": {
+    "texto_y_visual_0_3s": "Lo borro enseguida, pero ese audio ya lo habían escuchado dos personas.",
+    "tecnica": "Curiosidad urgente y error social",
+    "por_que_engancha": "Genera tensión inmediata sobre un secreto revelado por accidente."
+  },
+  "segundo_gancho": "La confusión cuando el chat familiar se reordena y elimina su mensaje sin querer.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5,
+      "que_se_ve": "Pantalla de chat gigante de WhatsApp y personaje sudando.",
+      "tecnica_visual": "Zoom in y primer plano de interfaz móvil."
+    },
+    {
+      "desde_s": 5,
+      "hasta_s": 18,
+      "que_se_ve": "Flashback al asado, Nico grabando audio escondido detrás del limonero.",
+      "tecnica_visual": "Transición de tiempo y plano medio del personaje."
+    },
+    {
+      "desde_s": 18,
+      "hasta_s": 35,
+      "que_se_ve": "El error al enviar al grupo general, el pánico y la revisión de quién lo escuchó.",
+      "tecnica_visual": "Split de pantalla entre chat y reacciones de la familia."
+    },
+    {
+      "desde_s": 35,
+      "hasta_s": 50,
+      "que_se_ve": "El algoritmo de reordenamiento de chats de WhatsApp traicionando a Nico.",
+      "tecnica_visual": "Animación de UI simulando desplazamiento automático."
+    },
+    {
+      "desde_s": 50,
+      "hasta_s": 57,
+      "que_se_ve": "Audio de respuesta del suegro aceptando que cocina mal.",
+      "tecnica_visual": "Cierre con expresión de derrota y remate cómico."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 14,
+    "segundos_por_plano_medio": 4,
+    "comentario": "Dinámico con cambios frecuentes entre la interfaz de usuario y la animación 3D de personajes."
+  },
+  "momento_wow": {
+    "segundo": 42,
+    "que_pasa": "La abuela manda una foto justo cuando Nico iba a tocar el chat correcto, moviendo el chat al tope y arruinando su plan."
+  },
+  "cierre": {
+    "tipo": "remate humorístico",
+    "hace_bucle": false,
+    "cta": "ninguna"
+  },
+  "tipografia": {
+    "estilo": "sans-serif gruesa y redondeada tipo comic",
+    "animacion": "aparición palabra por palabra con resaltes de color amarillo",
+    "subtitulos": "inferiores centrados"
+  },
+  "color_y_luz": "Colores vibrantes, contrastes altos entre tonos celestes, rojos y verdes.",
+  "camara_y_transiciones": [
+    "zoom in rápido",
+    "paneos verticales en interfaz",
+    "cortes directos"
+  ],
+  "efectos": [
+    "vibración de pantalla",
+    "iconos de notificación flotantes",
+    "efectos de sonido de interfaz"
+  ],
+  "graficos_y_datos": "Simulación realista y detallada de la interfaz de WhatsApp con elementos interactivos.",
+  "sonido": {
+    "voz": "narración en español latino, rápida y expresiva",
+    "musica": "fondo instrumental cómico y ligero",
+    "efectos_sonido": [
+      "notificación de mensaje",
+      "clic",
+      "silbido"
+    ],
+    "mezcla": "voz clara por encima de los efectos y la música baja"
+  },
+  "que_lo_hace_premium": [
+    "modelado 3D limpio y expresivo de personajes estilo stickman",
+    "recreación exacta y funcional de la interfaz de WhatsApp",
+    "sincronización perfecta entre audio, texto y acciones visuales"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Simulación de interfaz de chat con scroll automático",
+      "como_hacerlo_en_codigo": "Usar useCurrentFrame y interpolate para mover verticalmente un contenedor con divs de mensajes, aplicando spring para suavizar el rebote al recibir un nuevo mensaje."
+    },
+    {
+      "tecnica": "Aparición de subtítulos dinámicos palabra por palabra",
+      "como_hacerlo_en_codigo": "Mapear un array de palabras con tiempos de entrada calculados, aplicando transformaciones CSS scale y color dinámico basado en frame."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar un error financiero común usando exactamente esta misma estructura de chat grupal y la traición del algoritmo.",
+  "mecanismo_humor": "error social en el chat + cuenta atrás (el audio que escuchó el suegro)",
+  "estilo_visual": "chat con narrador latino",
+  "jerga": "español latino neutro",
+  "fecha_ficha": "2026-12-11"
+}

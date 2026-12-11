@@ -1,0 +1,97 @@
+{
+  "id": "W4uQ5pxsdTo",
+  "url": "https://www.youtube.com/shorts/W4uQ5pxsdTo",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "Tengo 78 años: 5 cosas que nunca hago con mi aguinaldo 💸",
+  "canal": "Un Café con la Abuela",
+  "vistas": 28087,
+  "ratio": 2,
+  "duracion_s": 57,
+  "formato": "cara + gráficos",
+  "nicho": "finanzas personales",
+  "hook": {
+    "texto_y_visual_0_3s": "Abuela con cascos de estudio y micro, con texto en pantalla '5 COSAS QUE NUNCA HAGO CON MI AGUINALDO'.",
+    "tecnica": "Autoridad por edad + número grande en título.",
+    "por_que_engancha": "Genera contraste inmediato entre una abuela entrañable y consejos financieros estrictos."
+  },
+  "segundo_gancho": "Al mencionar la quinta cosa (la más cara y dolorosa) a mitad del vídeo.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5,
+      "que_se_ve": "Abuela hablando a cámara con pan dulce y alcancía en mesa.",
+      "tecnica_visual": "Plano medio con subtítulos dinámicos de colores."
+    },
+    {
+      "desde_s": 5,
+      "hasta_s": 15,
+      "que_se_ve": "Primer plano enumerando y gesticulando.",
+      "tecnica_visual": "Zoom in sutil de énfasis."
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 57,
+      "que_se_ve": "Secuencia de puntos 2 al 5 con constantes cambios de plano y apoyo visual.",
+      "tecnica_visual": "Cortes frecuentes de jump cuts limpios y subtítulos destacados."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 12,
+    "segundos_por_plano_medio": 4.5,
+    "comentario": "Ritmo vivo con micro-cortes para eliminar silencios y mantener la atención alta."
+  },
+  "momento_wow": {
+    "segundo": 44,
+    "que_pasa": "La anécdota de gastarse todo el aguinaldo en una posada y quedarse sin dinero para tortillas."
+  },
+  "cierre": {
+    "tipo": "deseo de bendición y moraleja final",
+    "hace_bucle": false,
+    "cta": "Disfruta, mija, pero que enero no te agarre con la cartera vacía."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold con alta legibilidad en móvil",
+    "animacion": "Pop-in palabra por palabra",
+    "subtitulos": "Palabras clave resaltadas en amarillo"
+  },
+  "color_y_luz": "Cálida de cocina hogareña, tonos madera, iluminación suave frontal",
+  "camara_y_transiciones": [
+    "Plano medio fijo con zoom digital in/out",
+    "Cortes directos sin transiciones recargadas"
+  ],
+  "efectos": [
+    "Aparición de textos con rebote",
+    "Resaltado de palabras clave"
+  ],
+  "graficos_y_datos": "Uso de números grandes (1, 2, 3...) flotantes o destacados por color",
+  "sonido": {
+    "voz": "Voz en off cercana, cálida y con acento entrañable",
+    "musica": "Lofi suave de fondo estilo cafetería",
+    "efectos_sonido": [
+      "Pop de aparición de texto"
+    ],
+    "mezcla": "Voz alta y clara por encima de la música"
+  },
+  "que_lo_hace_premium": [
+    "Calidad de audio de estudio",
+    "Escenografía muy cuidada y aspiracional (cocina tradicional mexicana)",
+    "Edición de subtítulos impecable"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Subtítulos dinámicos con palabra clave en amarillo",
+      "como_hacerlo_en_codigo": "Usar un componente React que mapee un array de palabras con marcas de tiempo y aplique color condicional cuando isActive, animando la escala con spring()."
+    },
+    {
+      "tecnica": "Contador de listas numeradas flotantes",
+      "como_hacerlo_en_codigo": "Renderizar un badge numérico usando AbsoluteFill con transiciones de entrada tipo spring y rotación sutil."
+    }
+  ],
+  "idea_para_ALIGN": "Crear una serie animada en código (Remotion) donde una 'Abuela Finanzas' virtual explique 3 errores mortales al cobrar la nómina, combinando gráficos 3D sencillos con la misma personalidad cercana.",
+  "mecanismo_humor": "ninguno (autoridad cálida de la abuela)",
+  "estilo_visual": "con cara + rótulos",
+  "jerga": "«mija», «que enero no te agarre»; muy natural",
+  "fecha_ficha": "2026-12-11"
+}

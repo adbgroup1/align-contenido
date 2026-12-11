@@ -1,0 +1,126 @@
+{
+  "id": "aKp9ZKwkjb0",
+  "url": "https://www.youtube.com/shorts/aKp9ZKwkjb0",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "¿Cuántas hormigas se necesitarían para ganarle a un elefante? 🐜🐘 #QuéPasaríaSi #Animación #Humor",
+  "canal": "Caricatón",
+  "vistas": 467224,
+  "ratio": 483.7,
+  "duracion_s": 42,
+  "formato": "motion sin cara",
+  "nicho": "Divulgación animada y datos curiosos",
+  "hook": {
+    "texto_y_visual_0_3s": "¿Cuántas hormigas se necesitarían para ganarle una batalla a un elefante? Muestra una hormiga armada ante un elefante.",
+    "tecnica": "Pregunta contraintuitiva de escala y conflicto",
+    "por_que_engancha": "Plantea una hipótesis absurda entre extremos desiguales generando curiosidad inmediata."
+  },
+  "segundo_gancho": "Escalada numérica progresiva (10 a 1,000,000) mostrando consecuencias visuales crecientes.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Hormiga con lanza frente al elefante planteando el dilema.",
+      "tecnica_visual": "Plano general 2D estilo ilustración flat."
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 9,
+      "que_se_ve": "10 hormigas atacando; el elefante las pisa sin notarlo.",
+      "tecnica_visual": "Animación de choque y desaparición."
+    },
+    {
+      "desde_s": 9,
+      "hasta_s": 13,
+      "que_se_ve": "100 hormigas muerden la pata del elefante.",
+      "tecnica_visual": "Enjambre coordinado sobre una superficie."
+    },
+    {
+      "desde_s": 13,
+      "hasta_s": 18,
+      "que_se_ve": "1,000 hormigas le roban la comida una a una.",
+      "tecnica_visual": "Línea de producción/animación en bucle."
+    },
+    {
+      "desde_s": 18,
+      "hasta_s": 26,
+      "que_se_ve": "1,000,000 de hormigas levantan al elefante 5 cm y se cansan.",
+      "tecnica_visual": "Multiplicación masiva de sprites y medidor visual."
+    },
+    {
+      "desde_s": 26,
+      "hasta_s": 33,
+      "que_se_ve": "Elefante evitando árboles africanos habitados por hormigas.",
+      "tecnica_visual": "Desplazamiento de cámara y zoom in a la trompa."
+    },
+    {
+      "desde_s": 33,
+      "hasta_s": 42,
+      "que_se_ve": "Una sola hormiga entra en la trompa y hace estornudar al elefante volando hormigas en paracaídas.",
+      "tecnica_visual": "Remate cómico con animación de partículas y física de estornudo."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 7,
+    "segundos_por_plano_medio": 6,
+    "comentario": "Ritmo acelerado al inicio basado en escalada numérica, ralentizado al explicar el dato real final."
+  },
+  "momento_wow": {
+    "segundo": 19,
+    "que_pasa": "Aparece un millón de hormigas cubriendo la pantalla y levantando al elefante con una regla en pantalla."
+  },
+  "cierre": {
+    "tipo": "Remate humorístico",
+    "hace_bucle": false,
+    "cta": "Sin CTA explícito; concluye con el estornudo."
+  },
+  "tipografia": {
+    "estilo": "Números grandes sans-serif centrados arriba.",
+    "animacion": "Aparición limpia por cambio de nivel (Pop/Cut).",
+    "subtitulos": "Sin subtítulos de voz, solo cifras numéricas clave."
+  },
+  "color_y_luz": "Paleta vectorial 2D flat, tonos cálidos de sabana (amarillos/ocres) con cielo azul y contraste violeta/gris.",
+  "camara_y_transiciones": [
+    "Cortes directos entre niveles numéricos",
+    "Panorámica horizontal para seguimiento",
+    "Zoom in a la trompa del elefante"
+  ],
+  "efectos": [
+    "Duplicación masiva de sprites",
+    "Efecto de impacto/polvo",
+    "Medidor de altura superpuesto"
+  ],
+  "graficos_y_datos": "Contadores de población (10, 100, 1,000, 1,000,000) y regla gráfica de 5 cm.",
+  "sonido": {
+    "voz": "Locución masculina dinámica, clara y expresiva.",
+    "musica": "Fondo instrumental alegre y rítmico de bajo volumen.",
+    "efectos_sonido": [
+      "Pisotón",
+      "Pasos de multitud",
+      "Pop de números",
+      "Estornudo del elefante"
+    ],
+    "mezcla": "Voz principal dominante sobre efectos puntuales sincronizados y música tenue."
+  },
+  "que_lo_hace_premium": [
+    "Diseño de personajes 2D consistente",
+    "Sincronización exacta entre números en pantalla, voz y animación",
+    "Estructura narrativa en escala con dato científico sorpresivo"
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Contador Numérico Dinámico",
+      "como_hacerlo_en_codigo": "Usar `interpolate` o `spring` para actualizar un entero formateado con `toLocaleString()` según el frame."
+    },
+    {
+      "tecnica": "Matriz Masiva de Elementos",
+      "como_hacerlo_en_codigo": "Generar un array mapeado de N íconos usando `Math.random()` o ruido constante para animar pequeñas oscilaciones `translateY`."
+    }
+  ],
+  "idea_para_ALIGN": "¿Cuántos microrregalos o ahorros de $1 necesitas para ganarle a una deuda gigante de $10,000? Mostrar visualmente cómo $1, $10, $100 no hacen nada, pero un interés compuesto constante la tumba.",
+  "mecanismo_humor": "escalada numérica absurda (10 → 1.000.000) + remate (estornudo)",
+  "estilo_visual": "2D explicativo «¿Qué pasaría si?»",
+  "jerga": "ninguna (neutro)",
+  "fecha_ficha": "2026-12-11"
+}

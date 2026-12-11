@@ -1,0 +1,131 @@
+{
+  "id": "fzump98LY_k",
+  "url": "https://www.youtube.com/shorts/fzump98LY_k",
+  "fuente": "gemini",
+  "modelo": "gemini-flash-latest",
+  "titulo": "¿Y si pedías pizza en una noche de quincena en el 2005? 🍕☎️ #nostalgia #pizza #shorts",
+  "canal": "Don Hueso",
+  "vistas": 757800,
+  "ratio": 6.4,
+  "duracion_s": 36.8,
+  "formato": "otro",
+  "nicho": "Nostalgia / Comedia cultural mexicana",
+  "hook": {
+    "texto_y_visual_0_3s": "Joven señalando menú de pizzería con energía, corte rápido a dibujo de pizza con esqueleto y papá.",
+    "tecnica": "Apertura nostálgica situacional y personificación cómica (esqueleto animado/marioneta).",
+    "por_que_engancha": "Empatía cultural inmediata con un recuerdo infantil universal mexicano y choque visual surrealista."
+  },
+  "segundo_gancho": "Aparición de la discusión entre pepperoni y hawaiana usando el menú de imán de refrigerador a los 5s.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 2.5,
+      "que_se_ve": "Jóvenes pidiendo pizza y papá hablando por teléfono fijo.",
+      "tecnica_visual": "Plano medio con edición de ritmo ágil."
+    },
+    {
+      "desde_s": 2.5,
+      "hasta_s": 5.8,
+      "que_se_ve": "Papá marcando por teléfono fijo con cable; imanes y volantes en el refrigerador.",
+      "tecnica_visual": "Plano detalle y paneo vertical en refrigerador."
+    },
+    {
+      "desde_s": 5.8,
+      "hasta_s": 11.5,
+      "que_se_ve": "Pelea de sabores en el mantel floral y acuerdo con dibujo mitad y mitad.",
+      "tecnica_visual": "Cortes rítmicos picados y utilería ilustrada."
+    },
+    {
+      "desde_s": 11.5,
+      "hasta_s": 15.5,
+      "que_se_ve": "Esqueleto asomándose a la ventana esperando la moto del repartidor y dedo en timbre.",
+      "tecnica_visual": "Tomas de atmósfera exterior y punto de vista."
+    },
+    {
+      "desde_s": 15.5,
+      "hasta_s": 20.8,
+      "que_se_ve": "Mamá sacando billetes contados (20 y 50 pesos) de su bolso y dándoselos al esqueleto.",
+      "tecnica_visual": "Primer plano en dinero mexicano antiguo/coherente de época."
+    },
+    {
+      "desde_s": 20.8,
+      "hasta_s": 28.5,
+      "que_se_ve": "Caja de pizza y Coca-Cola de 2L; esqueleto poniéndole salsa Valentina y kétchup y comiendo en taco.",
+      "tecnica_visual": "Acción cómica práctica y composición centrada."
+    },
+    {
+      "desde_s": 28.5,
+      "hasta_s": 32.5,
+      "que_se_ve": "Papá comiendo orillas; desayuno de pizza fría al día siguiente.",
+      "tecnica_visual": "Corte rápido de elipsis temporal y caracterización costumbrista."
+    },
+    {
+      "desde_s": 32.5,
+      "hasta_s": 36.8,
+      "que_se_ve": "Calendario de noviembre 2005 marcando la quincena; familia riendo junta comiendo.",
+      "tecnica_visual": "Zoom a inserto de calendario y cierre emotivo en plano conjunto."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 20,
+    "segundos_por_plano_medio": 1.84,
+    "comentario": "Extremadamente dinámico, estructurado en micro-viñetas que avanzan la cronología sin tiempos muertos."
+  },
+  "momento_wow": {
+    "segundo": 24,
+    "que_pasa": "El esqueleto vaciando simultáneamente botellas de kétchup y salsa Valentina doblándola como taco."
+  },
+  "cierre": {
+    "tipo": "Emocional / Nostalgia reflexiva",
+    "hace_bucle": false,
+    "cta": "Sin CTA explícito, apela a la identificación y comentarios."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif gruesa, bordes negros, letras amarillas/blancas centradas abajo.",
+    "animacion": "Palabra por palabra con escala rápida (pop-in).",
+    "subtitulos": "Sincronizados al frame con la narración en off."
+  },
+  "color_y_luz": "Tonos cálidos domésticos, estética retro mexicana con luz natural de casa popular.",
+  "camara_y_transiciones": [
+    "Cortes directos rápidos",
+    "Whip pan / zoom blur ocasional",
+    "Cámara en mano suave"
+  ],
+  "efectos": [
+    "Animatronic/títere de esqueleto integrado en rodaje real",
+    "Subtítulos dinámicos con rebote",
+    "Efecto de pixelado en transición inicial"
+  ],
+  "graficos_y_datos": "Dibujo infantil de pizza mitad/mitad y calendario impreso con círculos marcados.",
+  "sonido": {
+    "voz": "Voz en off digitalizada neutra/juvenil y expresiva con dicción clara.",
+    "musica": "Música nostálgica suave instrumental de fondo.",
+    "efectos_sonido": [
+      "Timbre de casa",
+      "Sonido de moto",
+      "Crujidos sutiles"
+    ],
+    "mezcla": "Locución al frente, efectos secundarios de ambientación y música de colchón."
+  },
+  "que_lo_hace_premium": [
+    "Dirección de arte hiperprecisa para evocar el año 2005 (billetes, calendario, teléfono, vajilla).",
+    "Uso de un títere de esqueleto como alter ego cómico.",
+    "Narrativa secuencial perfecta que engancha por identificación cultural."
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Subtítulos Pop Palabra por Palabra",
+      "como_hacerlo_en_codigo": "Usar `useCurrentFrame()` con `spring({ frame, fps, config: { damping: 12 } })` para animar `transform: scale(s)` de la palabra activa extraída de un array temporal."
+    },
+    {
+      "tecnica": "Zoom In a Detalle de Calendario / Recibo",
+      "como_hacerlo_en_codigo": "Interpolar `scale` de 1 a 1.3 y traslaciones en X/Y mediante `interpolate(frame, [start, end], [0, targetOffset], { extrapolateRight: 'clamp' })` sobre el contenedor de imagen."
+    }
+  ],
+  "idea_para_ALIGN": "Estructurar un video de finanzas estilo 'Tu primer sueldo de quincena en 2010 vs Hoy', comparando visualmente los gastos mediante objetos de época y animación de billetes saltando de la cartera.",
+  "mecanismo_humor": "nostalgia + detalle absurdo (esqueleto que dobla la Valentina)",
+  "estilo_visual": "collage/meme con marioneta-esqueleto, fotos de época",
+  "jerga": "«noche de quincena», menú de imán, Valentina; muy natural",
+  "fecha_ficha": "2026-12-11"
+}

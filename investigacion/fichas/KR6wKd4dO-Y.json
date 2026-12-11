@@ -1,0 +1,122 @@
+{
+  "id": "KR6wKd4dO-Y",
+  "url": "https://www.youtube.com/shorts/KR6wKd4dO-Y",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "If Your Cat Ever Asks You For Money… GIVE IT TO HER",
+  "canal": "Sizo Sights",
+  "vistas": 124902,
+  "ratio": 11.3,
+  "duracion_s": 65,
+  "formato": "otro",
+  "nicho": "Narrativa animada / Terror surrealista",
+  "hook": {
+    "texto_y_visual_0_3s": "Gato sentado frente a una cartera pidiendo dinero con texto: 'IF YOUR CAT EVER ASKS YOU FOR MONEY...'",
+    "tecnica": "Planteamiento absurdo con tono serio (reglas de supervivencia)",
+    "por_que_engancha": "Genera curiosidad inmediata por una premisa bizarra y ominosa presentada como advertencia real."
+  },
+  "segundo_gancho": "La revelación del historial de compras en el portátil (atún, escalera, coche usado).",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 10,
+      "que_se_ve": "Gato recogiendo billetes, dueño pagando, gato sobre la laptop mostrando historial de compras.",
+      "tecnica_visual": "Modelos 3D estilizados, animación de recortes/marioneta sobre fondos 2D/3D."
+    },
+    {
+      "desde_s": 10,
+      "hasta_s": 18,
+      "que_se_ve": "Oído del gato, silueta del vecino zombi/criatura en el sótano y mapa de escape trazado.",
+      "tecnica_visual": "Gráficos de ondas de radar, siluetas recortadas y huellas animadas en mapa."
+    },
+    {
+      "desde_s": 18,
+      "hasta_s": 31,
+      "que_se_ve": "Regla 1 y 2: Gato con calculadora sumando, pagando por debajo de la puerta al vecino zombi.",
+      "tecnica_visual": "UI flotante con 'Regla X', animación de calculadora y atmósfera de terror nocturno."
+    },
+    {
+      "desde_s": 31,
+      "hasta_s": 41,
+      "que_se_ve": "Regla 3 y 4: Llaves en el plato de comida, auto rojo, gato bufando y chequeo de mordidas en el brazo.",
+      "tecnica_visual": "Plano cenital de comida, travelling lateral del coche, cambio de perspectiva a primera persona."
+    },
+    {
+      "desde_s": 41,
+      "hasta_s": 56,
+      "que_se_ve": "Regla 5 y misterio final: cartera vacía, mirilla de la puerta con la criatura sosteniendo el collar.",
+      "tecnica_visual": "Efecto viñeta de mirilla ojo de pez, iluminación roja dramática y personaje abatido."
+    },
+    {
+      "desde_s": 56,
+      "hasta_s": 65,
+      "que_se_ve": "Gato tocando la bocina en el coche con gafas de sol, rescate del dueño y bucle final.",
+      "tecnica_visual": "Giro de comedia/alivio, coche alejándose y reenganche con la primera toma."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 32,
+    "segundos_por_plano_medio": 2,
+    "comentario": "Ritmo ágil y constante, alternando entre planos detalle de reglas y planos narrativos sin pausas."
+  },
+  "momento_wow": {
+    "segundo": 58,
+    "que_pasa": "El gato aparece conduciendo el coche comprado con gafas de sol para rescatar al dueño."
+  },
+  "cierre": {
+    "tipo": "Bucle perfecto / Reenganche",
+    "hace_bucle": true,
+    "cta": "Sin CTA explícito, reitera la premisa inicial para reiniciar el bucle."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif geométrica gruesa (tipo Montserrat/Burbank), borde negro y sombra.",
+    "animacion": "Palabra por palabra con énfasis en colores alternados (rojo, verde, amarillo).",
+    "subtitulos": "Subtítulos centrados de alta visibilidad sincronizados al ritmo de voz."
+  },
+  "color_y_luz": "Paleta cálida diurna en interiores contrastada con azul noche y sombras oscuras en escenas de suspenso.",
+  "camara_y_transiciones": [
+    "Cortes directos rápidos",
+    "Zoom in de impacto al rostro del gato",
+    "Travelling horizontal de persecución/huida",
+    "Perspectiva de mirilla ojo de pez"
+  ],
+  "efectos": [
+    "Viñeteado y distorsión radial de lente",
+    "UI superpuesta (tags de reglas, calculadora flotante)",
+    "Resplandores y siluetas para suspenso"
+  ],
+  "graficos_y_datos": "UI tipo 'Regla 1... 5', ticket/factura digital de pedidos online, suma matemática sobre la calculadora.",
+  "sonido": {
+    "voz": "Voz en off masculina con tono neutro y misterioso tipo creepypasta.",
+    "musica": "Fondo minimalista de tensión y suspenso con sintetizadores discretos.",
+    "efectos_sonido": [
+      "Sonido de billetes y cartera",
+      "Tecleo de calculadora",
+      "Bufido de gato",
+      "Golpes en puerta",
+      "Bocina de coche"
+    ],
+    "mezcla": "Voz prominente al frente, efectos de sonido sincronizados y música de tensión envolvente."
+  },
+  "que_lo_hace_premium": [
+    "Narrativa estructurada por reglas claras que retienen la atención.",
+    "Equilibrio entre absurdo humorístico y atmósfera de misterio.",
+    "Diseño sonoro detallado que refuerza cada interacción en pantalla."
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Etiquetas flotantes de reglas (Rule 1, Rule 2...)",
+      "como_hacerlo_en_codigo": "Crear un componente con spring({ frame, fps, config: { damping: 12 } }) que anime scale y translateY al inicio de cada sección, con un contador de puntos activos según la regla actual."
+    },
+    {
+      "tecnica": "Recibo interactivo de gastos / pedido",
+      "como_hacerlo_en_codigo": "Mapear un array de compras y animar la opacidad y posición vertical de cada fila secuencialmente usando interpolate(frame, [start, end], [offset, 0], { extrapolateRight: 'clamp' })."
+    }
+  ],
+  "idea_para_ALIGN": "Un vídeo titulado '5 reglas si tu tarjeta de crédito empieza a gastar sola', estructurado con micro-reglas animadas sobre gastos fantasma y suscripciones zombi.",
+  "mecanismo_humor": "reglas de supervivencia absurdas (si tu gato te pide dinero…) + historial de compras como prueba",
+  "estilo_visual": "3d/IA con narrador tipo creepypasta",
+  "jerga": "ninguna (inglés)",
+  "fecha_ficha": "2026-12-11"
+}

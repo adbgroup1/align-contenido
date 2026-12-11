@@ -1,0 +1,122 @@
+{
+  "id": "Wa0ltH1NcYE",
+  "url": "https://www.youtube.com/shorts/Wa0ltH1NcYE",
+  "fuente": "gemini",
+  "modelo": "gemini-3.7-flash",
+  "titulo": "Mi mamá me pidió UNA cosa: sacar el pollo 💀 #shorts #animacion #humor",
+  "canal": "Black Bodoke",
+  "vistas": 291083,
+  "ratio": 11.4,
+  "duracion_s": 120,
+  "formato": "otro",
+  "nicho": "Animación 2D y comedia cotidiana",
+  "hook": {
+    "texto_y_visual_0_3s": "Personaje conejo en pánico total gritando '¡NO SACASTE EL POLLO, WEY!' con fondo de cómic radial.",
+    "tecnica": "In media res con shock cómico y empatía cultural universal.",
+    "por_que_engancha": "Toca un miedo infantil/juvenil compartido con exageración visual instantánea."
+  },
+  "segundo_gancho": "Aparece la llamada entrante de la madre a las 5 PM forzando una mentira desesperada.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 14,
+      "que_se_ve": "Recordatorio de la orden matutina de la mamá y llamada tensa a las 5 PM.",
+      "tecnica_visual": "Reloj animado, división de pantalla tipo llamada y zoom dramático."
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 38,
+      "que_se_ve": "Descubrimiento del pollo congelado como un mamut de museo e intentos fallidos de descongelarlo.",
+      "tecnica_visual": "Gags visuales sucesivos, cortes de luz en la ciudad y congelación instantánea."
+    },
+    {
+      "desde_s": 39,
+      "hasta_s": 55,
+      "que_se_ve": "El bloque de hielo rompe el suelo; vecina cotorra transmite en vivo y la carnicería está cerrada.",
+      "tecnica_visual": "Ruptura de suelo tipo cartoon, overlay de interfaz TikTok/Instagram Live y repetición en coro."
+    },
+    {
+      "desde_s": 56,
+      "hasta_s": 105,
+      "que_se_ve": "Castor se pega la lengua al hielo; deciden 'empollarlo' dándole calor corporal.",
+      "tecnica_visual": "Slapstick clásico con deformación de personajes y cuenta regresiva de tensión."
+    },
+    {
+      "desde_s": 106,
+      "hasta_s": 133,
+      "que_se_ve": "Humanizan al pollo ('Ricardo') hasta que llega la mamá y revela que el pollo real siempre estuvo en la tarja.",
+      "tecnica_visual": "Estilo melodrama con acta de nacimiento falsa, gota de condensación y flashback cómico."
+    },
+    {
+      "desde_s": 134,
+      "hasta_s": 160,
+      "que_se_ve": "Descubren que Ricardo era el pavo de Navidad; festejo absurdo y repetición de la orden para el día siguiente.",
+      "tecnica_visual": "Paso de hojas de calendario, confetti festivo y bucle narrativo perfecto."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 42,
+    "segundos_por_plano_medio": 2.8,
+    "comentario": "Rápido y teatral, alternando primeros planos de pánico con gags de reacción física continuos."
+  },
+  "momento_wow": {
+    "segundo": 130,
+    "que_pasa": "La cámara retrocede en 'rebobinado' mostrando que el pollo descongelado estuvo visible en el fregadero durante todo el corto."
+  },
+  "cierre": {
+    "tipo": "Loop narrativo",
+    "hace_bucle": true,
+    "cta": "Sin CTA explícito, el bucle reinicia el ciclo del olvido al día siguiente."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif condensada, gruesa y con borde negro tipo meme/cómic.",
+    "animacion": "Pop palabra por palabra sincronizado con la voz acelerada.",
+    "subtitulos": "Centrados verticalmente en la zona media-baja con colores amarillo y blanco alternados."
+  },
+  "color_y_luz": "Paleta saturada primaria (rojo, amarillo, cian) con fondos vectoriales planos y sombras sólidas.",
+  "camara_y_transiciones": [
+    "Cortes directos rápidos",
+    "Zooms bruscos de impacto (punch-in)",
+    "Líneas de velocidad radiales (action lines)",
+    "Rebobinado acelerado simulado"
+  ],
+  "efectos": [
+    "Action lines estilo anime",
+    "Screen shake en caídas e impactos",
+    "Partículas de sudor y vapor cartoon",
+    "Interfaz simulada de transmisión en vivo"
+  ],
+  "graficos_y_datos": "Animación de manecillas de reloj avanzando a toda velocidad y calendario arrancando hojas.",
+  "sonido": {
+    "voz": "Voz en off cómica, acelerada y con modismos mexicanos; voces caricaturescas agudas y expresivas.",
+    "musica": "Fondo rítmico juguetón y percusivo que modula el suspense y los remates cómicos.",
+    "efectos_sonido": [
+      "Grito dramático",
+      "Sonido de congelación/hielo",
+      "Crunch de suelo roto",
+      "Campanita de notificación"
+    ],
+    "mezcla": "Voz frontal y sobresaturada de energía; los efectos de foley acentúan cada movimiento."
+  },
+  "que_lo_hace_premium": [
+    "Diseño de personajes carismático y altamente expresivo",
+    "Excelente sincronía entre comedia verbal y gag visual",
+    "Timing cómico preciso en los remates y en la animación de shock"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Impact Punch-in con Screen Shake",
+      "como_hacerlo_en_codigo": "Interpolar 'scale' de 1 a 1.25 con spring(fps, frame) mientras se agrega un ruido perlin/sinusoidal oscilante a 'translateX' y 'translateY' durante 6 frames."
+    },
+    {
+      "tecnica": "Líneas de acción cómicas (Action Lines)",
+      "como_hacerlo_en_codigo": "Crear un componente SVG con polígonos triangulares radiados desde el centro cuya opacidad y rotación varíen aleatoriamente con 'frame % 2'."
+    }
+  ],
+  "idea_para_ALIGN": "Recrear la situación de terror financiero cuando olvidas pagar la tarjeta antes del corte: '¡No pagaste la tarjeta, wey!', mostrando intentos desesperados por transferir sin saldo hasta descubrir que tenías domiciliado el pago mínimo.",
+  "mecanismo_humor": "pánico in media res + remate visual (el pollo siempre estuvo en el fregadero, rebobinado)",
+  "estilo_visual": "2D cartoon (conejo) con fondos de cómic",
+  "jerga": "«¡no sacaste el pollo, wey!»; muy natural",
+  "fecha_ficha": "2026-12-11"
+}

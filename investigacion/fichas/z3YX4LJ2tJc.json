@@ -1,0 +1,131 @@
+{
+  "id": "z3YX4LJ2tJc",
+  "url": "https://www.youtube.com/shorts/z3YX4LJ2tJc",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "Everytime You CRACK, You Get TALLER  #animation #animatry #3danimation #funny #cartoon #games #memes",
+  "canal": "Inexplicable Stories",
+  "vistas": 2208528,
+  "ratio": 862.7,
+  "duracion_s": 67.4,
+  "formato": "motion sin cara",
+  "nicho": "Animación / Entretenimiento conceptual",
+  "hook": {
+    "texto_y_visual_0_3s": "Puerta con cartel 'KEEP OUT', sonido de crujido y personaje saliendo con etiqueta '+1 INCH TALLER'.",
+    "tecnica": "Planteamiento de hipótesis absurda con misterio visual inmediato.",
+    "por_que_engancha": "Genera curiosidad sobre la causa del crecimiento y lo que ocurre tras la puerta."
+  },
+  "segundo_gancho": "Aparecen las métricas del protagonista (edad 34, estatura 5'2\") y recurre a 'Big Mike'.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Premisa: cada crujido suma una pulgada de altura.",
+      "tecnica_visual": "Texto en pantalla e indicador flotante de incremento."
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 10,
+      "que_se_ve": "Jimmy frente al medidor llama a Big Mike y entran al cuarto.",
+      "tecnica_visual": "Presentación de fichas de personajes y corte a la puerta."
+    },
+    {
+      "desde_s": 10,
+      "hasta_s": 22,
+      "que_se_ve": "Jimmy sale repetidamente más alto tras ruidos de crujido; la madre sospecha.",
+      "tecnica_visual": "Loop de acción con contador de altura dinámico e impacto de texto."
+    },
+    {
+      "desde_s": 22,
+      "hasta_s": 39,
+      "que_se_ve": "Jimmy a 6'4\" atrae miradas; vecinos y basquetbolistas hacen fila pagando $20.",
+      "tecnica_visual": "Paneo de multitud, badges flotantes de grupo y monetización."
+    },
+    {
+      "desde_s": 39,
+      "hasta_s": 48,
+      "que_se_ve": "Gráfico comparativo con Robert Wadlow (8'11\"); Jimmy busca el récord.",
+      "tecnica_visual": "Infografía vertical comparativa de escala."
+    },
+    {
+      "desde_s": 48,
+      "hasta_s": 56,
+      "que_se_ve": "Tras 3 días, sale midiendo 9'0\" y se golpea con el marco.",
+      "tecnica_visual": "Onomatopeya 'BONK!' con shake de cámara y escala exagerada."
+    },
+    {
+      "desde_s": 56,
+      "hasta_s": 67,
+      "que_se_ve": "Revelación cómica: Mike ajustándole la espalda con una silla.",
+      "tecnica_visual": "Giro humorístico visual con remate verbal."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 26,
+    "segundos_por_plano_medio": 2.6,
+    "comentario": "Montaje dinámico con aceleración visual para reflejar progresión y remate cómico."
+  },
+  "momento_wow": {
+    "segundo": 54,
+    "que_pasa": "Jimmy de 9 pies golpea el dintel de la puerta con sonido 'BONK!' y escala monumental."
+  },
+  "cierre": {
+    "tipo": "Punchline cómico",
+    "hace_bucle": false,
+    "cta": "Sin CTA explícito"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold con trazo negro y etiquetas redondeadas estilo UI.",
+    "animacion": "Pop-in elástico en badges e impacto súbito en onomatopeyas.",
+    "subtitulos": "Subtitulado palabra por palabra en la parte inferior, sincronizado y coloreado."
+  },
+  "color_y_luz": "Paleta vectorial plana muy saturada con alto contraste en elementos clave.",
+  "camara_y_transiciones": [
+    "Cortes rápidos rítmicos",
+    "Punch-in para énfasis",
+    "Transición mediante puerta batiente",
+    "Paneos horizontales sobre la fila de personas"
+  ],
+  "efectos": [
+    "Camera shake en golpes",
+    "Onomatopeyas flotantes de impacto",
+    "Badges de medición con animación de resorte"
+  ],
+  "graficos_y_datos": "Infografía vertical de alturas y etiquetas flotantes de datos (edad, costo, estatura).",
+  "sonido": {
+    "voz": "Voz en off narrativa y expresiva combinada con voces de personajes.",
+    "musica": "Pista rítmica y ligera de fondo que acompaña el tono de comedia.",
+    "efectos_sonido": [
+      "Crujidos óseos exagerados",
+      "Golpe cómico tipo sartén/bonk",
+      "Apertura y cierre de puertas",
+      "Campanilla de caja registradora"
+    ],
+    "mezcla": "Efectos sonoros en primer plano guiando los cortes visuales."
+  },
+  "que_lo_hace_premium": [
+    "Diseño sonoro ultra sincronizado con los cambios de estado",
+    "Indicadores visuales gamificados (badges flotantes)",
+    "Narrativa visual clara sin depender únicamente del texto"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Badges de datos con resorte (Spring Pop)",
+      "como_hacerlo_en_codigo": "Usar spring({ frame, fps, config: { damping: 12 } }) afectando scale y translateY de una tarjeta con border-radius y sombra."
+    },
+    {
+      "tecnica": "Gráfico comparativo de barras verticales",
+      "como_hacerlo_en_codigo": "Animar height con interpolate(frame, [start, end], [0, targetHeight], { extrapolateRight: 'clamp' }) con una regla milimetrada de fondo."
+    },
+    {
+      "tecnica": "Impacto con sacudida (Screen Shake)",
+      "como_hacerlo_en_codigo": "Aplicar transform translate(Math.sin(frame * 2) * decay, Math.cos(frame * 2) * decay) en el contenedor principal durante 5 frames tras un corte."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar el interés compuesto mostrando un avatar o alcancía que crece visiblemente ('+1% extra') cada vez que se realiza una microinversión semanal.",
+  "mecanismo_humor": "regla absurda del mundo + número que sube en una etiqueta («+1 INCH TALLER»)",
+  "estilo_visual": "3d cartoon con etiquetas/HUD",
+  "jerga": "ninguna (inglés)",
+  "fecha_ficha": "2026-12-11"
+}

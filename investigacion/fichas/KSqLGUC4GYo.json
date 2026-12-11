@@ -1,0 +1,125 @@
+{
+  "id": "KSqLGUC4GYo",
+  "url": "https://www.youtube.com/shorts/KSqLGUC4GYo",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash",
+  "titulo": "Dios creando la Navidad mexicana 🎄🫔 #shorts",
+  "canal": "Hecho en Viernes",
+  "vistas": 8128,
+  "ratio": 254,
+  "duracion_s": 60,
+  "formato": "motion sin cara",
+  "nicho": "Comedia / Cultura / Animación",
+  "hook": {
+    "texto_y_visual_0_3s": "Dios y el ángel Rafa discutiendo el inicio de la Navidad mexicana con un mapa animado.",
+    "tecnica": "Premisa humorística basada en cultura pop y diálogo ágil.",
+    "por_que_engancha": "Identificación cultural inmediata y ritmo cómico desde el primer segundo."
+  },
+  "segundo_gancho": "La cantidad absurda de tamales que se acumulan en pantalla al segundo 18.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 9,
+      "que_se_ve": "Dios y Rafa debaten la duración del maratón Guadalupe-Reyes.",
+      "tecnica_visual": "Personajes 2D vectoriales con bocas expresivas y mapa interactivo."
+    },
+    {
+      "desde_s": 9,
+      "hasta_s": 16,
+      "que_se_ve": "Explicación de la cena navideña tranquila en familia.",
+      "tecnica_visual": "Cambio de escenario mediante plano de mesa con personajes alineados."
+    },
+    {
+      "desde_s": 16,
+      "hasta_s": 26,
+      "que_se_ve": "Lluvia masiva de tamales y el concepto del recalentado.",
+      "tecnica_visual": "Multiplicación masiva de sprites y contador numérico ascendente."
+    },
+    {
+      "desde_s": 26,
+      "hasta_s": 38,
+      "que_se_ve": "Romper la piñata con los ojos vendados.",
+      "tecnica_visual": "Ilustración temática con globo de texto de impacto pop ('¡AY!')."
+    },
+    {
+      "desde_s": 38,
+      "hasta_s": 46,
+      "que_se_ve": "Intercambio de regalos donde todos reciben una taza idéntica.",
+      "tecnica_visual": "Duplicación de elementos con emojis flotantes de reacción."
+    },
+    {
+      "desde_s": 46,
+      "hasta_s": 54,
+      "que_se_ve": "La tía preguntando por el novio y el ritual de las 12 uvas.",
+      "tecnica_visual": "Fondo nocturno con fuegos artificiales y contador de uvas."
+    },
+    {
+      "desde_s": 54,
+      "hasta_s": 60,
+      "que_se_ve": "Resumen de datos reales y pantalla final con llamado a la acción.",
+      "tecnica_visual": "Tarjeta de lista con checklist animada y botón de suscripción."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 14,
+    "segundos_por_plano_medio": 4.2,
+    "comentario": "Transiciones rápidas de corte directo coordinadas con los remates del diálogo."
+  },
+  "momento_wow": {
+    "segundo": 19,
+    "que_pasa": "Acumulación de 300 tamales llenando la pantalla con un contador de alta velocidad."
+  },
+  "cierre": {
+    "tipo": "Outro explicativo con checklist y CTA.",
+    "hace_bucle": false,
+    "cta": "Suscríbete y comenta qué tradición sigue."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold redondeada con trazo negro exterior.",
+    "animacion": "Aparición palabra por palabra sincronizada con la voz narrativa.",
+    "subtitulos": "Texto centralizado arriba y abajo con cajas de color contrastante."
+  },
+  "color_y_luz": "Paleta festiva plana con contrastes altos (amarillo, verde, rojo y azul).",
+  "camara_y_transiciones": [
+    "Corte directo entre el taller de Dios y las escenas de la vida real",
+    "Zoom in puntual en momentos de sorpresa"
+  ],
+  "efectos": [
+    "Lluvia de sprites de tamales",
+    "Fuegos artificiales sencillos en 2D",
+    "Pop de texto para onomatopeyas"
+  ],
+  "graficos_y_datos": "Contador multiplicador de items e infografía final tipo lista de verificación.",
+  "sonido": {
+    "voz": "Doblaje cómico actuación multitono con voz grave para Dios y aguda para Rafa.",
+    "musica": "Fondo navideño cómico y ligero a volumen bajo.",
+    "efectos_sonido": [
+      "Pop de texto",
+      "Golpe de piñata",
+      "Sonido de microondas",
+      "Campanadas"
+    ],
+    "mezcla": "Voz narrativa predominante con SFX acentuando los chistes."
+  },
+  "que_lo_hace_premium": [
+    "Diseño de personajes caricaturescos y consistentes",
+    "Sincronización perfecta entre diálogo y animación de elementos",
+    "Excelente estructura narrativa basada en humor por exageración"
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Lluvia de elementos con contador ascendente",
+      "como_hacerlo_en_codigo": "Usar map() renderizando componentes SVG con posiciones Y calculadas via interpolate() según la Sequence, incrementando un estado numérico."
+    },
+    {
+      "tecnica": "Aparición de checklist final",
+      "como_hacerlo_en_codigo": "Encadenar componentes Sequence con delay de frames usando spring() para la escala de cada elemento."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el formato a 'Dios creando los hábitos financieros de los jóvenes', usando el diálogo Dios-Ángel para repasar errores y aciertos del presupuesto.",
+  "mecanismo_humor": "lógica absurda divina + acumulación con contador (300 tamales)",
+  "estilo_visual": "2D cartoon con mapa animado y contador",
+  "jerga": "tamales, posadas; natural",
+  "fecha_ficha": "2026-12-11"
+}

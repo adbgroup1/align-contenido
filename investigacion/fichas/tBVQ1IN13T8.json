@@ -1,0 +1,124 @@
+{
+  "id": "tBVQ1IN13T8",
+  "url": "https://www.youtube.com/shorts/tBVQ1IN13T8",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "¿Qué significa en México «pásame la desta»? 🤖 | Maxi, ep. 21 #shorts",
+  "canal": "Maxi",
+  "vistas": 154061,
+  "ratio": 52.9,
+  "duracion_s": 65,
+  "formato": "otro",
+  "nicho": "Humor y Modismos Mexicanos",
+  "hook": {
+    "texto_y_visual_0_3s": "¿Qué significa en México «pásame la desta»? sobre escena 3D de cocina.",
+    "tecnica": "Pregunta cultural directa y gancho cómico cotidiano.",
+    "por_que_engancha": "Plantea un dilema lingüístico muy identificable."
+  },
+  "segundo_gancho": "El robot Maxi empieza a filtrar con lógica los 312 objetos de la cocina.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Presentación del robot Maxi y la pareja en la cocina.",
+      "tecnica_visual": "Plano medio con texto del gancho."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 10,
+      "que_se_ve": "La mujer pide 'la desta' y el esposo no entiende.",
+      "tecnica_visual": "Cortes alternados entre personajes."
+    },
+    {
+      "desde_s": 10,
+      "hasta_s": 20,
+      "que_se_ve": "Maxi muestra en pantalla el conteo de 312 objetos.",
+      "tecnica_visual": "Overlay gráfico UI sobre el robot."
+    },
+    {
+      "desde_s": 20,
+      "hasta_s": 36,
+      "que_se_ve": "Intentos fallidos entregando el salero y el molcajete.",
+      "tecnica_visual": "Plano corto de objetos y reacciones."
+    },
+    {
+      "desde_s": 36,
+      "hasta_s": 44,
+      "que_se_ve": "Maxi reduce la cuenta a 2 objetos.",
+      "tecnica_visual": "Animación de contador descendente."
+    },
+    {
+      "desde_s": 44,
+      "hasta_s": 58,
+      "que_se_ve": "La mujer agarra la carpetita del robot para tomar la olla caliente.",
+      "tecnica_visual": "Acción física y pantalla de ERROR en el robot."
+    },
+    {
+      "desde_s": 58,
+      "hasta_s": 65,
+      "que_se_ve": "Pantalla final con el Diccionario de Maxi.",
+      "tecnica_visual": "UI card interactiva con texto de cierre."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 16,
+    "segundos_por_plano_medio": 4,
+    "comentario": "Ritmo narrativo fluido basado en diálogos cómicos y conteos visuales."
+  },
+  "momento_wow": {
+    "segundo": 45,
+    "que_pasa": "La mujer quita la carpetita del robot para agarrar la olla, revelando qué era 'la desta'."
+  },
+  "cierre": {
+    "tipo": "Tarjeta resumen de diccionario",
+    "hace_bucle": false,
+    "cta": "Próximo episodio: «¡Ya voy!»"
+  },
+  "tipografia": {
+    "estilo": "Bold redondeada amarilla y blanca con contorno negro.",
+    "animacion": "Pop in por frase sincronizada.",
+    "subtitulos": "Centrados estilo Reel/TikTok."
+  },
+  "color_y_luz": "Paleta cálida de hogar, estética 3D estilizada y vibrante.",
+  "camara_y_transiciones": [
+    "Cortes directos entre planos de diálogo",
+    "Zooms sutiles para enfatizar expresiones"
+  ],
+  "efectos": [
+    "UI digital en la pantalla del robot",
+    "Humo de cocción 3D",
+    "Efecto de texto ERROR"
+  ],
+  "graficos_y_datos": "Contador dinámico (312 -> 4 -> 3 -> 2 -> ERROR) en pantalla de personaje.",
+  "sonido": {
+    "voz": "Voz sintética robotizada para Maxi y voces actuadas para la pareja.",
+    "musica": "Fondo instrumental alegre de comedia.",
+    "efectos_sonido": [
+      "Beeps digitales",
+      "Sonido de error UI",
+      "Vapor hirviendo"
+    ],
+    "mezcla": "Voces al frente con efectos UI claros y música suave."
+  },
+  "que_lo_hace_premium": [
+    "Animación 3D limpia y expresiva.",
+    "Integración natural de elementos gráficos en el personaje.",
+    "Excelente estructura y timing cómico."
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Contador dinámico en pantalla UI",
+      "como_hacerlo_en_codigo": "Animar un valor numérico con `spring` o `interpolate` y renderizarlo dentro de un contenedor SVG/HTML sobre el personaje."
+    },
+    {
+      "tecnica": "Tarjeta final de resumen",
+      "como_hacerlo_en_codigo": "Componer un modal con `AbsoluteFill`, animando la escala de 0 a 1 con `spring({ frame, fps })`."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar conceptos financieros confusos (ej. 'CAT' o 'TIR') con Maxi intentando descifrar el término según el uso cotidiano de la gente.",
+  "mecanismo_humor": "lógica absurda: el robot calcula literalmente una frase mexicana",
+  "estilo_visual": "3d (robot Maxi) + rótulos de contador",
+  "jerga": "«pásame la desta»; natural, es el tema",
+  "fecha_ficha": "2026-12-11"
+}

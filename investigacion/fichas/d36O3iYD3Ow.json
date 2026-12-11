@@ -1,0 +1,123 @@
+{
+  "id": "d36O3iYD3Ow",
+  "url": "https://www.youtube.com/shorts/d36O3iYD3Ow",
+  "fuente": "gemini",
+  "modelo": "gemini-3.7-flash",
+  "titulo": "\"Baja a ver, se metió alguien\" 😱🩴 …y el ladrón era el refri | Parte 12 #humor #parejas #stickman",
+  "canal": "No es normal ",
+  "vistas": 194769,
+  "ratio": 47.3,
+  "duracion_s": 70,
+  "formato": "otro",
+  "nicho": "Comedia / Animación narrativa",
+  "hook": {
+    "texto_y_visual_0_3s": "Banner superior 'BAJA A VER, SE METIÓ ALGUIEN 😱' mientras la chica sacude al novio dormido.",
+    "tecnica": "Conflicto inmediato con urgencia y miedo cotidiano.",
+    "por_que_engancha": "Situación relatable con diálogo rápido y tensión cómica instantánea."
+  },
+  "segundo_gancho": "La novia le entrega una chancla como arma de defensa personal.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 10,
+      "que_se_ve": "Dormitorio de noche; la chica despierta al chico insistiendo en que oyó ruidos de un intruso.",
+      "tecnica_visual": "Plano medio con alternancia de expresiones exageradas."
+    },
+    {
+      "desde_s": 10,
+      "hasta_s": 20,
+      "que_se_ve": "La chica le entrega solemnemente una chancla y le da un pésimo plan de escape.",
+      "tecnica_visual": "Plano detalle en la chancla y plano conjunto en cama."
+    },
+    {
+      "desde_s": 20,
+      "hasta_s": 30,
+      "que_se_ve": "El chico baja las escaleras temblando con la chancla en mano, mientras ella grita desde arriba.",
+      "tecnica_visual": "Cortes rítmicos entre el pasillo/escalera y la habitación."
+    },
+    {
+      "desde_s": 30,
+      "hasta_s": 40,
+      "que_se_ve": "Entrada dramática a la cocina: descubre que el ruido eran cubos de hielo cayendo del refrigerador.",
+      "tecnica_visual": "Gag visual con animación de hielos rebotando en el suelo."
+    },
+    {
+      "desde_s": 40,
+      "hasta_s": 49,
+      "que_se_ve": "Revisión absurda de cortinas y muebles siguiendo las órdenes de ella.",
+      "tecnica_visual": "Expresión de fastidio y gags rápidos de inspección."
+    },
+    {
+      "desde_s": 49,
+      "hasta_s": 65,
+      "que_se_ve": "Regresa a la cama aliviado y ella le reclama que no le subió su vaso de agua.",
+      "tecnica_visual": "Transición de alivio a frustración cómica en plano fijo."
+    },
+    {
+      "desde_s": 65,
+      "hasta_s": 70,
+      "que_se_ve": "Le devuelve la chancla para que baje por agua; remate final del chico deseando ser robado.",
+      "tecnica_visual": "Punchline final con zoom leve al rostro resignado."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 28,
+    "segundos_por_plano_medio": 2.5,
+    "comentario": "Ritmo picado estilo comedia teatral con cortes de plano-contraplano ágiles sincronizados al diálogo."
+  },
+  "momento_wow": {
+    "segundo": 31,
+    "que_pasa": "Giro cómico al descubrir que el 'ladrón' es solo la máquina de hielo del refrigerador soltando cubitos."
+  },
+  "cierre": {
+    "tipo": "Remate cómico",
+    "hace_bucle": false,
+    "cta": "Sin CTA explícito"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold condensada, blanca con caja naranja para resaltar.",
+    "animacion": "Aparición palabra por palabra sincronizada al habla.",
+    "subtitulos": "Subtítulos centrados en el tercio inferior con tracking fonético dinámico."
+  },
+  "color_y_luz": "Paleta nocturna con tonos fríos y grises apagados, iluminada por lámparas cálidas de noche.",
+  "camara_y_transiciones": [
+    "Corte directo continuo",
+    "Alternancia plano-contraplano conversacional",
+    "Leves reencuadres para enfatizar expresiones faciales"
+  ],
+  "efectos": [
+    "Líneas de énfasis cómico en ojos y bocas",
+    "Animación de física simple en hielos cayendo"
+  ],
+  "graficos_y_datos": "Sin datos; estilo cartoon 2D con trazo negro limpio y extremidades tipo stickman estilizado.",
+  "sonido": {
+    "voz": "Doblaje expresivo a dos voces (masculina resignada, femenina hiperactiva).",
+    "musica": "Sin música de fondo constante, prioriza claridad vocal y pausas cómicas.",
+    "efectos_sonido": [
+      "Hielos cayendo y rebotando",
+      "Ruido sordo de pasos y manipulación de tela"
+    ],
+    "mezcla": "Voces al frente con compresión limpia; efectos puntuales para enfatizar gags."
+  },
+  "que_lo_hace_premium": [
+    "Timing cómico preciso en los cortes entre ambos personajes.",
+    "Diseño de personajes carismático y gestualidad muy legible.",
+    "Subtitulado dinámico perfectamente sincronizado que mantiene la vista activa."
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Subtítulos palabra por palabra con caja de color",
+      "como_hacerlo_en_codigo": "Mapear array de palabras con timestamps usando `useCurrentFrame()`; aplicar un `<span style={{ background: isActive ? 'orange' : 'transparent', color: 'white' }}>` condicional."
+    },
+    {
+      "tecnica": "Animación de diálogo plano-contraplano automatizada",
+      "como_hacerlo_en_codigo": "Crear componente `<DialogueSequence>` que cambie condicionalmente entre `<CharacterA frame={...} />` y `<CharacterB frame={...} />` basado en rangos de frames definidos en un JSON de guion."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el gag del 'intruso nocturno': una pareja escucha un ruido en la noche, el chico baja asustado con la chancla y descubre que el 'monstruo' devorando su dinero son las comisiones ocultas o suscripciones olvidadas saliendo de su app bancaria.",
+  "mecanismo_humor": "falsa alarma doméstica → revelación trivial (el ladrón era el refri)",
+  "estilo_visual": "2D cartoon de pareja, rótulo fijo arriba, serie «Parte 12»",
+  "jerga": "«baja a ver», chancla como arma; natural",
+  "fecha_ficha": "2026-12-11"
+}

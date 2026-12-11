@@ -1,0 +1,125 @@
+{
+  "id": "6Pa0z5LJxFo",
+  "url": "https://www.youtube.com/shorts/6Pa0z5LJxFo",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "Le hice estafa a la inversa al del banco 💀 #shorts #animacion #humor",
+  "canal": "Black Bodoke",
+  "vistas": 541291,
+  "ratio": 21.1,
+  "duracion_s": 109,
+  "formato": "otro",
+  "nicho": "Comedia animada / Prevención de estafas",
+  "hook": {
+    "texto_y_visual_0_3s": "Personaje animado mirando a cámara con ojos gigantes y celular vibrando: '¡Te está entrando una llamada, wey!'",
+    "tecnica": "Apertura situacional cotidiana con llamada entrante y ruptura de cuarta pared",
+    "por_que_engancha": "Genera empatía y curiosidad inmediata sobre una experiencia universal de fraude telefónico."
+  },
+  "segundo_gancho": "La presentación del estafador disfrazado de 'tío del gabacho' al segundo 0:03.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 10,
+      "que_se_ve": "El personaje contesta llamada de un ratón estafador haciéndose pasar por pariente en la frontera.",
+      "tecnica_visual": "Cortes rítmicos plano/contraplano entre la víctima y el centro de llamadas."
+    },
+    {
+      "desde_s": 10,
+      "hasta_s": 28,
+      "que_se_ve": "El protagonista inventa un tío fallecido para engañar al estafador, quien cuelga desconcertado.",
+      "tecnica_visual": "Gags visuales con aureola angelical y cambios rápidos de expresión facial."
+    },
+    {
+      "desde_s": 28,
+      "hasta_s": 44,
+      "que_se_ve": "Llamada de falso secuestro exprés de la madre, quien está sentada al lado comiendo pan.",
+      "tecnica_visual": "Ironía dramática por encuadre simultáneo y remate con chanclazo animado."
+    },
+    {
+      "desde_s": 44,
+      "hasta_s": 59,
+      "que_se_ve": "Bombardeo de llamadas de premios falsos, paquetería y romance ruso.",
+      "tecnica_visual": "Montaje acelerado con pantalla de notificaciones acumuladas y cambios de disfraz del ratón."
+    },
+    {
+      "desde_s": 59,
+      "hasta_s": 103,
+      "que_se_ve": "Llamada del falso banco alertando de estafas; el protagonista cae por orgullo y da su CVV.",
+      "tecnica_visual": "Visualización gráfica de tarjeta de crédito revelando código de seguridad en pop-up."
+    },
+    {
+      "desde_s": 103,
+      "hasta_s": 109,
+      "que_se_ve": "El estafador ve saldo mísero de $37, le deposita $50 por lástima y el teléfono vuelve a sonar.",
+      "tecnica_visual": "Pantalla retro de terminal bancaria y notificación de app con final en loop abierto."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 48,
+    "segundos_por_plano_medio": 2.2,
+    "comentario": "Montaje dinámico basado en plano-contraplano cómico, acelerando progresivamente en el clímax de llamadas masivas."
+  },
+  "momento_wow": {
+    "segundo": 141,
+    "que_pasa": "Giro humorístico cuando el estafador se compadece del saldo de 37 pesos y le deposita 50 para comida."
+  },
+  "cierre": {
+    "tipo": "Loop abierto con teléfono volviendo a sonar tras la supuesta 'estafa a la inversa'",
+    "hace_bucle": true,
+    "cta": "Sin CTA explícito; incentiva repetición por sorpresa de remate"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif condensada y bold con trazo negro perimetral",
+    "animacion": "Pop-in sincronizado palabra por palabra con la voz en off",
+    "subtitulos": "Color blanco y amarillo para enfatizar remates cómicos"
+  },
+  "color_y_luz": "Paleta 2D saturada con tonos contrastantes (rojo, verde azulado, amarillo) estilo cartoon moderno.",
+  "camara_y_transiciones": [
+    "Cortes directos rítmicos",
+    "Zoom-in rápido para énfasis expresivo",
+    "Whip pan / barrido cómico en remates"
+  ],
+  "efectos": [
+    "Líneas de acción cinética estilo anime",
+    "Destellos de brillo para 'falso éxito'",
+    "Ondas de vibración de smartphone",
+    "Pantalla de glitch en monitor CRT antiguo"
+  ],
+  "graficos_y_datos": "UI simulada de notificaciones iOS, diseño esquemático de tarjeta de crédito y terminal bancaria de fósforo verde.",
+  "sonido": {
+    "voz": "Doblaje expresivo multifacético en acento mexicano para narrador y personajes",
+    "musica": "Pista ligera de comedia y misterio en segundo plano continuo",
+    "efectos_sonido": [
+      "Ringtone de celular",
+      "Sonido de cuelgue telefónico",
+      "Golpe de chancla",
+      "Notificación push de depósito exitoso"
+    ],
+    "mezcla": "Voces al frente con ducking balanceado en la base musical y SFX punzantes"
+  },
+  "que_lo_hace_premium": [
+    "Diseño de personajes y expresiones caricaturescas muy pulidas",
+    "Timing cómico preciso entre diálogo y efecto sonoro",
+    "Guion relatable que aborda estafas reales mediante sátira"
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Animación de vibración de smartphone",
+      "como_hacerlo_en_codigo": "Usar useCurrentFrame() con Math.sin(frame * 0.8) aplicado a un transform: rotate() alternando +/- 4 grados intercalado."
+    },
+    {
+      "tecnica": "Pop de números en tarjeta de crédito",
+      "como_hacerlo_en_codigo": "Interpolar cada dígito con spring() secuenciado mediante un delay en función del frame para simular tipeo numérico."
+    },
+    {
+      "tecnica": "Notificación flotante estilo push",
+      "como_hacerlo_en_codigo": "Interpolación translateY de -100px a 0 con damping elástico usando spring({ frame, fps, config: { damping: 12 } })."
+    }
+  ],
+  "idea_para_ALIGN": "Short educativo sobre fraudes bancarios donde un avatar animado rechaza trucos de ingeniería social hasta caer por vanidad en un número secreto.",
+  "mecanismo_humor": "giro/inversión de roles (el estafador acaba depositándole 50 pesos) + ironía",
+  "estilo_visual": "2D cartoon, personaje habla a cámara, doblaje mexicano",
+  "jerga": "«wey», «tío del gabacho»; muy natural",
+  "fecha_ficha": "2026-12-11"
+}

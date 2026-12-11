@@ -1,0 +1,76 @@
+{
+  "id": "tMDnUdUpkIE",
+  "url": "https://www.youtube.com/shorts/tMDnUdUpkIE",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "My Dad Quit the Family Group Chat… His Message Had Us CRYING! 😂",
+  "canal": "Update Text Words",
+  "vistas": 27759,
+  "ratio": 816.4,
+  "duracion_s": 3,
+  "formato": "motion sin cara",
+  "nicho": "Humor familiar / Finanzas (adaptable a lifestyle)",
+  "hook": {
+    "texto_y_visual_0_3s": "Pantallazo de tuit dramático sobre chats familiares con fondo de olas en movimiento",
+    "tecnica": "Lectura inmediata de texto meme + contraste visual de fondo en bucle",
+    "por_que_engancha": "Genera curiosidad y empatía instantánea con situaciones cotidianas pesadas"
+  },
+  "segundo_gancho": "La carta de renuncia humorística del padre a reaccionar a mensajes del grupo",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Tuit completo flotando sobre un video de olas rompiendo en rocas desde arriba",
+      "tecnica_visual": "Imagen estática dentro de un contenedor simulando tweet con fondo de video dinámico"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 0,
+    "segundos_por_plano_medio": 3,
+    "comentario": "Plano continuo estático que prioriza la lectura completa del texto"
+  },
+  "momento_wow": {
+    "segundo": 2,
+    "que_pasa": "La frase 'In perpetuity. I can't live with this pressure. I'm out.'"
+  },
+  "cierre": {
+    "tipo": "Corte seco al final de la lectura",
+    "hace_bucle": true,
+    "cta": "Ninguna"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif limpia estilo Twitter / San Francisco",
+    "animacion": "Estática dentro de la captura de pantalla",
+    "subtitulos": "No aplica, el contenido principal es el tuit completo"
+  },
+  "color_y_luz": "Azul oceánico natural en el fondo, blanco puro y negro para el cuadro de tuit",
+  "camara_y_transiciones": [
+    "Vista cenital en bucle continuo de olas"
+  ],
+  "efectos": [
+    "Fondo de video en loop"
+  ],
+  "graficos_y_datos": "UI simulada de post de Twitter/X",
+  "sonido": {
+    "voz": "Sin voz en off",
+    "musica": "Audio original de olas / ambiente",
+    "efectos_sonido": [],
+    "mezcla": "Sonido ambiente sutil"
+  },
+  "que_lo_hace_premium": [
+    "Uso de video de fondo cinemático y relajante que contrasta con el texto cómico y dramático",
+    "Tipografía y UI perfectamente legibles"
+  ],
+  "nota_calidad_visual_1_10": 7,
+  "recetas_remotion": [
+    {
+      "tecnica": "UI de Tweet flotante sobre fondo animado",
+      "como_hacerlo_en_codigo": "Usar un componente de contenedor con sombra y bordes redondeados simulando X/Twitter, posicionado con absolute sobre un `<OffthreadVideo>` o `<Loop>` reproduciendo un video de fondo con filtro de opacidad o blur."
+    }
+  ],
+  "idea_para_ALIGN": "Mostrar un tuit financiero o familiar simulado sobre el coste de vida actual utilizando exactamente este mismo formato estético de tweet sobre fondo en movimiento relajante.",
+  "mecanismo_humor": "ironía (el padre «dimite» del grupo familiar)",
+  "estilo_visual": "tuit sobre fondo en movimiento (olas), sin voz",
+  "jerga": "ninguna (inglés)",
+  "fecha_ficha": "2026-12-11"
+}

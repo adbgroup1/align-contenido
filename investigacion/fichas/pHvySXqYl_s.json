@@ -1,0 +1,103 @@
+{
+  "id": "pHvySXqYl_s",
+  "url": "https://www.youtube.com/shorts/pHvySXqYl_s",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "LA ABUELA LA LIÓ EN EL GRUPO FAMILIAR 💀 | Abuela Carmen #7 #divertido #shorts #mensajes",
+  "canal": "Leidochats",
+  "vistas": 5160,
+  "ratio": 5.5,
+  "duracion_s": 13,
+  "formato": "motion sin cara",
+  "nicho": "Humor / Historias de chat",
+  "hook": {
+    "texto_y_visual_0_3s": "Pregunta de la abuela sobre cómo borrar un mensaje en el chat familiar sobre fondo de corte satisfactorio.",
+    "tecnica": "Curiosidad inmediata y estimulación sensorial ASMR.",
+    "por_que_engancha": "Combina la intriga del drama familiar con vídeo ASMR hipnótico."
+  },
+  "segundo_gancho": "La revelación de que envió por error una foto del tío en el 'gimnasio'.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Corte de dulces turcos con tijeras y aparición del inicio del chat.",
+      "tecnica_visual": "Fondo ASMR satisfactorio con interfaz flotante centrada."
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 7,
+      "que_se_ve": "Corte de rollo de sushi con cuchillo mientras avanza la conversación.",
+      "tecnica_visual": "Cambio de plano de fondo para mantener retención visual."
+    },
+    {
+      "desde_s": 7,
+      "hasta_s": 9,
+      "que_se_ve": "Vuelta al corte de dulces turcos mientras se revela el remate del chat.",
+      "tecnica_visual": "Corte dinámico sincronizado con el diálogo audio."
+    },
+    {
+      "desde_s": 9,
+      "hasta_s": 13,
+      "que_se_ve": "Corte final de sushi y remate humorístico con llamada a la acción final.",
+      "tecnica_visual": "Overlay de CTA destacado en amarillo y rojo."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 4,
+    "segundos_por_plano_medio": 3.25,
+    "comentario": "Ritmo ágil alternando dos vídeos satisfactorios para evitar fatiga visual."
+  },
+  "momento_wow": {
+    "segundo": 9,
+    "que_pasa": "La tía descubre que el 'gimnasio' era un bar y entiende por qué su esposo no adelgaza."
+  },
+  "cierre": {
+    "tipo": "Llamada a la acción (CTA)",
+    "hace_bucle": false,
+    "cta": "¿Tu abuela haría esto? COMENTA"
+  },
+  "tipografia": {
+    "estilo": "Interfaz de usuario nativa de WhatsApp con tipografía Sans-serif limpia.",
+    "animacion": "Pop-in secuencial de bocadillos de mensaje.",
+    "subtitulos": "Sin subtítulos tradicionales; el texto se lee dentro de la UI del chat."
+  },
+  "color_y_luz": "Fondo realista brillante saturado con interfaz blanca de WhatsApp contrastada por sombra paralela.",
+  "camara_y_transiciones": [
+    "Cortes directos entre clips de fondo",
+    "Animación de escala suave para mensajes de chat"
+  ],
+  "efectos": [
+    "Sombra flotante sobre UI",
+    "Pop-up de bocadillos de chat"
+  ],
+  "graficos_y_datos": "Recreación gráfica simplificada de interfaz de chat de WhatsApp.",
+  "sonido": {
+    "voz": "Doblaje actuado en español con voz de abuela y nieto.",
+    "musica": "Música de fondo sutil y alegre.",
+    "efectos_sonido": [
+      "Sonido de notificación de mensaje",
+      "Pop al aparecer texto"
+    ],
+    "mezcla": "Voz prioritaria en primer plano, fondo musical tenue."
+  },
+  "que_lo_hace_premium": [
+    "Excelente sincronización de la actuación de voz con el texto visual",
+    "Elección de metraje satisfactorio de alta calidad como retención pasiva"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Animación de mensajes de chat secuenciales",
+      "como_hacerlo_en_codigo": "Usar componentes de React con `spring()` de Remotion interpolando la escala (`scale: spring(...)`) y opacidad según el `frame` actual."
+    },
+    {
+      "tecnica": "Alternancia de clips de fondo en bucle",
+      "como_hacerlo_en_codigo": "Renderizar `<OffthreadVideo>` dentro de `<Series.Sequence>` para alternar secuencias de vídeo B-roll sin caídas de framerate."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el formato de chat divertido a finanzas: una conversación donde un padre le pide consejo financiero al hijo y termina confesando un gasto absurdo.",
+  "mecanismo_humor": "error de la abuela en el chat familiar revela un secreto",
+  "estilo_visual": "chat sobre fondo ASMR (corte satisfactorio)",
+  "jerga": "español de España",
+  "fecha_ficha": "2026-12-11"
+}

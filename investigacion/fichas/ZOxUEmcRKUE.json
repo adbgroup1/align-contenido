@@ -1,0 +1,127 @@
+{
+  "id": "ZOxUEmcRKUE",
+  "url": "https://www.youtube.com/shorts/ZOxUEmcRKUE",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "La frase que más miedo te daba de niño #AyJuanito #mamamexicana #shorts",
+  "canal": "¡Ay, Juanito!",
+  "vistas": 571944,
+  "ratio": 86.9,
+  "duracion_s": 100,
+  "formato": "otro",
+  "nicho": "Animación / Humor y Nostalgia",
+  "hook": {
+    "texto_y_visual_0_3s": "Cartel 'LA FRASE QUE MÁS MIEDO DABA' con madre de ojos rojos demoníacos sonriendo y niño temblando.",
+    "tecnica": "Curiosidad nostálgica y arquetipo cultural universal.",
+    "por_que_engancha": "Apela a un trauma infantil compartido con estética de terror cómico inmediata."
+  },
+  "segundo_gancho": "Corte rápido al 'Chupacabras' y rebobinado al inicio del conflicto en el supermercado.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 9,
+      "que_se_ve": "Introducción de la madre aterradora, el niño temblando y mención del Chupacabras.",
+      "tecnica_visual": "Fondos oscuros, glow rojo en ojos y viñeteado de tensión."
+    },
+    {
+      "desde_s": 9,
+      "hasta_s": 28,
+      "que_se_ve": "Rebobinado VHS hacia el pasillo del supermercado; el niño pide un juguete y es rechazado.",
+      "tecnica_visual": "Transición de rebobinado rápido, popup de producto destacado con brillo."
+    },
+    {
+      "desde_s": 28,
+      "hasta_s": 44,
+      "que_se_ve": "Berrinche en el suelo; miradas de testigos y transformación siniestra de la madre.",
+      "tecnica_visual": "Corte cenital, zoom dramático con viñeta oscura y alma saliendo del niño."
+    },
+    {
+      "desde_s": 44,
+      "hasta_s": 60,
+      "que_se_ve": "Trayecto en auto en silencio sepulcral, intento de disculpa y rezo con reflector celestial.",
+      "tecnica_visual": "Movimiento parallax de ventana de auto, haz de luz cenital con partículas."
+    },
+    {
+      "desde_s": 60,
+      "hasta_s": 74,
+      "que_se_ve": "Llegada a casa, cierre de puerta y cámara lenta en primer plano al quitarse la chancla.",
+      "tecnica_visual": "Close-up macro top-down con sonido de tensión hiperbólico."
+    },
+    {
+      "desde_s": 74,
+      "hasta_s": 85,
+      "que_se_ve": "Persecución debajo de la cama y chancla teledirigida con visor HUD estilo videojuego.",
+      "tecnica_visual": "HUD de puntería futurista con tracking overlay y animación de trayectoria curva."
+    },
+    {
+      "desde_s": 85,
+      "hasta_s": 100,
+      "que_se_ve": "Transición a la adultez en penumbra: llamada telefónica de mamá, reflexión y CTA.",
+      "tecnica_visual": "Iluminación intimista nocturna, pantalla de teléfono interactiva y tarjeta final de cierre."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 22,
+    "segundos_por_plano_medio": 4.5,
+    "comentario": "Pacing narrativo clásico con pausas dramáticas calculadas para generar anticipación cómica."
+  },
+  "momento_wow": {
+    "segundo": 81,
+    "que_pasa": "La chancla entra en modo misil guiado con interfaz militar (Aimbot/Objetivo Fijado)."
+  },
+  "cierre": {
+    "tipo": "Giro emotivo y nostálgico que deriva en llamada a la acción comunitaria.",
+    "hace_bucle": false,
+    "cta": "Pregunta de interacción ('¿Cuál era la frase de tu mamá...?') y botón de suscripción animado."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold redondeada con borde negro grueso y alto contraste.",
+    "animacion": "Aparición estática por frase sincronizada con narración.",
+    "subtitulos": "Subtítulos centrados en el tercio inferior, texto amarillo/blanco con outline negro legible."
+  },
+  "color_y_luz": "Paleta saturada y limpia de caricatura 2D, alternada con viñeteados negros y haces de luz para momentos de suspenso.",
+  "camara_y_transiciones": [
+    "Cortes directos al ritmo del guion",
+    "Efecto rewind VHS estilizado",
+    "Zooms in rápidos para enfatizar expresiones faciales dramáticas"
+  ],
+  "efectos": [
+    "Brillo rojo en pupilas (Eye Glow)",
+    "Líneas de velocidad anime (Speed Lines)",
+    "HUD de videojuego con diana de fijación",
+    "Filtro sepia/nocturno con luz volumétrica"
+  ],
+  "graficos_y_datos": "UI de videojuego (target lock), popup de tarjeta de producto con brillos 2D y pantalla de smartphone animada.",
+  "sonido": {
+    "voz": "Doblaje expresivo multi-personaje con narrador omnisciente dinámico.",
+    "musica": "Transiciones temáticas: tensión suspenso, sintetizador ochentero de radio y melodía melancólica de piano.",
+    "efectos_sonido": [
+      "Rewind de cinta",
+      "Bloqueo de objetivo militar (beep)",
+      "Sonido seco de golpe de chancla",
+      "Campanadas solemnes y timbres"
+    ],
+    "mezcla": "Voz prominente al frente; silencios intencionales en el auto y crescendo en momentos de acción."
+  },
+  "que_lo_hace_premium": [
+    "Timing cómico preciso entre pausa sonora y punchline visual.",
+    "Integración de tropos pop (HUD militar en una chancla).",
+    "Transición fluida de comedia absurda a conexión emocional honesta."
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "HUD Aimbot sobre elemento animado",
+      "como_hacerlo_en_codigo": "Calcular coordenadas x/y de la chancla con 'interpolate' y renderizar sobre ella un SVG de retícula con escala modulada por 'spring'."
+    },
+    {
+      "tecnica": "Mirada demoníaca con ojos brillantes",
+      "como_hacerlo_en_codigo": "Crear componente de iris con 'boxShadow' o filtro SVG dropShadow animando radio e intensidad mediante Math.sin(frame)."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el concepto a 'La notificación que más miedo te daba': recrear el pánico infantil de la chancla aplicado a la alerta de saldo negativo o cobro de tarjeta a fin de mes, rematando con automatización de ahorro.",
+  "mecanismo_humor": "identificación + exageración (mamá con ojos de demonio, chancla misil con HUD militar)",
+  "estilo_visual": "2D cartoon con doblaje mexicano y rótulo arriba",
+  "jerga": "«mamá mexicana», «la chancla»; natural",
+  "fecha_ficha": "2026-12-11"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "tJ96ayDsxSI",
+  "url": "https://www.youtube.com/shorts/tJ96ayDsxSI",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "Babam “Hırsızı Yakaladım” Dedi… Bütün Aile Seferber Oldu! 😂",
+  "canal": "Son Görülmeler",
+  "vistas": 148629,
+  "ratio": 107.7,
+  "duracion_s": 27,
+  "formato": "grabación de pantalla",
+  "nicho": "humor familiar / finanzas cotidianas",
+  "hook": {
+    "texto_y_visual_0_3s": "Mensaje urgente en chat familiar sobre atrapar a un ladrón",
+    "tecnica": "Curiosidad extrema y alarma simulada en interfaz real de WhatsApp",
+    "por_que_engancha": "Genera intriga inmediata sobre un peligro casero inesperado"
+  },
+  "segundo_gancho": "La confusión de la madre y la llamada a la policía",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5,
+      "que_se_ve": "Chat de WhatsApp familiar con mensajes sobre el ladrón",
+      "tecnica_visual": "Simulación perfecta de interfaz móvil con notificaciones emergentes"
+    },
+    {
+      "desde_s": 5,
+      "hasta_s": 15,
+      "que_se_ve": "Intercambio de mensajes escalando la tensión del supuesto robo",
+      "tecnica_visual": "Aparición progresiva de burbujas de chat con marcas de tiempo"
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 27,
+      "que_se_ve": "Revelación del ladrón y desenlace cómico",
+      "tecnica_visual": "Scroll rápido y nuevos mensajes con cierre humorístico"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 8,
+    "segundos_por_plano_medio": 3.4,
+    "comentario": "Ritmo dinámico basado en la lectura de mensajes cortos y directos"
+  },
+  "momento_wow": {
+    "segundo": 19,
+    "que_pasa": "Se revela que el ladrón era un gato que robó pastırma"
+  },
+  "cierre": {
+    "tipo": "Remate humorístico",
+    "hace_bucle": false,
+    "cta": "ninguna"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif estándar de iOS (San Francisco)",
+    "animacion": "Entrada natural de notificaciones y burbujas de chat",
+    "subtitulos": "No aplica, el contenido son burbujas de texto nativas de chat"
+  },
+  "color_y_luz": "Interfaz clara de WhatsApp sobre fondo difuminado de ciudad",
+  "camara_y_transiciones": [
+    "Captura de pantalla estática con cambios de scroll nativos"
+  ],
+  "efectos": [
+    "Sonidos de notificación de mensajería"
+  ],
+  "graficos_y_datos": "Interfaz simulada de mensajería instantánea",
+  "sonido": {
+    "voz": "Voces superpuestas leyendo los mensajes en formato dramatizado",
+    "musica": "Ausencia de música de fondo, priorizando efectos realistas",
+    "efectos_sonido": [
+      "Notificaciones de mensajes"
+    ],
+    "mezcla": "Voces claras sobre efectos de ambiente"
+  },
+  "que_lo_hace_premium": [
+    "Recreación hiperrealista de una situación cotidiana en grupo de WhatsApp",
+    "Timing cómico excelente en la revelación final"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Animación de burbujas de chat estilo WhatsApp",
+      "como_hacerlo_en_codigo": "Usar componentes de React con delays usando useCurrentFrame y interpolations para simular la llegada de mensajes con sonido integrado."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar este formato de chat grupal falso para contar anécdotas de gastos imprevistos o estafas financieras cotidianas.",
+  "mecanismo_humor": "falsa alarma en el chat familiar → revelación trivial (el ladrón era el gato)",
+  "estilo_visual": "chat de WhatsApp a pantalla completa con voces",
+  "jerga": "ninguna (turco)",
+  "fecha_ficha": "2026-12-11"
+}

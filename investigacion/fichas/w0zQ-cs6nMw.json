@@ -1,0 +1,97 @@
+{
+  "id": "w0zQ-cs6nMw",
+  "url": "https://www.youtube.com/shorts/w0zQ-cs6nMw",
+  "fuente": "gemini",
+  "modelo": "gemini-3.1-flash-lite",
+  "titulo": "Don Michi fue al súper y perdió toda la quincena 😂🐱 #Shorts",
+  "canal": "La vida de don michi",
+  "vistas": 8454,
+  "ratio": 56,
+  "duracion_s": 24,
+  "formato": "otro",
+  "nicho": "Finanzas personales y humor",
+  "hook": {
+    "texto_y_visual_0_3s": "El personaje (gato con ropa de calle) señala directamente a cámara con un gesto de complicidad.",
+    "tecnica": "Romper la cuarta pared y contacto visual directo.",
+    "por_que_engancha": "El uso de un filtro de personaje antropomórfico genera curiosidad inmediata y establece un tono informal y cercano."
+  },
+  "segundo_gancho": "La revelación de que el presupuesto es insuficiente al ver los precios en el supermercado.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 8,
+      "que_se_ve": "Personaje hablando a cámara en el pasillo del supermercado.",
+      "tecnica_visual": "Plano medio con filtro de realidad aumentada."
+    },
+    {
+      "desde_s": 8,
+      "hasta_s": 15,
+      "que_se_ve": "El personaje empuja un carrito y reacciona exageradamente a los precios.",
+      "tecnica_visual": "Corte rápido y cambio de expresión facial (animación del filtro)."
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 24,
+      "que_se_ve": "El personaje fuera de la tienda con un solo producto barato.",
+      "tecnica_visual": "Plano medio estático con zoom digital sutil."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 3,
+    "segundos_por_plano_medio": 8,
+    "comentario": "Ritmo pausado que permite que la expresión del personaje y el diálogo sean los protagonistas."
+  },
+  "momento_wow": {
+    "segundo": 14,
+    "que_pasa": "El personaje hace una expresión de desesperación exagerada que enfatiza el dolor financiero."
+  },
+  "cierre": {
+    "tipo": "Pregunta retórica",
+    "hace_bucle": true,
+    "cta": "Generar empatía en los comentarios sobre la inflación."
+  },
+  "tipografia": {
+    "estilo": "No utiliza texto en pantalla, se apoya totalmente en la actuación del personaje.",
+    "animacion": "N/A",
+    "subtitulos": "No tiene."
+  },
+  "color_y_luz": "Iluminación estándar de supermercado, colores saturados y brillantes.",
+  "camara_y_transiciones": [
+    "Cámara en mano (estilo selfie)",
+    "Cortes directos"
+  ],
+  "efectos": [
+    "Filtro de realidad aumentada de gato",
+    "Sincronización labial (lip-sync) con el audio"
+  ],
+  "graficos_y_datos": "No utiliza gráficos, el contexto financiero se entiende por el entorno y el diálogo.",
+  "sonido": {
+    "voz": "Voz en off con tono cómico y sarcástico.",
+    "musica": "Música de fondo tipo 'lo-fi' o 'hip-hop' suave.",
+    "efectos_sonido": [
+      "Sonido de ambiente de supermercado"
+    ],
+    "mezcla": "La voz está claramente por encima de la música."
+  },
+  "que_lo_hace_premium": [
+    "Uso creativo de filtros de IA",
+    "Actuación expresiva que conecta con el espectador",
+    "Narrativa clara y breve"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Sincronización de expresiones faciales",
+      "como_hacerlo_en_codigo": "Usar 'interpolate' para mapear los niveles de audio a la escala o rotación de elementos de la cara (ojos/boca) en un componente SVG."
+    },
+    {
+      "tecnica": "Efecto de cámara en mano",
+      "como_hacerlo_en_codigo": "Aplicar una función de 'spring' a la propiedad 'transform' del contenedor principal para simular un movimiento natural de selfie."
+    }
+  ],
+  "idea_para_ALIGN": "Crear un personaje animado en Remotion que reaccione a datos financieros reales (ej. precio del dólar o inflación) usando la misma técnica de romper la cuarta pared.",
+  "mecanismo_humor": "identificación (la quincena no alcanza en el súper)",
+  "estilo_visual": "personaje animal 3D/IA hablando a cámara",
+  "jerga": "«quincena»; natural",
+  "fecha_ficha": "2026-12-11"
+}

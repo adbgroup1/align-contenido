@@ -1,0 +1,126 @@
+{
+  "id": "haChOXJ0mYc",
+  "url": "https://www.youtube.com/shorts/haChOXJ0mYc",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "Tu aguinaldo vale menos cada año (el taco que encoge) 🌮",
+  "canal": "Monetoon",
+  "vistas": 27486,
+  "ratio": 308.8,
+  "duracion_s": 58,
+  "formato": "motion sin cara",
+  "nicho": "finanzas personales",
+  "hook": {
+    "texto_y_visual_0_3s": "El protagonista mide su taco con una regla cada diciembre y cada año mide menos.",
+    "tecnica": "contraste visual absurdo mezclado con hábito cotidiano",
+    "por_que_engancha": "Genera curiosidad inmediata sobre una situación extraña que involucra comida y dinero."
+  },
+  "segundo_gancho": "La comparación entre el amigo que ahorra debajo del colchón y el protagonista que analiza el tamaño de los tacos para entender la inflación.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Un personaje midiendo un taco con regla en una taquería.",
+      "tecnica_visual": "Personaje 2D minimalista estilo monigote con zoom in al taco."
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 14,
+      "que_se_ve": "El amigo recibiendo aguinaldo y comprando tacos mientras el protagonista mide muy serio.",
+      "tecnica_visual": "Plano general de calle animada con rótulos de precios."
+    },
+    {
+      "desde_s": 14,
+      "hasta_s": 19,
+      "que_se_ve": "El amigo apilando billetes bajo el colchón feliz.",
+      "tecnica_visual": "Animación de habitación con billetes cayendo y personaje alegre."
+    },
+    {
+      "desde_s": 19,
+      "hasta_s": 28,
+      "que_se_ve": "Evolución del taco año con año: la tortilla no llega al borde, la carne cabe en cucharita.",
+      "tecnica_visual": "Secuencia rápida de planos con lupa y comparativa de tamaños."
+    },
+    {
+      "desde_s": 28,
+      "hasta_s": 38,
+      "que_se_ve": "Explicación de por qué suben los precios y dato del Inegi sobre inflación del 27%.",
+      "tecnica_visual": "Gráfica de línea ascendente y carteles de aumentos."
+    },
+    {
+      "desde_s": 38,
+      "hasta_s": 48,
+      "que_se_ve": "Definición visual de reduflación: mismo precio, menos comida.",
+      "tecnica_visual": "Balanza comparando dinero constante contra cantidad decreciente de taco."
+    },
+    {
+      "desde_s": 48,
+      "hasta_s": 58,
+      "que_se_ve": "Cinco diciembres después, el amigo saca sus 10,000 pesos y descubre que solo compra 500 mini tacos de tamaño moneda.",
+      "tecnica_visual": "Plano final cómico con billetes intactos y tacos diminutos, cerrando el concepto de pérdida de poder adquisitivo."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 18,
+    "segundos_por_plano_medio": 3.2,
+    "comentario": "Ritmo ágil impulsado por cortes rápidos en cada cambio de concepto económico."
+  },
+  "momento_wow": {
+    "segundo": 54,
+    "que_pasa": "El amigo abre el colchón tras 5 años y recibe 10,000 pesos intactos pero solo puede comprar tacos del tamaño de una moneda."
+  },
+  "cierre": {
+    "tipo": "moraleja financiera humorística",
+    "hace_bucle": false,
+    "cta": "ninguna explícita, moraleja implícita sobre ahorro vs inflación"
+  },
+  "tipografia": {
+    "estilo": "sans-serif gruesa estilo meme moderno con borde negro",
+    "animacion": "aparición por palabra con resaltado en amarillo",
+    "subtitulos": "centrados, dinámicos, cambian de color según énfasis"
+  },
+  "color_y_luz": "paleta vibrante y saturada estilo caricatura web con iluminación plana y destellos brillantes en dinero y comida",
+  "camara_y_transiciones": [
+    "zoom in constante",
+    "cortes directos al ritmo de la voz",
+    "panorámicas laterales rápidas"
+  ],
+  "efectos": [
+    "destellos dorados en billetes y tacos",
+    "signos de interrogación flotantes",
+    "lupa de aumento"
+  ],
+  "graficos_y_datos": "letrero de TACO $20, gráfica de línea de Inegi (+27%), balanza de mercado",
+  "sonido": {
+    "voz": "narrador profesional masculino con tono dinámico, cómico y claro",
+    "musica": "beat de fondo alegre, juguetón y constante estilo lo-fi cartoon",
+    "efectos_sonido": [
+      "whooshes en transiciones",
+      "brillos mágicos",
+      "monedas",
+      "aplausos o risas sutiles"
+    ],
+    "mezcla": "voces muy altas y claras, efectos destacados, música en segundo plano"
+  },
+  "que_lo_hace_premium": [
+    "animación vectorial fluida y limpia",
+    "metáfora visual brillante y relatable para explicar la reduflación",
+    "diseño de personajes expresivos y humor visual constante"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Aparición de subtítulos palabra por palabra con resaltado",
+      "como_hacerlo_en_codigo": "Usar useVideoConfig y interpolate para calcular el frame activo de cada palabra en un array de timestamps."
+    },
+    {
+      "tecnica": "Efecto de escala y zoom dinámico en elementos clave como la regla y el taco",
+      "como_hacerlo_en_codigo": "Aplicar spring() en la propiedad transform: scale() de un div contenedor en base al frame actual."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar el concepto de costo de oportunidad y pérdida de valor del dinero con una comparativa visual entre gastar hoy y ahorrar en efectivo a 5 años.",
+  "mecanismo_humor": "metáfora literal (el taco que encoge) + ironía",
+  "estilo_visual": "2D cartoon con narrador (Monetoon)",
+  "jerga": "«aguinaldo», tacos; natural",
+  "fecha_ficha": "2026-12-11"
+}

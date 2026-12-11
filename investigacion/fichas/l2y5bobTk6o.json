@@ -1,0 +1,90 @@
+{
+  "id": "l2y5bobTk6o",
+  "url": "https://www.youtube.com/shorts/l2y5bobTk6o",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "Dedem mirası kime bıraktı? 👴😂 #shorts #komedi",
+  "canal": "Aile Komedisi",
+  "vistas": 151494,
+  "ratio": 6.3,
+  "duracion_s": 65,
+  "formato": "grabación de pantalla",
+  "nicho": "comedia / relaciones familiares",
+  "hook": {
+    "texto_y_visual_0_3s": "Pantalla de chat grupal de WhatsApp llamada 'Torunlar' (Nietos) con la notificación de creación del grupo y un mensaje de voz del abuelo a los 3 segundos.",
+    "tecnica": "Curiosidad inmediata y formato reconocible de chat.",
+    "por_que_engancha": "Genera intriga sobre qué va a decir el patriarca de la familia en un grupo de chat."
+  },
+  "segundo_gancho": "La confesión de que va a escribir el testamento para ver quién lo quiere más (minuto 0:02), seguida por respuestas inesperadas y cómicas de los nietos.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 9,
+      "que_se_ve": "Mensaje de audio inicial del abuelo diciendo que va a hacer testamento a los 84 años.",
+      "tecnica_visual": "Burbuja de chat expandida con texto generado automáticamente."
+    },
+    {
+      "desde_s": 9,
+      "hasta_s": 22,
+      "que_se_ve": "Respuestas de los nietos Mert y Selin intentando congraciarse con el abuelo y enviando fotos.",
+      "tecnica_visual": "Scroll automático vertical de chat de mensajería."
+    },
+    {
+      "desde_s": 22,
+      "hasta_s": 65,
+      "que_se_ve": "Giro de guion: el abuelo aclara que el de la foto es el difunto tío, y más adelante revela que se ha casado con una mujer de 34 años, dejando a los nietos sin herencia.",
+      "tecnica_visual": "Mensajes rápidos de texto, emojis y salida abrupta del grupo."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 18,
+    "segundos_por_plano_medio": 3.6,
+    "comentario": "El ritmo imita una conversación real de WhatsApp con pausas y respuestas ágiles que aceleran el clímax cómico."
+  },
+  "momento_wow": {
+    "segundo": 49,
+    "que_pasa": "El abuelo anuncia que se ha casado con una mujer de 34 años y que no necesitan herencia."
+  },
+  "cierre": {
+    "tipo": "abandono de grupo",
+    "hace_bucle": false,
+    "cta": "ninguna"
+  },
+  "tipografia": {
+    "estilo": "fuente nativa de interfaz de WhatsApp (San Francisco / Roboto)",
+    "animacion": "aparición instantánea de burbujas de chat",
+    "subtitulos": "sí"
+  },
+  "color_y_luz": "fondo claro con tonos grises y blancos característicos de la interfaz de chat en modo claro",
+  "camara_y_transiciones": [
+    "scroll vertical continuo simulando la lectura del chat"
+  ],
+  "efectos": [
+    "notificaciones de audio de WhatsApp"
+  ],
+  "graficos_y_datos": "interfaz de usuario simulada de mensajería instantánea",
+  "sonido": {
+    "voz": "actuación de voz en off graciosa imitando al abuelo y a los nietos",
+    "musica": "ninguna",
+    "efectos_sonido": [
+      "efectos de notificación de mensaje"
+    ],
+    "mezcla": "diálogo claro sin música de fondo para priorizar la comedia verbal"
+  },
+  "que_lo_hace_premium": [
+    "recreación hiperrealista de una interfaz de chat muy familiar",
+    "timing cómico perfecto en los giros de guion"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Animación de chat de mensajería automática",
+      "como_hacerlo_en_codigo": "Usar componentes de React con arrays de mensajes que se renderizan secuencialmente con delays controlados por `setTimeout` o interpolaciones de Remotion."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar este formato de chat falso a un escenario financiero: un grupo familiar donde los tíos discuten sobre criptomonedas y herencias de forma absurda.",
+  "mecanismo_humor": "dinero en el chat familiar: el abuelo «prueba» a los nietos con la herencia y el giro final lo deja sin herencia para nadie",
+  "estilo_visual": "chat de WhatsApp con notas de voz actuadas",
+  "jerga": "ninguna (turco)",
+  "fecha_ficha": "2026-12-11"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "-8AnVRuTUc4",
+  "url": "https://www.youtube.com/shorts/-8AnVRuTUc4",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "Se me acaba la quincena en el puro árbol",
+  "canal": "Esto le pasó a mi compa",
+  "vistas": 27270,
+  "ratio": 214.7,
+  "duracion_s": 5,
+  "formato": "motion sin cara",
+  "nicho": "finanzas personales / humor económico",
+  "hook": {
+    "texto_y_visual_0_3s": "CJ de GTA San Andreas decorando una escoba como árbol de navidad con luces y adornos mínimos, acompañado de texto sobre el precio de los árboles.",
+    "tecnica": "Uso de personaje meme icónico en situación absurda y relatable",
+    "por_que_engancha": "Genera curiosidad inmediata al mezclar cultura pop con un dolor cotidiano (la inflación y precios navideños altos)"
+  },
+  "segundo_gancho": "El contraste continuo entre la pobreza de los materiales (una escoba) y la música festiva exagerada",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5,
+      "que_se_ve": "CJ poniendo una esfera navideña en el palo de una escoba decorada con luces LED y una estrella de papel en la punta.",
+      "tecnica_visual": "Animación 3D estilo videojuego clásico con iluminación interior cálida y subtítulos dinámicos de alto contraste"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 0,
+    "segundos_por_plano_medio": 5,
+    "comentario": "Plano único continuo muy efectivo para sketches cortos de humor"
+  },
+  "momento_wow": {
+    "segundo": 2,
+    "que_pasa": "Se revela por completo que el árbol de navidad es en realidad una escoba de limpieza conectada a la corriente."
+  },
+  "cierre": {
+    "tipo": "humorístico / abrupto",
+    "hace_bucle": true,
+    "cta": "ninguna"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold blanca con borde negro para máxima legibilidad",
+    "animacion": "Aparición palabra por palabra sincronizada con el ritmo del audio",
+    "subtitulos": "Centrales, grandes y dinámicos"
+  },
+  "color_y_luz": "Ambiente de sala de estar cálida con luz artificial tenue y destellos brillantes en las luces del árbol improvisado",
+  "camara_y_transiciones": [
+    "Plano medio fijo estilo cinemática de videojuego",
+    "Sin cortes de cámara"
+  ],
+  "efectos": [
+    "Brillo en las luces navideñas",
+    "Sombras ambientales 3D"
+  ],
+  "graficos_y_datos": "Texto overlay flotante con frase humorística sobre el coste de la vida",
+  "sonido": {
+    "voz": "Efectos musicales festivos altos y alegres estilo villancico navideño clásico",
+    "musica": "Villancico alegre y festivo con coros",
+    "efectos_sonido": [
+      "Sonidos de ambiente festivo alegre"
+    ],
+    "mezcla": "Música alta y clara sobre voz/efectos"
+  },
+  "que_lo_hace_premium": [
+    "Uso impecable de modelos 3D reconocibles",
+    "Sincronización perfecta entre la música y la acción del personaje",
+    "Humor visual inmediato y universal"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Integración de personajes 3D o avatares virales en escenas cotidianas",
+      "como_hacerlo_en_codigo": "Usar @react-three/fiber para renderizar modelos GLTF/GLB y animar huesos con interpolación lineal basada en useFrame."
+    },
+    {
+      "tecnica": "Subtítulos dinámicos estilo TikTok con resaltado de palabras",
+      "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo (timestamps) y aplicar transformaciones de escala (spring physics) al llegar al tiempo actual de audio."
+    }
+  ],
+  "idea_para_ALIGN": "Crear una comparativa animada en código donde un avatar corporativo gasta $500 en un árbol comercial frente al gráfico de cómo ese dinero invertido en S&P 500 se convierte en el futuro.",
+  "mecanismo_humor": "remate visual en 2 s (el árbol es una escoba)",
+  "estilo_visual": "meme con personaje de videojuego (no reutilizable)",
+  "jerga": "«se me acaba la quincena»; natural",
+  "fecha_ficha": "2026-12-11"
+}
