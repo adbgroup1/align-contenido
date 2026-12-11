@@ -67,8 +67,11 @@ Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no 
 ```
 
 **Reglas de la parrilla:**
-- **Al menos la mitad de los encargos tocan inversión** (P1, o P2/P3 con ángulo de inversión). P4 como mucho 2 de cada 7.
-- **Al menos 2 de cada 7 son de actualidad del mundo** (veta A o B), con fecha de caducidad. Si algo caduca en horas,
+- **El reparto de Alain (`GUIA.md`, «v5 · 4»), por cada 7 encargos:** ~4 de **inversión** (fondos, ETF, empresas y
+  cómo analizarlas con PER, P/S o EBITDA, bonos, interés compuesto, protección y gestión patrimonial, comprar vivienda,
+  negocios), 1–2 de **macro y noticias** (inflación, tipos de interés y productividad; noticias con su lado de dinero) y
+  1–2 de **finanzas personales / vida con dinero**. Varía los subtemas de inversión: no dos ETF seguidos.
+- **De esos, al menos 1 de cada 7 es de actualidad del mundo** (veta A o B), con fecha de caducidad. Si algo caduca en horas,
   márcalo `exprés` y ponlo el primero: lo recoge la Investigación de tarde.
 - **Neutro e internacional:** que lo entienda cualquier hispanohablante. Un dato de un país vale si la historia se
   entiende fuera (el país lo dice el guion).

@@ -2,6 +2,26 @@
 
 *v5 · 2 · 11 dic 2026 · español neutro, más mundo y más inversión, director de temas (sobre v5 · 6 dic, autonomía total)*
 
+## v5 · 4 · El reparto de Alain: 60 % inversión, 20 % macro y noticias, 20 % finanzas personales (11 dic): manda sobre las proporciones de v5 · 2
+
+Alain De La Bastide (el dueño de ALIGN), en un audio del 11 dic con feedback de los vídeos: hay demasiado de
+organización, finanzas personales y «las relaciones de la gente con el dinero». Hay que **subir mucho la inversión**.
+
+| Bloque | Cuánto | Qué entra (temas que dio Alain) |
+|---|---|---|
+| **Inversión** (P1, y P3 cuando es analizar una empresa) | **~60 %** (unos 4 de cada 7) | Interés compuesto. **Fondos** y **ETF**: qué son y cómo funcionan por dentro. **Empresas concretas y cómo analizarlas**: PER (precio/beneficio), P/S (precio/ventas), EBITDA, qué significa cada métrica. Un poco de **negocios** (cómo gana dinero una empresa). **Bonos**: cómo funcionan. **Protección y gestión patrimonial**: estrategias para proteger lo que tienes. **Planificar la compra de una vivienda**. Cómo se invierte en la práctica |
+| **Macro y noticias** (P2) | **~20 %** (1–2 de cada 7) | Noticias interesantes del mundo con su lado de dinero. **La relación entre inflación, tipos de interés y productividad** (Alain: «superimportante») |
+| **Finanzas personales y vida con dinero** (P4) | **~20 %** (como mucho 1–2 de cada 7) | Organización, presupuesto, las series de la vida con dinero (Tía Chuy…) |
+
+- **Analizar una empresa no es recomendarla:** se explica cómo se lee una métrica con una empresa real de ejemplo
+  (cifras públicas, con fecha y fuente: informes anuales, la propia empresa, la bolsa), nunca «compra/vende X» ni
+  «está barata». Cierre con «esto no es una recomendación de inversión».
+- Bonos, fondos, ETF y vivienda: concepto y mecánica; lo pasado con fecha y «no garantiza nada»; lo futuro,
+  «hipotético». Nada de nombrar un producto para contratarlo.
+- La comedia y las 8 piezas siguen: inversión contada con historia, no clase. Una métrica como el PER cabe en un
+  sketch («tu amigo te vende su puesto de tacos por 30 años de beneficios: eso es un PER de 30»).
+- Lo aplica el **Director de temas** en la parrilla; Ideas y el manager lo comprueban por tanda.
+
 ## v5 · 3 · La estructura de 8 piezas (11 dic): manda sobre cómo se ordena un guion
 
 Andrés, 11 dic, sobre el reel de @datosmotion (la montaña rusa, ficha `ig-DfFi__Pxx1M`): **«No solo quiero que
@@ -68,7 +88,7 @@ o la inversión. Los cuatro **pilares** (idea tomada de `marketingskills`, «con
 | **P3 · Empresas, marcas y famosos** | Cómo gana dinero una empresa, un deportista o un creador; las decisiones buenas y las ruinosas | Cómo gana dinero Netflix; el futbolista que invirtió y el que lo perdió todo |
 | **P4 · La vida con dinero** | La comedia del día a día (oficina, familia, pareja, amigos) con el dinero de fondo | Tía Chuy, el bono, el que organiza el regalo |
 
-- **Inversión: al menos la mitad de los vídeos la tocan** (P1, o P2/P3 con ángulo de inversión). Es lo que pide
+- **(Sustituido por «v5 · 4»: ~60 % inversión, ~20 % macro, ~20 % finanzas personales.)** Antes: **al menos la mitad de los vídeos la tocan** (P1, o P2/P3 con ángulo de inversión). Es lo que pide
   Andrés y lo que más engancha. Siempre con los límites legales: concepto, nunca «compra X»; rentabilidades pasadas
   con fecha y «no garantiza nada»; ejemplos futuros, «hipotético».
 - **P4 como mucho 2 de cada 7.** Las finanzas personales básicas sin puente, solo si el tablero dice que funcionan.

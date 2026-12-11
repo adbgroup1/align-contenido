@@ -1,140 +1,145 @@
 {
- "nota": "Voz de ALIGN para México. La decide el bucle (hipótesis H6), no Andrés: voz.mjs reparte los vídeos entre las voces de «rotacion» (la menos usada primero) y apunta cada una en «asignadas». Resultados compara las voces y, cuando una gana con datos, la pone en «principal» con ganadora: true y recorta la rotación. Los IDs de ElevenLabs no son secretos.",
- "principal": {
-  "id": "ewn5JTa3lNPY8QVuZJi6",
-  "nombre": "Ana Sofía-Conversational",
-  "ganadora": false
- },
- "rotacion": [
-  "ewn5JTa3lNPY8QVuZJi6",
-  "YKUjKbMlejgvkOZlnnvt",
-  "HxRDsm0E8jdUUrG0lqbK",
-  "j7e3J6ksqsziQcIGyAWI"
- ],
- "asignadas": {
-  "W49-07": "9Godp7dNohUvXk6qp0gS",
-  "W49-08": "sDh3eviBhiuHKi0MjTNq",
-  "W49-09": "JYyJjNPfmNJdaby8LdZs",
-  "W49-17": "iDEmt5MnqUotdwCIVplo",
-  "W49-13": "9Godp7dNohUvXk6qp0gS",
-  "W49-15": "sDh3eviBhiuHKi0MjTNq",
-  "W49-14": "JYyJjNPfmNJdaby8LdZs",
-  "W49-12": "iDEmt5MnqUotdwCIVplo",
-  "W49-16": "9Godp7dNohUvXk6qp0gS",
-  "W49-19": "sDh3eviBhiuHKi0MjTNq",
-  "W49-20": "JYyJjNPfmNJdaby8LdZs",
-  "W49-21": "iDEmt5MnqUotdwCIVplo",
-  "W49-22": "9Godp7dNohUvXk6qp0gS",
-  "W49-23": "sDh3eviBhiuHKi0MjTNq",
-  "W49-25": "ewn5JTa3lNPY8QVuZJi6",
-  "W49-26": "YKUjKbMlejgvkOZlnnvt",
-  "W49-27": "j7e3J6ksqsziQcIGyAWI",
-  "W49-28": "HxRDsm0E8jdUUrG0lqbK",
-  "W49-29": "ewn5JTa3lNPY8QVuZJi6",
-  "W49-32": "YKUjKbMlejgvkOZlnnvt",
-  "W49-30": "HxRDsm0E8jdUUrG0lqbK",
-  "W49-33": "j7e3J6ksqsziQcIGyAWI",
-  "W49-34": "ewn5JTa3lNPY8QVuZJi6",
-  "W49-35": "YKUjKbMlejgvkOZlnnvt",
-  "W50-01": "HxRDsm0E8jdUUrG0lqbK",
-  "W50-02": "j7e3J6ksqsziQcIGyAWI",
-  "W50-06": "ewn5JTa3lNPY8QVuZJi6",
-  "W50-03": "YKUjKbMlejgvkOZlnnvt",
-  "W50-05": "ewn5JTa3lNPY8QVuZJi6",
-  "W50-13": "ewn5JTa3lNPY8QVuZJi6",
-  "W50-16": "ewn5JTa3lNPY8QVuZJi6",
-  "W50-14": "ewn5JTa3lNPY8QVuZJi6",
-  "W50-18": "ewn5JTa3lNPY8QVuZJi6",
-  "W50-15": "ewn5JTa3lNPY8QVuZJi6",
-  "W50-07": "HxRDsm0E8jdUUrG0lqbK",
-  "W50-09": "j7e3J6ksqsziQcIGyAWI",
-  "W50-08": "YKUjKbMlejgvkOZlnnvt",
-  "W50-10": "HxRDsm0E8jdUUrG0lqbK",
-  "W50-11": "j7e3J6ksqsziQcIGyAWI",
-  "W51-04": "YKUjKbMlejgvkOZlnnvt",
-  "W51-02": "HxRDsm0E8jdUUrG0lqbK",
-  "W50-19": "YKUjKbMlejgvkOZlnnvt",
-  "W51-05": "ewn5JTa3lNPY8QVuZJi6",
-  "W50-20": "j7e3J6ksqsziQcIGyAWI"
- },
- "en_prueba": [
-  {
-   "id": "ewn5JTa3lNPY8QVuZJi6",
-   "nombre": "Ana Sofía-Conversational",
-   "genero": "female",
-   "nota": 9.4
+  "nota": "Voz de ALIGN para México. La decide el bucle (hipótesis H6), no Andrés: voz.mjs reparte los vídeos entre las voces de «rotacion» (la menos usada primero) y apunta cada una en «asignadas». Resultados compara las voces y, cuando una gana con datos, la pone en «principal» con ganadora: true y recorta la rotación. Los IDs de ElevenLabs no son secretos.",
+  "principal": {
+    "id": "ewn5JTa3lNPY8QVuZJi6",
+    "nombre": "Ana Sofía-Conversational",
+    "ganadora": false
   },
-  {
-   "id": "YKUjKbMlejgvkOZlnnvt",
-   "nombre": "Alejandro Ballesteros-Warm and Joyful",
-   "genero": "male",
-   "nota": 8.9
+  "rotacion": [
+    "ewn5JTa3lNPY8QVuZJi6",
+    "YKUjKbMlejgvkOZlnnvt",
+    "HxRDsm0E8jdUUrG0lqbK",
+    "j7e3J6ksqsziQcIGyAWI"
+  ],
+  "asignadas": {
+    "W49-07": "9Godp7dNohUvXk6qp0gS",
+    "W49-08": "sDh3eviBhiuHKi0MjTNq",
+    "W49-09": "JYyJjNPfmNJdaby8LdZs",
+    "W49-17": "iDEmt5MnqUotdwCIVplo",
+    "W49-13": "9Godp7dNohUvXk6qp0gS",
+    "W49-15": "sDh3eviBhiuHKi0MjTNq",
+    "W49-14": "JYyJjNPfmNJdaby8LdZs",
+    "W49-12": "iDEmt5MnqUotdwCIVplo",
+    "W49-16": "9Godp7dNohUvXk6qp0gS",
+    "W49-19": "sDh3eviBhiuHKi0MjTNq",
+    "W49-20": "JYyJjNPfmNJdaby8LdZs",
+    "W49-21": "iDEmt5MnqUotdwCIVplo",
+    "W49-22": "9Godp7dNohUvXk6qp0gS",
+    "W49-23": "sDh3eviBhiuHKi0MjTNq",
+    "W49-25": "ewn5JTa3lNPY8QVuZJi6",
+    "W49-26": "YKUjKbMlejgvkOZlnnvt",
+    "W49-27": "j7e3J6ksqsziQcIGyAWI",
+    "W49-28": "HxRDsm0E8jdUUrG0lqbK",
+    "W49-29": "ewn5JTa3lNPY8QVuZJi6",
+    "W49-32": "YKUjKbMlejgvkOZlnnvt",
+    "W49-30": "HxRDsm0E8jdUUrG0lqbK",
+    "W49-33": "j7e3J6ksqsziQcIGyAWI",
+    "W49-34": "ewn5JTa3lNPY8QVuZJi6",
+    "W49-35": "YKUjKbMlejgvkOZlnnvt",
+    "W50-01": "HxRDsm0E8jdUUrG0lqbK",
+    "W50-02": "j7e3J6ksqsziQcIGyAWI",
+    "W50-06": "ewn5JTa3lNPY8QVuZJi6",
+    "W50-03": "YKUjKbMlejgvkOZlnnvt",
+    "W50-05": "ewn5JTa3lNPY8QVuZJi6",
+    "W50-13": "ewn5JTa3lNPY8QVuZJi6",
+    "W50-16": "ewn5JTa3lNPY8QVuZJi6",
+    "W50-14": "ewn5JTa3lNPY8QVuZJi6",
+    "W50-18": "ewn5JTa3lNPY8QVuZJi6",
+    "W50-15": "ewn5JTa3lNPY8QVuZJi6",
+    "W50-07": "HxRDsm0E8jdUUrG0lqbK",
+    "W50-09": "j7e3J6ksqsziQcIGyAWI",
+    "W50-08": "YKUjKbMlejgvkOZlnnvt",
+    "W50-10": "HxRDsm0E8jdUUrG0lqbK",
+    "W50-11": "j7e3J6ksqsziQcIGyAWI",
+    "W51-04": "YKUjKbMlejgvkOZlnnvt",
+    "W51-02": "HxRDsm0E8jdUUrG0lqbK",
+    "W50-19": "YKUjKbMlejgvkOZlnnvt",
+    "W51-05": "ewn5JTa3lNPY8QVuZJi6",
+    "W50-20": "j7e3J6ksqsziQcIGyAWI"
   },
-  {
-   "id": "HxRDsm0E8jdUUrG0lqbK",
-   "nombre": "Javi - Social Media",
-   "genero": "male",
-   "nota": 8.9
+  "en_prueba": [
+    {
+      "id": "ewn5JTa3lNPY8QVuZJi6",
+      "nombre": "Ana Sofía-Conversational",
+      "genero": "female",
+      "nota": 9.4
+    },
+    {
+      "id": "YKUjKbMlejgvkOZlnnvt",
+      "nombre": "Alejandro Ballesteros-Warm and Joyful",
+      "genero": "male",
+      "nota": 8.9
+    },
+    {
+      "id": "HxRDsm0E8jdUUrG0lqbK",
+      "nombre": "Javi - Social Media",
+      "genero": "male",
+      "nota": 8.9
+    },
+    {
+      "id": "j7e3J6ksqsziQcIGyAWI",
+      "nombre": "Valentina - Energetic and Radiant",
+      "genero": "female",
+      "nota": 8.9
+    }
+  ],
+  "descartadas": [
+    {
+      "id": "htFfPSZGJwjBv1CL0aMD",
+      "motivo": "acento latino neutro, no mexicano"
+    },
+    {
+      "id": "m7yTemJqdIqrcNleANfX",
+      "motivo": "tranquila, muy parecida a Enrique; se prueba si las 4 primeras no despegan"
+    },
+    {
+      "id": "qGUobVOQFekqmtk6YZdK",
+      "motivo": "Chente: 9.4 en el casting, pero es una voz de llamadas de cobranza (tono call center) y dejaba la rotación en 3 mujeres y 1 hombre; entra Alejandro Ballesteros (8.9)"
+    }
+  ],
+  "anterior_espana": {
+    "id": "WWVK6dYMrl0ZHnHT7cRj",
+    "nombre": "Alejandro Castellanos (España)"
   },
-  {
-   "id": "j7e3J6ksqsziQcIGyAWI",
-   "nombre": "Valentina - Energetic and Radiant",
-   "genero": "female",
-   "nota": 8.9
-  }
- ],
- "descartadas": [
-  {
-   "id": "htFfPSZGJwjBv1CL0aMD",
-   "motivo": "acento latino neutro, no mexicano"
+  "rotacion_anterior": [
+    "9Godp7dNohUvXk6qp0gS",
+    "sDh3eviBhiuHKi0MjTNq",
+    "JYyJjNPfmNJdaby8LdZs",
+    "iDEmt5MnqUotdwCIVplo"
+  ],
+  "personajes": {
+    "mama": {
+      "id": "iBGVhgcEZS6A5gTOjqSJ",
+      "nombre": "Gabiyoya - Warm, Gentle and Friendly",
+      "nota": 8.8
+    },
+    "abuelita": {
+      "id": "D3ws14YxTqcjPaXEOehR",
+      "nombre": "Azu - Calm, Soft and Melodic",
+      "nota": 9.1
+    },
+    "compa": {
+      "id": "KaqDAydogRM91Fctgddi",
+      "nombre": "Arath Figueroa - Mexican Chilango",
+      "nota": 9.4
+    },
+    "tia": {
+      "id": "twZzvyYIl5ntDHC1Vatv",
+      "nombre": "Angelica - Friendly, Energetic & Professional",
+      "nota": 9.1
+    },
+    "villano": {
+      "id": "j3pzCmrdzkT5DUtyT61a",
+      "nombre": "Paloma - Resonant and Earthy",
+      "nota": 9
+    },
+    "alain": {
+      "id": "2MReRxwHryPADP3eO7Va",
+      "nombre": "Alain (ALIGN narrador) · clon instantáneo de su voz, 11 dic",
+      "nota": "voz real de Alain De La Bastide, con su permiso. Solo para el personaje Alain (src/estilos/alain.tsx). NO usar en vídeos publicados hasta que se avise por el buzón."
+    }
   },
-  {
-   "id": "m7yTemJqdIqrcNleANfX",
-   "motivo": "tranquila, muy parecida a Enrique; se prueba si las 4 primeras no despegan"
-  },
-  {
-   "id": "qGUobVOQFekqmtk6YZdK",
-   "motivo": "Chente: 9.4 en el casting, pero es una voz de llamadas de cobranza (tono call center) y dejaba la rotación en 3 mujeres y 1 hombre; entra Alejandro Ballesteros (8.9)"
-  }
- ],
- "anterior_espana": {
-  "id": "WWVK6dYMrl0ZHnHT7cRj",
-  "nombre": "Alejandro Castellanos (España)"
- },
- "rotacion_anterior": [
-  "9Godp7dNohUvXk6qp0gS",
-  "sDh3eviBhiuHKi0MjTNq",
-  "JYyJjNPfmNJdaby8LdZs",
-  "iDEmt5MnqUotdwCIVplo"
- ],
- "personajes": {
-  "mama": {
-   "id": "iBGVhgcEZS6A5gTOjqSJ",
-   "nombre": "Gabiyoya - Warm, Gentle and Friendly",
-   "nota": 8.8
-  },
-  "abuelita": {
-   "id": "D3ws14YxTqcjPaXEOehR",
-   "nombre": "Azu - Calm, Soft and Melodic",
-   "nota": 9.1
-  },
-  "compa": {
-   "id": "KaqDAydogRM91Fctgddi",
-   "nombre": "Arath Figueroa - Mexican Chilango",
-   "nota": 9.4
-  },
-  "tia": {
-   "id": "twZzvyYIl5ntDHC1Vatv",
-   "nombre": "Angelica - Friendly, Energetic & Professional",
-   "nota": 9.1
-  },
-  "villano": {
-   "id": "j3pzCmrdzkT5DUtyT61a",
-   "nombre": "Paloma - Resonant and Earthy",
-   "nota": 9
-  }
- },
- "modelo": "eleven_v3",
- "casting": "media/pruebas/casting/RANKING.md (2026-11-27)",
- "nota_casting": "27 nov: Gemini puntúa casi todo con 9 de acento (incluida una voz de España de control), así que su nota no distingue bien. Solo entran voces etiquetadas con acento mexicano en la Voice Library. Andrés tiene la última palabra al oírlas (RANKING.md)."
+  "modelo": "eleven_v3",
+  "casting": "media/pruebas/casting/RANKING.md (2026-11-27)",
+  "nota_casting": "27 nov: Gemini puntúa casi todo con 9 de acento (incluida una voz de España de control), así que su nota no distingue bien. Solo entran voces etiquetadas con acento mexicano en la Voice Library. Andrés tiene la última palabra al oírlas (RANKING.md)."
 }

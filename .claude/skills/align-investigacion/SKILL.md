@@ -6,7 +6,7 @@ description: Agente 1 de ALIGN. Busca sin descanso lo que se está haciendo vira
 
 > **v5 · 2 (11 dic), manda sobre todo lo de abajo:** los vídeos van en **español latino neutro** (sin jerga
 > regional; dólares o la moneda del país con su equivalencia), el **tema lo encarga el Director de temas** en
-> `investigacion/PARRILLA.md` y **al menos la mitad toca inversión** (`GUIA.md`, «v5 · 2»). Donde abajo diga
+> `investigacion/PARRILLA.md` y **~60 % es inversión, ~20 % macro y ~20 % finanzas personales** (`GUIA.md`, «v5 · 4», el reparto de Alain). Donde abajo diga
 > «México», «español de México», «pesos», «jerga» o «fuente mexicana», léelo como neutro e internacional.
 # Agente 1 — Investigación de virales (Gemini si funciona; si no, Claude)
 

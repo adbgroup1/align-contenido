@@ -6,7 +6,7 @@ description: Agente 5 (manager) de ALIGN. Elige y mejora en bucle los guiones co
 
 > **v5 · 2 (11 dic), manda sobre todo lo de abajo:** los vídeos van en **español latino neutro** (sin jerga
 > regional; dólares o la moneda del país con su equivalencia), el **tema lo encarga el Director de temas** en
-> `investigacion/PARRILLA.md` y **al menos la mitad toca inversión** (`GUIA.md`, «v5 · 2»). Donde abajo diga
+> `investigacion/PARRILLA.md` y **~60 % es inversión, ~20 % macro y ~20 % finanzas personales** (`GUIA.md`, «v5 · 4», el reparto de Alain). Donde abajo diga
 > «México», «español de México», «pesos», «jerga» o «fuente mexicana», léelo como neutro e internacional.
 # Agente 5 — Manager
 
@@ -64,7 +64,8 @@ mexicano. Escribe 3 remates nuevos para el final y 1 chiste más a mitad; quéda
 - **11 dic (`GUIA.md`, «v5 · 2»): encargo, neutro e inversión.** Devuelve el guion que no cite un encargo de
   `investigacion/PARRILLA.md`, que no tenga el puente al dinero antes del segundo 10 o que tenga jerga de un solo
   país (en el punch-up, cámbiala por algo neutro que sea igual de gracioso). De los 5 elegidos, **al menos 3 tocan
-  inversión** y como mucho 1 es de vida diaria sin puente.
+  inversión** y como mucho 1 es de vida diaria sin puente (v5 · 4, reparto de Alain: ~60/20/20). Si un guion analiza
+  una empresa (PER, P/S, EBITDA), comprueba que las cifras tengan fecha y fuente y que no diga ni insinúe «compra» o «está barata».
 - **10 dic (`GUIA.md`, «v5 · 1»): se aprende de fuera.** De los 5 elegidos, **al menos 4 citan un patrón de fuera**
   (`RADAR.md` o fichas recientes) y **como mucho 2 son variaciones de algo nuestro** (Tía Chuy, «Nunca, NUNCA»…). Si
   la tanda de Ideas no lo permite (menos de 5 de 7 con patrón de fuera), **devuélvela**: pide por el buzón a Ideas
