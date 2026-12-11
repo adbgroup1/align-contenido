@@ -39,6 +39,7 @@
   frente a la misma estructura sin progreso.
 - **H65 · Alain narra:** los vídeos narrados por Alain (personaje y voz propia) retienen (% que pasa de 3 s, tiempo visto)
   y ganan seguidores más que los del narrador anónimo con el mismo pilar. Arranque: ~3 de cada 7. Si gana, sube.
+  - Primera prueba: **W50-22** (11 dic, E-2, «100 dólares en el S&P 500», 8 piezas + progreso «PARTE 1·2·3»). Renderizado; **no se publica hasta el visto bueno de Andrés**.
 
 ### ESCALAR (hacer más, con variaciones)
 - **DESPEGA · RÉCORD (visto por Claude en Metricool el 6 dic a las 12:00; el Resultados de las 07:00 aún no tenía

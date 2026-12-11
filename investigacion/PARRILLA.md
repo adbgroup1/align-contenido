@@ -27,7 +27,7 @@ Todo en **español neutro**: «tasas de interés», dólares (US$) y la moneda d
   - **Cuidado legal:** nada de «ahora conviene invertir en…» ni predecir el dólar; concepto y hecho con fecha.
 
 ### Dom 13 dic
-- **E-2 · Nvidia pesa casi el 8 % del S&P 500: si tienes un fondo indexado, su tropiezo también es tuyo** · `P1` · inversión: sí · caduca: 20 dic
+- **E-2 · Nvidia pesa casi el 8 % del S&P 500: si tienes un fondo indexado, su tropiezo también es tuyo** · `P1` · inversión: sí · caduca: 20 dic · **para Alain · vídeo de prueba → W50-22** (11 dic: dato actualizado, Nvidia ≈ 6,4 % y top 10 ≈ 39 % al 23 nov 2026, J.P. Morgan)
   - **Por qué ahora:** a principios de diciembre Nvidia retrasó la entrega de su informe trimestral a la SEC (abrió
     una investigación interna independiente y dijo que no se podía confiar en un informe de su auditora); la acción
     llegó a caer cerca de un 10 % y arrastró al Nasdaq ([Merca2, 4 dic 2026](https://www.merca2.es/2026/12/04/nvidia-cae-bolsa-nasdaq-sec-2565937/); [Bloomberg Línea](https://www.bloomberglinea.com/mercados/nvidia-retrasara-la-presentacion-de-su-informe-ante-la-sec-tras-escandalo-de-jensen-huang/)). Después lo entregó dentro del plazo de gracia ([Bloomberg Línea](https://www.bloomberglinea.com/mercados/nvidia-entrega-informe-trimestral-a-la-sec-tras-retraso-y-advertencias-sobre-controles-financieros/)).
@@ -131,4 +131,4 @@ Todo en **español neutro**: «tasas de interés», dólares (US$) y la moneda d
 - Quincena · 2 (W49-29, W50-19): al límite, mejor no.
 
 ## Encargados
-*(vacío: primera parrilla. Ideas apunta aquí E-n · tema · vídeo · fecha.)*
+- E-2 · Nvidia y la concentración del S&P 500 (100 dólares repartidos) · **W50-22** (para Alain · vídeo de prueba; espera el visto bueno de Andrés) · 11 dic

@@ -68,6 +68,7 @@ import { EXTRA_W4935, W4935 } from "./videos/W49-35";
 import { EXTRA_W5104, W5104 } from "./videos/W51-04";
 import { EXTRA_W5020, W5020 } from "./videos/W50-20";
 import { EXTRA_W5021, W5021 } from "./videos/W50-21";
+import { EXTRA_W5022, W5022 } from "./videos/W50-22";
 import { EXTRA_W5101, W5101 } from "./videos/W51-01";
 import { EXTRA_W5102, W5102 } from "./videos/W51-02";
 import { metadataConVoz } from "./kit";
@@ -653,6 +654,16 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="EJ-3d" component={EJ3d} durationInFrames={180} fps={30} width={1080} height={1920} />
       <Composition id="EJ-alain" component={EJAlain} durationInFrames={DURACION_EJALAIN} fps={30} width={1080} height={1920} />
       <Composition id="EJ-remocn" component={EJRemocn} durationInFrames={DURACION_EJREMOCN} fps={30} width={1080} height={1920} />
+      <Composition
+        id="W50-22"
+        component={W5022}
+        durationInFrames={600}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ videoId: "W50-22", voz: null }}
+        calculateMetadata={metadataConVoz(EXTRA_W5022)}
+      />
       <Composition
         id="W50-20"
         component={W5020}

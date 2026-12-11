@@ -1,0 +1,49 @@
+{
+ "modelo": "eleven_v3",
+ "voz": "2MReRxwHryPADP3eO7Va",
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[curious] Cien dólares en el S&P quinientos. ¿Cuánto le toca a cada empresa?"
+  },
+  {
+   "id": "promesa",
+   "texto": "Yo creía que veinte centavos. [laughs] Ni cerca. Va en tres partes."
+  },
+  {
+   "id": "regla",
+   "texto": "Parte uno: se reparte según lo que vale cada empresa."
+  },
+  {
+   "id": "nvidia",
+   "texto": "[excited] Solo Nvidia se lleva seis dólares con cuarenta."
+  },
+  {
+   "id": "bucle1",
+   "texto": "Y es una sola… espera a la parte dos."
+  },
+  {
+   "id": "top10",
+   "texto": "Las diez más grandes, juntas: treinta y nueve dólares."
+  },
+  {
+   "id": "bucle2",
+   "texto": "¿Y las otras cuatrocientas noventa? [whispers] Agárrate."
+  },
+  {
+   "id": "resto",
+   "texto": "Parte tres: unos doce centavos cada una, en promedio. [laughs] Ni para un chicle."
+  },
+  {
+   "id": "remate",
+   "texto": "Tu fondo de quinientas baila al ritmo de diez. Así funciona."
+  },
+  {
+   "id": "cierre",
+   "texto": "Mándaselo al amigo que dice que está súper diversificado."
+  }
+ ]
+}

@@ -597,6 +597,18 @@
    "leccion": "no",
    "cta": "no",
    "fecha": "2026-12-11"
+  },
+  {
+   "id": "W50-22",
+   "estilo": "grafica",
+   "formato": "explicador",
+   "cierre": "remate",
+   "pista": "lofi-polaroids.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-11"
   }
  ]
 }
