@@ -1,0 +1,137 @@
+{
+ "id": "cYNjg4dB--8",
+ "url": "https://www.youtube.com/shorts/cYNjg4dB--8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "La coca-cola vale mas que el dinero || Tierra de novelas #viral #shorts #ia #funny #humor",
+ "canal": "Tierra De Novelas",
+ "vistas": 516862,
+ "ratio": 58.3,
+ "duracion_s": 79.7,
+ "formato": "otro",
+ "nicho": "comedia / sátira económica y finanzas",
+ "hook": {
+  "texto_y_visual_0_3s": "Familia humilde frente a TV vieja viendo un titular: 'La Coca-Cola ahora vale más que el dinero'.",
+  "tecnica": "Premisa distópica absurda con gancho de última hora (breaking news).",
+  "por_que_engancha": "Genera curiosidad inmediata y choque cognitivo al alterar el concepto de moneda de curso legal."
+ },
+ "segundo_gancho": "A los 8s, el joven llega a la tienda y ve que una botella ya cuesta $20,000 pesos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7.5,
+   "que_se_ve": "Familia viendo el noticiero; el abuelo manda a comprar todas las sodas.",
+   "tecnica_visual": "Plano medio estático con animación de personajes por IA."
+  },
+  {
+   "desde_s": 7.5,
+   "hasta_s": 15.5,
+   "que_se_ve": "Tienda local desabastecida; cartel de precio hiperinflacionario ($20,000).",
+   "tecnica_visual": "Composición de tienda tradicional con contraste dramático de precios."
+  },
+  {
+   "desde_s": 15.5,
+   "hasta_s": 23.5,
+   "que_se_ve": "La abuela revela su bodega con 40 refrescos guardados.",
+   "tecnica_visual": "Revelación de tesoro / reserva de valor oculta."
+  },
+  {
+   "desde_s": 23.5,
+   "hasta_s": 31.5,
+   "que_se_ve": "Puesto callejero blindado vendiendo botellas a $50,000 al sacerdote.",
+   "tecnica_visual": "Cartelería improvisada de alto valor, cadenas y candados."
+  },
+  {
+   "desde_s": 31.5,
+   "hasta_s": 39.5,
+   "que_se_ve": "Intercambio en concesionario: una camioneta de lujo por una soda.",
+   "tecnica_visual": "Trueque extremo, entrega de llaves y contrato formal en mesa."
+  },
+  {
+   "desde_s": 39.5,
+   "hasta_s": 47.5,
+   "que_se_ve": "Familia enriquecida vestida elegante frente a bóveda gigante de sodas.",
+   "tecnica_visual": "Contraste de estatus, iluminación dorada y bóveda bancaria temátizada."
+  },
+  {
+   "desde_s": 47.5,
+   "hasta_s": 55,
+   "que_se_ve": "Fundación del 'Banco de la Coca', el abuelo consumiendo su propio activo.",
+   "tecnica_visual": "Escenografía bancaria palaciega con cartelería dorada."
+  },
+  {
+   "desde_s": 55,
+   "hasta_s": 63,
+   "que_se_ve": "Noticiero anuncia que ahora la Pepsi reemplaza a la Coca como moneda; colapso.",
+   "tecnica_visual": "Giro de guion con cambio de pantalla y desolación familiar."
+  },
+  {
+   "desde_s": 63,
+   "hasta_s": 71,
+   "que_se_ve": "Almacén masivo de Pepsi revelado por la abuela (10,000 unidades).",
+   "tecnica_visual": "Escala colosal con inventario industrial estilo Costco/Amazon."
+  },
+  {
+   "desde_s": 71,
+   "hasta_s": 79.7,
+   "que_se_ve": "Imperio de Doña Chayo; la abuela es magnate y los hombres limpian pisos.",
+   "tecnica_visual": "Remate visual irónico de poder y jerarquía invertida."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 9,
+  "segundos_por_plano_medio": 8,
+  "comentario": "Ritmo de sketches teatralizados con cambios de plano al terminar cada interacción de diálogo."
+ },
+ "momento_wow": {
+  "segundo": 63,
+  "que_pasa": "La abuela revela un hangar logístico con 10,000 botellas de Pepsi, salvando y multiplicando la fortuna."
+ },
+ "cierre": {
+  "tipo": "Remate cómico",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito, enfocado en viralidad orgánica por narrativa de humor."
+ },
+ "tipografia": {
+  "estilo": "Sin subtítulos tipográficos animados en pantalla; cartelería y titulares integrados diegéticamente en la imagen.",
+  "animacion": "Estática",
+  "subtitulos": "No tiene"
+ },
+ "color_y_luz": "Evolución cromática de tonos cálidos y rústicos a opulencia dorada, luego tonos fríos industriales de almacén.",
+ "camara_y_transiciones": [
+  "Cortes directos entre planos estáticos",
+  "Ligeros zooms digitales lentos sobre las imágenes generadas"
+ ],
+ "efectos": [
+  "Animación facial y parpadeo generativo por IA sobre imágenes estáticas",
+  "Composición diegética de textos"
+ ],
+ "graficos_y_datos": "Carteles integrados en escena con cifras de hiperinflación e inventarios ($20,000, $50,000, 10,000 botellas).",
+ "sonido": {
+  "voz": "Doblaje cómico multipersonaje hiperactuado con acento y modismos regionales mexicanos.",
+  "musica": "Música incidental tenue de fondo para ambientar drama y transición de noticias.",
+  "efectos_sonido": [
+   "Murmullos de fondo",
+   "Golpes de cambio de escena",
+   "Efecto de sorbo/apertura"
+  ],
+  "mezcla": "Voces totalmente en primer plano con presencia dominante y alta inteligibilidad."
+ },
+ "que_lo_hace_premium": [
+  "Consistencia sobresaliente de personajes a través de múltiples atuendos y entornos mediante IA",
+  "Dirección de arte detallada y con abundante narrativa ambiental en cada escenario",
+  "Actuación de voz carismática con comedia de situación bien estructurada"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Cartel dinámico de precio con efecto de hiperinflación",
+   "como_hacerlo_en_codigo": "Usa useCurrentFrame() con interpolate() para aumentar rápidamente un número formateado a divisa ($20,000) acompañado de un scale bump con spring()."
+  },
+  {
+   "tecnica": "Transición de estatus 'Pobre a Rico' en split o corte limpio",
+   "como_hacerlo_en_codigo": "Controla con Sequence dos tomas con cámara idéntica (zoom digital continuo interpolate(frame, [0, total], [1, 1.05])) para suavizar el cambio drástico de contexto."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar la pérdida de poder adquisitivo del dinero fiat mediante una metáfora animada donde un producto cotidiano (ej. café) pasa de costar monedas a lingotes en pantalla dividida interactiva con gráficos Remotion."
+}

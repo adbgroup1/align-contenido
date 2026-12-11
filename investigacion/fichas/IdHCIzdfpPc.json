@@ -1,0 +1,139 @@
+{
+ "id": "IdHCIzdfpPc",
+ "url": "https://www.youtube.com/shorts/IdHCIzdfpPc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Las gallinas son el nuevo dinero || Tierra de novelas #viral #shorts #ia #funny #humor",
+ "canal": "Tierra De Novelas",
+ "vistas": 412858,
+ "ratio": 46.5,
+ "duracion_s": 80,
+ "formato": "otro",
+ "nicho": "Comedia / Parodia de finanzas y economía",
+ "hook": {
+  "texto_y_visual_0_3s": "Noticiero anuncia que el dinero pierde su valor y las gallinas son la nueva moneda oficial.",
+  "tecnica": "Disrupción absurda inmediata con premisa económica satírica.",
+  "por_que_engancha": "Plantea una regla de juego ridícula pero tomada completamente en serio por los personajes."
+ },
+ "segundo_gancho": "La familia descubre en el patio que poseen miles de gallinas y son millonarios.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Familia viendo el anuncio en televisión retro.",
+   "tecnica_visual": "Plano medio con composición cargada y pantalla de TV como punto focal"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Conteo de gallinas en el corral con personajes peculiares al fondo.",
+   "tecnica_visual": "Plano general exterior con multitud de elementos y vestuario cómico"
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 23,
+   "que_se_ve": "Pago en caja de supermercado con gallo y cambio en pollitos.",
+   "tecnica_visual": "Plano medio-corto en mostrador simulando transacción cotidiana"
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 31,
+   "que_s_ve": "Banco Nacional de la Gallina y ventanilla de depósitos.",
+   "tecnica_visual": "Puesta en escena temática con cartel institucional cómico"
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 39,
+   "que_se_ve": "Iglesia donde se recoge el diezmo en huevos y pollitos.",
+   "tecnica_visual": "Composición solemne en iglesia contrastada con canastas de aves"
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 47,
+   "que_se_ve": "Concesionaria de autos comprando camioneta con carretilla de gallinas.",
+   "tecnica_visual": "Escenografía comercial con vendedor y cameo surrealista"
+  },
+  {
+   "desde_s": 48,
+   "hasta_s": 55,
+   "que_se_ve": "Cajero automático dispensando pollitos fraccionarios.",
+   "tecnica_visual": "Elemento de utilería personalizado (ATM de gallinas)"
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 102,
+   "que_se_ve": "Mansión lujosa invadida de excremento de gallina.",
+   "tecnica_visual": "Plano general de lujo barroco con suciedad cómica en primer plano"
+  },
+  {
+   "desde_s": 103,
+   "hasta_s": 110,
+   "que_se_ve": "Noticiero anuncia desplome de la gallina y alza de frijoles como nueva moneda.",
+   "tecnica_visual": "Gráfica bursátil en pantalla simulando hiperinflación/cambio monetario"
+  },
+  {
+   "desde_s": 111,
+   "hasta_s": 120,
+   "que_se_ve": "Abuelo cocinando en olla gigante los costales de frijoles.",
+   "tecnica_visual": "Plano de remate cómico con comida humeante en cocina"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 10,
+  "segundos_por_plano_medio": 8,
+  "comentario": "Ritmo de sketch narrativo episódico donde cada escena ilustra una consecuencia económica diferente."
+ },
+ "momento_wow": {
+  "segundo": 48,
+  "que_pasa": "Aparición de un cajero automático exterior que despacha pollitos como cambio fraccionario."
+ },
+ "cierre": {
+  "tipo": "Remate cómico / Ironía trágica",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Gráficos de noticiero en TV con tipografía condensada tipo barra de noticias",
+  "animacion": "Cintillo desplazable estándar de breaking news",
+  "subtitulos": "Sin subtítulos quemados en pantalla"
+ },
+ "color_y_luz": "Colores cálidos, saturados, estética rural mexicana combinada con interiores barrocos sobreiluminados.",
+ "camara_y_transiciones": [
+  "Cortes directos entre situaciones",
+  "Planos fijos con encuadres frontales teatrales",
+  "Composición limpia sin movimientos de cámara bruscos"
+ ],
+ "efectos": [
+  "CGI / IA generativa integrada para multitudes y elementos surrealistas",
+  "Gráficos superpuestos en TV",
+  "Dispensador automatizado de utilería"
+ ],
+ "graficos_y_datos": "Pantallas de TV con titulares de noticias y gráfica bursátil con flechas rojas y verdes.",
+ "sonido": {
+  "voz": "Doblaje cómico dramatizado con jerga popular mexicana",
+  "musica": "Música incidental de fondo estilo comedia costumbrista",
+  "efectos_sonido": [
+   "Cacareo de gallinas constante",
+   "Ruido ambiental de mercado y banco",
+   "Campanillas de noticias"
+  ],
+  "mezcla": "Voces al frente con efectos de animales balanceados en segundo plano."
+ },
+ "que_lo_hace_premium": [
+  "Dirección de arte detallada en cada locación",
+  "Uso impecable del absurdo para ejemplificar conceptos monetarios",
+  "Consistencia estética en vestuario y personajes secundarios (cosplays de fondo)"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Ticker de noticias financieras con gráfico de caída/alza",
+   "como_hacerlo_en_codigo": "Crear un componente con interpolate() para mover el cintillo inferior horizontalmente en X y usar SVG animado con strokeDashoffset para dibujar flechas y gráficos de velas alcistas/bajistas sincronizados a un frame determinado."
+  },
+  {
+   "tecnica": "Transición episódica temática (cambio de activo financiero)",
+   "como_hacerlo_en_codigo": "Encapsular cada escenario en un <Sequence> con crossfade controlado por opacity y un layout de grid con overlays de UI simulando pantallas de terminales bancarias o cajeros automáticos."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar la inflación y el valor fiduciario imaginando qué pasaría si mañana la moneda oficial cambiara a granos de café o criptomonedas físicas, mostrando la logística absurda de pagar en el súper."
+}

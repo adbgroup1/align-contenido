@@ -1,0 +1,122 @@
+{
+ "id": "0vRidEmBiyA",
+ "url": "https://www.youtube.com/shorts/0vRidEmBiyA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Mi mamá le ESCONDIO todo el dinero a mi papá por esta razón 😱💸",
+ "canal": "Blacho Vlogs",
+ "vistas": 4742472,
+ "ratio": 77.2,
+ "duracion_s": 179,
+ "formato": "otro",
+ "nicho": "Comedia y sketches virales",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto superior contextualizando el robo familiar mientras la madre revisa el auto a escondidas.",
+  "tecnica": "Curiosidad por conflicto moral y acción furtiva inmediata.",
+  "por_que_engancha": "Genera tensión cómica instantánea al ver dos robos simultáneos y contrapuestos."
+ },
+ "segundo_gancho": "La niña comienza a sustraer los billetes del bolsillo trasero de la madre sin que se dé cuenta.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Madre toma fajos de billetes del auto; la hija le vacía los bolsillos traseros.",
+   "tecnica_visual": "Cortes rítmicos entre plano interior y plano exterior."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 36,
+   "que_se_ve": "Monólogo de la madre planeando gastos mientras la niña sigue robándole.",
+   "tecnica_visual": "Plano y contraplano con zoom digital de distorsión cómica."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 107,
+   "que_se_ve": "Madre fantasea con restaurantes y ropa; la niña completa el botín y escapa.",
+   "tecnica_visual": "Primeros planos de manos operando el intercambio de dinero."
+  },
+  {
+   "desde_s": 107,
+   "hasta_s": 136,
+   "que_se_ve": "Llega el padre albañil y la madre huye con las manos vacías.",
+   "tecnica_visual": "Corte de acción con caída de tablas y persecución."
+  },
+  {
+   "desde_s": 136,
+   "hasta_s": 208,
+   "que_se_ve": "Padre llora al encontrar la billetera vacía en el auto.",
+   "tecnica_visual": "Cámara en mano interior con expresiones exageradas."
+  },
+  {
+   "desde_s": 208,
+   "hasta_s": 235,
+   "que_se_ve": "La hija sorprende al padre devolviéndole todo el dinero.",
+   "tecnica_visual": "Tomas alternadas con efecto dramático y revelación."
+  },
+  {
+   "desde_s": 235,
+   "hasta_s": 259,
+   "que_se_ve": "El padre decide ahorrar comiendo sopa y la niña critica su tacañería.",
+   "tecnica_visual": "Remate visual con meme de risa rápida."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 38,
+  "segundos_por_plano_medio": 4.7,
+  "comentario": "Montaje dinámico de causa y efecto rápido para sostener el gag recurrente."
+ },
+ "momento_wow": {
+  "segundo": 222,
+  "que_pasa": "La niña entrega el bolso lleno de billetes revertiendo el drama en triunfo cómico."
+ },
+ "cierre": {
+  "tipo": "Remate cómico con meme sonoro final",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif condensada con trazo negro y fondo de alto contraste en el gancho",
+  "animacion": "Estática fija",
+  "subtitulos": "Solo rótulo superior en los primeros segundos"
+ },
+ "color_y_luz": "Luz diurna natural exterior, balance cálido y tonos terrosos.",
+ "camara_y_transiciones": [
+  "Cámara en mano",
+  "Corte directo",
+  "Zoom in digital cómico",
+  "Planos cerrados de detalle"
+ ],
+ "efectos": [
+  "Filtro de deformación facial cómica",
+  "Zoom punching"
+ ],
+ "graficos_y_datos": "Rótulo superior tipográfico tipo titular contextual.",
+ "sonido": {
+  "voz": "Doblaje cómico sobreactuado con modulación expresiva",
+  "musica": "Ausente o incidental de fondo",
+  "efectos_sonido": [
+   "Risas enlatadas",
+   "Sonido 'Oh no'",
+   "Efecto caricaturesco tipo slapstick",
+   "Meme final de risa"
+  ],
+  "mezcla": "Voces y foley cómico en primer plano"
+ },
+ "que_lo_hace_premium": [
+  "Sincronización impecable entre gag físico y efectos sonoros",
+  "Ironía dramática clara donde el espectador sabe más que el personaje",
+  "Estructura narrativa compacta de tres actos bien resuelta"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Alternancia de planos de doble acción simultánea",
+   "como_hacerlo_en_codigo": "Controlar visibilidad y transiciones entre componentes `<Video />` sincronizados con `useCurrentFrame()` para simular el robo paralelo."
+  },
+  {
+   "tecnica": "Zoom punch cómico en remates",
+   "como_hacerlo_en_codigo": "Aplicar `interpolate(frame, [start, start + 5], [1, 1.25], { extrapolateRight: 'clamp' })` dentro de `transform: scale()`."
+  }
+ ],
+ "idea_para_ALIGN": "Sketch animado en Remotion sobre el 'gasto hormiga': un personaje ahorra conscientemente en el centro mientras mini-iconos de suscripciones le vacían la billetera por la espalda."
+}

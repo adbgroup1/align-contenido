@@ -1,0 +1,85 @@
+{
+ "id": "jczgBBPUb04",
+ "url": "https://www.youtube.com/shorts/jczgBBPUb04",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Consejos no gasten su dinero en sus hijos #shorts",
+ "canal": "Cont3nidoRD",
+ "vistas": 944942,
+ "ratio": 58.7,
+ "duracion_s": 65,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas personales y jubilación",
+ "hook": {
+  "texto_y_visual_0_3s": "Banner superior: 'Consejos no gasten su dinero en sus hijos' con plano cerrado del orador gesticulando enérgicamente.",
+  "tecnica": "Afirmación contraintuitiva y provocadora sobre la familia y el dinero.",
+  "por_que_engancha": "Restaura un tabú cultural común: priorizar la vejez propia antes que financiar a los hijos adultos."
+ },
+ "segundo_gancho": "A los 6-10s menciona el caso real de mujeres de 60 años que compraron casas a sus hijas y ahora dependen de ellas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 37,
+   "que_se_ve": "Plano medio cerrado del invitado explicando con gestos enfáticos por qué conservar el patrimonio.",
+   "tecnica_visual": "Encuadre vertical centrado, banner estático superior y subtítulos dinámicos de alto impacto."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 65,
+   "que_se_ve": "Plano general de dos cámaras mostrando al invitado y a la presentadora conversando en el set.",
+   "tecnica_visual": "Corte a plano general para contextualizar la dinámica de entrevista y romper monotonía visual."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 1,
+  "segundos_por_plano_medio": 32.5,
+  "comentario": "Ritmo pausado a nivel de cámara, sostenido por la intensidad oratoria y la animación continua de subtítulos."
+ },
+ "momento_wow": {
+  "segundo": 43,
+  "que_pasa": "Corte de plano justo cuando define 'libertad' como poder decir 'no voy, ciérrame esa puerta y préndeme Netflix'."
+ },
+ "cierre": {
+  "tipo": "Corte conversacional en frase reflexiva",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold condensada, blanca y amarilla con trazo negro",
+  "animacion": "Palabra por palabra con resplandor glow y escala rápida",
+  "subtitulos": "Subtitulado sincronizado karaoke centrado en el tercio inferior"
+ },
+ "color_y_luz": "Iluminación de estudio cálida y suave, balance de blancos neutro con fondo hogareño desenfocado.",
+ "camara_y_transiciones": [
+  "Corte directo único entre plano cerrado y plano conjunto",
+  "Sin paneos ni zoom digital"
+ ],
+ "efectos": [
+  "Resplandor en subtítulos",
+  "Recorte superior con banner de texto estático"
+ ],
+ "graficos_y_datos": "Banner superior con texto en caja blanca y tipografía negra para retención pasiva.",
+ "sonido": {
+  "voz": "Voz masculina caribeña con tono coloquial y firme, respuesta breve de voz femenina",
+  "musica": "Sin música",
+  "efectos_sonido": [],
+  "mezcla": "Audio de micrófono de solapa limpio, sin reverberación"
+ },
+ "que_lo_hace_premium": [
+  "Audio limpio sin ruido de fondo",
+  "Iluminación controlada en set profesional",
+  "Subtítulos dinámicos bien sincronizados"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulo estilo karaoke con escala y glow",
+   "como_hacerlo_en_codigo": "Mapear array de tokens con timestamps; animar fontSize o scale con spring({ frame, fps, config: { damping: 12 } }) y aplicar textShadow con color dinámico en el token activo."
+  },
+  {
+   "tecnica": "Banner de hook persistente",
+   "como_hacerlo_en_codigo": "Contenedor Position absolute top: 0, con padding, borderRadius, fondo blanco y tipografía black bold para mantener el contexto del video en todo momento."
+  }
+ ],
+ "idea_para_ALIGN": "Recrear este mensaje con motion graphics: mostrar gráfico de balance de retiro colapsando al regalar activos a terceros frente a curva de interés compuesto preservada para la vejez."
+}

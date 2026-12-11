@@ -1,0 +1,104 @@
+{
+ "id": "2_LJhazB3lA",
+ "url": "https://www.youtube.com/shorts/2_LJhazB3lA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Mamá me quitó el dinero... y llegó la abuela💀🐱",
+ "canal": "Cats Economy",
+ "vistas": 674104,
+ "ratio": 5.3,
+ "duracion_s": 42.6,
+ "formato": "otro",
+ "nicho": "humor / memes / cultura pop",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel 'POV: si la visita te da dinero' con gatos recortados comiendo tarta vorazmente.",
+  "tecnica": "Relatabilidad inmediata con humor visual absurdo y ritmo acelerado.",
+  "por_que_engancha": "Premisa universal familiar combinada con memes virales de gatos reconocibles al instante."
+ },
+ "segundo_gancho": "La invitada le entrega billetes a escondidas al niño/gato.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8.8,
+   "que_se_ve": "Gatos en el sofá comiendo pastel; la invitada engulle todo el pastel y engorda.",
+   "tecnica_visual": "Recortes PNG superpuestos sobre fondo fijo, contadores numéricos y morphing/reemplazo de sprite."
+  },
+  {
+   "desde_s": 8.8,
+   "hasta_s": 19.5,
+   "que_se_ve": "La invitada se despide y le entrega dinero a escondidas al hijo.",
+   "tecnica_visual": "Burbujas de diálogo con subtítulos narrativos, swap de meme a perro sonriente con fajos de billetes."
+  },
+  {
+   "desde_s": 19.5,
+   "hasta_s": 35.8,
+   "que_se_ve": "La madre exige que le dé el dinero; la abuela interviene enfadada obligándola a devolverlo.",
+   "tecnica_visual": "Animación de escala brusca, reemplazo de memes según emoción (enojo, llanto, sumisión)."
+  },
+  {
+   "desde_s": 35.8,
+   "hasta_s": 42.6,
+   "que_se_ve": "El hijo recupera su dinero y además la abuela le da más dinero a escondidas.",
+   "tecnica_visual": "Superposición de props de billetes animados, final festivo con música alegre."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Fondo estático único con cambios de estado y assets rápidos guiados por pistas de audio cómicas."
+ },
+ "momento_wow": {
+  "segundo": 27,
+  "que_pasa": "La abuela interviene agresivamente gritando a la madre, provocando la sumisión de esta."
+ },
+ "cierre": {
+  "tipo": "remate humorístico cómico",
+  "hace_bucle": false,
+  "cta": "ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif negrita redondeada dentro de bocadillos blancos y caja superior oscura",
+  "animacion": "Pop instantáneo al cambiar de locutor",
+  "subtitulos": "Frases cortas en bocadillos tipo cómic centrados en pantalla"
+ },
+ "color_y_luz": "Fondo realista en tonos neutros/grises de sala moderna; elementos meme a todo color contrastando en primer plano.",
+ "camara_y_transiciones": [
+  "Cámara fija en plano general de salón",
+  "Cortes directos entre variantes de poses de personajes",
+  "Fade to black rápido en 0:08"
+ ],
+ "efectos": [
+  "Reemplazo de sprites en 2D (swapping)",
+  "Bocadillos flotantes con drop shadow",
+  "Partículas/props de billetes rotando"
+ ],
+ "graficos_y_datos": "Contador de raciones numérico sobre cabezas ('0 pedazos', '8 pedazos').",
+ "sonido": {
+  "voz": "Efectos sonoros vocales de memes populares, maullidos y audio sampleado en bucle.",
+  "musica": "Tema pegadizo de fondo en loop con cambios tonales dramáticos según la situación.",
+  "efectos_sonido": [
+   "Masticación acelerada",
+   "Fart / bloop de crecimiento",
+   "Monedas/caja registradora",
+   "Gritos meme dramáticos"
+  ],
+  "mezcla": "SFX en primer plano con música de ambiente baja para apoyar el timing de comedia."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización impecable entre remates de audio y cambios de sprite",
+  "Uso inteligente de referencias de cultura de internet ampliamente compartibles",
+  "Composición limpia y legible a pesar del caos visual"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Bocadillos de diálogo dinámicos",
+   "como_hacerlo_en_codigo": "Crear un componente <DialogBubble text={currentText} speakerPosition={pos} /> condicionado por frame range con animaciones de resorte usando spring({ frame, fps, config: { damping: 12 } })."
+  },
+  {
+   "tecnica": "Swap de sprites según estado emocional",
+   "como_hacerlo_en_codigo": "Definir un mapa de estados { neutral, happy, angry, sad } asociado a imágenes PNG transparentes y renderizar <Img src={characterState[currentFrame]} /> sobre la posición fija del personaje."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato de debate familiar con recortes para explicar 'Ahorro vs Gasto hormiga': el usuario recibe la paga, la 'tentación' intenta arrebatársela con compras impulsivas, y la 'sabiduría financiera / abuela' interviene obligando a transferir el 20% a inversión automática."
+}

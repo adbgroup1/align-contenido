@@ -1,0 +1,122 @@
+{
+ "id": "w673S7bD2E0",
+ "url": "https://www.youtube.com/shorts/w673S7bD2E0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "En este pueblo no existe el dinero: todo se paga gritando ¡HUS! 💸 #shorts",
+ "canal": "En.este.pueblo",
+ "vistas": 1113887,
+ "ratio": 239.5,
+ "duracion_s": 62,
+ "formato": "otro",
+ "nicho": "Economía / Finanzas satíricas en animación 3D",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel 'Aquí se paga con ¡HUS!' mientras el personaje tira un billete y grita.",
+  "tecnica": "Premisa absurda inmediata",
+  "por_que_engancha": "Rompe la lógica monetaria convencional con humor y dinamismo."
+ },
+ "segundo_gancho": "Demuestra la mecánica absurda comprando pan, café y una hipoteca gritando sin parar.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "Introducción de la moneda 'HUS' y compras básicas en tiendas.",
+   "tecnica_visual": "Planos frontales con carteles de precios e iconos flotantes."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Hombre gritando durante años para pagar un piso.",
+   "tecnica_visual": "Contador dinámico en pantalla y ondas expansivas."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 24,
+   "que_se_ve": "Pescadero comprando coche de golpe hasta ponerse morado.",
+   "tecnica_visual": "Cambio de shader/color de piel progresivo."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 32,
+   "que_se_ve": "Protagonista afónico no puede pagar ni un chicle.",
+   "tecnica_visual": "Burbuja de diálogo fallida y reacción colectiva de burla."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 44,
+   "que_se_ve": "Descubre el eco en la montaña, multiplicando sus gritos y enriqueciéndose.",
+   "tecnica_visual": "Animación de proyectil/onda de sonido rebotando y pila de billetes apilables."
+  },
+  {
+   "desde_s": 44,
+   "hasta_s": 53,
+   "que_se_ve": "El pueblo copia la táctica, desatando hiperinflación.",
+   "tecnica_visual": "Multiplicación masiva de personajes y cambio brusco de precios."
+  },
+  {
+   "desde_s": 53,
+   "hasta_s": 62,
+   "que_se_ve": "El protagonista aprovecha la sordera general para pagar susurrando y le fían.",
+   "tecnica_visual": "Plano final con tarjeta de llamada a la acción flotante."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 26,
+  "segundos_por_plano_medio": 2.38,
+  "comentario": "Montaje muy ágil sincronizado a cada frase del guion narrativo."
+ },
+ "momento_wow": {
+  "segundo": 36,
+  "que_pasa": "El eco rebota contra la montaña generando billetes en bucle, metáfora de emisión de dinero sin respaldo."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción",
+  "hace_bucle": false,
+  "cta": "¿Cuántos ¡HUS! pagarías por una pizza? Envíaselo a ese amigo que nunca paga nada"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en negrita con borde negro",
+  "animacion": "Pop al ritmo de voz para subtítulos y contadores crecientes",
+  "subtitulos": "Palabra por palabra centrado arriba con fondo azul/blanco"
+ },
+ "color_y_luz": "Paleta brillante y saturada de estilo sandbox 3D (Roblox), sombras duras bajo sol cenital.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Ligeros zooms de reencuadre en momentos cómicos",
+  "Movimiento horizontal para transiciones espaciales simples"
+ ],
+ "efectos": [
+  "Anillos expansivos representando ondas sonoras",
+  "Partículas de billetes flotantes",
+  "Cambio de textura/color de personajes"
+ ],
+ "graficos_y_datos": "Contador de '187.342 / 400.000', carteles interactivos sobre cabezas de personajes.",
+ "sonido": {
+  "voz": "Narración en off neutra, expresiva y rápida con doblaje cómico sincronizado",
+  "musica": "Base rítmica lo-fi/electrónica minimalista que sostiene el tempo",
+  "efectos_sonido": [
+   "Grito seco '¡HUS!' repetido",
+   "Pop de texto",
+   "Eco sonoro con delay",
+   "Ruido cómico de fallo"
+  ],
+  "mezcla": "Voz y SFX priorizados al frente con música muy atenuada."
+ },
+ "que_lo_hace_premium": [
+  "Excelente alegoría de emisión monetaria e inflación disfrazada de humor infantil",
+  "Diseño sonoro cómico que refuerza el gag central",
+  "Claridad visual inmediata sin distracciones"
+ ],
+ "nota_calidad_visual_1_10": 7.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de hipoteca/saldo acumulativo",
+   "como_hacerlo_en_codigo": "Interpolar con `interpolate(frame, [0, dur], [inicio, meta])` y formatear con `Intl.NumberFormat` dentro de una etiqueta fija."
+  },
+  {
+   "tecnica": "Onda expansiva de audio",
+   "como_hacerlo_en_codigo": "Crear un `div` circular con `border`, animando `scale` de 0.2 a 2.5 y `opacity` de 1 a 0 con `spring()`."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar la inflación imprimiendo billetes usando una máquina que multiplica dinero hasta que una barra de pan cuesta una carretilla de billetes."
+}

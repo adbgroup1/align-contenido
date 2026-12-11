@@ -1,0 +1,120 @@
+{
+ "id": "MIpStNcaNVs",
+ "url": "https://www.youtube.com/shorts/MIpStNcaNVs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "¿1 millón ahora o 1 dólar que se duplica 30 días?",
+ "canal": "Dark Capital",
+ "vistas": 557294,
+ "ratio": 743.1,
+ "duracion_s": 60,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales e interés compuesto",
+ "hook": {
+  "texto_y_visual_0_3s": "Maletín abriéndose con $1.000.000 vs billete de $1: '¿Qué prefieres: un millón ahora o un dólar duplicado por 30 días?'",
+  "tecnica": "Dilema contraintuitivo con recompensa visual inmediata",
+  "por_que_engancha": "Plantea una decisión binaria donde el espectador cree saber la respuesta pero anticipa una trampa matemática."
+ },
+ "segundo_gancho": "A los 20 días parece que gana el millón y la opción de duplicar apenas da para un auto usado.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Maletín con fajos de billetes vs multiplicación exponencial visual de billetes sueltos llenando la pantalla.",
+   "tecnica_visual": "Apertura animada con brillo volumétrico y multiplicación de partículas 2D."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 12,
+   "que_se_ve": "Comparativa lado a lado con calendario pasando días (Día 1 al 20) favoreciendo al maletín.",
+   "tecnica_visual": "Pantalla dividida con animación de flipping en tarjetas de calendario."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 30,
+   "que_se_ve": "Evolución día a día de la pila de billetes con equivalencias cotidianas: cena, smartphone, auto usado.",
+   "tecnica_visual": "Crecimiento vertical por apilamiento secuencial e iconos contextuales."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 44,
+   "que_se_ve": "El día 21 supera al millón; la torre de billetes se dispara hacia el espacio exterior superando 536 millones.",
+   "tecnica_visual": "Zoom out vertical masivo con cambio de fondo a cielo estrellado y contador numérico acelerado."
+  },
+  {
+   "desde_s": 44,
+   "hasta_s": 51,
+   "que_se_ve": "Multiplicación de maletines en perspectiva isométrica y división de la torre en 50/50.",
+   "tecnica_visual": "Matriz en cuadrícula infinita con efecto tilt-shift y split de datos."
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 60,
+   "que_se_ve": "Calendario completo de 30 días resaltando los últimos 10 días y llamado a compartir.",
+   "tecnica_visual": "Grid 6x5 animado con cajas resaltadas mediante outline dorado."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 3.75,
+  "comentario": "Rápido al inicio para la comparación básica, desacelera en el punto de inflexión y acelera el zoom en la explosión exponencial."
+ },
+ "momento_wow": {
+  "segundo": 35,
+  "que_pasa": "La pila de billetes rompe la escala terrenal, asciende al espacio y el contador salta de 16M a 536M con lluvia de partículas."
+ },
+ "cierre": {
+  "tipo": "Llamada a compartir social con bucle temático",
+  "hace_bucle": true,
+  "cta": "Envíaselo a ese amigo que habría elegido el millón."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica moderna y limpia (estilo Inter/Montserrat), pesos bold para cifras clave.",
+  "animacion": "Pop-in elástico con tracking suave en palabras destacadas con cajas redondeadas.",
+  "subtitulos": "Subtítulos centrados palabra por palabra con resaltado dorado en términos clave."
+ },
+ "color_y_luz": "Fondo oscuro viñeteado con haz de luz cenital (spotlight) y acentos en verde dólar y oro.",
+ "camara_y_transiciones": [
+  "Cámara vertical panorámica (tilt up masivo)",
+  "Zoom out continuo en el momento exponencial",
+  "Cortes directos sincronizados con percusión sutil"
+ ],
+ "efectos": [
+  "Glow y resplandor dorado en cifras",
+  "Líneas de velocidad / lluvia vertical de luz en el despegue",
+  "Profundidad de campo y desenfoque gaussiano en cuadrícula de maletines"
+ ],
+ "graficos_y_datos": "Contador incremental dinámico formateado en moneda ($USD), cuadrícula tipo calendario y visualización física de apilamiento.",
+ "sonido": {
+  "voz": "Voz en off masculina en español neutro, ritmo pausado con entonación pedagógica e intrigante.",
+  "musica": "Pista downtempo minimalista con subgraves y sintetizador que genera tensión creciente.",
+  "efectos_sonido": [
+   "Apertura de cerradura de maletín",
+   "Flicking / conteo de billetes en ráfaga",
+   "Whoosh ascendente en el despegue",
+   "Campana / chimes en hitos numéricos"
+  ],
+  "mezcla": "Voz al frente nítida, música como colchón bajo y SFX marcando cada cambio numérico."
+ },
+ "que_lo_hace_premium": [
+  "Iluminación volumétrica sutil y consistente en todos los elementos 2D",
+  "Metáforas físicas tangibles (plato de comida, móvil, auto) antes de llegar a los millones abstractos",
+  "Cambio de escala dramático (de habitación a espacio exterior) para ilustrar el crecimiento no lineal"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador exponencial sincronizado con interpolación",
+   "como_hacerlo_en_codigo": "Usar interpolate(frame, [start, end], [1, 536870912], { easing: Easing.bezier(0.7, 0, 0.84, 0) }) y formatear con Intl.NumberFormat."
+  },
+  {
+   "tecnica": "Torre de billetes infinita con cámara virtual",
+   "como_hacerlo_en_codigo": "Animar translateY del contenedor padre con spring() o Easing exponencial mientras se repiten elementos <StackItem /> generados por array."
+  },
+  {
+   "tecnica": "Calendario 30 días con delay staggered",
+   "como_hacerlo_en_codigo": "Mapear array de 30 casillas aplicando spring({ frame: frame - index * 2 }) para opacidad y escala de cada celda."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el efecto de las comisiones del 1% vs 0.1% a 30 años mostrando cómo dos pilas de dinero crecen idénticas hasta la mitad y luego una colapsa radicalmente."
+}

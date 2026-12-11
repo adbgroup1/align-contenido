@@ -14,7 +14,7 @@ Todo en **español neutro**: «tasas de interés», dólares (US$) y la moneda d
 ## Esta semana
 
 ### Sáb 12 / dom 13 dic
-- **E-1 · exprés · La Fed volvió a subir las tasas: por qué te afecta aunque no vivas en EE. UU.** · `P2` · inversión: sí · caduca: 16 dic
+- **E-1 · exprés · La Fed volvió a subir las tasas: por qué te afecta aunque no vivas en EE. UU.** · `P2` · inversión: sí · caduca: 16 dic · **→ W50-21 (exprés, Investigación de tarde 11 dic: «Alguien en Washington apretó un botón», efecto dominó + peso mexicano en 19,87, FIX Banxico 10 dic)**
   - **Por qué ahora:** el 9 dic 2026 la Reserva Federal (presidida por Kevin Warsh) subió 0,25 puntos, al rango
     4,00 %–4,25 %, por unanimidad; es la segunda subida de 2026 y su gráfico de puntos no prevé recortes en 2027,
     por una inflación que sigue lejos del 2 % ([Forbes Argentina, 9 dic 2026](https://www.forbesargentina.com/money/la-fed-desafio-trump-volvio-subir-tasa-interes-llevo-rango-4-425-n104273); [Portafolio](https://www.portafolio.co/internacional/reserva-federal-sube-las-tasas-de-interes-en-25-puntos-basicos-ante-la-persistente-inflacion-en-estados-unidos-508001)).

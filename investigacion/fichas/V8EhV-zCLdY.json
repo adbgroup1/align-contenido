@@ -1,0 +1,134 @@
+{
+ "id": "V8EhV-zCLdY",
+ "url": "https://www.youtube.com/shorts/V8EhV-zCLdY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "¿Cuánto es 7 x 8? Cuando tu mamá te ayudaba con la tarea #AyJuanito #mamamexicana #shorts",
+ "canal": "¡Ay, Juanito!",
+ "vistas": 313472,
+ "ratio": 47.6,
+ "duracion_s": 105,
+ "formato": "otro",
+ "nicho": "Humor / Animación narrativa nostálgica",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel superior '¿CUÁNTO ES 7 x 8?' con madre furiosa y niño sudando mientras le grita la pregunta.",
+  "tecnica": "In media res con conflicto cómico universal y pregunta de alta identificación.",
+  "por_que_engancha": "Evoca inmediatamente el trauma infantil compartido de estudiar matemáticas con los padres."
+ },
+ "segundo_gancho": "A los 11s el narrador interpela directamente: '¿Te acuerdas cuando tu mamá te ayudaba con la tarea?'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Madre interrogando al hijo sobre la tabla del 7; niño duda y responde mal.",
+   "tecnica_visual": "Plano medio y primeros planos animados con vapor saliendo de orejas"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 27,
+   "que_se_ve": "Inicio nostálgico con corazones, el cuaderno de tareas y sello 'SPOILER'.",
+   "tecnica_visual": "Transición de flashback, overlays de stickers y pop-up de sello"
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 45,
+   "que_se_ve": "Batería de paciencia descargándose, grillos en la mente y furia materna.",
+   "tecnica_visual": "HUD animado de batería decreciente y bocadillo de pensamiento"
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 56,
+   "que_se_ve": "Madre intentando respirar y contar hasta tres con humo en la cabeza.",
+   "tecnica_visual": "Contadores numéricos flotantes con SFX de tensión"
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 72,
+   "que_se_ve": "Goma borrando hasta romper la hoja y llanto torrencial que inunda el papel.",
+   "tecnica_visual": "Animación de fricción de goma, rotura de papel y gotas de agua procedurales"
+  },
+  {
+   "desde_s": 72,
+   "hasta_s": 85,
+   "que_se_ve": "11 PM: niño traumatizado, madre despeinada y corrección fría de la maestra.",
+   "tecnica_visual": "Cambio de iluminación nocturna y animación de trazo de lápiz rojo"
+  },
+  {
+   "desde_s": 85,
+   "hasta_s": 97,
+   "que_se_ve": "Transición a la adultez: cuentas de renta, luz, gas y calculadora en negativo.",
+   "tecnica_visual": "Punto de vista en primera persona sobre mesa de finanzas adultas"
+  },
+  {
+   "desde_s": 97,
+   "hasta_s": 105,
+   "que_se_ve": "Cierre con pregunta interactiva al espectador y llamado a seguir.",
+   "tecnica_visual": "Gráfico interactivo con símbolo de prohibido y CTA final"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 26,
+  "segundos_por_plano_medio": 4,
+  "comentario": "Ritmo narrativo dinámico que combina planos generales con inserts gráficos y micro-animaciones constantes."
+ },
+ "momento_wow": {
+  "segundo": 89,
+  "que_pasa": "Giro narrativo donde el drama infantil de la multiplicación se convierte en la calculadora de deudas y gastos adultos."
+ },
+ "cierre": {
+  "tipo": "Pregunta interactiva y CTA de suscripción",
+  "hace_bucle": false,
+  "cta": "Pregunta al espectador cuánto es 7x8 sin calculadora y botón 'Síguenos'."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada, gruesa con bordes oscuros estilo cómic.",
+  "animacion": "Aparición por pop con rebote en palabras clave.",
+  "subtitulos": "Centrados abajo en color blanco con contorno negro legible sobre fondos coloridos."
+ },
+ "color_y_luz": "Paleta saturada y cálida en la infancia que cambia a tonos fríos y oscuros al mostrar la adultez.",
+ "camara_y_transiciones": [
+  "Cortes directos entre planos",
+  "Zoom in repentino para enfatizar frustración",
+  "Transición de slide para mostrar el cuaderno"
+ ],
+ "efectos": [
+  "Lágrimas en chorro estilo anime",
+  "Vapor animado en las sienes",
+  "Partículas de corazones flotantes",
+  "Efecto de tinta de lápiz interactivo"
+ ],
+ "graficos_y_datos": "Indicador de batería HUD descendente, hoja de libreta interactiva y recibo de gastos con calculadora.",
+ "sonido": {
+  "voz": "Doblaje expresivo multi-personaje con narrador irónico.",
+  "musica": "Música alegre de comedia que contrasta con momentos dramáticos orquestales.",
+  "efectos_sonido": [
+   "Grillos de pensamiento vacío",
+   "Bip de batería descargándose",
+   "Golpe de drama tipo telenovela",
+   "Ruptura de papel",
+   "Cascada de agua para el llanto"
+  ],
+  "mezcla": "Voces al frente con efectos fuertemente acentuados en los chistes."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes y assets vectoriales homogéneos",
+  "Excelente timing cómico sincronizado con efectos sonoros precisos",
+  "Conexión emocional universal rematada con un insight adulto potente"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "HUD de batería que baja rápidamente",
+   "como_hacerlo_en_codigo": "Interpolar frame actual con interpolate() limitando de 100 a 0%, mapeando el valor al ancho de un div de color verde a rojo."
+  },
+  {
+   "tecnica": "Lápiz escribiendo sobre papel con trazo progresivo",
+   "como_hacerlo_en_codigo": "Usar SVG path con strokeDasharray y animar strokeDashoffset mediante spring() sincronizado con la posición x/y del asset de lápiz."
+  },
+  {
+   "tecnica": "Giro emocional de infancia a finanzas adultas",
+   "como_hacerlo_en_codigo": "Transición por opacidad o slide vertical conectando el cuaderno escolar con una factura de gastos usando useCurrentFrame()."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el concepto a 'Cuando te enseñaban a ahorrar de niño (la alcancía de cerdito) vs. cuando ves la inflación y las deducciones de tu nómina de adulto', mostrando la caída de la batería de 'felicidad financiera'."
+}

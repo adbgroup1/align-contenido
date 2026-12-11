@@ -5,6 +5,8 @@
 las 25 de Gemini, que vio cada vídeo entero con imagen y sonido** (fue rotando de modelo cuando se agotaba la cuota; ningún 503).
 Esta noche el ritmo, el sonido y el momento wow **están vistos**; en las fichas anteriores al 10 dic casi nunca.*
 
+**Ronda de tarde 11 dic (7 fichas G):** suben **#4** (la regla absurda, ahora sobre el dinero: 3 vídeos de 413 mil a 1,1 M) y **#8** (el dilema «¿millón o dólar que se duplica?», r 743). Sin cambios de orden.
+
 **Hoy entra:** **#2, la animación mexicana doblada que arranca en pleno pánico** (3 cuentas animadas con una docena de
 vídeos de 125 a 572 mil, todas con «wey», 70–120 s y 2,2–2,8 s por plano) y **#3, la falsa alarma con una
 revelación tonta** (4 cuentas). **Sube:** #1, el chat familiar (de 8 a 13 cuentas; aparece la variante «el que *tiene*
@@ -89,7 +91,7 @@ de la ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo vist
 
 - **Mecanismo:** una regla nueva («cada vez que crujes, creces», «en este pueblo llueven billetes») y una
   etiqueta o un marcador que lo cuenta; el remate es la consecuencia llevada al límite.
-- **Evidencia (9 cuentas):** **esta noche (G):** Inexplicable Stories [z3YX4LJ2tJc](https://www.youtube.com/shorts/z3YX4LJ2tJc)
+- **Evidencia (11 cuentas):** **ronda de tarde 11 dic (G), la regla es sobre el DINERO mismo:** En.este.pueblo [w673S7bD2E0](https://www.youtube.com/shorts/w673S7bD2E0) «en este pueblo no existe el dinero: todo se paga gritando» **1,1 M con 4.650 subs (r 239)**, cartel con la regla arriba y escalada pan → café → hipoteca, 2,4 s por plano, cierre «envíaselo al amigo que nunca paga» · Tierra de Novelas [cYNjg4dB--8](https://www.youtube.com/shorts/cYNjg4dB--8) «X vale más que el dinero» 517 mil (r 58) y [IdHCIzdfpPc](https://www.youtube.com/shorts/IdHCIzdfpPc) «las gallinas son el nuevo dinero» 413 mil (r 47): **la misma plantilla de noticiero «nueva moneda absurda» funciona 2 de 2** → en ALIGN, inflación o valor del dinero literal («si mañana se pagara con café»). **W50-21 (exprés 11 dic) usa el número encima del personaje.** · **noche 11 dic (G):** Inexplicable Stories [z3YX4LJ2tJc](https://www.youtube.com/shorts/z3YX4LJ2tJc)
   **2,2 M con 2.560 subs (r 863)**, etiqueta «+1 INCH TALLER» encima del personaje y remate con «BONK» en el marco de la puerta · Sizo Sights
   [KR6wKd4dO-Y](https://www.youtube.com/shorts/KR6wKd4dO-Y) «si tu gato te pide dinero, dáselo» 125 mil (reglas de
   supervivencia + el historial de compras como prueba). De antes: Hedgegie [bsAWr3aroKg](https://www.youtube.com/shorts/bsAWr3aroKg)
@@ -105,7 +107,7 @@ de la ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo vist
 
 - **Mecanismo:** una pregunta que nadie se había hecho («¿cuántas hormigas para ganarle a un elefante?», «¿qué es la
   desta?») y la respuesta crece por niveles (10 → 1.000.000). El chiste es el número.
-- **Evidencia (7 cuentas):** **esta noche (G):** Caricatón [aKp9ZKwkjb0](https://www.youtube.com/shorts/aKp9ZKwkjb0)
+- **Evidencia (8 cuentas):** **ronda de tarde 11 dic (G):** Dark Capital [MIpStNcaNVs](https://www.youtube.com/shorts/MIpStNcaNVs) «¿1 millón ahora o 1 dólar que se duplica 30 días?» **557 mil con 750 subs (r 743)**: dilema con las dos recompensas en el fotograma 0, segundo gancho «al día 20 gana el millón», explosión al final y cierre **«envíaselo al amigo que habría elegido el millón»** (compartir, que es lo que nos falta). En ALIGN: «¿US$1.000 hoy o US$100 al mes?» o comisiones 1 % contra 0,1 %, con «Ejemplo hipotético» (P1). · **noche 11 dic (G):** Caricatón [aKp9ZKwkjb0](https://www.youtube.com/shorts/aKp9ZKwkjb0)
   **467 mil con 966 subs (r 484)** · Maxi ep. 21 [tBVQ1IN13T8](https://www.youtube.com/shorts/tBVQ1IN13T8) 154 mil (r 53;
   filtra «312 objetos» de la cocina) · Hecho en Viernes [KSqLGUC4GYo](https://www.youtube.com/shorts/KSqLGUC4GYo) 300
   tamales con contador, r 254. De antes: Maxi [BHP3pevPi9U](https://www.youtube.com/shorts/BHP3pevPi9U) 83 mil ·
