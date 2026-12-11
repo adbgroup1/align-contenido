@@ -350,6 +350,7 @@ Personaje v2 (caricatura 3D) elegido por Andrés. Componente `Alain` en `src/est
 - **Boca:** con `palabras` (los tiempos de cada palabra que devuelve `voz.mjs`, en segundos desde el inicio de la
   escena) alterna 4 bocas según las vocales; entre palabras, cerrada. Solo en la pose `habla`; las demás llevan su
   propia cara.
-- **Voz:** clonada el 11 dic, `personajes.alain` en `voces.json` (`2MReRxwHryPADP3eO7Va`). Suena bien con
-  `eleven_v4` (en la web). **Activa desde el 11 dic** (Andrés la aprobó). Se pide con `REPARTO: narrador → alain` (`GUIA.md`, «v5 · 5»).
+- **Voz:** clonada el 11 dic, `personajes.alain` en `voces.json` (`2MReRxwHryPADP3eO7Va`). Siempre con **su** modelo
+  (`eleven_v4`, respaldo `eleven_multilingual_v2`), que `voz.mjs` coge de `voces.json`: con `eleven_v3` el clon suena
+  mexicano (W50-22). **Nunca acelerar su audio**: si el vídeo sale largo, se recorta el texto. **Activa desde el 11 dic** (Andrés la aprobó). Se pide con `REPARTO: narrador → alain` (`GUIA.md`, «v5 · 5»).
 - Narra **bastante, no todos** los vídeos (Andrés, 11 dic). Venezolano con poco acento: encaja con el neutro.

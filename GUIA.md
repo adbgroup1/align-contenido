@@ -14,9 +14,11 @@ propia voz clonada. Alain dio su permiso; su voz se aprobó el 11 dic («suena m
 - **Cómo se pide:** en el guion, `REPARTO: narrador → alain` y, en la columna «Quién», `alain`. Las escenas con él en
   pantalla dicen su pose en «Animación / visual» (`POSE: movil`, `POSE: panico`…; lista en `KIT.md`, «Alain, el
   narrador»). Producción lo monta con `<Alain pose=… palabras=…>`: la boca sigue a la voz.
-- **Voz:** `personajes.alain` de `videos/voces.json`. Modelo `eleven_v3` (con etiquetas `[laughs]`, `[excited]`…);
-  `eleven_v4` sonó muy bien en la web y se puede probar con `"modelo": "eleven_v4"` en el guion (si no devuelve los
-  tiempos de las palabras, `voz.mjs` los estima y la boca va algo menos fina).
+- **Voz: SIEMPRE la de Alain clonada, con su modelo** (`personajes.alain` de `videos/voces.json`: `eleven_v4`, respaldo
+  `eleven_multilingual_v2`; `voz.mjs` lo aplica solo). **Nunca `eleven_v3` para Alain:** su clon pierde el acento y
+  suena mexicano (W50-22, 11 dic; Andrés: «tiene que ser la de Alain clonada siempre»). Las etiquetas `[laughs]`… valen
+  con v4. **Nunca se acelera su audio** (atempo): si sale largo, se recorta el texto. Los tiempos de la boca salen de
+  ElevenLabs (o de su alineación forzada).
 - **Sus temas:** sobre todo los de inversión del reparto «v5 · 4», que son los suyos.
 - **Su imagen y su voz solo para él:** nunca otra voz con su cara ni su voz con otra cara.
 

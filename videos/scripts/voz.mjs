@@ -131,7 +131,32 @@ const palabrasEstimadas = (texto, segundos) => {
   });
 };
 
-const elevenlabs = async (texto, anterior, siguiente, voiceId = VOICE_ID, modelo = MODEL_ID) => {
+// Voz fija de un personaje con su propio modelo (p. ej. Alain: su clon suena a él con eleven_v4 / multilingual_v2;
+// con eleven_v3 el clon instantáneo pierde su acento). «modelo» y «ajustes» en voces.json → personajes.<rol>.
+const rolDe = (personaje) => {
+  const ref = !personaje || personaje === "narrador" ? guion.reparto?.narrador : guion.reparto?.[personaje] ?? personaje;
+  return voces.personajes?.[ref] ? ref : null;
+};
+const modelosDe = (personaje) => {
+  const p = voces.personajes?.[rolDe(personaje)];
+  if (p?.modelo) return [p.modelo, ...(p.respaldo ? [p.respaldo] : [])];
+  return esV3(MODEL_ID) ? [MODEL_ID, "eleven_multilingual_v2"] : [MODEL_ID];
+};
+const ajustesDe = (personaje) => voces.personajes?.[rolDe(personaje)]?.ajustes ?? {};
+
+// Tiempos de palabra para un audio que no los trae: alineación forzada de ElevenLabs (texto + audio → palabras)
+const alinear = async (audio, texto) => {
+  const key = process.env.ELEVENLABS_API_KEY;
+  const fd = new FormData();
+  fd.append("file", new Blob([audio], { type: "audio/mpeg" }), "voz.mp3");
+  fd.append("text", texto);
+  const res = await fetch("https://api.elevenlabs.io/v1/forced-alignment", { method: "POST", headers: { "xi-api-key": key }, body: fd });
+  if (!res.ok) throw new Error(`forced-alignment ${res.status}: ${(await res.text()).slice(0, 200)}`);
+  const j = await res.json();
+  return (j.words ?? []).filter((w) => w.text.trim()).map((w) => ({ t: w.text.trim(), inicio: w.start, fin: w.end }));
+};
+
+const elevenlabs = async (texto, anterior, siguiente, voiceId = VOICE_ID, modelo = MODEL_ID, extra = {}) => {
   const key = process.env.ELEVENLABS_API_KEY;
   if (!key) throw new Error("Falta ELEVENLABS_API_KEY (variables del entorno de la nube).");
   if (!VOICE_ID) throw new Error("Falta la voz: pon «principal» en voces.json o ELEVENLABS_VOICE_ID en el entorno.");
@@ -146,16 +171,22 @@ const elevenlabs = async (texto, anterior, siguiente, voiceId = VOICE_ID, modelo
       previous_text: v3 ? undefined : sinEtiquetas(anterior || "") || undefined,
       next_text: v3 ? undefined : sinEtiquetas(siguiente || "") || undefined,
       voice_settings: v3
-        ? { stability: 0.5, similarity_boost: 0.8, ...(voces.ajustesV3 ?? {}), ...(guion.ajustes ?? {}) }
-        : { stability: 0.4, similarity_boost: 0.8, style: 0.45, use_speaker_boost: true, speed: 1.05, ...(voces.ajustes ?? {}), ...(guion.ajustes ?? {}) },
+        ? { stability: 0.5, similarity_boost: 0.8, ...(voces.ajustesV3 ?? {}), ...(guion.ajustes ?? {}), ...extra }
+        : { stability: 0.4, similarity_boost: 0.8, style: 0.45, use_speaker_boost: true, speed: 1.05, ...(voces.ajustes ?? {}), ...(guion.ajustes ?? {}), ...extra },
     }),
   });
   if (!res.ok) throw new Error(`ElevenLabs ${res.status}: ${(await res.text()).slice(0, 300)}`);
   const j = await res.json();
   const al = j.alignment ?? j.normalized_alignment;
-  // si el modelo no devuelve tiempos, se estiman por longitud de palabra (aviso en la consola)
-  if (!al) console.warn(`Sin alignment con ${modelo}: tiempos estimados`);
-  return { audio: Buffer.from(j.audio_base64, "base64"), palabras: al ? palabrasDesdeCaracteres(al) : null };
+  const audio = Buffer.from(j.audio_base64, "base64");
+  if (al) return { audio, palabras: palabrasDesdeCaracteres(al) };
+  // sin tiempos: alineación forzada; si también falla, se estiman por longitud de palabra
+  try {
+    return { audio, palabras: await alinear(audio, sinEtiquetas(texto)) };
+  } catch (err) {
+    console.warn(`Sin tiempos con ${modelo} (${err.message.slice(0, 100)}): tiempos estimados`);
+    return { audio, palabras: null };
+  }
 };
 
 mkdirSync(dir, { recursive: true });
@@ -174,12 +205,16 @@ for (const [i, e] of guion.escenas.entries()) {
     execFileSync("say", ["-v", vs, "-r", "195", "--file-format=WAVE", "--data-format=LEI16@44100", "-o", ruta, limpio]);
   } else {
     let r;
-    try {
-      r = await elevenlabs(e.texto, guion.escenas[i - 1]?.texto, guion.escenas[i + 1]?.texto, vozDe(personaje), MODEL_ID);
-    } catch (err) {
-      if (!esV3(MODEL_ID)) throw err;
-      console.warn(`v3 falló en ${e.id} (${err.message.slice(0, 120)}); repito con eleven_multilingual_v2`);
-      r = await elevenlabs(e.texto, guion.escenas[i - 1]?.texto, guion.escenas[i + 1]?.texto, vozDe(personaje), "eleven_multilingual_v2");
+    const modelos = modelosDe(personaje);
+    for (const [k, m] of modelos.entries()) {
+      try {
+        r = await elevenlabs(e.texto, guion.escenas[i - 1]?.texto, guion.escenas[i + 1]?.texto, vozDe(personaje), m, ajustesDe(personaje));
+        if (k) console.warn(`${e.id}: hecho con ${m}`);
+        break;
+      } catch (err) {
+        if (k === modelos.length - 1) throw err;
+        console.warn(`${m} falló en ${e.id} (${err.message.slice(0, 120)}); pruebo ${modelos[k + 1]}`);
+      }
     }
     writeFileSync(ruta, r.audio);
     palabras = r.palabras;

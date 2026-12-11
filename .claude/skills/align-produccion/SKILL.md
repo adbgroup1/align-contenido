@@ -53,6 +53,9 @@ Si el guion dice `REPARTO: narrador → alain`: en `guion.json`, `"reparto": { "
 `src/estilos/alain.tsx` (ejemplo `EJ-alain`; manual en `KIT.md`). En las escenas en que habla y está en pantalla,
 pose `habla` (la boca sigue a la voz); para reaccionar, la pose que pida el guion. Puede compartir pantalla con
 cifras, gráficos o el estilo que toque: es un narrador, no un estilo.
+**Su voz, siempre la clonada y con su modelo** (`voz.mjs` coge `eleven_v4` de `voces.json`; no pongas `"modelo"` para él
+ni uses v3: suena mexicano). **No aceleres su audio con atempo:** si el vídeo pasa de 45 s, recorta el texto y
+regenera la voz.
 
 ## v5 · 3 (11 dic): que la estructura se vea
 
