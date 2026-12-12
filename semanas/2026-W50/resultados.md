@@ -43,3 +43,23 @@
 - Bono: 2,3× la fija, mejor no-Tía-Chuy; retención baja. Inflación exprés: 0,50×, 48,1 %, la peor → MATAR.
 - **Sin datos aún (publicados 10 dic):** tanda 13:30 (Dgx6PMJAPsR), salario mínimo 17:30 (DgyVrD0PEWJ), «Usted sabía» Caso 4 21:30 (DgyxIBpBVq2). Programados 11 dic: dólar 13:30, tomate verde 19:30.
 - H41/H42: sin veredicto (21:30 y 17:30 con 1 caso). YouTube por vídeo y seguidores: sin dato.
+
+## Medida 12 dic 2026 (sábado, 10:30) · Instagram Reels (Metricool, por reel)
+| ID | Subida (MX) | Vistas | Alcance | Coment. | Guard. | Comp. | Likes | Tiempo medio (s) | Pasa 3 s % |
+|---|---|---|---|---|---|---|---|---|---|
+| W50-14 Tanda «Nunca, NUNCA seas el que organiza» (≈1,8 d) | 10 dic 13:30 | 1.843 | 1.198 | 2 | 2 | 0 | 32 | 18,8 | 62,3 |
+| W50-20 La Calcu, salario mínimo 2027 (≈1,7 d) | 10 dic 17:30 | 1.550 | 1.118 | 1 | 0 | 0 | 28 | 18,7 | 68,5 |
+| W50-07 «Usted sabía…» Caso 4 (≈1,5 d) | 10 dic 21:30 | 171 | 135 | 1 | 0 | 0 | 2 | 10,8 | 68,1 |
+| W50-15 Bono / oficina (≈2,3 d) | 9 dic 21:30 | 960 | 640 | 1 | 1 | 0 | 11 | 13,7 | 57,7 |
+| W50-19 Inflación 3,88 % (≈2,6 d) | 9 dic 17:30 | 130 | 111 | 1 | 0 | 0 | 0 | 6,3 | 47,7 |
+| Antojitos (≈2,9 d) | 9 dic 13:30 | 139 | 123 | 1 | 0 | 0 | 3 | 7,6 | 60,3 |
+| W50-16 Tía Chuy parte 2 (≈3,4 d) | 8 dic 19:30 | 1.655 | 1.088 | 1 | 1 | 1 | 18 | 17,5 | 58,0 |
+| CETES $100 (≈3,6 d) | 8 dic 13:30 | 141 | 127 | 1 | 0 | 0 | 0 | 8,0 | 51,2 |
+| W50-18 Suegra (≈4,4 d) | 7 dic 19:30 | 177 | 127 | 1 | 0 | 0 | 2 | 14,6 | 65,9 |
+| W49-25 Tía Chuy original (≈7 d) | 5 dic | 2.649 | 1.817 | 1 | 2 | 6 | 54 | 20,4 | 64,1 |
+
+- Mediana fija 255; móvil (10 últimas) 174. Umbral DESPEGA (×5) = 1.275.
+- **DESPEGA nuevo ×2:** tanda 1.843 (7,2×; nuevo mejor desde el original a su edad) y **La Calcu 1.550 (6,1×, 68,5 %, 18,7 s, 28 likes): primer despegue sin Tía Chuy ni chat.**
+- Bono sube de 583 a 960 (3,8×) en un día: crece por alcance. «Usted sabía» Caso 4: 0,67× pero 68,1 % de retención (problema de alcance).
+- **Sin datos aún (publicados 11 dic, Metricool no los devuelve):** dólar Lupe y Fer 13:30 (IG Dg0fCZ-hE23), Fed «botón» 17:30 (IG Dg06kVEBIqA), tomate verde 21:30 (IG Dg1V6-9pcdp). Se miran mañana.
+- YouTube por vídeo y seguidores ganados: sin dato. Objetivo 10.000: mejor 2.649 (26,5 %).
