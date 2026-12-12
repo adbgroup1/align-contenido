@@ -1,0 +1,126 @@
+{
+ "id": "GfUBcnsQYoc",
+ "url": "https://www.youtube.com/shorts/GfUBcnsQYoc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Why Doctor Doom Is in Your Family Group Chat",
+ "canal": "Stickaroo",
+ "vistas": 26310,
+ "ratio": 324.8,
+ "duracion_s": 33,
+ "formato": "otro",
+ "nicho": "Comedia / Animación / Cultura Pop",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje en cama mirando su móvil vibrando mientras el texto dice 'Doctor Doom en el chat familiar'.",
+  "tecnica": "Incongruencia absurda y premisa hipotética intrigante.",
+  "por_que_engancha": "Combina una situación cotidiana (el chat familiar) con un villano épico de Marvel de forma cómica."
+ },
+ "segundo_gancho": "La advertencia en 0:04 de que silenciarlo 'es un error', prometiendo una solución o giro.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Habitación, móvil con interfaz de chat mostrando a Dr. Doom añadido a la familia.",
+   "tecnica_visual": "Plano medio con UI móvil superpuesta y animación de vibración."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Dr. Doom en su trono contestando 'Noted' en el móvil.",
+   "tecnica_visual": "Corte a plano general simétrico y zoom a pantalla de chat."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 15,
+   "que_se_ve": "Mamá pregunta por patatas y cae un montón gigante de 2 toneladas en el jardín.",
+   "tecnica_visual": "Gag visual con popping de texto de impacto ('2 TONS')."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 19,
+   "que_se_ve": "El tío Ron dice que tiene frío y aparece con un suéter tejido al estilo armadura Doom.",
+   "tecnica_visual": "Cambio rápido de skin/ropa con efecto de corte directo cómico."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 24,
+   "que_se_ve": "El protagonista escribe pidiendo detener las fotos matutinas de la abuela; Doom responde 'Noted'.",
+   "tecnica_visual": "Simulación de tipeo en UI y respuesta inmediata."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 29,
+   "que_se_ve": "Despertar a las 6:00, notificación masiva con Doom enviando él mismo los buenos días.",
+   "tecnica_visual": "Tensión temporal con reloj digital y avalancha de notificaciones."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 33,
+   "que_se_ve": "La abuela coronada gobernando en Latveria con los súbditos de Doom.",
+   "tecnica_visual": "Plano general revelador con zoom in final al rostro sonriente de la abuela."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 2.36,
+  "comentario": "Ritmo ágil y constante, alternando entre la UI del chat y las consecuencias absurdas en el mundo real."
+ },
+ "momento_wow": {
+  "segundo": 29,
+  "que_pasa": "Giro final donde la abuela ha tomado el trono y liderazgo de Latveria."
+ },
+ "cierre": {
+  "tipo": "Punchline cómico",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa y legible.",
+  "animacion": "Pop de palabras individuales al ritmo del locutor.",
+  "subtitulos": "Centrados abajo en blanco con borde negro para alto contraste."
+ },
+ "color_y_luz": "Colores planos saturados estilo tira cómica digital, con fondos contrastantes según la locación.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Zooms dinámicos a interfaces",
+  "Efecto de temblor en UI"
+ ],
+ "efectos": [
+  "Vibración de teléfono",
+  "Bocadillos de cómic ('2 TONS')",
+  "Notificaciones animadas de chat"
+ ],
+ "graficos_y_datos": "Maqueta de interfaz de mensajería interactiva con avatares y globos de texto.",
+ "sonido": {
+  "voz": "Locución clara, expresiva y de tono narrativo cómico.",
+  "musica": "Tema instrumental de fondo sutil pero cómico.",
+  "efectos_sonido": [
+   "Notificación de móvil",
+   "Golpe de caída de patatas",
+   "Tictac/reloj"
+  ],
+  "mezcla": "Voz prominente al frente con foley puntual para enfatizar los chistes."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes consistente y reconocible",
+  "Sincronía perfecta entre UI ficticia y narración",
+  "Timing cómico ajustado al milisegundo"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "UI de mensajería dinámica",
+   "como_hacerlo_en_codigo": "Crear componente ChatFeed con estado animado vía useCurrentFrame(), usando spring() para deslizar y escalar nuevos mensajes según timestamps del audio."
+  },
+  {
+   "tecnica": "Shake al vibrar el teléfono",
+   "como_hacerlo_en_codigo": "Aplicar transform con Math.sin(frame * frecuencia) * amplitud interpolada durante los frames de la notificación."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar '¿Qué pasa si delegas tus finanzas a una IA/Asesor estricto?': interfaz de chat donde pides ahorrar y el sistema bloquea drásticamente compras absurdas con consecuencias visuales cómicas.",
+ "mecanismo_humor": "lógica absurda (villano en el chat familiar) + giro (la abuela manda)",
+ "estilo_visual": "2D stickman + chat",
+ "jerga": "inglés",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

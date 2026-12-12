@@ -1,0 +1,125 @@
+{
+ "id": "oLhhJrjJrGA",
+ "url": "https://www.youtube.com/shorts/oLhhJrjJrGA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Compró los suéteres navideños más feos de México… y se agotaron #shorts",
+ "canal": "quepasariaiasi?",
+ "vistas": 28209,
+ "ratio": 125.9,
+ "duracion_s": 28.5,
+ "formato": "motion sin cara",
+ "nicho": "Educación de negocios / Storytelling animado",
+ "hook": {
+  "texto_y_visual_0_3s": "Toño en un puesto de mercado con 10,000 suéteres navideños feos; texto superior '10,000 SUÉTERES LOS MÁS FEOS'.",
+  "tecnica": "Planteamiento de volumen absurdo con contraste visual llamativo",
+  "por_que_engancha": "Genera curiosidad inmediata sobre cómo va a vender un producto aparentemente indeseable."
+ },
+ "segundo_gancho": "La burla general de la gente y la mención de un 'secreto de diciembre' (0:05 - 0:10).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Toño en su puesto del mercado municipal con suéteres coloridos y muestra en primer plano del suéter feo.",
+   "tecnica_visual": "Zoom in dramático al objeto central y banners de contexto superior"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 8,
+   "que_se_ve": "Pobladores del tianguis riéndose con bocadillos de 'JAJAJA'.",
+   "tecnica_visual": "Animación de texto en pop-up y movimiento de personajes en bucle"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 10,
+   "que_se_ve": "Toño caminando de noche con su perro, revelando que tiene un plan.",
+   "tecnica_visual": "Cambio drástico de paleta a noche con viñeta"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 16,
+   "que_se_ve": "Concurso de suéter feo en el quiosco; Toño es coronado ganador.",
+   "tecnica_visual": "Elementos de interfaz (caja de validación/rechazo) y partículas de confeti"
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 20,
+   "que_se_ve": "Toño sube el precio progresivamente en su cartel: $100 -> $400 -> $1,600 ante las risas.",
+   "tecnica_visual": "Counter dinámico de precio con efecto de escala rápida"
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 24,
+   "que_se_ve": "Puesto vacío con sello de 'AGOTADO' el 20 de diciembre y fila enorme en la calle.",
+   "tecnica_visual": "Badge animado con rotación y desplazamiento lateral de fila"
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 28.5,
+   "que_se_ve": "La mamá compra el suéter al doble ($3,200) con billetes volando.",
+   "tecnica_visual": "Pop-up de dinero, cambio de expresión facial y llamada a la acción superior"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Rápido y constante, sincronizado con cada giro de la narración en voice-over."
+ },
+ "momento_wow": {
+  "segundo": 18,
+  "que_pasa": "La escalada de precios multiplicativa vinculada a cada burla del público."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción y remate cómico con la madre pagando el sobreprecio.",
+  "hace_bucle": false,
+  "cta": "Comenta y sígueme: ¿Qué revende en enero?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold condensada, bordes negros gruesos estilo meme/comic.",
+  "animacion": "Pop de escala por palabra con resaltado en amarillo y blanco.",
+  "subtitulos": "Subtítulos dinámicos palabra por palabra en la parte inferior."
+ },
+ "color_y_luz": "Paleta saturada y contrastada de estética dibujo flash/webcomic con ambientación diurna y nocturna definida.",
+ "camara_y_transiciones": [
+  "Cortes directos al ritmo del beat",
+  "Zooms digitales rápidos para enfatizar reacciones"
+ ],
+ "efectos": [
+  "Partículas de confeti",
+  "Líneas de movimiento cómico",
+  "Bocadillos de diálogo animados"
+ ],
+ "graficos_y_datos": "Carteles de precios en recuadros amarillos y etiquetas superiores de contexto narrativo.",
+ "sonido": {
+  "voz": "Voz en off masculina enérgica con entonación de cuentacuentos.",
+  "musica": "Base rítmica optimista y juguetona de fondo a volumen moderado.",
+  "efectos_sonido": [
+   "Risas caricaturescas",
+   "Sonido de caja registradora / dinero",
+   "Whooshes en zooms"
+  ],
+  "mezcla": "Voz al frente, SFX con pegada para puntuar remates, música equilibrada."
+ },
+ "que_lo_hace_premium": [
+  "Claridad absoluta del concepto de arbitraje y oferta/demanda simplificado.",
+  "Sincronización impecable de SFX con expresiones de los avatares.",
+  "Diseño narrativo visual autoexplicativo incluso sin audio."
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de incremento de precio escalonado",
+   "como_hacerlo_en_codigo": "Usar interpolate(frame, [start, start + 5], [prevPrice, newPrice], { extrapolateRight: 'clamp' }) con Math.round y spring para el bump de escala del contenedor."
+  },
+  {
+   "tecnica": "Sello de 'AGOTADO' estilo stamp",
+   "como_hacerlo_en_codigo": "Aplicar spring() al scale de 2 a 1 con rotación fija de -10deg y un opacity fade rápido en 3 frames."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar 'Arbitraje de liquidez' con un personaje comprando activos depreciados que todos ignoran y vendiéndolos en el pico de necesidad del mercado.",
+ "mecanismo_humor": "revancha de estatus (se burlan y él gana) + escalada de precio",
+ "estilo_visual": "2D con personaje + narrador",
+ "jerga": "neutra-mexicana",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

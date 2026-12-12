@@ -1,0 +1,99 @@
+{
+ "id": "kMD6weHY6Ow",
+ "url": "https://www.youtube.com/shorts/kMD6weHY6Ow",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "The end of the greatest investing duo in history #warrenbuffett #charliemunger #investing",
+ "canal": "Ticker Tales",
+ "vistas": 2719511,
+ "ratio": 2666.2,
+ "duracion_s": 23.5,
+ "formato": "otro",
+ "nicho": "Finanzas e inversiones / Tributo nostálgico",
+ "hook": {
+  "texto_y_visual_0_3s": "Titular superior 'When you call someone's name for 64 years...' con ráfaga de vídeos de Warren Buffett diciendo 'Charlie'.",
+  "tecnica": "Repetición cómica que anticipa giro dramático/emocional.",
+  "por_que_engancha": "Activa empatía instantánea y reconocimiento de dos leyendas financieras."
+ },
+ "segundo_gancho": "Corte al evento actual tras el fallecimiento de Munger, donde Buffett se equivoca y llama 'Charlie' a su nuevo sucesor.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8.5,
+   "que_se_ve": "Montaje acelerado de reuniones anuales de Berkshire Hathaway donde Buffett cede la palabra diciendo 'Charlie'.",
+   "tecnica_visual": "Cortes rítmicos sincronizados con el audio, split vertical con ilustración fija abajo."
+  },
+  {
+   "desde_s": 8.5,
+   "hasta_s": 13,
+   "que_se_ve": "Reunión de 2024 sin Charlie. Buffett por inercia dice 'Charlie' mirando a Greg Abel.",
+   "tecnica_visual": "Ralentización del ritmo para enfatizar el desliz emocional."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 23.5,
+   "que_se_ve": "Buffett dándose cuenta, sonriendo con nostalgia: 'I'm so used to that'.",
+   "tecnica_visual": "Toma continua, foco en la reacción humana y complicidad con la audiencia."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 1.9,
+  "comentario": "Microcortes rápidos al principio para crear patrón acústico, seguidos de plano largo para absorber el peso emocional."
+ },
+ "momento_wow": {
+  "segundo": 13,
+  "que_pasa": "Buffett admite sonriendo que está tan acostumbrado a Charlie que volverá a equivocarse."
+ },
+ "cierre": {
+  "tipo": "Remate emocional con risa melancólica",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Serif clásica para el titular superior, sans-serif estándar cursiva para subtítulos",
+  "animacion": "Aparición instantánea sincronizada palabra por palabra",
+  "subtitulos": "Subtítulos centrados en blanco con contorno negro sutil"
+ },
+ "color_y_luz": "Contraste entre el metraje de archivo corporativo y la ilustración cálida y celestial inferior.",
+ "camara_y_transiciones": [
+  "Corte directo al golpe de voz",
+  "Split screen estático 50/50"
+ ],
+ "efectos": [
+  "Split screen vertical",
+  "Efecto viñeta y marcos negros estándar de redes"
+ ],
+ "graficos_y_datos": "Ilustración digital tipo caricatura de bienvenida en el cielo.",
+ "sonido": {
+  "voz": "Voz natural de Warren Buffett repetitiva y luego reflexiva",
+  "musica": "Tema melancólico coral de fondo (vibra Dido/Stan)",
+  "efectos_sonido": [
+   "Microfonía en directo",
+   "Risas del público"
+  ],
+  "mezcla": "Música atenuada para priorizar la repetición de 'Charlie'"
+ },
+ "que_lo_hace_premium": [
+  "Curaduría impecable de archivo histórico",
+  "Resonancia emocional genuina sin sobreproducción",
+  "Uso del contraste cómico-nostálgico"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Split screen dinámico con loop de clips",
+   "como_hacerlo_en_codigo": "Crear un <AbsoluteFill> con dos contenedores (flex: 1). En el superior usar <Series> alternando <Video> de corta duración (<1s) sincronizados con marcas de audio, y en el inferior una <Img> estática."
+  },
+  {
+   "tecnica": "Subtítulo reactivo al impacto de voz",
+   "como_hacerlo_en_codigo": "Interpolar 'opacity' y 'scale' con spring() en cada palabra detonante cuando frame coincide con los timestamps del speech-to-text."
+  }
+ ],
+ "idea_para_ALIGN": "Hacer un reel sobre el interés compuesto de las relaciones profesionales o inversiones a largo plazo, contrastando la evolución de una cartera en 64 años con el valor intangible de un socio.",
+ "mecanismo_humor": "repetición (64 años diciendo «Charlie») + ternura",
+ "estilo_visual": "montaje de archivo con titular arriba (no adaptable tal cual)",
+ "jerga": "inglés",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

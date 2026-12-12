@@ -1,0 +1,126 @@
+{
+ "id": "_LBeRiosfv0",
+ "url": "https://www.youtube.com/shorts/_LBeRiosfv0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "¿Qué pasaría si invirtieras $50 al día? 💸",
+ "canal": "blancknr20",
+ "vistas": 4185,
+ "ratio": 89,
+ "duracion_s": 40,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales e inversión",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta de impacto sobre ahorrar vs invertir $50 diarios con personaje 2D.",
+  "tecnica": "Pregunta condicional directa con dilema cotidiano.",
+  "por_que_engancha": "Genera curiosidad inmediata usando una cifra pequeña y accesible."
+ },
+ "segundo_gancho": "Revelación del concepto de interés compuesto al minuto 0:14 con efecto mágico.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Personaje animado considerando qué hacer con billete de $50.",
+   "tecnica_visual": "Animación de personaje y flotación de elemento."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Contador de días y pila de monedas creciendo hasta $1,500/mes.",
+   "tecnica_visual": "Crecimiento vertical vectorizado de monedas."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 12,
+   "que_se_ve": "Cajón llenándose de dinero a través de 20 años ($360,000).",
+   "tecnica_visual": "Interpolación de escala de fajos de billetes."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 20,
+   "que_se_ve": "Explicación gráfica de la bola de nieve del interés compuesto.",
+   "tecnica_visual": "Animación de física en plano inclinado."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 27,
+   "que_se_ve": "Gráfica de barras exponencial que supera $1,000,000.",
+   "tecnica_visual": "Animación de barras en coordenadas XY."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 34,
+   "que_se_ve": "Comparativa de aporte propio vs ganancia por interés.",
+   "tecnica_visual": "Gráfico de columnas comparativo animado."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 40,
+   "que_se_ve": "Cierre con gancho para la Parte 2 sobre la inflación.",
+   "tecnica_visual": "Aparición de personaje antagonista con sello de Parte 2."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.3,
+  "comentario": "Ritmo ágil y constante sincronizado con la locución y transiciones de estado."
+ },
+ "momento_wow": {
+  "segundo": 26,
+  "que_pasa": "La gráfica explota visualmente superando el millón de pesos."
+ },
+ "cierre": {
+  "tipo": "Cliffhanger para siguiente parte",
+  "hace_bucle": false,
+  "cta": "Teaser visual para Parte 2 sobre inflación."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con borde negro grueso y relleno amarillo/blanco.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Dinámicos en la parte superior/central del encuadre."
+ },
+ "color_y_luz": "Estilo cartoon 2D con fondos de colores sólidos pastel (amarillo, rosa, azul, verde).",
+ "camara_y_transiciones": [
+  "Cortes directos entre escenas",
+  "Animación de desplazamiento de objetos dentro del encuadre",
+  "Zooms sutiles de énfasis"
+ ],
+ "efectos": [
+  "Partículas de destello",
+  "Efecto bola de nieve rodando",
+  "Barras de gráfico creciendo dinámicamente"
+ ],
+ "graficos_y_datos": "Calendario de días, pilas de monedas, contador numérico y gráfico de barras acumulativo.",
+ "sonido": {
+  "voz": "Locución masculina entusiasta, clara y con ritmo dinámico.",
+  "musica": "Pista instrumental lo-fi/pop alegre de fondo.",
+  "efectos_sonido": [
+   "Pop al aparecer texto",
+   "Sonido de monedas",
+   "Efecto de impacto visual"
+  ],
+  "mezcla": "Voz prominente al frente con música y SFX secundarios bien nivelados."
+ },
+ "que_lo_hace_premium": [
+  "Diseño vectorial limpio y coherente",
+  "Excelente sincronización de animación con la locución",
+  "Uso efectivo de metáforas visuales (bola de nieve, cajón)"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de barras exponenciales",
+   "como_hacerlo_en_codigo": "Usar interpolate() con easing de aceleración o spring() ligado al frame actual para escalar la altura de los rectángulos SVGs."
+  },
+  {
+   "tecnica": "Efecto bola de nieve rodando",
+   "como_hacerlo_en_codigo": "Combinar rotación (frame * speed) con traslación en X/Y a lo largo de una trayectoria calculada con interpolate()."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el costo de oportunidad de suscripciones mensuales usando gráficos comparativos vectoriales similares.",
+ "mecanismo_humor": "ninguno («¿qué pasaría si…?» con cifra)",
+ "estilo_visual": "2D con personaje + grafica",
+ "jerga": "pesos mexicanos",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

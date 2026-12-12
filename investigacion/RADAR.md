@@ -1,199 +1,205 @@
 # RADAR · lo que funciona fuera ahora
 
-*Lo reescribe Investigación cada noche (GUIA.md, «v5 · 1»). Última: **11 dic 2026, noche**. Base: las 434 fichas de
-`investigacion/fichas/` (el sistema arrancó el 19 nov: son las de los últimos 22 días). **Esta noche, 25 fichas nuevas,
-las 25 de Gemini, que vio cada vídeo entero con imagen y sonido** (fue rotando de modelo cuando se agotaba la cuota; ningún 503).
-Esta noche el ritmo, el sonido y el momento wow **están vistos**; en las fichas anteriores al 10 dic casi nunca.*
+*Lo reescribe Investigación cada noche (GUIA.md, «v5 · 1»). Última: **12 dic 2026, noche**. Base: las 469 fichas de
+`investigacion/fichas/` (el sistema arrancó el 19 nov: son las de los últimos 23 días). **Esta noche, 25 fichas nuevas,
+las 25 de Gemini, que vio cada vídeo entero con imagen y sonido** (gemini-3.8-flash y 3.6-flash; ningún 503). Esta
+noche se buscó sobre todo **inversión** (el reparto de Alain, «v5 · 4») y, como pidió el buzón del 10 dic, **quién hace
+fuera a lo grande el mecanismo de la Tía Chuy** («Nunca…» + chat familiar + continuaciones).*
 
-**Ronda de tarde 11 dic (7 fichas G):** suben **#4** (la regla absurda, ahora sobre el dinero: 3 vídeos de 413 mil a 1,1 M) y **#8** (el dilema «¿millón o dólar que se duplica?», r 743). Sin cambios de orden.
+**Hoy entra:** **#1, la vida de Warren Buffett en 60–90 s.** Buffett murió el **1 dic 2026 a los 96 años** (Berkshire
+Hathaway; Forbes Argentina, CNN en Español, Telemundo, 1 dic) y en 11 días **10 cuentas** de animación hacen su
+biografía exprés: 2,7 M con r 2.666, 637 mil con r 667, 431 mil, 407 mil… **Nadie en nuestra parrilla lo ha tocado** y es
+inversión pura con historia: el tema perfecto para Alain. También entra **#4, la regla prohibida en cartel fijo
+(«Nunca digas…»)**: la respuesta del buzón del 10 dic. Fuera, la serie que funciona **no continúa la historia: repite la
+plantilla con una regla nueva y cerrada** (Casa de Mi Amá, 3 de 3 entre 25 y 27 mil con r 270–290). Y **#9, seguir el
+dinero en plano continuo 3D** (617 mil, r 170). **Sube:** #2, el chat familiar (de 13 a 18 cuentas; aparecen la
+encuesta del grupo y «un personaje ajeno entra al chat»). **Baja:** salen del top 10 «¿Y si…? con época», la fábula de dos
+destinos y la frutinovela (sin pruebas nuevas; siguen valiendo, abajo). **La «parte N» vuelve a fallar fuera:** Nearer,
+«Parte 1, comenta A o B», 5,8 mil con r 10.
 
-**Hoy entra:** **#2, la animación mexicana doblada que arranca en pleno pánico** (3 cuentas animadas con una docena de
-vídeos de 125 a 572 mil, todas con «wey», 70–120 s y 2,2–2,8 s por plano) y **#3, la falsa alarma con una
-revelación tonta** (4 cuentas). **Sube:** #1, el chat familiar (de 8 a 13 cuentas; aparece la variante «el que *tiene*
-el dinero pone a prueba al grupo», con herencia: 151 mil), #4, la regla absurda (de 7 a 9 cuentas: 2,2 M con 2.560 subs), y #6, la revancha
-«se burlaron de él» (la plantilla Sheru la copian 5 canales: 8,3 M, 1,2 M y 1,1 M). **Baja:** «el sonido es el contenido» (ayer
-#9) sale del top 10 porque esta noche no hay pruebas nuevas, y la serie numerada como gancho vuelve a fallar (Leidochats «Abuela
-Carmen #7», 5,2 mil, frente a los 20–34 mil de sus vídeos sueltos).
-
-**Ideas: cita el número** («Patrón: RADAR #2 · fichas 6Pa0z5LJxFo, Wa0ltH1NcYE»). Vistas = las de YouTube en la fecha
+**Ideas: cita el número** («Patrón: RADAR #1 · fichas u_Tf2zaCf-A, ohTRNGqdUPE»). Vistas = las de YouTube en la fecha
 de la ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto entero).
 
 ---
 
-## 1 · Chat familiar con personajes fijos y una situación nueva y cerrada en cada vídeo
+## 1 · La vida de un inversor legendario en 60–90 s: el contraste «la fortuna contra la casa» · NUEVO · caduca hacia el 26 dic
 
-- **Mecanismo:** reconocemos a los personajes (el gorrón, la abuela que no sabe borrar, papá) y lo que engancha es
-  *cómo* estalla el chat. El título ya cuenta el giro y aun así se ve entero.
-- **Evidencia (13 cuentas):**
-  - Leidochats (España, 915 subs): 11 vídeos sueltos de 20–34 mil ([IgTNXTefuR0](https://www.youtube.com/shorts/IgTNXTefuR0) 28 mil,
-    [A8JgD1Ddvac](https://www.youtube.com/shorts/A8JgD1Ddvac) 33,7 mil), **pero «Abuela Carmen #7»
-    [pHvySXqYl_s](https://www.youtube.com/shorts/pHvySXqYl_s) solo 5,2 mil (G)**: la parte numerada rinde 4–6 veces menos.
-  - **Esta noche (G):** Semigenius [l--OwGwASEc](https://www.youtube.com/shorts/l--OwGwASEc) «¿se puede anular una foto
-    del grupo familiar?» **2,1 M** (3D low-poly, escalada de soluciones absurdas) · Aile Komedisi
-    [l2y5bobTk6o](https://www.youtube.com/shorts/l2y5bobTk6o) «¿a quién le dejó la herencia el abuelo?» **151 mil**
-    (**dinero en el grupo, al revés que la Tía Chuy: el que *tiene* el dinero pone a prueba a los nietos** y el giro deja a todos sin nada) ·
-    Son Görülmeler [tJ96ayDsxSI](https://www.youtube.com/shorts/tJ96ayDsxSI) 149 mil (r 108) · Luffy
-    [BV0B8BxhWF0](https://www.youtube.com/shorts/BV0B8BxhWF0) 185 mil (sobre comida ASMR) · La Trampa del Detalle
-    [QdDLrfdLvNs](https://www.youtube.com/shorts/QdDLrfdLvNs) 5,2 mil con 6 subs (r 873) · Update Text Words
-    [tMDnUdUpkIE](https://www.youtube.com/shorts/tMDnUdUpkIE) 28 mil con 34 subs (r 816, 3 s, sobre unas olas).
-  - De antes: Chat Histories [rX-PZuQN7Vs](https://www.youtube.com/shorts/rX-PZuQN7Vs) 29 mil (r 611), [QsdAA9oXNvY](https://www.youtube.com/shorts/QsdAA9oXNvY) 157 mil, [AersLO6dm_s](https://www.youtube.com/shorts/AersLO6dm_s) 146 mil.
-- **Gancho de 0–3 s típico:** el mensaje urgente o escandaloso ya escrito en el chat («¡ATRAPÉ AL LADRÓN!», «mandé la
-  foto al grupo») o la situación en mayúsculas encima.
-- **Lo que Gemini vio esta noche:** 4 de las 6 cuentas nuevas ponen el chat **encima o al lado de algo que se mueve**
-  (comida ASMR, olas, corte satisfactorio, 3D): refuerza H56. Las dos turcas usan **notas de voz actuadas** y ninguna
-  música. Ninguna pone «parte N».
-- **En ALIGN:** estilo `chat` (+ `split` con un bucle detrás). **Variantes nuevas que no son clones de la Tía Chuy:**
-  (a) **el que da el dinero pone a prueba al grupo** (la Abuelita anuncia «el aguinaldo de los nietos» y compiten); (b)
-  **falsa alarma de dinero** («¿quién vació la cuenta?», #3); (c) **el error de enviar** (el estado de cuenta, o el
-  audio quejándote del sueldo, que acaba en el grupo del trabajo).
-- **Público:** neutro (España, Turquía, EE. UU. y México). **¿Probado?** W49-25 Tía Chuy **2.647**, W50-16 parte 2
-  **1.648**; los clones con otro escenario, 123–198. **Saturado en nuestro perfil** (ver abajo).
+- **Mecanismo:** una paradoja que no encaja («podía comprarse un equipo de la NFL y vivía en una casa más barata que una
+  camioneta») y la biografía contada como una cadena de anécdotas con cifra (6 años: revende Coca-Colas; 11: primera
+  acción; 1964: compra Berkshire por 12,5 centavos de rabia). La muerte reciente da el «por qué ahora» y la ternura.
+- **Evidencia (10 cuentas en 11 días, 7 con ficha G):**
+  - Ticker Tales [kMD6weHY6Ow](https://www.youtube.com/shorts/kMD6weHY6Ow) **2,7 M con 1.020 subs (r 2.666)**: 64 años
+    diciendo «Charlie», microcortes de 1,9 s y plano largo final (G).
+  - callMeKD [u_Tf2zaCf-A](https://www.youtube.com/shorts/u_Tf2zaCf-A) **637 mil (r 667)**: «acabo de morir y mi vida fue
+    rara», cabeza caricaturesca, envejece frente a la misma casa mientras llueven sacos de dinero, bucle a la casa (G).
+  - Untold Ink Films [ohTRNGqdUPE](https://www.youtube.com/shorts/ohTRNGqdUPE) **407 mil (r 175)**, nota visual 9,5: la
+    casa de 31.500 $ se convierte en una torre infinita de monedas 3D al segundo 6 (G).
+  - El precio del trono [jqIo65OW1IU](https://www.youtube.com/shorts/jqIo65OW1IU) **91 mil (r 164), en español**: «¿por qué
+    sus hijos no heredan?», cierre con debate en pantalla partida (G).
+  - Sunless [dAUsMNAQB1g](https://www.youtube.com/shorts/dAUsMNAQB1g) 37,5 mil (r 501): la apuesta de 1 M$ contra los
+    hedge funds; el fondo indexado es una «alcancía perezosa» y las comisiones, un chef que se come la pizza (G).
+  - Pandemonium Riot [iZXrsV50rH8](https://www.youtube.com/shorts/iZXrsV50rH8) 8,6 mil (r 389, «adivina quién» en 2.ª
+    persona) · Lio [q9Kn3kUK54s](https://www.youtube.com/shorts/q9Kn3kUK54s) 8 mil (r 321, revancha con identidad al final) ·
+    Hiro [XDjUtEJLU6Q](https://www.youtube.com/shorts/XDjUtEJLU6Q) 5,7 mil (r 212, español, el discípulo que copió) (G).
+  - Sin ficha: So Basicalli hOtyOmBqBXA 431 mil (r 105) · Copper Magpie 3HVWH4bVE0Y 14,8 mil (5 Coca-Colas al día) ·
+    Jenkins Animations cEo4iorkMbM 8,6 mil.
+- **Gancho de 0–3 s típico:** la paradoja en una frase con las dos cifras enfrentadas (150.000 M$ · casa de 31.500 $), o
+  el personaje que habla desde el más allá.
+- **Ritmo visto por Gemini:** 2,4–3,4 s por plano, 40–105 s; los mejores cierran en **bucle** (vuelven a la casa).
+- **En ALIGN:** **Alain narra** (inversión, v5 · 5) «Buffett vivió desde 1958 en la misma casa (comprada por 31.500 $; cifra con fuente)»: 8 piezas con progreso por
+  edades (6 · 11 · 26 · 34 · 96 años), la casa como única metáfora física (v5 · 3) y el bucle final a la casa. Variantes:
+  «el error de 12,5 centavos» (Berkshire), «la apuesta de 10 años contra los genios» (fondos indexados, P1/ETF), «qué
+  pasa con su dinero» (P3, 99 % a fundaciones). Estilo 2D con personaje o `3d` (casa → torre de monedas). **Legal:**
+  cifras con fuente y fecha, pasado = «no garantiza nada», nunca «compra Berkshire» ni «hazte rico».
+- **Público:** neutro (EE. UU., India, LatAm, España). **¿Probado?** No. **Urge:** la ola tiene 11 días.
 
-## 2 · Animación mexicana doblada que arranca en pleno pánico (con «wey») y cierra con rebobinado o bucle · NUEVO
+## 2 · Chat familiar con personajes fijos y una situación nueva y cerrada en cada vídeo
 
-- **Mecanismo:** el vídeo empieza en el peor momento («¡NO SACASTE EL POLLO, WEY!», «¡te está entrando una llamada,
-  wey!») y un personaje que habla a cámara nos mete en el problema; la voz mexicana sobreactuada es la mitad del chiste.
-  Duran 70–120 s pero cortan cada 2,2–2,8 s, y el remate **rebobina** para enseñar que la solución estaba ahí desde el
-  principio, o vuelve a empezar (el teléfono suena otra vez).
-- **Evidencia (3 cuentas animadas, ~12 vídeos de más de 100 mil en 30 días):**
-  - Black Bodoke (25,6 mil subs): [6Pa0z5LJxFo](https://www.youtube.com/shorts/6Pa0z5LJxFo) **«Le hice estafa a la
-    inversa al del banco» 541 mil (G)**: el estafador «tío del gabacho» acaba depositándole 50 pesos al ver que tiene
-    37 · [Wa0ltH1NcYE](https://www.youtube.com/shorts/Wa0ltH1NcYE) «sacar el pollo» 291 mil (G, rebobinado final) · y
-    sin ficha: «Soy más mexicano que el mole» 406 mil, «Se fue el agua y yo todo enjabonado» 331 mil, «la prueba del
-    picante» 251 mil.
-  - ¡Ay, Juanito! (6.580 subs): [ZOxUEmcRKUE](https://www.youtube.com/shorts/ZOxUEmcRKUE) «La frase que más miedo te
-    daba» **572 mil, r 87 (G)**: la chancla se vuelve un misil teledirigido con mira de videojuego · sin ficha: «¿Cuánto es 7×8?» 313 mil, 162 mil, 125 mil.
-  - No es normal (4.120 subs): [d36O3iYD3Ow](https://www.youtube.com/shorts/d36O3iYD3Ow) «Baja a ver, se metió alguien…
-    y el ladrón era el refri» 195 mil (r 47, G).
-- **Gancho de 0–3 s:** el grito del problema con la cara del personaje en primer plano, líneas de velocidad y la pantalla temblando.
-- **Lo que vio Gemini:** acercamientos bruscos con la pantalla temblando en cada grito, líneas de acción radiales, brillo rojo en los
-  ojos de la mamá, rebobinado tipo VHS y ninguna petición al final (2 de 3 cierran en bucle).
-- **En ALIGN:** estilo 2D con personaje (Primo Charly, el Godín) y voz de `eleven_v3` mexicana con mucha actuación.
-  **Construir:** `Sacudida` + `PunchIn` y un «rebobinado» (TECNICAS #14). Temas: «¡No pagaste la tarjeta, wey!»
-  (al rebobinar, estaba domiciliada), la **estafa a la inversa** con el SMS falso del banco (sirve para H32, el fraude con utilidad), «baja a ver: alguien se está
-  comiendo la quincena» (eran las suscripciones). **Probar 50–70 s**: los nuestros duran 20–40 s.
-- **Público:** México. **¿Probado?** No: nunca hemos hecho un sketch 2D doblado que pase de 45 s ni que empiece en pleno pánico.
+- **Mecanismo:** reconocemos a los personajes (el gorrón, la abuela que no sabe usar el móvil) y lo que engancha es
+  *cómo* estalla el chat.
+- **Evidencia (18 cuentas):** **esta noche (G):** Rusos Reaccionan [HpohmJKtfSA](https://www.youtube.com/shorts/HpohmJKtfSA)
+  **2,4 M** (el autocorrector y la expulsión del grupo; es una reacción con cara, pero confirma el tema «error de envío») ·
+  Claude Con Permiso [iVmn6xb6sSk](https://www.youtube.com/shorts/iVmn6xb6sSk) 33 mil (r 107, la abuela y los audios) ·
+  Leidochats [vGPFOnZpnT4](https://www.youtube.com/shorts/vGPFOnZpnT4) 31,6 mil (**la abuela abre una encuesta**: ¿quién se
+  comió la tarta?) · Garabato Loco [bMGBejokqr0](https://www.youtube.com/shorts/bMGBejokqr0) 30 mil (400 mensajes) · Stickaroo
+  [GfUBcnsQYoc](https://www.youtube.com/shorts/GfUBcnsQYoc) 26 mil (r 325, **un villano entra al chat familiar**) · ANios
+  [z17m9OBnfKs](https://www.youtube.com/shorts/z17m9OBnfKs) 17 mil (r 402, lluvia de 47 pulgares). De antes: Semigenius
+  [l--OwGwASEc](https://www.youtube.com/shorts/l--OwGwASEc) 2,1 M · Aile Komedisi [l2y5bobTk6o](https://www.youtube.com/shorts/l2y5bobTk6o)
+  151 mil (el que *tiene* el dinero pone a prueba al grupo) · Leidochats [A8JgD1Ddvac](https://www.youtube.com/shorts/A8JgD1Ddvac) 33,7 mil.
+- **Gancho de 0–3 s:** el mensaje escandaloso ya escrito, la encuesta abierta o «BIG MISTAKE» encima del chat.
+- **En ALIGN:** estilo `chat` (+ `split`). **Variantes que no son clones de la Tía Chuy:** (a) **la encuesta del grupo**
+  («¿Quién gastó 400 dólares de la tarjeta?»: todos votan al perro y la prueba es el estado de cuenta); (b) **un personaje
+  ajeno entra al chat** (el banco central entra al grupo y sube la tasa: P2 con comedia); (c) el que da el dinero pone a
+  prueba al grupo; (d) el error de enviar.
+- **Público:** neutro. **¿Probado?** W49-25 Tía Chuy **2.649**, W50-16 parte 2 **1.655**; clones con otro escenario 123–198.
+  **Saturado en nuestro perfil** (abajo).
 
-## 3 · Falsa alarma con revelación tonta («el ladrón era el gato»)
+## 3 · Animación mexicana doblada que arranca en pleno pánico y cierra con rebobinado o bucle
 
-- **Mecanismo:** toda la casa (o todo el chat) se moviliza por una emergencia y la causa es ridícula. La tensión
-  sube sola y el remate se entiende en medio segundo.
-- **Evidencia (4 cuentas, G):** [d36O3iYD3Ow](https://www.youtube.com/shorts/d36O3iYD3Ow) el refri, 195 mil ·
-  [tJ96ayDsxSI](https://www.youtube.com/shorts/tJ96ayDsxSI) el gato en el chat familiar, 149 mil (r 108) ·
-  [BV0B8BxhWF0](https://www.youtube.com/shorts/BV0B8BxhWF0) la abuela que convoca una emergencia para comer juntos, 185 mil ·
-  [Wa0ltH1NcYE](https://www.youtube.com/shorts/Wa0ltH1NcYE) el pollo que siempre estuvo en el fregadero, 291 mil.
-- **Gancho 0–3 s:** la alarma en mayúsculas («BAJA A VER, SE METIÓ ALGUIEN», «¡ATRAPÉ AL LADRÓN!»).
-- **En ALIGN:** «Mamá en el grupo: ALGUIEN VACIÓ LA CUENTA» → todos se acusan → era papá pagando la posada; o «se
-  metió alguien a la cartera» → las suscripciones. Estilo `chat` o 2D. Sin cifra en el gancho.
-- **Público:** neutro o México. **¿Probado?** No.
+- **Mecanismo:** el vídeo empieza en el peor momento y un personaje habla a cámara; la voz sobreactuada es la mitad del
+  chiste. 70–120 s, pero un corte cada 2,2–3,2 s.
+- **Evidencia (3 cuentas, ~13 vídeos de más de 80 mil en 30 días):** **esta noche (G):** ¡Ay, Juanito!
+  [H25Rs8y9UwY](https://www.youtube.com/shorts/H25Rs8y9UwY) «no te estaba preguntando» 83 mil: **una encuesta falsa en la que
+  las dos opciones son «sí»** y la chancla con música de peligro (32 cortes en 103 s). De antes: Black Bodoke
+  [6Pa0z5LJxFo](https://www.youtube.com/shorts/6Pa0z5LJxFo) «estafa a la inversa» 541 mil · [Wa0ltH1NcYE](https://www.youtube.com/shorts/Wa0ltH1NcYE)
+  291 mil · ¡Ay, Juanito! [ZOxUEmcRKUE](https://www.youtube.com/shorts/ZOxUEmcRKUE) 572 mil (r 87) · No es normal
+  [d36O3iYD3Ow](https://www.youtube.com/shorts/d36O3iYD3Ow) 195 mil.
+- **Gancho 0–3 s:** el grito del problema con la cara en primer plano y la pantalla temblando.
+- **En ALIGN:** 2D con personaje y mucha actuación, **en neutro** (v5 · 2: sin «wey»). «**La falsa elección del banco**»
+  (¿pagar comisión o pagar comisión?) · la estafa a la inversa con el SMS falso. Construir `Sacudida` + `PunchIn` y el
+  rebobinado (TECNICAS #14). Probar 50–70 s.
+- **Público:** México (adaptar a neutro). **¿Probado?** No.
 
-## 4 · Regla absurda del mundo con un número visible que cambia
+## 4 · La regla prohibida en un cartel fijo arriba: «NUNCA DIGAS…», una regla nueva y cerrada en cada vídeo · NUEVO
 
-- **Mecanismo:** una regla nueva («cada vez que crujes, creces», «en este pueblo llueven billetes») y una
-  etiqueta o un marcador que lo cuenta; el remate es la consecuencia llevada al límite.
-- **Evidencia (11 cuentas):** **ronda de tarde 11 dic (G), la regla es sobre el DINERO mismo:** En.este.pueblo [w673S7bD2E0](https://www.youtube.com/shorts/w673S7bD2E0) «en este pueblo no existe el dinero: todo se paga gritando» **1,1 M con 4.650 subs (r 239)**, cartel con la regla arriba y escalada pan → café → hipoteca, 2,4 s por plano, cierre «envíaselo al amigo que nunca paga» · Tierra de Novelas [cYNjg4dB--8](https://www.youtube.com/shorts/cYNjg4dB--8) «X vale más que el dinero» 517 mil (r 58) y [IdHCIzdfpPc](https://www.youtube.com/shorts/IdHCIzdfpPc) «las gallinas son el nuevo dinero» 413 mil (r 47): **la misma plantilla de noticiero «nueva moneda absurda» funciona 2 de 2** → en ALIGN, inflación o valor del dinero literal («si mañana se pagara con café»). **W50-21 (exprés 11 dic) usa el número encima del personaje.** · **noche 11 dic (G):** Inexplicable Stories [z3YX4LJ2tJc](https://www.youtube.com/shorts/z3YX4LJ2tJc)
-  **2,2 M con 2.560 subs (r 863)**, etiqueta «+1 INCH TALLER» encima del personaje y remate con «BONK» en el marco de la puerta · Sizo Sights
-  [KR6wKd4dO-Y](https://www.youtube.com/shorts/KR6wKd4dO-Y) «si tu gato te pide dinero, dáselo» 125 mil (reglas de
-  supervivencia + el historial de compras como prueba). De antes: Hedgegie [bsAWr3aroKg](https://www.youtube.com/shorts/bsAWr3aroKg)
-  2 M (r 3.315) · [DU6vrhy1fcM](https://www.youtube.com/shorts/DU6vrhy1fcM) 14 M · ComoSobrevives? [ZVrFrX0BgG8](https://www.youtube.com/shorts/ZVrFrX0BgG8)
-  31,9 mil (r 95) · [N7S2e69Zl00](https://www.youtube.com/shorts/N7S2e69Zl00) 28 mil · Rookie Clips [AzuD4ULgbKI](https://www.youtube.com/shorts/AzuD4ULgbKI).
-- **Gancho 0–3 s:** la regla en una línea y la etiqueta con el número encima del personaje desde el fotograma 0.
-- **En ALIGN:** «Cada vez que dices “ahorita lo pago”, tu deuda crece +$100» con la etiqueta flotando encima del personaje
-  (no en una esquina) · «Si tu tarjeta empieza a comprar sola…». Estilo `3d` u `objetos` + HUD (TECNICAS #13).
-- **Público:** neutro. **¿Probado?** El contador pequeño en una esquina, sí (H9, MATAR). La etiqueta encima del personaje,
-  no; W51-03 (POV mudo con contador arriba) está producido y sin medir.
+- **Mecanismo:** el cartel con la prohibición es la marca de la serie; cada vídeo cambia la regla y el castigo es un
+  remate visual exagerado. **Es el esqueleto de nuestra Tía Chuy («Nunca, NUNCA…»), y fuera crece como plantilla, no
+  como continuación.**
+- **Evidencia (3 cuentas + nuestra W49-25):** **esta noche (G):** Casa de Mi Amá (93 subs):
+  [KQiu_CdjSIM](https://www.youtube.com/shorts/KQiu_CdjSIM) «Nunca digas “ya comí” en casa de tu mamá» **27 mil (r 291)**,
+  la comida se apila hasta taparle la cara · sin ficha, la misma plantilla: ZTHeAAvKkQs «no tengo frío» 25,3 mil (r 273) y
+  2_8Ex4tyqNI «ya me voy» 25 mil (r 269): **3 de 3** · Reglas para Sobrevivir [B1JZgqeeQ2o](https://www.youtube.com/shorts/B1JZgqeeQ2o)
+  «Nunca muevas la piñata de mi suegra» 10 mil con 57 subs (r 175): planteamiento, dos intentos, castigo (el perro es la
+  piñata) y bucle con «¿Quién hace trampa en tu familia?» · De antes, la regla del mundo en cartel: En.este.pueblo
+  [w673S7bD2E0](https://www.youtube.com/shorts/w673S7bD2E0) 1,1 M (#6).
+- **Lo que no funciona:** la continuación numerada. Nearer [Ca7asRi6Rrs](https://www.youtube.com/shorts/Ca7asRi6Rrs)
+  «Parte 1, comenta A o B» 5,8 mil (r 10, G); Leidochats «Abuela Carmen #7» 5,2 mil frente a 20–34 mil de sus sueltos.
+- **Gancho 0–3 s:** cartel amarillo o blanco arriba con la regla en mayúsculas y el personaje ya en la situación.
+- **En ALIGN:** serie «**Nunca digas…**» con el mismo cartel y regla nueva: «Nunca digas “ya invertí” delante de tu
+  tío» (P1: el tío convierte la cena en una clase de criptos) · «Nunca digas “me subieron el sueldo” en la cena de
+  Navidad» · «Nunca preguntes “¿cuánto ganas?” en la oficina». Estilo 2D con personaje o `chat`; 17–25 s, sin música, voces
+  dobladas. **H66.**
+- **Público:** México → neutro. **¿Probado?** Sí, como chat (W49-25 2.649; W50-13/14/15/18, 123–583). Como cartel fijo con
+  personaje 2D y regla nueva, no.
 
-## 5 · «¿Cuánto…?»: un personaje saca la cuenta de un tópico o de una escala absurda
+## 5 · Falsa alarma con revelación tonta («el ladrón era el gato»)
 
-- **Mecanismo:** una pregunta que nadie se había hecho («¿cuántas hormigas para ganarle a un elefante?», «¿qué es la
-  desta?») y la respuesta crece por niveles (10 → 1.000.000). El chiste es el número.
-- **Evidencia (8 cuentas):** **ronda de tarde 11 dic (G):** Dark Capital [MIpStNcaNVs](https://www.youtube.com/shorts/MIpStNcaNVs) «¿1 millón ahora o 1 dólar que se duplica 30 días?» **557 mil con 750 subs (r 743)**: dilema con las dos recompensas en el fotograma 0, segundo gancho «al día 20 gana el millón», explosión al final y cierre **«envíaselo al amigo que habría elegido el millón»** (compartir, que es lo que nos falta). En ALIGN: «¿US$1.000 hoy o US$100 al mes?» o comisiones 1 % contra 0,1 %, con «Ejemplo hipotético» (P1). · **noche 11 dic (G):** Caricatón [aKp9ZKwkjb0](https://www.youtube.com/shorts/aKp9ZKwkjb0)
-  **467 mil con 966 subs (r 484)** · Maxi ep. 21 [tBVQ1IN13T8](https://www.youtube.com/shorts/tBVQ1IN13T8) 154 mil (r 53;
-  filtra «312 objetos» de la cocina) · Hecho en Viernes [KSqLGUC4GYo](https://www.youtube.com/shorts/KSqLGUC4GYo) 300
-  tamales con contador, r 254. De antes: Maxi [BHP3pevPi9U](https://www.youtube.com/shorts/BHP3pevPi9U) 83 mil ·
-  [459aM1vLIxI](https://www.youtube.com/shorts/459aM1vLIxI) 89 mil (r 795) · Stickonomics [98LoWZhyygc](https://www.youtube.com/shorts/98LoWZhyygc) (r 700).
-- **Gancho 0–3 s:** la pregunta grande y los dos extremos enfrentados (una hormiga contra un elefante).
-- **En ALIGN:** «¿Cuántas quincenas hace falta ahorrar para pagar la posada que organizó tu tía?», «¿cuántos tacos es tu
-  aguinaldo?», con niveles y una cifra gigante. Estilo `objetos`/`3d` + `Cifra`. Hipotético dicho como tal.
-- **Público:** México o neutro. **¿Probado?** W50-20 «La Calcu sacó la cuenta» (exprés del 10 dic, H57): aún sin dato.
+- **Mecanismo:** todos se movilizan por una emergencia y la causa es ridícula.
+- **Evidencia (5 cuentas, G):** **esta noche:** Leidochats [vGPFOnZpnT4](https://www.youtube.com/shorts/vGPFOnZpnT4) 31,6 mil
+  (encuesta, todos culpan al perro, la cámara de seguridad de las 3:47) · ChampiWorld [uI9hD-tNpDE](https://www.youtube.com/shorts/uI9hD-tNpDE)
+  13 mil (r 285). De antes: [d36O3iYD3Ow](https://www.youtube.com/shorts/d36O3iYD3Ow) 195 mil ·
+  [tJ96ayDsxSI](https://www.youtube.com/shorts/tJ96ayDsxSI) 149 mil (r 108) · [Wa0ltH1NcYE](https://www.youtube.com/shorts/Wa0ltH1NcYE) 291 mil.
+- **En ALIGN:** «ALGUIEN VACIÓ LA CUENTA» → encuesta → era papá pagando la posada; o «se metió alguien a la cartera» → las
+  suscripciones. Estilo `chat` o 2D.
+- **Público:** neutro. **¿Probado?** No.
 
-## 6 · Revancha de estatus: «se burlaron de él… y compró el edificio entero»
+## 6 · Regla absurda del mundo con un número visible que cambia
 
-- **Mecanismo:** humillan al protagonista y lo compensa con una escala de riqueza absurda. Es una fantasía de revancha,
-  y la plantilla rinde igual en el canal que la inventó que en los que la copian.
-- **Evidencia (6 canales con la plantilla Sheru + 4 de «se rieron de él»):** **esta noche (G):** Moon Animation
-  [B66XDn7dG1k](https://www.youtube.com/shorts/B66XDn7dG1k) 1,2 M (r 100); sin ficha, la misma plantilla: Ash Extra
-  j6xGtZi9YuU 8,3 M, AiStoryVerseAi 1,1 M, void_visuals 136 mil con 546 subs, Shivam 305 mil con 793 subs (r 385). De antes:
-  Mecánica del Dinero [fnkCqSZkmPA](https://www.youtube.com/shorts/fnkCqSZkmPA) «el que se reía del arriendo» 35 mil
-  (r 156) · NINE DONG [cmis4CPFHx0](https://www.youtube.com/shorts/cmis4CPFHx0) 1,6 M (r 2.489).
-- **Gancho 0–3 s:** el contraste de estatus (el que se burla y el humillado) en el mismo plano.
-- **En ALIGN:** **dándole la vuelta, sin prometer riqueza:** se burlan del Godín por llevar tupper, y el remate es que el que
-  presumía paga con tarjeta a 24 MSI y el del tupper ya no debe nada. O «se rieron de la Abuelita por su tanda». Estilo
-  `3d` (animales con traje) o 2D. **Cuidado legal:** nada de «hazte rico».
-- **Público:** neutro (India, LatAm). **¿Probado?** W49-19 Don Chema solo salió en YouTube (sin dato).
+- **Mecanismo:** una regla nueva y una etiqueta que lo cuenta; el remate es la consecuencia llevada al límite.
+- **Evidencia (11 cuentas, sin fichas nuevas esta noche):** En.este.pueblo [w673S7bD2E0](https://www.youtube.com/shorts/w673S7bD2E0)
+  1,1 M (r 239) · Tierra de Novelas [cYNjg4dB--8](https://www.youtube.com/shorts/cYNjg4dB--8) 517 mil e
+  [IdHCIzdfpPc](https://www.youtube.com/shorts/IdHCIzdfpPc) 413 mil (la «nueva moneda absurda», 2 de 2) · Inexplicable
+  Stories [z3YX4LJ2tJc](https://www.youtube.com/shorts/z3YX4LJ2tJc) 2,2 M (r 863) · Hedgegie [bsAWr3aroKg](https://www.youtube.com/shorts/bsAWr3aroKg) 2 M.
+- **En ALIGN:** «si mañana se pagara con café» (inflación literal), etiqueta encima del personaje. Estilo `3d` u `objetos` + HUD.
+- **¿Probado?** Contador en esquina, sí (H9, MATAR). Etiqueta encima del personaje: W50-21 y W51-03, sin medir.
 
-## 7 · «¿Y si…?» con sello mexicano y época concreta, en piezas sueltas
+## 7 · Carrera o dilema de dos opciones con la cifra que crece: «¿quién gana?»
 
-- **Mecanismo:** una premisa fija con detalles que solo reconoce quien los vivió (el menú del imán del refri, la
-  Valentina); cada pieza es un gag cerrado.
-- **Evidencia (5 cuentas):** **esta noche (G):** Don Hueso [fzump98LY_k](https://www.youtube.com/shorts/fzump98LY_k)
-  **«¿Y si pedías pizza en una noche de quincena en el 2005?» 758 mil** (1,8 s por plano; el esqueleto que dobla la pizza
-  como taco) · Cris Estelar [EC0IttvAN_c](https://www.youtube.com/shorts/EC0IttvAN_c) 16,7 M ·
-  [HeGKXpleZA4](https://www.youtube.com/shorts/HeGKXpleZA4) 16,7 M · Paul Ferrer [3ncxEbvSOxc](https://www.youtube.com/shorts/3ncxEbvSOxc)
-  15,4 M · Pueblo Cuadrado [cnd5GZFJ_x4](https://www.youtube.com/shorts/cnd5GZFJ_x4).
-- **En ALIGN:** «¿Y si cobrabas la quincena en 2005?» (precios de época con fuente) · «Si tu quincena fuera una persona».
-  Estilo `collage`/`objetos`. Nada de «parte N» como gancho.
-- **Público:** México. **¿Probado?** No (H38 abierta).
+- **Mecanismo:** dos recompensas enfrentadas desde el fotograma 0 y un contador; el espectador elige bando y se queda a
+  ver quién gana. Cierra con «¿cuál habrías elegido?».
+- **Evidencia (9 cuentas):** **esta noche (G):** Wealth Replay [fsujQMNKLFQ](https://www.youtube.com/shorts/fsujQMNKLFQ)
+  «Amazon contra Tesla: 100 $ al mes desde 2015» (1,6 s por plano, bucle perfecto; el canal, con 29 subs, hace 3 de 1,9–2,9
+  mil, r 67–100) · blancknr20 [_LBeRiosfv0](https://www.youtube.com/shorts/_LBeRiosfv0) «¿y si invirtieras 50 al día?»
+  (r 89). De antes: Dark Capital [MIpStNcaNVs](https://www.youtube.com/shorts/MIpStNcaNVs) «¿1 millón o 1 dólar que se
+  duplica?» **557 mil (r 743)** · Caricatón [aKp9ZKwkjb0](https://www.youtube.com/shorts/aKp9ZKwkjb0) 467 mil (r 484) ·
+  Maxi [tBVQ1IN13T8](https://www.youtube.com/shorts/tBVQ1IN13T8) 154 mil.
+- **En ALIGN:** «Índice amplio contra cuenta de ahorro desde 2015» u «oro contra S&P 500» (pasado con fuente y «no
+  garantiza nada») · «¿US$1.000 hoy o US$100 al mes?» (hipotético). Estilo `grafica` + `Cifra`; cierre «envíaselo al amigo
+  que habría elegido…».
+- **¿Probado?** W50-22 (Alain, 100 $ en el S&P 500) programado el 12 dic, sin dato; W50-20 sin dato.
 
-## 8 · Fábula de dinero con dos destinos y la cifra al final
+## 8 · Revancha de estatus: «se burlaron de él… y ganó»
 
-- **Mecanismo:** dos personajes empiezan igual; una decisión los separa; la cifra cae al final.
-- **Evidencia (7 cuentas):** **esta noche (G):** Monetoon [haChOXJ0mYc](https://www.youtube.com/shorts/haChOXJ0mYc) «el
-  taco que encoge» 27 mil con 89 subs (r 309): **la inflación como un objeto que se mide con una regla cada diciembre**, y
-  el wow es el colchón con $10,000 que solo compran tacos del tamaño de una moneda · [P4ZfJZ1IFTk](https://www.youtube.com/shorts/P4ZfJZ1IFTk) 2 M ·
-  [PQQvo-ezlio](https://www.youtube.com/shorts/PQQvo-ezlio) 208 mil (r 304) · [Fm84PEquRJM](https://www.youtube.com/shorts/Fm84PEquRJM)
-  (r 364) · Instagram ig-De8GZ0cOv0B (8.315 compartidos).
-- **En ALIGN:** el aguinaldo de dos primos medido en tacos (uno lo guarda en el colchón y otro en CETES), con la cifra de
-  INEGI. Estilo `split`/`objetos`.
-- **Público:** neutro o México. **¿Probado?** W49-15 hormigas 179 (de un solo personaje); W51-01 split España producido, sin dato.
+- **Mecanismo:** humillan al protagonista y lo compensa con una escala absurda.
+- **Evidencia (8 cuentas):** **esta noche (G):** quepasariaiasi? [oLhhJrjJrGA](https://www.youtube.com/shorts/oLhhJrjJrGA)
+  «compró los 10.000 suéteres navideños más feos y se agotaron» 28 mil (r 126): **cada burla sube el precio** (oferta y
+  demanda) · Lio [q9Kn3kUK54s](https://www.youtube.com/shorts/q9Kn3kUK54s) (Buffett compra la empresa del que lo engañó).
+  De antes: Moon Animation [B66XDn7dG1k](https://www.youtube.com/shorts/B66XDn7dG1k) 1,2 M · NINE DONG
+  [cmis4CPFHx0](https://www.youtube.com/shorts/cmis4CPFHx0) 1,6 M · Mecánica del Dinero [fnkCqSZkmPA](https://www.youtube.com/shorts/fnkCqSZkmPA) 35 mil (r 156).
+- **En ALIGN:** el negocio de temporada (P3: oferta y demanda con los suéteres o las piñatas); se burlan del del tupper y
+  el que presumía paga a 24 meses. **Legal:** nada de «hazte rico».
+- **¿Probado?** W49-19 solo en YouTube (sin dato).
 
-## 9 · Frutinovela u objetos con cara en culebrón
+## 9 · Seguir el dinero en un plano continuo 3D: un billete (o una vagoneta) recorre estaciones · NUEVO
 
-- **Mecanismo:** melodrama de telenovela con objetos; una pregunta de culebrón en el título y frases para citar.
-- **Evidencia (5 cuentas):** [S-aAcwe7bhw](https://www.youtube.com/shorts/S-aAcwe7bhw) 30,8 M ·
-  [mb1fl3t1vCI](https://www.youtube.com/shorts/mb1fl3t1vCI) 17,9 M · [3qc6qsXv8no](https://www.youtube.com/shorts/3qc6qsXv8no) 2,6 M ·
-  [LADXfLw-lAo](https://www.youtube.com/shorts/LADXfLw-lAo) 2,2 M · [I7gxAnimPHY](https://www.youtube.com/shorts/I7gxAnimPHY) 3,7 M. Sin fichas nuevas esta noche.
-- **En ALIGN:** la tarjeta, el aguinaldo y la alcancía. Estilo `telenovela`/`objetos`.
-- **¿Probado?** W49-26 «La tarjeta», cap. 1 (sin cifra) · W51-05 frutinovela, producido el 10 dic (H53), sin medir.
+- **Mecanismo:** un objeto pequeño y concreto (un billete de 10) y la cámara que no se separa de él hasta un final
+  enorme (la bóveda). Nunca se corta: el espectador quiere ver a dónde llega.
+- **Evidencia (3 cuentas):** **esta noche (G):** Katha Chepthanu [12iXflF-w0g](https://www.youtube.com/shorts/12iXflF-w0g)
+  «a dónde va un billete de 10 rupias en el templo» **617 mil (r 170)**, nota visual 9, plano 3D continuo · Untold Ink
+  [ohTRNGqdUPE](https://www.youtube.com/shorts/ohTRNGqdUPE) (la casa que se vuelve torre de monedas, 407 mil) · Instagram
+  `ig-DfFi__Pxx1M` (@datosmotion, la montaña rusa, 19 mil compartidos: GUIA v5 · 3).
+- **En ALIGN:** «**A dónde va 1 dólar que metes en un fondo indexado**»: de tu app a 500 empresas, al dividendo y de vuelta
+  (P1, ETF por dentro, el tema que pidió Alain) · «el viaje de tu aguinaldo». Estilo `3d` (`tres-d.tsx`), el mismo motor
+  que «Tu dinero en una montaña rusa».
+- **¿Probado?** No (la montaña rusa está encargada, sin producir).
 
-## 10 · Navidad mexicana de humor: la posada, la tía de la cena, el aguinaldo (caduca entre el 20 y el 25 dic)
+## 10 · Navidad de humor: la posada, la tía de la cena, el aguinaldo (caduca entre el 20 y el 25 dic)
 
-- **Mecanismo:** la temporada que todo México vive esta semana, contada con personajes tipo: el vecino vivales que
-  organiza la posada y cobra, la tía de las preguntas incómodas, todos los que piden aguinaldo.
-- **Evidencia (8 cuentas en 30 días):** **esta noche (G):** El Shrueko [5ipmGeNAoFk](https://www.youtube.com/shorts/5ipmGeNAoFk)
-  **«Cuando tu vecino organiza la posada» 915 mil (r 166)**: cobra mil pesos por cabeza prometiendo salón y es un patio
-  con una bocina, y al final dobla el precio para el año que viene · La Neta en Monitos [dy6b-F7XX0g](https://www.youtube.com/shorts/dy6b-F7XX0g)
-  «La tía en la cena de Navidad», stickman, 9 subs (r 453) · [-8AnVRuTUc4](https://www.youtube.com/shorts/-8AnVRuTUc4)
-  «se me acaba la quincena en el puro árbol» (5 s, r 215) · Un Café con la Abuela [W4uQ5pxsdTo](https://www.youtube.com/shorts/W4uQ5pxsdTo)
-  «5 cosas que nunca hago con mi aguinaldo» 28 mil. De antes: El Shrueko [OTClve7a4Sk](https://www.youtube.com/shorts/OTClve7a4Sk)
-  50 mil · [1gHoUxQNreg](https://www.youtube.com/shorts/1gHoUxQNreg) 85 mil · [8UPzoK_6mfA](https://www.youtube.com/shorts/8UPzoK_6mfA) 471 mil.
-- **En ALIGN:** **«El primo que organiza la posada»** (cooperación de $500, expectativa contra realidad, y cobra el doble para la del
-  año que viene) · la tía de la cena que pregunta «¿y el ahorro pa' cuándo?» y recibe un contraataque · la Abuelita con «5 cosas que nunca hago con mi
-  aguinaldo». Estilo 2D/`objetos`. **Publicar antes del 20 dic (aguinaldo) y del 24 (posadas).**
-- **Público:** México. **¿Probado?** W51-04 «Partí mi aguinaldo con la familia» (producido, programado el 15 dic).
+- **Mecanismo:** la temporada que todos viven esta semana, con personajes tipo.
+- **Evidencia (10 cuentas en 30 días):** **esta noche (G):** Reglas para Sobrevivir [B1JZgqeeQ2o](https://www.youtube.com/shorts/B1JZgqeeQ2o)
+  (la piñata de la suegra, r 175) · quepasariaiasi? [oLhhJrjJrGA](https://www.youtube.com/shorts/oLhhJrjJrGA) (suéteres
+  feos, r 126). De antes: El Shrueko [5ipmGeNAoFk](https://www.youtube.com/shorts/5ipmGeNAoFk) «cuando tu vecino organiza la
+  posada» **915 mil (r 166)** · La Neta en Monitos [dy6b-F7XX0g](https://www.youtube.com/shorts/dy6b-F7XX0g) (r 453) ·
+  [-8AnVRuTUc4](https://www.youtube.com/shorts/-8AnVRuTUc4) (r 215).
+- **En ALIGN:** «Nunca digas “me subieron el sueldo” en la cena de Navidad» (#4) · el primo que organiza la posada y cobra
+  el doble para la del año que viene. **Publicar antes del 20 y del 24 dic.**
+- **¿Probado?** W51-04 «Partí mi aguinaldo con la familia» (programado el 15 dic).
 
 ---
 
-**Fuera del top 10 esta noche (siguen valiendo):** unboxing por bandos (4 cuentas, 6,5–18,8 M; W49-20/21 sin medir) y «el
-sonido es el contenido» (5 cuentas; W49-16 sin dato). **Formato muy corto (3–5 s), en observación:** tMDnUdUpkIE (r 816) y
--8AnVRuTUc4 (r 215): un solo gag en bucle, que es lo que plantea H4.
+**Fuera del top 10 esta noche (siguen valiendo):** «¿Y si…?» con sello y época (5 cuentas, hasta 16,7 M; H38) · fábula de
+dos destinos con la cifra al final (7 cuentas; W51-01 sin medir) · frutinovela u objetos en culebrón (5 cuentas, hasta 30,8 M;
+W51-05 sin medir) · unboxing por bandos · «el sonido es el contenido». **Desafiar una creencia y revelar por pasos**
+(«4 banderas ocultas en la de México», [mRr7jndcjAY](https://www.youtube.com/shorts/mRr7jndcjAY) 239 mil): en observación,
+1 cuenta; en ALIGN sería «4 empresas escondidas en tu compra del súper» (P3).
 
 ## Saturado en nuestro perfil (no hacer más de esto hasta nuevo aviso)
 
-- **Chat «Nunca, NUNCA» / Tía Chuy:** W49-25, W50-13, W50-14, W50-15, W50-16, W50-18 y W50-07 (con chat como prueba):
-  6 de los 22 últimos del registro son `chat` (más W49-25). La parte 3 cabe como 1 pieza suelta (el 20 dic). Si se vuelve al chat, que sea
-  con una de las variantes de #1 (el que da el dinero, falsa alarma, error de envío) y sobre fondo en movimiento (H56).
-- **Explicativo con CTA «mándaselo / guárdalo»** (CETES $100: 124) y **reto de casillas** (123).
+- **Chat «Nunca, NUNCA» / Tía Chuy como continuación:** W49-25, W50-13, W50-14, W50-15, W50-16, W50-18 y W50-07: 7 de los
+  últimos 23 del registro son `chat`. La parte 3 cabe como 1 pieza suelta (el 20 dic) **y debe entenderse sin las
+  anteriores** (#4: fuera, la continuación cae y la plantilla crece). Si se vuelve al chat, con una variante de #2.
+- **Explicativo con CTA «mándaselo / guárdalo»** (CETES $100: 141), **dato suelto sin personaje** (inflación 127) y
+  **reto de casillas** (123).
 - **Contador pequeño en una esquina** (H9, MATAR) y **«pagar el mínimo» con cifra** (H12).
-- **«Parte N» como gancho:** fuera falla en 3 cuentas (Chat Histories, Leidochats #7 y la caída de ep. 2–5). La numeración solo
-  ayuda cuando cada parte es un gag cerrado (#7).
+- **«Parte N» como gancho:** falla fuera en 4 cuentas (Chat Histories, Leidochats #7, Nearer «Parte 1» 5,8 mil, ep. 2–5).
+- **Objetos/efecto dominó** (W50-20, W50-21, W51-04 en 3 días): esperar a medirlos antes de otro.

@@ -1,0 +1,127 @@
+{
+ "id": "H25Rs8y9UwY",
+ "url": "https://www.youtube.com/shorts/H25Rs8y9UwY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Cuando tu mamá te decía que no te estaba preguntando #AyJuanito #infanciamexicana #shorts",
+ "canal": "¡Ay, Juanito!",
+ "vistas": 83425,
+ "ratio": 12.5,
+ "duracion_s": 103,
+ "formato": "motion sin cara",
+ "nicho": "Comedia animada / Anécdotas cotidianas",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel superior 'NO TE ESTOY PREGUNTANDO' con mamá seria y ceño fruncido en plano frontal.",
+  "tecnica": "Empatía nostálgica y frase icónica universal.",
+  "por_que_engancha": "Activa un recuerdo infantil compartido que genera identificación inmediata."
+ },
+ "segundo_gancho": "Minijuego interactivo tipo encuesta donde ambas opciones terminan siendo obligatorias ('sí' / 'sí').",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 9,
+   "que_se_ve": "Introducción de la frase y gráfico tipo trivia interactiva que fuerza la respuesta.",
+   "tecnica_visual": "UI ficticia con animación de revelación y cambio de expresiones del personaje."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 25,
+   "que_se_ve": "Juanito jugando un sábado por la mañana hasta que la madre anuncia la visita obligatoria.",
+   "tecnica_visual": "Plano general de escenario, bocadillos de pensamiento con iconos tachados."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 42,
+   "que_se_ve": "El niño intenta negociar; la madre saca la chancla y surge la amenaza visual.",
+   "tecnica_visual": "Zoom dramático, cambio de iluminación tenebrosa y cartel de alarma pop-up."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 54,
+   "que_se_ve": "Cuenta regresiva acelerada, viaje en auto y llegada incómoda con la tía.",
+   "tecnica_visual": "Motion blur en cuenta atrás, overlays de besos y comparativa fotográfica."
+  },
+  {
+   "desde_s": 54,
+   "hasta_s": 79,
+   "que_se_ve": "Regla de oro ('con mamá solo se dice Sí') y comida forzada.",
+   "tecnica_visual": "Pizarra escolar animada y escala exagerada del plato de comida."
+  },
+  {
+   "desde_s": 79,
+   "hasta_s": 103,
+   "que_se_ve": "Remate cómico al responder sinceramente, castigo de la chancla, moraleja y llamada a la acción.",
+   "tecnica_visual": "Stickers de impacto, sello 'MORALEJA' y mockup de caja de comentarios de YouTube."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "Dinámico con cambios de encuadre frecuentes y pausas cómicas sincronizadas con efectos de sonido."
+ },
+ "momento_wow": {
+  "segundo": 38,
+  "que_pasa": "La madre saca la chancla flotante con sombra tenebrosa y música de peligro instantánea."
+ },
+ "cierre": {
+  "tipo": "Moraleja cómica + pantalla de feedback comunitario + CTA",
+  "hace_bucle": false,
+  "cta": "Pregunta de interacción para comentar experiencias y botón de suscripción."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa, redondeada y amigable, con bordes y alto contraste.",
+  "animacion": "Pop-in elástico en titulares principales.",
+  "subtitulos": "Subtítulos centrados frase a frase sincronizados con la locución."
+ },
+ "color_y_luz": "Paleta saturada y cálida tipo cartoon; viñeteado oscuro en momentos de tensión materna.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Zooms in de impacto cómico",
+  "Wipe rápido con líneas de velocidad radiales"
+ ],
+ "efectos": [
+  "Speedlines radiales de acción",
+  "Globos de pensamiento animados",
+  "Stickers flotantes (besos, vendas, cruces)",
+  "Sello estampado con rotación"
+ ],
+ "graficos_y_datos": "Caja interactiva A/B, cronómetro con cuenta atrás y mockup de comentario de YouTube.",
+ "sonido": {
+  "voz": "Narrador principal enérgico y voces actuadas para cada personaje.",
+  "musica": "Música alegre de fondo con cambios drásticos a acordes siniestros según la tensión.",
+  "efectos_sonido": [
+   "Chime de campana",
+   "Whoosh de golpe",
+   "Sirena/tensión dramática",
+   "Beso cómico",
+   "Golpe de chanclazo"
+  ],
+  "mezcla": "Doblaje prioritario, música balanceada y foley puntual con gran pegada."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes 2D consistente y expresivo",
+  "Timing de comedia sincronizado perfectamente con sound FX",
+  "Uso de metáforas visuales (tamaño de la comida, la chancla amenazante)"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Encuesta interactiva A/B obligatoria",
+   "como_hacerlo_en_codigo": "Crear un componente con dos botones donde `spring({ frame })` revele la opción B convirtiéndose en el mismo valor que la opción A con interpolación de texto."
+  },
+  {
+   "tecnica": "Sello 'MORALEJA' con rebote elástico",
+   "como_hacerlo_en_codigo": "Usar `spring` con damping bajo modulando `scale` de 2.5 a 1.0 y una leve rotación negativa (-12deg) para simular estampado físico."
+  },
+  {
+   "tecnica": "Transición con líneas de impacto (speed lines)",
+   "como_hacerlo_en_codigo": "Renderizar un SVG o Canvas con rayos radiales rotando con `frame * speed` y aplicar un filtro de alto contraste con opacidad momentánea."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato a 'Cuando tu banco te dice: te estamos cobrando comisión por mantenimiento': mostrar una UI donde todas las opciones terminan costando dinero, ilustrando cómo las comisiones ocultas no son una sugerencia.",
+ "mecanismo_humor": "personaje tipo (mamá mexicana) + falsa elección (encuesta con sí/sí)",
+ "estilo_visual": "2D con personaje + rpg (minijuego de encuesta)",
+ "jerga": "«wey», «ándale»; natural",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

@@ -1,0 +1,132 @@
+{
+ "id": "z17m9OBnfKs",
+ "url": "https://www.youtube.com/shorts/z17m9OBnfKs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "We Added Grandma To The Family Group Chat",
+ "canal": "ANios",
+ "vistas": 17270,
+ "ratio": 401.6,
+ "duracion_s": 59,
+ "formato": "motion sin cara",
+ "nicho": "Storytelling animado / Humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Chat familiar recibiendo a la abuela con texto 'BIG MISTAKE' superior y subtítulos llamativos.",
+  "tecnica": "Curiosity gap con narrativa cómica inmediata",
+  "por_que_engancha": "Plantea un conflicto familiar universal y cotidiano con el que la audiencia empatiza al instante."
+ },
+ "segundo_gancho": "La abuela envía 47 pulgares arriba y una nota de voz de 4 minutos vacía.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 13,
+   "que_se_ve": "Interfaz de chat donde la abuela entra, responde 'K', satura de pulgares arriba y manda audio largo.",
+   "tecnica_visual": "UI animation de mensajería con lluvia de partículas de emojis y barra de audio dinámica."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 17,
+   "que_se_ve": "Ilustración 2D de la abuela sosteniendo el teléfono confundida.",
+   "tecnica_visual": "Corte a plano de personaje con pestañeo y movimiento sutil."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 28,
+   "que_se_ve": "Chat: el padre sube foto de auto nuevo y la abuela responde con emojis confusos.",
+   "tecnica_visual": "Entrada secuencial de burbujas y pop de stickers."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 31,
+   "que_se_ve": "Tres miembros de la familia perplejos mirando sus teléfonos con una piña flotando.",
+   "tecnica_visual": "Composición de personajes estilo flat con signos de interrogación animados."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 44,
+   "que_se_ve": "Spam matutino a las 5:00 AM; el padre sale del grupo y es añadido 11 veces.",
+   "tecnica_visual": "Desplazamiento rápido de lista de chat y contador incremental acelerado en top header."
+  },
+  {
+   "desde_s": 44,
+   "hasta_s": 47,
+   "que_se_ve": "Chico en su habitación de noche mientras el móvil vibra.",
+   "tecnica_visual": "Ilustración nocturna ambiental con efecto de vibración del dispositivo."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 59,
+   "que_se_ve": "Mensaje privado de la abuela con culpa; el nieto responde con sticker y ella llena la pantalla de pulgares.",
+   "tecnica_visual": "Chat 1 a 1, transición emotiva y lluvia final de partículas ascendentes."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 11,
+  "segundos_por_plano_medio": 5.3,
+  "comentario": "Dinámico y sincrónico con la voz. Alterna interfaz de chat y reacciones de personajes para evitar fatiga visual."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "Explosión masiva de partículas de emojis de pulgar arriba inundando toda la pantalla vertical."
+ },
+ "cierre": {
+  "tipo": "Resolución emocional y humorística",
+  "hace_bucle": false,
+  "cta": "Sin llamada a la acción explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en negrita con borde negro",
+  "animacion": "Palabra por palabra con resaltado de color amarillo",
+  "subtitulos": "Centrados abajo con alto contraste para lectura rápida"
+ },
+ "color_y_luz": "Fondo neutro para interfaz, contrastado con colores planos primarios y viñeta oscura para escenas nocturnas.",
+ "camara_y_transiciones": [
+  "Cortes directos entre UI y personajes",
+  "Desplazamiento vertical simulado de scroll",
+  "Zooms sutiles de énfasis"
+ ],
+ "efectos": [
+  "Sistema de partículas para emojis",
+  "Vibración de teléfono",
+  "Onda de audio animada",
+  "Contador numérico animado"
+ ],
+ "graficos_y_datos": "Simulación precisa de UI de WhatsApp con burbujas de mensaje, avatares y barra superior.",
+ "sonido": {
+  "voz": "Narrador en inglés, tono cómico e íntimo con pausas dramáticas",
+  "musica": "Pista acústica suave de fondo que da calidez",
+  "efectos_sonido": [
+   "Notificaciones de mensaje",
+   "Pop de emojis",
+   "Bip de audio",
+   "Zumbido de vibración"
+  ],
+  "mezcla": "Voz al frente, efectos sonoros sincronizados con cada elemento visual y música de soporte bajo."
+ },
+ "que_lo_hace_premium": [
+  "Diseño sonoro al milisegundo en cada acción de chat",
+  "Animación de interfaz limpia y reconocible al instante",
+  "Alternancia fluida entre UI y personajes 2D expresivos"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Lluvia de partículas emoji",
+   "como_hacerlo_en_codigo": "Generar un array de objetos con posición inicial aleatoria y usar interpolate(frame, [start, end], [windowHeight, -50]) combinando translate y un pequeño sin() para dispersión en X."
+  },
+  {
+   "tecnica": "Contador dinámico incremental (x1 a x47)",
+   "como_hacerlo_en_codigo": "Math.floor(interpolate(frame, [0, 30], [1, 47], {extrapolateRight: 'clamp'})) renderizado dentro de un <Text>."
+  },
+  {
+   "tecnica": "Burbuja de chat con pop elástico",
+   "como_hacerlo_en_codigo": "Utilizar spring({frame, fps, config: {damping: 12, mass: 0.5}}) asignado a scale(transform) y opacity con interpolate."
+  }
+ ],
+ "idea_para_ALIGN": "Simular un chat financiero entre un usuario y su 'Yo del Futuro' que le envía alertas de gastos hormiga, usando el mismo sistema de pop-ups y lluvia de iconos de dinero perdiéndose.",
+ "mecanismo_humor": "personaje tipo (abuela) + exageración (lluvia de emojis)",
+ "estilo_visual": "chat + 2D",
+ "jerga": "inglés",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

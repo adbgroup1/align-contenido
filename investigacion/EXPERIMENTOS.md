@@ -41,6 +41,21 @@
   y ganan seguidores más que los del narrador anónimo con el mismo pilar. Arranque: ~3 de cada 7. Si gana, sube.
   - Primera prueba: **W50-22** (11 dic, E-2, «100 dólares en el S&P 500», 8 piezas + progreso «PARTE 1·2·3»). Renderizado; **no se publica hasta el visto bueno de Andrés**.
 
+### Abiertas el 12 dic (Investigación, ronda nocturna: 25 fichas de Gemini)
+- **H66 · La serie por plantilla, no por continuación:** un vídeo nuevo con el **mismo cartel fijo arriba** («NUNCA
+  DIGAS…») y una **regla nueva y cerrada** (que se entiende sin haber visto los anteriores) supera a la «parte 3» de la
+  misma historia. Fuera: Casa de Mi Amá, 3 de 3 entre 25 y 27 mil con 93 subs (r 270–290; ficha `KQiu_CdjSIM`); Reglas para
+  Sobrevivir r 175 (`B1JZgqeeQ2o`); en contra de la continuación, Nearer «Parte 1, comenta A o B» 5,8 mil, r 10
+  (`Ca7asRi6Rrs`), y Leidochats «#7» 5,2 mil frente a 20–34 mil de sus sueltos. En casa: Tía Chuy 2.649 → parte 2 1.655
+  (−38 %). **Probar:** la parte 3 (20 dic) frente a un «Nunca digas “me subieron el sueldo” en la cena de Navidad» (2D con
+  personaje y cartel, o chat) en la misma franja. Métrica: vistas a 24 h, compartidos y % que pasa de 3 s. RADAR #4.
+- **H67 · Famoso de la inversión con paradoja, narrado por Alain:** una biografía exprés de un inversor real con un
+  contraste en el gancho («la fortuna contra la casa») retiene y se comparte más que nuestros P1 explicativos (CETES 141).
+  Fuera, tras la muerte de Warren Buffett (1 dic 2026): 10 cuentas en 11 días, 2,7 M (r 2.666), 637 mil (r 667), 407 mil
+  (r 175), 91 mil en español (r 164) (fichas `kMD6weHY6Ow`, `u_Tf2zaCf-A`, `ohTRNGqdUPE`, `jqIo65OW1IU`, `dAUsMNAQB1g`).
+  **Probar YA** (caduca hacia el 26 dic): «Buffett vivió desde 1958 en la misma casa (comprada por 31.500 $; cifra con fuente)», Alain narra, 8 piezas con progreso por
+  edades y bucle a la casa. Si gana, serie «la paradoja de…» con otros inversores (sin «parte N»). Cruza con H62 y H65. RADAR #1.
+
 ### ESCALAR (hacer más, con variaciones)
 - **DESPEGA · RÉCORD (visto por Claude en Metricool el 6 dic a las 12:00; el Resultados de las 07:00 aún no tenía
   datos): W49-25 «Tía Chuy» (chat del grupo de la familia y el aguinaldo, México, 5 dic): 2.505 vistas en ≈1 día
@@ -66,6 +81,12 @@
 - **Comparación de dos personajes con cifra «un año después» (Ana y Pablo +200 €):** 1.199 vistas, 5,7× la mediana, 68,4 % pasa de 3 s, 15,8 s. Indicio fuerte (1 vídeo, >2×). Variaciones ya: la misma comparación en pesos (quincena +$500 / aguinaldo), con tres finales, y con CTA de guardar (H18, H9).
 
 ### Indicios (hay que repetirlos para confirmar)
+- **Tema caliente: murió Warren Buffett, el 1 dic 2026, a los 96 años (lo anunció Berkshire Hathaway; fortuna estimada
+  entre 145.000 y 160.000 millones de dólares según la fuente, casi toda a fundaciones) (caduca hacia el 26 dic 2026).**
+  Fuente: Forbes Argentina, CNN en Español (KEYT), Telemundo y Primera Hora (1 dic 2026). Señal en Shorts: 10 cuentas de
+  animación con biografías exprés, 2,7 M con r 2.666 (RADAR #1, H67). Nadie en nuestra parrilla lo ha tocado: **Director de
+  temas, hueco P1/P3 para Alain esta semana.** No es exprés de un día: aguanta 2 semanas. (12 dic, noche)
+
 - **Tema caliente: la Fed subió su tasa al 4,00–4,25 % (9 dic, unánime, 2.ª subida de 2026) y el peso mexicano rozó los 20 por dólar (FIX Banxico 19,8703 el 10 dic; el 11 dic, 19,92–20,07 en mercado) (caduca el 14 dic 2026).** Fuente: Forbes Argentina y Portafolio (9 dic), Milenio, El Imparcial e Informador (11 dic). Señal en Shorts: los de la Fed y el peso hacen 5–11 mil (The Mexican Family _Kce_18vIPc 6,5 mil; Edros Capital lONvCxg3hbw r 30) y nadie lo cuenta con humor. **EXPRÉS hoy: W50-21** «Alguien en Washington apretó un botón» (ENCARGO E-1 adelantado; efecto dominó + etiqueta encima del personaje, RADAR #4; español neutro, personaje nuevo Tito; prueba H61 frente al dato suelto W50-19). Otros temas del día, sin verificar o sin encaje: posible cierre parcial del Gobierno de EE. UU. a medianoche del viernes (sin resultado a las 15:00) e inflación de EE. UU. 3,7 % en noviembre (Bolsamanía, sin fuente oficial a mano): no se usan. (11 dic, tarde)
 
 - **Tema caliente: salario mínimo 2027 = $348.12 diarios (+10,5 % desde $315.04; frontera norte $462.91, +5 %), vigente el 1 ene 2027; ≈$10,588 al mes (Conasami, anuncio del 7 dic) (caduca el 12 dic 2026).** Fuente: boletín de Conasami en gob.mx (7 dic), Bloomberg Línea, UnoTV, N+. Señal en Shorts: los de la noticia pura hacen 73–134 mil en 3 días (I3ateHLpM7U r 60, 8P61qQP3n64, Pp__ouvACPI), nadie lo hace con humor. **EXPRÉS hoy: W50-20** «La Calcu sacó la cuenta» (H57, RADAR #5 + #7: personaje calculador nuevo, contador HUD grande que baja de día → hora → minuto; sin Tía Chuy ni chat). La jornada de 46 h en 2027 sale en Shorts pero no la he podido confirmar como publicada: no usarla sin verificar. La subida de tasas de la Fed (9 dic), sin confirmar en prensa: no se usa. (10 dic, tarde)

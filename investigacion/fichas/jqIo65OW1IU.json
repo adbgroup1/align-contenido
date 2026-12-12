@@ -1,0 +1,114 @@
+{
+ "id": "jqIo65OW1IU",
+ "url": "https://www.youtube.com/shorts/jqIo65OW1IU",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "¿Por qué sus hijos no heredan más de 150.000 millones? (Warren Buffett)",
+ "canal": "El precio del trono",
+ "vistas": 91137,
+ "ratio": 163.9,
+ "duracion_s": 53,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales e historia de negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "¿Qué pasa cuando muere Warren Buffett con más de $150.000M? Sus 3 hijos no lo heredan.",
+  "tecnica": "Pregunta contraintuitiva con cifra llamativa en pantalla.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el destino de una gran fortuna."
+ },
+ "segundo_gancho": "Explicación de que el 99,5% va a un fideicomiso benéfico controlado por sus hijos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Personaje animado de Warren Buffett con cifra de patrimonio e hijos al lado.",
+   "tecnica_visual": "Texto emergente y aparición de personajes vectoriales."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 15,
+   "que_se_ve": "Calendario de su muerte y escena exterior de su casa modesta en Omaha.",
+   "tecnica_visual": "Transición de zoom a exterior e infografía con datos de compra."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 27,
+   "que_se_ve": "Gráfico circular del 99,5% y caja fuerte que lleva al fideicomiso.",
+   "tecnica_visual": "Animación de gráfico de quesito (pie chart) e iconos ilustrativos."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 40,
+   "que_se_ve": "Estadística del <1%, carta de 2026 y cajas de fundaciones.",
+   "tecnica_visual": "Barras de progreso, texto en papel animado y cajas numeradas."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 53,
+   "que_se_ve": "Retrospectiva a 1986, lección de vida sobre dinero y llamada a la acción en pantalla dividida.",
+   "tecnica_visual": "Máquina de escribir animada, división de pantalla con opciones de respuesta."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4.4,
+  "comentario": "Dinámico con cambios gráficos constantes cada 3-5 segundos."
+ },
+ "momento_wow": {
+  "segundo": 25,
+  "que_pasa": "Explicación visual de que no heredan la fortuna física sino el control para distribuirla."
+ },
+ "cierre": {
+  "tipo": "Pregunta de debate en pantalla dividida",
+  "hace_bucle": true,
+  "cta": "¿Harías lo mismo con tus hijos?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa, moderna y legible en amarillo y blanco.",
+  "animacion": "Pop-in letra por letra o palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Centrados, resaltando palabras clave en amarillo brillante."
+ },
+ "color_y_luz": "Paleta sobria con tonos marrones e ilustrativos; amarillos potentes para destacar cifras.",
+ "camara_y_transiciones": [
+  "Zoom in leve",
+  "Cortes limpios en ritmo de voz",
+  "Desplazamiento horizontal de elementos"
+ ],
+ "efectos": [
+  "Pop de aparición de texto",
+  "Movimiento de aguja de reloj",
+  "Iconos en movimiento vectorial"
+ ],
+ "graficos_y_datos": "Gráficos circulares de porcentaje, etiquetas de dólares, fechas en calendarios e iconos de billetes.",
+ "sonido": {
+  "voz": "Locución masculina en español clara y expresiva.",
+  "musica": "Fondo instrumental tenue e intrigante de tono narrativo.",
+  "efectos_sonido": [
+   "Pop al aparecer texto",
+   "Sonido de reloj/tic-tac",
+   "Efecto de caja fuerte"
+  ],
+  "mezcla": "Voz en primer plano limpia; música y FX en segundo plano sutil."
+ },
+ "que_lo_hace_premium": [
+  "Ilustración vectorial personalizada impecable",
+  "Animaciones fluidas sincronizadas al milisegundo con la narración",
+  "Diseño de información financiero muy claro"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico de quesito animado (99,5%)",
+   "como_hacerlo_en_codigo": "Uso de SVG con `strokeDasharray` e interpolate() de Remotion basado en `useCurrentFrame()`."
+  },
+  {
+   "tecnica": "Aparición de texto 'Pop-in'",
+   "como_hacerlo_en_codigo": "Aplicar spring() a la propiedad scale desde 0 hasta 1 en cada entrada de palabra."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar esta plantilla ilustrada para explicar estrategias de inversión o casos reales de finanzas personales.",
+ "mecanismo_humor": "ninguno (pregunta polémica: ¿por qué no heredan?)",
+ "estilo_visual": "2D ilustrado + split final de debate",
+ "jerga": "español neutro",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

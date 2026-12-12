@@ -1,0 +1,142 @@
+{
+ "id": "u_Tf2zaCf-A",
+ "url": "https://www.youtube.com/shorts/u_Tf2zaCf-A",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "The life of Warren Buffett in 90 seconds…   #shorts #warrenbuffett  #history",
+ "canal": "callMeKD",
+ "vistas": 637406,
+ "ratio": 667.4,
+ "duracion_s": 95,
+ "formato": "otro",
+ "nicho": "Finanzas personales e historias de inversión",
+ "hook": {
+  "texto_y_visual_0_3s": "Warren Buffett en traje con cabeza caricaturesca afirmando que acaba de fallecer y su vida fue extraña.",
+  "tecnica": "Afirmación impactante contraria a la intuición (fake shocker biográfico).",
+  "por_que_engancha": "Genera curiosidad inmediata y descoloca al espectador con un personaje hiperconocido."
+ },
+ "segundo_gancho": "A los 6 años ya revendía botellas de Coca-Cola ganando un centavo de beneficio.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Buffett anciano en su despacho introduciendo la premisa.",
+   "tecnica_visual": "Cutout cartoon 2D sobre cuerpo hiperrealista/IA."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 10,
+   "que_se_ve": "Buffett niño vendiendo Coca-Cola por monedas.",
+   "tecnica_visual": "Composición de personajes estilo caricatura en fondo vintage."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 20,
+   "que_se_ve": "Primera compra de acciones en pizarra bursátil, venta prematura y arrepentimiento.",
+   "tecnica_visual": "Emoticonos dinámicos, flechas de cotización y zoom in rápido."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 26,
+   "que_se_ve": "Repartiendo periódicos, haciendo declaraciones de impuestos y deduciendo su bicicleta.",
+   "tecnica_visual": "Pop-up de iconos de dinero e ilustraciones de objetos."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 35,
+   "que_se_ve": "Rechazo de Harvard y llegada a Columbia para estudiar con Benjamin Graham.",
+   "tecnica_visual": "Iconografía de rechazo 'X', cambio de escenario y dos personajes en aula."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 46,
+   "que_se_ve": "Compra de su casa modesta en Omaha por 31.500$ y paso a millonario.",
+   "tecnica_visual": "Transición de edad del personaje frente a la misma vivienda estática."
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 65,
+   "que_se_ve": "Compra de Berkshire Hathaway por despecho ante un engaño textil.",
+   "tecnica_visual": "Ilustración de fábrica antigua, caras de enojo y edificios corporativos."
+  },
+  {
+   "desde_s": 65,
+   "hasta_s": 80,
+   "que_se_ve": "Desayuno en el coche en McDonald's según el humor del mercado y adicción a Coca-Cola.",
+   "tecnica_visual": "Tracking de comida en mano y gráficos de flechas alcistas/bajistas."
+  },
+  {
+   "desde_s": 80,
+   "hasta_s": 95,
+   "que_se_ve": "Promesa de donar el 99%, muerte a los 96 años y contraste de su fortuna con su casa modesta.",
+   "tecnica_visual": "Lluvia de billetes en bucle hacia el inicio frente a la casa de Omaha."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 3.4,
+  "comentario": "Dinámico y narrativo; cambia de plano o añade un elemento gráfico cada 2-3 segundos para sostener la atención."
+ },
+ "momento_wow": {
+  "segundo": 41,
+  "que_pasa": "El personaje cambia de joven a anciano frente a la misma casa mientras llueven sacos de dinero."
+ },
+ "cierre": {
+  "tipo": "Bucle narrativo",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito; cierre circular sobre su casa y filosofía de vida."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada, blanca con borde negro pronunciado.",
+  "animacion": "Aparición palabra por palabra sincronizada con el habla.",
+  "subtitulos": "Centrados en el tercio inferior, legibles y de 2-4 palabras a la vez."
+ },
+ "color_y_luz": "Paleta cálida retro en fondos vintage combinada con colores planos y saturados en las caricaturas 2D.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Zooms discretos hacia adelante para enfatizar emociones",
+  "Whip pans y transiciones por desplazamiento lateral"
+ ],
+ "efectos": [
+  "Cabezas cutout 2D superpuestas",
+  "Gráficos vectoriales flotantes (flechas, monedas, billetes)",
+  "Iconos de estados emocionales estilo cómic"
+ ],
+ "graficos_y_datos": "Cifras clave como '$31,500', '99%' y '$160 Billion' destacadas en pantalla junto a gráficos bursátiles esquemáticos.",
+ "sonido": {
+  "voz": "Voz en off masculina con cadencia de narrador de documental ágil.",
+  "musica": "Pista acústica/lo-fi optimista y constante de fondo sin estorbar.",
+  "efectos_sonido": [
+   "Whoosh en cortes",
+   "Sonido de monedas y caja registradora",
+   "Pop al aparecer iconos"
+  ],
+  "mezcla": "Voz al frente, efectos sonoros puntuales muy marcados y música atenuada."
+ },
+ "que_lo_hace_premium": [
+  "Identidad visual consistente combinando realismo IA y cabezas animadas 2D.",
+  "Sincronización impecable de animaciones faciales y subtítulos con la locución.",
+  "Excelente síntesis de storytelling biográfico enfocado en lecciones financieras."
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Swap de personaje por edad manteniendo fondo fijo",
+   "como_hacerlo_en_codigo": "Interpolar opacidad o alternar componentes (<YoungCharacter /> y <OldCharacter />) en un frame específico mientras el fondo estático permanece dentro de un <AbsoluteFill>."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear un array de timestamps de palabras con useCurrentFrame() para activar estilos de escala o color en la palabra activa."
+  },
+  {
+   "tecnica": "Animación de iconos pop-up (flechas, dinero)",
+   "como_hacerlo_en_codigo": "Usar spring({ frame, fps, config: { damping: 12 } }) para animar la propiedad transform: scale(...) de 0 a 1 con rebote elástico."
+  }
+ ],
+ "idea_para_ALIGN": "Estructurar historias de inversores legendarios contrastando hábitos hiperfrugales contra su patrimonio real usando cabezas animadas y cifras clave flotantes.",
+ "mecanismo_humor": "ironía (el más rico vive en casa modesta) + biografía exprés",
+ "estilo_visual": "2D con personaje de cabeza grande + cifras flotantes",
+ "jerga": "inglés",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

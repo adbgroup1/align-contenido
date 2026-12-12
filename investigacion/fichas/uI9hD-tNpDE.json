@@ -1,0 +1,133 @@
+{
+ "id": "uI9hD-tNpDE",
+ "url": "https://www.youtube.com/shorts/uI9hD-tNpDE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Hoy sí me duermo temprano 😴 (Mamá a las 3 AM 👀)",
+ "canal": "ChampiWorld",
+ "vistas": 13401,
+ "ratio": 285.1,
+ "duracion_s": 33,
+ "formato": "otro",
+ "nicho": "Animación / Humor / Storytelling",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje champiñón acostándose con texto 'Hoy SÍ me duermo temprano'.",
+  "tecnica": "Planteamiento de situación altamente identificable (procrastinación de sueño).",
+  "por_que_engancha": "Genera empatía inmediata con un hábito común que el espectador sabe que va a fallar."
+ },
+ "segundo_gancho": "Aparece la hora '11:00 PM' y el personaje saca el móvil diciendo 'Uno más y ya'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Personaje apaga la lámpara decidido a dormir.",
+   "tecnica_visual": "Animación 2D y cambio de iluminación noche/día."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Pasan a las 11:00 PM, personaje mirando el móvil iluminado por la pantalla.",
+   "tecnica_visual": "Corte de tiempo con reloj digital en pantalla y luz focalizada."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 9,
+   "que_se_ve": "1:00 AM, personaje tapado con la sábana mirando el móvil con ojeras.",
+   "tecnica_visual": "Variación de pose, cambio de reloj digital."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 15,
+   "que_se_ve": "3:00 AM, escucha un TikTok de terror; la pantalla parpadea en azul.",
+   "tecnica_visual": "Voz en off siniestra, cambio de expresión y juego de luces del móvil."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 18,
+   "que_se_ve": "Puerta entreabierta con ojos brillantes en la oscuridad; jumpscare cómico.",
+   "tecnica_visual": "Cambio de plano, suspenso visual y golpe de sonido."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 23,
+   "que_se_ve": "Aparece otro personaje femenino con el móvil viendo el mismo vídeo.",
+   "tecnica_visual": "Plot twist cómico con iluminación suave desde el teléfono."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 29,
+   "que_se_ve": "Ambos personajes en cama enganchados al móvil al amanecer.",
+   "tecnica_visual": "Gradiente de luz simulando el amanecer y canto del gallo."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 33,
+   "que_se_ve": "Pantalla final con logo 'ChampiWorld'.",
+   "tecnica_visual": "Outro minimalista con texto en degradado."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 4.1,
+  "comentario": "Ritmo cómico apoyado en elipsis temporales marcadas por el reloj."
+ },
+ "momento_wow": {
+  "segundo": 17,
+  "que_pasa": "Aparición de ojos en la puerta y grito exagerado que rompe el silencio nocturno."
+ },
+ "cierre": {
+  "tipo": "Remate humorístico + Outro con logo",
+  "hace_bucle": false,
+  "cta": "Ninguno explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada, gruesa y con borde negro para contraste.",
+  "animacion": "Pop-in sincronizado con la voz.",
+  "subtitulos": "Color blanco y amarillo resaltando palabras clave."
+ },
+ "color_y_luz": "Paleta nocturna en azules y púrpuras, contrastada por el brillo azul/blanco de las pantallas.",
+ "camara_y_transiciones": [
+  "Cortes directos entre horas",
+  "Plano general a plano de la puerta",
+  "Zoom sutil de tensión"
+ ],
+ "efectos": [
+  "Glow y parpadeo de pantalla de smartphone",
+  "Sombras dinámicas al apagar la lámpara",
+  "Ojos brillantes en la oscuridad"
+ ],
+ "graficos_y_datos": "Reloj digital integrado en el entorno y texto superpuesto para marcar la hora.",
+ "sonido": {
+  "voz": "Doblaje expresivo, susurros y voz narradora tipo documental de misterio.",
+  "musica": "Ambiente nocturno suave que cambia a misterio tenso.",
+  "efectos_sonido": [
+   "Click de interruptor",
+   "Chirrido de puerta",
+   "Grito cómico",
+   "Canto de gallo"
+  ],
+  "mezcla": "Prioridad absoluta en el diálogo y efectos puntuales de comedia."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes consistente y carismático",
+  "Iluminación cuidada para vender el ambiente nocturno",
+  "Timing cómico preciso entre audio y gestos"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Luz de pantalla móvil reactiva",
+   "como_hacerlo_en_codigo": "Interpolar opacidad de una capa azul semitransparente con ruido o funciones seno usando `frame % 10`."
+  },
+  {
+   "tecnica": "Evolución horaria tipo timelapse",
+   "como_hacerlo_en_codigo": "Renderizar el texto de la hora y variar el valor de brillo ambiental en CSS (`filter: brightness()`) según rangos de frames."
+  }
+ ],
+ "idea_para_ALIGN": "Estructurar un vídeo de 'Gastos hormiga a lo largo del mes': mostrar el día 1, 10, 20 y 30 con saltos temporales similares y remate donde la cuenta queda en cero por compras impulsivas nocturnas.",
+ "mecanismo_humor": "identificación + salto de reloj + susto final (mamá)",
+ "estilo_visual": "2D con personaje (objeto con cara) + rótulo de hora",
+ "jerga": "neutra",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

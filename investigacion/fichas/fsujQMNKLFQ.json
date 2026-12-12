@@ -1,0 +1,118 @@
+{
+ "id": "fsujQMNKLFQ",
+ "url": "https://www.youtube.com/shorts/fsujQMNKLFQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Amazon vs Tesla: What If You Invested $100/Month? #shorts",
+ "canal": "Wealth Replay",
+ "vistas": 2887,
+ "ratio": 99.6,
+ "duracion_s": 19.3,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales e inversión en bolsa",
+ "hook": {
+  "texto_y_visual_0_3s": "Gráfico dinámico 'AMAZON VS TESLA' con salto a 'SINCE 2015?' y 'WHO WINS?'",
+  "tecnica": "Pregunta de alta curiosidad con gráfico en crecimiento acelerado",
+  "por_que_engancha": "Genera competencia directa entre dos marcas globales masivas desde el segundo 0."
+ },
+ "segundo_gancho": "La aparición de 'WHO WINS?' en el segundo 2 junto al crecimiento explosivo de la curva naranja.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Comparativa inicial entre Amazon y Tesla desde 2015 subiendo mes a mes.",
+   "tecnica_visual": "Crecimiento de gráfico de líneas 2D animado"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 5,
+   "que_se_ve": "Amazon toma la delantera y alcanza los $10.000 (Jun 2018).",
+   "tecnica_visual": "Tarjeta emergente de hito importante (Milestone Popup)"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 8,
+   "que_se_ve": "Tesla supera a Amazon en 2020 con una subida vertical masiva.",
+   "tecnica_visual": "Aumento exponencial de la curva y zoom out de escala"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 11,
+   "que_se_ve": "Tesla alcanza los $100K y luego sufre una caída del 65% en 2022.",
+   "tecnica_visual": "Overlay de texto destacado sobre caída drástica"
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 16,
+   "que_se_ve": "Tesla recupera y llega al pico máximo de $177K antes de estabilizarse.",
+   "tecnica_visual": "Actualización continua de contadores numéricos de alto impacto"
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 19.3,
+   "que_se_ve": "Pregunta final 'Who would you have bought?' y reinicio fluido del bucle.",
+   "tecnica_visual": "Bucle perfecto (Seamless Loop)"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 1.6,
+  "comentario": "Ritmo hiperacelerado sincronizado con el avance temporal de los meses."
+ },
+ "momento_wow": {
+  "segundo": 7.5,
+  "que_pasa": "Tesla se dispara verticalmente superando los $50,000 en pocos segundos."
+ },
+ "cierre": {
+  "tipo": "Pregunta interactiva para comentarios con bucle perfecto",
+  "hace_bucle": true,
+  "cta": "Who would you have bought? AMAZON or TESLA?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold moderna (tipo Montserrat / Inter Bold)",
+  "animacion": "Pop de escala al aparecer hitos y contadores que corren velozmente",
+  "subtitulos": "No lleva voz, usa tarjetas emergentes de hitos textuales"
+ },
+ "color_y_luz": "Fondo oscuro elegante (dark mode UI) con contraste neon en naranja (Amazon) y blanco (Tesla).",
+ "camara_y_transiciones": [
+  "Reescalado automático del eje Y conforme suben los valores",
+  "Transición fluida por interpolación de curvas de datos"
+ ],
+ "efectos": [
+  "Glow neón en los trazados del gráfico",
+  "Partículas/estrellas flotantes muy sutiles al fondo",
+  "Efecto 'pop' en nodos de hitos"
+ ],
+ "graficos_y_datos": "Gráfico de líneas temporal animado con interpolación de datos reales y contadores en tiempo real.",
+ "sonido": {
+  "voz": "Sin voz en off",
+  "musica": "Track electrónico uptempo con sintetizadores en crescendo",
+  "efectos_sonido": [
+   "Pops metálicos/digitales al actualizar valores",
+   "Swoosh en hitos"
+  ],
+  "mezcla": "Música envolvente con SFX sutiles sincronizados con la gráfica"
+ },
+ "que_lo_hace_premium": [
+  "Interfaz gráfica impecable estilo app de inversión de alto nivel",
+  "Animación de curvas extremadamente fluida (60 FPS)",
+  "Uso efectivo del contraste de color y modo oscuro"
+ ],
+ "nota_calidad_visual_1_10": 9.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación del trazo del gráfico",
+   "como_hacerlo_en_codigo": "Usar SVG `<path>` animando `strokeDashoffset` con `interpolate()` de Remotion según el frame actual."
+  },
+  {
+   "tecnica": "Contadores numéricos rodantes",
+   "como_hacerlo_en_codigo": "Calcular el valor actual con `interpolate(frame, [start, end], [val1, val2])` y formatear con `Intl.NumberFormat` dentro de `<Composition>`."
+  }
+ ],
+ "idea_para_ALIGN": "Comparativa animada similar evaluando el retorno mensual de $100 invertidos en Bitcoin vs Oro en los últimos 5 años.",
+ "mecanismo_humor": "ninguno (carrera A contra B, ¿quién gana?)",
+ "estilo_visual": "grafica (carrera de dos líneas)",
+ "jerga": "inglés",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

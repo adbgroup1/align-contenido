@@ -1,0 +1,133 @@
+{
+ "id": "bMGBejokqr0",
+ "url": "https://www.youtube.com/shorts/bMGBejokqr0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "400 mensajes en el WhatsApp familiar y todos son esto 🤦‍♂️",
+ "canal": " Garabato Loco",
+ "vistas": 30055,
+ "ratio": 65.6,
+ "duracion_s": 38,
+ "formato": "motion sin cara",
+ "nicho": "Humor / Animación 2D de situaciones cotidianas",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje en la cama viendo una notificación gigante con 400 mensajes no leídos mientras se escucha la locución alarmada.",
+  "tecnica": "Escala exagerada de UI de smartphone y contraste de color rojo de alerta.",
+  "por_que_engancha": "Genera empatía inmediata con una situación reconocible y agobiante (chat familiar)."
+ },
+ "segundo_gancho": "Aparición secuencial de notificaciones idénticas de '¡Buenos días!' llenando la pantalla vertical.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Protagonista agobiado en cama; interfaz de WhatsApp con 400 notificaciones de '¡Buenos días!'.",
+   "tecnica_visual": "Mockup móvil en primer plano con tipografía gigante y scroll automático."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 11,
+   "que_se_ve": "Tía enviando flor gigante animada con brillos a las 7:00 AM.",
+   "tecnica_visual": "Fondo pastel minimalista, aparición con pop up y temporizador digital."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 15,
+   "que_se_ve": "Tío con gorra y bigote reaccionando con un emoji de pulgar arriba gigante.",
+   "tecnica_visual": "Aparición de asset gráfico SVG con escala elástica."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 20,
+   "que_se_ve": "Primo preguntando quién es el número desconocido, aparece la madre enfadada.",
+   "tecnica_visual": "Entrada lateral de personajes con signos de interrogación flotantes."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 24,
+   "que_se_ve": "Abuelo mandando nota de voz de 4 minutos solo para decir 'hola'.",
+   "tecnica_visual": "Onda de audio gráfica animada interactuando con el personaje."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 28,
+   "que_se_ve": "Pregunta sobre quién puso la foto de perfil del perro; todos se señalan entre sí.",
+   "tecnica_visual": "Composición simétrica y framing humorístico estilo cuadro de museo."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 32,
+   "que_se_ve": "Protagonista silencia el chat y se duerme (cartel '5 minutos después').",
+   "tecnica_visual": "Iconografía tachada animada e inserto de texto cómico."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 38,
+   "que_se_ve": "Entra llamada entrante a pantalla completa de la tía preguntando si vio la flor.",
+   "tecnica_visual": "Simulación UI de llamada entrante en loop vibratorio."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 4.75,
+  "comentario": "Dinámico y episódico; cada remate dura entre 3 y 4 segundos manteniendo la atención constante."
+ },
+ "momento_wow": {
+  "segundo": 21,
+  "que_pasa": "La nota de voz de 4 minutos del abuelo que solo reproduce un 'hola' con animación sincrónica."
+ },
+ "cierre": {
+  "tipo": "Gag sorpresa / Remate final inesperado",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito, enfocado puramente en retención y compartibilidad."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en negrita con borde negro para subtítulos integrados.",
+  "animacion": "Pop up sincronizado palabra por palabra.",
+  "subtitulos": "Color blanco con contorno negro en tercio inferior."
+ },
+ "color_y_luz": "Paleta 2D plana, fondos monocolor saturados según el personaje (rosa, verde, lila, naranja).",
+ "camara_y_transiciones": [
+  "Cortes directos entre situaciones",
+  "Zooms rápidos de encuadre en pantalla móvil",
+  "Paneos de elementos gráficos UI"
+ ],
+ "efectos": [
+  "Brillos/destellos animados (twinkle)",
+  "Líneas de movimiento cómicas",
+  "Signos de exclamación y pregunta flotantes"
+ ],
+ "graficos_y_datos": "Recreación vectorial simplificada de elementos de UI de WhatsApp (burbujas, audios, llamadas).",
+ "sonido": {
+  "voz": "Narración expresiva femenina en español con actuación cómica.",
+  "musica": "Tema instrumental cómico y ligero en segundo plano.",
+  "efectos_sonido": [
+   "Notificación móvil",
+   "Brillo mágico",
+   "Click/pop",
+   "Tono de llamada de WhatsApp"
+  ],
+  "mezcla": "Voz al frente, efectos sonoros sincronizados con las acciones visuales clave."
+ },
+ "que_lo_hace_premium": [
+  "Sincronía impecable entre efectos de sonido y gags visuales",
+  "Diseño de personajes sencillo pero altamente caricaturizado y expresivo",
+  "Uso inteligente de elementos de interfaz conocidos por todo el mundo"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de notificaciones / Notificación pop",
+   "como_hacerlo_en_codigo": "Usar `spring()` de Remotion con damping bajo para escalar el badge rojo con número creciente interpolate(frame, [0, 15], [0, 400])."
+  },
+  {
+   "tecnica": "Visualizador de onda de audio animada",
+   "como_hacerlo_en_codigo": "Componente SVG mapeando un array de barras verticales cuyas alturas oscilan con Math.sin() moduladas por el frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar a finanzas mostrando 'Los 5 tipos de inversores en el chat de amigos': el que envía gráficas con cohetes a las 7 AM, el que solo responde 'HODL', y el que entra en pánico por una caída del 0.5%.",
+ "mecanismo_humor": "identificación (400 mensajes) + tipos de personas",
+ "estilo_visual": "2D con personaje + chat",
+ "jerga": "neutra",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

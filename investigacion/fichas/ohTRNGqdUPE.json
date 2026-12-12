@@ -1,0 +1,140 @@
+{
+ "id": "ohTRNGqdUPE",
+ "url": "https://www.youtube.com/shorts/ohTRNGqdUPE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Why A Man Worth Over $100 Billion Lived In A $31,500 House 🤫 Rip Warren Buffett",
+ "canal": "Untold Ink Films",
+ "vistas": 407606,
+ "ratio": 174.9,
+ "duracion_s": 105,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Biografías de inversores",
+ "hook": {
+  "texto_y_visual_0_3s": "Warren Buffett muere en 2026 a los 96 años (escena de velas y retrato).",
+  "tecnica": "Premisa futura impactante",
+  "por_que_engancha": "Genera curiosidad inmediata usando una fecha futura ficticia sobre un personaje famoso."
+ },
+ "segundo_gancho": "Contraste entre su fortuna ($150B) y el costo modesto de su casa ($31,500).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Funeral animado con flores, velas y retrato de Warren Buffett.",
+   "tecnica_visual": "Iluminación volumétrica 3D estilo render nostálgico."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 15,
+   "que_se_ve": "Torre gigante de monedas de oro vs. casa modesta.",
+   "tecnica_visual": "Simulación de partículas y cambio de escala."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 28,
+   "que_se_ve": "Warren a los 11 años comprando su primera acción.",
+   "tecnica_visual": "Estilo 2D/3D híbrido con gráficos de línea animados."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 34,
+   "que_se_ve": "Warren a los 13 años haciendo su declaración de impuestos.",
+   "tecnica_visual": "Primeros planos con transiciones rápidas."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 48,
+   "que_se_ve": "Compra de la casa en 1958 y su ascenso a multimillonario.",
+   "tecnica_visual": "Efectos de apilamiento de monedas en bucle."
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 60,
+   "que_se_ve": "Rutina de desayuno en McDonald's según el mercado.",
+   "tecnica_visual": "Motion graphics con superposición de precios."
+  },
+  {
+   "desde_s": 61,
+   "hasta_s": 74,
+   "que_se_ve": "Comparativa con mejayates e islas vs su casa de 70 años.",
+   "tecnica_visual": "Barrido de cámara en entornos 3D ricos."
+  },
+  {
+   "desde_s": 75,
+   "hasta_s": 90,
+   "que_se_ve": "Río de monedas fluyendo hacia la ciudad (caridad).",
+   "tecnica_visual": "Flujo de partículas de monedas en 3D."
+  },
+  {
+   "desde_s": 91,
+   "hasta_s": 105,
+   "que_se_ve": "Casa actual y mensaje final sobre 'tener suficiente'.",
+   "tecnica_visual": "Fade out lento con iluminación de atardecer."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 42,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo ágil y constante con transiciones fluidas cada 2 segundos."
+ },
+ "momento_wow": {
+  "segundo": 6,
+  "que_pasa": "La casa se transforma en una torre infinita de monedas doradas en 3D."
+ },
+ "cierre": {
+  "tipo": "Reflexión moral",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa en amarillo y blanco",
+  "animacion": "Aparición palabra por palabra (pop-in)",
+  "subtitulos": "Centrados abajo con resaltado de palabras clave"
+ },
+ "color_y_luz": "Paleta cálida, dorados intensos al atardecer y ambiente estético estilo cinematográfico.",
+ "camara_y_transiciones": [
+  "Zoom in dinámico",
+  "Panorámica vertical rápida",
+  "Transición por humo/desenfoque",
+  "Cortes al ritmo de la voz"
+ ],
+ "efectos": [
+  "Lluvia de monedas 3D",
+  "Partículas brillantes",
+  "Textura estilo bloque/Lego en escenarios"
+ ],
+ "graficos_y_datos": "Cifras financieras resaltadas ($150B, $31,500) y marcadores de edad/año.",
+ "sonido": {
+  "voz": "Voz masculina narrativa (AI/Profesional) grave y envolvente",
+  "musica": "Banda sonora orquestal emotiva e inspiracional",
+  "efectos_sonido": [
+   "Monedas sonando",
+   "Swoosh de transición",
+   "Papel al doblarse",
+   "Motor de auto"
+  ],
+  "mezcla": "Voz limpia al frente con música ascendente en momentos clave."
+ },
+ "que_lo_hace_premium": [
+  "Estilo visual 3D unificado de alta calidad (estilo animación 3D estilizada)",
+  "Excelente diseño de sonido y sincronización",
+  "Narrativa clara y enganchante con datos visuales precisos"
+ ],
+ "nota_calidad_visual_1_10": 9.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Lluvia de monedas en 3D",
+   "como_hacerlo_en_codigo": "Usar @remotion/three con React Three Fiber, creando un sistema de partículas instanciadas con gravedad animada mediante interpolación de tramas."
+  },
+  {
+   "tecnica": "Subtítulos estilo TikTok resaltados",
+   "como_hacerlo_en_codigo": "Calcular la posición del audio con @remotion/media-utils y mapear palabras en spans cambiando estilos con interpolate() según el frame activo."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar la regla de ahorro 50/30/20 usando fajos de billetes 3D que se dividen hacia distintas cajas animadas.",
+ "mecanismo_humor": "contraste fortuna/casa + biografía",
+ "estilo_visual": "3D (casa que se vuelve torre de monedas) + documental",
+ "jerga": "inglés",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

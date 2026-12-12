@@ -1,0 +1,121 @@
+{
+ "id": "XDjUtEJLU6Q",
+ "url": "https://www.youtube.com/shorts/XDjUtEJLU6Q",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "No intentó ser más listo, solo COPIÓ al mejor… y ganó millones 🤑 |",
+ "canal": "Hiro ",
+ "vistas": 5715,
+ "ratio": 211.7,
+ "duracion_s": 111,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas e Inversiones / Emprendimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "La forma más rápida de hacerse rico es copiar",
+  "tecnica": "Afirmación controversial + billetes cayendo",
+  "por_que_engancha": "Promete un atajo financiero rápido desafiando el mito de la originalidad."
+ },
+ "segundo_gancho": "Mohnish Pabrai decidió dejar la vergüenza a un lado y copiar.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 13,
+   "que_se_ve": "Introducción de Pabrai y la premisa de copiar.",
+   "tecnica_visual": "Zoom a personaje con ojos de dólar y billetes cayendo."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 33,
+   "que_se_ve": "Metáfora de las dos gasolineras contrapuestas.",
+   "tecnica_visual": "Vista panorámica de calle y animación de coches."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 52,
+   "que_se_ve": "Pabrai en el aeropuerto descubriendo a Warren Buffett.",
+   "tecnica_visual": "Aparición de personaje secundario con cartel de nombre."
+  },
+  {
+   "desde_s": 52,
+   "hasta_s": 108,
+   "que_se_ve": "Rutina de estudio de Pabrai y subasta para comer con Buffett.",
+   "tecnica_visual": "Pantalla dividida, cambio de fondo y escena de subasta."
+  },
+  {
+   "desde_s": 108,
+   "hasta_s": 131,
+   "que_se_ve": "Explicación del secreto: dejar el ego y combinar aprendizajes.",
+   "tecnica_visual": "Globo de Ego volando y aparición de cuadros con conceptos."
+  },
+  {
+   "desde_s": 131,
+   "hasta_s": 150,
+   "que_se_ve": "Ejemplo del barbero y llamado a buscar a un maestro.",
+   "tecnica_visual": "Escena de barbería y plano final frente a gasolinera."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 42,
+  "segundos_por_plano_medio": 2.6,
+  "comentario": "Cambios rápidos de plano que mantienen dinamismo constante sin saturar."
+ },
+ "momento_wow": {
+  "segundo": 109,
+  "que_pasa": "Pabrai paga una fortuna en subasta para almorzar con Warren Buffett."
+ },
+ "cierre": {
+  "tipo": "Reflexión final",
+  "hace_bucle": false,
+  "cta": "Busca a tu Buffett y copia su sistema."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold en amarillo y blanco con borde negro",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz",
+  "subtitulos": "Texto inferior centrado de alto contraste"
+ },
+ "color_y_luz": "Estilo cartoon saturado con paleta de colores primarios y sombras planas.",
+ "camara_y_transiciones": [
+  "Zooms in/out expresivos a rostros",
+  "Panorámicas horizontales de calle",
+  "Cortes directos de escena"
+ ],
+ "efectos": [
+  "Billetes flotando",
+  "Bocadillos con emojis",
+  "Líneas de movimiento cartoon"
+ ],
+ "graficos_y_datos": "Carteles con texto de conceptos (Ingeniero, Ego, Cerrado, Nombres).",
+ "sonido": {
+  "voz": "Locución en español entusiasta, clara y bien modulada",
+  "musica": "Tema instrumental de fondo rítmico y ligero",
+  "efectos_sonido": [
+   "Sonido de billetes/dinero",
+   "Efecto pop de emoji",
+   "Llanto cartoon",
+   "Timbre de caja registradora"
+  ],
+  "mezcla": "Voz prominente sobre música y efectos puntuales de apoyo"
+ },
+ "que_lo_hace_premium": [
+  "Narrativa visual fluida mediante metáforas sencillas",
+  "Animación de personajes expresiva y consistente",
+  "Excelente sincronización de audio, subtítulos y elementos visuales"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Lluvia de billetes",
+   "como_hacerlo_en_codigo": "Map de array de objetos con `translateY` calculado con `interpolate(frame, ...)` y rotación aleatoria."
+  },
+  {
+   "tecnica": "Subtítulos resaltados palabra a palabra",
+   "como_hacerlo_en_codigo": "Renderizar palabras mapeadas con tiempos de entrada, aplicando estilos de color según el `frame` actual."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el interés compuesto mediante la comparación animada de dos personajes con hábitos financieros opuestos.",
+ "mecanismo_humor": "paradoja («copiar es lo más rápido»)",
+ "estilo_visual": "2D ilustrado + documental",
+ "jerga": "español neutro",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

@@ -1,0 +1,104 @@
+{
+ "id": "vGPFOnZpnT4",
+ "url": "https://www.youtube.com/shorts/vGPFOnZpnT4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "¿QUIÉN SE COMIÓ LA TARTA DE LA ABUELA? 🎂📊💀",
+ "canal": "Leidochats",
+ "vistas": 31631,
+ "ratio": 33.1,
+ "duracion_s": 26,
+ "formato": "otro",
+ "nicho": "entretenimiento / comedia narrativa",
+ "hook": {
+  "texto_y_visual_0_3s": "Encabezado 'LA ABUELA HIZO UNA ENCUESTA' y mensaje preguntando quién se comió la tarta sobre fondo de parkour rápido.",
+  "tecnica": "Conflicto inmediato con micro-misterio familiar.",
+  "por_que_engancha": "Genera curiosidad instantánea por saber la resolución y el culpable mediante un formato cotidiano reconocible."
+ },
+ "segundo_gancho": "Aparición de la encuesta interactiva donde todos culpan al perro al segundo 6.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Mensajes iniciales del grupo familiar negando haberse comido la tarta sobre parkour de Minecraft.",
+   "tecnica_visual": "Aparición secuencial de burbujas UI estilo mensajería con SFX."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 14,
+   "que_se_ve": "La abuela crea una encuesta y los votos suben rápidamente culpando a la mascota.",
+   "tecnica_visual": "Animación de barras de votación progresivas en tiempo real."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 20,
+   "que_se_ve": "Giro de guion: la abuela avisa que el perro no está y envía prueba de vídeo nocturna.",
+   "tecnica_visual": "Simulación de estado 'escribiendo...' y entrada de mensaje clave."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 26,
+   "que_se_ve": "Descubrimiento del culpable (pijama de Spiderman) y remate final con CTA en pantalla.",
+   "tecnica_visual": "Banner flotante de CTA pulsante en parte inferior."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 26,
+  "comentario": "Un único plano continuo de gameplay de alta velocidad de fondo; el dinamismo proviene del ritmo acelerado de aparición de mensajes de texto y locuciones superpuestas."
+ },
+ "momento_wow": {
+  "segundo": 18,
+  "que_pasa": "La abuela revela la captura de la cámara de seguridad a las 3:47 con pijama de Spiderman."
+ },
+ "cierre": {
+  "tipo": "Remate cómico y CTA de compartir.",
+  "hace_bucle": false,
+  "cta": "Mándaselo a quien haría esto"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica estándar de UI móvil (estilo WhatsApp) y títulos bold en mayúsculas.",
+  "animacion": "Aparición tipo pop/fade por mensaje.",
+  "subtitulos": "No usa subtítulos tradicionales; el texto del chat cumple esa función."
+ },
+ "color_y_luz": "Modo oscuro en la interfaz de chat con contraste alto sobre fondo 3D saturado en tonos miel y lava.",
+ "camara_y_transiciones": [
+  "Cámara subjetiva de gameplay continuo en primera persona",
+  "Scroll vertical automático del contenedor de mensajes"
+ ],
+ "efectos": [
+  "Sombra paralela para despegar el overlay del fondo",
+  "Efecto de rebote sutil al cargar cada mensaje"
+ ],
+ "graficos_y_datos": "Mockup funcional de interfaz de mensajería con encabezado, estados de envío y widget de encuesta.",
+ "sonido": {
+  "voz": "Doblaje múltiple con voces sintéticas diferenciadas por personaje.",
+  "musica": "Pista ligera de comedia con pizzicato y percusión suave de fondo.",
+  "efectos_sonido": [
+   "Pop de mensaje nuevo",
+   "Clic de interacción de encuesta"
+  ],
+  "mezcla": "Voces al frente con ducking moderado sobre música y SFX integrados."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización milimétrica entre la voz del personaje y la animación del mensaje",
+  "Diseño fiel de UI con tipografías y proporciones creíbles"
+ ],
+ "nota_calidad_visual_1_10": 6.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contenedor de chat con auto-scroll y fade-in de mensajes",
+   "como_hacerlo_en_codigo": "Mapear un array de mensajes con timestamps; usar `spring()` para translate y opacity; ajustar `scrollTop` reactivo o layout flex invertido."
+  },
+  {
+   "tecnica": "Barras de votación animadas",
+   "como_hacerlo_en_codigo": "Interpolar el ancho (`width: interpolate(frame, [start, end], [0, targetPct])`) con easing suave al activarse el voto."
+  }
+ ],
+ "idea_para_ALIGN": "Simular un chat familiar donde los padres descubren un gasto misterioso en la tarjeta conjunta ('¿Quién se gastó 400€ en suscripciones?'), resolviendo el caso con auditoría financiera y revelando fugas de microgastos.",
+ "mecanismo_humor": "falsa alarma + investigación + revelación (cámara de seguridad)",
+ "estilo_visual": "chat + split (parkour detrás)",
+ "jerga": "España («tarta»)",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

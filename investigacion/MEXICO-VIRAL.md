@@ -165,6 +165,12 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
   la cena** de las preguntas incómodas (dy6b-F7XX0g); la **mamá de los ojos rojos** con la chancla teledirigida (ZOxUEmcRKUE).
 - **Frases de mamá que todos reconocen** (ZOxUEmcRKUE, V8EhV-zCLdY): «la frase que más miedo te daba» y «¿cuánto es 7×8?»; en dinero: «¿y el
   ahorro pa' cuándo?», «¿otra vez sin lana?».
+- **La regla prohibida en cartel fijo, como serie** (12 dic, G): Casa de Mi Amá saca 3 de 3 entre 25 y 27 mil con 93 subs
+  («Nunca digas “ya comí” / “no tengo frío” / “ya me voy” en casa de tu mamá»: KQiu_CdjSIM); Reglas para Sobrevivir, «Nunca
+  muevas la piñata de mi suegra» (B1JZgqeeQ2o, r 175). Cartel amarillo arriba, tres voces dobladas sin música, castigo
+  visual exagerado (la comida se apila hasta tapar la cara). Cada vídeo, una regla nueva y cerrada: nunca «parte N».
+- **La falsa elección de mamá** (12 dic, G, H25Rs8y9UwY, 83 mil): una encuesta en pantalla donde las dos opciones son «sí».
+  En dinero: el banco que te ofrece «¿pagar comisión o pagar comisión?».
 - **Detalles de época que disparan la nostalgia** (fzump98LY_k, 758 mil): «noche de quincena», el menú de imán del
   refri, la Valentina. El detalle concreto vale más que el dato.
 

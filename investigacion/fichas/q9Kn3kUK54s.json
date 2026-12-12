@@ -1,0 +1,127 @@
+{
+ "id": "q9Kn3kUK54s",
+ "url": "https://www.youtube.com/shorts/q9Kn3kUK54s",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "He Bought a Company Just to Fire One Man  #americanhistory",
+ "canal": "Lio",
+ "vistas": 8029,
+ "ratio": 321.2,
+ "duracion_s": 40,
+ "formato": "motion sin cara",
+ "nicho": "Historias de negocios y finanzas",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje animado muestra acciones y aparece sello 'FIRED!' sobre el jefe mientras la voz dice que compró una empresa solo para despedir a un hombre.",
+  "tecnica": "Curiosidad por revancha / Paradoxal",
+  "por_que_engancha": "Genera intriga inmediata sobre la identidad del personaje y lo absurdo de la motivación financiera."
+ },
+ "segundo_gancho": "Asegura que el propio protagonista lo llamó 'la decisión más tonta de su vida', elevando el conflicto.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Introducción del conflicto: compra de empresa y despido del jefe.",
+   "tecnica_visual": "Animación de personajes 2D con sellos emergentes y expresiones dinámicas."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Fábrica de algodón en decadencia y negociación del precio por acción.",
+   "tecnica_visual": "Transición de escenario a fachada 3D/2D y globos de precio contextuales."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 16,
+   "que_se_ve": "Carta de oferta oficial reduciendo 12.5 centavos el precio acordado.",
+   "tecnica_visual": "Zoom a documento oficial con resaltado de cifras."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 20,
+   "que_se_ve": "Gráfico de pastel mostrando la toma de control de la empresa por rabia.",
+   "tecnica_visual": "Gráfico circular animado rellenándose rápidamente hasta 'CONTROL!'."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 27,
+   "que_se_ve": "El jefe saliendo despedido y el costo estimado de 200 mil millones de dólares.",
+   "tecnica_visual": "Línea de tiempo con carteles de años y contadores de dinero."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 35,
+   "que_se_ve": "Diversificación del negocio hacia seguros, trenes, dulces y llegada a 1 billón de dólares.",
+   "tecnica_visual": "Desfile de elementos emergentes frente al edificio y lluvia de monedas 3D."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 40,
+   "que_se_ve": "Revelación de Warren Buffett y letrero final de Berkshire Hathaway.",
+   "tecnica_visual": "Desplegable de cartel principal con confeti y celebración."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo ágil y constante sincronizado con la narración rápida en voz en off."
+ },
+ "momento_wow": {
+  "segundo": 34,
+  "que_pasa": "Aparición de la cifra de 1 trillón ($1,000,000,000,000) con lluvia masiva de monedas y revelación de Warren Buffett."
+ },
+ "cierre": {
+  "tipo": "Revelación de identidad (Plot twist/Punchline)",
+  "hace_bucle": false,
+  "cta": "Ninguno implícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde negro y sombras para alta legibilidad.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Ubicados en la zona inferior/central con resaltado amarillo/blanco."
+ },
+ "color_y_luz": "Paleta saturada tipo cómic/dibujo animado con fondos cálidos de oficina y ladrillo.",
+ "camara_y_transiciones": [
+  "Zooms rápidos hacia elementos clave (carta, gráficos)",
+  "Desplazamientos laterales tipo pan",
+  "Cortes directos entre escenas"
+ ],
+ "efectos": [
+  "Humo saliendo de las orejas al enojarse",
+  "Sellos gigantes marcando texto ('FIRED!', 'DEAL!')",
+  "Partículas de confeti y monedas cayendo"
+ ],
+ "graficos_y_datos": "Gráfico de pastel para accionistas, documentos formales de oferta y letrero con cifra trillonaria.",
+ "sonido": {
+  "voz": "Masculina en inglés, enérgica, rápida y narrativa.",
+  "musica": "Fondo dinámico hip-hop/lo-fi de ritmo constante.",
+  "efectos_sonido": [
+   "Swoosh de transiciones",
+   "Golpe de sello de caucho",
+   "Sonido de monedas",
+   "Pop de aparición de elementos"
+  ],
+  "mezcla": "Voz prominente al frente con música y SFX de apoyo bien nivelados."
+ },
+ "que_lo_hace_premium": [
+  "Animación fluida de personajes estilo rig 2D",
+  "Narrativa visual clara sin pausas muertas",
+  "Uso efectivo de accesorios y utilería gráfica para reforzar datos numéricos"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de Gráfico de Pie en Remotion",
+   "como_hacerlo_en_codigo": "Usar SVG `<path>` calculando arcos con `interpolate(frame, [0, duration], [0, targetAngle])` combinado con `spring()` para el efecto de rebote al completar el sector."
+  },
+  {
+   "tecnica": "Sello de texto con rebote ('FIRED!')",
+   "como_hacerlo_en_codigo": "Aplicar `spring()` a la propiedad `transform: scale()` arrancando en scale(3) hasta scale(1), acompañado de un ajuste rotacional leve y SFX de impacto en el frame de contacto."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar la historia de cómo la botella de Coca-Cola se volvió icónica usando personajes animados 2D y gráficos de crecimiento financiero en Remotion.",
+ "mecanismo_humor": "revancha + giro de identidad (era Buffett)",
+ "estilo_visual": "2D con personaje + sellos («FIRED!»)",
+ "jerga": "inglés",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

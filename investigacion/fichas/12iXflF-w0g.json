@@ -1,0 +1,129 @@
+{
+ "id": "12iXflF-w0g",
+ "url": "https://www.youtube.com/shorts/12iXflF-w0g",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Where Does Your Rs.10 in Tirumala Hundi Go? The Full Journey Shown in 3D!! #Tirupati #TirumalaHundi",
+ "canal": "Katha Chepthanu",
+ "vistas": 617076,
+ "ratio": 169.5,
+ "duracion_s": 93,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas y datos curiosos",
+ "hook": {
+  "texto_y_visual_0_3s": "Render 3D del templo de Tirumala y billete cayendo en el hundi con texto sobre ₹10.",
+  "tecnica": "Curiosidad por proceso invisible y pregunta directa.",
+  "por_que_engancha": "Revela el viaje desconocido del dinero donado en un templo masivo."
+ },
+ "segundo_gancho": "Explicación de que no es solo un billete, sino toneladas de oro, plata y divisas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 17,
+   "que_se_ve": "Recreación 3D del templo y caída masiva de dinero y objetos de valor en el hundi.",
+   "tecnica_visual": "Simulación física 3D de billetes y monedas cayendo."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 28,
+   "que_se_ve": "Sellado del hundi, traslado en elevador y transporte en camión blindado.",
+   "tecnica_visual": "Modelado 3D de procesos logísticos."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 40,
+   "que_se_ve": "Llegada al edificio Parakamani; 200 personas contando dinero tras cristales.",
+   "tecnica_visual": "Vista panorámica 3D con personajes estilizados."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 49,
+   "que_se_ve": "Máquina clasificadora de monedas de 2.5 millones de rupias ordenando divisas.",
+   "tecnica_visual": "Animación de clasificación y física de partículas."
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 57,
+   "que_se_ve": "Separación de fajos de billetes, lingotes de oro, plata y moneda extranjera.",
+   "tecnica_visual": "Desplazamiento de cámara sobre rieles clasificados."
+  },
+  {
+   "desde_s": 57,
+   "hasta_s": 108,
+   "que_se_ve": "Bóveda bancaria con ₹18,000+ Cr en depósitos y 11,000+ kg de oro acumulados.",
+   "tecnica_visual": "Acumulación gráfica 3D de fajos y lingotes."
+  },
+  {
+   "desde_s": 108,
+   "hasta_s": 124,
+   "que_se_ve": "Cálculo de intereses (₹1,200 Cr/año) con el billete de ₹10 girando.",
+   "tecnica_visual": "Animación de bucle y crecimiento numérico."
+  },
+  {
+   "desde_s": 124,
+   "hasta_s": 93,
+   "que_se_ve": "Cierre panorámico del templo con llamada a la acción en texto.",
+   "tecnica_visual": "Zoom out 3D con superposición de texto."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 7.7,
+  "comentario": "Ritmo constante fluido apuntalado por movimiento 3D ininterrumpido."
+ },
+ "momento_wow": {
+  "segundo": 62,
+  "que_pasa": "Apertura de la gran bóveda revelando montañas de fajos de dinero y lingotes."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción + CTA de seguimiento",
+  "hace_bucle": false,
+  "cta": "Comenta cuándo fuiste por última vez y sigue la página."
+ },
+ "tipografia": {
+  "estilo": "Bold Sans-serif moderna con alto contraste amarillo/blanco.",
+  "animacion": "Aparición emergente tipo pop-up por frase corta.",
+  "subtitulos": "Ubicados en la zona superior y central para no obstruir el 3D."
+ },
+ "color_y_luz": "Iluminación 3D neutra con tonos dorados y cálidos alusivos a riqueza y templos.",
+ "camara_y_transiciones": [
+  "Travelling frontal 3D",
+  "Zoom in acelerado",
+  "Picados y contrapicados panorámicos"
+ ],
+ "efectos": [
+  "Simulación de partículas para monedas y billetes",
+  "Contadores numéricos",
+  "Sombras suaves de oclusión ambiental"
+ ],
+ "graficos_y_datos": "Cifras financieras resaltadas en grande (₹2.5 Cr, ₹18,000+ Cr, 11,000+ kg).",
+ "sonido": {
+  "voz": "Voz en off narrativa en telugu, tono expresivo e informativo.",
+  "musica": "Fondo instrumental tenso/descriptivo con crescendo.",
+  "efectos_sonido": [
+   "Caída de dinero",
+   "Mecanismo de elevador",
+   "Clasificación metálica de monedas",
+   "Apertura de bóveda"
+  ],
+  "mezcla": "Voz prominente sobre efectos ambientales realistas."
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D exhaustivo de un proceso institucional poco visto.",
+  "Física de fluidos/partículas precisa para el dinero cayendo.",
+  "Uso efectivo de datos financieros impactantes."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Clasificador de monedas y contadores interactivos",
+   "como_hacerlo_en_codigo": "Usar `@remotion/three` con instanced meshes para renderizar cientos de monedas cayendo y conectarlas a un estado interpolado con `interpolate()` para la cifra del contador."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar visualmente en 3D el recorrido exacto de 1€ pagado en impuestos hasta convertirse en servicios públicos.",
+ "mecanismo_humor": "ninguno (curiosidad: «sigue el billete»)",
+ "estilo_visual": "3D con cámara que sigue un billete",
+ "jerga": "telugu",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

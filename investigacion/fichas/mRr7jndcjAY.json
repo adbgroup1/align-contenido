@@ -1,0 +1,120 @@
+{
+ "id": "mRr7jndcjAY",
+ "url": "https://www.youtube.com/shorts/mRr7jndcjAY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "4 banderas ocultas dentro de la bandera de MÉXICO 🇲🇽😱 #countryballs",
+ "canal": "Luna y los Países",
+ "vistas": 239356,
+ "ratio": 16.3,
+ "duracion_s": 29,
+ "formato": "motion sin cara",
+ "nicho": "Geografía y entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "México afirma que su bandera es única; se cuestiona de inmediato con texto grande.",
+  "tecnica": "Desafío a una creencia / Curiosidad",
+  "por_que_engancha": "Genera debate y duda sobre un símbolo patrio conocido."
+ },
+ "segundo_gancho": "Revelación de que hay 4 banderas ocultas en la de México.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Mexico ball afirma la unicidad de su bandera.",
+   "tecnica_visual": "Zoom a la bandera y animación de personaje."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 10,
+   "que_se_ve": "Bandera 1: Italia al quitar el escudo central.",
+   "tecnica_visual": "Recorte de elemento central con FX sonoro."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 15,
+   "que_se_ve": "Bandera 2: Hungría al rotar la bandera 90 grados.",
+   "tecnica_visual": "Rotación de lienzo de 90°."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 19,
+   "que_se_ve": "Bandera 3: Polonia cortando franjas y girando.",
+   "tecnica_visual": "Máscara de recorte y rotación."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 23,
+   "que_se_ve": "Bandera 4: Indonesia al invertir los colores.",
+   "tecnica_visual": "Giro vertical de 180°."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 29,
+   "que_se_ve": "México confundido rodeado por las otras banderas; CTA final.",
+   "tecnica_visual": "Reunión de personajes y texto animado de llamada a la acción."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.4,
+  "comentario": "Rápido y constante, sincronizado con las revelaciones de cada bandera."
+ },
+ "momento_wow": {
+  "segundo": 18,
+  "que_pasa": "Transformación rápida hacia la bandera de Polonia mediante recortes dinámicos."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción",
+  "hace_bucle": false,
+  "cta": "¿Cuál te sorprendió más? Comenta"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de alto impacto con borde negro.",
+  "animacion": "Pop-up por frase en el centro de pantalla.",
+  "subtitulos": "Texto resalta en amarillo y blanco según la palabra clave."
+ },
+ "color_y_luz": "Paleta saturada con colores patrios brillantes y escenario limpio 3D.",
+ "camara_y_transiciones": [
+  "Zooms in/out rápidos hacia la bandera principal",
+  "Transiciones de rotación de lienzo",
+  "Panorámica corta mostrando a los nuevos personajes"
+ ],
+ "efectos": [
+  "Efecto Pop al aparecer los Countryballs",
+  "Líneas de velocidad al girar el lienzo",
+  "Sombra paralela en texto y banderas"
+ ],
+ "graficos_y_datos": "Modelos 2D/3D tipo Countryballs con expresiones animadas y lienzo dinámico.",
+ "sonido": {
+  "voz": "Locución con voz sintética/dinámica de ritmo rápido.",
+  "musica": "Tema instrumental alegre y acelerado de fondo.",
+  "efectos_sonido": [
+   "Whoosh de transición",
+   "Pop al revelar personajes",
+   "Golpe cómico/sorpresa"
+  ],
+  "mezcla": "Voz destacada en primer plano sobre la música y efectos."
+ },
+ "que_lo_hace_premium": [
+  "Animaciones de transformación de banderas muy fluidas",
+  "Diseño de personajes limpio y expresivo",
+  "Sincronización exacta entre audio y transformaciones visuales"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Rotación de bandera con interpolate()",
+   "como_hacerlo_en_codigo": "Usar interpolate(frame, [start, end], [0, 90]) aplicado a transform: rotate() junto con spring() para suavizar el frenado."
+  },
+  {
+   "tecnica": "Aparición de Countryball con rebote",
+   "como_hacerlo_en_codigo": "Aplicar spring({frame, fps, config: {bouncy: 5}}) a la propiedad scale del contenedor del personaje."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo titulado '4 Cobros Ocultos en tu Tarjeta' usando personajes animados de monedas/tarjetas que se transforman revelando comisiones invisibles.",
+ "mecanismo_humor": "desafío a una creencia + revelación por pasos (4 banderas)",
+ "estilo_visual": "countryballs 2D + transformaciones",
+ "jerga": "neutra-mexicana",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

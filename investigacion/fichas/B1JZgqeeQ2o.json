@@ -1,0 +1,125 @@
+{
+ "id": "B1JZgqeeQ2o",
+ "url": "https://www.youtube.com/shorts/B1JZgqeeQ2o",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Nunca muevas la piñata de mi suegra… 🪅🐶",
+ "canal": "Reglas para Sobrevivir",
+ "vistas": 9984,
+ "ratio": 175.2,
+ "duracion_s": 17.5,
+ "formato": "motion sin cara",
+ "nicho": "Humor y animación narrativa",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto 'NUNCA MUEVAS LA PIÑATA DE MI SUEGRA' con una abuela con venda y un perro controlando la cuerda con gesto burlón.",
+  "tecnica": "Curiosidad negativa ('Nunca hagas X') combinada con premisa absurda y visual cómico instantáneo.",
+  "por_que_engancha": "Plantea una regla estricta sobre una situación cotidiana de fiesta familiar que despierta curiosidad sobre las consecuencias."
+ },
+ "segundo_gancho": "La abuela falla dos veces y se levanta la venda mirando fijamente al perro culpable a los 0:07.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Plano general nocturno. Abuela con venda y bate, perro sujetando la cuerda de la piñata.",
+   "tecnica_visual": "Composición teatral fija 2D con capas superpuestas."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "El perro tira de la cuerda, la piñata sube ('FIIU') y la abuela batea el aire dos veces.",
+   "tecnica_visual": "Onomatopeyas emergentes y animación por interpolación de posición en eje Y."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 8,
+   "que_se_ve": "Zoom dramático a la abuela levantándose la venda con mirada amenazante.",
+   "tecnica_visual": "Cambio de encuadre a primer plano y snap zoom."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 10,
+   "que_se_ve": "Primer plano del perro tragando saliva nervioso, corte a plano general.",
+   "tecnica_visual": "Anticipación cómica y cambio de expresión de los personajes."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 14,
+   "que_se_ve": "Corte cómico: la abuela tiene flores/dulces y el perro está vestido de piñata derrotado.",
+   "tecnica_visual": "Elipsis temporal cómica sin mostrar la acción violenta, revelación de resultado."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 17.5,
+   "que_se_ve": "Llamada a la interacción arriba y frase final que conecta en loop con el inicio.",
+   "tecnica_visual": "Texto overlay flotante con flecha parpadeante y bucle seamless de guión."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Pausado pero dinámico, utiliza el tempo de comedia clásica (planteamiento, dos intentos, mirada de advertencia y elipsis/remate)."
+ },
+ "momento_wow": {
+  "segundo": 11,
+  "que_pasa": "El salto temporal cómico donde el perro aparece convertido en la piñata con expresión triste."
+ },
+ "cierre": {
+  "tipo": "Loop narrativo infinito con CTA interactivo superior.",
+  "hace_bucle": true,
+  "cta": "¿QUIÉN HACE TRAMPA EN TU FAMILIA?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif extra bold condensada con borde oscuro y sombra pronunciada.",
+  "animacion": "Pop-in escala y resalte de palabra clave en amarillo.",
+  "subtitulos": "Una a dos palabras en el tercio inferior, alto contraste y lectura rápida."
+ },
+ "color_y_luz": "Paleta festiva mexicana nocturna: degradado cielo morado/azul, tonos cálidos en suelo y fachada naranja.",
+ "camara_y_transiciones": [
+  "Corte directo a plano medio/primer plano dramático",
+  "Zoom in rápido a ojos del personaje",
+  "Corte directo post-punchline"
+ ],
+ "efectos": [
+  "Onomatopeyas dibujadas ('¡FIIU!')",
+  "Líneas de movimiento cinético",
+  "Blink de ojos y sudor/tensión animada"
+ ],
+ "graficos_y_datos": "Ilustración vectorial 2D estilo flat art con trazo negro marcado.",
+ "sonido": {
+  "voz": "Locutor masculino enérgico con modulación cómica y acting expresivo.",
+  "musica": "Fondo instrumental festivo sutil para no tapar efectos.",
+  "efectos_sonido": [
+   "Swish de bateo al aire",
+   "Sonido elástico de cuerda subiendo",
+   "Golpe cómico / punch sound",
+   "Gemido triste de perro"
+  ],
+  "mezcla": "Efectos sonoros sincronizados al frame con los golpes y onomatopeyas visuales."
+ },
+ "que_lo_hace_premium": [
+  "Timing cómico preciso basado en microexpresiones.",
+  "Estructura narrativa circular impecable que invita al rewatch.",
+  "Sincronización exacta entre onomatopeyas de texto y SFX de audio."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de cuerda y objeto oscilante",
+   "como_hacerlo_en_codigo": "Calcular translateY con interpolate y spring() para el tirón rápido, seguido de una rotación senoidal suave (Math.sin(frame / 5) * amp) para el balanceo de la piñata."
+  },
+  {
+   "tecnica": "Onomatopeya Pop-In sincronizada",
+   "como_hacerlo_en_codigo": "Montar un componente con spring({frame, fps, config: {damping: 12, stiffness: 200}}) afectando a 'scale', activado exactamente en el frame donde suena el efecto de sonido."
+  },
+  {
+   "tecnica": "Bucle sin fin en el guión",
+   "como_hacerlo_en_codigo": "Estructurar la secuencia terminando la pista de audio con 'Por eso tengo una regla:' y reiniciar la composición con 'Nunca muevas...' sin silencio audible."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar la metáfora a finanzas: 'Nunca muevas el fondo de emergencia para unas vacaciones', con un personaje tentando la cuerda/dinero y el 'tío Hacienda' o la inflación dándole una lección cómica al final.",
+ "mecanismo_humor": "prohibición «Nunca muevas…» + remate visual (el perro es la piñata)",
+ "estilo_visual": "2D con personaje + cartel de regla arriba",
+ "jerga": "«suegra», «piñata»; natural",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

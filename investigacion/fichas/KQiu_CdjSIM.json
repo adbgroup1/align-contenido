@@ -95,5 +95,10 @@
    "como_hacerlo_en_codigo": "Mapear array de palabras con timing exacto (`startFrame`, `endFrame`), aplicando CSS `-webkit-text-stroke: 4px black` y color dinámico si coincide con el frame actual."
   }
  ],
- "idea_para_ALIGN": "Adaptar el formato de 'Regla no escrita' para finanzas: 'NUNCA DIGAS «A FIN DE MES EMPIEZO A AHORRAR»' con un personaje recibiendo imprevistos apilados como la comida hasta colapsar financieramente."
+ "idea_para_ALIGN": "Adaptar el formato de 'Regla no escrita' para finanzas: 'NUNCA DIGAS «A FIN DE MES EMPIEZO A AHORRAR»' con un personaje recibiendo imprevistos apilados como la comida hasta colapsar financieramente.",
+ "mecanismo_humor": "prohibición «Nunca digas…» + exageración (la comida se apila)",
+ "estilo_visual": "2D con personaje (dibujo plano) + cartel de regla arriba",
+ "jerga": "«en casa de tu amá»; natural",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
 }

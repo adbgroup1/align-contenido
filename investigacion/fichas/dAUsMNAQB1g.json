@@ -1,0 +1,128 @@
+{
+ "id": "dAUsMNAQB1g",
+ "url": "https://www.youtube.com/shorts/dAUsMNAQB1g",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Why Warren Buffett Bet $1 Million Against Hedge Funds Manager of Wall Street",
+ "canal": "Sunless",
+ "vistas": 37552,
+ "ratio": 500.7,
+ "duracion_s": 92.5,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas e inversiones",
+ "hook": {
+  "texto_y_visual_0_3s": "Warren Buffett sentado relajado junto a fichas de $1.000.000 en una mesa de póquer.",
+  "tecnica": "Curiosidad por apuesta de alto valor con cifra impactante en pantalla.",
+  "por_que_engancha": "Plantea un conflicto directo entre la inactividad y los expertos de Wall Street."
+ },
+ "segundo_gancho": "La introducción del fondo indexado comparado con una alcancía 'perezosa' frente a un ejército de hedge funds.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Buffett en su silla de descanso y mesa con $1M en fichas de casino frente a Wall Street.",
+   "tecnica_visual": "Composición 3D con personajes 2D recortados."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 14,
+   "que_se_ve": "Alcancía de cerdito absorbiendo monedas sobre una maqueta de la ciudad (S&P 500).",
+   "tecnica_visual": "Metáfora visual con animación física de monedas cayendo."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 23,
+   "que_se_ve": "Ejército de gestores de hedge funds con trajes elegantes y gráficos cayendo/subiendo.",
+   "tecnica_visual": "Animación de personajes en fila y rejillas financieras."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 36,
+   "que_se_ve": "Crisis de 2008: la alcancía cae por un acantilado marcando -37%, los gestores celebran.",
+   "tecnica_visual": "Caída en entorno de plataformas tipo videojuego."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 49,
+   "que_se_ve": "La alcancía sube la colina superando calendarios año tras año durante 9 años seguidos.",
+   "tecnica_visual": "Scroll lateral continuo representando el paso del tiempo."
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 59,
+   "que_se_ve": "Brazos robóticos extrayendo monedas de una pila infinita (comisiones).",
+   "tecnica_visual": "Infografía animada 3D de absorción de capital."
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 107,
+   "que_se_ve": "Chef comiendo rebanadas de pizza (metáfora de comisiones), gráfico final de porcentajes (126% vs 88%) y cheque benéfico.",
+   "tecnica_visual": "Metáfora gastronómica interactiva y podio de resultados con confeti."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 34,
+  "segundos_por_plano_medio": 2.7,
+  "comentario": "Dinámico y constante, alterna metáforas conceptuales con elementos numéricos visuales."
+ },
+ "momento_wow": {
+  "segundo": 61,
+  "que_pasa": "La metáfora de la pizza donde un chef se come trozos progresivos incluso cuando está quemada (pérdidas)."
+ },
+ "cierre": {
+  "tipo": "Moraleja educativa",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito, se enfoca en la lección final de las comisiones."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada y limpia, texto amarillo con borde o sombra negra.",
+  "animacion": "Palabra por palabra emergente sincronizada con la locución.",
+  "subtitulos": "Subtítulos centrados en la parte inferior/media con resaltado dinámico."
+ },
+ "color_y_luz": "Estilo cartoon saturado y brillante con sombras suaves en entorno 3D.",
+ "camara_y_transiciones": [
+  "Movimientos de cámara laterales estilo plano secuencia",
+  "Zooms rápidos para enfatizar números o expresiones",
+  "Transiciones de barrido vertical al cambiar de año"
+ ],
+ "efectos": [
+  "Monedas y confeti cayendo con física 3D",
+  "Partículas de humo y efectos de impacto al caer la alcancía",
+  "Expresiones cambiantes en los personajes estilizados"
+ ],
+ "graficos_y_datos": "Barras porcentuales de rendimiento (126% vs 88%), calendarios cambiantes (2007-2017) y cheque gigante de $1M/$2.2M.",
+ "sonido": {
+  "voz": "Narrador masculino en inglés, tono expresivo y enérgico.",
+  "musica": "Fondo instrumental rítmico de tono intrigante y ascendente.",
+  "efectos_sonido": [
+   "Sonido de fichas de casino",
+   "Monedas cayendo en alcancía",
+   "Efecto de caída/golpe",
+   "Mordisco de pizza",
+   "Ovación/confeti"
+  ],
+  "mezcla": "Voz limpia en primer plano con efectos de sonido puntuales enfatizando acciones."
+ },
+ "que_lo_hace_premium": [
+  "Uso inteligente de metáforas visuales sencillas para explicar conceptos financieros complejos.",
+  "Combinación fluida de personajes 2D vectoriales en escenarios 3D iluminados.",
+  "Excelente sincronización de voz, efectos de sonido y ritmo de animación."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Barras de progreso animadas con porcentaje",
+   "como_hacerlo_en_codigo": "Usar `interpolate` de Remotion junto a `spring` para elevar la altura del div y actualizar el valor del texto numérico en cada frame."
+  },
+  {
+   "tecnica": "Caída y rebote de objetos (Alcancía)",
+   "como_hacerlo_en_codigo": "Aplicar `spring` con configuración de rebote (`damping: 8, mass: 0.5`) sobre la propiedad `translateY` de la imagen."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el efecto del interés compuesto vs inflación usando una alcancía que sube escaleras mientras un monstruo de las comisiones intenta recortarla.",
+ "mecanismo_humor": "ironía (la alcancía perezosa gana a los genios)",
+ "estilo_visual": "2D con metáforas (alcancía, pizza de comisiones) + grafica",
+ "jerga": "inglés",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

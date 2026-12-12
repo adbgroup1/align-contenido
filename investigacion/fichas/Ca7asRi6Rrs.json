@@ -1,0 +1,121 @@
+{
+ "id": "Ca7asRi6Rrs",
+ "url": "https://www.youtube.com/shorts/Ca7asRi6Rrs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "They made a group chat without her 🎂 Part 1",
+ "canal": "Nearer",
+ "vistas": 5820,
+ "ratio": 10.4,
+ "duracion_s": 47,
+ "formato": "otro",
+ "nicho": "Narrativa animada / Apps de estilo de vida",
+ "hook": {
+  "texto_y_visual_0_3s": "Maya en la cama a medianoche mirando su móvil: '¿Por qué Jules me manda una captura a medianoche?'",
+  "tecnica": "Pregunta intriga + UI de notificación nocturna",
+  "por_que_engancha": "Genera curiosidad inmediata sobre un conflicto social cotidiano y relatable."
+ },
+ "segundo_gancho": "Maya descubre que la han excluido del chat del cumpleaños de su amiga Zoe.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Maya descubre la captura del chat grupal donde no está incluida.",
+   "tecnica_visual": "Zoom a pantalla de smartphone con resaltado rojo del problema."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 16,
+   "que_se_ve": "Corte a Zoe y Priya justificando no invitarla porque 'siempre cancela'.",
+   "tecnica_visual": "Cambio de escenario mediante cuadros flotantes estilo llamada/stories."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 27,
+   "que_se_ve": "Flashback de chats pasados mostrando excusas reales de Maya y confrontación con Ana.",
+   "tecnica_visual": "Scroll vertical rápido de mensajes de texto y entrada de personaje secundario."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 33,
+   "que_se_ve": "Visualización del mapa de relaciones en la app Nearer marcando '49 días sin verse'.",
+   "tecnica_visual": "Interfaz gráfica radial animada con nodos que se alejan."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 39,
+   "que_se_ve": "Jules le envía los detalles de la fiesta en secreto.",
+   "tecnica_visual": "Plano medio de Jules a chat directo de SMS."
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 47,
+   "que_se_ve": "Pantalla interactiva de elección A o B para la audiencia.",
+   "tecnica_visual": "Tarjetas estilo videojuego/RPG con animación de entrada."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 2.9,
+  "comentario": "Ritmo dinámico tipo drama narrativo con cortes rápidos sincronizados con los diálogos."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "Aparición de la UI de mapa radial de contactos mostrando el distanciamiento de amigos en tiempo real."
+ },
+ "cierre": {
+  "tipo": "Elige tu propia aventura (Gamificado)",
+  "hace_bucle": false,
+  "cta": "Comenta A o B para decidir la Parte 2."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica moderna y limpia.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Texto inferior en caja negra/transparente con palabras clave en amarillo brillante."
+ },
+ "color_y_luz": "Tonos oscuros nocturnos (azul marino/morado) contrastados con la luz brillante emitida por las pantallas.",
+ "camara_y_transiciones": [
+  "Zooms rápidos hacia pantallas de móvil",
+  "Cortes secos entre habitaciones de personajes",
+  "Desplazamiento horizontal de tarjetas UI"
+ ],
+ "efectos": [
+  "Glow/Brillo de pantalla en rostros",
+  "Círculos de resaltado (círculo rojo dibujado)",
+  "Contadores numéricos incrementales"
+ ],
+ "graficos_y_datos": "Mockup de interfaz de app social (Nearer) con gráfico radial de nodos y estado de relaciones.",
+ "sonido": {
+  "voz": "Voz en off femenina espresiva con distintas voces para los personajes secundarios.",
+  "musica": "Pista lo-fi/misterio con pulso constante de synth.",
+  "efectos_sonido": [
+   "Notificación de mensaje",
+   "Pop de texto",
+   "Efecto de zoom/swoosh",
+   "Sonido de tensión"
+  ],
+  "mezcla": "Voces nítidas en primer plano sobre fondo musical tenue."
+ },
+ "que_lo_hace_premium": [
+  "Estética de animación 2D vectorial coherente y pulida.",
+  "Diseño de interfaz de usuario de app hiperrealista integrado en la historia.",
+  "Gamificación final para aumentar el engagement."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico radial de nodos (App Nearer)",
+   "como_hacerlo_en_codigo": "Utilizar SVG con círculos concéntricos y posicionar avatares usando coordenadas polares. Animarlos con `spring()` desde el centro hacia afuera según el valor de 'drifting'."
+  },
+  {
+   "tecnica": "Tarjetas de decisión finales (A/B)",
+   "como_hacerlo_en_codigo": "Componentes de tarjetas con transformaciones 3D `rotateY` e `interpolate` controladas por la posición del frame para simular la entrada de cartas."
+  }
+ ],
+ "idea_para_ALIGN": "Un formato interactivo de 'Elige tu decisión financiera': mostrar el mapa de gastos mensuales de un usuario donde sus ahorros se 'escapan' (drifting) y terminar con tarjetas A/B para que la audiencia decida cómo recortar gastos.",
+ "mecanismo_humor": "drama de exclusión + elige A o B para la parte 2",
+ "estilo_visual": "chat + 2D + mapa de contactos",
+ "jerga": "inglés",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}

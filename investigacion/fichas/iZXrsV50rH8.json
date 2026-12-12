@@ -1,0 +1,128 @@
+{
+ "id": "iZXrsV50rH8",
+ "url": "https://www.youtube.com/shorts/iZXrsV50rH8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "From a 5-Cent Coke to $160 Billion: Warren Buffett's Story",
+ "canal": "Pandemonium Riot",
+ "vistas": 8566,
+ "ratio": 389.4,
+ "duracion_s": 77,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas e inversiones / Historias de éxito",
+ "hook": {
+  "texto_y_visual_0_3s": "Puedes comprar un equipo de la NFL con tu cambio y vives en una casa más barata que una camioneta.",
+  "tecnica": "Contraste irónico y paradoja financiera.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre la identidad del personaje multimillonario pero frugal."
+ },
+ "segundo_gancho": "Revelación de la identidad: 'Eres Warren Buffett' a los 0:06s con cambio de ritmo rápido.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Warren Buffett actual caminando por la calle comparando su casa económica con un coche lujoso.",
+   "tecnica_visual": "Animación 2D de personajes con parallax de fondo y etiquetas de precio dinámicas."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 15,
+   "que_se_ve": "Buffett a los 6 años revendiendo botellas de Coca-Cola puerta a puerta.",
+   "tecnica_visual": "Transición de época con paleta de colores vintage y elementos voladores."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 24,
+   "que_se_ve": "Compra de su primera acción a los 11 años y el arrepentimiento por venderla temprano.",
+   "tecnica_visual": "Pizarra de cotizaciones retro con efecto de cohete y fantasma flotante."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 40,
+   "que_se_ve": "Conflicto en 1964 por 12.5 centavos y la compra por venganza de Berkshire Hathaway.",
+   "tecnica_visual": "Secuencia narrativa cómica con cambios de expresión y takeover del edificio."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 50,
+   "que_se_ve": "Crecimiento del +5.5M% de Berkshire frente al S&P 500 hasta el espacio exterior.",
+   "tecnica_visual": "Cámara ascendente hacia la estratosfera con gráficos comparativos."
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 61,
+   "que_se_ve": "Explicación de sus 2 reglas de oro y su estilo de vida frugal (McDonald's).",
+   "tecnica_visual": "Pizarra educativa seguida de auto de golf atravesando un drive-thru."
+  },
+  {
+   "desde_s": 61,
+   "hasta_s": 77,
+   "que_se_ve": "Paso de antorcha a Greg Abel, su fallecimiento a los 96 años y donación del 99% a caridad.",
+   "tecnica_visual": "Ilustración emotiva de atardecer, lluvia de billetes sobre hospitales y cierre nostálgico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 2.4,
+  "comentario": "Ritmo ágil y constante con transiciones continuas para mantener la retención."
+ },
+ "momento_wow": {
+  "segundo": 44,
+  "que_pasa": "El personaje despega al espacio mientras muestra la cifra récord de +5,500,000% de rendimiento."
+ },
+ "cierre": {
+  "tipo": "Nostálgico / Memorable",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito, enfocado en impacto emocional."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa, moderna y legible en mayúsculas.",
+  "animacion": "Aparición palabra por palabra sincronizada con la locución (pop-in).",
+  "subtitulos": "Texto central en la parte inferior/media con resaltado amarillo."
+ },
+ "color_y_luz": "Paleta saturada y viva con estética de dibujos animados. Tonos cálidos en interiores y dorados en el final.",
+ "camara_y_transiciones": [
+  "Zoom in/out rápido",
+  "Paneles de desplazamiento vertical y horizontal",
+  "Transiciones de corte directo mediante objetos"
+ ],
+ "efectos": [
+  "Lluvia de dinero",
+  "Efecto de despegue de cohete",
+  "Líneas de movimiento cómico",
+  "Emoticonos y símbolos flotantes"
+ ],
+ "graficos_y_datos": "Precios de acciones, porcentajes de rendimiento (+5.5M% vs ~39,000%), etiquetas de valor económico.",
+ "sonido": {
+  "voz": "Locución masculina en inglés, dinámica y expresiva.",
+  "musica": "Tema instrumental upbeat y narrativo que sube de intensidad.",
+  "efectos_sonido": [
+   "Swoosh de transiciones",
+   "Caja registradora / dinero",
+   "Pop de texto",
+   "Sonido de cohete"
+  ],
+  "mezcla": "Voz prominente en primer plano con efectos equilibrados sobre la música de fondo."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes consistente y expresivo",
+  "Fluidez en el rig de animación 2D",
+  "Excelente sincronización de audio, gráficos y ritmo narrativo"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos emergentes sincrónicos",
+   "como_hacerlo_en_codigo": "Usar interpolate() y spring() en Remotion para escalar el texto palabra por palabra según los timestamps del audio."
+  },
+  {
+   "tecnica": "Efecto de despegue al espacio (cámara ascendente)",
+   "como_hacerlo_en_codigo": "Animar la posición Y del contenedor principal usando interpolate(frame, [start, end], [0, -2000]) con un fondo estelar en parallax."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado explicando la paradoja del costo de oportunidad en inversiones personales usando personajes 2D y comparativas de interés compuesto.",
+ "mecanismo_humor": "adivinanza de identidad («eres Warren Buffett») + contraste",
+ "estilo_visual": "2D con personaje + parallax",
+ "jerga": "inglés",
+ "fecha_ficha": "2026-12-12",
+ "visto": true
+}
