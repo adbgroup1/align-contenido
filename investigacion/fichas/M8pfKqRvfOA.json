@@ -1,0 +1,113 @@
+{
+ "id": "M8pfKqRvfOA",
+ "url": "https://www.youtube.com/shorts/M8pfKqRvfOA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "50 PESOS DE AGUINALDO #humormexicano #aguinaldos #navidad2026",
+ "canal": "simonsinfiltro",
+ "vistas": 54712,
+ "ratio": 37.2,
+ "duracion_s": 60,
+ "formato": "otro",
+ "nicho": "Comedia / Humor laboral navideño",
+ "hook": {
+  "texto_y_visual_0_3s": "Patrón entrega sobre de aguinaldo a un mono obrero en una construcción.",
+  "tecnica": "Contraste absurdo y choque visual.",
+  "por_que_engancha": "Genera curiosidad e hilaridad inmediata por el personaje hiperrealista del mono."
+ },
+ "segundo_gancho": "El mono descubre que su aguinaldo es de solo 50 pesos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "El patrón muestra el sobre de aguinaldo a Simón.",
+   "tecnica_visual": "Plano medio con iluminación natural."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 9,
+   "que_se_ve": "Simón recibe el sobre emocionado.",
+   "tecnica_visual": "Campo/contracampo."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 19,
+   "que_se_ve": "Simón abre el sobre, ve $50 y reclama frustrado.",
+   "tecnica_visual": "Primer plano de reacción."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 30,
+   "que_se_ve": "El jefe justifica el bono mientras presume su camioneta nueva de lujo.",
+   "tecnica_visual": "Panorámica corta hacia el vehículo."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 39,
+   "que_se_ve": "El jefe dice 'somos familia'; Simón pide la camioneta y el jefe se niega.",
+   "tecnica_visual": "Plano conjunto."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 52,
+   "que_se_ve": "Simón le da una caja de regalo al jefe; dentro hay un ladrillo. Simón se burla.",
+   "tecnica_visual": "Primer plano de desenfocado/revelación."
+  },
+  {
+   "desde_s": 52,
+   "hasta_s": 60,
+   "que_se_ve": "Simón se retira riendo y el jefe queda furioso sosteniendo el ladrillo.",
+   "tecnica_visual": "Zoom in al rostro del jefe."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.3,
+  "comentario": "Ritmo cómico tipo sitcom con cortes rápidos entre habla y reacción."
+ },
+ "momento_wow": {
+  "segundo": 46,
+  "que_pasa": "El jefe abre el regalo envuelto y descubre que es un simple ladrillo."
+ },
+ "cierre": {
+  "tipo": "Remate cómico / Venganza",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sin texto superpuesto; solo la placa 'SIMÓN' en la vestimenta.",
+  "animacion": "N/A",
+  "subtitulos": "Sin subtítulos en pantalla."
+ },
+ "color_y_luz": "Luz de día cálida en obra gris, tonos de alto contraste.",
+ "camara_y_transiciones": [
+  "Cortes directos de reacción",
+  "Zoom in dramático de cierre"
+ ],
+ "efectos": [
+  "Animación de personajes por IA",
+  "Sincronización labial (Lip-sync AI)"
+ ],
+ "graficos_y_datos": "Integración realista de objetos 3D (billete, regalo, camioneta).",
+ "sonido": {
+  "voz": "Doblaje cómico en español con actuación expresiva.",
+  "musica": "Tema navideño festivo de fondo.",
+  "efectos_sonido": [
+   "Risa de mono",
+   "Sonido de papel/envoltura"
+  ],
+  "mezcla": "Voces al frente con música ambiental atenuada."
+ },
+ "que_lo_hace_premium": [
+  "Excelente consistencia de personaje generado por IA",
+  "Timing dramático y cómico impecable"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Alternancia de planos según audio",
+   "como_hacerlo_en_codigo": "Controlar la renderización condicional de componentes de video usando useCurrentFrame() para cambiar de plano en timestamps exactos de los diálogos."
+  }
+ ],
+ "idea_para_ALIGN": "Recrear la escena para explicar la inflación o el valor real del dinero: el personaje recibe un bono que parece grande pero al convertirlo a poder adquisitivo real solo le alcanza para un ladrillo."
+}

@@ -1,0 +1,97 @@
+{
+ "id": "ahJ3A1iifkQ",
+ "url": "https://www.youtube.com/shorts/ahJ3A1iifkQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Ya cayó el aguinaldo! 😂💸 (Y mis mascotas me lo vaciaron en segundos) #Shorts",
+ "canal": "Ju4nj0_C",
+ "vistas": 20186,
+ "ratio": 50.1,
+ "duracion_s": 10,
+ "formato": "otro",
+ "nicho": "Humor financiero / Finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "El creador anuncia felizmente que recibió su aguinaldo mostrando dinero en la mesa.",
+  "tecnica": "Visualización de dinero + expectativa de bonificación.",
+  "por_que_engancha": "Genera empatía inmediata al tocar el tema del aguinaldo navideño."
+ },
+ "segundo_gancho": "Mascotas intervienen quitándole los billetes uno a uno.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Hombre feliz en su escritorio con billetes sobre la mesa.",
+   "tecnica_visual": "Plano medio con iluminación RGB de fondo."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 5,
+   "que_se_ve": "Un gato y un perro toman billetes de la mesa.",
+   "tecnica_visual": "Corte rápido a planos cortos de las mascotas."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 7,
+   "que_se_ve": "Un gato blanco y negro mira fijamente al dueño.",
+   "tecnica_visual": "Plano medio enfocado en el rostro serio del gato."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 10,
+   "que_se_ve": "El hombre mira al techo resignado sin dinero.",
+   "tecnica_visual": "Plano medio fijo con mirada ascendente."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo ágil y cómico sincronizado con la pérdida del dinero."
+ },
+ "momento_wow": {
+  "segundo": 5,
+  "que_pasa": "El gato aparece en la mesa enumerando las deudas pendientes."
+ },
+ "cierre": {
+  "tipo": "Remate cómico de resignación",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sin texto en pantalla",
+  "animacion": "N/A",
+  "subtitulos": "No incluye subtítulos"
+ },
+ "color_y_luz": "Iluminación cálida de habitación con luces RGB gaming en la PC.",
+ "camara_y_transiciones": [
+  "Cortes directos entre planos",
+  "Cámara fija a la altura de los ojos"
+ ],
+ "efectos": [
+  "Doblaje de voz de mascotas"
+ ],
+ "graficos_y_datos": "Billetes físicos como elemento dramático de conteo.",
+ "sonido": {
+  "voz": "Voz principal alegre que pasa a resignación + voces agudas/cómicas para mascotas",
+  "musica": "Sin música de fondo destacada",
+  "efectos_sonido": [
+   "Voz modulada para animales"
+  ],
+  "mezcla": "Diálogos limpios y centrados en primer plano"
+ },
+ "que_lo_hace_premium": [
+  "Buena iluminación de fondo y encuadre limpio",
+  "Excelente sincronización entre diálogos y movimientos de los animales"
+ ],
+ "nota_calidad_visual_1_10": 7.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Desaparición gradual de elementos visuales (dinero/presupuesto)",
+   "como_hacerlo_en_codigo": "Usar interpolate() para reducir la propiedad transform: translateY() y opacity de iconos de billetes mientras disminuye un contador dinámico."
+  },
+  {
+   "tecnica": "Animación de diálogo/bocadillos para personajes",
+   "como_hacerlo_en_codigo": "Emplear spring() para hacer aparecer globos de texto pop-up sobre elementos visuales en momentos clave del audio."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en Remotion donde un gráfico de pastel del aguinaldo se desintegra en porcentajes etiquetados como 'comida de gato', 'deudas' y 'cenas' al ritmo de un audio cómico."
+}

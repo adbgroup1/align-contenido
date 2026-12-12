@@ -1,0 +1,117 @@
+{
+ "id": "QKsm_mu_tIQ",
+ "url": "https://www.youtube.com/shorts/QKsm_mu_tIQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Warren Buffett's Son Smiled After His Death—But Why?",
+ "canal": "Daybreak Radio",
+ "vistas": 1896046,
+ "ratio": 71.3,
+ "duracion_s": 64,
+ "formato": "otro",
+ "nicho": "Finanzas personales y biografía",
+ "hook": {
+  "texto_y_visual_0_3s": "Howard Buffett en plano medio con subtítulo afirmando que se rió cuando su padre multimillonario murió sin dejarle un centavo.",
+  "tecnica": "Contradicción provocadora y falso rumor dramático",
+  "por_que_engancha": "Genera shock instantáneo por la supuesta muerte de Warren Buffett y la aparente frialdad del hijo."
+ },
+ "segundo_gancho": "A los 6-9s explica que para comprar un coche usado tuvo que renunciar a tres años de regalos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Bustos parlantes de Howard y clips de Warren Buffett caminando sonriente.",
+   "tecnica_visual": "Cortes rápidos con subtítulos centrales destacados"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 15,
+   "que_se_ve": "Clips de Howard en tractor, Warren hablando y vida familiar modesta.",
+   "tecnica_visual": "Material de archivo contextualizado"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 23,
+   "que_se_ve": "Niños haciendo tareas y casas de suburbio ordinarias.",
+   "tecnica_visual": "Metraje B-roll ilustrativo con ritmo dinámico"
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 33,
+   "que_se_ve": "Granja, vacas y Howard cosechando maíz mientras explica el alquiler que pagaba.",
+   "tecnica_visual": "Narrativa biográfica con saltos temporales"
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 42,
+   "que_se_ve": "Encuentros diplomáticos y Howard en el maizal hablando de la apuesta de peso.",
+   "tecnica_visual": "Contraste visual entre éxito público y lecciones privadas"
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 56,
+   "que_se_ve": "Reuniones con mandatarios mundiales y traspaso simbólico de responsabilidades.",
+   "tecnica_visual": "Crescendo emocional con fotos institucionales y familiares"
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 64,
+   "que_se_ve": "Warren y Howard en eventos públicos; despedida emocional final.",
+   "tecnica_visual": "Conclusión con planos cerrados nostálgicos"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 2.2,
+  "comentario": "Montaje dinámico con cambios de plano cada 1-3 segundos para sostener la narrativa hablada."
+ },
+ "momento_wow": {
+  "segundo": 33,
+  "que_pasa": "Revela que su padre le cobraba más renta de granja si subía de peso y lo tentaba con pasteles."
+ },
+ "cierre": {
+  "tipo": "Emotivo / Tributo",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica blanca con contorno negro",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz",
+  "subtitulos": "Subtítulos centrados en tercio inferior de alta visibilidad"
+ },
+ "color_y_luz": "Color natural y heterogéneo derivado de fragmentos de televisión y noticias de distintas épocas.",
+ "camara_y_transiciones": [
+  "Corte directo continuo",
+  "Encuadres verticales adaptados de fuentes 16:9 con desenfoque o recorte"
+ ],
+ "efectos": [
+  "Desenfoque selectivo para tapar tercios de pantalla",
+  "Gradación rápida de contraste"
+ ],
+ "graficos_y_datos": "Cifras clave mencionadas en audio e impresas en subtítulos ($7,000, 400 acres, $30,000).",
+ "sonido": {
+  "voz": "Voz en off profunda sintetizada o clonada (IA) en primera persona",
+  "musica": "Banda sonora emotiva y suave de cuerdas/piano en segundo plano",
+  "efectos_sonido": [
+   "Ambiente tenue de archivo"
+  ],
+  "mezcla": "Prioridad absoluta a la pista de voz con música sutil de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Narrativa en primera persona sumamente envolvente",
+  "Uso coordinado de archivo histórico real",
+  "Subtitulado limpio y perfectamente sincronizado"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con timestamps usando `useCurrentFrame` y renderizar condicionalmente cada token estilizado."
+  },
+  {
+   "tecnica": "Adaptación de material horizontal a vertical con blur background",
+   "como_hacerlo_en_codigo": "Duplicar el componente `<Video />`: fondo con `filter: blur(20px)` a pantalla completa y vídeo superior contenido con `object-fit: contain`."
+  }
+ ],
+ "idea_para_ALIGN": "Recrear mediante motion graphics una historia sobre educación financiera hereditaria, comparando el 'dinero regalado' contra 'activos trabajados' con gráficos animados de interés compuesto."
+}

@@ -1,0 +1,93 @@
+{
+ "id": "7OEHI-WQRPs",
+ "url": "https://www.youtube.com/shorts/7OEHI-WQRPs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Cuando avisan que ya depositaron el aguinaldo #lamansionvip #hotspanish #humor  #fyp #parati #shorts",
+ "canal": "Los Romero Gutiérrez ",
+ "vistas": 22206,
+ "ratio": 131.4,
+ "duracion_s": 12,
+ "formato": "otro",
+ "nicho": "Humor financiero / Memes de fin de año",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto 'CUANDO AVISAN QUE YA DEPOSITARON EL AGUINALDO' con chica cayéndose violentamente de la cama.",
+  "tecnica": "Humor físico (slapstick) + premisa altamente empática.",
+  "por_que_engancha": "La caída inesperada genera impacto visual instantáneo y risa inmediata."
+ },
+ "segundo_gancho": "La chica se levanta rápidamente del suelo gateando para salir corriendo hacia la puerta.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Chica en la cama cae rodando al suelo de forma aparatosa.",
+   "tecnica_visual": "Plano general fijo de cámara de reality show."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Se levanta del suelo a toda prisa y corre.",
+   "tecnica_visual": "Acción continua en tiempo real."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 12,
+   "que_se_ve": "Abraza a sus compañeros en la puerta entre risas.",
+   "tecnica_visual": "Plano medio-general continuo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 12,
+  "comentario": "Un solo plano secuencia que confía plenamente en la acción física espontánea."
+ },
+ "momento_wow": {
+  "segundo": 2,
+  "que_pasa": "Caída estrepitosa e imprevista de la cama al suelo."
+ },
+ "cierre": {
+  "tipo": "Remate cómico y risas grupales.",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra-bold en mayúsculas, color blanco con borde/sombra negra.",
+  "animacion": "Estática superpuesta en pantalla.",
+  "subtitulos": "Texto formato meme permanente."
+ },
+ "color_y_luz": "Iluminación de plató de televisión/reality show con tonos neutros y contraste medio.",
+ "camara_y_transiciones": [
+  "Cámara fija de seguridad/reality",
+  "Sin transiciones (toma continua)"
+ ],
+ "efectos": [
+  "Overlay de texto de meme centrado"
+ ],
+ "graficos_y_datos": "Texto de meme en la parte central-inferior.",
+ "sonido": {
+  "voz": "Voz y risas ambientales del reality en español.",
+  "musica": "Sin música",
+  "efectos_sonido": [
+   "Golpe seco de la caída",
+   "Risas descontroladas"
+  ],
+  "mezcla": "Audio ambiente directo sin procesar."
+ },
+ "que_lo_hace_premium": [
+  "Espontaneidad y comicidad del momento",
+  "Identificación inmediata del espectador con el concepto del aguinaldo",
+  "Ritmo cómico natural"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Overlay de texto meme persistente",
+   "como_hacerlo_en_codigo": "Crear un <AbsoluteFill> con posición fija, tipografía Impact/Inter 900 y text-shadow intenso sobre el vídeo."
+  },
+  {
+   "tecnica": "Efecto de sacudida de pantalla en el impacto (Screenshake)",
+   "como_hacerlo_en_codigo": "Usar interpolate() con un offset aleatorio basado en el frame exacto de la caída para simular golpe en la cámara."
+  }
+ ],
+ "idea_para_ALIGN": "Animación 2D/3D en Remotion de un personaje recibiendo la notificación de pago e impactando contra el suelo de la emoción al salir corriendo al cajero."
+}

@@ -1,0 +1,121 @@
+{
+ "id": "kf26xrtrt4s",
+ "url": "https://www.youtube.com/shorts/kf26xrtrt4s",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Il vendait du Coca à 6 ans… et il a gagné 100 milliards 🥤💰",
+ "canal": "Bâtisseurs d'Empire",
+ "vistas": 171790,
+ "ratio": 31.2,
+ "duracion_s": 96,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas y biografías de éxito",
+ "hook": {
+  "texto_y_visual_0_3s": "Foto de Warren Buffett con texto gigante de 100 MIL MILLONES DE $.",
+  "tecnica": "Cifra astronómica + rostro célebre.",
+  "por_que_engancha": "Contraste directo entre una fortuna extrema y un origen humilde."
+ },
+ "segundo_gancho": "Revelar que empezó vendiendo botellas de Coca-Cola a los 6 años.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Foto de Warren Buffett y niño cargando botellas.",
+   "tecnica_visual": "Marco flotante y zoom continuo."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 20,
+   "que_se_ve": "Tienda vintage en Omaha, intercambio de monedas y señora en mecedora.",
+   "tecnica_visual": "Ilustración IA animada con movimiento de cámara 2.5D."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 30,
+   "que_se_ve": "Reparto de periódicos en bici y máquinas de pinball en barbería.",
+   "tecnica_visual": "Panorámica horizontal y superposición de texto."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 40,
+   "que_se_ve": "Niño leyendo prensa, firmando impuestos y contando dinero.",
+   "tecnica_visual": "Cortes narrativos rápidos con etiquetas superiores de datos."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 55,
+   "que_se_ve": "Retrato de Benjamin Graham, lectura de libro y puerta de GEICO en la nieve.",
+   "tecnica_visual": "Transición fotográfica a escena cinematográfica."
+  },
+  {
+   "desde_s": 55,
+   "hasta_s": 107,
+   "que_se_ve": "Mano arrugando papel, fábrica textil, rascacielos y embotelladora de Coca-Cola.",
+   "tecnica_visual": "Montaje de crecimiento corporativo con gráficos de ganancia."
+  },
+  {
+   "desde_s": 107,
+   "hasta_s": 136,
+   "que_se_ve": "Buffett anciano escribiendo, vista de rascacielos, su casa modesta y planta en manos.",
+   "tecnica_visual": "Fotografía real vs animación de cierre emotivo con CTA."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 4.3,
+  "comentario": "Constante y dinámico; cambia de plano en cada hito financiero importante."
+ },
+ "momento_wow": {
+  "segundo": 57,
+  "que_pasa": "Se enfada por una diferencia de 12.5 centavos por acción y termina comprando toda la empresa textil."
+ },
+ "cierre": {
+  "tipo": "Lección inspiradora y llamados a la acción",
+  "hace_bucle": false,
+  "cta": "Abónate a Bâtisseurs d'Empire"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra bold con bordes oscuros",
+  "animacion": "Pop-in palabra por palabra en el centro inferior",
+  "subtitulos": "Texto amarillo/blanco resaltado con badges de color según la métrica"
+ },
+ "color_y_luz": "Paleta retro cálida en las recreaciones de infancia, verde/rojo para datos financieros.",
+ "camara_y_transiciones": [
+  "Zoom in lento continuo (Ken Burns)",
+  "Cortes limpios al ritmo de la voz",
+  "Desplazamiento lateral suave"
+ ],
+ "efectos": [
+  "Partículas de polvo flotantes en el fondo",
+  "Efecto de grano de película vintage",
+  "Tarjetas desplegables superpuestas arriba"
+ ],
+ "graficos_y_datos": "Cajas superiores verdes para ingresos/porcentajes positivos y rojas para desfinanciamientos/pérdidas.",
+ "sonido": {
+  "voz": "Narración masculina profesional en francés, tono documental envolvente",
+  "musica": "Fondo orquestal tenso que evoluciona a épico e inspirador",
+  "efectos_sonido": [
+   "Whoosh en apariciones de texto",
+   "Clink de monedas",
+   "Sonido de papel arrugado"
+  ],
+  "mezcla": "Voz principal dominante con música y SFX en plano secundario"
+ },
+ "que_lo_hace_premium": [
+  "Uso de IA generativa consistente para recrear escenas históricas",
+  "Línea gráfica unificada para etiquetas numéricas",
+  "Excelente sincronización de narración y texto"
+ ],
+ "nota_calidad_visual_1_10": 8.8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Badge de métrica superior",
+   "como_hacerlo_en_codigo": "Usar `<AbsoluteFill>` con una caja `div` fija arriba animada con `spring()` en `scale` y `opacity` según el frame del hito."
+  },
+  {
+   "tecnica": "Subtítulos centrados sincronizados",
+   "como_hacerlo_en_codigo": "Importar archivo Whisper JSON y mapear palabras renderizando un `<span>` animado usando `interpolate()` en `scale` según la marca de tiempo exacta."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de 'origen humilde a imperio' para contar la historia del interés compuesto explicando cómo $100 mensuales a los 20 años equivalen a millones en la jubilación."
+}

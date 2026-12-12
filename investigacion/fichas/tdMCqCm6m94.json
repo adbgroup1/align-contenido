@@ -1,0 +1,163 @@
+{
+ "id": "tdMCqCm6m94",
+ "url": "https://www.youtube.com/shorts/tdMCqCm6m94",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "WARREN BUFFETT: convirtió $114 en la mayor fortuna del mundo 😱 #shorts #viral #5207418#warrenbuffett",
+ "canal": "Lo Sabías",
+ "vistas": 513236,
+ "ratio": 135.4,
+ "duracion_s": 146.5,
+ "formato": "otro",
+ "nicho": "Inversiones y biografías financieras",
+ "hook": {
+  "texto_y_visual_0_3s": "Warren Buffett frente a pantallas de bolsa con el texto 'Murió Warren Buffett: El Oráculo de Omaha'.",
+  "tecnica": "Noticia disruptiva de alto impacto emocional / Obituario dramático.",
+  "por_que_engancha": "Genera conmoción instantánea y curiosidad sobre el desenlace y legado de una figura legendaria."
+ },
+ "segundo_gancho": "A los 10s cambia de tono hacia sus orígenes humildes: 'no empieza con miles de millones, empieza con un niño que vendía chicles'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Retrato cinematográfico de Warren Buffett con gráficos financieros al fondo.",
+   "tecnica_visual": "Slow push-in con IA cinemática y gradación cálida corporativa."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 20,
+   "que_se_ve": "Vista aérea cenital de Omaha y el río al atardecer.",
+   "tecnica_visual": "Drone shot generado con IA y paneo vertical descendente."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 30,
+   "que_se_ve": "Niño de época cargando un cajón de botellas de Coca-Cola en un vecindario clásico.",
+   "tecnica_visual": "Plano medio con iluminación dorada y profundidad de campo suave."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 42,
+   "que_se_ve": "Niño revisando cotizaciones en un escritorio vintage con rayos de sol volumétricos.",
+   "tecnica_visual": "Iluminación volumétrica dramática y cámara lenta sutil."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 51,
+   "que_se_ve": "Joven repartiendo periódicos en bicicleta por un suburbio estadounidense clásico.",
+   "tecnica_visual": "Tracking shot lateral y movimiento dinámico de acción."
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 103,
+   "que_se_ve": "Adolescente recolectando monedas de máquinas de pinball en una barbería retro.",
+   "tecnica_visual": "Plano fijo ambiental con encuadre nostálgico."
+  },
+  {
+   "desde_s": 103,
+   "hasta_s": 113,
+   "que_se_ve": "Operarios trabajando en una fábrica textil clásica (origen de Berkshire Hathaway).",
+   "tecnica_visual": "Composición industrial realista con iluminación difusa en niebla."
+  },
+  {
+   "desde_s": 113,
+   "hasta_s": 124,
+   "que_se_ve": "Interior vintage de la chocolatería See's Candies repleta de vitrinas de dulces.",
+   "tecnica_visual": "Perspectiva de un punto de fuga con estética nostálgica años 70."
+  },
+  {
+   "desde_s": 124,
+   "hasta_s": 133,
+   "que_se_ve": "Botellas de Coca-Cola con condensación en primer plano y gráfico de acciones de fondo.",
+   "tecnica_visual": "Bokeh pronunciado y foco selectivo en producto comercial."
+  },
+  {
+   "desde_s": 133,
+   "hasta_s": 144,
+   "que_se_ve": "Interior espacioso de un Apple Store moderno con mesas de exhibición y clientes.",
+   "tecnica_visual": "Gran angular nítido con iluminación blanca minimalista."
+  },
+  {
+   "desde_s": 144,
+   "hasta_s": 153,
+   "que_se_ve": "Anciano con periódico llegando a pie a su modesta casa residencial.",
+   "tecnica_visual": "Toma abierta de época dorada que enfatiza sobriedad y sencillez."
+  },
+  {
+   "desde_s": 153,
+   "hasta_s": 204,
+   "que_se_ve": "Anciano estudiando pilas de documentos y balances en una mesa rústica.",
+   "tecnica_visual": "Luz natural de ventana y atmósfera reflexiva."
+  },
+  {
+   "desde_s": 204,
+   "hasta_s": 214,
+   "que_se_ve": "Buffett y Bill Gates estrechándose la mano sonrientes en una gala benéfica.",
+   "tecnica_visual": "Retrato de eventos formal con iluminación bokeh cálida."
+  },
+  {
+   "desde_s": 214,
+   "hasta_s": 227,
+   "que_se_ve": "Skyline urbano de Omaha transicionando del atardecer al anochecer.",
+   "tecnica_visual": "Timelapse crepuscular con desvanecimiento de luz natural."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 13,
+  "segundos_por_plano_medio": 11.2,
+  "comentario": "Ritmo pausado y narrativo tipo mini-documental; prioriza la inmersión visual y la historia sobre la edición hiperactiva."
+ },
+ "momento_wow": {
+  "segundo": 88,
+  "que_pasa": "La revelación de la escala de compras en Coca-Cola y Apple junto con el contraste de su estilo de vida austero."
+ },
+ "cierre": {
+  "tipo": "Lección filosófica + llamada a la acción en comentarios.",
+  "hace_bucle": false,
+  "cta": "¿Conocías su historia? Cuéntanos abajo."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif condensada, mayúsculas sólidas y compactas.",
+  "animacion": "Aparición instantánea sincronizada palabra por palabra (karaoke).",
+  "subtitulos": "Color blanco con resalte en amarillo para palabras clave y reborde negro para legibilidad."
+ },
+ "color_y_luz": "Gradación cinematográfica cálida y nostálgica (golden hour) en etapas tempranas, contrastando con luz corporativa limpia en el presente.",
+ "camara_y_transiciones": [
+  "Cortes directos limpios",
+  "Suaves zooms y paneos en cada plano",
+  "Tomas aéreas de establecimiento"
+ ],
+ "efectos": [
+  "Luz volumétrica artificial",
+  "Textura de grano cinematográfico",
+  "Resplandor suave en altas luces"
+ ],
+ "graficos_y_datos": "Gráficos de velas financieras integrados en pantallas traseras en escenas clave.",
+ "sonido": {
+  "voz": "Locución profesional masculina profunda, ritmo reflexivo y pausado.",
+  "musica": "Pista orquestal/ambiental nostálgica y emotiva que acompaña el tono documental.",
+  "efectos_sonido": [
+   "Campanadas sutiles",
+   "Ruido ambiental industrial",
+   "Foley de monedas"
+  ],
+  "mezcla": "Voz en primer plano prominente con compresión limpia sobre música de colchón suave."
+ },
+ "que_lo_hace_premium": [
+  "Consistencia estética hiperrealista en los visuales generados",
+  "Narrativa estructurada como epopeya clásica",
+  "Subtitulado limpio y minimalista que no obstruye la composición"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado",
+   "como_hacerlo_en_codigo": "Calcular los timestamps con Whisper, mapear las palabras en React y aplicar color condicional con 'interpolate' según el 'useCurrentFrame()'."
+  },
+  {
+   "tecnica": "Slow Ken Burns en fondos generados",
+   "como_hacerlo_en_codigo": "Envolver la imagen en un contenedor con 'overflow: hidden' y animar 'transform: scale(interpolate(frame, [0, durationInFrames], [1, 1.08]))' con easing cuadrático."
+  }
+ ],
+ "idea_para_ALIGN": "Estructurar historias de inversores bajo la fórmula 'mito dramático + origen humilde + lección contraria a la intuición', reteniendo con composiciones visuales cálidas y ritmo sosegado."
+}

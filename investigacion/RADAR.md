@@ -1,6 +1,6 @@
 # RADAR · lo que funciona fuera ahora
 
-*Lo reescribe Investigación cada noche (GUIA.md, «v5 · 1»). Última: **12 dic 2026, noche**. Base: las 469 fichas de
+*Lo reescribe Investigación cada noche (GUIA.md, «v5 · 1»). Última: **12 dic 2026, noche** (+ ronda de tarde del 12 dic: #1 y #10 reforzados con 7 fichas G). Base: las 469 fichas de
 `investigacion/fichas/` (el sistema arrancó el 19 nov: son las de los últimos 23 días). **Esta noche, 25 fichas nuevas,
 las 25 de Gemini, que vio cada vídeo entero con imagen y sonido** (gemini-3.8-flash y 3.6-flash; ningún 503). Esta
 noche se buscó sobre todo **inversión** (el reparto de Alain, «v5 · 4») y, como pidió el buzón del 10 dic, **quién hace
@@ -43,6 +43,14 @@ de la ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo vist
     Hiro [XDjUtEJLU6Q](https://www.youtube.com/shorts/XDjUtEJLU6Q) 5,7 mil (r 212, español, el discípulo que copió) (G).
   - Sin ficha: So Basicalli hOtyOmBqBXA 431 mil (r 105) · Copper Magpie 3HVWH4bVE0Y 14,8 mil (5 Coca-Colas al día) ·
     Jenkins Animations cEo4iorkMbM 8,6 mil.
+- **Ronda de tarde 12 dic (G, 4 fichas más; la ola sigue y crece):** Daybreak Radio [QKsm_mu_tIQ](https://www.youtube.com/shorts/QKsm_mu_tIQ)
+  **1,9 M (r 71)**: «el hijo sonrió cuando murió» (el ángulo de la herencia: no deja la fortuna a los hijos) · Lo Sabías
+  [tdMCqCm6m94](https://www.youtube.com/shorts/tdMCqCm6m94) **513 mil (r 135), en español**: «convirtió 114 $ en la mayor fortuna»,
+  obituario con origen humilde y cierre con pregunta en comentarios · Lucanne [lqWkcpFU0LE](https://www.youtube.com/shorts/lqWkcpFU0LE)
+  **513 mil (r 112), portugués, nota visual 9**: «por qué el más rico mantuvo su peor inversión», estética de cómic y **bucle**
+  · Bâtisseurs d'Empire [kf26xrtrt4s](https://www.youtube.com/shorts/kf26xrtrt4s) 172 mil (r 31): la rabieta de los 12,5 centavos
+  (Berkshire) como momento wow. Sin ficha: TokohFavoritemu fYPFV0X1MqI **574 mil (r 235)**. **Ya son 15 cuentas en 12 días,
+  en 6 idiomas.** Los ganchos que más rinden hoy: la herencia («no les deja nada a sus hijos») y «su peor inversión».
 - **Gancho de 0–3 s típico:** la paradoja en una frase con las dos cifras enfrentadas (150.000 M$ · casa de 31.500 $), o
   el personaje que habla desde el más allá.
 - **Ritmo visto por Gemini:** 2,4–3,4 s por plano, 40–105 s; los mejores cierran en **bucle** (vuelven a la casa).
@@ -181,6 +189,12 @@ de la ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo vist
   feos, r 126). De antes: El Shrueko [5ipmGeNAoFk](https://www.youtube.com/shorts/5ipmGeNAoFk) «cuando tu vecino organiza la
   posada» **915 mil (r 166)** · La Neta en Monitos [dy6b-F7XX0g](https://www.youtube.com/shorts/dy6b-F7XX0g) (r 453) ·
   [-8AnVRuTUc4](https://www.youtube.com/shorts/-8AnVRuTUc4) (r 215).
+- **Ronda de tarde 12 dic (G):** simonsinfiltro [M8pfKqRvfOA](https://www.youtube.com/shorts/M8pfKqRvfOA) «50 PESOS DE
+  AGUINALDO» **55 mil (r 37), nota visual 9**: el patrón da el sobre del aguinaldo, el remate es un **ladrillo** de regalo
+  (venganza en el s 46) · Ju4nj0_C [ahJ3A1iifkQ](https://www.youtube.com/shorts/ahJ3A1iifkQ) 20 mil (r 50): «ya cayó el
+  aguinaldo» y **la mascota enumera las deudas** en el s 5 · Los Romero [7OEHI-WQRPs](https://www.youtube.com/shorts/7OEHI-WQRPs)
+  22 mil (r 131), 12 s: «cuando avisan que ya depositaron» + caída de la cama (slapstick en el s 2). Mecanismo común: el
+  aguinaldo llega y **algo absurdo se lo quita en segundos**. 13 cuentas.
 - **En ALIGN:** «Nunca digas “me subieron el sueldo” en la cena de Navidad» (#4) · el primo que organiza la posada y cobra
   el doble para la del año que viene. **Publicar antes del 20 y del 24 dic.**
 - **¿Probado?** W51-04 «Partí mi aguinaldo con la familia» (programado el 15 dic).

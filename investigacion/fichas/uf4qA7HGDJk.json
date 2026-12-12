@@ -1,0 +1,86 @@
+{
+ "id": "uf4qA7HGDJk",
+ "url": "https://www.youtube.com/shorts/uf4qA7HGDJk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Buffett seguía llamando a Charlie… aunque ya no estaba 💔 #shorts",
+ "canal": "Million Club Insider",
+ "vistas": 42830,
+ "ratio": 159.8,
+ "duracion_s": 25.5,
+ "formato": "otro",
+ "nicho": "Finanzas e historias de negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Encabezado amarillo 'Buffett seguía llamando a Charlie...' sobre clips de archivo de sus conferencias.",
+  "tecnica": "Nostalgia y enganche emocional rápido.",
+  "por_que_engancha": "Genera empatía inmediata mostrando la vulnerabilidad de una figura legendaria tras la pérdida de su amigo."
+ },
+ "segundo_gancho": "Texto emergente '64 años de amistad' junto al ritmo rápido de Buffett repitiendo el nombre 'Charlie'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 13,
+   "que_se_ve": "Montaje de archivo superponiendo clips de Buffett llamando a Charlie Munger a lo largo de los años.",
+   "tecnica_visual": "Pantalla dividida: archivo arriba e ilustración fija abajo."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 25.5,
+   "que_se_ve": "Clip de la junta reciente donde Buffett confunde a su nuevo compañero con Charlie y reflexiona riendo.",
+   "tecnica_visual": "Subtitulado sincronizado palabra por palabra."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 11,
+  "segundos_por_plano_medio": 2.3,
+  "comentario": "Cortes ultra rápidos al inicio para enfatizar la repetición y clip largo al final para la resolución emocional."
+ },
+ "momento_wow": {
+  "segundo": 14,
+  "que_pasa": "Buffett llama 'Charlie' a Greg Abel por costumbre tras el fallecimiento de Munger."
+ },
+ "cierre": {
+  "tipo": "Emocional sin llamada a la acción.",
+  "hace_bucle": false,
+  "cta": "Ninguna"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa (Amarillo y Blanco).",
+  "animacion": "Aparición emergente estilo Pop.",
+  "subtitulos": "Subtítulos centrados en amarillo y blanco según la voz."
+ },
+ "color_y_luz": "Fondo oscuro enfocado en el video de archivo con la ilustración inferior saturada.",
+ "camara_y_transiciones": [
+  "Corte directo rápido",
+  "Zoom digital leve en clips clave"
+ ],
+ "efectos": [
+  "Blur de fondo para formato vertical",
+  "Superposición de ilustración fija"
+ ],
+ "graficos_y_datos": "Ilustración emotiva fija en la mitad inferior y textos flotantes de contexto.",
+ "sonido": {
+  "voz": "Audio original en inglés de las conferencias de Warren Buffett.",
+  "musica": "Pista emotiva de piano de fondo.",
+  "efectos_sonido": [
+   "Efecto pop para aparición de textos"
+  ],
+  "mezcla": "Voz principal en primer plano con música tenue de acompañamiento."
+ },
+ "que_lo_hace_premium": [
+  "Montaje preciso de audio original",
+  "Estructura narrativa emotiva en menos de 30 segundos"
+ ],
+ "nota_calidad_visual_1_10": 7.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Layout Split Screen vertical con marco Blur",
+   "como_hacerlo_en_codigo": "Crear un contenedor Flex vertical. Usar `<OffthreadVideo>` con estilo `filter: blur()` al fondo y renderizar el clip principal arriba junto a la imagen estática abajo."
+  },
+  {
+   "tecnica": "Secuencia de cortes rápidos de audio",
+   "como_hacerlo_en_codigo": "Anidar múltiples `<Sequence>` consecutivas recortando el frame inicial y final de cada archivo de vídeo usando la prop `from` y `durationInFrames`."
+  }
+ ],
+ "idea_para_ALIGN": "Vídeo animado corto que muestre la historia del 'Interés Compuesto' comparando el hábito diario de dos inversores a lo largo de 50 años en pantalla dividida."
+}

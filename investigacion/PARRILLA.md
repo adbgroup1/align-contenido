@@ -24,7 +24,7 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
 ## Esta semana
 
 ### Dom 13 dic
-- **E-13 · exprés · La bolsa de EE. UU. cayó casi un 3 % en un día: qué es una «corrección» y cada cuánto pasa** · `P1` · inversión: sí · caduca: 19 dic · **para Alain**
+- **E-13 · exprés · La bolsa de EE. UU. cayó casi un 3 % en un día: qué es una «corrección» y cada cuánto pasa** · `P1` · inversión: sí · caduca: 19 dic · **para Alain** · **→ W50-23** (exprés, Investigación de tarde, 12 dic; narrador neutro, no Alain: W50-22 aún sin visto bueno)
   - **Por qué ahora:** el jueves 10 dic 2026 el S&P 500 cayó 2,9 %, el Dow Jones 3,1 % y el Nasdaq 3 %; casi el 95 %
     de las acciones del S&P 500 bajaron y el índice quedó a un 9,9 % de su máximo (AP vía La Nación, [10 dic 2026](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/)).
     Pesan las dudas con la IA y la Fed, que subió tasas el 9 dic ([Forbes Argentina](https://www.forbesargentina.com/money/wall-street-enfrenta-una-nueva-prueba-ia-pierde-impulso-fed-vuelve-inquietar-inversores-n104178)).
@@ -169,3 +169,4 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
 ## Encargados
 - E-1 · La Fed subió las tasas: efecto dominó hasta tu tarjeta · **W50-21** (exprés, Investigación de tarde) · 11 dic
 - E-2 · Nvidia y la concentración del S&P 500 (100 dólares repartidos) · **W50-22** (para Alain · vídeo de prueba; espera el visto bueno de Andrés) · 11 dic
+- E-13 · La bolsa a un pasito de la «corrección» y cada cuánto pasa · **W50-23** (E-X · exprés, Investigación de tarde; Leo, alcancía; regla con línea roja) · 12 dic

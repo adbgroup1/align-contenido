@@ -1,0 +1,104 @@
+{
+ "id": "lqWkcpFU0LE",
+ "url": "https://www.youtube.com/shorts/lqWkcpFU0LE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Por Que O Mais Rico Manteve Seu Pior Investimento 🤔",
+ "canal": "Lucanne",
+ "vistas": 512832,
+ "ratio": 112,
+ "duracion_s": 150,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas Personales / Biografías",
+ "hook": {
+  "texto_y_visual_0_3s": "Warren Buffett rodeado de montañas de oro con el texto 'Ele morre com 160 bilhões'.",
+  "tecnica": "Contraste visual extremo y afirmación contraintuitiva.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre la paradoja entre una riqueza inmensa y una vida aparentemente sencilla."
+ },
+ "segundo_gancho": "La revelación de que vive en una casa de 31.500 dólares, desafiando las expectativas de un multimillonario.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Warren Buffett en una bóveda de monedas.",
+   "tecnica_visual": "Ilustración estilo cómic con profundidad de campo."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 10,
+   "que_se_ve": "Casa sencilla en invierno.",
+   "tecnica_visual": "Transición suave con zoom in."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 22,
+   "que_se_ve": "Flashback de su infancia en la pizarra.",
+   "tecnica_visual": "Transición de barrido (wipe)."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 150,
+   "que_se_ve": "Secuencia narrativa de su vida y lecciones.",
+   "tecnica_visual": "Panorámicas lentas y zooms controlados."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 25,
+  "segundos_por_plano_medio": 6,
+  "comentario": "Ritmo pausado y reflexivo, ideal para storytelling emocional."
+ },
+ "momento_wow": {
+  "segundo": 130,
+  "que_pasa": "El primer plano de su mano revelando las alianzas de boda como su mayor inversión."
+ },
+ "cierre": {
+  "tipo": "Narrativo reflexivo",
+  "hace_bucle": true,
+  "cta": "Ninguna explícita, el bucle invita a la reflexión."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, color blanco con sombra negra.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Centralizados, ocupando el tercio inferior."
+ },
+ "color_y_luz": "Paleta cálida y nostálgica, con iluminación dramática tipo 'golden hour' en interiores.",
+ "camara_y_transiciones": [
+  "Zoom in lento",
+  "Panorámica lateral",
+  "Cortes directos",
+  "Transiciones de fundido a negro"
+ ],
+ "efectos": [
+  "Partículas de nieve",
+  "Brillo en las monedas",
+  "Desenfoque de fondo (bokeh)"
+ ],
+ "graficos_y_datos": "Integración de datos financieros en elementos del entorno (pizarra, papel, balanza).",
+ "sonido": {
+  "voz": "Narración profunda y calmada (AI voice).",
+  "musica": "Piano melancólico y minimalista que aumenta en intensidad.",
+  "efectos_sonido": [
+   "Sonido de monedas",
+   "Viento invernal",
+   "Escritura con lápiz"
+  ],
+  "mezcla": "Voz clara sobre música de fondo con ducking automático."
+ },
+ "que_lo_hace_premium": [
+  "Estilo artístico consistente (cómic narrativo)",
+  "Sincronización perfecta entre audio y visual",
+  "Narrativa emocional que trasciende los datos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Parallax en imágenes estáticas",
+   "como_hacerlo_en_codigo": "Usar `interpolate` para mover capas de imágenes a diferentes velocidades dentro de un `AbsoluteFill`."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con `spring` para la animación de entrada y `useCurrentFrame` para el timing."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie sobre 'El costo de oportunidad de las cosas pequeñas' usando la misma estética de cómic para explicar conceptos financieros complejos."
+}
