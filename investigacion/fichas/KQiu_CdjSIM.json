@@ -1,0 +1,99 @@
+{
+ "id": "KQiu_CdjSIM",
+ "url": "https://www.youtube.com/shorts/KQiu_CdjSIM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Nunca digas «ya comí» en casa de tu mamá 💀 #shorts",
+ "canal": "Casa de Mi Amá",
+ "vistas": 27016,
+ "ratio": 290.5,
+ "duracion_s": 16.9,
+ "formato": "motion sin cara",
+ "nicho": "Comedia / Cultura cotidiana",
+ "hook": {
+  "texto_y_visual_0_3s": "Banner amarillo superior con la regla: 'NUNCA DIGAS «YA COMÍ» EN CASA DE TU MAMÁ' mientras la madre sirve comida gigante.",
+  "tecnica": "Planteamiento de situación hiperrelacionable (insight cultural) con tensión inmediata.",
+  "por_que_engancha": "Activa la memoria emocional colectiva mediante humor cotidiano y personajes caricaturescos."
+ },
+ "segundo_gancho": "La reacción amenazante y desorbitada de la madre al escuchar 'ya comí' (0:04).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4.5,
+   "que_se_ve": "Mesa familiar; la madre le sirve un plato enorme al hijo mientras él intenta rechazarlo.",
+   "tecnica_visual": "Plano medio general 3D estilizado, animación de personajes estilo plasticina/juguete."
+  },
+  {
+   "desde_s": 4.5,
+   "hasta_s": 6.8,
+   "que_se_ve": "Primer plano de la madre abriendo los ojos desmesuradamente e interrogando al hijo.",
+   "tecnica_visual": "Corte a plano cerrado con rotación rápida de cámara y deformación cómica de ojos."
+  },
+  {
+   "desde_s": 6.8,
+   "hasta_s": 10.5,
+   "que_se_ve": "El padre sentado advirtiéndole en secreto que le van a servir el doble.",
+   "tecnica_visual": "Corte a dos personajes (hijo y padre) con sincronización labial estilizada."
+  },
+  {
+   "desde_s": 10.5,
+   "hasta_s": 16.9,
+   "que_se_ve": "Plano general de nuevo; la madre le añade una torre absurda de platos y comida en la boca.",
+   "tecnica_visual": "Acumulación de props y escalado exagerado de comida forzada al personaje."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 4.2,
+  "comentario": "Montaje de comedia situacional con cortes funcionales sincronizados a los remates de diálogo."
+ },
+ "momento_wow": {
+  "segundo": 14,
+  "que_pasa": "La comida se apila grotescamente tapándole la cara al personaje al grito de 'lo de la calle no cuenta'."
+ },
+ "cierre": {
+  "tipo": "Remate visual cómico absurdo",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa con borde negro para subtítulos; titulares en caja amarilla limpia.",
+  "animacion": "Palabra por palabra sincronizada con etiquetas de nombre de personaje en píldoras redondeadas.",
+  "subtitulos": "Subtítulos centrados en zona baja, alto contraste y cambio rápido según habla el personaje."
+ },
+ "color_y_luz": "Paleta saturada y cálida, iluminación difusa sin sombras duras (estilo render toon 3D).",
+ "camara_y_transiciones": [
+  "Cortes directos entre plano medio general y primeros planos de reacción",
+  "Ángulos fijos frontales y diagonales a 45 grados"
+ ],
+ "efectos": [
+  "Animación squash and stretch en cabezas y ojos",
+  "Etiquetas flotantes con nombres de personajes con iconos ('# LA MAMÁ', '# LALO')"
+ ],
+ "graficos_y_datos": "UI superior fija con 'Reglas no escritas' y micro-badges dinámicos para identificar al hablante.",
+ "sonido": {
+  "voz": "Doblaje cómico hiperbólico a tres voces muy diferenciadas.",
+  "musica": "Sin música de fondo dominante para priorizar la inteligibilidad del sketch.",
+  "efectos_sonido": [
+   "Sonidos de impacto y pop para acciones absurdas"
+  ],
+  "mezcla": "Voces secas al frente, compresión alta para claridad máxima en móvil."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes 3D consistente y reconocible",
+  "Expresiones faciales no realistas pero altamente comunicativas",
+  "Etiquetado dinámico del interlocutor que asiste la comprensión"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Speaker Badge dinámico con animación de entrada",
+   "como_hacerlo_en_codigo": "Renderizar un componente `<Badge />` con `spring()` en `scale` y `opacity` condicionado al timestamp del locutor actual."
+  },
+  {
+   "tecnica": "Subtítulos sincronizados palabra a palabra con stroke",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con timing exacto (`startFrame`, `endFrame`), aplicando CSS `-webkit-text-stroke: 4px black` y color dinámico si coincide con el frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato de 'Regla no escrita' para finanzas: 'NUNCA DIGAS «A FIN DE MES EMPIEZO A AHORRAR»' con un personaje recibiendo imprevistos apilados como la comida hasta colapsar financieramente."
+}
