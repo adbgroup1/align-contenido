@@ -1,0 +1,83 @@
+{
+ "id": "HpohmJKtfSA",
+ "url": "https://www.youtube.com/shorts/HpohmJKtfSA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "El autocorrector le cambió un saludo y la sacaron del grupo de la familia 😂📱",
+ "canal": "Rusos Reaccionan",
+ "vistas": 2412050,
+ "ratio": 1.2,
+ "duracion_s": 14,
+ "formato": "otro",
+ "nicho": "Comedia / Reacción viral",
+ "hook": {
+  "texto_y_visual_0_3s": "Banner central: 'Cuando el autocorrector destruye a la familia 😂' con mujer hablando y streamer expectante.",
+  "tecnica": "Curiosidad por conflicto familiar humorístico anticipado.",
+  "por_que_engancha": "Genera intriga inmediata sobre la metedura de pata en WhatsApp."
+ },
+ "segundo_gancho": "Pausa previa a pronunciar la palabra errónea 'víboras' en el segundo 4.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Mujer explicando que la bloquearon del grupo familiar y revelando el error.",
+   "tecnica_visual": "Split-screen estático con titular central divisor."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 14,
+   "que_se_ve": "Aclaración ('quería decir buenas vibras') y estallido de risa del creador arriba.",
+   "tecnica_visual": "Validación emocional mediante carcajada genuina del streamer."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 14,
+  "comentario": "Sin cortes. La retención depende 100% de la narrativa del audio y la reacción."
+ },
+ "momento_wow": {
+  "segundo": 7,
+  "que_pasa": "Remate del chiste y contagio de la carcajada en cámara."
+ },
+ "cierre": {
+  "tipo": "Remate cómico y corte en seco",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold estándar sobre fondo blanco",
+  "animacion": "Estática",
+  "subtitulos": "Sin subtítulos"
+ },
+ "color_y_luz": "Contraste entre iluminación cálida de estudio y luz directa de móvil nocturno.",
+ "camara_y_transiciones": [
+  "Split screen vertical fijo",
+  "Sin transiciones"
+ ],
+ "efectos": [
+  "División de pantalla (layout duo)"
+ ],
+ "graficos_y_datos": "Inexistentes; formato puramente orgánico/reacción.",
+ "sonido": {
+  "voz": "Voz de anécdota en directo y risa fuerte del streamer.",
+  "musica": "Sin música",
+  "efectos_sonido": [],
+  "mezcla": "Audio superpuesto de dos micrófonos sin posproducción."
+ },
+ "que_lo_hace_premium": [
+  "Espontaneidad y autenticidad del contenido",
+  "Efecto de risa contagiosa como acelerador de retención"
+ ],
+ "nota_calidad_visual_1_10": 3,
+ "recetas_remotion": [
+  {
+   "tecnica": "Layout Split-Screen con divisor fijo",
+   "como_hacerlo_en_codigo": "Crear un contenedor Flex vertical con dos componentes <Video/> al 50% de alto y superponer un <div style={{position: 'absolute', top: '50%'}}> para la caja de texto gancho."
+  },
+  {
+   "tecnica": "Sincronización de audio reactivo",
+   "como_hacerlo_en_codigo": "Alinear dos pistas de audio con <Audio /> controlando el volumen con interpolate() para bajar el fondo cuando explota la reacción."
+  }
+ ],
+ "idea_para_ALIGN": "Estructura de reacción split-screen: clip inferior con un pésimo consejo de finanzas de internet y arriba el creador/animación desmontándolo con humor y datos."
+}
