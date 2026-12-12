@@ -10,6 +10,13 @@
 //
 //   node scripts/casting-voces.mjs --n 12 --diseno --aplicar
 //
+// --acento <valor de la Voice Library> (12 dic, v5 · 2): por defecto «mexican». Con «latin american» (latino neutro,
+// el que piden los vídeos desde el 11 dic) cambia la muestra (sin jerga), la nota de Gemini puntúa «neutro» en vez de
+// «mexicano», deja el ranking en ../media/pruebas/casting-<acento>/ y, con --aplicar, pone 4 narradores (2 y 2) en
+// «rotacion» y pasa la rotación mexicana a «rotacion_mexico» (para personajes mexicanos). No toca «personajes».
+//   node scripts/casting-voces.mjs --acento "latin american" --n 12 --aplicar
+//   Valores vistos el 12 dic con language=es: latin american, peninsular, mexican, colombian, argentine, chilean, peruvian…
+//
 // Necesita ELEVENLABS_API_KEY (api.elevenlabs.io) y, para puntuar, GEMINI_API_KEY (generativelanguage.googleapis.com).
 // Si Gemini falla, el ranking queda sin nota y no se aplica nada (lo dice el resumen).
 
@@ -27,6 +34,8 @@ const REPUNTUAR = args.includes("--repuntuar");
 // cuando Voice Design no está disponible (la clave necesita el permiso voice_generation).
 const IDS = args.includes("--ids") ? args[args.indexOf("--ids") + 1].split(",").map((x) => x.split(":")) : null;
 const MODELO = process.env.CASTING_MODELO ?? "eleven_v3";
+const ACENTO = args.includes("--acento") ? args[args.indexOf("--acento") + 1] : "mexican";
+const MX = ACENTO === "mexican";
 const KEY = process.env.ELEVENLABS_API_KEY;
 if (!KEY) throw new Error("Falta ELEVENLABS_API_KEY.");
 const API = "https://api.elevenlabs.io";
@@ -35,10 +44,16 @@ const GEMINI = process.env.GEMINI_API_KEY;
 const GEMINI_MODEL = process.env.GEMINI_MODEL ?? "gemini-3.8-flash";
 
 // Muestra: coloquial, con chiste, cambio de tono y etiquetas de actuación (v3). Igual para todas.
-const MUESTRA =
+const MUESTRA_MX =
   "[excited] ¡No manches, ya cayó la quincena! [laughs] … [sarcastic] Y para el martes ya ando bien bruja, contando moneditas para el camión. " +
   "[sighs] Neta, no es que gane poquito, es que la lana se me va en puro antojito. " +
   "[mischievously] Ahorita te digo el truco… pero no le digas a mi mamá.";
+// Neutra (v5 · 2): sin jerga de ningún país, con el mismo humor y cambios de tono.
+const MUESTRA_NEUTRA =
+  "[excited] ¡Por fin llegó el día de pago! [laughs] … [sarcastic] Y para el martes ya estoy contando monedas para el autobús. " +
+  "[sighs] En serio, no es que gane poco, es que el dinero se me va en antojos. " +
+  "[mischievously] Ahora te cuento el truco… pero que no se entere mi mamá.";
+const MUESTRA = MX ? MUESTRA_MX : MUESTRA_NEUTRA;
 const sinEtiquetas = (x) => x.replace(/\[[^\]]*\]\s*/g, "");
 
 const MALAS = /(corporate|narrat|audiobook|news|call ?center|contact center|documentar|meditat|calm|elegant|ivr|e-?learning|commercial|professional)/i;
@@ -57,13 +72,20 @@ const buscar = async (params) => {
 };
 
 // 1 · Candidatas, de más a menos filtro
-const pasos = [
+const pasosMx = [
   { language: "es", accent: "mexican", locale: "es-MX", age: "young", use_cases: ["characters_animation", "social_media", "conversational"], sort: "trending" },
   { language: "es", accent: "mexican", age: "young", sort: "trending" },
   { language: "es", accent: "mexican", sort: "trending" },
   { language: "es", search: "chilango" },
   { language: "es", search: "mexicano joven" },
 ];
+const pasosOtro = [
+  { language: "es", accent: ACENTO, age: "young", use_cases: ["characters_animation", "social_media", "conversational"], sort: "trending" },
+  { language: "es", accent: ACENTO, age: "young", sort: "trending" },
+  { language: "es", accent: ACENTO, sort: "trending" },
+  { language: "es", accent: ACENTO, sort: "cloned_by_count" },
+];
+const pasos = MX ? pasosMx : pasosOtro;
 const vistos = new Set();
 let cand = [];
 for (const p of REPUNTUAR || IDS ? [] : pasos) {
@@ -73,7 +95,7 @@ for (const p of REPUNTUAR || IDS ? [] : pasos) {
     const texto = `${v.name} ${v.description ?? ""} ${v.descriptive ?? ""} ${v.use_case ?? ""} ${v.category ?? ""}`;
     if (MALAS.test(texto)) continue;
     // 27 nov: las búsquedas por texto traían voces en inglés o indonesio; solo español con acento mexicano
-    if (v.language !== "es" || (v.accent && v.accent !== "mexican")) continue;
+    if (v.language !== "es" || (v.accent && v.accent !== ACENTO)) continue;
     cand.push({ fuente: "biblioteca", id: v.voice_id, owner: v.public_owner_id, nombre: v.name, genero: v.gender, edad: v.age, uso: v.use_case, acento_biblioteca: v.accent, descripcion: (v.description ?? "").slice(0, 160) });
   }
   if (cand.length >= N * 2) break;
@@ -110,9 +132,10 @@ const disenar = async (d) => {
   return j.previews ?? [];
 };
 
-const dir = "../media/pruebas/casting";
+const sufijo = MX ? "" : `-${ACENTO.replace(/\s+/g, "-")}`;
+const dir = `../media/pruebas/casting${sufijo}`;
 mkdirSync(dir, { recursive: true });
-const raw = "https://raw.githubusercontent.com/adbgroup1/align-contenido/main/media/pruebas/casting";
+const raw = `https://raw.githubusercontent.com/adbgroup1/align-contenido/main/media/pruebas/casting${sufijo}`;
 
 const tts = async (id, modelo = MODELO) => {
   const v3 = /v3|v4/.test(modelo);
@@ -126,18 +149,27 @@ const tts = async (id, modelo = MODELO) => {
   return { audio: Buffer.from(j.audio_base64, "base64"), alignment: !!(j.alignment ?? j.normalized_alignment) };
 };
 const anadir = (v) =>
-  fetch(`${API}/v1/voices/add/${v.owner}/${v.id}`, { method: "POST", headers: H, body: JSON.stringify({ new_name: `ALIGN MX · ${v.nombre}`.slice(0, 60) }) });
+  fetch(`${API}/v1/voices/add/${v.owner}/${v.id}`, { method: "POST", headers: H, body: JSON.stringify({ new_name: `ALIGN ${MX ? "MX" : "LAT"} · ${v.nombre}`.slice(0, 60) }) });
 
 // 4 · Gemini escucha y puntúa
 const puntuar = async (buf) => {
   if (!GEMINI) return null;
-  const prompt =
+  const promptNeutro =
+    "Eres director de casting para una marca de finanzas que publica reels para todo el público hispanohablante de América (22 a 35 años). " +
+    "Escucha esta voz en off para reels de humor sobre dinero. Puntúa de 1 a 10, con criterio duro: " +
+    "acento (¿suena a español latino NEUTRO, que un mexicano, un colombiano y un argentino sentirían cercano y de ningún país en concreto? " +
+    "Baja la nota si se nota claramente mexicana, argentina, caribeña, chilena o de España), " +
+    "coloquial (¿suena a una persona real hablando y no a locutor, comercial o call center?), " +
+    "gracia (¿transmite humor, actitud, cambios de tono?), claridad (¿se entiende todo?), " +
+    "y edad_aparente (número). Devuelve SOLO JSON: {\"acento\":n,\"coloquial\":n,\"gracia\":n,\"claridad\":n,\"edad_aparente\":n,\"genero\":\"hombre|mujer\",\"pais_que_suena\":\"…\",\"rol_ideal\":\"narrador|narradora|otro\",\"comentario\":\"una línea\"}";
+  const promptMx =
     "Eres director de casting en Ciudad de México. Escucha esta voz en off para reels de humor sobre dinero dirigidos a mexicanos de 22 a 35 años. " +
     "Puntúa de 1 a 10, con criterio duro (un 8 es una voz que un chilango juraría que es de CDMX): " +
     "acento (¿suena claramente mexicano, de CDMX o del centro, y no latino neutro, español ni caribeño?), " +
     "coloquial (¿suena a un cuate hablando y no a locutor, comercial o call center?), " +
     "gracia (¿transmite humor, actitud, cambios de tono?), claridad (¿se entiende todo?), " +
     "y edad_aparente (número). Devuelve SOLO JSON: {\"acento\":n,\"coloquial\":n,\"gracia\":n,\"claridad\":n,\"edad_aparente\":n,\"genero\":\"hombre|mujer\",\"rol_ideal\":\"narrador|narradora|mama|abuelita|compa|tia|villano|otro\",\"comentario\":\"una línea\"}";
+  const prompt = MX ? promptMx : promptNeutro;
   for (let intento = 0; intento < 3; intento++) {
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI}`, {
       method: "POST",
@@ -167,12 +199,12 @@ if (IDS) {
   // busca cada voz en la biblioteca (por su nombre no se puede: se pide la página de voces mexicanas y se filtra)
   const todas = [];
   for (const p of [{ gender: "male" }, { gender: "female" }, { gender: "male", sort: "cloned_by_count" }, { gender: "female", sort: "cloned_by_count" }, { gender: "female", age: "old" }, { gender: "male", age: "old" }, { gender: "female", age: "middle_aged" }, { gender: "male", age: "middle_aged" }])
-    todas.push(...(await buscar({ language: "es", accent: "mexican", ...p })));
+    todas.push(...(await buscar({ language: "es", accent: ACENTO, ...p })));
   for (const [id, rol] of IDS) {
     if (filas.some((f) => f.id === id)) continue;
     const v = todas.find((x) => x.voice_id === id);
     if (!v) {
-      console.warn(`${id}: no está en la Voice Library (español, acento mexicano)`);
+      console.warn(`${id}: no está en la Voice Library (español, acento ${ACENTO})`);
       continue;
     }
     elegidas.push({ fuente: "biblioteca", rol, id, owner: v.public_owner_id, nombre: v.name, genero: v.gender, edad: v.age, uso: v.use_case, acento_biblioteca: v.accent, descripcion: (v.description ?? "").slice(0, 160) });
@@ -181,7 +213,7 @@ if (IDS) {
 if (REPUNTUAR) {
   for (const f of filas) {
     if (f.nota || !existsSync(`${dir}/${f.archivo}`)) continue;
-    if (f.acento_biblioteca && f.acento_biblioteca !== "mexican") continue; // no entran igualmente: no gasto cuota
+    if (f.acento_biblioteca && f.acento_biblioteca !== ACENTO) continue; // no entran igualmente: no gasto cuota
     f.modelo_nota = GEMINI_MODEL;
     f.nota = await puntuar(readFileSync(`${dir}/${f.archivo}`));
     console.log(`${f.nombre}: ${f.nota ? `acento ${f.nota.acento}, coloquial ${f.nota.coloquial}, gracia ${f.nota.gracia}` : "sin nota"}`);
@@ -191,7 +223,9 @@ const slug = (s) => s.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-")
 
 const base = IDS ? filas.length : 0; // con --ids, los archivos nuevos siguen la numeración de casting.json
 for (const [i, v] of elegidas.entries()) {
-  let r = await tts(v.id);
+  const previo = `${dir}/${String(i + 1 + base).padStart(2, "0")}-${slug(v.nombre)}.mp3`;
+  // si la muestra ya está (una pasada anterior cortada), no se gasta otra vez ElevenLabs
+  let r = existsSync(previo) && !IDS ? { audio: readFileSync(previo), alignment: null } : await tts(v.id);
   if (r.error && v.owner) {
     await anadir(v);
     r = await tts(v.id);
@@ -204,10 +238,11 @@ for (const [i, v] of elegidas.entries()) {
   writeFileSync(`${dir}/${archivo}`, r.audio);
   const nota = await puntuar(r.audio);
   filas.push({ ...v, archivo, alignment: r.alignment, nota });
+  writeFileSync(`${dir}/progreso.json`, JSON.stringify(filas, null, 1)); // por si la sesión se corta
   console.log(`${v.nombre}: ${nota ? `acento ${nota.acento}, coloquial ${nota.coloquial}, gracia ${nota.gracia}` : "sin nota"}`);
 }
 
-if (DISENO && !REPUNTUAR && !IDS) {
+if (DISENO && MX && !REPUNTUAR && !IDS) {
   for (const d of DISENOS) {
     const previews = await disenar(d);
     if (!previews) continue;
@@ -226,7 +261,7 @@ const total = (f) => (f.nota ? f.nota.acento * 0.4 + f.nota.coloquial * 0.3 + f.
 filas.sort((a, b) => total(b) - total(a));
 writeFileSync(`${dir}/casting.json`, JSON.stringify({ fecha: new Date().toISOString(), modelo: MODELO, muestra: MUESTRA, filas }, null, 1));
 const md = [
-  "# Casting de voces mexicanas",
+  MX ? "# Casting de voces mexicanas" : `# Casting de voces (${ACENTO})`,
   "",
   `*${new Date().toISOString().slice(0, 10)} · modelo ${MODELO} · nota de Gemini (${GEMINI_MODEL}) escuchando (acento 40 %, coloquial 30 %, gracia 20 %, claridad 10 %)*`,
   "",
@@ -251,7 +286,30 @@ if (APLICAR) {
   }
   // 27 nov: Gemini dio 9 de acento «chilango» a una voz de España de control, así que su nota sola no basta: además
   // la voz tiene que estar etiquetada con acento mexicano en la biblioteca (o ser un diseño a medida mexicano).
-  const buenas = filas.filter((f) => f.nota && f.nota.acento >= 7 && f.nota.claridad >= 6 && (f.fuente === "diseno" || f.acento_biblioteca === "mexican"));
+  const buenas = filas.filter((f) => f.nota && f.nota.acento >= 7 && f.nota.claridad >= 6 && (f.fuente === "diseno" || f.acento_biblioteca === ACENTO));
+  if (!MX) {
+    // Neutro: 4 narradores, 2 y 2 (por nota), sin tocar personajes. La rotación mexicana pasa a rotacion_mexico.
+    const voces = JSON.parse(readFileSync("voces.json", "utf8"));
+    const genero = (f) => (f.genero === "male" || f.nota.genero === "hombre" ? "male" : "female");
+    const narr = [...buenas.filter((f) => genero(f) === "male").slice(0, 2), ...buenas.filter((f) => genero(f) === "female").slice(0, 2)]
+      .sort((a, b) => total(b) - total(a))
+      .map((f) => ({ id: f.id, nombre: f.nombre, genero: genero(f), nota: Number(total(f).toFixed(1)), acento: ACENTO }));
+    if (narr.length < 2) {
+      console.log(`Solo ${narr.length} voces con acento ≥ 7: no cambio la rotación.`);
+      process.exit(0);
+    }
+    if (!voces.rotacion_mexico) {
+      voces.rotacion_mexico = voces.rotacion;
+      voces.en_prueba_mexico = voces.en_prueba;
+    }
+    voces.rotacion = narr.map((x) => x.id);
+    voces.principal = { id: narr[0].id, nombre: narr[0].nombre, ganadora: false };
+    voces.en_prueba = narr;
+    voces.casting = `media/pruebas/casting${sufijo}/RANKING.md (${new Date().toISOString().slice(0, 10)})`;
+    writeFileSync("voces.json", JSON.stringify(voces, null, 1) + "\n");
+    console.log(`voces.json: rotación ${narr.map((x) => x.nombre).join(", ")}; la mexicana queda en rotacion_mexico.`);
+    process.exit(0);
+  }
   // guarda las voces diseñadas buenas (ocupan hueco: solo la mejor de cada rol)
   const guardar = async (f) => {
     if (f.fuente !== "diseno") return f.id;
