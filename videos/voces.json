@@ -1,15 +1,15 @@
 {
- "nota": "Voz de ALIGN para México. La decide el bucle (hipótesis H6), no Andrés: voz.mjs reparte los vídeos entre las voces de «rotacion» (la menos usada primero) y apunta cada una en «asignadas». Resultados compara las voces y, cuando una gana con datos, la pone en «principal» con ganadora: true y recorta la rotación. Los IDs de ElevenLabs no son secretos.",
+ "nota": "Voz de ALIGN (v5 · 2, 12 dic: español latino neutro). voz.mjs reparte los vídeos entre las voces de «rotacion» (4 narradores con acento latin american de la Voice Library, 2 y 2, casting del 12 dic puntuado por Gemini en «neutro») y apunta cada una en «asignadas». «rotacion_mexico» guarda las 4 mexicanas anteriores para personajes o guiones con público mexicano (el guion pide la voz con \"voz\": <id> en su guion.json). Resultados compara las voces (H68) y, cuando una gana con datos, la pone en «principal» con ganadora: true. Los IDs de ElevenLabs no son secretos.",
  "principal": {
-  "id": "ewn5JTa3lNPY8QVuZJi6",
-  "nombre": "Ana Sofía-Conversational",
+  "id": "U9TSK9KHMlMU2qkeXlQP",
+  "nombre": "Brian - Social Media",
   "ganadora": false
  },
  "rotacion": [
-  "ewn5JTa3lNPY8QVuZJi6",
-  "YKUjKbMlejgvkOZlnnvt",
-  "HxRDsm0E8jdUUrG0lqbK",
-  "j7e3J6ksqsziQcIGyAWI"
+  "U9TSK9KHMlMU2qkeXlQP",
+  "tomkxGQGz4b1kE0EM722",
+  "JddqVF50ZSIR7SRbJE6u",
+  "ajOR9IDAaubDK5qtLUqQ"
  ],
  "asignadas": {
   "W49-07": "9Godp7dNohUvXk6qp0gS",
@@ -61,34 +61,38 @@
  },
  "en_prueba": [
   {
-   "id": "ewn5JTa3lNPY8QVuZJi6",
-   "nombre": "Ana Sofía-Conversational",
-   "genero": "female",
-   "nota": 9.4
-  },
-  {
-   "id": "YKUjKbMlejgvkOZlnnvt",
-   "nombre": "Alejandro Ballesteros-Warm and Joyful",
+   "id": "U9TSK9KHMlMU2qkeXlQP",
+   "nombre": "Brian - Social Media",
    "genero": "male",
-   "nota": 8.9
+   "nota": 8.6,
+   "acento": "latin american"
   },
   {
-   "id": "HxRDsm0E8jdUUrG0lqbK",
-   "nombre": "Javi - Social Media",
+   "id": "tomkxGQGz4b1kE0EM722",
+   "nombre": "Mario - Animated and chatty",
    "genero": "male",
-   "nota": 8.9
+   "nota": 8.4,
+   "acento": "latin american"
   },
   {
-   "id": "j7e3J6ksqsziQcIGyAWI",
-   "nombre": "Valentina - Energetic and Radiant",
+   "id": "JddqVF50ZSIR7SRbJE6u",
+   "nombre": "Valeria - Casual, Friendly and Chatty",
    "genero": "female",
-   "nota": 8.9
+   "nota": 8.4,
+   "acento": "latin american"
+  },
+  {
+   "id": "ajOR9IDAaubDK5qtLUqQ",
+   "nombre": "Daniela - Warm, Clear and Positive",
+   "genero": "female",
+   "nota": 7.8,
+   "acento": "latin american"
   }
  ],
  "descartadas": [
   {
    "id": "htFfPSZGJwjBv1CL0aMD",
-   "motivo": "acento latino neutro, no mexicano"
+   "motivo": "descartada el 27 nov por «latino neutro»; el 11 dic narró W50-21 mientras llegaba el casting neutro. No entró en el del 12 dic (no salió entre las 12 candidatas latin american)"
   },
   {
    "id": "m7yTemJqdIqrcNleANfX",
@@ -148,6 +152,38 @@
   }
  },
  "modelo": "eleven_v3",
- "casting": "media/pruebas/casting/RANKING.md (2026-11-27)",
- "nota_casting": "27 nov: Gemini puntúa casi todo con 9 de acento (incluida una voz de España de control), así que su nota no distingue bien. Solo entran voces etiquetadas con acento mexicano en la Voice Library. Andrés tiene la última palabra al oírlas (RANKING.md)."
+ "casting": "media/pruebas/casting-latin-american/RANKING.md (2026-12-12)",
+ "nota_casting": "12 dic: casting neutro (latin american) en media/pruebas/casting-latin-american/RANKING.md. 27 nov: Gemini puntuaba casi todo con 9 de acento, así que solo entran voces etiquetadas con el acento buscado en la Voice Library.",
+ "rotacion_mexico": [
+  "ewn5JTa3lNPY8QVuZJi6",
+  "YKUjKbMlejgvkOZlnnvt",
+  "HxRDsm0E8jdUUrG0lqbK",
+  "j7e3J6ksqsziQcIGyAWI"
+ ],
+ "en_prueba_mexico": [
+  {
+   "id": "ewn5JTa3lNPY8QVuZJi6",
+   "nombre": "Ana Sofía-Conversational",
+   "genero": "female",
+   "nota": 9.4
+  },
+  {
+   "id": "YKUjKbMlejgvkOZlnnvt",
+   "nombre": "Alejandro Ballesteros-Warm and Joyful",
+   "genero": "male",
+   "nota": 8.9
+  },
+  {
+   "id": "HxRDsm0E8jdUUrG0lqbK",
+   "nombre": "Javi - Social Media",
+   "genero": "male",
+   "nota": 8.9
+  },
+  {
+   "id": "j7e3J6ksqsziQcIGyAWI",
+   "nombre": "Valentina - Energetic and Radiant",
+   "genero": "female",
+   "nota": 8.9
+  }
+ ]
 }

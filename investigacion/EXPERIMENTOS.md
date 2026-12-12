@@ -41,6 +41,12 @@
   y ganan seguidores más que los del narrador anónimo con el mismo pilar. Arranque: ~3 de cada 7. Si gana, sube.
   - Primera prueba: **W50-22** (11 dic, E-2, «100 dólares en el S&P 500», 8 piezas + progreso «PARTE 1·2·3»). Renderizado; **no se publica hasta el visto bueno de Andrés**.
 
+- **H68 · Voz latina neutra (12 dic, casting de Producción, buzón de Andrés del 11 dic):** los narradores con acento
+  latino neutro retienen (% que pasa de 3 s, tiempo visto) igual o más que las 4 mexicanas de antes, y entre ellos gana
+  uno con ≥3 vídeos y +15 %. Rotación nueva en `videos/voces.json`: Brian (8,6), Mario (8,4), Valeria «Casual» (8,4) y
+  Daniela «Warm» (7,8), 2 y 2 (ranking en `media/pruebas/casting-latin-american/RANKING.md`). Las mexicanas pasan a
+  `rotacion_mexico` para personajes o guiones con público mexicano. Cruza con H60. Alain (H65) va aparte.
+
 ### Abiertas el 12 dic (Investigación, ronda nocturna: 25 fichas de Gemini)
 - **H66 · La serie por plantilla, no por continuación:** un vídeo nuevo con el **mismo cartel fijo arriba** («NUNCA
   DIGAS…») y una **regla nueva y cerrada** (que se entiende sin haber visto los anteriores) supera a la «parte 3» de la
