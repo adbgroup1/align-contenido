@@ -1,0 +1,547 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "U9TSK9KHMlMU2qkeXlQP + tomkxGQGz4b1kE0EM722",
+ "reparto": {
+  "narrador": "narrador",
+  "leo": "tomkxGQGz4b1kE0EM722"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "La bolsa de Estados Unidos está a un pasito de una palabra que asusta.",
+   "archivo": "hook.mp3",
+   "segundos": 4.04898,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0.147,
+     "fin": 0.16
+    },
+    {
+     "t": "bolsa",
+     "inicio": 0.208,
+     "fin": 0.48
+    },
+    {
+     "t": "de",
+     "inicio": 0.507,
+     "fin": 0.56
+    },
+    {
+     "t": "Estados",
+     "inicio": 0.61,
+     "fin": 0.96
+    },
+    {
+     "t": "Unidos",
+     "inicio": 1.029,
+     "fin": 1.44
+    },
+    {
+     "t": "está",
+     "inicio": 1.52,
+     "fin": 1.84
+    },
+    {
+     "t": "a",
+     "inicio": 1.86,
+     "fin": 1.88
+    },
+    {
+     "t": "un",
+     "inicio": 1.893,
+     "fin": 1.92
+    },
+    {
+     "t": "pasito",
+     "inicio": 2.02,
+     "fin": 2.56
+    },
+    {
+     "t": "de",
+     "inicio": 2.587,
+     "fin": 2.64
+    },
+    {
+     "t": "una",
+     "inicio": 2.68,
+     "fin": 2.8
+    },
+    {
+     "t": "palabra",
+     "inicio": 2.86,
+     "fin": 3.28
+    },
+    {
+     "t": "que",
+     "inicio": 3.3,
+     "fin": 3.36
+    },
+    {
+     "t": "asusta.",
+     "inicio": 3.44,
+     "fin": 4
+    }
+   ]
+  },
+  {
+   "id": "jueves",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "El jueves cayó casi tres por ciento en un día. ¿Qué palabra es… y cada cuánto pasa?",
+   "archivo": "jueves.mp3",
+   "segundos": 5.250612,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "jueves",
+     "inicio": 0.14,
+     "fin": 0.48
+    },
+    {
+     "t": "cayó",
+     "inicio": 0.52,
+     "fin": 0.72
+    },
+    {
+     "t": "casi",
+     "inicio": 0.784,
+     "fin": 1.04
+    },
+    {
+     "t": "tres",
+     "inicio": 1.088,
+     "fin": 1.28
+    },
+    {
+     "t": "por",
+     "inicio": 1.34,
+     "fin": 1.52
+    },
+    {
+     "t": "ciento",
+     "inicio": 1.56,
+     "fin": 1.84
+    },
+    {
+     "t": "en",
+     "inicio": 1.867,
+     "fin": 1.92
+    },
+    {
+     "t": "un",
+     "inicio": 1.973,
+     "fin": 2.08
+    },
+    {
+     "t": "día.",
+     "inicio": 2.14,
+     "fin": 2.4
+    },
+    {
+     "t": "¿Qué",
+     "inicio": 2.68,
+     "fin": 3.04
+    },
+    {
+     "t": "palabra",
+     "inicio": 3.09,
+     "fin": 3.44
+    },
+    {
+     "t": "es…",
+     "inicio": 3.52,
+     "fin": 3.76
+    },
+    {
+     "t": "y",
+     "inicio": 4,
+     "fin": 4.24
+    },
+    {
+     "t": "cada",
+     "inicio": 4.288,
+     "fin": 4.48
+    },
+    {
+     "t": "cuánto",
+     "inicio": 4.507,
+     "fin": 4.92
+    },
+    {
+     "t": "pasa?",
+     "inicio": 4.96,
+     "fin": 5.2
+    }
+   ]
+  },
+  {
+   "id": "quiebra",
+   "personaje": "leo",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Quiebra? ¿El apocalipsis?",
+   "archivo": "quiebra.mp3",
+   "segundos": 2.586122,
+   "palabras": [
+    {
+     "t": "¿Quiebra?",
+     "inicio": 0.36,
+     "fin": 0.96
+    },
+    {
+     "t": "¿El",
+     "inicio": 1.2,
+     "fin": 1.52
+    },
+    {
+     "t": "apocalipsis?",
+     "inicio": 1.6,
+     "fin": 2.56
+    }
+   ]
+  },
+  {
+   "id": "correccion",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Corrección: caer un diez por ciento desde el máximo. Con veinte, ya se llama mercado bajista.",
+   "archivo": "correccion.mp3",
+   "segundos": 5.407347,
+   "palabras": [
+    {
+     "t": "Corrección:",
+     "inicio": 0.14,
+     "fin": 0.64
+    },
+    {
+     "t": "caer",
+     "inicio": 0.773,
+     "fin": 1.12
+    },
+    {
+     "t": "un",
+     "inicio": 1.147,
+     "fin": 1.2
+    },
+    {
+     "t": "diez",
+     "inicio": 1.24,
+     "fin": 1.48
+    },
+    {
+     "t": "por",
+     "inicio": 1.51,
+     "fin": 1.6
+    },
+    {
+     "t": "ciento",
+     "inicio": 1.68,
+     "fin": 2
+    },
+    {
+     "t": "desde",
+     "inicio": 2.04,
+     "fin": 2.24
+    },
+    {
+     "t": "el",
+     "inicio": 2.267,
+     "fin": 2.32
+    },
+    {
+     "t": "máximo.",
+     "inicio": 2.389,
+     "fin": 3.04
+    },
+    {
+     "t": "Con",
+     "inicio": 3.1,
+     "fin": 3.28
+    },
+    {
+     "t": "veinte,",
+     "inicio": 3.333,
+     "fin": 3.601
+    },
+    {
+     "t": "ya",
+     "inicio": 3.707,
+     "fin": 3.92
+    },
+    {
+     "t": "se",
+     "inicio": 3.973,
+     "fin": 4.08
+    },
+    {
+     "t": "llama",
+     "inicio": 4.12,
+     "fin": 4.32
+    },
+    {
+     "t": "mercado",
+     "inicio": 4.37,
+     "fin": 4.72
+    },
+    {
+     "t": "bajista.",
+     "inicio": 4.78,
+     "fin": 5.36
+    }
+   ]
+  },
+  {
+   "id": "cuanto",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Pero lo raro no es la palabra. Es cada cuánto pasa.",
+   "archivo": "cuanto.mp3",
+   "segundos": 3.709388,
+   "palabras": [
+    {
+     "t": "Pero",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "lo",
+     "inicio": 0.213,
+     "fin": 0.32
+    },
+    {
+     "t": "raro",
+     "inicio": 0.36,
+     "fin": 0.64
+    },
+    {
+     "t": "no",
+     "inicio": 0.693,
+     "fin": 0.8
+    },
+    {
+     "t": "es",
+     "inicio": 0.853,
+     "fin": 0.96
+    },
+    {
+     "t": "la",
+     "inicio": 1.013,
+     "fin": 1.12
+    },
+    {
+     "t": "palabra.",
+     "inicio": 1.17,
+     "fin": 1.6
+    },
+    {
+     "t": "Es",
+     "inicio": 1.813,
+     "fin": 2.24
+    },
+    {
+     "t": "cada",
+     "inicio": 2.304,
+     "fin": 2.56
+    },
+    {
+     "t": "cuánto",
+     "inicio": 2.64,
+     "fin": 3.12
+    },
+    {
+     "t": "pasa.",
+     "inicio": 3.216,
+     "fin": 3.68
+    }
+   ]
+  },
+  {
+   "id": "promedio",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "En promedio, una caída así cada año y medio, desde mil novecientos cincuenta y cuatro.",
+   "archivo": "promedio.mp3",
+   "segundos": 4.04898,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0.069,
+     "fin": 0.08
+    },
+    {
+     "t": "promedio,",
+     "inicio": 0.128,
+     "fin": 0.56
+    },
+    {
+     "t": "una",
+     "inicio": 0.58,
+     "fin": 0.64
+    },
+    {
+     "t": "caída",
+     "inicio": 0.693,
+     "fin": 0.88
+    },
+    {
+     "t": "así",
+     "inicio": 0.96,
+     "fin": 1.2
+    },
+    {
+     "t": "cada",
+     "inicio": 1.264,
+     "fin": 1.52
+    },
+    {
+     "t": "año",
+     "inicio": 1.56,
+     "fin": 1.68
+    },
+    {
+     "t": "y",
+     "inicio": 1.72,
+     "fin": 1.76
+    },
+    {
+     "t": "medio,",
+     "inicio": 1.827,
+     "fin": 2.24
+    },
+    {
+     "t": "desde",
+     "inicio": 2.28,
+     "fin": 2.48
+    },
+    {
+     "t": "mil",
+     "inicio": 2.52,
+     "fin": 2.64
+    },
+    {
+     "t": "novecientos",
+     "inicio": 2.693,
+     "fin": 3.2
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 3.24,
+     "fin": 3.52
+    },
+    {
+     "t": "y",
+     "inicio": 3.56,
+     "fin": 3.6
+    },
+    {
+     "t": "cuatro.",
+     "inicio": 3.634,
+     "fin": 4
+    }
+   ]
+  },
+  {
+   "id": "normal",
+   "personaje": "leo",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿O sea que es… normal?",
+   "archivo": "normal.mp3",
+   "segundos": 3.160816,
+   "palabras": [
+    {
+     "t": "¿O",
+     "inicio": 0.5,
+     "fin": 0.68
+    },
+    {
+     "t": "sea",
+     "inicio": 0.71,
+     "fin": 0.8
+    },
+    {
+     "t": "que",
+     "inicio": 0.86,
+     "fin": 1.04
+    },
+    {
+     "t": "es…",
+     "inicio": 1.12,
+     "fin": 1.36
+    },
+    {
+     "t": "normal?",
+     "inicio": 1.52,
+     "fin": 3.12
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Normal… no es lo mismo que agradable.",
+   "archivo": "remate.mp3",
+   "segundos": 2.272653,
+   "palabras": [
+    {
+     "t": "Normal…",
+     "inicio": 0,
+     "fin": 0.56
+    },
+    {
+     "t": "no",
+     "inicio": 0.667,
+     "fin": 0.88
+    },
+    {
+     "t": "es",
+     "inicio": 0.933,
+     "fin": 1.04
+    },
+    {
+     "t": "lo",
+     "inicio": 1.067,
+     "fin": 1.12
+    },
+    {
+     "t": "mismo",
+     "inicio": 1.173,
+     "fin": 1.44
+    },
+    {
+     "t": "que",
+     "inicio": 1.46,
+     "fin": 1.52
+    },
+    {
+     "t": "agradable.",
+     "inicio": 1.56,
+     "fin": 2.24
+    }
+   ]
+  }
+ ]
+}

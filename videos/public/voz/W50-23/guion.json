@@ -1,0 +1,43 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "leo": "tomkxGQGz4b1kE0EM722"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[whispers] La bolsa de Estados Unidos está a un pasito de una palabra que asusta."
+  },
+  {
+   "id": "jueves",
+   "texto": "El jueves cayó casi tres por ciento en un día. ¿Qué palabra es… y cada cuánto pasa?"
+  },
+  {
+   "id": "quiebra",
+   "personaje": "leo",
+   "texto": "[nervous] ¿Quiebra? ¿El apocalipsis?"
+  },
+  {
+   "id": "correccion",
+   "texto": "[calm] Corrección: caer un diez por ciento desde el máximo. Con veinte, ya se llama mercado bajista."
+  },
+  {
+   "id": "cuanto",
+   "texto": "Pero lo raro no es la palabra. Es cada cuánto pasa."
+  },
+  {
+   "id": "promedio",
+   "texto": "[deadpan] En promedio, una caída así cada año y medio, desde mil novecientos cincuenta y cuatro."
+  },
+  {
+   "id": "normal",
+   "personaje": "leo",
+   "texto": "[sighs] ¿O sea que es… normal?"
+  },
+  {
+   "id": "remate",
+   "texto": "Normal… no es lo mismo que agradable."
+  }
+ ]
+}

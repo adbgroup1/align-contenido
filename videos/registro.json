@@ -609,6 +609,18 @@
    "leccion": "si",
    "cta": "no",
    "fecha": "2026-12-11"
+  },
+  {
+   "id": "W50-23",
+   "estilo": "grafica",
+   "formato": "numero-linea+personaje",
+   "cierre": "remate",
+   "pista": "long-day.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "no",
+   "cta": "no",
+   "fecha": "2026-12-12"
   }
  ]
 }
