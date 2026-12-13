@@ -63,3 +63,20 @@
 - Bono sube de 583 a 960 (3,8×) en un día: crece por alcance. «Usted sabía» Caso 4: 0,67× pero 68,1 % de retención (problema de alcance).
 - **Sin datos aún (publicados 11 dic, Metricool no los devuelve):** dólar Lupe y Fer 13:30 (IG Dg0fCZ-hE23), Fed «botón» 17:30 (IG Dg06kVEBIqA), tomate verde 21:30 (IG Dg1V6-9pcdp). Se miran mañana.
 - YouTube por vídeo y seguidores ganados: sin dato. Objetivo 10.000: mejor 2.649 (26,5 %).
+
+## Medida 13 dic 2026 (domingo, 10:00) · Instagram Reels (Metricool, por reel)
+| ID | Subida (MX) | Vistas | Alcance | Coment. | Guard. | Comp. | Likes | Tiempo medio (s) | Pasa 3 s % |
+|---|---|---|---|---|---|---|---|---|---|
+| Dólar «Lupe y Fer» (≈1,7 d) | 11 dic 13:30 | 1.239 | 1.036 | 1 | 0 | 0 | 21 | 17,5 | 69,3 |
+| Fed «botón» (≈1,5 d) | 11 dic 17:30 | 174 | 131 | 1 | 0 | 0 | 0 | 14,7 | 71,0 |
+| Tomate verde (≈1,5 d) | 11 dic 21:30 | 495 | 413 | 1 | 0 | 1 | 8 | 28,3 s* | 64,9 |
+| W50-14 tanda (≈2,8 d) | 10 dic 13:30 | 1.852 | 1.205 | 2 | 2 | 0 | 33 | 18,8 | 62,4 |
+| W50-20 La Calcu (≈2,7 d) | 10 dic 17:30 | 1.569 | 1.138 | 1 | 0 | 0 | 29 | 18,6 | 68,2 |
+| «Usted sabía» Caso 4 (≈2,5 d) | 10 dic 21:30 | 174 | 136 | 1 | 0 | 0 | 2 | 10,7 | 68,6 |
+| Bono / oficina (≈3,3 d) | 9 dic 21:30 | 962 | 642 | 1 | 1 | 0 | 11 | 13,6 | 57,6 |
+
+*Tomate: Metricool da 28,268 en tiempo medio; dato dudoso (un reel de ~30 s), se vuelve a mirar.
+- Mediana fija 255. Umbral DESPEGA 1.275. **Sin DESPEGA nuevo:** Lupe y Fer 1.239 (4,9×, a 36 vistas del umbral; con 1,7 d puede cruzarlo mañana). Tomate 495 (1,9×).
+- **No hubo publicación el 12 dic:** W-«Una vez al año» (13:30) y S&P 500 (19:30) en ERROR de Metricool: «You have reached your Metricool account limit» (IG y YouTube). Los del 13 y 14 dic siguen PENDING. Decisiones ya avisó del límite (commit 090fcb6).
+- Fed «botón» 174 (0,68×) pero 71 % y 14,7 s: retiene, no alcanza (igual que «Usted sabía»).
+- YouTube por vídeo y seguidores ganados: sin dato. Objetivo 10.000: mejor 2.649 (26,5 %).
