@@ -1,0 +1,565 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "tomkxGQGz4b1kE0EM722 + j7e3J6ksqsziQcIGyAWI",
+ "reparto": {
+  "narrador": "narrador",
+  "calcu": "j7e3J6ksqsziQcIGyAWI"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Este contador es lo que ganó GTA seis en su primer día… por segundo.",
+   "archivo": "hook.mp3",
+   "segundos": 3.970612,
+   "palabras": [
+    {
+     "t": "Este",
+     "inicio": 0.134,
+     "fin": 0.16
+    },
+    {
+     "t": "contador",
+     "inicio": 0.213,
+     "fin": 0.64
+    },
+    {
+     "t": "es",
+     "inicio": 0.693,
+     "fin": 0.8
+    },
+    {
+     "t": "lo",
+     "inicio": 0.827,
+     "fin": 0.88
+    },
+    {
+     "t": "que",
+     "inicio": 0.92,
+     "fin": 1.04
+    },
+    {
+     "t": "ganó",
+     "inicio": 1.08,
+     "fin": 1.28
+    },
+    {
+     "t": "GTA",
+     "inicio": 1.4,
+     "fin": 1.76
+    },
+    {
+     "t": "seis",
+     "inicio": 1.792,
+     "fin": 1.92
+    },
+    {
+     "t": "en",
+     "inicio": 2,
+     "fin": 2.16
+    },
+    {
+     "t": "su",
+     "inicio": 2.187,
+     "fin": 2.24
+    },
+    {
+     "t": "primer",
+     "inicio": 2.286,
+     "fin": 2.56
+    },
+    {
+     "t": "día…",
+     "inicio": 2.64,
+     "fin": 3.2
+    },
+    {
+     "t": "por",
+     "inicio": 3.22,
+     "fin": 3.28
+    },
+    {
+     "t": "segundo.",
+     "inicio": 3.36,
+     "fin": 3.92
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "calcu",
+   "voz": "j7e3J6ksqsziQcIGyAWI",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Quédate veinte segundos y mira hasta dónde llega!",
+   "archivo": "promesa.mp3",
+   "segundos": 3.082449,
+   "palabras": [
+    {
+     "t": "¡Quédate",
+     "inicio": 0.06,
+     "fin": 0.4
+    },
+    {
+     "t": "veinte",
+     "inicio": 0.48,
+     "fin": 0.8
+    },
+    {
+     "t": "segundos",
+     "inicio": 0.871,
+     "fin": 1.44
+    },
+    {
+     "t": "y",
+     "inicio": 1.52,
+     "fin": 1.6
+    },
+    {
+     "t": "mira",
+     "inicio": 1.68,
+     "fin": 2
+    },
+    {
+     "t": "hasta",
+     "inicio": 2.04,
+     "fin": 2.24
+    },
+    {
+     "t": "dónde",
+     "inicio": 2.32,
+     "fin": 2.64
+    },
+    {
+     "t": "llega!",
+     "inicio": 2.704,
+     "fin": 3.04
+    }
+   ]
+  },
+  {
+   "id": "dia",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Tres mil setecientos noventa millones de dólares en un día. Tres segundos: ya van más de ciento treinta mil.",
+   "archivo": "dia.mp3",
+   "segundos": 6.922449,
+   "palabras": [
+    {
+     "t": "Tres",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "mil",
+     "inicio": 0.22,
+     "fin": 0.4
+    },
+    {
+     "t": "setecientos",
+     "inicio": 0.46,
+     "fin": 1.12
+    },
+    {
+     "t": "noventa",
+     "inicio": 1.173,
+     "fin": 1.52
+    },
+    {
+     "t": "millones",
+     "inicio": 1.573,
+     "fin": 2
+    },
+    {
+     "t": "de",
+     "inicio": 2.053,
+     "fin": 2.16
+    },
+    {
+     "t": "dólares",
+     "inicio": 2.213,
+     "fin": 2.56
+    },
+    {
+     "t": "en",
+     "inicio": 2.587,
+     "fin": 2.64
+    },
+    {
+     "t": "un",
+     "inicio": 2.693,
+     "fin": 2.8
+    },
+    {
+     "t": "día.",
+     "inicio": 2.88,
+     "fin": 3.76
+    },
+    {
+     "t": "Tres",
+     "inicio": 3.8,
+     "fin": 3.92
+    },
+    {
+     "t": "segundos:",
+     "inicio": 3.991,
+     "fin": 5.04
+    },
+    {
+     "t": "ya",
+     "inicio": 5.093,
+     "fin": 5.2
+    },
+    {
+     "t": "van",
+     "inicio": 5.22,
+     "fin": 5.28
+    },
+    {
+     "t": "más",
+     "inicio": 5.34,
+     "fin": 5.52
+    },
+    {
+     "t": "de",
+     "inicio": 5.547,
+     "fin": 5.6
+    },
+    {
+     "t": "ciento",
+     "inicio": 5.72,
+     "fin": 6
+    },
+    {
+     "t": "treinta",
+     "inicio": 6.06,
+     "fin": 6.4
+    },
+    {
+     "t": "mil.",
+     "inicio": 6.5,
+     "fin": 6.88
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "calcu",
+   "voz": "j7e3J6ksqsziQcIGyAWI",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y todavía no te digo lo más loco…",
+   "archivo": "bucle.mp3",
+   "segundos": 2.429388,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.15,
+     "fin": 0.16
+    },
+    {
+     "t": "todavía",
+     "inicio": 0.22,
+     "fin": 0.64
+    },
+    {
+     "t": "no",
+     "inicio": 0.693,
+     "fin": 0.8
+    },
+    {
+     "t": "te",
+     "inicio": 0.853,
+     "fin": 0.96
+    },
+    {
+     "t": "digo",
+     "inicio": 1.02,
+     "fin": 1.32
+    },
+    {
+     "t": "lo",
+     "inicio": 1.36,
+     "fin": 1.44
+    },
+    {
+     "t": "más",
+     "inicio": 1.56,
+     "fin": 1.92
+    },
+    {
+     "t": "loco…",
+     "inicio": 2.02,
+     "fin": 2.4
+    }
+   ]
+  },
+  {
+   "id": "anos",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Entre GTA cinco y GTA seis pasaron trece años. Trece años de gastos para jugárselo todo en un día.",
+   "archivo": "anos.mp3",
+   "segundos": 6.765714,
+   "palabras": [
+    {
+     "t": "Entre",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "GTA",
+     "inicio": 0.4,
+     "fin": 0.64
+    },
+    {
+     "t": "cinco",
+     "inicio": 0.693,
+     "fin": 0.96
+    },
+    {
+     "t": "y",
+     "inicio": 1.04,
+     "fin": 1.12
+    },
+    {
+     "t": "GTA",
+     "inicio": 1.22,
+     "fin": 1.52
+    },
+    {
+     "t": "seis",
+     "inicio": 1.568,
+     "fin": 1.76
+    },
+    {
+     "t": "pasaron",
+     "inicio": 1.86,
+     "fin": 2.4
+    },
+    {
+     "t": "trece",
+     "inicio": 2.46,
+     "fin": 2.8
+    },
+    {
+     "t": "años.",
+     "inicio": 2.88,
+     "fin": 3.76
+    },
+    {
+     "t": "Trece",
+     "inicio": 3.78,
+     "fin": 4
+    },
+    {
+     "t": "años",
+     "inicio": 4.064,
+     "fin": 4.32
+    },
+    {
+     "t": "de",
+     "inicio": 4.373,
+     "fin": 4.48
+    },
+    {
+     "t": "gastos",
+     "inicio": 4.58,
+     "fin": 4.88
+    },
+    {
+     "t": "para",
+     "inicio": 4.912,
+     "fin": 5.04
+    },
+    {
+     "t": "jugárselo",
+     "inicio": 5.1,
+     "fin": 5.76
+    },
+    {
+     "t": "todo",
+     "inicio": 5.824,
+     "fin": 6.08
+    },
+    {
+     "t": "en",
+     "inicio": 6.107,
+     "fin": 6.16
+    },
+    {
+     "t": "un",
+     "inicio": 6.213,
+     "fin": 6.32
+    },
+    {
+     "t": "día.",
+     "inicio": 6.38,
+     "fin": 6.72
+    }
+   ]
+  },
+  {
+   "id": "empresa",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Por eso un solo producto puede mover lo que vale una empresa entera.",
+   "archivo": "empresa.mp3",
+   "segundos": 3.082449,
+   "palabras": [
+    {
+     "t": "Por",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "eso",
+     "inicio": 0.12,
+     "fin": 0.24
+    },
+    {
+     "t": "un",
+     "inicio": 0.32,
+     "fin": 0.48
+    },
+    {
+     "t": "solo",
+     "inicio": 0.512,
+     "fin": 0.64
+    },
+    {
+     "t": "producto",
+     "inicio": 0.693,
+     "fin": 1.12
+    },
+    {
+     "t": "puede",
+     "inicio": 1.173,
+     "fin": 1.44
+    },
+    {
+     "t": "mover",
+     "inicio": 1.493,
+     "fin": 1.76
+    },
+    {
+     "t": "lo",
+     "inicio": 1.787,
+     "fin": 1.84
+    },
+    {
+     "t": "que",
+     "inicio": 1.88,
+     "fin": 2
+    },
+    {
+     "t": "vale",
+     "inicio": 2.032,
+     "fin": 2.16
+    },
+    {
+     "t": "una",
+     "inicio": 2.18,
+     "fin": 2.24
+    },
+    {
+     "t": "empresa",
+     "inicio": 2.29,
+     "fin": 2.64
+    },
+    {
+     "t": "entera.",
+     "inicio": 2.68,
+     "fin": 3.04
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "calcu",
+   "voz": "j7e3J6ksqsziQcIGyAWI",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Y tú cuántos segundos de GTA ganas al año? Dímelo en los comentarios.",
+   "archivo": "cierre.mp3",
+   "segundos": 4.754286,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0.14,
+     "fin": 0.16
+    },
+    {
+     "t": "tú",
+     "inicio": 0.24,
+     "fin": 0.4
+    },
+    {
+     "t": "cuántos",
+     "inicio": 0.507,
+     "fin": 0.96
+    },
+    {
+     "t": "segundos",
+     "inicio": 1.004,
+     "fin": 1.36
+    },
+    {
+     "t": "de",
+     "inicio": 1.413,
+     "fin": 1.52
+    },
+    {
+     "t": "GTA",
+     "inicio": 1.62,
+     "fin": 1.92
+    },
+    {
+     "t": "ganas",
+     "inicio": 1.98,
+     "fin": 2.24
+    },
+    {
+     "t": "al",
+     "inicio": 2.293,
+     "fin": 2.4
+    },
+    {
+     "t": "año?",
+     "inicio": 2.48,
+     "fin": 2.8
+    },
+    {
+     "t": "Dímelo",
+     "inicio": 3.08,
+     "fin": 3.6
+    },
+    {
+     "t": "en",
+     "inicio": 3.627,
+     "fin": 3.68
+    },
+    {
+     "t": "los",
+     "inicio": 3.72,
+     "fin": 3.84
+    },
+    {
+     "t": "comentarios.",
+     "inicio": 3.9,
+     "fin": 4.72
+    }
+   ]
+  }
+ ]
+}

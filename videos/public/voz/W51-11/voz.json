@@ -1,0 +1,290 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "KaqDAydogRM91Fctgddi + JddqVF50ZSIR7SRbJE6u + twZzvyYIl5ntDHC1Vatv + tomkxGQGz4b1kE0EM722",
+ "reparto": {
+  "narrador": "narrador",
+  "rodri": "compa",
+  "tia": "tia",
+  "ana": "JddqVF50ZSIR7SRbJE6u"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "rodri",
+   "voz": "KaqDAydogRM91Fctgddi",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Dividimos a partes iguales y listo!",
+   "archivo": "hook.mp3",
+   "segundos": 2.76898,
+   "palabras": [
+    {
+     "t": "¡Dividimos",
+     "inicio": 0.072,
+     "fin": 0.64
+    },
+    {
+     "t": "a",
+     "inicio": 0.68,
+     "fin": 0.72
+    },
+    {
+     "t": "partes",
+     "inicio": 0.789,
+     "fin": 1.2
+    },
+    {
+     "t": "iguales",
+     "inicio": 1.253,
+     "fin": 1.84
+    },
+    {
+     "t": "y",
+     "inicio": 1.96,
+     "fin": 2.08
+    },
+    {
+     "t": "listo!",
+     "inicio": 2.16,
+     "fin": 2.72
+    }
+   ]
+  },
+  {
+   "id": "ana",
+   "personaje": "ana",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Yo pedí una ensalada…",
+   "archivo": "ana.mp3",
+   "segundos": 2.272653,
+   "palabras": [
+    {
+     "t": "Yo",
+     "inicio": 0.267,
+     "fin": 0.32
+    },
+    {
+     "t": "pedí",
+     "inicio": 0.4,
+     "fin": 0.96
+    },
+    {
+     "t": "una",
+     "inicio": 1.06,
+     "fin": 1.36
+    },
+    {
+     "t": "ensalada…",
+     "inicio": 1.44,
+     "fin": 2.24
+    }
+   ]
+  },
+  {
+   "id": "tia",
+   "personaje": "tia",
+   "voz": "twZzvyYIl5ntDHC1Vatv",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Ay, mi amor, aquí nadie vino a comer… vino a dividir.",
+   "archivo": "tia.mp3",
+   "segundos": 3.787755,
+   "palabras": [
+    {
+     "t": "Ay,",
+     "inicio": 0.213,
+     "fin": 0.32
+    },
+    {
+     "t": "mi",
+     "inicio": 0.347,
+     "fin": 0.4
+    },
+    {
+     "t": "amor,",
+     "inicio": 0.48,
+     "fin": 0.88
+    },
+    {
+     "t": "aquí",
+     "inicio": 0.944,
+     "fin": 1.2
+    },
+    {
+     "t": "nadie",
+     "inicio": 1.24,
+     "fin": 1.44
+    },
+    {
+     "t": "vino",
+     "inicio": 1.48,
+     "fin": 1.68
+    },
+    {
+     "t": "a",
+     "inicio": 1.72,
+     "fin": 1.76
+    },
+    {
+     "t": "comer…",
+     "inicio": 1.853,
+     "fin": 2.64
+    },
+    {
+     "t": "vino",
+     "inicio": 2.68,
+     "fin": 2.88
+    },
+    {
+     "t": "a",
+     "inicio": 2.92,
+     "fin": 2.96
+    },
+    {
+     "t": "dividir.",
+     "inicio": 3.027,
+     "fin": 3.76
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y Rodri todavía no ha dicho lo peor.",
+   "archivo": "bucle.mp3",
+   "segundos": 2.272653,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "Rodri",
+     "inicio": 0.14,
+     "fin": 0.48
+    },
+    {
+     "t": "todavía",
+     "inicio": 0.52,
+     "fin": 0.88
+    },
+    {
+     "t": "no",
+     "inicio": 0.907,
+     "fin": 0.96
+    },
+    {
+     "t": "ha",
+     "inicio": 0.987,
+     "fin": 1.04
+    },
+    {
+     "t": "dicho",
+     "inicio": 1.08,
+     "fin": 1.28
+    },
+    {
+     "t": "lo",
+     "inicio": 1.333,
+     "fin": 1.44
+    },
+    {
+     "t": "peor.",
+     "inicio": 1.493,
+     "fin": 1.84
+    }
+   ]
+  },
+  {
+   "id": "propina",
+   "personaje": "rodri",
+   "voz": "KaqDAydogRM91Fctgddi",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Tranquilos, la propina la pongo yo.",
+   "archivo": "propina.mp3",
+   "segundos": 3.474286,
+   "palabras": [
+    {
+     "t": "Tranquilos,",
+     "inicio": 0.357,
+     "fin": 1.36
+    },
+    {
+     "t": "la",
+     "inicio": 1.413,
+     "fin": 1.52
+    },
+    {
+     "t": "propina",
+     "inicio": 1.6,
+     "fin": 2.16
+    },
+    {
+     "t": "la",
+     "inicio": 2.213,
+     "fin": 2.32
+    },
+    {
+     "t": "pongo",
+     "inicio": 2.36,
+     "fin": 2.8
+    },
+    {
+     "t": "yo.",
+     "inicio": 2.987,
+     "fin": 3.44
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "tia",
+   "voz": "twZzvyYIl5ntDHC1Vatv",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Envíaselo al que pidió tres cócteles.",
+   "archivo": "cierre.mp3",
+   "segundos": 2.272653,
+   "palabras": [
+    {
+     "t": "Envíaselo",
+     "inicio": 0,
+     "fin": 0.64
+    },
+    {
+     "t": "al",
+     "inicio": 0.667,
+     "fin": 0.72
+    },
+    {
+     "t": "que",
+     "inicio": 0.74,
+     "fin": 0.8
+    },
+    {
+     "t": "pidió",
+     "inicio": 0.84,
+     "fin": 1.2
+    },
+    {
+     "t": "tres",
+     "inicio": 1.248,
+     "fin": 1.44
+    },
+    {
+     "t": "cócteles.",
+     "inicio": 1.493,
+     "fin": 2.24
+    }
+   ]
+  }
+ ]
+}

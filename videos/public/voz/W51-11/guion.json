@@ -1,0 +1,41 @@
+{
+ "voz": "tomkxGQGz4b1kE0EM722",
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "rodri": "compa",
+  "tia": "tia",
+  "ana": "JddqVF50ZSIR7SRbJE6u"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "rodri",
+   "texto": "[excited] ¡Dividimos a partes iguales y listo!"
+  },
+  {
+   "id": "ana",
+   "personaje": "ana",
+   "texto": "[nervous] Yo pedí una ensalada…"
+  },
+  {
+   "id": "tia",
+   "personaje": "tia",
+   "texto": "[sarcastic] Ay, mi amor, aquí nadie vino a comer… vino a dividir."
+  },
+  {
+   "id": "bucle",
+   "texto": "Y Rodri todavía no ha dicho lo peor."
+  },
+  {
+   "id": "propina",
+   "personaje": "rodri",
+   "texto": "[mischievously] Tranquilos, la propina la pongo yo."
+  },
+  {
+   "id": "cierre",
+   "personaje": "tia",
+   "texto": "Envíaselo al que pidió tres cócteles."
+  }
+ ]
+}

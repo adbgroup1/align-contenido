@@ -1,0 +1,39 @@
+{
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[curious] Ciento sesenta mil millones de dólares… y esta casa."
+  },
+  {
+   "id": "promesa",
+   "texto": "Warren Buffett vivió más de sesenta años en ella. ¿Por qué?"
+  },
+  {
+   "id": "nino",
+   "texto": "A los once compró tres acciones a treinta y ocho dólares. Bajaron a veintisiete… y vendió a cuarenta. Yo también fui ese niño. [laughs]"
+  },
+  {
+   "id": "bucle1",
+   "texto": "[mischievously] Pero espera a ver a cuánto llegaron."
+  },
+  {
+   "id": "giro",
+   "texto": "Doscientos dos dólares. Ahí aprendió su regla: comprar algo bueno y no tocarlo."
+  },
+  {
+   "id": "bucle2",
+   "texto": "Esa regla explica la casa. ¿Cuántas podía pagar?"
+  },
+  {
+   "id": "wow",
+   "texto": "Cinco millones de veces lo que pagó. No se mudó: cada dólar quieto seguía trabajando. Yo me compro unos zapatos y ya quiero otra casa."
+  },
+  {
+   "id": "cierre",
+   "texto": "Murió este diciembre, a los noventa y seis. Y la puerta… era la misma."
+  }
+ ]
+}

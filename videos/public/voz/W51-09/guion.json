@@ -1,0 +1,13 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador", "calcu": "j7e3J6ksqsziQcIGyAWI" },
+ "escenas": [
+  { "id": "hook", "texto": "[excited] Este contador es lo que ganó GTA seis en su primer día… por segundo." },
+  { "id": "promesa", "personaje": "calcu", "texto": "[excited] ¡Quédate veinte segundos y mira hasta dónde llega!" },
+  { "id": "dia", "texto": "Tres mil setecientos noventa millones de dólares en un día. Tres segundos: ya van más de ciento treinta mil." },
+  { "id": "bucle", "personaje": "calcu", "texto": "[nervous] Y todavía no te digo lo más loco…" },
+  { "id": "anos", "texto": "Entre GTA cinco y GTA seis pasaron trece años. Trece años de gastos para jugárselo todo en un día." },
+  { "id": "empresa", "texto": "Por eso un solo producto puede mover lo que vale una empresa entera." },
+  { "id": "cierre", "personaje": "calcu", "texto": "[sarcastic] ¿Y tú cuántos segundos de GTA ganas al año? Dímelo en los comentarios." }
+ ]
+}

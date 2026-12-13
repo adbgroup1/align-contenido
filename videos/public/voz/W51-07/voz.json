@@ -1,0 +1,656 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v4",
+ "voz": "2MReRxwHryPADP3eO7Va",
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Ciento sesenta mil millones de dólares… y esta casa.",
+   "archivo": "hook.mp3",
+   "segundos": 4.284082,
+   "palabras": [
+    {
+     "t": "Ciento",
+     "inicio": 0.24,
+     "fin": 0.56
+    },
+    {
+     "t": "sesenta",
+     "inicio": 0.64,
+     "fin": 1.12
+    },
+    {
+     "t": "mil",
+     "inicio": 1.36,
+     "fin": 1.52
+    },
+    {
+     "t": "millones",
+     "inicio": 1.6,
+     "fin": 2.08
+    },
+    {
+     "t": "de",
+     "inicio": 2.16,
+     "fin": 2.24
+    },
+    {
+     "t": "dólares…",
+     "inicio": 2.28,
+     "fin": 3.08
+    },
+    {
+     "t": "y",
+     "inicio": 3.28,
+     "fin": 3.36
+    },
+    {
+     "t": "esta",
+     "inicio": 3.44,
+     "fin": 3.68
+    },
+    {
+     "t": "casa.",
+     "inicio": 3.76,
+     "fin": 4.32
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Warren Buffett vivió más de sesenta años en ella. ¿Por qué?",
+   "archivo": "promesa.mp3",
+   "segundos": 3.970612,
+   "palabras": [
+    {
+     "t": "Warren",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "Buffett",
+     "inicio": 0.4,
+     "fin": 0.8
+    },
+    {
+     "t": "vivió",
+     "inicio": 0.88,
+     "fin": 1.2
+    },
+    {
+     "t": "más",
+     "inicio": 1.28,
+     "fin": 1.44
+    },
+    {
+     "t": "de",
+     "inicio": 1.48,
+     "fin": 1.52
+    },
+    {
+     "t": "sesenta",
+     "inicio": 1.6,
+     "fin": 2.16
+    },
+    {
+     "t": "años",
+     "inicio": 2.24,
+     "fin": 2.48
+    },
+    {
+     "t": "en",
+     "inicio": 2.56,
+     "fin": 2.64
+    },
+    {
+     "t": "ella.",
+     "inicio": 2.72,
+     "fin": 3.36
+    },
+    {
+     "t": "¿Por",
+     "inicio": 3.413,
+     "fin": 3.52
+    },
+    {
+     "t": "qué?",
+     "inicio": 3.64,
+     "fin": 4
+    }
+   ]
+  },
+  {
+   "id": "nino",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "A los once compró tres acciones a treinta y ocho dólares. Bajaron a veintisiete… y vendió a cuarenta. Yo también fui ese niño.",
+   "archivo": "nino.mp3",
+   "segundos": 9.482449,
+   "palabras": [
+    {
+     "t": "A",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "los",
+     "inicio": 0.2,
+     "fin": 0.32
+    },
+    {
+     "t": "once",
+     "inicio": 0.4,
+     "fin": 0.72
+    },
+    {
+     "t": "compró",
+     "inicio": 0.88,
+     "fin": 1.28
+    },
+    {
+     "t": "tres",
+     "inicio": 1.4,
+     "fin": 1.52
+    },
+    {
+     "t": "acciones",
+     "inicio": 1.76,
+     "fin": 2
+    },
+    {
+     "t": "a",
+     "inicio": 2.08,
+     "fin": 2.16
+    },
+    {
+     "t": "treinta",
+     "inicio": 2.2,
+     "fin": 2.4
+    },
+    {
+     "t": "y",
+     "inicio": 2.48,
+     "fin": 2.52
+    },
+    {
+     "t": "ocho",
+     "inicio": 2.56,
+     "fin": 2.72
+    },
+    {
+     "t": "dólares.",
+     "inicio": 2.8,
+     "fin": 3.68
+    },
+    {
+     "t": "Bajaron",
+     "inicio": 3.72,
+     "fin": 4.08
+    },
+    {
+     "t": "a",
+     "inicio": 4.12,
+     "fin": 4.16
+    },
+    {
+     "t": "veintisiete…",
+     "inicio": 4.24,
+     "fin": 5.68
+    },
+    {
+     "t": "y",
+     "inicio": 5.8,
+     "fin": 5.92
+    },
+    {
+     "t": "vendió",
+     "inicio": 6,
+     "fin": 6.24
+    },
+    {
+     "t": "a",
+     "inicio": 6.32,
+     "fin": 6.36
+    },
+    {
+     "t": "cuarenta.",
+     "inicio": 6.4,
+     "fin": 7.36
+    },
+    {
+     "t": "Yo",
+     "inicio": 7.44,
+     "fin": 7.6
+    },
+    {
+     "t": "también",
+     "inicio": 7.68,
+     "fin": 8
+    },
+    {
+     "t": "fui",
+     "inicio": 8.08,
+     "fin": 8.16
+    },
+    {
+     "t": "ese",
+     "inicio": 8.24,
+     "fin": 8.4
+    },
+    {
+     "t": "niño.",
+     "inicio": 8.48,
+     "fin": 8.88
+    }
+   ]
+  },
+  {
+   "id": "bucle1",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Pero espera a ver a cuánto llegaron.",
+   "archivo": "bucle1.mp3",
+   "segundos": 2.690612,
+   "palabras": [
+    {
+     "t": "Pero",
+     "inicio": 0.08,
+     "fin": 0.32
+    },
+    {
+     "t": "espera",
+     "inicio": 0.56,
+     "fin": 1.08
+    },
+    {
+     "t": "a",
+     "inicio": 1.12,
+     "fin": 1.16
+    },
+    {
+     "t": "ver",
+     "inicio": 1.2,
+     "fin": 1.28
+    },
+    {
+     "t": "a",
+     "inicio": 1.36,
+     "fin": 1.44
+    },
+    {
+     "t": "cuánto",
+     "inicio": 1.52,
+     "fin": 1.84
+    },
+    {
+     "t": "llegaron.",
+     "inicio": 1.92,
+     "fin": 2.72
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Doscientos dos dólares. Ahí aprendió su regla: comprar algo bueno y no tocarlo.",
+   "archivo": "giro.mp3",
+   "segundos": 5.799184,
+   "palabras": [
+    {
+     "t": "Doscientos",
+     "inicio": 0,
+     "fin": 0.72
+    },
+    {
+     "t": "dos",
+     "inicio": 0.8,
+     "fin": 0.88
+    },
+    {
+     "t": "dólares.",
+     "inicio": 0.96,
+     "fin": 1.92
+    },
+    {
+     "t": "Ahí",
+     "inicio": 2,
+     "fin": 2.16
+    },
+    {
+     "t": "aprendió",
+     "inicio": 2.24,
+     "fin": 2.56
+    },
+    {
+     "t": "su",
+     "inicio": 2.64,
+     "fin": 2.72
+    },
+    {
+     "t": "regla:",
+     "inicio": 2.84,
+     "fin": 3.52
+    },
+    {
+     "t": "comprar",
+     "inicio": 3.64,
+     "fin": 3.92
+    },
+    {
+     "t": "algo",
+     "inicio": 4.04,
+     "fin": 4.16
+    },
+    {
+     "t": "bueno",
+     "inicio": 4.24,
+     "fin": 4.56
+    },
+    {
+     "t": "y",
+     "inicio": 4.72,
+     "fin": 4.8
+    },
+    {
+     "t": "no",
+     "inicio": 4.88,
+     "fin": 4.96
+    },
+    {
+     "t": "tocarlo.",
+     "inicio": 5.04,
+     "fin": 5.84
+    }
+   ]
+  },
+  {
+   "id": "bucle2",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Esa regla explica la casa. ¿Cuántas podía pagar?",
+   "archivo": "bucle2.mp3",
+   "segundos": 3.474286,
+   "palabras": [
+    {
+     "t": "Esa",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "regla",
+     "inicio": 0.32,
+     "fin": 0.64
+    },
+    {
+     "t": "explica",
+     "inicio": 0.72,
+     "fin": 1.2
+    },
+    {
+     "t": "la",
+     "inicio": 1.24,
+     "fin": 1.28
+    },
+    {
+     "t": "casa.",
+     "inicio": 1.36,
+     "fin": 2.16
+    },
+    {
+     "t": "¿Cuántas",
+     "inicio": 2.24,
+     "fin": 2.56
+    },
+    {
+     "t": "podía",
+     "inicio": 2.64,
+     "fin": 2.88
+    },
+    {
+     "t": "pagar?",
+     "inicio": 2.96,
+     "fin": 3.52
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Cinco millones de veces lo que pagó. No se mudó: cada dólar quieto seguía trabajando. Yo me compro unos zapatos y ya quiero otra casa.",
+   "archivo": "wow.mp3",
+   "segundos": 8.672653,
+   "palabras": [
+    {
+     "t": "Cinco",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "millones",
+     "inicio": 0.48,
+     "fin": 0.8
+    },
+    {
+     "t": "de",
+     "inicio": 0.88,
+     "fin": 0.96
+    },
+    {
+     "t": "veces",
+     "inicio": 1.04,
+     "fin": 1.28
+    },
+    {
+     "t": "lo",
+     "inicio": 1.36,
+     "fin": 1.44
+    },
+    {
+     "t": "que",
+     "inicio": 1.48,
+     "fin": 1.52
+    },
+    {
+     "t": "pagó.",
+     "inicio": 1.6,
+     "fin": 2.16
+    },
+    {
+     "t": "No",
+     "inicio": 2.4,
+     "fin": 2.48
+    },
+    {
+     "t": "se",
+     "inicio": 2.56,
+     "fin": 2.64
+    },
+    {
+     "t": "mudó:",
+     "inicio": 2.72,
+     "fin": 3.44
+    },
+    {
+     "t": "cada",
+     "inicio": 3.52,
+     "fin": 3.76
+    },
+    {
+     "t": "dólar",
+     "inicio": 3.84,
+     "fin": 4.08
+    },
+    {
+     "t": "quieto",
+     "inicio": 4.16,
+     "fin": 4.56
+    },
+    {
+     "t": "seguía",
+     "inicio": 4.64,
+     "fin": 4.88
+    },
+    {
+     "t": "trabajando.",
+     "inicio": 4.96,
+     "fin": 5.76
+    },
+    {
+     "t": "Yo",
+     "inicio": 6,
+     "fin": 6.16
+    },
+    {
+     "t": "me",
+     "inicio": 6.2,
+     "fin": 6.24
+    },
+    {
+     "t": "compro",
+     "inicio": 6.32,
+     "fin": 6.48
+    },
+    {
+     "t": "unos",
+     "inicio": 6.56,
+     "fin": 6.64
+    },
+    {
+     "t": "zapatos",
+     "inicio": 6.76,
+     "fin": 7.2
+    },
+    {
+     "t": "y",
+     "inicio": 7.36,
+     "fin": 7.44
+    },
+    {
+     "t": "ya",
+     "inicio": 7.52,
+     "fin": 7.68
+    },
+    {
+     "t": "quiero",
+     "inicio": 7.76,
+     "fin": 7.92
+    },
+    {
+     "t": "otra",
+     "inicio": 7.96,
+     "fin": 8.08
+    },
+    {
+     "t": "casa.",
+     "inicio": 8.16,
+     "fin": 8.72
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Murió este diciembre, a los noventa y seis. Y la puerta… era la misma.",
+   "archivo": "cierre.mp3",
+   "segundos": 5.146122,
+   "palabras": [
+    {
+     "t": "Murió",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "este",
+     "inicio": 0.44,
+     "fin": 0.56
+    },
+    {
+     "t": "diciembre,",
+     "inicio": 0.64,
+     "fin": 1.44
+    },
+    {
+     "t": "a",
+     "inicio": 1.48,
+     "fin": 1.52
+    },
+    {
+     "t": "los",
+     "inicio": 1.6,
+     "fin": 1.68
+    },
+    {
+     "t": "noventa",
+     "inicio": 1.76,
+     "fin": 2
+    },
+    {
+     "t": "y",
+     "inicio": 2.08,
+     "fin": 2.12
+    },
+    {
+     "t": "seis.",
+     "inicio": 2.16,
+     "fin": 3.04
+    },
+    {
+     "t": "Y",
+     "inicio": 3.08,
+     "fin": 3.12
+    },
+    {
+     "t": "la",
+     "inicio": 3.2,
+     "fin": 3.24
+    },
+    {
+     "t": "puerta…",
+     "inicio": 3.28,
+     "fin": 4.24
+    },
+    {
+     "t": "era",
+     "inicio": 4.32,
+     "fin": 4.4
+    },
+    {
+     "t": "la",
+     "inicio": 4.48,
+     "fin": 4.52
+    },
+    {
+     "t": "misma.",
+     "inicio": 4.56,
+     "fin": 5.2
+    }
+   ]
+  }
+ ]
+}

@@ -128,7 +128,7 @@ const Abuelita: React.FC<{ x: number; y: number; escala?: number; gesto?: Gesto;
 );
 
 /** La Tía Chuy: morada de pies a cabeza, permanente esponjado, aretes de aro y las uñas. Asoma por la ventana. */
-const TiaChuy: React.FC<{ x: number; y: number; escala?: number; gesto?: Gesto }> = ({ x, y, escala = 1, gesto = "malvada" }) => (
+export const TiaChuy: React.FC<{ x: number; y: number; escala?: number; gesto?: Gesto }> = ({ x, y, escala = 1, gesto = "malvada" }) => (
   <svg width={300} height={300} viewBox="0 0 300 300" style={{ position: "absolute", left: x - 150 * escala, top: y - 150 * escala, width: 300 * escala, height: 300 * escala, overflow: "visible" }}>
     {[...Array(9)].map((_, i) => (
       <circle key={i} cx={150 + Math.cos((i / 9) * Math.PI * 2) * 95} cy={120 + Math.sin((i / 9) * Math.PI * 2) * 80} r={58} fill="#4C1D95" stroke="#111" strokeWidth={5} />
@@ -143,7 +143,7 @@ const TiaChuy: React.FC<{ x: number; y: number; escala?: number; gesto?: Gesto }
 );
 
 /** Brazo morado con uñas largas que sale de `desde` y llega a `hasta` (k 0→1). */
-const Unas: React.FC<{ desde: [number, number]; hasta: [number, number]; k: number; children?: React.ReactNode }> = ({ desde, hasta, k, children }) => {
+export const Unas: React.FC<{ desde: [number, number]; hasta: [number, number]; k: number; children?: React.ReactNode }> = ({ desde, hasta, k, children }) => {
   if (k <= 0) return null;
   const x = interpolate(k, [0, 1], [desde[0], hasta[0]]);
   const y = interpolate(k, [0, 1], [desde[1], hasta[1]]);

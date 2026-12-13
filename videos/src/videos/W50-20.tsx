@@ -28,7 +28,7 @@ const NARANJA = "#FB923C";
 const MESA_Y = 1390;
 
 /* ---------- La Calcu ---------- */
-const Calcu: React.FC<{ x: number; y: number; escala?: number; gesto?: Gesto; habla?: boolean; pantalla: string; teclea?: boolean; t: number }> = ({ x, y, escala = 1, gesto = "neutral", habla, pantalla, teclea, t }) => (
+export const Calcu: React.FC<{ x: number; y: number; escala?: number; gesto?: Gesto; habla?: boolean; pantalla: string; teclea?: boolean; t: number }> = ({ x, y, escala = 1, gesto = "neutral", habla, pantalla, teclea, t }) => (
   <svg width={320} height={440} viewBox="0 0 320 440" style={{ position: "absolute", left: x - 160 * escala, top: y - 440 * escala, width: 320 * escala, height: 440 * escala, overflow: "visible", filter: "drop-shadow(0 18px 24px rgba(0,0,0,0.35))" }}>
     <rect x={10} y={10} width={300} height={430} rx={40} fill="#9CA3AF" stroke="#111" strokeWidth={8} />
     <rect x={22} y={22} width={276} height={60} rx={24} fill="#D1D5DB" opacity={0.6} />
@@ -58,7 +58,7 @@ const Calcu: React.FC<{ x: number; y: number; escala?: number; gesto?: Gesto; ha
 );
 
 /* ---------- El Godín (taza de café con gafete) ---------- */
-const Godin: React.FC<{ x: number; y: number; escala?: number; gesto?: Gesto; habla?: boolean; dormido?: boolean; t: number }> = ({ x, y, escala = 1, gesto = "neutral", habla, dormido, t }) => (
+export const Godin: React.FC<{ x: number; y: number; escala?: number; gesto?: Gesto; habla?: boolean; dormido?: boolean; t: number }> = ({ x, y, escala = 1, gesto = "neutral", habla, dormido, t }) => (
   <svg width={300} height={340} viewBox="0 0 300 340" style={{ position: "absolute", left: x - 150 * escala, top: y - 340 * escala, width: 300 * escala, height: 340 * escala, overflow: "visible", filter: "drop-shadow(0 18px 24px rgba(0,0,0,0.35))" }}>
     {/* vapor */}
     {[0, 1, 2].map((i) => (

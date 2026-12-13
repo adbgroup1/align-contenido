@@ -621,6 +621,18 @@
    "leccion": "no",
    "cta": "no",
    "fecha": "2026-12-12"
+  },
+  {
+   "id": "W51-07",
+   "estilo": "documental",
+   "formato": "biografia expres con paradoja",
+   "cierre": "bucle",
+   "pista": "quiet-courtyard.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-13"
   }
  ]
 }
