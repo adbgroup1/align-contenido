@@ -1,20 +1,30 @@
-# Parrilla de temas · 12 dic 2026 (Director de temas)
+# Parrilla de temas · 13 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Segunda parrilla. Cubre del 13 al 19 dic. E-1 y E-2 ya están usados (W50-21 y W50-22, en «Encargados»). Huecos ya
-ocupados por vídeos programados en Metricool (no se tocan): W50-01, W50-06, W51-01, W51-02, W51-03, W51-04, W51-05,
-W50-21 y W50-22. Se encarga **un hueco libre por día del 13 al 16 y dos del 17 al 19** (10 encargos), más 3 de
-reserva. WebFetch no llega hoy a varios medios desde la nube (lanacion.com.ar, investinglive.com,
-finanzasdigital.com): las cifras nuevas vienen de búsquedas públicas del 12 dic y el guion las confirma con su fuente
-o pone «sin dato».*
+*Tercera parrilla. Cubre del 14 al 20 dic (el hueco del 13 lo ocupa W50-23, de E-13). Huecos ya ocupados por vídeos
+programados en Metricool (no se tocan): W50-01, W50-06, W50-13, W50-18, W51-01, W51-02, W51-03, W51-04, W51-05, W50-21
+y W50-22. Se encarga **un hueco libre por día del 14 al 16 y el 20, y dos del 17 al 19** (10 encargos), más 3 de
+reserva. AHORRO: la parrilla de ayer tenía 9 encargos libres; hoy solo se actualiza la actualidad (vetas A y B) y se
+rellena el hueco nuevo.*
 
-**Cambios de hoy:** entra **E-13** (exprés: la bolsa de EE. UU. cayó 2,9 % el 10 dic), **E-14** (Buffett y su casa,
-H67 «probar YA»), **E-15** (la montaña rusa que pidió Andrés el 11 dic) y **E-16** (vida con dinero: los regalos con
-tarjeta). E-5 (Bad Bunny) pasa a la reserva y E-10 (Netflix y Warner) al banco `TEMAS.md` (T-47), para cumplir el
-reparto de Alain (`GUIA.md` «v5 · 4»): **6 de 10 de inversión**, 2 de macro y noticias del mundo y 2 de vida con dinero.
+**Cambios de hoy (13 dic):** **E-12** (petróleo) sale de la reserva al domingo 20: el viernes 11 dic el Brent cayó un
+6 % hasta su mínimo desde agosto por una votación en Washington sobre la guerra con Irán. Entra **E-17** a la reserva
+(la comisión pequeña que se come el interés compuesto, del banco T-29, en neutro). E-13 ya tiene dato de cierre de
+semana (en «Encargados»). Reparto (`GUIA.md` «v5 · 4»): **5 de 10 de inversión**, 3 de macro y noticias del mundo y 2
+de vida con dinero.
 
-**Para Alain (`GUIA.md` «v5 · 5», H65):** E-13, E-14 y E-15 (3 de 10). Si alguno no sale, E-4.
+**Para Alain (`GUIA.md` «v5 · 5», H65):** E-14 y E-15 (E-13 ya salió con narrador neutro). Si alguno no sale, E-4.
+
+**Vigilar esta semana (veta B):** Banxico anuncia su tasa el **jue 17 dic, 13:00 de México**; las encuestas esperan
+pausa en 6,25 % ([Maya Comunicación](https://mayacomunicacion.com.mx/banxico-tasa-17-diciembre-2026/)). Tasas está
+saturado: **solo exprés si sorprende**, y con personaje, no como dato suelto (MATAR). La bolsa de EE. UU. cerró la
+semana con −3,16 % (S&P 500 en 7.066,17, a un 9,63 % del máximo del 6 oct; [CEO Economy](https://ceoeconomy.com/article/nyse-market-close-2026-12-11)):
+si cruza el −10 %, la Investigación de tarde puede sacar la segunda parte de E-13 sin encargo nuevo.
+
+**Veta A hoy:** floja. Lo más comentado del 11 dic (GTA VI gana en los The Game Awards, traspasos de la NBA,
+filtraciones de documentos de famosos; [Telemundo](https://www.telemundo.com/noticias/noticias-telemundo/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-viernes-11-de-diciembre-de-2026-tmvo13253545))
+no da tema nuevo con puente limpio: GTA VI ya está en E-3 y lo refuerza.
 
 **Recuerda (tablero, 11–12 dic):** el exprés de **dato suelto sin personaje** está en MATAR (inflación 127 vistas). Los
 encargos de actualidad se cuentan con historia, personaje o una cifra que sorprende, no como noticiero. Todo en
@@ -22,23 +32,6 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
 (`GUIA.md` «v5 · 3»).
 
 ## Esta semana
-
-### Dom 13 dic
-- **E-13 · exprés · La bolsa de EE. UU. cayó casi un 3 % en un día: qué es una «corrección» y cada cuánto pasa** · `P1` · inversión: sí · caduca: 19 dic · **para Alain** · **→ W50-23** (exprés, Investigación de tarde, 12 dic; narrador neutro, no Alain: W50-22 aún sin visto bueno)
-  - **Por qué ahora:** el jueves 10 dic 2026 el S&P 500 cayó 2,9 %, el Dow Jones 3,1 % y el Nasdaq 3 %; casi el 95 %
-    de las acciones del S&P 500 bajaron y el índice quedó a un 9,9 % de su máximo (AP vía La Nación, [10 dic 2026](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/)).
-    Pesan las dudas con la IA y la Fed, que subió tasas el 9 dic ([Forbes Argentina](https://www.forbesargentina.com/money/wall-street-enfrenta-una-nueva-prueba-ia-pierde-impulso-fed-vuelve-inquietar-inversores-n104178)).
-  - **Puente al dinero:** si tienes un fondo indexado, una Afore o un plan de retiro con acciones, esta semana lo
-    viste bajar. Qué es una corrección (−10 % desde el máximo), qué es un mercado bajista (−20 %) y qué hace quien
-    invierte a largo plazo cuando pasa: entender, no adivinar.
-  - **Dato:** −2,9 % el 10 dic y −9,9 % desde el máximo (fuente de arriba). Según Ned Davis Research, desde su creación
-    el S&P 500 ha tenido una corrección **más o menos una vez al año de media** (citado por Goldman Sachs vía
-    investingLive, dic 2026; **verificar** en una fuente que se abra antes de usarlo). Si al escribir ya cruzó el
-    −10 %, decirlo con la fecha del cierre; si no, «a un paso de la corrección».
-  - **Ángulo:** Alain, en primera persona: «Mi dinero bajó un 10 %… y es lo más normal del mundo». La calma contra el
-    pánico del grupo de amigos; la pregunta: ¿sabías que esto pasa casi cada año?
-  - **Cuidado legal:** nada de «compra ahora que está barato», ni «el mercado siempre se recupera», ni predecir el
-    suelo. Lo pasado con fecha y «no garantiza nada».
 
 ### Lun 14 dic
 - **E-14 · Buffett murió con unos 160.000 millones de dólares… y vivía en la casa que compró en 1958 por 31.500** · `P1` · inversión: sí · caduca: 26 dic · **para Alain** · **H67 (probar YA)**
@@ -60,7 +53,7 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
 - **E-3 · GTA VI hizo 3.790 millones de dólares en un día: más que cualquier estreno de cine** · `P3` · inversión: no · caduca: no (se enfría en enero)
   - **Por qué ahora:** salió el 19 nov 2026; Take-Two anunció el 20 nov US$3.790 millones en ventas del primer día,
     más de 4 veces lo que hizo GTA V en sus primeras 24 h (~US$800 millones, 2013), y 32,5 millones de copias en
-    preventa ([Forbes Chile, 20 nov 2026](https://forbes.cl/life/2026-11-20/gta-6-recaudo-3-800-millones-de-dolares-en-ventas-el-primer-dia-el-mayor-lanzamiento-de-la-historia-en-el-sector-del-entretenimiento/); [Emol](https://www.emol.com/noticias/Economia/2026/11/20/1217744/gta-recaudacion.html)). Estuvo en los The Game Awards del 10 dic.
+    preventa ([Forbes Chile, 20 nov 2026](https://forbes.cl/life/2026-11-20/gta-6-recaudo-3-800-millones-de-dolares-en-ventas-el-primer-dia-el-mayor-lanzamiento-de-la-historia-en-el-sector-del-entretenimiento/); [Emol](https://www.emol.com/noticias/Economia/2026/11/20/1217744/gta-recaudacion.html)). Ganó en los The Game Awards del 10–11 dic y fue de lo más buscado el 11 dic ([Telemundo](https://www.telemundo.com/noticias/noticias-telemundo/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-viernes-11-de-diciembre-de-2026-tmvo13253545)); confirmar el premio exacto en fuente antes de citarlo.
   - **Puente al dinero:** cómo gana dinero un videojuego que tardó 13 años: la apuesta de una empresa, el riesgo de
     gastar años sin ingresos y por qué un solo producto puede mover el valor de una compañía.
   - **Dato:** US$3.790 M el primer día (cifra de la empresa); Sensor Tower estimó menos, ~US$2.360 M: si se cita,
@@ -141,6 +134,25 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
     personajes, una misma persona. No repetir el ticket del pago mínimo (W51-02) ni el aguinaldo (saturado).
   - **Cuidado legal:** sin marcas de tiendas ni bancos; no decir «no uses tarjeta», sino lo que cuesta.
 
+### Dom 20 dic
+- **E-12 · El petróleo cayó un 6 % en un día por una votación en Washington: por qué una guerra lejos mueve tu gasolina** · `P2` · inversión: no · caduca: 27 dic
+  - **Por qué ahora:** el viernes 11 dic 2026 el Brent cayó cerca de un 6 %, hasta ~US$84,8 el barril, su mínimo desde
+    finales de agosto, y el WTI un 5,8 % hasta US$77,2, tras una resolución del Congreso de EE. UU. para retirar a sus
+    fuerzas de las hostilidades con Irán y por exceso de oferta ([Cooperativa.cl, 11 dic 2026](https://www.cooperativa.cl/noticias/economia/materias-primas/petroleo/el-brent-cayo-6-entre-las-esperanzas-de-una-desescalada-en-medio-oriente/2026-12-11/203602.html);
+    [El Norte](https://www.elnorte.com/cae-6-crudo-tras-votacion-en-eu-para-frenar-guerra-con-iran/ar3331435);
+    [Diario de Yucatán](https://www.yucatan.com.mx/economia-2/2026/12/11/el-precio-del-petroleo-cae-el-brent-baja-de-los-85-dolares-y-el-wti-pierde-5-8.html)).
+    En marzo había pasado de US$100 con el estrecho de Ormuz restringido ([RTVC, 9 mar 2026](https://rtvc.es/precio-brent-sube-guerra-iran-9-marzo-2026/)).
+  - **Puente al dinero:** el viaje del barril a tu tanque y a tu súper: el petróleo sube rápido y la gasolina tarda en
+    bajar; y por qué el precio del petróleo pesa en la inflación y en las tasas de interés.
+  - **Dato:** Brent ~US$84,8 y WTI US$77,2 el 11 dic (fuentes de arriba); Brent US$109 el 9 mar. Una quinta parte del
+    petróleo del mundo pasa por Ormuz: **verificar** la cifra y la anchura del estrecho en una fuente geográfica o
+    de la Agencia Internacional de Energía antes de usarlas. Que en cada país la gasolina baje o no depende de su
+    gobierno: no prometer «va a bajar».
+  - **Ángulo:** «La subida va en elevador; la bajada, por la escalera»: el mismo barril visto por un conductor en
+    marzo y en diciembre. Con personaje, no como noticiero.
+  - **Cuidado legal:** sin tomar partido en la guerra ni nombrar políticos más allá del hecho publicado; no
+    recomendar invertir en petroleras ni en materias primas.
+
 ## Reserva (3)
 - **E-5 · Bad Bunny, 19.500 millones de reproducciones en 2026: ¿cuánto se paga por cada una?** · `P3` · inversión: no · caduca: 31 dic · además, TIME lo nombró «icono del año» el 10 dic ([Euronews](https://es.euronews.com/2026/12/10/dario-amodei-ceo-de-anthropic-es-la-persona-del-ano-2026-de-time))
   - **Por qué ahora:** Spotify Wrapped del 2 dic 2026: Bad Bunny, el artista más escuchado del mundo por quinta vez,
@@ -153,8 +165,17 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
   - **Cuidado legal:** sin su música ni su imagen; nada de afirmar cuánto cobra él (no es público).
 - **E-11 · El Gordo de Navidad: de 400.000 € el fisco se queda 72.000** · `P2` · inversión: no · caduca: 22 dic.
   Retención del 20 % por encima de 40.000 € por décimo ([Bankinter](https://www.bankinter.com/blog/finanzas-personales/calculadora-premios-loteria-hacienda)). Dato de España: el guion lo dice y da la equivalencia en dólares. **Sin promover el juego:** el ángulo es la cuenta del premio, no «compra lotería». Ojo: W51-06 (lotería en la oficina) está Devuelto; no repetir su ángulo.
-- **E-12 · Una quinta parte del petróleo del mundo pasa por un estrecho de 50 km: por qué una guerra lejos te sube
-  la gasolina** · `P2` · inversión: no · caduca: no. Ormuz y el Brent de US$109–126 en 2026 ([RTVC, 9 mar 2026](https://rtvc.es/precio-brent-sube-guerra-iran-9-marzo-2026/); [Motor.es](https://www.motor.es/noticias/guerra-iran-precio-petroleo-espana-2026112875.html)). Verificar la anchura del estrecho en una fuente geográfica.
+- **E-17 · Una comisión del 0,5 % parece nada: lo que se come en 30 años de interés compuesto** · `P1` · inversión: sí · caduca: no
+  - **Por qué ahora:** la Consar (México) bajará la comisión media de las Afore de 0,538 % a 0,529 % en 2027, tercer
+    año seguido de baja (Expansión, 30 nov 2026; Crónica, 1 dic 2026; banco T-29). La historia se entiende en cualquier
+    país: todo fondo o plan de retiro cobra un porcentaje al año.
+  - **Puente al dinero:** el interés compuesto también funciona al revés: una mordida pequeña cada año, sobre un saldo
+    que crece, se acumula.
+  - **Dato:** 0,538 % y 0,529 % (fuentes de arriba). La cuenta a 30 años, **hipotética** y con la fórmula a la vista
+    (mismo saldo, mismo rendimiento supuesto, con y sin comisión); nada de rendimientos reales prometidos.
+  - **Ángulo:** «la hormiga que se come el pastel una migaja por año»: contador que muestra lo que se va.
+  - **Cuidado legal:** no comparar ni nombrar administradoras, fondos ni bancos; no decir «cámbiate»; el porcentaje
+    como concepto.
 
 ## Saturados (no encargar salvo ESCALAR)
 *Últimos 15 vídeos publicados o programados (W50-06 a W50-22, W51-01 a W51-05).*
@@ -169,4 +190,4 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
 ## Encargados
 - E-1 · La Fed subió las tasas: efecto dominó hasta tu tarjeta · **W50-21** (exprés, Investigación de tarde) · 11 dic
 - E-2 · Nvidia y la concentración del S&P 500 (100 dólares repartidos) · **W50-22** (para Alain · vídeo de prueba; espera el visto bueno de Andrés) · 11 dic
-- E-13 · La bolsa a un pasito de la «corrección» y cada cuánto pasa · **W50-23** (E-X · exprés, Investigación de tarde; Leo, alcancía; regla con línea roja) · 12 dic
+- E-13 · La bolsa a un pasito de la «corrección» y cada cuánto pasa · **W50-23** (E-X · exprés, Investigación de tarde; Leo, alcancía; regla con línea roja; Aprobado) · 12 dic. Cierre de semana: S&P 500 −3,16 % hasta 7.066,17, a un 9,63 % del máximo del 6 oct ([CEO Economy, 11 dic 2026](https://ceoeconomy.com/article/nyse-market-close-2026-12-11)).
