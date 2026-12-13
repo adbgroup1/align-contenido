@@ -1,0 +1,127 @@
+{
+ "id": "5afMQAPN4Lc",
+ "url": "https://www.youtube.com/shorts/5afMQAPN4Lc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.7-flash",
+ "titulo": "¿Treinta euros por apagar y encender?",
+ "canal": "Dev Contratao",
+ "vistas": 31061,
+ "ratio": 361.2,
+ "duracion_s": 29,
+ "formato": "otro",
+ "nicho": "Humor / Animación sobre atención al cliente y tarifas",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto superior 'Arreglo en CINCO SEGUNDOS. La clienta:' y abuela furiosa reclamando por pagar 30€.",
+  "tecnica": "Conflicto directo y situación cotidiana exagerada.",
+  "por_que_engancha": "Genera empatía inmediata con cualquiera que cobre por servicios profesionales."
+ },
+ "segundo_gancho": "El técnico responde que apagar es gratis, pero saber cuándo cuesta 30€.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Abuela quejándose en mostrador de reparación.",
+   "tecnica_visual": "Plano general cartoon con subtítulos dinámicos."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Técnico con móvil respondiendo con calma.",
+   "tecnica_visual": "Primer plano del dependiente con sincronización labial."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 12,
+   "que_se_ve": "Abuela dice que su nieto lo hace gratis y luego confiesa que él lo rompió.",
+   "tecnica_visual": "Corte a personaje con cambio de expresión avergonzada."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 13,
+   "que_se_ve": "Mano del dependiente tachando 30€ y escribiendo 40€.",
+   "tecnica_visual": "Inserto en primer plano del cartel de precios."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 17,
+   "que_se_ve": "Abuela presiona el teléfono y la pantalla se llena de barras de error.",
+   "tecnica_visual": "Plano detalle interactivo con fallo gráfico."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 21,
+   "que_se_ve": "Técnico sube a 60€ y abuela queda atónita.",
+   "tecnica_visual": "Tachón de precio y cambio a expresión de shock."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 26,
+   "que_se_ve": "Técnico remata explicando el valor de la experiencia.",
+   "tecnica_visual": "Plano medio con gesto desganado mirando el reloj."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 29,
+   "que_se_ve": "Plano vacío del taller y reaparición de la abuela diciendo 'Oye'.",
+   "tecnica_visual": "Pausa cómica y conector de loop."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 9,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "Montaje dinámico basado en plano-contraplano cómico sincronizado con diálogos punzantes."
+ },
+ "momento_wow": {
+  "segundo": 16,
+  "que_pasa": "La abuela toca la pantalla y el móvil se descompone con barras de prueba de televisión."
+ },
+ "cierre": {
+  "tipo": "Remate verbal y conector de bucle",
+  "hace_bucle": true,
+  "cta": "Ninguno explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold redondeada con bordes negros y relleno blanco/amarillo.",
+  "animacion": "Pop-in sincronizado por frases.",
+  "subtitulos": "Subtítulos centrados en parte inferior con contraste de trazo."
+ },
+ "color_y_luz": "Paleta cálida y saturada de dibujo animado con tonos marrones, ocres y verdes.",
+ "camara_y_transiciones": [
+  "Cortes limpios directos",
+  "Planos detalle de pantalla y cartel de precio",
+  "Alternancia plano-contraplano"
+ ],
+ "efectos": [
+  "Líneas de cómic de enfado",
+  "Pantalla rota estilo TV test card",
+  "Animación 2D recortada (cutout)"
+ ],
+ "graficos_y_datos": "Cartel de precios que se actualiza dinámicamente tachando cifras anteriores.",
+ "sonido": {
+  "voz": "Doblaje expresivo con voces cómicas de anciana y técnico sarcástico.",
+  "musica": "Sin música de fondo constante, priorizando el diálogo.",
+  "efectos_sonido": [
+   "Trazos de rotulador al tachar precios",
+   "Glitch de pantalla electrónica rota",
+   "Sonido de pulsación en botón"
+  ],
+  "mezcla": "Voces en primer plano con SFX marcando los chistes visuales."
+ },
+ "que_lo_hace_premium": [
+  "Timing de comedia milimétrico",
+  "Diseño de personajes con alta expresividad facial",
+  "Estructura narrativa circular y rejugable"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Cartel de precios que se tachan y actualizan",
+   "como_hacerlo_en_codigo": "Crear un componente con un estado de precio; al cambiar el frame, renderizar una línea SVG animada con strokeDashoffset simulando el tachón y hacer aparecer el nuevo valor con spring()."
+  },
+  {
+   "tecnica": "Pantalla de móvil que se rompe / glitch",
+   "como_hacerlo_en_codigo": "Alternar condicionalmente entre UI limpia y un SVG de barras verticales SMPTE con un shake leve usando interpolaciones sinusoidales en 'frame'."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el meme a finanzas personales: un cliente reclamando 50€ a un asesor por 'hacer clic en comprar un fondo indexado', el cliente intenta hacerlo solo, compra opciones apalancadas por error, pierde dinero y la tarifa del asesor sube."
+}

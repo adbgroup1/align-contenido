@@ -1,0 +1,102 @@
+{
+ "id": "0a24BzOotss",
+ "url": "https://www.youtube.com/shorts/0a24BzOotss",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Si tu madre te llena un táper, ojo con la pirámide de Keops #shorts",
+ "canal": "Educación moderna",
+ "vistas": 11332,
+ "ratio": 4.9,
+ "duracion_s": 11,
+ "formato": "otro",
+ "nicho": "Humor absurdo y animación",
+ "hook": {
+  "texto_y_visual_0_3s": "Personajes de caricatura dialogando con la pregunta '¿Sabías que...' y etiqueta 'TÁPER CON SOBRAS'.",
+  "tecnica": "Curiosity gap con premisa cotidiana que escala al absurdo.",
+  "por_que_engancha": "Combina una situación ultra identificable con un formato visual cómico y dinámico."
+ },
+ "segundo_gancho": "Aparición repentina de la 'Pirámide de Keops' cayendo a toda velocidad desde el cielo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Dos personajes estilo monigote en una cocina con etiquetas flotantes.",
+   "tecnica_visual": "Plano medio con etiquetas estilo UI pill y subtítulos palabra por palabra."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 4,
+   "que_se_ve": "Una pirámide 2D cayendo en picado por un cielo azul con líneas de velocidad.",
+   "tecnica_visual": "Animación de aceleración vertical con líneas cinéticas de velocidad."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 6,
+   "que_se_ve": "Impacto explosivo de la pirámide, humo esférico y personaje carbonizado con tag 'SIN MADRE'.",
+   "tecnica_visual": "Screen shake, explosión de partículas vectoriales y cambio instantáneo de skin."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 11,
+   "que_se_ve": "Escena de aula escolar con tarjeta de suscripción animada y botón rojo.",
+   "tecnica_visual": "CTA superpuesto con microinteracción de clic de suscripción."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 2.75,
+  "comentario": "Ultrarrápido y al grano, diseñado para chistes cortos con resolución instantánea."
+ },
+ "momento_wow": {
+  "segundo": 4,
+  "que_pasa": "Impacto sísmico de la pirámide que deja al personaje tiznado con humo saliendo de su cabeza."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción humorística y directa",
+  "hace_bucle": false,
+  "cta": "Suscríbete a Educación Moderna"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra-bold con trazo negro y píldoras redondeadas superiores.",
+  "animacion": "Pop-in palabra por palabra en sincronía estricta con el habla.",
+  "subtitulos": "Texto blanco/verde grande centrado con contorno negro de alto contraste."
+ },
+ "color_y_luz": "Paleta plana vectorial, colores saturados y flash blanco de impacto.",
+ "camara_y_transiciones": [
+  "Corte directo",
+  "Screen shake abrupto en el impacto"
+ ],
+ "efectos": [
+  "Líneas de velocidad",
+  "Partículas de humo cartoon en bucle",
+  "Screen shake / cámara temblorosa"
+ ],
+ "graficos_y_datos": "Badges de contexto flotantes tipo videojuego/meme ('TÁPER CON SOBRAS', 'SIN MADRE').",
+ "sonido": {
+  "voz": "Doblaje cómico y sobreactuado estilo animación independiente.",
+  "musica": "Tema cómico y ligero en segundo plano.",
+  "efectos_sonido": [
+   "Silbido de caída libre",
+   "Explosión/golpe sordo",
+   "Clic de botón"
+  ],
+  "mezcla": "Voz al frente, SFX con impacto exagerado para enfatizar el humor."
+ },
+ "que_lo_hace_premium": [
+  "Sincronía perfecta entre audio, texto animado y remate visual",
+  "Identidad visual coherente y simplificada tipo webtoon",
+  "Uso inteligente de etiquetas UI para reforzar el remate"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Screen Shake en Impacto",
+   "como_hacerlo_en_codigo": "Calcular un offset en X/Y usando Math.sin(frame) multiplicando por una función de decaimiento (spring o interpolate) al activarse el frame del golpe."
+  },
+  {
+   "tecnica": "Badge flotante dinámico (UI Pill)",
+   "como_hacerlo_en_codigo": "Componente contenedor con fondo semi-transparente, border-radius alto, y animación de entrada mediante spring({ from: 0.8, to: 1 }) en scale y opacity."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar un concepto financiero extremo mediante una hipérbole animada (ej: '¿Sabías que si inviertes 1€ a 500 años y cae una pirámide inflacionaria...?') usando badges explicativos flotantes."
+}

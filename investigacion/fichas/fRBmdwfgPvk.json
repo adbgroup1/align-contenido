@@ -1,0 +1,108 @@
+{
+ "id": "fRBmdwfgPvk",
+ "url": "https://www.youtube.com/shorts/fRBmdwfgPvk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Kevin cobró su aguinaldo… en espíritu 🎁",
+ "canal": "Puro cuento",
+ "vistas": 4723,
+ "ratio": 19.3,
+ "duracion_s": 53,
+ "formato": "otro",
+ "nicho": "comedia laboral y finanzas",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano general de oficina con subtítulo 'KEVIN FUE POR SU AGUINALDO' mientras Kevin aborda al jefe.",
+  "tecnica": "Planteamiento directo de conflicto laboral y expectativa de dinero.",
+  "por_que_engancha": "Genera empatía inmediata sobre la temática del cobro de aguinaldo de fin de año."
+ },
+ "segundo_gancho": "A los 4s el jefe cuestiona qué hizo Kevin durante el año para merecer el pago.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Kevin pide su aguinaldo en el escritorio del gerente.",
+   "tecnica_visual": "Cortes plano/contraplano en animación 2D con sincronización labial."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 14,
+   "que_se_ve": "El jefe muestra una lista con tres meses de faltas de Kevin.",
+   "tecnica_visual": "Inserto en primer plano de documento gráfico 'FALTAS'."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 24,
+   "que_se_ve": "Kevin justifica faltas diciendo que asistió 'en espíritu'; el jefe anuncia aguinaldo espiritual.",
+   "tecnica_visual": "Plano medio con gota de sudor animada expresando sorpresa cómica."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 39,
+   "que_se_ve": "Entrega de sobre vacío con 'buenos deseos'; Kevin confiesa que su casero es su madre.",
+   "tecnica_visual": "Prop interactivo (sobre) y cambio de expresión a enojo/frustración."
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 53,
+   "que_se_ve": "Kevin promete asistir diario el próximo año, rematando con 'en espíritu'; el jefe se desespera.",
+   "tecnica_visual": "Remate con gesto de manos en la cabeza y gota de tensión."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 21,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Montaje dinámico de plano/contraplano estilo sitcom que mantiene la agilidad del diálogo."
+ },
+ "momento_wow": {
+  "segundo": 24,
+  "que_pasa": "El jefe le entrega un sobre físico pero revela que solo contiene 'buenos deseos'."
+ },
+ "cierre": {
+  "tipo": "remate humorístico",
+  "hace_bucle": false,
+  "cta": "ninguno explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa, bordes negros e interiores blancos/amarillos con sombras duras.",
+  "animacion": "Palabra por palabra resaltada con escala súbita al ritmo de la voz.",
+  "subtitulos": "Subtítulos centrados en el tercio inferior optimizados para consumo vertical."
+ },
+ "color_y_luz": "Paleta corporativa plana y saturada (verdes, marrones y celestes) con iluminación difusa constante.",
+ "camara_y_transiciones": [
+  "Corte directo continuo",
+  "Alternancia plano medio Kevin y plano medio Jefe",
+  "Insert en primer plano de atrezzo (lista de faltas)"
+ ],
+ "efectos": [
+  "Emoticonos de sudor estilo anime",
+  "Parpadeo y sincronización labial recortada",
+  "Pestañeos y movimientos de cejas para énfasis"
+ ],
+ "graficos_y_datos": "Hoja de faltas mensual estilizada como lista minimalista.",
+ "sonido": {
+  "voz": "Doblaje caricaturesco expresivo a dos voces (joven informal y adulto serio).",
+  "musica": "Tema instrumental cómico y discreto en segundo plano.",
+  "efectos_sonido": [
+   "Whoosh de aparición de lista",
+   "Golpes secos de acento cómico"
+  ],
+  "mezcla": "Voces al frente con música comprimida debajo para total inteligibilidad."
+ },
+ "que_lo_hace_premium": [
+  "Actuación de voz y timing cómico muy pulido",
+  "Expresiones faciales secundarias bien temporizadas",
+  "Subtitulado dinámico que no invade la acción"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos cinéticos palabra por palabra sincronizados con audio",
+   "como_hacerlo_en_codigo": "Mapear un array de timestamps generado por Whisper y alternar escala y color mediante useCurrentFrame() e interpolate()."
+  },
+  {
+   "tecnica": "Aparición tipo pop de documento (insert)",
+   "como_hacerlo_en_codigo": "Animar spring({frame, fps, config: {damping: 12}}) controlando translateY y scale para la entrada del componente del papel."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el diálogo a una animación 2D corta entre el 'Yo del presente' y el 'Yo del futuro' discutiendo el ahorro del aguinaldo o su gasto en compras impulsivas."
+}

@@ -1,0 +1,114 @@
+{
+ "id": "HC1OX71onAA",
+ "url": "https://www.youtube.com/shorts/HC1OX71onAA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "$3.4T Mega-Merger Dead: Why Tesla & SpaceX Walked Away #shorts",
+ "canal": "The Other Side Brief",
+ "vistas": 42912,
+ "ratio": 36.1,
+ "duracion_s": 170,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas y Tecnología",
+ "hook": {
+  "texto_y_visual_0_3s": "BIGGEST MERGER DEAD: WHO KILLED IT? con imágenes divididas de Elon Musk y Robyn Denholm.",
+  "tecnica": "Titular de alto impacto con pregunta abierta sobre una cifra trillonaria.",
+  "por_que_engancha": "Plantea un conflicto multimillonario inmediato que afecta a empresas globales líderes."
+ },
+ "segundo_gancho": "Explicación visual de cómo Tesla perdió $200B en minutos mientras SpaceX permaneció estable.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Introducción de la noticia con imágenes de Elon Musk e intervenciones públicas.",
+   "tecnica_visual": "Split-screen y subtítulos dinámicos de alto contraste."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 24,
+   "que_se_ve": "Clips de audio de Musk y documento legal SEC que cancela los comités.",
+   "tecnica_visual": "Cuadro de resalte animado sobre texto del documento oficial."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 40,
+   "que_se_ve": "Pantalla de datos con el impacto bursátil opuesto entre Tesla y SpaceX.",
+   "tecnica_visual": "Tarjeta de texto financiera con viñetas en contraste cromático."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 113,
+   "que_se_ve": "Desglose de comités y gráfico de barras comparando el EBITDA 2027E de ambos.",
+   "tecnica_visual": "Gráfico de columnas animado con cifras de valoración."
+  },
+  {
+   "desde_s": 113,
+   "hasta_s": 140,
+   "que_se_ve": "Imágenes de fábricas de Tesla y fragmentos de analistas en TV (Bloomberg/CNBC).",
+   "tecnica_visual": "Superposición de rótulos estilo telediario financiero (lower thirds)."
+  },
+  {
+   "desde_s": 140,
+   "hasta_s": 170,
+   "que_se_ve": "Gráficos de mercados de predicción (Kalshi/Polymarket) y plano final de SpaceX.",
+   "tecnica_visual": "Gráficos de líneas interactivos y pantalla final de cierre."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 5.3,
+  "comentario": "Ritmo analítico de ritmo constante, alternando explicaciones en voz en off con tarjetas gráficas bien estructuradas."
+ },
+ "momento_wow": {
+  "segundo": 50,
+  "que_pasa": "Aparición del gráfico de EBITDA comparativo ($110B vs $18B) revelando la verdadera brecha de valoración."
+ },
+ "cierre": {
+  "tipo": "Pregunta de reflexión",
+  "hace_bucle": false,
+  "cta": "Pantalla de marca final: 'The Other Side Brief - Hear the outro side'."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en negrita (estilo Montserrat/Inter).",
+  "animacion": "Aparición suave por palabra y resaltado de frases clave en amarillo.",
+  "subtitulos": "Subtítulos centrados en la parte inferior con caja negra semitransparente."
+ },
+ "color_y_luz": "Fondo azul oscuro corporativo con acentos en amarillo brillante, verde de mercado positivo y rojo de pérdidas.",
+ "camara_y_transiciones": [
+  "Cortes limpios directos",
+  "Zooms in/out suaves sobre documentos y fotos",
+  "Desplazamiento vertical de tarjetas gráficas"
+ ],
+ "efectos": [
+  "Resaltador de texto brillante sobre documentos PDF",
+  "Animación de barras de gráfico creciendo",
+  "Oscurecimiento de fondo para destacar texto"
+ ],
+ "graficos_y_datos": "Tarjetas informativas bien tipografiadas, gráficos de columnas dinámicos y capturas de plataformas de predicción financiera.",
+ "sonido": {
+  "voz": "Voz en off sintética/profesional en inglés, con tono periodístico grave y claro.",
+  "musica": "Synth-pad ambiental de suspense corporativo, mantenido en volumen bajo.",
+  "efectos_sonido": [
+   "Clicks sutiles en cambios de texto",
+   "Swoosh suave en transiciones de datos"
+  ],
+  "mezcla": "Voz muy prominente en el centro, música de fondo sutil."
+ },
+ "que_lo_hace_premium": [
+  "Estética limpia de periodismo financiero tipo Bloomberg o Financial Times.",
+  "Uso riguroso y elegante de la visualización de datos sin saturar la pantalla.",
+  "Excelente jerarquía tipográfica con código de colores claro para métricas."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico de barras animado",
+   "como_hacerlo_en_codigo": "Usar `spring()` de Remotion para animar la altura `height` del contenedor de la barra de 0 a su valor relativo."
+  },
+  {
+   "tecnica": "Efecto resaltador en texto de documentos",
+   "como_hacerlo_en_codigo": "Animar el ancho `width` de un `div` absoluto amarillo con `opacity: 0.4` sobre la línea de texto deseada usando `interpolate()`."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar por qué dos fondos de inversión populares o ETFs con la misma comisión rinden distinto, usando gráficos comparativos de EBITDA y tarifas en Remotion."
+}

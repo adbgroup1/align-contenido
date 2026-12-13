@@ -1,0 +1,129 @@
+{
+ "id": "1qT7S6ut_Dk",
+ "url": "https://www.youtube.com/shorts/1qT7S6ut_Dk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Por qué el casino siempre gana (y Roberto no) #animacion  #humor #business #dinero",
+ "canal": "Puro Bisne",
+ "vistas": 1876,
+ "ratio": 45.8,
+ "duracion_s": 165.7,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y psicología del juego",
+ "hook": {
+  "texto_y_visual_0_3s": "Roberto frente al casino con su aguinaldo listo para multiplicarlo.",
+  "tecnica": "Planteamiento narrativo cómico con personaje arquetípico.",
+  "por_que_engancha": "Genera empatía y morbo ante un error financiero clásico e inminente."
+ },
+ "segundo_gancho": "Metáfora cómica de Roberto eligiendo 'confianza' en lugar de 'neuronas'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 11,
+   "que_se_ve": "Presentación de Roberto en la entrada del casino y metáfora en el cielo.",
+   "tecnica_visual": "Animación de personajes 3D estilo low-poly cartoon."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 29,
+   "que_se_ve": "Entrada al casino: ausencia de ventanas, relojes y bebidas gratis.",
+   "tecnica_visual": "Recorrido de cámara en escenario interior con elementos rotulados."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 50,
+   "que_se_ve": "Mesa de ruleta explicando la ventaja estadística de las casillas verdes.",
+   "tecnica_visual": "Primer plano cenital con infografía sobreimpresa del 50/50 vs números reales."
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 65,
+   "que_se_ve": "Roberto gana las primeras apuestas y el gerente lo vigila.",
+   "tecnica_visual": "Corte a monitores CCTV del casino con contador de apuestas."
+  },
+  {
+   "desde_s": 65,
+   "hasta_s": 105,
+   "que_se_ve": "Roberto pasa a las tragamonedas y experimenta pérdidas disfrazadas de victoria y 'near miss'.",
+   "tecnica_visual": "Animación de rodillos, confeti celebratorio con números negativos flotantes."
+  },
+  {
+   "desde_s": 105,
+   "hasta_s": 128,
+   "que_se_ve": "Estrategia Martingala fallida en la ruleta hasta llegar al límite de mesa.",
+   "tecnica_visual": "Multiplicadores en pantalla (x2, x4, x8) y acumulación de fichas."
+  },
+  {
+   "desde_s": 128,
+   "hasta_s": 147,
+   "que_se_ve": "Roberto sale arruinado a las 5:00 AM y recibe tarjeta VIP.",
+   "tecnica_visual": "Contraste cómico de texto en pantalla con costos reales y rechazo social."
+  },
+  {
+   "desde_s": 147,
+   "hasta_s": 165.7,
+   "que_se_ve": "Conclusión sobre la ventaja de la casa y despedida de Roberto.",
+   "tecnica_visual": "Plano general de despedida con llamado a compartir."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 5.1,
+  "comentario": "Dinámico y narrativo, sostenido por cambios de plano constantes y gags visuales sincronizados con la locución."
+ },
+ "momento_wow": {
+  "segundo": 75,
+  "que_pasa": "La máquina celebra con confeti y campanas un premio mientras el texto muestra que en realidad perdió $600."
+ },
+ "cierre": {
+  "tipo": "Llamada a compartir / CTA social",
+  "hace_bucle": false,
+  "cta": "Mándale este video a tu amigo el donador."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold redondeada con trazo negro grueso e impacto visual.",
+  "animacion": "Pop-in palabra por palabra con tracking de voz.",
+  "subtitulos": "Subtítulos dinámicos de alto contraste en la zona inferior/central."
+ },
+ "color_y_luz": "Paleta saturada y vibrante dominada por púrpuras, rojos y dorados típicos de casino.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Zooms dinámicos a rostros y objetos clave",
+  "Tomas cenitales para infografía de ruleta",
+  "Efecto de pantallas de vigilancia CCTV"
+ ],
+ "efectos": [
+  "Textos y etiquetas 2D flotantes",
+  "Confeti de partículas",
+  "Iconos flotantes de bombilla de idea y multiplicadores"
+ ],
+ "graficos_y_datos": "Rótulos con cálculos monetarios (-$1,000, +$400, -$600) y desglose de casillas de ruleta (18 rojas, 18 negras, 2 verdes).",
+ "sonido": {
+  "voz": "Locución en español neutro/mexicano, enérgica, cómica y sarcástica.",
+  "musica": "Pista rítmica y alegre de fondo que mantiene el tono ligero.",
+  "efectos_sonido": [
+   "Campanas de jackpot",
+   "Fichas de casino",
+   "Giro de ruleta",
+   "Swishes de transición"
+  ],
+  "mezcla": "Voz al frente nítida con ducking adecuado sobre la música y efectos."
+ },
+ "que_lo_hace_premium": [
+  "Diseño narrativo impecable que explica conceptos matemáticos complejos de forma digerible.",
+  "Animación 3D estilizada y expresiva.",
+  "Sincronización milimétrica entre chistes visuales y guion."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Etiquetas de dinero y pérdidas con counter interpolado",
+   "como_hacerlo_en_codigo": "Uso de interpolate() y spring() para animar números de balance positivo a negativo con cambio condicional de color."
+  },
+  {
+   "tecnica": "Overlay de cámaras de seguridad con glitch",
+   "como_hacerlo_en_codigo": "Composición dividida en grid con CSS grid, filtro de tinte verdoso/ruido y overlays de texto estilo CCTV usando useCurrentFrame()."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el sesgo de la 'falacia del costo hundido' o 'interés compuesto inverso' en deudas usando un personaje recurrente que toma malas decisiones financieras cotidianas."
+}

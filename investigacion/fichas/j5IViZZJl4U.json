@@ -1,0 +1,126 @@
+{
+ "id": "j5IViZZJl4U",
+ "url": "https://www.youtube.com/shorts/j5IViZZJl4U",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Nunca trabajó y acabó siendo el jefe (ficción) #Shorts",
+ "canal": "ironia-news",
+ "vistas": 6738,
+ "ratio": 116.2,
+ "duracion_s": 34,
+ "formato": "motion sin cara",
+ "nicho": "Sátira laboral y humor corporativo",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel 'TRABAJA 0 HORAS... Y ES EL JEFE' con el protagonista bebiendo café plácidamente en su despacho mientras otros cargan pilas de folios.",
+  "tecnica": "Paradoja de alto contraste / Provocación cómica",
+  "por_que_engancha": "Plantea una injusticia laboral absurda pero cotidiana que despierta curiosidad inmediata por saber cómo lo logró."
+ },
+ "segundo_gancho": "A los 3-5s contrasta el estrés caótico del resto de la oficina con su calma absoluta al servirse café e ir al baño.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Protagonista sonriente bebiendo café en despacho de dirección; empleados estresados al fondo.",
+   "tecnica_visual": "Plano medio fijo con cartelería superior fija y microanimación de sorbo."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 8,
+   "que_se_ve": "Caminata relajada entre compañeros corriendo, parada de café y visita de 20 min al baño.",
+   "tecnica_visual": "Plano lateral con kinetic typography destacando '20 MIN'."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 14,
+   "que_se_ve": "Sala de juntas; compañera expone y él se apropia de la idea con gesto triunfal.",
+   "tecnica_visual": "Zoom in rápido y snap cut al gesto del protagonista."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 20,
+   "que_se_ve": "Gráfica de ventas cayendo (él culpa a la estrategia) y subiendo (se atribuye el mérito).",
+   "tecnica_visual": "Morphing de gráfica en pizarra y reacción cómica de los miembros del equipo."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 26,
+   "que_se_ve": "Jefe lo felicita con confeti; hojas de calendario vuelan con títulos de ascenso.",
+   "tecnica_visual": "Efecto de partículas (confeti) y animación de pase de páginas acelerado."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 31,
+   "que_se_ve": "Discurso con megáfono y cadena de oro reduciendo descansos ajenos desde su nuevo estatus.",
+   "tecnica_visual": "Composición jerárquica: él sobre la mesa y luego en oficina privada atendido por secretaria."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 34,
+   "que_se_ve": "Edificio corporativo de noche con sello rojo de 'PENDIENTE' sobre las vacaciones del espectador.",
+   "tecnica_visual": "Animación de sello con impacto elástico (stamp hit) y fade out cómico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 2.4,
+  "comentario": "Ultra ágil; cada remate narrativo dura menos de 2 segundos, manteniendo alta tensión visual mediante cambios constantes de perspectiva."
+ },
+ "momento_wow": {
+  "segundo": 24,
+  "que_pasa": "Secuencia rápida de calendario que resume años de ascensos injustificados en apenas 2 segundos."
+ },
+ "cierre": {
+  "tipo": "Remate sarcástico apelando al espectador",
+  "hace_bucle": false,
+  "cta": "Pregunta retórica sobre la aprobación de vacaciones ('¿Y tú?')"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica bold con bordes redondeados y contorno oscuro para alto contraste.",
+  "animacion": "Palabra por palabra sincrónica con la voz; títulos clave con escala tipo pop-up.",
+  "subtitulos": "Centrados abajo, blancos con resalte amarillo/cian para palabras de énfasis."
+ },
+ "color_y_luz": "Paleta corporativa caricaturizada: tonos fríos y grises en la oficina contrastados con acentos cálidos y colores vivos en carteles y gráficas.",
+ "camara_y_transiciones": [
+  "Zooms digitales rápidos hacia expresiones faciales",
+  "Whip pan horizontal simulando desplazamiento rápido",
+  "Cortes directos al ritmo del habla"
+ ],
+ "efectos": [
+  "Líneas de velocidad (speed lines)",
+  "Partículas 2D para confeti",
+  "Impacto con escala y temblor para el sello final"
+ ],
+ "graficos_y_datos": "Gráfica de barras/línea esquemática en pizarra proyectora con flechas verde y roja para comunicar éxito o fracaso instantáneo.",
+ "sonido": {
+  "voz": "Locución en español neutro, ritmo cómico y tono narrativo irónico.",
+  "musica": "Pista alegre y ligera en pizzicato/acústico de fondo a volumen moderado.",
+  "efectos_sonido": [
+   "Sorbo de taza",
+   "Whoosh de transición",
+   "Pop de confeti",
+   "Golpe de sello seco"
+  ],
+  "mezcla": "Voz prominente al frente con compresión alta; SFX sincronizados milimétricamente en cada remate cómico."
+ },
+ "que_lo_hace_premium": [
+  "Sincronía exacta entre gestos de personajes, locución y efectos de sonido.",
+  "Diseño de personajes sencillo y expresivo que no distrae del mensaje.",
+  "Estructura narrativa compacta sin tiempos muertos."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de gráfico financiero reactivo",
+   "como_hacerlo_en_codigo": "Usar interpolate(frame, [0, 15], [0, 100], {extrapolateRight: 'clamp'}) para animar la altura de barras SVG o el path de línea mediante strokeDashoffset."
+  },
+  {
+   "tecnica": "Sello 'Pendiente' / 'Aprobado'",
+   "como_hacerlo_en_codigo": "Aplicar spring({frame, fps, config: {damping: 12, stiffness: 200}}) sobre escala de 2.0 a 1.0 combinada con una ligera rotación aleatoria (-8deg)."
+  },
+  {
+   "tecnica": "Hojas de calendario deshojándose",
+   "como_hacerlo_en_codigo": "Secuencia de componentes intercalados con Sequence de Remotion alternando translate y rotateX con perspectiva CSS rápida para simular el paso de meses/días."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar 'Cómo los bancos ganan con tu dinero mientras duermes' usando un personaje que no hace nada mientras las comisiones y rendimientos crecen en pantalla."
+}
