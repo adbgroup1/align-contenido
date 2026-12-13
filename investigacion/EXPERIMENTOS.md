@@ -86,6 +86,12 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 13 dic (Semana, tanda 2)
+- **H71 · La misma euforia en tres épocas:** un tema de inversión contado como **flashback con el mismo personaje en
+  varias épocas** (1637, 2000, 2026, repitiendo la misma frase) retiene más (% que pasa de 3 s, tiempo visto) que
+  nuestros P1 explicativos (CETES 141). Fuera: RADAR #3c (ficha `2qxkq_Zli2A`, el giro generacional) y H38 «¿Y si…?» con
+  época. Prueba: **W51-10** (E-6, Alain narra). Cruza con H62 y H65.
+
 ### ESCALAR (hacer más, con variaciones)
 - **DESPEGA · RÉCORD (visto por Claude en Metricool el 6 dic a las 12:00; el Resultados de las 07:00 aún no tenía
   datos): W49-25 «Tía Chuy» (chat del grupo de la familia y el aguinaldo, México, 5 dic): 2.505 vistas en ≈1 día

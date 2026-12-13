@@ -34,7 +34,7 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
 ## Esta semana
 
 ### Lun 14 dic
-- **E-14 · Buffett murió con unos 160.000 millones de dólares… y vivía en la casa que compró en 1958 por 31.500** · `P1` · inversión: sí · caduca: 26 dic · **para Alain** · **H67 (probar YA)**
+- **E-14 · Buffett murió con unos 160.000 millones de dólares… y vivía en la casa que compró en 1958 por 31.500** · `P1` · inversión: sí · caduca: 26 dic · **para Alain** · **H67 (probar YA)** · **→ W51-07** (Semana, 13 dic)
   - **Por qué ahora:** Warren Buffett murió el 1 dic 2026, a los 96 años, según anunció Berkshire Hathaway
     ([Telemundo](https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/muere-warren-buffett-el-legendario-inversor-y-filantropo-conocido-como-rcna612269); [WOWT, 1 dic 2026](https://www.wowt.com/2026/12/01/billionaire-investor-warren-buffett-dies-96/)).
     Fuera, 10 cuentas en 11 días con su biografía exprés (2,7 M, 637 mil, 91 mil en español; RADAR #1).
@@ -50,7 +50,7 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
     su empresa ni «invierte como Buffett»; sin su foto real: se dibuja.
 
 ### Mar 15 dic
-- **E-3 · GTA VI hizo 3.790 millones de dólares en un día: más que cualquier estreno de cine** · `P3` · inversión: no · caduca: no (se enfría en enero)
+- **E-3 · GTA VI hizo 3.790 millones de dólares en un día: más que cualquier estreno de cine** · `P3` · inversión: no · caduca: no (se enfría en enero) · **→ W51-09** (Semana, 13 dic)
   - **Por qué ahora:** salió el 19 nov 2026; Take-Two anunció el 20 nov US$3.790 millones en ventas del primer día,
     más de 4 veces lo que hizo GTA V en sus primeras 24 h (~US$800 millones, 2013), y 32,5 millones de copias en
     preventa ([Forbes Chile, 20 nov 2026](https://forbes.cl/life/2026-11-20/gta-6-recaudo-3-800-millones-de-dolares-en-ventas-el-primer-dia-el-mayor-lanzamiento-de-la-historia-en-el-sector-del-entretenimiento/); [Emol](https://www.emol.com/noticias/Economia/2026/11/20/1217744/gta-recaudacion.html)). Ganó en los The Game Awards del 10–11 dic y fue de lo más buscado el 11 dic ([Telemundo](https://www.telemundo.com/noticias/noticias-telemundo/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-viernes-11-de-diciembre-de-2026-tmvo13253545)); confirmar el premio exacto en fuente antes de citarlo.
@@ -63,7 +63,7 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
   - **Cuidado legal:** sin imágenes ni música del juego (copyright): se dibuja en código; no recomendar la acción.
 
 ### Mié 16 dic
-- **E-4 · La empresa de robots que subió 460 % el primer día: qué es una salida a bolsa y qué pasa después** · `P1` · inversión: sí · caduca: no · para Alain (si E-13 no sale)
+- **E-4 · La empresa de robots que subió 460 % el primer día: qué es una salida a bolsa y qué pasa después** · `P1` · inversión: sí · caduca: no · para Alain (si E-13 no sale) · **→ W51-12** (Semana, 13 dic)
   - **Por qué ahora:** la fiebre de la IA y los robots sigue; Unitree (robots humanoides, China) debutó en Shanghái en
     agosto de 2026, llegó a +600 % intradía y cerró +460 %, con una demanda de 8.000 veces la oferta y US$904 M
     recaudados ([Euronews, 19 ago 2026](https://es.euronews.com/2026/08/19/los-robots-bailarines-y-patinadores-de-unitree-debutan-en-bolsa-con-una-subida-del-600); [Forbes Argentina](https://www.forbesargentina.com/money/unitree-recaudo-us-904-millones-su-salida-bolsa-recibio-una-demanda-8000-veces-superior-oferta-n95888)).
@@ -74,7 +74,7 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
   - **Cuidado legal:** no nombrar la acción como oportunidad; lo pasado con fecha y «no garantiza nada».
 
 ### Jue 17 dic
-- **E-15 · Tu dinero en una montaña rusa: 100 dólares en un índice amplio durante 30 años** · `P1` · inversión: sí · caduca: no · **para Alain** · **pedido de Andrés (buzón 11 dic)**
+- **E-15 · Tu dinero en una montaña rusa: 100 dólares en un índice amplio durante 30 años** · `P1` · inversión: sí · caduca: no · **para Alain** · **pedido de Andrés (buzón 11 dic)** · **→ W51-08** (Semana, 13 dic)
   - **Por qué ahora:** lo pidió Andrés (buzón `20261211-210000-andres.md`, punto 2) a partir del reel de la montaña rusa
     (ficha `ig-DfFi__Pxx1M`, 19 mil compartidos). Y encaja con la semana: la caída del 10 dic (E-13) es una bajada más.
   - **Puente al dinero:** invertir a largo plazo es subirse a algo que baja de golpe y sube despacio; las bajadas son
@@ -86,7 +86,7 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
     estaciones numeradas por década (PROGRESO: sí), 8 piezas; al final la maqueta se encoge dentro de un móvil.
   - **Cuidado legal:** «índice amplio» como concepto; ni un fondo ni un banco con nombre; nada de «si inviertes hoy
     tendrás…».
-- **E-8 · La cena de fin de año y «dividimos a partes iguales»** · `P4` · inversión: no · caduca: 31 dic
+- **E-8 · La cena de fin de año y «dividimos a partes iguales»** · `P4` · inversión: no · caduca: 31 dic · **→ W51-11** (Semana, 13 dic)
   - **Por qué ahora:** semana de cenas de empresa y de amigos en todo el mundo hispano.
   - **Puente al dinero:** quien pidió agua paga el vino del otro; la pequeña injusticia que todos han vivido.
   - **Dato:** sin dato (es comedia; el guion no inventa cifras de encuestas).
@@ -115,7 +115,7 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
   - **Cuidado legal:** sin escudos, imágenes de jugadores ni logotipos de la FIFA; no hablar mal de nadie con nombre.
 
 ### Sáb 19 dic
-- **E-6 · Hoy la tecnología pesa más en la bolsa que en la burbuja de las puntocom** · `P1` · inversión: sí · caduca: no
+- **E-6 · Hoy la tecnología pesa más en la bolsa que en la burbuja de las puntocom** · `P1` · inversión: sí · caduca: no · **→ W51-10** (Semana, 13 dic)
   - **Por qué ahora:** el debate de la «burbuja de la IA» está en todas las portadas tras la caída de Nvidia y las
     dos jornadas de ventas del 4–7 dic (AP, 8 dic 2026), y la caída del 2,9 % del 10 dic (ver E-13). Además, el 10 dic la revista TIME eligió como Persona del Año 2026 a un directivo de una empresa de IA ([Euronews, 10 dic 2026](https://es.euronews.com/2026/12/10/dario-amodei-ceo-de-anthropic-es-la-persona-del-ano-2026-de-time)): la IA está en todas partes. **No construir el guion sobre esa persona ni su empresa**; basta con «la IA es el tema del año».
   - **Puente al dinero:** qué es una burbuja contado con tres: tulipanes (1637), puntocom (2000) y la IA hoy;
