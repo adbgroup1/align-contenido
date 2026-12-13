@@ -1,0 +1,141 @@
+{
+ "id": "S1mWY-VcS0c",
+ "url": "https://www.youtube.com/shorts/S1mWY-VcS0c",
+ "fuente": "gemini",
+ "modelo": "gemini-3.7-flash",
+ "titulo": "Why The Richest Man Kept His Worst Investment 🤔",
+ "canal": "Unbelievable History Daily",
+ "vistas": 173127,
+ "ratio": 295.4,
+ "duracion_s": 107,
+ "formato": "otro",
+ "nicho": "Finanzas personales e inversiones (Storytelling biográfico)",
+ "hook": {
+  "texto_y_visual_0_3s": "Warren Buffett en una catedral de oro, seguido de su modesta casa con el rótulo de 160 mil millones vs 31.500 dólares.",
+  "tecnica": "Paradoja extrema y contraste de escala visual/monetaria.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre por qué un multimillonario viviría en una casa tan barata."
+ },
+ "segundo_gancho": "A los 11 segundos: 'Rewind to when he's eleven', iniciando el viaje cronológico del héroe financiero.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Buffett anciano entre montañas de oro y frente a su casa modesta en Omaha.",
+   "tecnica_visual": "Slow zoom in, iluminación dramática y contraste de opulencia vs sobriedad."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 27,
+   "que_se_ve": "Infancia a los 11 años comprando y vendiendo su primera acción, gráfico en pizarra y primera regla escrita.",
+   "tecnica_visual": "Parallax 2.5D, gráficos dibujados con tiza y animación de trazos."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 36,
+   "que_se_ve": "Adolescencia deduciendo su bicicleta y pilas de monedas multiplicándose.",
+   "tecnica_visual": "Stop-motion simulado con crecimiento geométrico de monedas y perspectiva cenital."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 53,
+   "que_se_ve": "Buffett joven casado negándose a comprar casa, calculando el coste de oportunidad hasta comprar su 'folly'.",
+   "tecnica_visual": "Transición de escena familiar a exterior con cartel de venta y entrega de llaves."
+  },
+  {
+   "desde_s": 53,
+   "hasta_s": 63,
+   "que_se_ve": "Subida por escalones de oro hacia las nubes, contrastado con yates y mansiones de otros ricos.",
+   "tecnica_visual": "Paneo vertical ascendente épico y cambio radical de paleta de color."
+  },
+  {
+   "desde_s": 63,
+   "hasta_s": 73,
+   "que_se_ve": "Rutina diaria afeitándose, pidiendo desayuno de $2.61 en el drive-thru de McDonald's.",
+   "tecnica_visual": "Composición cotidiana con reflejos en espejo y encuadre vehicular."
+  },
+  {
+   "desde_s": 73,
+   "hasta_s": 84,
+   "que_se_ve": "Anciano haciendo cuentas: balanza con la casa versus monedas de oro.",
+   "tecnica_visual": "Metáfora visual con balanceo físico e iluminación de flexo tenue."
+  },
+  {
+   "desde_s": 84,
+   "hasta_s": 95,
+   "que_se_ve": "Buffett observando la casa nevada y mostrando en su mano dos anillos de boda.",
+   "tecnica_visual": "Primer plano macro con profundidad de campo desenfocada."
+  },
+  {
+   "desde_s": 95,
+   "hasta_s": 107,
+   "que_se_ve": "Pared con fotos familiares, vista exterior de la casa y primer plano final sonriendo: 'Warren Buffett'.",
+   "tecnica_visual": "Slow zoom a retrato, barrido nostálgico y fade out final."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 34,
+  "segundos_por_plano_medio": 3.1,
+  "comentario": "Cadencia rítmica pausada pero constante, perfectamente sincronizada con cada giro del guion narrativo."
+ },
+ "momento_wow": {
+  "segundo": 130,
+  "que_pasa": "Aparecen en primer plano los dos anillos de boda como sus verdaderas 'mejores inversiones', cambiando el tono financiero a emocional."
+ },
+ "cierre": {
+  "tipo": "Revelación biográfica e impacto emocional",
+  "hace_bucle": false,
+  "cta": "Ninguno directo; cierre centrado en moraleja de marca personal."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold y compacta con trazo exterior negro sutil.",
+  "animacion": "Palabra por palabra con ligero pop-in al ritmo de la voz.",
+  "subtitulos": "Texto amarillo centrado en tercio inferior de alta visibilidad."
+ },
+ "color_y_luz": "Paleta cálida y nostálgica (tonos madera, dorados y anaranjados) contrastada con exteriores fríos invernales.",
+ "camara_y_transiciones": [
+  "Slow zoom in y zoom out continuo",
+  "Paneos verticales sutiles en 2.5D",
+  "Cortes limpios directos por golpe de voz"
+ ],
+ "efectos": [
+  "Partículas de polvo y nieve en suspensión",
+  "Efecto de resplandor (bloom) en fuentes de luz",
+  "Movimiento de parallax multicapa"
+ ],
+ "graficos_y_datos": "Líneas de gráficos bursátiles animados y cifras clave ($160 billion, $31,500, $2.61) integradas en el flujo.",
+ "sonido": {
+  "voz": "Narración profunda y pausada en inglés con tono reflexivo y cinematográfico.",
+  "musica": "Banda sonora orquestal/ambiental con piano y cuerdas que crece hacia el desenlace.",
+  "efectos_sonido": [
+   "Tiza sobre pizarra",
+   "Tintineo de monedas",
+   "Foley de llaves y pasos sobre nieve"
+  ],
+  "mezcla": "Voz al frente con compresión cálida; música y foley en segundo plano equilibrado."
+ },
+ "que_lo_hace_premium": [
+  "Dirección de arte pictórica consistente estilo anime/cómic retro",
+  "Guion impecable que subvierte expectativas financieras hacia valores humanos",
+  "Animación ambiental sutil que da vida a ilustraciones estáticas"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto Parallax 2.5D en ilustraciones",
+   "como_hacerlo_en_codigo": "Separar capas en PNG (fondo, personaje, luces) y modular translate/scale con interpolate(frame, [0, 90], [1, 1.05])."
+  },
+  {
+   "tecnica": "Subtítulos sincronizados palabra a palabra",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con marcas de tiempo usando spring() para una escala de 0.8 a 1 en cada palabra activa."
+  },
+  {
+   "tecnica": "Crecimiento de monedas e infografía",
+   "como_hacerlo_en_codigo": "Renderizar elementos iterativos en bucle variando translateY y opacidad con escalonamiento según frame."
+  }
+ ],
+ "idea_para_ALIGN": "Estructurar un vídeo sobre el interés compuesto mostrando una pequeña decisión cotidiana (ej. suscripción mensual) frente a su valor proyectado en 30 años, cerrando con qué tiempo de vida realmente compras con ese ahorro.",
+ "mecanismo_humor": "giro (de dinero a emoción: los anillos de boda)",
+ "jerga": "ninguna (inglés)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "2D ilustrado / biografía"
+}

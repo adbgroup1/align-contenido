@@ -1,0 +1,122 @@
+{
+ "id": "Nzk-qu0PZ3g",
+ "url": "https://www.youtube.com/shorts/Nzk-qu0PZ3g",
+ "fuente": "gemini",
+ "modelo": "gemini-3.7-flash",
+ "titulo": "Warren Buffett's Worst Mistake Built His Empire #warrenbuffett #berkshirehathaway #business",
+ "canal": "Magnates",
+ "vistas": 126679,
+ "ratio": 161,
+ "duracion_s": 67,
+ "formato": "otro",
+ "nicho": "Finanzas e historia empresarial",
+ "hook": {
+  "texto_y_visual_0_3s": "Warren Buffett caminando furioso en una fábrica con billetes en mano. Subtítulo: 'Warren Buffett took over a whole company out of pure anger'.",
+  "tecnica": "Curiosity gap con contradicción emocional (enfado vs dinero absurdo: 12.5 centavos).",
+  "por_que_engancha": "Asocia a un ícono de la inversión racional con una decisión impulsiva y costosa."
+ },
+ "segundo_gancho": "A los 6-9s: 'And that mistake is the reason you know his name', prometiendo el origen de su fortuna.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Buffett joven caminando decidido por la fábrica textil mientras obreros lo observan.",
+   "tecnica_visual": "Caminar frontal en bucle con parallax de fondo y desenfoque de primer plano."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 22,
+   "que_se_ve": "Reunión en despacho clásico; acuerdo verbal a 11.50 y posterior oferta escrita a la baja.",
+   "tecnica_visual": "Plano y contraplano teatral con iluminación cálida de época."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 33,
+   "que_se_ve": "Buffett indignado con la carta; compra masiva de acciones y despido del anterior dueño en la junta directiva.",
+   "tecnica_visual": "Wipe mediante personaje cruzando; toma de poder centrada en mesa directiva."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 49,
+   "que_se_ve": "Buffett y socio recorren la fábrica decadente, salen a la calle y compran otros negocios.",
+   "tecnica_visual": "Traveling lateral continuo siguiendo al personaje de izquierda a derecha."
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 56,
+   "que_se_ve": "La fábrica vacía con polvo y rayos de sol cerrando definitivamente.",
+   "tecnica_visual": "Plano estático con atmósfera de partículas flotantes e iluminación volumétrica."
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 67,
+   "que_se_ve": "Buffett anciano en entrevista actual confesando la peor acción que compró.",
+   "tecnica_visual": "Corte a plano medio con luces de estudio de TV desenfocadas en bokeh."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 4.1,
+  "comentario": "Ritmo narrativo clásico de animación que acelera en la compra de activos y reposa en el remate."
+ },
+ "momento_wow": {
+  "segundo": 60,
+  "que_pasa": "Transición temporal al Buffett actual revelando con ironía que la peor compra fue 'Berkshire Hathaway'."
+ },
+ "cierre": {
+  "tipo": "Punchline / Curiosidad cerrada con branding sutil en tarjeta inferior.",
+  "hace_bucle": false,
+  "cta": "Badge 'Magnates: The full story is on the channel'."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold condensada, blanca con borde negro grueso y sombra sutil.",
+  "animacion": "Pop/bounce por palabra sincronizado con la locución.",
+  "subtitulos": "1-3 palabras por pantalla, centradas inferiormente."
+ },
+ "color_y_luz": "Paleta retro años 60: marrones, ocres y verdes industriales, contrastando con iluminación dramática lateral.",
+ "camara_y_transiciones": [
+  "Dolly in frontal continuo",
+  "Tracking lateral de marcha",
+  "Wipe natural con personajes pasando a primer plano",
+  "Cortes directos en diálogos"
+ ],
+ "efectos": [
+  "Volumetric light rays",
+  "Partículas de polvo suspendidas",
+  "Bokeh de luces de set"
+ ],
+ "graficos_y_datos": "Narración pura en personajes sin gráficas cuantitativas, priorizando drama sobre métricas.",
+ "sonido": {
+  "voz": "Voz en off profunda narrativa y actuaciones de voz para Buffett y contrapartes.",
+  "musica": "Banda sonora cinematográfica de tensión y cuerdas de época.",
+  "efectos_sonido": [
+   "Murmullo industrial",
+   "Firma en papel",
+   "Portazo",
+   "Pasos en madera",
+   "Risa final"
+  ],
+  "mezcla": "Ducking agresivo que mantiene la voz por encima de la rica ambientación sonora."
+ },
+ "que_lo_hace_premium": [
+  "Animación 2D con expresividad facial e acting cuidado",
+  "Diseño de sonido diegético realista para cada espacio",
+  "Iluminación volumétrica y texturas de pintura digital"
+ ],
+ "nota_calidad_visual_1_10": 9.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Parallax de caminata lateral en React",
+   "como_hacerlo_en_codigo": "Usa `interpolate(frame, [0, duration], [0, offset])` a diferentes velocidades en 3 `div` superpuestos (primer plano, personaje y fondo)."
+  },
+  {
+   "tecnica": "Luz volumétrica con CSS",
+   "como_hacerlo_en_codigo": "Crea polígonos semi-transparentes con `clip-path: polygon()` y gradiente lineal con `mix-blend-mode: screen` animando la opacidad con un sinusoidal suave."
+  }
+ ],
+ "idea_para_ALIGN": "Contar la peor inversión de un referente (ej. la compra de una acción por despecho) usando ilustraciones vectoriales con zoom continuo y remate irónico.",
+ "mecanismo_humor": "ironía (la peor compra fue Berkshire)",
+ "jerga": "ninguna (inglés)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "2D ilustrado / biografía"
+}

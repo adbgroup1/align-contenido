@@ -1,0 +1,132 @@
+{
+ "id": "lWjnKMbcgas",
+ "url": "https://www.youtube.com/shorts/lWjnKMbcgas",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Ganaban dinero si su barco se hundía! #datoscuriosos #inventos #shorts #viralshorts",
+ "canal": "Idea Elegante",
+ "vistas": 25343,
+ "ratio": 278.5,
+ "duracion_s": 73.6,
+ "formato": "motion sin cara",
+ "nicho": "Historia y curiosidades económicas",
+ "hook": {
+  "texto_y_visual_0_3s": "Barco hundiéndose y magnate ganando dinero con texto sobre el fraude de seguros.",
+  "tecnica": "Paradoja contraintuitiva",
+  "por_que_engancha": "Plantea un absurdo económico real que despierta curiosidad inmediata."
+ },
+ "segundo_gancho": "Explicación del truco del siglo XIX con los 'barcos ataúd'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Magnate cobrando dinero mientras un barco se hunde.",
+   "tecnica_visual": "Animación 2D y texto dinámico."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 15,
+   "que_se_ve": "Asegurar barcos podridos y sobrecargarlos de carga.",
+   "tecnica_visual": "Ilustración de personajes y contratos."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 20,
+   "que_se_ve": "Marineros naufragando en plena tormenta.",
+   "tecnica_visual": "Efectos de lluvia y rayos."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 30,
+   "que_se_ve": "Diputado dibujando la línea en el barco y burla de empresarios.",
+   "tecnica_visual": "Zoom dinámico al casco."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 42,
+   "que_se_ve": "Estallido del diputado en el Parlamento y aprobación de la ley.",
+   "tecnica_visual": "Expresiones cartoon exageradas."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 53,
+   "que_se_ve": "Trampa del armador pintando la línea en la chimenea.",
+   "tecnica_visual": "Desplazamiento vertical de cámara."
+  },
+  {
+   "desde_s": 53,
+   "hasta_s": 64,
+   "que_se_ve": "Analogía con un plato de sopa lleno al borde.",
+   "tecnica_visual": "Cambio de entorno a una cocina 2D."
+  },
+  {
+   "desde_s": 64,
+   "hasta_s": 73.6,
+   "que_se_ve": "Uso global moderno de la Línea Plimsoll.",
+   "tecnica_visual": "Plano general de puerto animado."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 25,
+  "segundos_por_plano_medio": 2.9,
+  "comentario": "Edición fluida con cambios constantes de plano para mantener el interés."
+ },
+ "momento_wow": {
+  "segundo": 38,
+  "que_pasa": "El diputado estalla enfurecido en el Parlamento gritando '¡Villanos!'."
+ },
+ "cierre": {
+  "tipo": "Explicativo",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde negro y resalte amarillo.",
+  "animacion": "Pop-in palabra por palabra.",
+  "subtitulos": "Karaoke sincronizado al habla."
+ },
+ "color_y_luz": "Ilustración vectorial saturada de estilo cómic.",
+ "camara_y_transiciones": [
+  "Zooms dinámicos",
+  "Panorámicas verticales",
+  "Cortes directos por cambio de frase"
+ ],
+ "efectos": [
+  "Lluvia y relámpagos",
+  "Líneas de acción",
+  "Partículas de brillo"
+ ],
+ "graficos_y_datos": "Personajes 2D vectoriales estilo stickman sobre escenarios 2.5D.",
+ "sonido": {
+  "voz": "Locución masculina dinámica e intencionada.",
+  "musica": "Tema instrumental ligero de ritmo ágil.",
+  "efectos_sonido": [
+   "Monedas",
+   "Truenos",
+   "Madera crujiendo",
+   "Gritos cartoon"
+  ],
+  "mezcla": "Voz prominente con SFX puntuales y música de fondo."
+ },
+ "que_lo_hace_premium": [
+  "Narrativa visual clara con analogías cotidianas",
+  "Animación fluida y expresiva",
+  "Ritmo continuo sin pausas muertas"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos Karaoke Dinámicos",
+   "como_hacerlo_en_codigo": "Determinar la palabra activa por frame y escalar su componente con `spring()`."
+  },
+  {
+   "tecnica": "Zooms de Cámara Animados",
+   "como_hacerlo_en_codigo": "Animar `transform: scale()` y `translate()` en el contenedor principal usando `interpolate()`."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el concepto de 'Margen de Seguridad' en finanzas usando la analogía del barco y la línea de flotación.",
+ "mecanismo_humor": "ironía (ganar si te hundes)",
+ "jerga": "neutro",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "2D ilustrado histórico / estafa por dentro"
+}

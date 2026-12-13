@@ -1,0 +1,113 @@
+{
+ "id": "KjmTlCt3c2w",
+ "url": "https://www.youtube.com/shorts/KjmTlCt3c2w",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Cuánto gasta una familia mexicana cuando nomás va a ver? 🤖 | Maxi, ep. 17 #shorts",
+ "canal": "Maxi",
+ "vistas": 83682,
+ "ratio": 27.1,
+ "duracion_s": 65,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales en tono humorístico",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta en texto grande sobre cuánto gasta una familia mexicana al salir 'nomás a ver' con tres personajes animados al fondo.",
+  "tecnica": "Pregunta abierta directa + situación cultural identificable (el pretexto de 'nomás a ver').",
+  "por_que_engancha": "Genera curiosidad inmediata y conecta culturalmente con el espectador hispanohablante al tocar un hábito de consumo universal en México."
+ },
+ "segundo_gancho": "El robot contador (Maxi) midiendo el gasto con ironía y la frase 'No traigan dinero, nomás vamos a ver' a los 04s.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Familia completa con el robot Maxi presentando la premisa del video en calle mexicana.",
+   "tecnica_visual": "Plano medio general, animación 3D estilo cartoon con subtítulos dinámicos."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 17,
+   "que_se_ve": "Puestos callejeros, feria con letreros 'Atínale', el robot mostrando contador en cero pesos.",
+   "tecnica_visual": "Zoom in digital, cambios de plano entre personajes, gráficos flotantes de precios."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 30,
+   "que_se_ve": "Puesto de tacos y elotes; el padre comprando antojitos mientras el contador del robot sube a 185 pesos.",
+   "tecnica_visual": "Transición de plano lateral, animación de números incrementando en tiempo real."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 60,
+   "que_se_ve": "La madre comprando un boleto de tómbola para la iglesia y ganando una bocina inteligente; celos del robot.",
+   "tecnica_visual": "Plano detalle al boleto, animación de sorpresa, interfaz de diccionario al final."
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 65,
+   "que_se_ve": "Pantalla final del diccionario de Maxi con palabras aprendidas y avance del siguiente episodio.",
+   "tecnica_visual": "UI minimalista en pantalla flotante sobre el personaje principal."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.6,
+  "comentario": "Ritmo ágil y constante con cortes rápidos sincronizados con los diálogos y los efectos de sonido cómicos."
+ },
+ "momento_wow": {
+  "segundo": 40,
+  "que_pasa": "La madre gana el premio mayor en la tómbola con un solo boleto de 20 pesos y el robot reacciona con celos y peticiones de devolución."
+ },
+ "cierre": {
+  "tipo": "teaser de próximo episodio",
+  "hace_bucle": false,
+  "cta": "Anuncio del próximo episodio 'Prégúntale a tu papá'"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold redondeada muy legible y amigable",
+  "animacion": "Aparición palabra por palabra con escala y cambio de color dinámico",
+  "subtitulos": "Superiores e inferiores centrados, resaltando palabras clave en amarillo"
+ },
+ "color_y_luz": "Paleta vibrante y colorida estilo pueblo mexicano con tonos pastel y buena iluminación diurna",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in y zoom out digitales",
+  "Paneos laterales rápidos entre personajes"
+ ],
+ "efectos": [
+  "Contadores de dinero animados con tipografía luminosa",
+  "Iconos flotantes de alerta de gasto",
+  "UI de diccionario desplegable"
+ ],
+ "graficos_y_datos": "Contador de presupuesto en tiempo real ($0 a $185) sobre el cuerpo del robot",
+ "sonido": {
+  "voz": "Voces de doblaje profesional con tonos expresivos y caricaturescos",
+  "musica": "Fondo musical alegre, instrumental y dinámico estilo comedia costumbrista",
+  "efectos_sonido": [
+   "Campanita de tómbola",
+   "Sonido digital de alerta de gasto",
+   "Efecto de reinicio de robot"
+  ],
+  "mezcla": "Voces nítidas al frente, música a volumen medio y efectos de sonido sincronizados milimétricamente con la animación"
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D propia con personajes carismáticos y consistentes",
+  "Narrativa humorística que refleja la realidad cultural con precisión",
+  "Integración perfecta de elementos de UI/UX dentro de un entorno animado"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de dinero animado sobre objeto en movimiento",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion combinado con spring() para animar el valor numérico dentro de un componente AbsoluteFill posicionado sobre el personaje."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos con resaltado de palabras clave",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con tiempos de inicio y duración, aplicando estilos condicionales (color amarillo) a las palabras clave usando useCurrentFrame()."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un Short financiero animado simulando una app de presupuesto que desglosa los gastos hormiga usando situaciones cotidianas y humorísticas.",
+ "mecanismo_humor": "personaje tipo (mamá, robot contador) + identificación",
+ "jerga": "México: «nomás vamos a ver» (natural)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "2D con personaje + HUD de gasto"
+}

@@ -1,0 +1,112 @@
+{
+ "id": "HGHp2cYnaXY",
+ "url": "https://www.youtube.com/shorts/HGHp2cYnaXY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "FRUTI NOVELA COMPLETA | Piña y el Secreto de Mango",
+ "canal": "LosQuejosos",
+ "vistas": 707228,
+ "ratio": 149.5,
+ "duracion_s": 140,
+ "formato": "motion sin cara",
+ "nicho": "relaciones y drama animado",
+ "hook": {
+  "texto_y_visual_0_3s": "Tres personajes humanizados de frutas (piña, naranja, fresa) en un salón moderno confrontándose.",
+  "tecnica": "planteamiento de conflicto inmediato y misterio visual",
+  "por_que_engancha": "genera curiosidad instantánea sobre qué ha pasado entre los personajes"
+ },
+ "segundo_gancho": "La revelación del mensaje falso a los 52 segundos",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 13,
+   "que_se_ve": "Piña entra y encuentra a Mango y Fresa juntos en casa.",
+   "tecnica_visual": "plano general de personajes animados 3D con iluminación cálida interior"
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 21,
+   "que_se_ve": "Piña llora con Uva en la cama consolándola.",
+   "tecnica_visual": "plano medio centrado en emociones y expresiones faciales"
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 44,
+   "que_se_ve": "Limón y Fresa hablando en el salón; Uva y Piña discutiendo el chisme.",
+   "tecnica_visual": "cortes dinámicos entre distintas parejas de personajes"
+  },
+  {
+   "desde_s": 44,
+   "hasta_s": 90,
+   "que_se_ve": "Uva y Piña deciden investigar; Limón muestra pruebas en el móvil.",
+   "tecnica_visual": "primeros planos de pantallas de móvil simuladas y reacciones"
+  },
+  {
+   "desde_s": 90,
+   "hasta_s": 131,
+   "que_se_ve": "Confrontación final donde se descubre que Fresa inventó todo.",
+   "tecnica_visual": "secuencia rápida de acusaciones y disculpas"
+  },
+  {
+   "desde_s": 131,
+   "hasta_s": 140,
+   "que_se_ve": "Piña en su frutería sonriendo y despidiéndose.",
+   "tecnica_visual": "plano final con texto de tienda y despedida luminosa"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 20,
+  "segundos_por_plano_medio": 7,
+  "comentario": "ritmo sostenido mediante el uso de diálogos dramáticos y cambios de plano constantes"
+ },
+ "momento_wow": {
+  "segundo": 52,
+  "que_pasa": "Limón muestra el teléfono con la prueba de que el chisme era falso"
+ },
+ "cierre": {
+  "tipo": "reflexivo y triunfal",
+  "hace_bucle": false,
+  "cta": "agradecimiento por acompañar hasta el final"
+ },
+ "tipografia": {
+  "estilo": "letreros de tienda físicos y texto en pantalla tipo interfaz de móvil",
+  "animacion": "aparición limpia de elementos UI de smartphone",
+  "subtitulos": "sin subtítulos de diálogo embebidos en el vídeo"
+ },
+ "color_y_luz": "paleta de colores vivos adaptada a cada fruta con iluminación cálida de atardecer en interior",
+ "camara_y_transiciones": [
+  "cortes directos",
+  "zoom in sutiles en momentos emocionales"
+ ],
+ "efectos": [
+  "brillos cálidos de luces de ambiente",
+  "reflejos en pantallas de móvil"
+ ],
+ "graficos_y_datos": "interfaz de mapa y mensajes de texto en pantalla de móvil 3D",
+ "sonido": {
+  "voz": "doblaje profesional en español con alta expresividad dramática",
+  "musica": "banda sonora de suspense y drama romántico continuo",
+  "efectos_sonido": [
+   "crujidos de madera",
+   "sonidos de notificaciones"
+  ],
+  "mezcla": "voces muy nítidas sobre música de fondo nivelada"
+ },
+ "que_lo_hace_premium": [
+  "modelado 3D hiperdetallado de personajes fruitify",
+  "expresiones faciales y lágrimas muy cuidadas",
+  "narrativa dramática estilo telenovela con giros de guion"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "simulación de pantalla de smartphone con mensajes",
+   "como_hacerlo_en_codigo": "Usar un contenedor AbsoluteFill con CSS Grid para maquetar una interfaz de chat en React y animar la aparición de burbujas con spring()."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de drama animado con frutas a un caso de finanzas personales, donde una 'inversión' traiciona al protagonista y se descubre la verdad mediante gráficos interactivos en pantalla.",
+ "mecanismo_humor": "personaje tipo + giro (el chisme era falso)",
+ "jerga": "neutro",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "frutinovela 3D"
+}

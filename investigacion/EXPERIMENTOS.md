@@ -62,6 +62,30 @@
   **Probar YA** (caduca hacia el 26 dic): «Buffett vivió desde 1958 en la misma casa (comprada por 31.500 $; cifra con fuente)», Alain narra, 8 piezas con progreso por
   edades y bucle a la casa. Si gana, serie «la paradoja de…» con otros inversores (sin «parte N»). Cruza con H62 y H65. RADAR #1.
 
+### Abiertas el 13 dic (Investigación, ronda nocturna: 25 fichas de Gemini)
+- **H69 · La estafa por dentro:** un fraude de dinero explicado con una **metáfora física literal** (la pirámide de vasos,
+  la lavadora de billetes) y **la prueba o la señal en pantalla** al final retiene y se comparte más que nuestros
+  explicativos (CETES 141). Fuera: RemacheZClips «fingieron un accidente» **1,8 M, r 374** (`FlXpuGfVdl4`), Madrazzo 3D
+  «lavado de dinero» **1,2 M, r 97** (`Ar6Fqhg_fjw`, CTA de palabra clave), Idea Elegante «barcos ataúd» r 279
+  (`lWjnKMbcgas`), TaleTrails r 130 (`IUi_WUtJ93E`): 4 cuentas, todo visto por Gemini. **Probar:** «Así funciona por dentro
+  un esquema Ponzi» (o el SMS falso del banco), 30–45 s, `3d`/`objetos` + hilo de evidencias, cierre con la señal para
+  detectarlo y CTA «comenta PIRÁMIDE si te lo ofrecieron». Métrica: compartidos y guardados por 1.000 vistas, comentarios
+  con la palabra clave, % que pasa de 3 s. **Legal:** casos con fuente, sin acusar a nadie real sin fuente oficial, para
+  defenderse y no para estafar. RADAR #4. Cruza con H58 (sketch de la estafa a la inversa) y H62.
+- **H70 · CTA de envío a una persona concreta:** cerrar con «envíaselo a ese amigo que te debe dinero» (una persona que el
+  espectador ya tiene en la cabeza) da más compartidos que «mándaselo / guárdalo» genérico. Seguimos con ~0 compartidos
+  por vídeo salvo la Tía Chuy (6). Fuera: Fosforito Curioso «le prestas 10 $ y se compra la Luna» r 80 (`x1-XavMFkdw`) con
+  ese CTA; el tema «el que te debe» se repite (Black Bodoke `9vHmycge2CU` 138 mil; Riuser `kTFFrmxu4TM` 132 mil). **Probar:**
+  el próximo vídeo de «el que te debe» o de familia cierra con «envíaselo a [persona concreta]» y se compara su ratio de
+  compartidos con la mediana. RADAR #8.
+- **Refuerzo H67 (Buffett, caduca ~26 dic):** 2 cuentas más esta noche, Unbelievable History **173 mil, r 295**
+  (`S1mWY-VcS0c`) y Magnates **127 mil, r 161** (`Nzk-qu0PZ3g`): ya son 17 cuentas en 13 días. El ángulo «su peor
+  inversión» (Berkshire comprada por rabia) está en 4 cuentas: buen segundo vídeo si el primero (E-14) funciona.
+- **Refuerzo H38/H57 («¿Y si…?» y La Calcu a escala física):** 6 cuentas nuevas con r 170–333 (`huJFt-l1qcY` 256 mil,
+  `Mg7Ik6N4RuI` 592 mil, `yryS6GRZlVQ`, `rrCZ3xToHjM`, `bCWBkiRN9D0`, `PoQxEGRAw2M`): convertir una cifra en tamaño, peso o
+  tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
+  otra vez solo el HUD. RADAR #2.
+
 ### ESCALAR (hacer más, con variaciones)
 - **DESPEGA · RÉCORD (visto por Claude en Metricool el 6 dic a las 12:00; el Resultados de las 07:00 aún no tenía
   datos): W49-25 «Tía Chuy» (chat del grupo de la familia y el aguinaldo, México, 5 dic): 2.505 vistas en ≈1 día

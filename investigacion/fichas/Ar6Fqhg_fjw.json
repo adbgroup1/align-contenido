@@ -1,0 +1,119 @@
+{
+ "id": "Ar6Fqhg_fjw",
+ "url": "https://www.youtube.com/shorts/Ar6Fqhg_fjw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "LAVAGEM DE DINHEIRO: A EXPLICAÇÃO MAIS SIMPLES DO MUNDO #corrupção #dinheiro #comofunciona",
+ "canal": "Madrazzo 3D",
+ "vistas": 1203206,
+ "ratio": 97,
+ "duracion_s": 128,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas y Crimen Financiero",
+ "hook": {
+  "texto_y_visual_0_3s": "Billetes girando literalmente dentro de una lavadora 3D con texto 'LAVAR R$ 30 BI'.",
+  "tecnica": "Metáfora visual literal y disparador numérico de alto impacto.",
+  "por_que_engancha": "Sintetiza de forma gráfica y humorística un concepto complejo de lavado de dinero."
+ },
+ "segundo_gancho": "Planteamiento del dilema: cómo ingresar 30 mil millones en efectivo al sistema bancario sin ser detectado.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 15,
+   "que_se_ve": "Depósito nocturno en banco, alerta de cámara y arresto policial.",
+   "tecnica_visual": "Animación 3D estilo low-poly con interfaz de alerta flotante."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 30,
+   "que_se_ve": "Creación de red de gasolineras fantasma e inspección fiscal.",
+   "tecnica_visual": "Despliegue de elementos 3D con indicadores de medición y alertas."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 58,
+   "que_se_ve": "Adulteración de combustible con metanol e inspecciones de la ANP.",
+   "tecnica_visual": "Mapa de rutas logísticas y animación de clausura de instalaciones."
+  },
+  {
+   "desde_s": 58,
+   "hasta_s": 75,
+   "que_se_ve": "Uso de prestarrestombres ('laranjas') y creación de fintechs con cuentas omnibus.",
+   "tecnica_visual": "Diagrama de flujo de dinero con cajas fuertes e interfaces digitales."
+  },
+  {
+   "desde_s": 75,
+   "hasta_s": 120,
+   "que_se_ve": "Estructuración en fondos de inversión en cascada (Fundo de Fundos) en Faria Lima.",
+   "tecnica_visual": "Secuencia de cajas fuertes anidadas con etiquetas CNPJ dinámicas."
+  },
+  {
+   "desde_s": 120,
+   "hasta_s": 128,
+   "que_se_ve": "Adquisición de activos reales (puertos, barcos, inmuebles) y revelación del PCC.",
+   "tecnica_visual": "Vista cenital tipo simulación/estrategia con llamada a la acción."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 42,
+  "segundos_por_plano_medio": 3,
+  "comentario": "Ritmo constante impulsado por la voz en off; cambia de plano en cada idea clave."
+ },
+ "momento_wow": {
+  "segundo": 85,
+  "que_pasa": "Explicación visual del 'Fundo de Fundos' mostrando cajas fuertes 3D abriéndose infinitamente en cascada."
+ },
+ "cierre": {
+  "tipo": "Call to action interactivo por palabras clave",
+  "hace_bucle": false,
+  "cta": "Comenta LARANJA si ya sabías o METANOL si no lo sabías"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold en amarillo y blanco con borde negro",
+  "animacion": "Aparición palabra por palabra sincronizada con el audio",
+  "subtitulos": "Ubicación central-inferior, alta legibilidad"
+ },
+ "color_y_luz": "Paleta llana y saturada estilo videojuego 3D, luz ambiental uniforme sin sombras complejas.",
+ "camara_y_transiciones": [
+  "Cortes directos entre escenarios 3D",
+  "Zoom in/out para enfatizar elementos de interfaz",
+  "Planos cenitales tipo mapa táctico para mostrar la red"
+ ],
+ "efectos": [
+  "Iconos 3D emergentes (X roja, checks)",
+  "Partículas de billetes volando",
+  "Indicadores de nivel y barras de datos animadas"
+ ],
+ "graficos_y_datos": "Letreros 3D integrados en el escenario (CNPJ, valores en Reales, nombres de instituciones).",
+ "sonido": {
+  "voz": "Voz masculina narrativa, rápida, clara y envolvente",
+  "musica": "Pista rítmica electrónica de baja intensidad para mantener la tensión",
+  "efectos_sonido": [
+   "Swooshes de transición",
+   "Efecto de moneda/caja registradora",
+   "Pop de elementos al aparecer"
+  ],
+  "mezcla": "Voz fuertemente comprimida en primer plano, efectos puntuales en canal estéreo."
+ },
+ "que_lo_hace_premium": [
+  "Representación 3D personalizada de conceptos abstractos",
+  "Sincronización perfecta entre guión explicativo y assets visuales",
+  "Diseño de narrativa envolvente sin necesidad de rostros reales"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar timestamps de audio por palabra para condicionar la opacidad y escalado mediante interpolate() y useCurrentFrame()."
+  },
+  {
+   "tecnica": "Escenas 3D Low-Poly animadas",
+   "como_hacerlo_en_codigo": "Integrar @remotion/three cargando modelos GLTF y animando la cámara con useVideoConfig() y spring()."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar esquemas o fraudes financieros complejos en España/LATAM usando animaciones 3D estilizadas y metáforas visuales directas.",
+ "mecanismo_humor": "remate visual (billetes en una lavadora)",
+ "jerga": "ninguna (portugués)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "3d / estafa por dentro"
+}

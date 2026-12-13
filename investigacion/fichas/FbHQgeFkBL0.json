@@ -1,0 +1,119 @@
+{
+ "id": "FbHQgeFkBL0",
+ "url": "https://www.youtube.com/shorts/FbHQgeFkBL0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Mochila de LINGOTES de oro o de billetes de 200 €… ¿cuál eliges? 🏦💸",
+ "canal": "CIFRAS LOCAS",
+ "vistas": 27118,
+ "ratio": 63.7,
+ "duracion_s": 25,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Curiosidades",
+ "hook": {
+  "texto_y_visual_0_3s": "Elección inicial entre lingotes de oro o billetes de 200€ con temporizador de 1 minuto.",
+  "tecnica": "Dilema de opción A/B",
+  "por_que_engancha": "Genera curiosidad inmediata sobre cuál opción es más rentable bajo límite de peso."
+ },
+ "segundo_gancho": "El rival elige el oro creyendo ganar, pero el peso excesivo le frena.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2.5,
+   "que_se_ve": "Pantalla dividida con oro vs billetes y personaje eligiendo.",
+   "tecnica_visual": "Split screen dinámico con subtítulos tipo pop-up."
+  },
+  {
+   "desde_s": 2.5,
+   "hasta_s": 6.5,
+   "que_se_ve": "El cuñado corre al oro y se burla.",
+   "tecnica_visual": "Animación de personaje con efectos de sonido de risa."
+  },
+  {
+   "desde_s": 6.5,
+   "hasta_s": 12.5,
+   "que_se_ve": "Mano poniendo lingotes en báscula superando el peso límite.",
+   "tecnica_visual": "Contador de peso y dinero subiendo rápidamente."
+  },
+  {
+   "desde_s": 12.5,
+   "hasta_s": 19.5,
+   "que_se_ve": "Protagonista llenando la mochila con billetes de 200€.",
+   "tecnica_visual": "Lluvia de billetes y contador dinámico de billetes y valor acumulado."
+  },
+  {
+   "desde_s": 19.5,
+   "hasta_s": 22,
+   "que_se_ve": "Balanza comparando 1 gramo de oro vs 1 gramo en billetes.",
+   "tecnica_visual": "Infografía animada de balanza con valores en euros."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 25,
+   "que_se_ve": "Temporizador a cero y el rival atascado en la puerta.",
+   "tecnica_visual": "Remate cómico con zoom de cámara."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 10,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Edición ágil y fluida optimizada para máxima retención en formato vertical."
+ },
+ "momento_wow": {
+  "segundo": 19.5,
+  "que_pasa": "Demostración gráfica de que gramo a gramo el billete de 200€ supera en valor al oro."
+ },
+ "cierre": {
+  "tipo": "Remate humorístico narrative",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Bold redondeada con trazo negro grueso y colores llamativos.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Ubicación central-inferior con resaltados en amarillo y rojo."
+ },
+ "color_y_luz": "Paleta cartoon muy saturada con predominio de amarillos, azules y verdes de alto contraste.",
+ "camara_y_transiciones": [
+  "Split screen vertical",
+  "Zooms de choque para enfatizar reacciones",
+  "Desplazamientos de cámara tipo pan"
+ ],
+ "efectos": [
+  "Partículas de billetes cayendo",
+  "Confeti al ganar",
+  "Contadores numéricos a toda velocidad"
+ ],
+ "graficos_y_datos": "Indicadores de peso en kg, contadores de dinero en euros y balanza comparativa por gramo.",
+ "sonido": {
+  "voz": "Narración en español, rápida, expresiva y enérgica.",
+  "musica": "Pista de fondo de tensión dinámica.",
+  "efectos_sonido": [
+   "Tick-tack de reloj",
+   "Sonido de caja registradora",
+   "Risa de personaje",
+   "Campana de victoria"
+  ],
+  "mezcla": "Voz prominente sobre música ambiental y efectos puntuales bien sincronizados."
+ },
+ "que_lo_hace_premium": [
+  "Animación 2.5D fluida con física de objetos sencilla pero vistosa.",
+  "Explicación matemática visualmente irrefutable en pocos segundos."
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de peso y euros",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion animando el estado numérico según la frame actual."
+  },
+  {
+   "tecnica": "Balanza de comparación",
+   "como_hacerlo_en_codigo": "Transform de rotación basado en spring() según la diferencia de peso/valor entre lados."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un versus animado en Remotion comparando inversión en Bitcoin vs Inmuebles bajo restricciones de tiempo/liquidez.",
+ "mecanismo_humor": "giro (el oro pesa)",
+ "jerga": "España (euros)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "3d / dilema de dos opciones"
+}

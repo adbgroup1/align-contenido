@@ -1,0 +1,119 @@
+{
+ "id": "eFZ0PwabpY4",
+ "url": "https://www.youtube.com/shorts/eFZ0PwabpY4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "En este pueblo, encima de tu cabeza sale cuánto DINERO llevas 💶 #shorts",
+ "canal": "Pueblo Raro",
+ "vistas": 27047,
+ "ratio": 318.2,
+ "duracion_s": 31,
+ "formato": "motion sin cara",
+ "nicho": "Historias animadas / Finanzas morales",
+ "hook": {
+  "texto_y_visual_0_3s": "Premisa: En este pueblo la cantidad de dinero aparece flotando sobre la cabeza.",
+  "tecnica": "World-building especulativo y curioso",
+  "por_que_engancha": "Genera curiosidad inmediata sobre las dinámicas sociales del dinero visible."
+ },
+ "segundo_gancho": "El alcalde presume de rico pero su cartel muestra solo 0,50 €.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Introducción de la regla del pueblo y carteles de dinero sobre los personajes.",
+   "tecnica_visual": "Zoom a personajes con etiquetas 3D emergentes."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Presentación del alcalde presuntuoso con solo 0,50 €.",
+   "tecnica_visual": "Plano medio con pose orgullosa y cartel contrastante."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 10,
+   "que_se_ve": "La vecina humilde revela tener 20.000 €.",
+   "tecnica_visual": "Revelación mediante bolso y aparición del cartel alto."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 18,
+   "que_se_ve": "El protagonista encuentra un sobre de 1.000 € y su marcador sube a 1.002 €.",
+   "tecnica_visual": "Efecto de salto numérico y cambio de color del cartel a rojo."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 25,
+   "que_se_ve": "El pueblo se gira. El alcalde miente y a la vecina le faltan 1.000 €.",
+   "tecnica_visual": "Reacción en grupo y actualización simultánea de carteles."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 31,
+   "que_se_ve": "El protagonista devuelve el dinero a la vecina y esta lo invita a merendar.",
+   "tecnica_visual": "Plano de mesa compartida con moraleja final."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 3.8,
+  "comentario": "Sincronizado al 100% con los giros del guion narrado."
+ },
+ "momento_wow": {
+  "segundo": 18,
+  "que_pasa": "El marcador del protagonista cambia bruscamente a 1.002 € y todo el pueblo se gira."
+ },
+ "cierre": {
+  "tipo": "Moraleja / Final feliz",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa y redondeada con sombra/trazo negro",
+  "animacion": "Pop-in palabra por palabra",
+  "subtitulos": "Ubicación inferior en amarillo/blanco resaltado"
+ },
+ "color_y_luz": "Estilo cartoon saturado, tonos vivos (verde, rojo, azul) e iluminación plana limpia.",
+ "camara_y_transiciones": [
+  "Cortes directos de cámara",
+  "Giros de cámara 180 grados",
+  "Zooms in/out suaves"
+ ],
+ "efectos": [
+  "Carteles flotantes 3D estilo UI de videojuego",
+  "Pop de aumento numérico",
+  "Cambio de color del cartel al recibir dinero"
+ ],
+ "graficos_y_datos": "Indicadores numéricos de dinero en formato de moneda euro sobre la cabeza de cada avatar.",
+ "sonido": {
+  "voz": "Voz masculina narrativa en español, tono ameno y de storytelling.",
+  "musica": "Fondo instrumental alegre y ligero.",
+  "efectos_sonido": [
+   "SFX pop al aparecer cartel",
+   "SFX de monedas/dinero",
+   "SFX de sorpresa"
+  ],
+  "mezcla": "Voz prominente sobre música tenue y efectos sutiles."
+ },
+ "que_lo_hace_premium": [
+  "Diseño 3D limpio estilo Minecraft/Roblox",
+  "Excelente sincronización de la interfaz de datos con la narrativa",
+  "Formato visual claro con alto contraste"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "UI Floating Tag (Cartel de dinero sobre personaje)",
+   "como_hacerlo_en_codigo": "Posicionar una tarjeta estilizada en HTML/CSS calculando la coordenada 2D del personaje o interpolando posición Y con spring()."
+  },
+  {
+   "tecnica": "Animación de contador monetario",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion para transición numérica progresiva de un valor inicial a uno final."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el concepto a 'Si pudieras ver las deudas de la gente sobre su cabeza': comparar a alguien con coche de lujo empobrecido vs. un inversor modesto adinerado.",
+ "mecanismo_humor": "regla absurda del mundo + giro",
+ "jerga": "España (euros)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "2D / regla del mundo con HUD sobre la cabeza"
+}

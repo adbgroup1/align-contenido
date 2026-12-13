@@ -1,0 +1,130 @@
+{
+ "id": "x1-XavMFkdw",
+ "url": "https://www.youtube.com/shorts/x1-XavMFkdw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Le prestas 10 $ a tu amigo… y se compra LA LUNA 🌙💸 #shorts",
+ "canal": "Fosforito Curioso",
+ "vistas": 28083,
+ "ratio": 79.8,
+ "duracion_s": 22,
+ "formato": "motion sin cara",
+ "nicho": "Humor financiero y relaciones",
+ "hook": {
+  "texto_y_visual_0_3s": "Un personaje le presta 10$ a su amigo quien promete devolverlo mañana.",
+  "tecnica": "Situación cotidiana hiper-relacionable.",
+  "por_que_engancha": "Genera empatía inmediata sobre las deudas entre amigos."
+ },
+ "segundo_gancho": "Progresión temporal con exageración cómica de la riqueza del deudor.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Préstamo de 10 dólares entre personajes de madera 3D.",
+   "tecnica_visual": "Plano medio con texto destacado arriba."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 6,
+   "que_se_ve": "Día 1: Deudor estrena auto deportivo.",
+   "tecnica_visual": "Corte rápido con confeti y texto 'DÍA 1'."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 9,
+   "que_se_ve": "Semana 1: Mansión con piscina.",
+   "tecnica_visual": "ZoomOut a personaje flotando en piscina."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 11,
+   "que_se_ve": "Mes 1: Celebración en un yate.",
+   "tecnica_visual": "Fondo 3D con partículas de confeti."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 14,
+   "que_se_ve": "Año 1: El deudor compra la Luna.",
+   "tecnica_visual": "Escena en el espacio con banderas."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 16,
+   "que_se_ve": "El prestamista cobra desde su sofá.",
+   "tecnica_visual": "Bocadillo de texto emergente."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 19,
+   "que_se_ve": "El deudor pide 10 dólares más.",
+   "tecnica_visual": "Contrapunto cómico con bocadillo."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 22,
+   "que_se_ve": "El prestamista se desmaya en el sofá. Botón CTA.",
+   "tecnica_visual": "Animación de caída y botón interactivo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 2.7,
+  "comentario": "Ritmo ágil impulsado por la aceleración temporal."
+ },
+ "momento_wow": {
+  "segundo": 12,
+  "que_pasa": "Exageración absurda al mostrar al deudor adueñándose de la Luna."
+ },
+ "cierre": {
+  "tipo": "Call To Action social (menciona a un amigo).",
+  "hace_bucle": false,
+  "cta": "Envíaselo a ese amigo que te debe dinero."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa y llamativa, bordeada.",
+  "animacion": "Pop-up por palabra sincro con voz.",
+  "subtitulos": "Subtítulos dinámicos en la parte inferior."
+ },
+ "color_y_luz": "Estética 3D limpia, tonos pastel brillantes y buena iluminación ambiental.",
+ "camara_y_transiciones": [
+  "Cortes directos entre saltos temporales",
+  "Zoom sutil hacia personajes"
+ ],
+ "efectos": [
+  "Confeti 3D",
+  "Bocadillos de texto flotantes",
+  "Sombreros y accesorios dinámicos"
+ ],
+ "graficos_y_datos": "Rótulos temporales destacados (DÍA 1, SEMANA 1, MES 1, AÑO 1).",
+ "sonido": {
+  "voz": "Locución en español entusiasta y expresiva.",
+  "musica": "Fondo cómico/desenfadado constante.",
+  "efectos_sonido": [
+   "Pop al aparecer texto",
+   "Sonido de dinero/caja chica",
+   "Celebración"
+  ],
+  "mezcla": "Voz limpia en primer plano sobre música suave."
+ },
+ "que_lo_hace_premium": [
+  "Modelado y render 3D coherente estilo juguete.",
+  "Ritmo de comedia bien medido.",
+  "Excelente sincronización de texto y voz."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Estructuración de escenas por tiempo",
+   "como_hacerlo_en_codigo": "Usar componentes <Sequence> o Three.js/Fiber integrados con `useCurrentFrame()` para cambiar escenarios 3D según el frame."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos de palabra en palabra",
+   "como_hacerlo_en_codigo": "Importar timestamps y renderizar texto aplicando escala con `spring()` en cada token activo."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una plantilla de animación 3D escalable donde se adapten parábolas financieras o errores comunes del usuario.",
+ "mecanismo_humor": "exageración (el deudor compra la Luna)",
+ "jerga": "neutro («Le prestas 10 $»)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "3d / objetos"
+}

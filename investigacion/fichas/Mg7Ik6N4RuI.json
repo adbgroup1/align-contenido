@@ -1,0 +1,114 @@
+{
+ "id": "Mg7Ik6N4RuI",
+ "url": "https://www.youtube.com/shorts/Mg7Ik6N4RuI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Usne ₹10 Lakh Chhod Kar ₹1 Kyun Chuna? (Compounding Ki Asli Power)#shorts",
+ "canal": "VikashKumar ",
+ "vistas": 592549,
+ "ratio": 332.9,
+ "duracion_s": 142,
+ "formato": "motion sin cara",
+ "nicho": "Educación financiera y desarrollo personal",
+ "hook": {
+  "texto_y_visual_0_3s": "Elección entre Rs. 10 Lakhs hoy o Rs. 1 duplicado diariamente por 30 días.",
+  "tecnica": "Dilema contraintuitivo de alto impacto",
+  "por_que_engancha": "Genera curiosidad inmediata sobre qué opción genera más riqueza."
+ },
+ "segundo_gancho": "La burla inicial de los compañeros tras elegir la opción de 1 rupia.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 25,
+   "que_se_ve": "Propuesta del jefe con dos sobres y elección de los dos empleados.",
+   "tecnica_visual": "Animación 2D plana estilo vector con cambios de plano."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 56,
+   "que_se_ve": "Evolución de los primeros 15 días con ingresos mínimos y duda personal.",
+   "tecnica_visual": "Escenario nocturno con lluvia y contadores de dinero sobre la cabeza."
+  },
+  {
+   "desde_s": 57,
+   "hasta_s": 110,
+   "que_se_ve": "Explicación del 'Exponential Growth Bias' mediante un gráfico cartesiano.",
+   "tecnica_visual": "Animación de curva exponencial sobre ejes X/Y."
+  },
+  {
+   "desde_s": 111,
+   "hasta_s": 140,
+   "que_se_ve": "Aceleración de ganancias, analogía del tablero de ajedrez y resultado final.",
+   "tecnica_visual": "Contadores numéricos rápidos y cuadrícula 2D interactiva."
+  },
+  {
+   "desde_s": 141,
+   "hasta_s": 142,
+   "que_se_ve": "Conclusión visual en la calle bajo la noche estrellada.",
+   "tecnica_visual": "Cartela flotante con lección final."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 8.8,
+  "comentario": "Pausado al inicio para establecer la historia; rápido al mostrar la aceleración del dinero."
+ },
+ "momento_wow": {
+  "segundo": 127,
+  "que_pasa": "La cifra diaria pasa de miles a 1.67 Crores y culmina en 107.37 Crores."
+ },
+ "cierre": {
+  "tipo": "Lección moral",
+  "hace_bucle": false,
+  "cta": "Don't quit on day 15"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa, amarilla y blanca en marcos negros estilo titular.",
+  "animacion": "Aparición fija con contadores numéricos en tiempo real.",
+  "subtitulos": "Cartelas de texto explicativo en lugar de subtítulos línea por línea."
+ },
+ "color_y_luz": "Tonos oscuros cálidos y nocturnos con destacados en amarillo brillante.",
+ "camara_y_transiciones": [
+  "Zooms suaves a la cara de los personajes",
+  "Panorámica lateral siguiendo al personaje",
+  "Cortes directos de escena"
+ ],
+ "efectos": [
+  "Partículas de lluvia",
+  "Curva trazada dinámicamente",
+  "Contador de texto incremental"
+ ],
+ "graficos_y_datos": "Gráfico de línea comparativa (lineal vs exponencial), contadores de moneda india (Lakh/Crore) y tablero de ajedrez.",
+ "sonido": {
+  "voz": "Voz narrativa masculina pausada y envolvente.",
+  "musica": "Tema ambiental tenso con crescendo hacia el clímax.",
+  "efectos_sonido": [
+   "Ambiente de lluvia",
+   "Notificación de teléfono",
+   "Teclado/calculadora",
+   "Foley de pasos"
+  ],
+  "mezcla": "Voz en off destacada con música de fondo sutil."
+ },
+ "que_lo_hace_premium": [
+  "Diseño vectorial coherente y limpio",
+  "Uso excelente de metáforas visuales para conceptos complejos",
+  "Diseño de sonido inmersivo"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Curva Exponencial SVG",
+   "como_hacerlo_en_codigo": "Calcular puntos con Math.pow() e interpolar strokeDashoffset de un path en SVG según el frame de Remotion."
+  },
+  {
+   "tecnica": "Contador de Moneda Incremental",
+   "como_hacerlo_en_codigo": "Usar interpolate(frame, [start, end], [valInicial, valFinal]) y formatear con Intl.NumberFormat()."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el efecto del ahorro diario en café vs. inversión indexada a 30 años usando la misma metáfora visual.",
+ "mecanismo_humor": "personaje tipo (los que se burlan) + giro",
+ "jerga": "ninguna (hindi)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "2D con personaje + contador"
+}

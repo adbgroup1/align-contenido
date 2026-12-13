@@ -1,0 +1,119 @@
+{
+ "id": "na3YSF_hhNg",
+ "url": "https://www.youtube.com/shorts/na3YSF_hhNg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "El hombre que cobraba por hacer fila",
+ "canal": "Esferas Clips",
+ "vistas": 36830,
+ "ratio": 106.8,
+ "duracion_s": 50,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y emprendimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Hombre despedido cobra $25/hora por hacer filas sentadito.",
+  "tecnica": "Premisa inusual y propuesta financiera chocante.",
+  "por_que_engancha": "Genera curiosidad sobre la viabilidad de un trabajo aparentemente ridículo."
+ },
+ "segundo_gancho": "Su vecino banquero le apuesta $100 a que no dura ni un mes.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Protagonista despedido inicia servicio de hacer filas a $25/h.",
+   "tecnica_visual": "Character animation 2D con badge de precio emergente."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 13,
+   "que_se_ve": "Banquero se burla e inicia la apuesta; el protagonista despliega su silla.",
+   "tecnica_visual": "Plano medio y zoom a expresiones."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 28,
+   "que_se_ve": "Hace filas bajo la lluvia para tiendas de tecnología; suma extras por mal tiempo.",
+   "tecnica_visual": "Efectos de partículas de lluvia y badges de ingreso extra."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 35,
+   "que_se_ve": "Escena de nieve, la demanda crece y contrata a un equipo con uniformes.",
+   "tecnica_visual": "Panorámica horizontal de la fila y multiplicación de personajes."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 43,
+   "que_se_ve": "Explicación del costo de oportunidad de un abogado de $500/h.",
+   "tecnica_visual": "Lluvia de billetes y gráficos de tarifa/hora."
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 50,
+   "que_se_ve": "El banquero termina pagándole en Navidad por falta de tiempo.",
+   "tecnica_visual": "Resolución irónica de personaje."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 2.2,
+  "comentario": "Cortes rápidos coincidiendo con los giros de la narración en off."
+ },
+ "momento_wow": {
+  "segundo": 37,
+  "que_pasa": "Demostración gráfica del costo de oportunidad entre pagar $25 vs ganar $500/h."
+ },
+ "cierre": {
+  "tipo": "Giro irónico",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde negro",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz",
+  "subtitulos": "Texto inferior resaltado en blanco y amarillo"
+ },
+ "color_y_luz": "Dibujo 2D plano tipo cómic con colores saturados y contrastados.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in rápido a rostros",
+  "Panning de cámara siguiendo filas"
+ ],
+ "efectos": [
+  "Partículas de lluvia y nieve",
+  "Billetes flotantes",
+  "Badges elásticos con precios"
+ ],
+ "graficos_y_datos": "Cartelas de tarifas por hora ($25/HORA, $500/HORA) y contadores semanales.",
+ "sonido": {
+  "voz": "Voz en off masculina, dinámica y fluida.",
+  "musica": "Tema instrumental rítmico y ligero.",
+  "efectos_sonido": [
+   "Pop de texto",
+   "Sonido de caja registradora",
+   "Ambiente de lluvia"
+  ],
+  "mezcla": "Voz sobresaliente con efectos puntuales y música de fondo tenue."
+ },
+ "que_lo_hace_premium": [
+  "Storytelling financiero altamente simplificado.",
+  "Diseño de personajes caricaturesco muy reconocible.",
+  "Animación fluida de conceptos económicos."
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Cartela flotante con rebote (Spring)",
+   "como_hacerlo_en_codigo": "Usar `spring()` en Remotion para animar la propiedad `transform: scale()` del badge de precio."
+  },
+  {
+   "tecnica": "Contador dinámico de dinero",
+   "como_hacerlo_en_codigo": "Usar `interpolate(frame, [0, 30], [0, 1000])` formateado como divisa en un componente de texto."
+  }
+ ],
+ "idea_para_ALIGN": "Vídeo animado en Remotion sobre el 'Costo de Oportunidad', comparando visualmente el valor por hora de distintas profesiones al delegar tareas cotidianas.",
+ "mecanismo_humor": "ironía + giro",
+ "jerga": "neutro",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "2D con personaje"
+}

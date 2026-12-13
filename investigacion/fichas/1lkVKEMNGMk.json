@@ -1,0 +1,113 @@
+{
+ "id": "1lkVKEMNGMk",
+ "url": "https://www.youtube.com/shorts/1lkVKEMNGMk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Empezó diciembre y TODOS se transforman 🎄😂",
+ "canal": "Kuriox",
+ "vistas": 19595,
+ "ratio": 33.4,
+ "duracion_s": 51,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "30 de noviembre, 11:59 de la noche. Se acerca el cambio de mes.",
+  "tecnica": "Cuenta atrás visual y cambio de mes en directo",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el inicio de la época navideña y el cambio de mentalidad financiera."
+ },
+ "segundo_gancho": "Modo diciembre activado, los gastos y tradiciones empiezan a correr.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Reloj marcando 11:59 de la noche del 30 de noviembre.",
+   "tecnica_visual": "Texto grande con cuenta regresiva y calendario dinámico."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 10,
+   "que_se_ve": "El personaje se transforma y se pone cuernos de reno, la madre saca el nacimiento con dinosaurios.",
+   "tecnica_visual": "Transición de color con cortinilla de banderas festivas."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 25,
+   "que_se_ve": "Gastos de diciembre, oficina con jefe que dice 'lo vemos en enero', intercambio con calcetines.",
+   "tecnica_visual": "Viñetas rápidas con viñetas de texto superior."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 40,
+   "que_se_ve": "Apagón en la colonia por exceso de luces, aguinaldo gastado antes de llegar, dieta rota con tamales.",
+   "tecnica_visual": "Animación 2D plana con elementos flotantes de dinero."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 51,
+   "que_se_ve": "Faltan 30 días, llamada a la acción de suscripción.",
+   "tecnica_visual": "Cierre con grupo de personajes y botón animado."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4.25,
+  "comentario": "Ritmo muy ágil con cambios de escena cada 3-5 segundos acompañados de efectos de sonido."
+ },
+ "momento_wow": {
+  "segundo": 37,
+  "que_pasa": "El aguinaldo pasa de $0 a -$8,500 en un segundo con animación de billetes cayendo."
+ },
+ "cierre": {
+  "tipo": "Suscripción y pregunta interactiva",
+  "hace_bucle": false,
+  "cta": "Suscríbete a Kuriox"
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif estilo cartoon / cómic",
+  "animacion": "Aparición instantánea con efecto de rebote (pop-up)",
+  "subtitulos": "Texto central superior con fondo de contraste"
+ },
+ "color_y_luz": "Paleta nocturna vibrante con tonos navideños (rojo, verde, amarillo)",
+ "camara_y_transiciones": [
+  "Transiciones diagonales de colores patrios/navideños",
+  "Zoom in y zoom out en elementos clave"
+ ],
+ "efectos": [
+  "Copos de nieve cayendo",
+  "Destellos mágicos",
+  "Efecto de corriente eléctrica"
+ ],
+ "graficos_y_datos": "Calendarios animados, contadores de dinero negativos y carteles de precios.",
+ "sonido": {
+  "voz": "Locución masculina dinámica, cómica y rápida",
+  "musica": "Música navideña enérgica con toque moderno",
+  "efectos_sonido": [
+   "Reloj tic-tac",
+   "Campanitas",
+   "Zumbido eléctrico",
+   "Caja registradora"
+  ],
+  "mezcla": "Voces y efectos al frente, música de fondo nivelada sin saturar"
+ },
+ "que_lo_hace_premium": [
+  "Animaciones fluidas estilo monigote con expresividad alta",
+  "Sincronización perfecta entre gags visuales y efectos de sonido",
+  "Identificación inmediata con los gastos típicos de diciembre"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de dinero negativo con animación de caída",
+   "como_hacerlo_en_codigo": "Usar interpolate con spring para animar el valor numérico desde 0 hasta -8500 y generar divs con iconos de billetes cayendo usando map() y random."
+  },
+  {
+   "tecnica": "Transición de cortinilla diagonal tricolor",
+   "como_hacerlo_en_codigo": "Implementar un componente con clipPath en CSS usando SVG polygon para barrer la pantalla con franjas de colores en ángulo de 45 grados."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video similar en Remotion donde un avatar animado vea su cuenta bancaria temblar cada vez que enciende las luces de navidad en casa.",
+ "mecanismo_humor": "identificación + exageración (aguinaldo a −8.500)",
+ "jerga": "México (pesos)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "2D con personaje + contador"
+}

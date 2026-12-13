@@ -1,0 +1,115 @@
+{
+ "id": "PoQxEGRAw2M",
+ "url": "https://www.youtube.com/shorts/PoQxEGRAw2M",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "DINERO INFINITO… pero todo desaparece en 24 HORAS ⏳ #shorts",
+ "canal": "En Este Lugar",
+ "vistas": 29079,
+ "ratio": 206.2,
+ "duracion_s": 81,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Narrativa conceptual",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje con símbolo de infinito y lluvia de billetes en una bóveda.",
+  "tecnica": "Pregunta dilema contrapuntística con elementos visuales de riqueza extrema.",
+  "por_que_engancha": "Genera curiosidad inmediata mediante una premisa hipotética de dinero ilimitado."
+ },
+ "segundo_gancho": "La introducción de la regla limitante: todo lo comprado desaparece en 24 horas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 17,
+   "que_se_ve": "Valeria en la bóveda, acepta el reto de dinero infinito con regla de 24 horas.",
+   "tecnica_visual": "Animación 2D/3D con lluvia de objetos y pop-in de texto."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 31,
+   "que_se_ve": "Compra autos de lujo y una mansión, los cuales se desvanecen en humo.",
+   "tecnica_visual": "Cortes rápidos y contadores numéricos acumulativos."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 49,
+   "que_se_ve": "Valeria cambia de estrategia: compra experiencias (viajes, cenas).",
+   "tecnica_visual": "Transición de fondo a atardecer playero con tarjetas promocionales."
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 104,
+   "que_se_ve": "Descubre que las fotos y casas regaladas también desaparecen.",
+   "tecnica_visual": "Efectos de humo 'poof' y gráficos de calendario acelerado."
+  },
+  {
+   "desde_s": 105,
+   "hasta_s": 121,
+   "que_se_ve": "10 años después: miles de compras perdidas, solo conserva la bufanda gratuita de su abuela.",
+   "tecnica_visual": "Contadores acelerados y contraste de iluminación cálida."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 38,
+  "segundos_por_plano_medio": 2.1,
+  "comentario": "Ritmo dinámico constante optimizado para alta retención sin pausas muertas."
+ },
+ "momento_wow": {
+  "segundo": 41,
+  "que_pasa": "Giro conceptual: deja de comprar objetos físicos para gastar en 'momentos'."
+ },
+ "cierre": {
+  "tipo": "Reflexivo / Giro narrativo",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito, enfocado en reflexión visual."
+ },
+ "tipografia": {
+  "estilo": "Bold Sans-serif con bordes negros y rellenos amarillos/blancos.",
+  "animacion": "Pop-up sincronizado por palabra o frase corta.",
+  "subtitulos": "Ubicados en tercio inferior, alto contraste y lectura rápida."
+ },
+ "color_y_luz": "Paleta saturada y dinámica que cambia según la emoción de la escena.",
+ "camara_y_transiciones": [
+  "Zooms in/out rápidos",
+  "Disolvencias cruzadas para paso del tiempo",
+  "Panorámicas horizontales simples"
+ ],
+ "efectos": [
+  "Partículas de dinero",
+  "Efecto de humo 'poof'",
+  "Contadores de números acelerados",
+  "Bocadillos de ideas e íconos flotantes"
+ ],
+ "graficos_y_datos": "Carteles numéricos estilo UI de videojuego para calcular gastos acumulados.",
+ "sonido": {
+  "voz": "Locución masculina en español con tono narrativo dinámico y enfático.",
+  "musica": "Pista instrumental de fondo rápida tipo cartoon/misterio.",
+  "efectos_sonido": [
+   "Pop de texto",
+   "Sonido de caja chica",
+   "Desaparición poof",
+   "Timer/reloj"
+  ],
+  "mezcla": "Voz prominente en primer plano con efectos de sonido puntuales."
+ },
+ "que_lo_hace_premium": [
+  "Estilo visual consistente y limpio",
+  "Sincronización exacta entre locución y animación",
+  "Uso efectivo de elementos narrativos visuales"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto Poof de desaparición",
+   "como_hacerlo_en_codigo": "Interpolar opacity a 0 mientras se escala un sprite de nube con interpolate() y useCurrentFrame()."
+  },
+  {
+   "tecnica": "Contador dinámico acumulativo",
+   "como_hacerlo_en_codigo": "Usar interpolate() animando un valor numérico e insertándolo formateado con Math.floor() en el DOM."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el concepto a '¿Qué pasa si inviertes $100 diarios en lugar de gastarlos?' con animaciones de interés compuesto visual.",
+ "mecanismo_humor": "regla absurda + giro reflexivo",
+ "jerga": "neutro",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "2D / regla del mundo"
+}

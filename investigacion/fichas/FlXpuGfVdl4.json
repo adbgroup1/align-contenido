@@ -1,0 +1,125 @@
+{
+ "id": "FlXpuGfVdl4",
+ "url": "https://www.youtube.com/shorts/FlXpuGfVdl4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Fingieron un accidente y se arrepintieron #Estafa #Justicia #Shorts",
+ "canal": "RemacheZClips",
+ "vistas": 1808065,
+ "ratio": 373.6,
+ "duracion_s": 74,
+ "formato": "motion sin cara",
+ "nicho": "Historias de fraude / Finanzas y seguros",
+ "hook": {
+  "texto_y_visual_0_3s": "Camionero experto sin accidentes en 20 años.",
+  "tecnica": "Establecimiento de racha perfecta.",
+  "por_que_engancha": "Genera curiosidad sobre la inminente pérdida del récord."
+ },
+ "segundo_gancho": "Un coche frena de golpe para provocar el choque y cobrar el seguro.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Camionero conduciendo su vehículo verde.",
+   "tecnica_visual": "Modelado 3D estilizado y texto destacado."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 13,
+   "que_se_ve": "Frenazo del coche amarillo, colisión y ocupantes simulando lesiones.",
+   "tecnica_visual": "Impacto tipográfico y animación expresiva de personajes."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 22,
+   "que_se_ve": "Oficina del jefe enojado y gráfico de costos subiendo.",
+   "tecnica_visual": "Gráfica de barras animada sobre escritorio."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 35,
+   "que_se_ve": "Segundo accidente bajo lluvia y reclamo a la aseguradora.",
+   "tecnica_visual": "Cambio de iluminación nocturna con lluvia."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 46,
+   "que_se_ve": "Sanción del jefe, compra de dashcam e instalación en furgoneta.",
+   "tecnica_visual": "Secuencia rápida de montaje."
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 101,
+   "que_se_ve": "Identificación del auto sospechoso y grabación del fraude con collarines.",
+   "tecnica_visual": "Zoom a ventana posterior revelando la estafa."
+  },
+  {
+   "desde_s": 101,
+   "hasta_s": 114,
+   "que_se_ve": "Tablón de investigación, intervención policial y caravana final.",
+   "tecnica_visual": "Líneas de conexión estilo expediente y toma aérea."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 2.3,
+  "comentario": "Ritmo ágil con cambios constantes de encuadre para sostener la atención."
+ },
+ "momento_wow": {
+  "segundo": 57,
+  "que_pasa": "Grabación de la banda colocándose collarines preventivos antes de frenar."
+ },
+ "cierre": {
+  "tipo": "Resolución positiva",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif mayúscula en amarillo y blanco con borde negro.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Ubicados en la zona inferior con resaltado."
+ },
+ "color_y_luz": "Estilo cartoon saturado; contraste entre escenas diurnas e intemperie nocturna.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Zooms in/out dinámicos",
+  "Tomas cenitales"
+ ],
+ "efectos": [
+  "Lluvia procedural",
+  "Líneas de hilo rojo estilo evidencia",
+  "Shake de cámara en choques"
+ ],
+ "graficos_y_datos": "Gráfica de barras 3D animada para representar el incremento de la prima.",
+ "sonido": {
+  "voz": "Locución en español dinámica e intencional.",
+  "musica": "Pista rítmica de fondo con tono de suspense.",
+  "efectos_sonido": [
+   "Frenazos",
+   "Impacto",
+   "Llanto exagerado",
+   "Pops visuales"
+  ],
+  "mezcla": "Voz prominente acentuada por efectos de sonido puntuales."
+ },
+ "que_lo_hace_premium": [
+  "Diseño 3D/2D coherente y atractivo.",
+  "Sincronización precisa entre audio, efectos e historia."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico de barras en crecimiento",
+   "como_hacerlo_en_codigo": "Animar la propiedad `height` usando `interpolate(frame, [start, end], [0, maxHeight])` con `extrapolateRight: 'clamp'`."
+  },
+  {
+   "tecnica": "Red de conexiones con hilo rojo",
+   "como_hacerlo_en_codigo": "Renderizar elementos `<line>` en SVG calculando coordenadas de nodos y animar `strokeDashoffset` con `spring()`."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar esquemas de fraude financiero mediante casos animados y pruebas en pantalla.",
+ "mecanismo_humor": "giro (la prueba los delata)",
+ "jerga": "neutro",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "3D / estafa con caso real"
+}

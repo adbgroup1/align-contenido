@@ -1,0 +1,125 @@
+{
+ "id": "rrCZ3xToHjM",
+ "url": "https://www.youtube.com/shorts/rrCZ3xToHjM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "What If You Got $1 Every Second?",
+ "canal": "Tiny History",
+ "vistas": 15658,
+ "ratio": 211.6,
+ "duracion_s": 69,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas y comparación de escala económica",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta inicial sobre recibir $1 cada segundo con billete animado y contador en pantalla.",
+  "tecnica": "Premisa hipotética de dinero rápido.",
+  "por_que_engancha": "Genera curiosidad financiera inmediata y escala matemática fácil de entender."
+ },
+ "segundo_gancho": "Desafío de cálculo comparando el tiempo necesario para alcanzar la riqueza de Elon Musk.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Personaje avatar presenta la premisa de $1 por segundo con gráfico de billete.",
+   "tecnica_visual": "Character animation 2D con overlay de texto dinámico."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 14,
+   "que_se_ve": "Cohete espacial y avatar de Elon Musk introduciendo su patrimonio neto de $800B.",
+   "tecnica_visual": "Transición de escenario con modelo 3D/2D combinado."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 27,
+   "que_se_ve": "Contador de tiempo sumando dinero (1 min, 1 hora, 12 días = $1 millón).",
+   "tecnica_visual": "Animación de tablero LED y acumulación de billetes."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 41,
+   "que_se_ve": "Comparativa de volumen 3D ($1M vs $1B) y personaje envejeciendo 32 años.",
+   "tecnica_visual": "Escala gráfica tridimensional y morphing de avatar."
+  },
+  {
+   "desde_s": 41,
+   "hasta_s": 52,
+   "que_se_ve": "Pirámides de Egipto (hace 4,500 años) mostrando que aún no alcanzaría la cifra.",
+   "tecnica_visual": "Ilustración de escenario histórico con gráfico de barras monetarias."
+  },
+  {
+   "desde_s": 52,
+   "hasta_s": 61,
+   "que_se_ve": "Era de Hielo con mamuts (hace 25,000 años) como tiempo real necesario.",
+   "tecnica_visual": "Efecto de nieve y parallax de fondo."
+  },
+  {
+   "desde_s": 61,
+   "hasta_s": 69,
+   "que_se_ve": "Resumen final en tablero digital y cierre del personaje envejecido.",
+   "tecnica_visual": "Cierre directo a cámara con remate irónico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.8,
+  "comentario": "Ritmo ágil y constante con cambios visuales en cada hito numérico importante."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "Demostración gráfica en 3D del volumen descomunal de $1 Billón frente a $1 Millón."
+ },
+ "cierre": {
+  "tipo": "Pregunta de reflexión irónica.",
+  "hace_bucle": false,
+  "cta": "Sin CTA directo, enfocado en retención por curiosidad."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa estilo Bold/Pop.",
+  "animacion": "Pop-in palabra por palabra en sincronía con voz.",
+  "subtitulos": "Subtítulos centrados en amarillo y blanco con brillo."
+ },
+ "color_y_luz": "Fondo industrial metálico oscuro con contrastes en verde neón (dinero) y amarillo.",
+ "camara_y_transiciones": [
+  "Zoom-in rápido al personaje",
+  "Panorámica vertical en torre de billetes",
+  "Cortes directos por capítulo numérico"
+ ],
+ "efectos": [
+  "Contador digital LED animado",
+  "Efecto de partículas/confeti al llegar al millón",
+  "Nieve animada en escenario de Era de Hielo"
+ ],
+ "graficos_y_datos": "Tablero digital retroiluminado con contadores en tiempo real y torres de bloques monetarios.",
+ "sonido": {
+  "voz": "Voz en off masculina expresiva, dinámica y limpia.",
+  "musica": "Synthpop/Electronic ambiental de fondo con pulso rítmico.",
+  "efectos_sonido": [
+   "SFX de caja registradora/dinero",
+   "Pop de texto",
+   "Viento/nieve"
+  ],
+  "mezcla": "Voz prominente al frente con SFX puntuales en hitos."
+ },
+ "que_lo_hace_premium": [
+  "Excelente analogía visual para conceptos matemáticos abstractos.",
+  "Ilustración y animación 2D/3D limpia y consistente.",
+  "Diseño de sonido sincronizado perfectamente con las cifras."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador numérico acelerado",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion mapeando frame a valor numérico e interpolando el String format con comas/divisa."
+  },
+  {
+   "tecnica": "Comparación de bloques 3D",
+   "como_hacerlo_en_codigo": "Renderizar componentes Three.js con @remotion/three, escalando Mesh según el valor de 1M vs 1B."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el interés compuesto o la deuda nacional usando escalas físicas dinámicas en código.",
+ "mecanismo_humor": "ironía",
+ "jerga": "ninguna (inglés)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "3d / escala física + contador"
+}

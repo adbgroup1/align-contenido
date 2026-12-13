@@ -1,0 +1,137 @@
+{
+ "id": "bCWBkiRN9D0",
+ "url": "https://www.youtube.com/shorts/bCWBkiRN9D0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Y si mañana desapareciera todo el dinero? 💸😱 #shorts",
+ "canal": "MundoAlterno",
+ "vistas": 21451,
+ "ratio": 171.6,
+ "duracion_s": 60,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / experimentos mentales",
+ "hook": {
+  "texto_y_visual_0_3s": "Un día te despiertas y todo el dinero del mundo ha desaparecido",
+  "tecnica": "suposición extrema o escenario hipotético disruptivo",
+  "por_que_engancha": "ataca directamente a la estabilidad financiera del espectador con un giro radical inmediato"
+ },
+ "segundo_gancho": "Hora uno: vas por un café y no sabes cómo pagarlo",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Personaje se despierta, hucha vacía y banco en ceros",
+   "tecnica_visual": "animación 2D sencilla con objetos cayendo"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 12,
+   "que_se_ve": "Cafetería, camarero confundido ante taza de café",
+   "tecnica_visual": "zoom in facial de desconcierto"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 20,
+   "que_se_ve": "Cajeros cerrados, ladrones sin saber qué robar, millonarios iguales que pobres",
+   "tecnica_visual": "secuencia rápida de 3 planos cortos con iconos flotantes"
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 28,
+   "que_se_ve": "Mercado de trueque: patatas por corte de pelo, gallinas por zapatillas",
+   "tecnica_visual": "panorámica horizontal con carteles de puestos de mercado"
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 36,
+   "que_se_ve": "Compro oro a 0 euros, fontaneros con estatus de estrella de rock",
+   "tecnica_visual": "escenario de teatro con focos cenitales"
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 42,
+   "que_se_ve": "Comunidades compartiendo cosechas, año uno",
+   "tecnica_visual": "personajes tomados de la mano en verde campo"
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 50,
+   "que_se_ve": "Niños usando monedas doradas como fichas de juego",
+   "tecnica_visual": "plano cenital sobre mesa de ajedrez"
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 58,
+   "que_se_ve": "Billete de 100 euros colgado en pared como obra de arte",
+   "tecnica_visual": "museo minimalista con foco en marco"
+  },
+  {
+   "desde_s": 58,
+   "hasta_s": 60,
+   "que_se_ve": "Protagonista con café preguntando al espectador",
+   "tecnica_visual": "cierre estático con texto interactivo"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 2.7,
+  "comentario": "ritmo acelerado que simula el paso del tiempo histórico de forma vertiginosa"
+ },
+ "momento_wow": {
+  "segundo": 52,
+  "que_pasa": "un billete de 100 euros es enmarcado y exhibido en un museo como obra de arte contemporáneo"
+ },
+ "cierre": {
+  "tipo": "pregunta abierta de reflexión",
+  "hace_bucle": false,
+  "cta": "¿Qué cambiarías por un café?"
+ },
+ "tipografia": {
+  "estilo": "fuente sans-serif gruesa y redondeada estilo meme moderno",
+  "animacion": "aparición palabra por palabra sincronizada con la voz en off",
+  "subtitulos": "centrados, grandes, con contraste de color dinámico"
+ },
+ "color_y_luz": "paleta vibrante y saturada al inicio que evoluciona hacia tonos pasteles y naturales en la era del trueque",
+ "camara_y_transiciones": [
+  "cortes directos sin transiciones complejas",
+  "zoom in sutil para enfatizar confusión",
+  "paneos laterales cortos en escenas de mercado"
+ ],
+ "efectos": [
+  "partículas flotantes de dinero al inicio",
+  "efectos de brillo en monedas y oro",
+  "confeti digital en la escena de los fontaneros"
+ ],
+ "graficos_y_datos": "iconos flotantes minimalistas (hucha, billetes tachados, sacos de patatas, billetes de 100€)",
+ "sonido": {
+  "voz": "narración masculina enérgica, clara y cercana",
+  "musica": "pista instrumental de misterio ascendente que se vuelve ligera y acústica",
+  "efectos_sonido": [
+   "monedas cayendo",
+   "caja registradora",
+   "aplausos"
+  ],
+  "mezcla": "voces muy altas y claras por encima de la música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "narrativa de evolución temporal en formato corto",
+  "coherencia visual estricta en el estilo de dibujo 2D",
+  "humor sutil en la devaluación de la riqueza"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico palabra por palabra sincronizado con audio",
+   "como_hacerlo_en_codigo": "Usar un array de timestamps con useCurrentFrame() para cambiar el color de cada palabra de la frase activa mediante mapeo condicional."
+  },
+  {
+   "tecnica": "Aparición escalonada de objetos flotantes",
+   "como_hacerlo_en_codigo": "Aplicar spring() a las propiedades translateY y opacity de cada billete o moneda dentro de un bucle de componentes."
+  }
+ ],
+ "idea_para_ALIGN": "Simular qué pasaría si desapareciera todo el código de programación en un solo día y cómo volveríamos al papel y lápiz analógico.",
+ "mecanismo_humor": "lógica absurda + remate visual (billete en museo)",
+ "jerga": "España (euros)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "2D / ¿Y si…?"
+}

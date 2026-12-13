@@ -156,6 +156,18 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
 - **La línea grosera citable** (OD1QQ6sOfvI, 156 mil, 3,9 % de likes): los comentarios top repiten el remate
   («Resumen: ALV»). Para nosotros, sin groserías fuertes: una línea final corta y citable.
 
+### Aprendido en la ronda del 13 dic, noche (25 fichas, **las 25 vistas por Gemini**)
+- **El que te debe dinero** es un tema que se repite: Black Bodoke «¡Te deben 500 varos, wey!» (9vHmycge2CU, 138 mil): la
+  excusa de **la abuelita que se muere por tercera vez en el año** y el billete marcado que vuelve pagando un six de
+  cervezas (bucle); Fosforito «le prestas 10 $ y se compra la Luna» (x1-XavMFkdw) cierra con «envíaselo a ese amigo que
+  te debe» (H70). En neutro: «las 5 excusas del que te debe».
+- **El hermano favorito** en 12 s: «Mi mamá le dio todos los tamales a Sofi y a mí la hoja» (aIZKQo5Vl4c, 31 mil, r 38) y
+  el suéter de papá (iVxNtsHLsRw): texto arriba con la injusticia, la mamá entrega «la hoja» como premio. 2 de 2.
+- **«Nomás vamos a ver»** (Maxi, KjmTlCt3c2w, 84 mil): el robot que suma el gasto en directo; la mamá gana la tómbola con
+  un boleto de 20 pesos y el robot pide la devolución. Jerga natural: «nomás», «varos».
+- **Diciembre:** «modo diciembre activado» a las 11:59 del 30 nov y el aguinaldo que pasa de 0 a −8.500 en un segundo
+  (1lkVKEMNGMk, Kuriox).
+
 ### Aprendido en la ronda del 11 dic, noche (25 fichas, **las 25 vistas por Gemini**)
 - **La animación doblada con «wey» funciona larga** (Black Bodoke 541 y 291 mil, ¡Ay, Juanito! 572 mil, No es normal
   195 mil): 70–120 s, pero cortan cada 2–3 s. Se arranca en pleno pánico, con el personaje hablando a cámara: «¡NO SACASTE EL POLLO, WEY!», «¡te está entrando una llamada,

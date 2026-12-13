@@ -1,0 +1,115 @@
+{
+ "id": "9vHmycge2CU",
+ "url": "https://www.youtube.com/shorts/9vHmycge2CU",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¡Te deben 500 varos, wey!",
+ "canal": "Black Bodoke",
+ "vistas": 137577,
+ "ratio": 4.4,
+ "duracion_s": 213,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje animado con tenis nuevos y frase 'El dinero no compra la felicidad'",
+  "tecnica": "Conflicto inmediato de intereses con historia de redes sociales",
+  "por_que_engancha": "Genera contraste instantáneo entre la frase filosófica y la realidad de que debe dinero"
+ },
+ "segundo_gancho": "El cobro fallido y la excusa de la abuelita muerta por tercera vez en el año",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 12,
+   "que_se_ve": "Narrador recordando que prestó 500 pesos y ve la historia del deudor estrenando tenis",
+   "tecnica_visual": "Pantalla dividida simulando historia de Instagram y reacción del personaje"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 35,
+   "que_se_ve": "Flashback de cuando pidió prestado llorando y cómo le entregaron el dinero",
+   "tecnica_visual": "Transición de flashback con tono azulado y billete con nombre escrito"
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 56,
+   "que_se_ve": "Intentos de cobro por WhatsApp y excusas repetidas de muertes de abuelitas",
+   "tecnica_visual": "Mockup de chat animado en pantalla vertical y lápidas consecutivas"
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 120,
+   "que_se_ve": "Encuentro en la tienda, persecución por la colonia y huida en microbús",
+   "tecnica_visual": "Plano secuencia de persecución con efectos de velocidad y obstáculos"
+  },
+  {
+   "desde_s": 120,
+   "hasta_s": 213,
+   "que_se_ve": "Fiesta en la azotea, desconexión de bocina, nuevo préstamo y ciclo sin fin",
+   "tecnica_visual": "Cambios rápidos de iluminación en azotea y cierre con nuevo mensaje de cobro"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 64,
+  "segundos_por_plano_medio": 3.3,
+  "comentario": "Ritmo dinámico acelerado por persecuciones y cambios de plano constantes"
+ },
+ "momento_wow": {
+  "segundo": 58,
+  "que_pasa": "El billete de 500 pesos con el nombre del protagonista aparece pagando un six de cervezas"
+ },
+ "cierre": {
+  "tipo": "Ironía circular",
+  "hace_bucle": true,
+  "cta": "Ninguna explícita, se apoya en la comedia de la situación"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con borde negro y fondo amarillo o blanco según emoción",
+  "animacion": "Pop-in de palabras clave sincronizadas con el ritmo de voz",
+  "subtitulos": "Automáticos dinámicos resaltando palabras clave"
+ },
+ "color_y_luz": "Paleta de colores planos saturados estilo webtoon con iluminación dramática puntual",
+ "camara_y_transiciones": [
+  "Zooms rápidos hacia rostros sorprendidos",
+  "Pans laterales en persecuciones",
+  "Cortes secos sin transiciones suaves"
+ ],
+ "efectos": [
+  "Líneas de impacto en los ojos",
+  "Gotas de sudor animadas",
+  "Efecto de billete volando",
+  "Confetti digital"
+ ],
+ "graficos_y_datos": "Mockups de Instagram Stories y WhatsApp altamente detallados",
+ "sonido": {
+  "voz": "Locución masculina expresiva con cambios drásticos de tono y comedia",
+  "musica": "Beat urbano cómico con crescendos de tensión",
+  "efectos_sonido": [
+   "Golpes secos",
+   "Timbre de mensajes",
+   "Sonido de carrera",
+   "Aplausos"
+  ],
+  "mezcla": "Voces al frente con efectos de sonido muy marcados en cada gag"
+ },
+ "que_lo_hace_premium": [
+  "Animación de personajes propia y consistente",
+  "Sincronización perfecta entre efectos visuales y de sonido",
+  "Guion humorístico con estructura narrativa impecable"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Mockup interactivo de WhatsApp con mensajes flotantes",
+   "como_hacerlo_en_codigo": "Usar componentes absolutos de React con useCurrentFrame para animar la aparición de burbujas de chat y notificaciones push simuladas."
+  },
+  {
+   "tecnica": "Efecto de zoom dramático con líneas de impacto estilo anime",
+   "como_hacerlo_en_codigo": "Aplicar interpolación de escala en el contenedor principal con spring() y superponer un SVG con líneas radiales animadas por opacidad."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un short animado explicando cómo funciona un pagaré legal usando los mismos personajes y humor cínico.",
+ "mecanismo_humor": "identificación + ironía circular (la abuelita muerta por 3.ª vez)",
+ "jerga": "México: «varos», «wey» (natural, fuerte)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "2D con personaje, doblaje"
+}

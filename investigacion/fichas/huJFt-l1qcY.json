@@ -1,0 +1,110 @@
+{
+ "id": "huJFt-l1qcY",
+ "url": "https://www.youtube.com/shorts/huJFt-l1qcY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "It’s Raining Pennies! Could You Become a Billionaire?",
+ "canal": "Problem Forge",
+ "vistas": 256108,
+ "ratio": 292,
+ "duracion_s": 79,
+ "formato": "otro",
+ "nicho": "Finanzas y datos curiosos",
+ "hook": {
+  "texto_y_visual_0_3s": "Comienza a llover monedas de un centavo en la ciudad y la gente huye aterrorizada.",
+  "tecnica": "Hipótesis absurda con alto impacto visual.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre cuánto dinero real representa la situación."
+ },
+ "segundo_gancho": "Cargar un camión completo para intentar hacerse millonario.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 9,
+   "que_se_ve": "Lluvia de centavos, gente huyendo y el protagonista recolectando con sombrilla.",
+   "tecnica_visual": "Simulación física de partículas en 3D."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 24,
+   "que_se_ve": "Lleva la sombrilla llena de monedas al banco y obtiene 90 dólares.",
+   "tecnica_visual": "Animación de personajes y medidor de peso."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 47,
+   "que_se_ve": "Llena la caja de una camioneta usando una pala y recibe 3,600 dólares.",
+   "tecnica_visual": "Modelado de vehículos y multitudes."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 100,
+   "que_se_ve": "Usa un camión de volteo de 20 toneladas y luego calcula la escala gigante para un billón.",
+   "tecnica_visual": "Renderizado de gran escala, gráficos cartográficos y timelapse de envejecimiento."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 2.4,
+  "comentario": "Edición rápida estructurada por niveles de progresión numérica escalonada."
+ },
+ "momento_wow": {
+  "segundo": 107,
+  "que_pasa": "El personaje se convierte en esqueleto esperando recolectar 1 centavo por segundo durante 3,000 años."
+ },
+ "cierre": {
+  "tipo": "Remate educativo reflexivo sobre la magnitud matemática.",
+  "hace_bucle": false,
+  "cta": "Sin CTA implícito."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif en negrita con borde negro y relleno amarillo.",
+  "animacion": "Pop-in palabra por palabra en sincronía con la voz.",
+  "subtitulos": "Ubicación central inferior, texto corto enfocado en palabras clave."
+ },
+ "color_y_luz": "Iluminación exterior diurna saturada con estética de videojuego estilizado 3D.",
+ "camara_y_transiciones": [
+  "Cámara en mano virtual con temblor de impacto",
+  "Zoom in rápido a contadores de dinero",
+  "Picados aéreos para mostrar volumen masivo",
+  "Cortes directos entre escenas de escala"
+ ],
+ "efectos": [
+  "Simulación de físicas de monedas cayendo",
+  "Efecto de desinflado/colapso de neumáticos",
+  "Humo de motor averiado",
+  "Transformación de personajes a esqueleto"
+ ],
+ "graficos_y_datos": "Letreros 3D de banco con contadores digitales activos y mapas de distribución volumétrica.",
+ "sonido": {
+  "voz": "Voz narrativa masculina dinámica y expresiva en inglés.",
+  "musica": "Fondo instrumental rítmico de tensión/misterio de ritmo medio.",
+  "efectos_sonido": [
+   "Tintineo constante de monedas metálicas",
+   "Gritos de multitud",
+   "Gritos de esfuerzo y aceleración de motores",
+   "Campana de contador bancario"
+  ],
+  "mezcla": "Voz prominente al centro con efectos de sonido envolventes."
+ },
+ "que_lo_hace_premium": [
+  "Simulaciones complejas de interacción de cuerpos rígidos",
+  "Diseño de personajes y escenarios 3D consistentes",
+  "Sincronización perfecta de audio, datos numéricos y acción en pantalla"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador digital bancario incremental",
+   "como_hacerlo_en_codigo": "Utilizar `interpolate` de Remotion junto con `Math.floor` para animar el valor del texto dentro de una etiqueta `<Heading>` según el frame actual."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos de impacto palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear array de palabras sincronizadas en tiempo con `useCurrentFrame()` aplicando transformaciones `scale` tipo spring."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el interés compuesto usando visualizaciones de multiplicación volumétrica hiperbólica en lugar de gráficos 2D tradicionales.",
+ "mecanismo_humor": "exageración + lógica absurda (esqueleto esperando)",
+ "jerga": "ninguna (inglés)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "3d / experimento a escala"
+}

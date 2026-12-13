@@ -1,0 +1,115 @@
+{
+ "id": "IUi_WUtJ93E",
+ "url": "https://www.youtube.com/shorts/IUi_WUtJ93E",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "This Poor Man Beat India's Most Powerful Stock Trader 📉 #shorts",
+ "canal": "TaleTrails",
+ "vistas": 125778,
+ "ratio": 130.2,
+ "duracion_s": 61,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas e Historias de Negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Un hombre humilde vence al trader más poderoso de la India.",
+  "tecnica": "Contraste de estatus y conflicto David vs. Goliat",
+  "por_que_engancha": "Genera curiosidad sobre cómo alguien pobre superó al líder del mercado."
+ },
+ "segundo_gancho": "Narra sus inicios vendiendo rodamientos tras dejar la universidad (0:06).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Protagonista humilde frente a traders adinerados.",
+   "tecnica_visual": "Presentación de personajes 3D estilo casual."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 14,
+   "que_se_ve": "Orígenes en Mumbai, venta de rodamientos e ingreso a la bolsa.",
+   "tecnica_visual": "Transición de escenarios urbanos a la tienda y la bolsa."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 26,
+   "que_se_ve": "Auge de Harshad Mehta y subida vertical de la acción de cemento.",
+   "tecnica_visual": "Gráfica interactiva con contador de precio dinámico."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 40,
+   "que_se_ve": "El protagonista apuesta en contra (SELL), pierde inicialmente y es objeto de burlas.",
+   "tecnica_visual": "Animación de carteles interactivos y expresiones."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 48,
+   "que_se_ve": "Periódico revela el fraude, el mercado cae y el protagonista gana.",
+   "tecnica_visual": "Periódico animado y lluvia de dinero."
+  },
+  {
+   "desde_s": 48,
+   "hasta_s": 61,
+   "que_se_ve": "Fundación de DMart en 2002, multiplicación de tiendas y revelación del nombre.",
+   "tecnica_visual": "Multiplicación masiva de tiendas 3D en cuadrícula."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.3,
+  "comentario": "Agil y constante, coordinado con la voz narrativa."
+ },
+ "momento_wow": {
+  "segundo": 44,
+  "que_pasa": "Publicación del fraude bancario que desploma la gráfica bursátil."
+ },
+ "cierre": {
+  "tipo": "Revelación de identidad inspiradora",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde",
+  "animacion": "Aparición palabra por palabra",
+  "subtitulos": "Ubicados en zona inferior central"
+ },
+ "color_y_luz": "Estilo 3D limpio, colores saturados tipo videojuego casual.",
+ "camara_y_transiciones": [
+  "Zooms rápidos hacia personajes",
+  "Panorámica vertical en pantallas de cotización",
+  "Cortes directos de escena"
+ ],
+ "efectos": [
+  "Lluvia de billetes",
+  "Línea de gráfico trazada en tiempo real",
+  "Multiplicación de elementos 3D"
+ ],
+ "graficos_y_datos": "Tablero de bolsa con precio ascendente/descendente y titulares de prensa.",
+ "sonido": {
+  "voz": "Narración masculina en inglés clara y enérgica.",
+  "musica": "Pista rítmica de tensión incremental.",
+  "efectos_sonido": [
+   "Sonido de máquina de escribir",
+   "Impactos de texto",
+   "Efecto de dinero"
+  ],
+  "mezcla": "Voz destacada en primer plano sobre música ambiental."
+ },
+ "que_lo_hace_premium": [
+  "Estilo visual 3D coherente",
+  "Visualización clara de datos de mercado",
+  "Ritmo narrativo eficaz"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de precios y gráfica bursátil animada",
+   "como_hacerlo_en_codigo": "Animar el valor numérico con `interpolate(frame, ...)` y trazar la línea SVG usando `strokeDashoffset` sincronizado."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar la diferencia entre especulación y valor fundamental usando personajes 3D sencillos y gráficos en tiempo real.",
+ "mecanismo_humor": "ninguno (revancha de estatus)",
+ "jerga": "ninguna (inglés, India)",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "3D personajes / historia"
+}

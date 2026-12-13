@@ -1,0 +1,102 @@
+{
+ "id": "kTFFrmxu4TM",
+ "url": "https://www.youtube.com/shorts/kTFFrmxu4TM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¡LO QUE PASÓ AL DÍA SIGUIENTE NADIE LO ESPERABA…! #frutinovelas #shorts #viral",
+ "canal": "Riuser novelas e musica",
+ "vistas": 132487,
+ "ratio": 75.7,
+ "duracion_s": 105,
+ "formato": "motion sin cara",
+ "nicho": "storytelling educativo / fábulas animadas",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano medio de un estudiante plátano sentado en clase al que otro compañero sandía le pide prestado un lápiz de forma sospechosa.",
+  "tecnica": "Conflicto inmediato y expresión facial exagerada de desconfianza.",
+  "por_que_engancha": "Genera curiosidad instantánea sobre si el plátano le prestará o no el lápiz y anticipa un problema."
+ },
+ "segundo_gancho": "La sandía esconde el lápiz en la mochila de otro compañero mientras todos salen al recreo, creando tensión moral.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Clase escolar de frutas y verduras, la sandía pide un lápiz al plátano.",
+   "tecnica_visual": "Plano medio con zoom in sutil y enfoque en la expresión."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 24,
+   "que_se_ve": "Salida al recreo y la sandía esconde el lápiz robado en otra mochila.",
+   "tecnica_visual": "Plano general de la clase vaciándose y plano medio de la fechoría."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 32,
+   "que_se_ve": "Una naranja espía todo desde la puerta con cara de preocupación.",
+   "tecnica_visual": "Primer plano en la puerta con profundidad de campo."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 113,
+   "que_se_ve": "Desarrollo del conflicto, la confrontación al día siguiente y el castigo en dirección.",
+   "tecnica_visual": "Planos medios y americanos alternados con movimientos de cámara fluidos."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 5.8,
+  "comentario": "Ritmo narrativo pausado pero constante, típico de animación 3D de alta producción con diálogos completos."
+ },
+ "momento_wow": {
+  "segundo": 10,
+  "que_pasa": "La sandía sonríe de forma maliciosa mientras comete la pequeña travesura."
+ },
+ "cierre": {
+  "tipo": "moralina final con resolución del conflicto",
+  "hace_bucle": false,
+  "cta": "ninguna"
+ },
+ "tipografia": {
+  "estilo": "ninguna en pantalla (solo texto de transición negro 'Al día siguiente')",
+  "animacion": "fade in y fade out",
+  "subtitulos": "no tiene"
+ },
+ "color_y_luz": "Paleta de colores hiperrealista y saturada propia de estudios de animación 3D, iluminación diurna cálida de aula escolar.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in sutil de énfasis",
+  "Planos sobre hombro"
+ ],
+ "efectos": [
+  "Desenfoque de fondo (bokeh)",
+  "Iluminación volumétrica por las ventanas"
+ ],
+ "graficos_y_datos": "ninguno",
+ "sonido": {
+  "voz": "Doblaje profesional de actores de voz en español latino con caracterización de personajes.",
+  "musica": "Música orquestal de fondo estilo comedia dramática escolar que acompaña las emociones.",
+  "efectos_sonido": [
+   "Pasos corriendo",
+   "Murmullos de clase",
+   "Sonidos de sorpresa"
+  ],
+  "mezcla": "Voces limpias al frente, música y efectos perfectamente balanceados."
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D de personajes altamente detallado con texturas orgánicas",
+  "Rigging facial muy expresivo",
+  "Iluminación y renderizado de calidad cinematográfica"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Transición de tiempo narrativa tipo 'Al día siguiente'",
+   "como_hacerlo_en_codigo": "Usar un componente Sequence de Remotion con fondo negro absoluto y un texto animado con interpolateOpacity de 0 a 1 y de 1 a 0."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar esta estructura de dilema moral y delatar al culpable a un caso de finanzas personales, por ejemplo, cuando un compañero gasta dinero ajeno o toma malas decisiones financieras en grupo.",
+ "mecanismo_humor": "personaje tipo (el tramposo)",
+ "jerga": "neutro",
+ "fecha_ficha": "2026-12-13",
+ "estilo_visual": "frutinovela 3D"
+}
