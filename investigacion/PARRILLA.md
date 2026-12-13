@@ -63,7 +63,7 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
   - **Cuidado legal:** sin imágenes ni música del juego (copyright): se dibuja en código; no recomendar la acción.
 
 ### Mié 16 dic
-- **E-4 · La empresa de robots que subió 460 % el primer día: qué es una salida a bolsa y qué pasa después** · `P1` · inversión: sí · caduca: no · para Alain (si E-13 no sale) · **→ W51-12** (Semana, 13 dic)
+- **E-4 · La empresa de robots que subió 460 % el primer día: qué es una salida a bolsa y qué pasa después** · `P1` · inversión: sí · caduca: no · para Alain (si E-13 no sale) · **→ W51-12 (Devuelto 13 dic: sigue libre)**
   - **Por qué ahora:** la fiebre de la IA y los robots sigue; Unitree (robots humanoides, China) debutó en Shanghái en
     agosto de 2026, llegó a +600 % intradía y cerró +460 %, con una demanda de 8.000 veces la oferta y US$904 M
     recaudados ([Euronews, 19 ago 2026](https://es.euronews.com/2026/08/19/los-robots-bailarines-y-patinadores-de-unitree-debutan-en-bolsa-con-una-subida-del-600); [Forbes Argentina](https://www.forbesargentina.com/money/unitree-recaudo-us-904-millones-su-salida-bolsa-recibio-una-demanda-8000-veces-superior-oferta-n95888)).
