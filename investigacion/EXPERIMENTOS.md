@@ -25,6 +25,11 @@
 
 **Lo nuevo:** **W49-19 (Don Chema, 3 dic) NO se publicó en Instagram:** Metricool da ERROR porque la cuenta no cumple el requisito de seguidores de los Trial Reels (en YouTube sí salió, VZ_d1SedDac, sin dato de vistas). H15 sigue sin prueba en IG: reprogramar como reel normal y no usar más Trial Reel. Intercambio $300 (W49-17) a ≈1,5 d: **189 vistas (0,7×), 62,7 %, 10,3 s**; hormigas (W49-15) a ≈3 d: **179 (0,7×), 60,5 %**, estancado. Las dos historias en pesos de 26–30 nov en adelante no repiten el 68 %: lo que retuvo fue personaje + conflicto con cifra comparada (gimnasio, Ana y Pablo), no la moneda. H9 (contador que crece) con 1 vídeo: indicio en contra, pendiente de W49-22 (4 dic). Sigue habiendo 0 compartidos y 1 comentario fijo en todos; guardados solo con CTA de guardar. YouTube por vídeo: sin dato.
 
+### Producción 13 dic: qué pieza prueba qué (Aprobado, a la espera de Decisiones)
+- **W51-07** (Buffett, «la fortuna contra la casa», narra Alain, 48,9 s, nota 7,9) → **H67** + H65 + H63 + H64. Prioridad: publicar antes del 18 dic.
+- **W51-09** (GTA VI, HUD de La Calcu a 43.866 $/s, 36,4 s, nota 7,4) → **H57** (variación 1 de 2) + H38 + H61.
+- **W51-11** («Nunca digas: dividimos a partes iguales», cartel fijo + cifras sobre la cabeza, 24,5 s, nota 7,6) → **H66** + H70. No publicar en día seguido a otra pieza de la serie Tía Chuy.
+
 ### Abiertas el 11 dic (v5 · 2, Andrés)
 - **H60 · Neutro contra mexicano:** los vídeos en español neutro retienen y se comparten igual o más que los mexicanos
   (compara con la mediana de los mexicanos de 1–10 dic). Si a los 7 vídeos neutros van claramente peor, se avisa a Andrés.

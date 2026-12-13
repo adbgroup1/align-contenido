@@ -645,6 +645,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-13"
+  },
+  {
+   "id": "W51-11",
+   "estilo": "objetos",
+   "formato": "sketch con regla prohibida",
+   "cierre": "remate",
+   "pista": "lay-back.mp3",
+   "tema": "general",
+   "materia": "vida",
+   "leccion": "no",
+   "cta": "si",
+   "fecha": "2026-12-13"
   }
  ]
 }

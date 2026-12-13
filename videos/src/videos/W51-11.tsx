@@ -138,12 +138,12 @@ const Cena: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) => {
   const tCierre = ini("cierre");
 
   // cifras
-  const kCifras = entrada(t, tCuenta + 0.2, 0.3);
+  const kCifras = entrada(t, tCuenta + 0.2, 0.3) * interpolate(t, [tCierre - 0.1, tCierre + 0.2], [1, 0], clamp);
   const vuelo = interpolate(t, [tJunta, tJunta + 0.35, tVuelven, tVuelven + 0.35], [0, 1, 1, 0], clamp);
   const iguales = t >= tVuelven;
   const golpeAna = iguales ? Math.exp(-(t - tVuelven) * 6) : 0;
   const pos = (x: number) => x + (540 - x) * vuelo;
-  const yC = 560 + (420 - 560) * vuelo;
+  const yC = 560;
   // ticket de la impresora
   const kTicket = interpolate(t, [tCuenta, tCuenta + 1.0], [0, 1], clamp) * interpolate(t, [tTia - 0.2, tTia + 0.2], [1, 0], clamp);
   // zoom a Rodri en el bucle
@@ -163,6 +163,7 @@ const Cena: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) => {
 
   return (
     <div style={{ position: "absolute", inset: 0, overflow: "hidden", background: "#1E1B4B" }}>
+      <div style={{ position: "absolute", inset: 0, transformOrigin: "540px 700px", scale: "1.2" }}>
       <div style={{ position: "absolute", inset: 0, transformOrigin: `${XS.rodri}px 900px`, scale: String(zoom), translate: `${Math.sin(t * 90) * 12 * sac}px ${Math.cos(t * 70) * 8 * sac}px` }}>
         {/* pared con ventana de noche y luces */}
         <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
@@ -186,7 +187,7 @@ const Cena: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) => {
         <Mesa t={t} moneda={moneda} />
         {/* ticket */}
         {kTicket > 0 ? (
-          <div style={{ position: "absolute", left: 400, top: MESA_Y + 100 - 300 * Math.min(1, kTicket), width: 280, height: 300 * Math.min(1, kTicket), overflow: "hidden", background: "#F8FAFC", border: "4px solid #111", borderBottom: "none", fontFamily: "'Courier New', monospace", fontWeight: 900, fontSize: 30, color: "#111", padding: "10px 16px", boxSizing: "border-box" }}>
+          <div style={{ position: "absolute", left: 360, top: MESA_Y + 100 - 300 * Math.min(1, kTicket), width: 360, height: 300 * Math.min(1, kTicket), whiteSpace: "nowrap", overflow: "hidden", background: "#F8FAFC", border: "4px solid #111", borderBottom: "none", fontFamily: "'Courier New', monospace", fontWeight: 900, fontSize: 28, color: "#111", padding: "10px 16px", boxSizing: "border-box" }}>
             <div>CUENTA · MESA 3</div>
             <div>ENSALADA ... 9</div>
             <div>CÓCTEL x3 . 74</div>
@@ -213,7 +214,7 @@ const Cena: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) => {
         <Cifra x={pos(XS.rodri)} y={yC - 40} valor={iguales ? "37,67 $" : "74 $"} color={iguales ? "#22C55E" : "#EF4444"} k={kCifras} golpe={0} />
         <Cifra x={pos(XS.tia)} y={yC} valor={iguales ? "37,67 $" : "30 $"} color={AMARILLO} k={kCifras} golpe={0} />
         {vuelo > 0.5 ? (
-          <div style={{ position: "absolute", top: 520, width: "100%", textAlign: "center", fontFamily: F.anton, fontSize: 70, color: "white", textShadow: "0 6px 20px rgba(0,0,0,0.6)" }}>113 $ ÷ 3 = 37,67 $</div>
+          <div style={{ position: "absolute", top: 650, width: "100%", textAlign: "center", fontFamily: F.anton, fontSize: 70, color: "white", textShadow: "0 6px 20px rgba(0,0,0,0.6)" }}>113 $ ÷ 3 = 37,67 $</div>
         ) : null}
         {/* propina */}
         {t >= tYo + 0.4 && t < tCierre + 0.2 ? (
@@ -224,6 +225,7 @@ const Cena: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) => {
         {t >= tBucle + 0.2 && t < tProp ? (
           <div style={{ position: "absolute", left: XS.rodri + 60, top: 700, fontFamily: F.anton, fontSize: 110, color: AMARILLO, scale: String(entrada(t, tBucle + 0.2, 0.3)), rotate: `${8 * Math.sin(t * 6)}deg` }}>⏳</div>
         ) : null}
+      </div>
       </div>
 
       {/* cartel fijo (plantilla de la serie «Nunca digas») */}
@@ -239,13 +241,15 @@ const Cena: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) => {
         <>
           <Unas desde={[1120, 1500]} hasta={[700, 1020]} k={kSenala} />
           <div style={{ position: "absolute", top: 520, left: 90, right: 120, textAlign: "center", scale: String(entrada(t, tCierre + 0.1, 0.3)) }}>
-            <span style={{ background: "white", color: "#111", fontFamily: F.anton, fontSize: 64, lineHeight: 1.15, padding: "8px 20px", borderRadius: 20, border: "6px solid #111", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}>
-              ENVÍASELO AL QUE PIDIÓ TRES CÓCTELES
-            </span>
+            <div style={{ display: "inline-block", background: "white", color: "#111", fontFamily: F.anton, fontSize: 64, lineHeight: 1.1, padding: "10px 24px", borderRadius: 20, border: "6px solid #111", rotate: "-2deg" }}>
+              ENVÍASELO AL QUE
+              <br />
+              PIDIÓ TRES CÓCTELES
+            </div>
           </div>
         </>
       ) : null}
-      {t > tCierre + 0.5 ? <Aviso y={1250} caja texto="Contenido informativo, no es asesoramiento financiero." /> : null}
+      {t > tCierre + 0.5 ? <Aviso y={730} caja texto="Contenido informativo, no es asesoramiento financiero." /> : null}
 
       <Sfx s="impacto" volumen={0.45} en={0.02} />
       <SfxX s="sfx/papel.mp3" volumen={0.5} en={tCuenta} />
