@@ -174,7 +174,7 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
 
         {/* pila de billetes a la derecha */}
         <div style={{ position: "absolute", inset: 0, opacity: kPila }}>
-          <Pila x={800} base={MESA_Y} n={nPila} />
+          <Pila x={870} base={MESA_Y} n={nPila} />
         </div>
         <Mando x={540} y={980} t={t} k={kMando} />
 
@@ -202,13 +202,13 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
                 <div style={{ fontFamily: F.anton, fontSize: 84, color: "#111", marginTop: 20 }}>{anio}</div>
               </div>
             ) : (
-              <div style={{ position: "absolute", left: 470, top: 640, fontFamily: F.anton, fontSize: 200, color: AMARILLO, scale: String(entrada(t, tEmp + 0.2, 0.4)), textShadow: "0 10px 30px rgba(0,0,0,0.5)" }}>↑</div>
+              <div style={{ position: "absolute", left: 500, top: 760, fontFamily: F.anton, fontSize: 200, color: AMARILLO, scale: String(entrada(t, tEmp + 0.2, 0.4)), textShadow: "0 10px 30px rgba(0,0,0,0.5)" }}>↑</div>
             )}
             {roto > 0 && t < tEmp ? (
               <div style={{ position: "absolute", left: 560, top: 560, fontFamily: F.anton, fontSize: 64, color: VERDE, rotate: "8deg", scale: String(entrada(t, tUnDia + 0.2, 0.3)), textShadow: "0 6px 20px rgba(0,0,0,0.6)" }}>¡1 DÍA!</div>
             ) : null}
             {t >= tEmp + 0.3 ? (
-              <div style={{ position: "absolute", left: 90, right: 120, top: 1240, textAlign: "center", opacity: entrada(t, tEmp + 0.3, 0.3) }}>
+              <div style={{ position: "absolute", left: 90, right: 120, top: 620, textAlign: "center", opacity: entrada(t, tEmp + 0.3, 0.3) }}>
                 <span style={{ background: "white", color: "#111", fontFamily: F.anton, fontSize: 56, padding: "4px 20px", borderRadius: 16, border: "5px solid #111" }}>1 PRODUCTO = LA EMPRESA</span>
               </div>
             ) : null}
@@ -253,19 +253,19 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
         </div>
       </div>
       {/* tarjeta 3 s */}
-      {t >= tTresSeg && t < tAnos ? (
-        <div style={{ position: "absolute", left: 470, top: 640, scale: String(entrada(t, tTresSeg, 0.3)), rotate: "5deg" }}>
+      {t >= tTresSeg && t < tBucle ? (
+        <div style={{ position: "absolute", left: 430, top: 640, scale: String(entrada(t, tTresSeg, 0.3)), rotate: "5deg" }}>
           <span style={{ background: NARANJA, color: "#111", fontFamily: F.anton, fontSize: 72, padding: "4px 22px", borderRadius: 18, border: "5px solid #111" }}>3 s = 131.598 $</span>
         </div>
       ) : null}
       {t >= tCierre ? (
-        <div style={{ position: "absolute", left: 420, right: 120, top: 700, textAlign: "center", scale: String(entrada(t, tCierre + 0.2, 0.3)) }}>
+        <div style={{ position: "absolute", left: 420, right: 120, top: 760, textAlign: "center", scale: String(entrada(t, tCierre + 0.2, 0.3)) }}>
           <div style={{ background: "white", color: "#111", fontFamily: F.anton, fontSize: 66, lineHeight: 1.1, padding: "14px 20px", borderRadius: 26, border: "6px solid #111", rotate: "3deg" }}>
             ¿CUÁNTOS SEGUNDOS DE GTA ES TU SUELDO?
           </div>
         </div>
       ) : null}
-      {t > tCierre + 0.4 ? <Aviso y={1240} caja texto="Contenido informativo, no es asesoramiento financiero." /> : null}
+      {t > tCierre + 0.4 ? <Aviso y={610} caja texto="Contenido informativo, no es asesoramiento financiero." /> : null}
 
       <Sfx s="impacto" volumen={0.45} en={0.02} />
       <Sfx s="ding" volumen={0.35} en={tPorSeg} />

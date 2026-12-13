@@ -633,6 +633,18 @@
    "leccion": "si",
    "cta": "no",
    "fecha": "2026-12-13"
+  },
+  {
+   "id": "W51-09",
+   "estilo": "objetos",
+   "formato": "contador en tiempo real",
+   "cierre": "pregunta",
+   "pista": "tech-synthpop.mp3",
+   "tema": "general",
+   "materia": "vida",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-13"
   }
  ]
 }
