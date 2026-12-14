@@ -1,0 +1,49 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "alain",
+  "euforico": "tomkxGQGz4b1kE0EM722"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "euforico",
+   "texto": "[excited] ¡Vendí mi casa por esto!"
+  },
+  {
+   "id": "promesa",
+   "texto": "Tres épocas, el mismo tipo y la misma frase. Al final te digo si hoy es burbuja."
+  },
+  {
+   "id": "tulipan",
+   "texto": "En mil seiscientos treinta y siete, un bulbo de tulipán se pagó a cinco mil doscientos florines. Meses después, casi no valía nada."
+  },
+  {
+   "id": "frase1",
+   "personaje": "euforico",
+   "texto": "Esta vez es diferente."
+  },
+  {
+   "id": "salto",
+   "texto": "[mischievously] Y trescientos sesenta y tres años después… volvió."
+  },
+  {
+   "id": "puntocom",
+   "personaje": "euforico",
+   "texto": "[excited] ¡Todo lo que termina en punto com! Esta vez es diferente."
+  },
+  {
+   "id": "hoy",
+   "texto": "¿Y hoy? La tecnología pesa casi el cuarenta por ciento de la bolsa de Estados Unidos. En dos mil, el máximo fue treinta y tres."
+  },
+  {
+   "id": "frase3",
+   "personaje": "euforico",
+   "texto": "Esta vez es diferente."
+  },
+  {
+   "id": "cierre",
+   "texto": "¿Es burbuja? Te lo digo en dos mil treinta. ¿En qué época vive tu tío?"
+  }
+ ]
+}

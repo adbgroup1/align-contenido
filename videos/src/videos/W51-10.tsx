@@ -12,7 +12,7 @@ import { Aviso, clamp, en, entrada, F, useSeg } from "../estilos";
 import { DOC, FD, PersonaPlana } from "../estilos/documental";
 import { Alain, type PoseAlain } from "../estilos/alain";
 
-export const EXTRA_W5110: Record<string, number> = { tulipan: 0.2, frase3: 0.3, cierre: 0.9 };
+export const EXTRA_W5110: Record<string, number> = { cierre: 0.6 };
 
 const TULIPAN = "#E63946";
 const MARRON = "#8D6E4F";
@@ -302,15 +302,15 @@ const Epocas: React.FC<{ t: number; desde: number; tiempos: [number, number, num
 };
 
 /** Globo de cómic del Eufórico: sus palabras aparecen según las dice. */
-const Globo: React.FC<{ t: number; palabras: Palabra[]; desde: number; hasta: number; x: number; y: number }> = ({ t, palabras, desde, hasta, x, y }) => {
-  const k = entrada(t, desde - 0.1, 0.2) * interpolate(t, [hasta - 0.15, hasta], [1, 0], clamp);
+const Globo: React.FC<{ t: number; palabras: Palabra[]; desde: number; hasta: number; x: number; y: number; ya?: boolean }> = ({ t, palabras, desde, hasta, x, y, ya = false }) => {
+  const k = (ya ? 1 : entrada(t, desde - 0.1, 0.2)) * interpolate(t, [hasta - 0.15, hasta], [1, 0], clamp);
   if (k <= 0) return null;
   const tl = t - desde;
   return (
     <div style={{ position: "absolute", left: x - 330, top: y, width: 660, textAlign: "center", opacity: Math.min(1, k), scale: String(0.7 + 0.3 * Math.min(1, k)), transformOrigin: "50% 100%" }}>
       <div style={{ position: "relative", display: "inline-block", background: "white", border: `6px solid ${DOC.noche}`, borderRadius: 40, padding: "16px 30px", fontFamily: F.bangers, fontSize: 70, color: DOC.noche, lineHeight: 1.05, boxShadow: "0 14px 30px rgba(0,0,0,0.35)" }}>
         {palabras.map((p, i) => (
-          <span key={i} style={{ opacity: tl >= p.inicio - 0.05 ? 1 : 0.1 }}>
+          <span key={i} style={{ opacity: ya || tl >= p.inicio - 0.05 ? 1 : 0.1 }}>
             {p.t.toUpperCase()}{" "}
           </span>
         ))}
@@ -416,13 +416,13 @@ const Barras: React.FC<{ t: number; desde: number; t2000: number; hasta: number 
   const barra = (v: number, color: string, etiqueta: string, x: number, on: boolean) => (
     <div style={{ position: "absolute", left: x, bottom: 0, width: 170, textAlign: "center", opacity: on ? 1 : 0 }}>
       <div style={{ fontFamily: F.anton, fontSize: 64, color: "white" }}>{Math.round(v)} %</div>
-      <div style={{ height: v * 11, background: color, borderRadius: "16px 16px 0 0", boxShadow: "0 10px 30px rgba(0,0,0,0.35)" }} />
+      <div style={{ height: v * 8, background: color, borderRadius: "16px 16px 0 0", boxShadow: "0 10px 30px rgba(0,0,0,0.35)" }} />
       <div style={{ fontFamily: F.anton, fontSize: 38, color: "white", marginTop: 10 }}>{etiqueta}</div>
     </div>
   );
   return (
     <div style={{ position: "absolute", left: 70, top: 530, width: 470, height: 620, opacity: Math.min(1, k) }}>
-      <div style={{ position: "absolute", left: 0, right: 0, top: -10, textAlign: "center", fontFamily: FD.fraunces, fontWeight: 800, fontSize: 36, color: DOC.crema }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: -40, textAlign: "center", fontFamily: FD.fraunces, fontWeight: 800, fontSize: 36, color: DOC.crema }}>
         Tecnología en la bolsa de EE. UU.
       </div>
       <div style={{ position: "absolute", left: 0, right: 0, top: 60, bottom: 60 }}>
@@ -572,14 +572,16 @@ const Historia: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =>
       <Balanza t={t} desde={tTul + 0.2} tCae={tMeses + 0.2} hasta={tF1 + 0.1} />
       {corriendo ? (
         <div style={{ position: "absolute", top: 560, left: 0, right: 0, textAlign: "center" }}>
-          <span style={{ fontFamily: F.anton, fontSize: 200, color: "white", textShadow: "0 10px 40px rgba(0,0,0,0.6)" }}>{anio}</span>
-          {t < tHoy ? <div style={{ fontFamily: F.anton, fontSize: 60, color: DOC.ambar, textShadow: "0 6px 20px rgba(0,0,0,0.6)" }}>+363 AÑOS</div> : null}
+          <span style={{ fontFamily: F.anton, fontSize: 200, color: "white", background: "rgba(11,16,38,0.85)", padding: "0 40px", borderRadius: 40 }}>{anio}</span>
+          {t < tHoy ? <div style={{ fontFamily: F.anton, fontSize: 60, color: DOC.ambar, marginTop: 12 }}><span style={{ background: "rgba(11,16,38,0.85)", padding: "4px 20px", borderRadius: 16 }}>+363 AÑOS</span></div> : null}
         </div>
       ) : null}
-      <Titular t={t} desde={kCae > 0.6 ? w("puntocom", "com", 1.4) + 0.6 : 999} hasta={tHoy} y={830} tam={96} color={DOC.coral} fondo="white">
-        2000 · −49 %
-      </Titular>
-      <Barras t={t} desde={tHoy + 1.1} t2000={t2000} hasta={tCierre} />
+      {kCae > 0.6 && t < tHoy ? (
+        <div style={{ position: "absolute", top: 860, left: 40, width: 470, textAlign: "center", opacity: ventana(t, w("puntocom", "com", 1.4) + 0.6, tHoy) }}>
+          <span style={{ fontFamily: F.anton, fontSize: 92, color: DOC.coral, background: "white", padding: "6px 22px", borderRadius: 22, boxShadow: "0 12px 30px rgba(0,0,0,0.35)" }}>2000 · −49 %</span>
+        </div>
+      ) : null}
+      <Barras t={t} desde={tHoy + 1.1} t2000={t2000} hasta={tF3 + 0.2} />
       <Titular t={t} desde={tCierre + 0.3} hasta={fin + 1} y={380} tam={78}>
         ¿ES BURBUJA?
         <div style={{ color: DOC.ambar, fontSize: 70, opacity: entrada(t, w("cierre", "te", 1.2), 0.3) }}>→ TE LO DIGO EN 2030</div>
@@ -590,7 +592,7 @@ const Historia: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =>
         </div>
       ) : null}
       {/* globo del Eufórico */}
-      {EUFORICO.has(actual) ? <Globo t={t} palabras={ev.palabras} desde={v0} hasta={finEscena} x={eufX} y={actual === "hook" ? 470 : 520} /> : null}
+      {EUFORICO.has(actual) ? <Globo t={t} palabras={ev.palabras} desde={v0} hasta={finEscena} x={eufX} y={actual === "hook" ? 470 : actual === "puntocom" ? 440 : 520} ya={actual === "hook"} /> : null}
       {/* Alain */}
       {t >= tProm - 0.1 ? <Alain pose={pose} palabras={pose === "habla" ? palabrasAbs : undefined} alto={660} x={alainX} entrada={false} /> : null}
       {!EUFORICO.has(actual) && t >= tProm ? <Bocadillo t={t} palabras={ev.palabras} desde={v0} hasta={finEscena} /> : null}

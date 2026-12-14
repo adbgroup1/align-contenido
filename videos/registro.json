@@ -669,6 +669,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-14"
+  },
+  {
+   "id": "W51-10",
+   "estilo": "documental",
+   "formato": "flashback por epocas",
+   "cierre": "remate",
+   "pista": "piano-strings-light.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-14"
   }
  ]
 }

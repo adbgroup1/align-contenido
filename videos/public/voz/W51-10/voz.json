@@ -1,0 +1,679 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3 + eleven_v4",
+ "voz": "tomkxGQGz4b1kE0EM722 + 2MReRxwHryPADP3eO7Va",
+ "reparto": {
+  "narrador": "alain",
+  "euforico": "tomkxGQGz4b1kE0EM722"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "euforico",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Vendí mi casa por esto!",
+   "archivo": "hook.mp3",
+   "segundos": 1.802449,
+   "palabras": [
+    {
+     "t": "¡Vendí",
+     "inicio": 0.1,
+     "fin": 0.4
+    },
+    {
+     "t": "mi",
+     "inicio": 0.453,
+     "fin": 0.56
+    },
+    {
+     "t": "casa",
+     "inicio": 0.624,
+     "fin": 0.88
+    },
+    {
+     "t": "por",
+     "inicio": 0.96,
+     "fin": 1.2
+    },
+    {
+     "t": "esto!",
+     "inicio": 1.28,
+     "fin": 1.76
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Tres épocas, el mismo tipo y la misma frase. Al final te digo si hoy es burbuja.",
+   "archivo": "promesa.mp3",
+   "segundos": 5.720816,
+   "palabras": [
+    {
+     "t": "Tres",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "épocas,",
+     "inicio": 0.32,
+     "fin": 1.04
+    },
+    {
+     "t": "el",
+     "inicio": 1.12,
+     "fin": 1.2
+    },
+    {
+     "t": "mismo",
+     "inicio": 1.28,
+     "fin": 1.52
+    },
+    {
+     "t": "tipo",
+     "inicio": 1.6,
+     "fin": 1.92
+    },
+    {
+     "t": "y",
+     "inicio": 2.08,
+     "fin": 2.16
+    },
+    {
+     "t": "la",
+     "inicio": 2.2,
+     "fin": 2.24
+    },
+    {
+     "t": "misma",
+     "inicio": 2.4,
+     "fin": 2.64
+    },
+    {
+     "t": "frase.",
+     "inicio": 2.72,
+     "fin": 3.52
+    },
+    {
+     "t": "Al",
+     "inicio": 3.6,
+     "fin": 3.68
+    },
+    {
+     "t": "final",
+     "inicio": 3.84,
+     "fin": 4
+    },
+    {
+     "t": "te",
+     "inicio": 4.16,
+     "fin": 4.24
+    },
+    {
+     "t": "digo",
+     "inicio": 4.32,
+     "fin": 4.48
+    },
+    {
+     "t": "si",
+     "inicio": 4.56,
+     "fin": 4.64
+    },
+    {
+     "t": "hoy",
+     "inicio": 4.72,
+     "fin": 4.88
+    },
+    {
+     "t": "es",
+     "inicio": 4.92,
+     "fin": 4.96
+    },
+    {
+     "t": "burbuja.",
+     "inicio": 5,
+     "fin": 5.76
+    }
+   ]
+  },
+  {
+   "id": "tulipan",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "En mil seiscientos treinta y siete, un bulbo de tulipán se pagó a cinco mil doscientos florines. Meses después, casi no valía nada.",
+   "archivo": "tulipan.mp3",
+   "segundos": 8.359184,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "mil",
+     "inicio": 0.24,
+     "fin": 0.32
+    },
+    {
+     "t": "seiscientos",
+     "inicio": 0.4,
+     "fin": 0.88
+    },
+    {
+     "t": "treinta",
+     "inicio": 0.96,
+     "fin": 1.2
+    },
+    {
+     "t": "y",
+     "inicio": 1.24,
+     "fin": 1.28
+    },
+    {
+     "t": "siete,",
+     "inicio": 1.36,
+     "fin": 2
+    },
+    {
+     "t": "un",
+     "inicio": 2.08,
+     "fin": 2.16
+    },
+    {
+     "t": "bulbo",
+     "inicio": 2.24,
+     "fin": 2.4
+    },
+    {
+     "t": "de",
+     "inicio": 2.48,
+     "fin": 2.56
+    },
+    {
+     "t": "tulipán",
+     "inicio": 2.6,
+     "fin": 3.04
+    },
+    {
+     "t": "se",
+     "inicio": 3.12,
+     "fin": 3.2
+    },
+    {
+     "t": "pagó",
+     "inicio": 3.28,
+     "fin": 3.44
+    },
+    {
+     "t": "a",
+     "inicio": 3.52,
+     "fin": 3.6
+    },
+    {
+     "t": "cinco",
+     "inicio": 3.68,
+     "fin": 3.92
+    },
+    {
+     "t": "mil",
+     "inicio": 4.08,
+     "fin": 4.16
+    },
+    {
+     "t": "doscientos",
+     "inicio": 4.32,
+     "fin": 4.8
+    },
+    {
+     "t": "florines.",
+     "inicio": 4.88,
+     "fin": 5.92
+    },
+    {
+     "t": "Meses",
+     "inicio": 6.04,
+     "fin": 6.24
+    },
+    {
+     "t": "después,",
+     "inicio": 6.36,
+     "fin": 7.04
+    },
+    {
+     "t": "casi",
+     "inicio": 7.12,
+     "fin": 7.36
+    },
+    {
+     "t": "no",
+     "inicio": 7.4,
+     "fin": 7.44
+    },
+    {
+     "t": "valía",
+     "inicio": 7.52,
+     "fin": 7.76
+    },
+    {
+     "t": "nada.",
+     "inicio": 7.84,
+     "fin": 8.4
+    }
+   ]
+  },
+  {
+   "id": "frase1",
+   "personaje": "euforico",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Esta vez es diferente.",
+   "archivo": "frase1.mp3",
+   "segundos": 1.48898,
+   "palabras": [
+    {
+     "t": "Esta",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "vez",
+     "inicio": 0.28,
+     "fin": 0.4
+    },
+    {
+     "t": "es",
+     "inicio": 0.453,
+     "fin": 0.56
+    },
+    {
+     "t": "diferente.",
+     "inicio": 0.608,
+     "fin": 1.12
+    }
+   ]
+  },
+  {
+   "id": "salto",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Y trescientos sesenta y tres años después… volvió.",
+   "archivo": "salto.mp3",
+   "segundos": 4.205714,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.16,
+     "fin": 0.24
+    },
+    {
+     "t": "trescientos",
+     "inicio": 0.32,
+     "fin": 1.04
+    },
+    {
+     "t": "sesenta",
+     "inicio": 1.12,
+     "fin": 1.52
+    },
+    {
+     "t": "y",
+     "inicio": 1.6,
+     "fin": 1.68
+    },
+    {
+     "t": "tres",
+     "inicio": 1.76,
+     "fin": 1.84
+    },
+    {
+     "t": "años",
+     "inicio": 2,
+     "fin": 2.24
+    },
+    {
+     "t": "después…",
+     "inicio": 2.36,
+     "fin": 3.2
+    },
+    {
+     "t": "volvió.",
+     "inicio": 3.44,
+     "fin": 4.24
+    }
+   ]
+  },
+  {
+   "id": "puntocom",
+   "personaje": "euforico",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Todo lo que termina en punto com! Esta vez es diferente.",
+   "archivo": "puntocom.mp3",
+   "segundos": 3.63102,
+   "palabras": [
+    {
+     "t": "¡Todo",
+     "inicio": 0.192,
+     "fin": 0.24
+    },
+    {
+     "t": "lo",
+     "inicio": 0.293,
+     "fin": 0.4
+    },
+    {
+     "t": "que",
+     "inicio": 0.42,
+     "fin": 0.48
+    },
+    {
+     "t": "termina",
+     "inicio": 0.537,
+     "fin": 0.92
+    },
+    {
+     "t": "en",
+     "inicio": 0.933,
+     "fin": 0.96
+    },
+    {
+     "t": "punto",
+     "inicio": 1.027,
+     "fin": 1.36
+    },
+    {
+     "t": "com!",
+     "inicio": 1.46,
+     "fin": 2.16
+    },
+    {
+     "t": "Esta",
+     "inicio": 2.24,
+     "fin": 2.56
+    },
+    {
+     "t": "vez",
+     "inicio": 2.62,
+     "fin": 2.8
+    },
+    {
+     "t": "es",
+     "inicio": 2.827,
+     "fin": 2.88
+    },
+    {
+     "t": "diferente.",
+     "inicio": 2.944,
+     "fin": 3.6
+    }
+   ]
+  },
+  {
+   "id": "hoy",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Y hoy? La tecnología pesa casi el cuarenta por ciento de la bolsa de Estados Unidos. En dos mil, el máximo fue treinta y tres.",
+   "archivo": "hoy.mp3",
+   "segundos": 7.706122,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "hoy?",
+     "inicio": 0.2,
+     "fin": 0.88
+    },
+    {
+     "t": "La",
+     "inicio": 0.92,
+     "fin": 0.96
+    },
+    {
+     "t": "tecnología",
+     "inicio": 1.04,
+     "fin": 1.6
+    },
+    {
+     "t": "pesa",
+     "inicio": 1.68,
+     "fin": 1.92
+    },
+    {
+     "t": "casi",
+     "inicio": 1.96,
+     "fin": 2.16
+    },
+    {
+     "t": "el",
+     "inicio": 2.24,
+     "fin": 2.32
+    },
+    {
+     "t": "cuarenta",
+     "inicio": 2.4,
+     "fin": 2.84
+    },
+    {
+     "t": "por",
+     "inicio": 2.88,
+     "fin": 2.96
+    },
+    {
+     "t": "ciento",
+     "inicio": 3.04,
+     "fin": 3.28
+    },
+    {
+     "t": "de",
+     "inicio": 3.36,
+     "fin": 3.44
+    },
+    {
+     "t": "la",
+     "inicio": 3.48,
+     "fin": 3.52
+    },
+    {
+     "t": "bolsa",
+     "inicio": 3.56,
+     "fin": 3.84
+    },
+    {
+     "t": "de",
+     "inicio": 3.88,
+     "fin": 3.92
+    },
+    {
+     "t": "Estados",
+     "inicio": 4,
+     "fin": 4.24
+    },
+    {
+     "t": "Unidos.",
+     "inicio": 4.32,
+     "fin": 5.12
+    },
+    {
+     "t": "En",
+     "inicio": 5.2,
+     "fin": 5.28
+    },
+    {
+     "t": "dos",
+     "inicio": 5.32,
+     "fin": 5.36
+    },
+    {
+     "t": "mil,",
+     "inicio": 5.52,
+     "fin": 5.92
+    },
+    {
+     "t": "el",
+     "inicio": 6,
+     "fin": 6.08
+    },
+    {
+     "t": "máximo",
+     "inicio": 6.16,
+     "fin": 6.56
+    },
+    {
+     "t": "fue",
+     "inicio": 6.6,
+     "fin": 6.72
+    },
+    {
+     "t": "treinta",
+     "inicio": 6.8,
+     "fin": 7.04
+    },
+    {
+     "t": "y",
+     "inicio": 7.08,
+     "fin": 7.12
+    },
+    {
+     "t": "tres.",
+     "inicio": 7.2,
+     "fin": 7.76
+    }
+   ]
+  },
+  {
+   "id": "frase3",
+   "personaje": "euforico",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Esta vez es diferente.",
+   "archivo": "frase3.mp3",
+   "segundos": 1.410612,
+   "palabras": [
+    {
+     "t": "Esta",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "vez",
+     "inicio": 0.38,
+     "fin": 0.56
+    },
+    {
+     "t": "es",
+     "inicio": 0.613,
+     "fin": 0.72
+    },
+    {
+     "t": "diferente.",
+     "inicio": 0.776,
+     "fin": 1.36
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Es burbuja? Te lo digo en dos mil treinta. ¿En qué época vive tu tío?",
+   "archivo": "cierre.mp3",
+   "segundos": 4.440816,
+   "palabras": [
+    {
+     "t": "¿Es",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "burbuja?",
+     "inicio": 0.2,
+     "fin": 1.12
+    },
+    {
+     "t": "Te",
+     "inicio": 1.2,
+     "fin": 1.28
+    },
+    {
+     "t": "lo",
+     "inicio": 1.32,
+     "fin": 1.36
+    },
+    {
+     "t": "digo",
+     "inicio": 1.44,
+     "fin": 1.6
+    },
+    {
+     "t": "en",
+     "inicio": 1.64,
+     "fin": 1.68
+    },
+    {
+     "t": "dos",
+     "inicio": 1.72,
+     "fin": 1.76
+    },
+    {
+     "t": "mil",
+     "inicio": 1.84,
+     "fin": 1.92
+    },
+    {
+     "t": "treinta.",
+     "inicio": 2,
+     "fin": 2.88
+    },
+    {
+     "t": "¿En",
+     "inicio": 2.933,
+     "fin": 3.04
+    },
+    {
+     "t": "qué",
+     "inicio": 3.12,
+     "fin": 3.2
+    },
+    {
+     "t": "época",
+     "inicio": 3.28,
+     "fin": 3.52
+    },
+    {
+     "t": "vive",
+     "inicio": 3.56,
+     "fin": 3.76
+    },
+    {
+     "t": "tu",
+     "inicio": 3.84,
+     "fin": 3.92
+    },
+    {
+     "t": "tío?",
+     "inicio": 3.96,
+     "fin": 4.48
+    }
+   ]
+  }
+ ]
+}
