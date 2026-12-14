@@ -1,0 +1,13 @@
+{
+ "reparto": { "narrador": "alain" },
+ "escenas": [
+  { "id": "hook", "texto": "Súbete. Son treinta años y casi nadie llega al final." },
+  { "id": "promesa", "texto": "Cien dólares en un índice amplio de la bolsa de Estados Unidos, con los dividendos dentro. Tres caídas de verdad. Mira con cuánto llegas." },
+  { "id": "caida1", "texto": "Dos mil. Las empresas de internet se desinflan. Casi la mitad, abajo." },
+  { "id": "bucle1", "texto": "[nervous] Y la siguiente bajada es peor." },
+  { "id": "caida2", "texto": "Dos mil ocho. Crisis financiera: menos cincuenta y siete por ciento. Aquí se baja casi todo el mundo." },
+  { "id": "caida3", "texto": "La última fue la más rápida: treinta y tres días. Y lo que vino después, también." },
+  { "id": "wow", "texto": "Final del dos mil veintiséis: dos mil ochocientos veinticinco dólares. Los que se bajaron en las caídas no lo vieron." },
+  { "id": "cierre", "texto": "Guárdalo para la próxima vez que la bolsa baje." }
+ ]
+}

@@ -301,6 +301,14 @@ descargar nada**, con `@remotion/three` (Three.js), ya instalado.
   Personajes: cuerpo de cápsula y ojos de esfera, o un objeto con cara.
 - **Render:** en el Mac, `--gl=angle`. En la nube, la de siempre; si el 3D sale negro, añade `--gl=swangle`.
 - **Cuándo:** es un estilo más, como `chat` o `telenovela`. Lo decide el guion y lo mide el tablero (H48).
+- **Montaña rusa y plano continuo (14 dic, W51-08):** `Via` (raíles, traviesas y pilares a lo largo de cualquier
+  `THREE.CatmullRomCurve3`), `poseEnCurva(curva, u)` (posición y giro de algo que recorre la vía; `u` 0–1 por longitud),
+  `Muneco` (cápsula con ojos y brazos; `brazosArriba` para gritar, `mira` para levantar la cabeza), `CamaraLibre`
+  (pon tú la cámara cada fotograma: perseguir, plano general, alejarse) y `proyectar(punto, cam)` (píxel de pantalla de
+  un punto 3D, para pegar rótulos 2D al mundo: años de las estaciones, globos de diálogo). Para un plano continuo:
+  `ThreeCanvas` directo en `capa` de `Montaje`, la vagoneta va por claves (segundo → x de la vía) atadas a las palabras de
+  la voz, y la cámara mezcla modos con `suave()`. Alain va en 2D encima (no dentro del 3D). Render ≈ 7 min para 47 s con
+  `--concurrency=2`; `reparar-fotogramas.sh` tarda bastante más porque la cámara en movimiento dispara muchos «saltos».
 
 ## remocn: piezas listas de Remotion (11 dic 2026)
 

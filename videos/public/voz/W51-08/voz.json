@@ -1,0 +1,681 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v4",
+ "voz": "2MReRxwHryPADP3eO7Va",
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Súbete. Son treinta años y casi nadie llega al final.",
+   "archivo": "hook.mp3",
+   "segundos": 3.970612,
+   "palabras": [
+    {
+     "t": "Súbete.",
+     "inicio": 0,
+     "fin": 0.76
+    },
+    {
+     "t": "Son",
+     "inicio": 0.96,
+     "fin": 1.12
+    },
+    {
+     "t": "treinta",
+     "inicio": 1.2,
+     "fin": 1.44
+    },
+    {
+     "t": "años",
+     "inicio": 1.6,
+     "fin": 1.92
+    },
+    {
+     "t": "y",
+     "inicio": 2.08,
+     "fin": 2.16
+    },
+    {
+     "t": "casi",
+     "inicio": 2.2,
+     "fin": 2.48
+    },
+    {
+     "t": "nadie",
+     "inicio": 2.56,
+     "fin": 2.96
+    },
+    {
+     "t": "llega",
+     "inicio": 3,
+     "fin": 3.2
+    },
+    {
+     "t": "al",
+     "inicio": 3.24,
+     "fin": 3.28
+    },
+    {
+     "t": "final.",
+     "inicio": 3.36,
+     "fin": 4
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Cien dólares en un índice amplio de la bolsa de Estados Unidos, con los dividendos dentro. Tres caídas de verdad. Mira con cuánto llegas.",
+   "archivo": "promesa.mp3",
+   "segundos": 8.124082,
+   "palabras": [
+    {
+     "t": "Cien",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "dólares",
+     "inicio": 0.32,
+     "fin": 0.72
+    },
+    {
+     "t": "en",
+     "inicio": 0.8,
+     "fin": 0.88
+    },
+    {
+     "t": "un",
+     "inicio": 0.92,
+     "fin": 0.96
+    },
+    {
+     "t": "índice",
+     "inicio": 1.04,
+     "fin": 1.36
+    },
+    {
+     "t": "amplio",
+     "inicio": 1.44,
+     "fin": 1.68
+    },
+    {
+     "t": "de",
+     "inicio": 1.76,
+     "fin": 1.8
+    },
+    {
+     "t": "la",
+     "inicio": 1.84,
+     "fin": 1.92
+    },
+    {
+     "t": "bolsa",
+     "inicio": 1.96,
+     "fin": 2.2
+    },
+    {
+     "t": "de",
+     "inicio": 2.24,
+     "fin": 2.28
+    },
+    {
+     "t": "Estados",
+     "inicio": 2.32,
+     "fin": 2.64
+    },
+    {
+     "t": "Unidos,",
+     "inicio": 2.72,
+     "fin": 3.24
+    },
+    {
+     "t": "con",
+     "inicio": 3.36,
+     "fin": 3.44
+    },
+    {
+     "t": "los",
+     "inicio": 3.52,
+     "fin": 3.6
+    },
+    {
+     "t": "dividendos",
+     "inicio": 3.68,
+     "fin": 4.08
+    },
+    {
+     "t": "dentro.",
+     "inicio": 4.2,
+     "fin": 4.96
+    },
+    {
+     "t": "Tres",
+     "inicio": 5.04,
+     "fin": 5.28
+    },
+    {
+     "t": "caídas",
+     "inicio": 5.36,
+     "fin": 5.68
+    },
+    {
+     "t": "de",
+     "inicio": 5.76,
+     "fin": 5.84
+    },
+    {
+     "t": "verdad.",
+     "inicio": 5.92,
+     "fin": 6.72
+    },
+    {
+     "t": "Mira",
+     "inicio": 6.8,
+     "fin": 7.04
+    },
+    {
+     "t": "con",
+     "inicio": 7.12,
+     "fin": 7.2
+    },
+    {
+     "t": "cuánto",
+     "inicio": 7.24,
+     "fin": 7.44
+    },
+    {
+     "t": "llegas.",
+     "inicio": 7.48,
+     "fin": 8.16
+    }
+   ]
+  },
+  {
+   "id": "caida1",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Dos mil. Las empresas de internet se desinflan. Casi la mitad, abajo.",
+   "archivo": "caida1.mp3",
+   "segundos": 5.250612,
+   "palabras": [
+    {
+     "t": "Dos",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "mil.",
+     "inicio": 0.32,
+     "fin": 0.96
+    },
+    {
+     "t": "Las",
+     "inicio": 1.04,
+     "fin": 1.12
+    },
+    {
+     "t": "empresas",
+     "inicio": 1.2,
+     "fin": 1.6
+    },
+    {
+     "t": "de",
+     "inicio": 1.64,
+     "fin": 1.68
+    },
+    {
+     "t": "internet",
+     "inicio": 1.92,
+     "fin": 2.16
+    },
+    {
+     "t": "se",
+     "inicio": 2.24,
+     "fin": 2.32
+    },
+    {
+     "t": "desinflan.",
+     "inicio": 2.4,
+     "fin": 3.36
+    },
+    {
+     "t": "Casi",
+     "inicio": 3.4,
+     "fin": 3.68
+    },
+    {
+     "t": "la",
+     "inicio": 3.72,
+     "fin": 3.76
+    },
+    {
+     "t": "mitad,",
+     "inicio": 3.84,
+     "fin": 4.56
+    },
+    {
+     "t": "abajo.",
+     "inicio": 4.8,
+     "fin": 5.28
+    }
+   ]
+  },
+  {
+   "id": "bucle1",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Y la siguiente bajada es peor.",
+   "archivo": "bucle1.mp3",
+   "segundos": 2.925714,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.24,
+     "fin": 0.4
+    },
+    {
+     "t": "la",
+     "inicio": 0.48,
+     "fin": 0.64
+    },
+    {
+     "t": "siguiente",
+     "inicio": 0.72,
+     "fin": 1.04
+    },
+    {
+     "t": "bajada",
+     "inicio": 1.12,
+     "fin": 1.6
+    },
+    {
+     "t": "es",
+     "inicio": 1.92,
+     "fin": 2.16
+    },
+    {
+     "t": "peor.",
+     "inicio": 2.24,
+     "fin": 2.88
+    }
+   ]
+  },
+  {
+   "id": "caida2",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Dos mil ocho. Crisis financiera: menos cincuenta y siete por ciento. Aquí se baja casi todo el mundo.",
+   "archivo": "caida2.mp3",
+   "segundos": 7.157551,
+   "palabras": [
+    {
+     "t": "Dos",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "mil",
+     "inicio": 0.32,
+     "fin": 0.4
+    },
+    {
+     "t": "ocho.",
+     "inicio": 0.56,
+     "fin": 1.28
+    },
+    {
+     "t": "Crisis",
+     "inicio": 1.32,
+     "fin": 1.6
+    },
+    {
+     "t": "financiera:",
+     "inicio": 1.68,
+     "fin": 2.64
+    },
+    {
+     "t": "menos",
+     "inicio": 2.72,
+     "fin": 2.88
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 2.96,
+     "fin": 3.36
+    },
+    {
+     "t": "y",
+     "inicio": 3.44,
+     "fin": 3.52
+    },
+    {
+     "t": "siete",
+     "inicio": 3.6,
+     "fin": 3.76
+    },
+    {
+     "t": "por",
+     "inicio": 3.84,
+     "fin": 4
+    },
+    {
+     "t": "ciento.",
+     "inicio": 4.04,
+     "fin": 4.88
+    },
+    {
+     "t": "Aquí",
+     "inicio": 5,
+     "fin": 5.2
+    },
+    {
+     "t": "se",
+     "inicio": 5.36,
+     "fin": 5.44
+    },
+    {
+     "t": "baja",
+     "inicio": 5.52,
+     "fin": 5.76
+    },
+    {
+     "t": "casi",
+     "inicio": 5.84,
+     "fin": 6.16
+    },
+    {
+     "t": "todo",
+     "inicio": 6.24,
+     "fin": 6.4
+    },
+    {
+     "t": "el",
+     "inicio": 6.48,
+     "fin": 6.52
+    },
+    {
+     "t": "mundo.",
+     "inicio": 6.56,
+     "fin": 7.2
+    }
+   ]
+  },
+  {
+   "id": "caida3",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "La última fue la más rápida: treinta y tres días. Y lo que vino después, también.",
+   "archivo": "caida3.mp3",
+   "segundos": 5.32898,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "última",
+     "inicio": 0.2,
+     "fin": 0.56
+    },
+    {
+     "t": "fue",
+     "inicio": 0.72,
+     "fin": 0.8
+    },
+    {
+     "t": "la",
+     "inicio": 0.88,
+     "fin": 0.92
+    },
+    {
+     "t": "más",
+     "inicio": 0.96,
+     "fin": 1.12
+    },
+    {
+     "t": "rápida:",
+     "inicio": 1.2,
+     "fin": 1.84
+    },
+    {
+     "t": "treinta",
+     "inicio": 1.92,
+     "fin": 2.16
+    },
+    {
+     "t": "y",
+     "inicio": 2.2,
+     "fin": 2.24
+    },
+    {
+     "t": "tres",
+     "inicio": 2.32,
+     "fin": 2.4
+    },
+    {
+     "t": "días.",
+     "inicio": 2.48,
+     "fin": 3.28
+    },
+    {
+     "t": "Y",
+     "inicio": 3.32,
+     "fin": 3.36
+    },
+    {
+     "t": "lo",
+     "inicio": 3.44,
+     "fin": 3.48
+    },
+    {
+     "t": "que",
+     "inicio": 3.52,
+     "fin": 3.6
+    },
+    {
+     "t": "vino",
+     "inicio": 3.64,
+     "fin": 3.84
+    },
+    {
+     "t": "después,",
+     "inicio": 3.92,
+     "fin": 4.64
+    },
+    {
+     "t": "también.",
+     "inicio": 4.693,
+     "fin": 5.28
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Final del dos mil veintiséis: dos mil ochocientos veinticinco dólares. Los que se bajaron en las caídas no lo vieron.",
+   "archivo": "wow.mp3",
+   "segundos": 7.235918,
+   "palabras": [
+    {
+     "t": "Final",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "del",
+     "inicio": 0.4,
+     "fin": 0.48
+    },
+    {
+     "t": "dos",
+     "inicio": 0.56,
+     "fin": 0.64
+    },
+    {
+     "t": "mil",
+     "inicio": 0.72,
+     "fin": 0.8
+    },
+    {
+     "t": "veintiséis:",
+     "inicio": 0.84,
+     "fin": 1.92
+    },
+    {
+     "t": "dos",
+     "inicio": 2,
+     "fin": 2.08
+    },
+    {
+     "t": "mil",
+     "inicio": 2.16,
+     "fin": 2.24
+    },
+    {
+     "t": "ochocientos",
+     "inicio": 2.4,
+     "fin": 2.88
+    },
+    {
+     "t": "veinticinco",
+     "inicio": 2.96,
+     "fin": 3.44
+    },
+    {
+     "t": "dólares.",
+     "inicio": 3.6,
+     "fin": 4.56
+    },
+    {
+     "t": "Los",
+     "inicio": 4.64,
+     "fin": 4.72
+    },
+    {
+     "t": "que",
+     "inicio": 4.76,
+     "fin": 4.8
+    },
+    {
+     "t": "se",
+     "inicio": 4.88,
+     "fin": 4.96
+    },
+    {
+     "t": "bajaron",
+     "inicio": 5.013,
+     "fin": 5.28
+    },
+    {
+     "t": "en",
+     "inicio": 5.36,
+     "fin": 5.44
+    },
+    {
+     "t": "las",
+     "inicio": 5.48,
+     "fin": 5.52
+    },
+    {
+     "t": "caídas",
+     "inicio": 5.6,
+     "fin": 6.16
+    },
+    {
+     "t": "no",
+     "inicio": 6.32,
+     "fin": 6.4
+    },
+    {
+     "t": "lo",
+     "inicio": 6.48,
+     "fin": 6.56
+    },
+    {
+     "t": "vieron.",
+     "inicio": 6.6,
+     "fin": 7.28
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Guárdalo para la próxima vez que la bolsa baje.",
+   "archivo": "cierre.mp3",
+   "segundos": 2.690612,
+   "palabras": [
+    {
+     "t": "Guárdalo",
+     "inicio": 0,
+     "fin": 0.48
+    },
+    {
+     "t": "para",
+     "inicio": 0.56,
+     "fin": 0.64
+    },
+    {
+     "t": "la",
+     "inicio": 0.72,
+     "fin": 0.8
+    },
+    {
+     "t": "próxima",
+     "inicio": 0.84,
+     "fin": 1.2
+    },
+    {
+     "t": "vez",
+     "inicio": 1.32,
+     "fin": 1.44
+    },
+    {
+     "t": "que",
+     "inicio": 1.52,
+     "fin": 1.6
+    },
+    {
+     "t": "la",
+     "inicio": 1.64,
+     "fin": 1.68
+    },
+    {
+     "t": "bolsa",
+     "inicio": 1.76,
+     "fin": 2
+    },
+    {
+     "t": "baje.",
+     "inicio": 2.08,
+     "fin": 2.72
+    }
+   ]
+  }
+ ]
+}

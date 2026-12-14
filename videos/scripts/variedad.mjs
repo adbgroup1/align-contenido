@@ -38,7 +38,7 @@ const reg = existsSync(RUTA) ? JSON.parse(readFileSync(RUTA, "utf8")) : { videos
 const args = process.argv.slice(2);
 const val = (k) => (args.includes(`--${k}`) ? args[args.indexOf(`--${k}`) + 1] : undefined);
 
-const ESTILOS = ["chat", "notas", "banco", "ticket", "noticiero", "rpg", "split", "buscador", "libreta", "collage", "documental", "cinetica", "ranking", "grafica", "meme", "telenovela", "blob", "carrusel", "otro"];
+const ESTILOS = ["chat", "notas", "banco", "ticket", "noticiero", "rpg", "split", "buscador", "libreta", "collage", "documental", "cinetica", "ranking", "grafica", "meme", "telenovela", "blob", "carrusel", "3d", "objetos", "otro"];
 const CIERRES = ["remate", "bucle", "personaje", "pregunta", "comentario", "serie", "tarjeta", "silencio", "guardar"];
 
 if (args.includes("--ver")) {
