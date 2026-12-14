@@ -1,53 +1,47 @@
-# Parrilla de temas · 13 dic 2026 (Director de temas)
+# Parrilla de temas · 14 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Tercera parrilla. Cubre del 14 al 20 dic (el hueco del 13 lo ocupa W50-23, de E-13). Huecos ya ocupados por vídeos
-programados en Metricool (no se tocan): W50-01, W50-06, W50-13, W50-18, W51-01, W51-02, W51-03, W51-04, W51-05, W50-21
-y W50-22. Se encarga **un hueco libre por día del 14 al 16 y el 20, y dos del 17 al 19** (10 encargos), más 3 de
-reserva. AHORRO: la parrilla de ayer tenía 9 encargos libres; hoy solo se actualiza la actualidad (vetas A y B) y se
-rellena el hueco nuevo.*
+*Cuarta parrilla. Cubre del 15 al 21 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan
+(W50-01, W50-06, W50-13, W50-18, W51-01 a W51-05, W50-21, W50-22 y W50-23; ojo: Metricool sigue con «account limit»,
+ver `EXPERIMENTOS.md`). Se encarga **un hueco libre por día el 15, 16, 20 y 21, y dos del 17 al 19** (10 encargos),
+más 3 de reserva. AHORRO: la parrilla de ayer tenía 5 encargos libres (E-4, E-9, E-7, E-16, E-12); hoy solo se
+actualiza la actualidad (vetas A y B) y se rellena el hueco nuevo del lunes 21.*
 
-**Cambios de hoy (13 dic):** **E-12** (petróleo) sale de la reserva al domingo 20: el viernes 11 dic el Brent cayó un
-6 % hasta su mínimo desde agosto por una votación en Washington sobre la guerra con Irán. Entra **E-17** a la reserva
-(la comisión pequeña que se come el interés compuesto, del banco T-29, en neutro). E-13 ya tiene dato de cierre de
-semana (en «Encargados»). Reparto (`GUIA.md` «v5 · 4»): **5 de 10 de inversión**, 3 de macro y noticias del mundo y 2
-de vida con dinero.
+**Cambios de hoy (14 dic):**
+- **E-9 cambia de premisa (error corregido):** el oro **no** está en récord. Tocó un máximo de más de US$5.500 la onza
+  en enero de 2026, pero en los 11 primeros meses del año cayó un 16,4 % (World Gold Council) y va camino de su **peor
+  año desde 2013**; rondaba los US$3.789 hacia el 10 dic. El tema ahora es mejor: «el refugio que se hundió».
+- **E-17** (la comisión que se come el interés compuesto) sale de la reserva al **lunes 21**.
+- Entra **E-18** a la reserva (veta A, por confirmar: muerte de Lee Majors, «El hombre de los seis millones de dólares»).
+- E-14 (Buffett) pasa a «Encargados»: su hueco era hoy y W51-07 está Aprobado.
 
-**Para Alain (`GUIA.md` «v5 · 5», H65):** E-14 y E-15 (E-13 ya salió con narrador neutro). Si alguno no sale, E-4.
+Reparto (`GUIA.md` «v5 · 4»): **5 de 10 de inversión** (E-4, E-15, E-9, E-6, E-17), 3 de macro y noticias del mundo
+(E-3, E-7, E-12) y 2 de vida con dinero (E-8, E-16). De actualidad con caducidad: E-9, E-12, E-16, E-8.
+
+**Para Alain (`GUIA.md` «v5 · 5», H65):** E-15 (W51-08). Si sale bien, E-9 o E-17.
 
 **Vigilar esta semana (veta B):** Banxico anuncia su tasa el **jue 17 dic, 13:00 de México**; las encuestas esperan
 pausa en 6,25 % ([Maya Comunicación](https://mayacomunicacion.com.mx/banxico-tasa-17-diciembre-2026/)). Tasas está
-saturado: **solo exprés si sorprende**, y con personaje, no como dato suelto (MATAR). La bolsa de EE. UU. cerró la
-semana con −3,16 % (S&P 500 en 7.066,17, a un 9,63 % del máximo del 6 oct; [CEO Economy](https://ceoeconomy.com/article/nyse-market-close-2026-12-11)):
-si cruza el −10 %, la Investigación de tarde puede sacar la segunda parte de E-13 sin encargo nuevo.
+saturado: **solo exprés si sorprende**, y con personaje (MATAR el dato suelto). La Fed subió un cuarto de punto, a
+4,00–4,25 % (ya contado en W50-21). S&P 500: cerró el vie 11 en 7.066,17, a un 9,63 % del máximo del 6 oct
+([CEO Economy](https://ceoeconomy.com/article/nyse-market-close-2026-12-11)); si cruza el −10 %, la Investigación de
+tarde puede sacar la segunda parte de E-13 sin encargo nuevo. No he encontrado cierre ni futuros del lunes 14.
 
-**Veta A hoy:** floja. Lo más comentado del 11 dic (GTA VI gana en los The Game Awards, traspasos de la NBA,
-filtraciones de documentos de famosos; [Telemundo](https://www.telemundo.com/noticias/noticias-telemundo/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-viernes-11-de-diciembre-de-2026-tmvo13253545))
-no da tema nuevo con puente limpio: GTA VI ya está en E-3 y lo refuerza.
+**Veta A hoy:** floja para el dinero. Lo del fin de semana (EFE vía [Infobae, 13 dic](https://www.infobae.com/america/agencias/2026/12/13/temas-del-dia-de-internacional-del-domingo-13-de-diciembre-de-2026-1200-gmt/)):
+cumbre del G20 en Miami sin acuerdos a la vista, nueva dimisión del primer ministro de Bélgica por el presupuesto,
+explosión en Serbia con 13 muertos, final del Mundial sub-17 España–Italia y la muerte de Lee Majors (E-18, reserva,
+**sin confirmar** en un medio grande). Nada con puente limpio para la parrilla de hoy salvo E-18.
 
-**Recuerda (tablero, 11–12 dic):** el exprés de **dato suelto sin personaje** está en MATAR (inflación 127 vistas). Los
-encargos de actualidad se cuentan con historia, personaje o una cifra que sorprende, no como noticiero. Todo en
-**español neutro**: «tasas de interés», dólares (US$) y la moneda del país con su equivalencia. Estructura de 8 piezas
-(`GUIA.md` «v5 · 3»).
+**Veta C/D/E/F:** sin nada nuevo hoy; la parrilla tira del banco (E-17 viene de T-29).
+
+**Recuerda (tablero, 11–13 dic):** el exprés de **dato suelto sin personaje** está en MATAR. Los encargos de
+actualidad se cuentan con historia, personaje o una cifra que sorprende, no como noticiero. Todo en **español
+neutro**: «tasas de interés», dólares (US$) y la moneda del país con su equivalencia. Estructura de 8 piezas
+(`GUIA.md` «v5 · 3»). ESCALAR: La Calcu + HUD de contador (H57, máx. 2 variaciones; GTA VI ya es la 1) y la plantilla
+Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 ## Esta semana
-
-### Lun 14 dic
-- **E-14 · Buffett murió con unos 160.000 millones de dólares… y vivía en la casa que compró en 1958 por 31.500** · `P1` · inversión: sí · caduca: 26 dic · **para Alain** · **H67 (probar YA)** · **→ W51-07** (Semana, 13 dic)
-  - **Por qué ahora:** Warren Buffett murió el 1 dic 2026, a los 96 años, según anunció Berkshire Hathaway
-    ([Telemundo](https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/muere-warren-buffett-el-legendario-inversor-y-filantropo-conocido-como-rcna612269); [WOWT, 1 dic 2026](https://www.wowt.com/2026/12/01/billionaire-investor-warren-buffett-dies-96/)).
-    Fuera, 10 cuentas en 11 días con su biografía exprés (2,7 M, 637 mil, 91 mil en español; RADAR #1).
-  - **Puente al dinero:** la paradoja: el que más ganó invirtiendo gastaba poco y dejaba crecer su dinero décadas.
-    Interés compuesto y paciencia contados con una vida, no con una fórmula.
-  - **Dato:** la casa de Omaha, comprada en 1958 por **US$31.500**; hoy se estima en ~US$1,5 M (Trulia vía
-    [Yahoo Finance](https://finance.yahoo.com/news/billionaire-warren-buffett-made-killing-110000276.html); [La Nación](https://www.lanacion.com.ar/estados-unidos/por-que-el-multimillonario-warren-buffett-todavia-vive-en-la-misma-casa-que-compro-por-31500-dolares-nid07102024/)).
-    Patrimonio al morir: ~US$157.800–160.000 M según la fuente (Bloomberg vía [NBC](https://nbcnewyork.com/news/national-international/warren-buffett-dies-96/6578171)): decir «unos 160.000 millones, según Bloomberg».
-    No afirmar que murió en esa casa (ninguna fuente lo dice).
-  - **Ángulo:** «La fortuna contra la casa»: progreso por edades (28 años, la casa; 50; 70; 96) y el bucle vuelve
-    siempre a la misma puerta. 8 piezas con PROGRESO. Si gana, serie «la paradoja de…» sin «parte N».
-  - **Cuidado legal:** respeto (murió hace días): nada de bromas sobre su muerte. No recomendar comprar acciones de
-    su empresa ni «invierte como Buffett»; sin su foto real: se dibuja.
 
 ### Mar 15 dic
 - **E-3 · GTA VI hizo 3.790 millones de dólares en un día: más que cualquier estreno de cine** · `P3` · inversión: no · caduca: no (se enfría en enero) · **→ W51-09** (Semana, 13 dic)
@@ -63,7 +57,7 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
   - **Cuidado legal:** sin imágenes ni música del juego (copyright): se dibuja en código; no recomendar la acción.
 
 ### Mié 16 dic
-- **E-4 · La empresa de robots que subió 460 % el primer día: qué es una salida a bolsa y qué pasa después** · `P1` · inversión: sí · caduca: no · para Alain (si E-13 no sale) · **→ W51-12 (Devuelto 13 dic: sigue libre)**
+- **E-4 · La empresa de robots que subió 460 % el primer día: qué es una salida a bolsa y qué pasa después** · `P1` · inversión: sí · caduca: no · **→ W51-12 (Devuelto 13 dic: sigue libre)**
   - **Por qué ahora:** la fiebre de la IA y los robots sigue; Unitree (robots humanoides, China) debutó en Shanghái en
     agosto de 2026, llegó a +600 % intradía y cerró +460 %, con una demanda de 8.000 veces la oferta y US$904 M
     recaudados ([Euronews, 19 ago 2026](https://es.euronews.com/2026/08/19/los-robots-bailarines-y-patinadores-de-unitree-debutan-en-bolsa-con-una-subida-del-600); [Forbes Argentina](https://www.forbesargentina.com/money/unitree-recaudo-us-904-millones-su-salida-bolsa-recibio-una-demanda-8000-veces-superior-oferta-n95888)).
@@ -95,15 +89,24 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
   - **Cuidado legal:** ninguno especial; sin marcas de restaurantes.
 
 ### Vie 18 dic
-- **E-9 · El oro en récord: por qué cuando hay miedo todos corren al mismo metal** · `P1` · inversión: sí · caduca: 31 dic
-  - **Por qué ahora:** guerra con Irán (Ormuz restringido, Brent sobre US$100 en primavera), Fed subiendo tasas y
-    dudas con la IA: el oro como «refugio» es tema de cierre de año.
-  - **Puente al dinero:** qué es un activo refugio y por qué el oro no paga intereses ni dividendos: lo que se
-    gana es solo si sube el precio.
-  - **Dato:** Bloomberg Línea habló de un récord de más de US$5.500 la onza y +30 % en 2026 ([Bloomberg Línea](https://www.bloomberglinea.com/mercados/el-oro-rompe-records-que-esta-impulsando-su-alza-y-que-precio-se-proyecta-para-2026/)), **sin fecha verificada**: el guion confirma el precio con una fuente fechada o pone «sin dato». Brent 109 US$ (9 mar 2026, [RTVC](https://rtvc.es/precio-brent-sube-guerra-iran-9-marzo-2026/)).
-  - **Ángulo:** la historia de la abuela que guardaba monedas de oro contra la de quien guardaba billetes: qué valía
-    cada cosa 20 años después (solo con cifras de fuente).
-  - **Cuidado legal:** no recomendar comprar oro; pasado con fecha y «no garantiza nada».
+- **E-9 · El «refugio» que se hundió: el oro marcó récord en enero y en 2026 va camino de su peor año desde 2013** · `P1` · inversión: sí · caduca: 31 dic
+  - **Por qué ahora:** según el World Gold Council (perspectivas para 2027, recogidas por CNBC y otros), el oro cayó un
+    **16,4 % en los 11 primeros meses de 2026**, su peor año desde 2013 (−27 %), tras tocar un récord de más de
+    **US$5.500 la onza en enero**; hacia el 10 dic cotizaba cerca de **US$3.789** ([Nation Thailand](https://www.nationthailand.com/business/40074491);
+    [Daba Finance](https://dabafinance.com/en/news/gold-heads-for-worst-year-since-2013-after-16-percent-drop);
+    [BeInCrypto en español](https://es.beincrypto.com/el-oro-peor-ano-desde-2013/)). Causas citadas: dólar fuerte y una
+    Fed que sube tasas.
+  - **Puente al dinero:** «refugio» no quiere decir «no baja». El oro no paga intereses ni dividendos: cuando las tasas
+    suben, guardar algo que no paga nada cuesta más. Y quien compró en el pico de enero lleva un −30 % largo. Es la
+    lección de diversificar contada con el activo que todos creen seguro.
+  - **Dato:** −16,4 % (ene–nov 2026, WGC); récord >US$5.500 en enero; ~US$3.789 hacia el 10 dic (fuentes de arriba, de
+    segunda mano: decir «según el World Gold Council» y confirmar el precio del día con una fuente fechada; si no,
+    solo el %). 2013: −27 %. El 2025 fue su mejor año desde 1979 ([Bloomberg Línea](https://www.bloomberglinea.com/mercados/el-oro-y-la-plata-caen-en-la-ultima-sesion-de-2025-pero-registran-su-mejor-ano-desde-1979/)).
+  - **Ángulo:** «Compró oro para dormir tranquilo… y fue lo que más le hizo perder este año»: el personaje que corre al
+    refugio en enero, con un contador de su onza bajando mes a mes (PROGRESO). Remate: ningún activo es «seguro»,
+    solo más o menos arriesgado.
+  - **Cuidado legal:** no recomendar comprar ni vender oro, ni decir que «ya tocó fondo» o que «va a rebotar»; pasado
+    con fecha y «no garantiza nada». Sin bancos ni tiendas de oro con nombre.
 - **E-7 · La FIFA ingresó 15.000 millones de dólares con el Mundial 2026: ¿quién ganó de verdad?** · `P2` · inversión: no · caduca: no (resumen del año)
   - **Por qué ahora:** cierre de año y resúmenes 2026: el Mundial fue lo más buscado por los latinos en Google en 2026
     ([Extra, dic 2026](https://www.extra.ec/noticia/tecnologia/mundial-futbol-therian-latinos-preguntaron-google-2026-170313.html)).
@@ -153,18 +156,7 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
   - **Cuidado legal:** sin tomar partido en la guerra ni nombrar políticos más allá del hecho publicado; no
     recomendar invertir en petroleras ni en materias primas.
 
-## Reserva (3)
-- **E-5 · Bad Bunny, 19.500 millones de reproducciones en 2026: ¿cuánto se paga por cada una?** · `P3` · inversión: no · caduca: 31 dic · además, TIME lo nombró «icono del año» el 10 dic ([Euronews](https://es.euronews.com/2026/12/10/dario-amodei-ceo-de-anthropic-es-la-persona-del-ano-2026-de-time))
-  - **Por qué ahora:** Spotify Wrapped del 2 dic 2026: Bad Bunny, el artista más escuchado del mundo por quinta vez,
-    con más de 19.500 millones de reproducciones ([Euronews, 2 dic 2026](https://es.euronews.com/2026/12/02/spotify-wrapped-2026-bad-bunny-vuelve-a-ser-el-artista-mas-escuchado-del-mundo); [Music Business Worldwide](https://www.musicbusinessworldwide.com/spotify-wrapped-2026-bad-bunny-is-the-platforms-most-streamed-artist-globally-for-a-record-fifth-time-with-over-19-5bn-streams/)).
-  - **Puente al dinero:** cómo gana dinero un artista: cada reproducción paga una fracción de centavo y ese dinero
-    pasa antes por la discográfica y su equipo.
-  - **Dato:** estimaciones de US$0,003–0,005 por reproducción (no es tarifa oficial; [El Colombiano](https://www.elcolombiano.com/negocios/bad-bunny-genera-ingresos-spotify-por-400-millones-de-dolares-AB33104307)). La cuenta 19.500 M × esa tarifa es «estimación», nunca «lo que gana».
-  - **Ángulo:** «Tu canción favorita, la que pusiste 300 veces este año, le dejó… esto». Cuántas reproducciones
-    hacen falta para pagar un café.
-  - **Cuidado legal:** sin su música ni su imagen; nada de afirmar cuánto cobra él (no es público).
-- **E-11 · El Gordo de Navidad: de 400.000 € el fisco se queda 72.000** · `P2` · inversión: no · caduca: 22 dic.
-  Retención del 20 % por encima de 40.000 € por décimo ([Bankinter](https://www.bankinter.com/blog/finanzas-personales/calculadora-premios-loteria-hacienda)). Dato de España: el guion lo dice y da la equivalencia en dólares. **Sin promover el juego:** el ángulo es la cuenta del premio, no «compra lotería». Ojo: W51-06 (lotería en la oficina) está Devuelto; no repetir su ángulo.
+### Lun 21 dic
 - **E-17 · Una comisión del 0,5 % parece nada: lo que se come en 30 años de interés compuesto** · `P1` · inversión: sí · caduca: no
   - **Por qué ahora:** la Consar (México) bajará la comisión media de las Afore de 0,538 % a 0,529 % en 2027, tercer
     año seguido de baja (Expansión, 30 nov 2026; Crónica, 1 dic 2026; banco T-29). La historia se entiende en cualquier
@@ -177,17 +169,46 @@ encargos de actualidad se cuentan con historia, personaje o una cifra que sorpre
   - **Cuidado legal:** no comparar ni nombrar administradoras, fondos ni bancos; no decir «cámbiate»; el porcentaje
     como concepto.
 
+## Reserva (3)
+- **E-5 · Bad Bunny, 19.500 millones de reproducciones en 2026: ¿cuánto se paga por cada una?** · `P3` · inversión: no · caduca: 31 dic · además, TIME lo nombró «icono del año» el 10 dic ([Euronews](https://es.euronews.com/2026/12/10/dario-amodei-ceo-de-anthropic-es-la-persona-del-ano-2026-de-time))
+  - **Por qué ahora:** Spotify Wrapped del 2 dic 2026: Bad Bunny, el artista más escuchado del mundo por quinta vez,
+    con más de 19.500 millones de reproducciones ([Euronews, 2 dic 2026](https://es.euronews.com/2026/12/02/spotify-wrapped-2026-bad-bunny-vuelve-a-ser-el-artista-mas-escuchado-del-mundo); [Music Business Worldwide](https://www.musicbusinessworldwide.com/spotify-wrapped-2026-bad-bunny-is-the-platforms-most-streamed-artist-globally-for-a-record-fifth-time-with-over-19-5bn-streams/)).
+  - **Puente al dinero:** cómo gana dinero un artista: cada reproducción paga una fracción de centavo y ese dinero
+    pasa antes por la discográfica y su equipo.
+  - **Dato:** estimaciones de US$0,003–0,005 por reproducción (no es tarifa oficial; [El Colombiano](https://www.elcolombiano.com/negocios/bad-bunny-genera-ingresos-spotify-por-400-millones-de-dolares-AB33104307)). La cuenta 19.500 M × esa tarifa es «estimación», nunca «lo que gana».
+  - **Ángulo:** «Tu canción favorita, la que pusiste 300 veces este año, le dejó… esto». Cuántas reproducciones
+    hacen falta para pagar un café.
+  - **Cuidado legal:** sin su música ni su imagen; nada de afirmar cuánto cobra él (no es público).
+- **E-11 · El Gordo de Navidad: de 400.000 € el fisco se queda 72.000** · `P2` · inversión: no · caduca: 22 dic.
+  Retención del 20 % por encima de 40.000 € por décimo ([Bankinter](https://www.bankinter.com/blog/finanzas-personales/calculadora-premios-loteria-hacienda)). Dato de España: el guion lo dice y da la equivalencia en dólares. **Sin promover el juego:** el ángulo es la cuenta del premio, no «compra lotería». Ojo: W51-06 (lotería en la oficina) está Devuelto; no repetir su ángulo.
+- **E-18 · Murió «el hombre de los seis millones de dólares»: ¿cuánto serían hoy esos 6 millones?** · `P1` · inversión: sí · caduca: 21 dic · **sin confirmar**
+  - **Por qué ahora:** EFE (vía [Infobae, 13 dic 2026](https://www.infobae.com/america/agencias/2026/12/13/temas-del-dia-de-internacional-del-domingo-13-de-diciembre-de-2026-1200-gmt/))
+    y [Wikipedia](https://en.wikipedia.org/wiki/Lee_Majors) dan por fallecido a Lee Majors el 12 dic, a los 87 años
+    (la serie de 1973–78 se emitió en Latinoamérica). **Hubo un bulo de su muerte en 2020** ([PolitiFact](https://politifact.com/factchecks/2020/jan/02/blog-posting/lee-majors-death-hoax-goes-viral-facebook/)):
+    no se usa hasta confirmarlo en una agencia o medio grande (AP, Reuters, EFE con nota propia).
+  - **Puente al dinero:** el título de la serie era una cifra «imposible» en 1973. Lo que valen hoy 6 millones de
+    entonces (inflación) contra lo que serían invertidos en un índice amplio (interés compuesto): dos cuentas, la misma
+    cifra de partida.
+  - **Dato:** sin dato todavía: la cuenta de inflación, con la calculadora oficial del IPC de EE. UU. (BLS) y la fecha;
+    la del índice, con una calculadora pública del S&P 500 con su nombre, «hipotético» y «no garantiza nada».
+  - **Ángulo:** «Le pusieron precio a un hombre… y el precio se quedó viejo»: el contador de 1973 a 2026.
+  - **Cuidado legal:** respeto (murió hace días, como Buffett en W51-07): nada de bromas; sin su imagen ni la de la
+    serie (se dibuja). No dos vídeos de «famoso que murió» en días seguidos.
+
 ## Saturados (no encargar salvo ESCALAR)
-*Últimos 15 vídeos publicados o programados (W50-06 a W50-22, W51-01 a W51-05).*
+*Últimos 15 vídeos publicados, programados o aprobados (W50-08 a W50-23, W51-01 a W51-05, W51-07, W51-09, W51-11).*
 - Aguinaldo / bono / paga extra · 4 (W51-04, W51-01, W50-15, W50-06)
 - Grupo de la familia o del trabajo, «Nunca, NUNCA» · 4 (W50-06, W50-14, W50-15, W50-16) — **la serie Tía Chuy
   está en ESCALAR**: puede volver (tope 2 por tanda), en neutro; H66 propone probarla como plantilla con regla nueva.
 - Precios, inflación, dólar y tasas · 5 (W50-08, W50-09, W50-19, W50-20, W50-21) — y el exprés de dato suelto, MATAR.
   E-13 no es este asunto: va de la bolsa y se cuenta con Alain, no como dato suelto.
 - Quincena · 2 (W49-29, W50-19): al límite, mejor no.
+- Bolsa de EE. UU. (S&P 500, caída) · 2 (W50-22, W50-23): E-6 va de burbujas en la historia, no de la caída de esta semana.
+- Muerte de un famoso · 1 (W51-07): E-18 solo si no sale el día siguiente a Buffett.
 - Deudas y tarjeta · 2 (W51-02, W51-05): E-16 va de regalos y del «yo de enero», no del pago mínimo.
 
 ## Encargados
 - E-1 · La Fed subió las tasas: efecto dominó hasta tu tarjeta · **W50-21** (exprés, Investigación de tarde) · 11 dic
 - E-2 · Nvidia y la concentración del S&P 500 (100 dólares repartidos) · **W50-22** (para Alain · vídeo de prueba; espera el visto bueno de Andrés) · 11 dic
 - E-13 · La bolsa a un pasito de la «corrección» y cada cuánto pasa · **W50-23** (E-X · exprés, Investigación de tarde; Leo, alcancía; regla con línea roja; Aprobado) · 12 dic. Cierre de semana: S&P 500 −3,16 % hasta 7.066,17, a un 9,63 % del máximo del 6 oct ([CEO Economy, 11 dic 2026](https://ceoeconomy.com/article/nyse-market-close-2026-12-11)).
+- E-14 · Buffett: la fortuna contra la casa de 1958 · **W51-07** (para Alain; Aprobado 13 dic, espera hueco en Metricool) · 13 dic
