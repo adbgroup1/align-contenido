@@ -1,0 +1,115 @@
+{
+ "id": "Pjn_i8l3Ih4",
+ "url": "https://www.youtube.com/shorts/Pjn_i8l3Ih4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "¿Sabías cuánto pierdes guardando $100 debajo del colchón? 😱 #shorts",
+ "canal": "Dátrix Animado",
+ "vistas": 25988,
+ "ratio": 341.9,
+ "duracion_s": 33,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / educación financiera",
+ "hook": {
+  "texto_y_visual_0_3s": "El personaje sostiene un billete de 100$ y pregunta qué pasa si lo guardas 50 años.",
+  "tecnica": "Pregunta retórica con apoyo visual de un objeto familiar (dinero).",
+  "por_que_engancha": "Desafía una creencia común (ahorrar bajo el colchón) y plantea un escenario de curiosidad financiera."
+ },
+ "segundo_gancho": "La revelación de que el dinero pierde valor real debido a la inflación.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Personaje animado metiendo dinero bajo el colchón.",
+   "tecnica_visual": "Animación 3D estilo cartoon."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 7,
+   "que_se_ve": "Calendario pasando años rápidamente.",
+   "tecnica_visual": "Transición de tiempo acelerado."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 14,
+   "que_se_ve": "El personaje dispara un rayo láser al dinero.",
+   "tecnica_visual": "Efecto visual de encogimiento."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 22,
+   "que_se_ve": "Comparativa de carritos de supermercado llenos vs vacíos.",
+   "tecnica_visual": "Pantalla dividida/comparativa temporal."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 26,
+   "que_se_ve": "Personaje anciano en un restaurante.",
+   "tecnica_visual": "Cambio de diseño de personaje (envejecimiento)."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 33,
+   "que_se_ve": "Monstruo de la inflación comiendo el dinero.",
+   "tecnica_visual": "Metáfora visual animada."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 4.1,
+  "comentario": "Ritmo dinámico que mantiene la atención mediante cambios constantes de escenario y metáforas visuales."
+ },
+ "momento_wow": {
+  "segundo": 14,
+  "que_pasa": "La comparación visual directa de la capacidad de compra en 1976 vs 2026."
+ },
+ "cierre": {
+  "tipo": "Educativo/Advertencia",
+  "hace_bucle": true,
+  "cta": "Implícita: la necesidad de invertir en lugar de ahorrar."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, color blanco con borde negro.",
+  "animacion": "Aparición tipo 'pop' sincronizada con la locución.",
+  "subtitulos": "Palabras clave resaltadas en amarillo para enfatizar el mensaje."
+ },
+ "color_y_luz": "Paleta de colores vibrantes y saturados, iluminación suave tipo estudio de animación.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in sutil",
+  "Panorámicas rápidas"
+ ],
+ "efectos": [
+  "Partículas de luz",
+  "Efecto de rayo láser",
+  "Efecto de sonido de 'mordisco'"
+ ],
+ "graficos_y_datos": "Uso de años como anclas temporales para dar contexto histórico.",
+ "sonido": {
+  "voz": "Locución en off clara, tono didáctico y ligeramente irónico.",
+  "musica": "Pista de fondo rítmica, tipo lo-fi o jazz animado.",
+  "efectos_sonido": [
+   "Sonido de caja registradora",
+   "Láser",
+   "Masticación"
+  ],
+  "mezcla": "Equilibrada, con énfasis en la voz sobre la música."
+ },
+ "que_lo_hace_premium": [
+  "Calidad de modelado 3D",
+  "Sincronización perfecta de subtítulos",
+  "Metáforas visuales creativas"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de texto sincronizada",
+   "como_hacerlo_en_codigo": "Usar 'interpolate' para controlar la opacidad y escala de los subtítulos según el 'useCurrentFrame'."
+  },
+  {
+   "tecnica": "Comparativa de escenas",
+   "como_hacerlo_en_codigo": "Utilizar 'AbsoluteFill' para superponer elementos y 'spring' para transiciones suaves entre estados."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de vídeos cortos que expliquen conceptos financieros complejos usando solo metáforas visuales de objetos cotidianos."
+}

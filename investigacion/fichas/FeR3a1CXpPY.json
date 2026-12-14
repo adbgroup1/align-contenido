@@ -1,0 +1,93 @@
+{
+ "id": "FeR3a1CXpPY",
+ "url": "https://www.youtube.com/shorts/FeR3a1CXpPY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "If Youre Homeless… 🤔 (Animation Meme) Anim: Don_Wakamole #shorts",
+ "canal": "Nutshell Animations",
+ "vistas": 6802135,
+ "ratio": 0.6,
+ "duracion_s": 24,
+ "formato": "motion sin cara",
+ "nicho": "Humor satírico / Crítica social",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto 'WAIT FOR IT...' con personaje femenino diciendo 'If you're homeless'",
+  "tecnica": "Promesa de resolución absurda",
+  "por_que_engancha": "Crea una disonancia cognitiva inmediata al plantear un problema grave seguido de una solución simplista y ridícula"
+ },
+ "segundo_gancho": "El cambio constante de problemas y soluciones cada 1-2 segundos mantiene la curiosidad por ver cuál es la siguiente 'solución' absurda.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Personaje sin hogar y solución de comprar casa",
+   "tecnica_visual": "Animación 2D minimalista"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 6,
+   "que_se_ve": "Coma y despertar",
+   "tecnica_visual": "Transición de corte directo"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 24,
+   "que_se_ve": "Secuencia rápida de condiciones médicas y soluciones irónicas",
+   "tecnica_visual": "Loop de animaciones de personajes en blanco y negro"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 1.7,
+  "comentario": "Ritmo extremadamente rápido, diseñado para retención máxima mediante micro-gratificaciones visuales"
+ },
+ "momento_wow": {
+  "segundo": 11,
+  "que_pasa": "El personaje 'ataca de vuelta' a un ataque al corazón, rompiendo la lógica de forma cómica"
+ },
+ "cierre": {
+  "tipo": "Abierto",
+  "hace_bucle": true,
+  "cta": "Ninguna explícita, el bucle infinito es la estrategia"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, mayúsculas",
+  "animacion": "Estática en la parte superior",
+  "subtitulos": "No tiene, usa texto fijo como ancla"
+ },
+ "color_y_luz": "Monocromático (blanco y negro puro)",
+ "camara_y_transiciones": [
+  "Cortes directos sin transiciones"
+ ],
+ "efectos": [
+  "Efectos de sonido de dibujos animados (cartoon SFX)"
+ ],
+ "graficos_y_datos": "N/A",
+ "sonido": {
+  "voz": "Voz en off sarcástica y monótona",
+  "musica": "Beat lo-fi/hip-hop repetitivo",
+  "efectos_sonido": [
+   "Pop",
+   "Whoosh",
+   "Sonidos de impacto"
+  ],
+  "mezcla": "Voz clara sobre música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Consistencia visual",
+  "Sincronización perfecta entre audio y animación",
+  "Humor negro efectivo"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Secuenciador de clips",
+   "como_hacerlo_en_codigo": "Usar <Sequence> de Remotion para disparar cada clip de animación basado en el tiempo exacto del audio"
+  },
+  {
+   "tecnica": "Animación de personajes 2D",
+   "como_hacerlo_en_codigo": "Utilizar SVG animados con transformaciones CSS o librerías como Framer Motion integradas en Remotion"
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta estructura de 'Problema absurdo -> Solución tóxica' a mitos financieros comunes (ej: '¿Tienes deudas? Simplemente deja de gastar en café')"
+}

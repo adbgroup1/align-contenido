@@ -1,0 +1,117 @@
+{
+ "id": "7JWOyxr8ZD0",
+ "url": "https://www.youtube.com/shorts/7JWOyxr8ZD0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "¿Por qué hay gente que gana mucho y sigue pobre? 🪣",
+ "canal": "Historias de Palito",
+ "vistas": 81485,
+ "ratio": 37.6,
+ "duracion_s": 59,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y educación financiera",
+ "hook": {
+  "texto_y_visual_0_3s": "Una cubeta con un agujero perdiendo agua con el texto '¿Por qué hay gente que gana mucho y sigue pobre?'",
+  "tecnica": "Analogía visual inmediata",
+  "por_que_engancha": "Plantea una pregunta existencial común y la responde con una metáfora visual simple que genera curiosidad instantánea."
+ },
+ "segundo_gancho": "La introducción de los tres personajes con cubetas diferentes a los 5 segundos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Cubeta con agujero y texto",
+   "tecnica_visual": "Animación 2D simple"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 10,
+   "que_se_ve": "Tres personajes con cubetas",
+   "tecnica_visual": "Escena estática con movimiento de personajes"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 18,
+   "que_se_ve": "Personaje 1 con cubeta agujereada",
+   "tecnica_visual": "Zoom y paneo"
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 28,
+   "que_se_ve": "Personaje 2 con cubeta y más agua",
+   "tecnica_visual": "Transición de escala"
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 45,
+   "que_se_ve": "Personaje 3 tapando el agujero",
+   "tecnica_visual": "Animación de elementos"
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 59,
+   "que_se_ve": "Comparativa final y cierre",
+   "tecnica_visual": "Split screen y zoom out"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4.9,
+  "comentario": "Ritmo constante que acompaña la narrativa de la fábula, acelerando ligeramente hacia el final."
+ },
+ "momento_wow": {
+  "segundo": 45,
+  "que_pasa": "Se revela el resultado final tras 10 años, mostrando la diferencia drástica entre los personajes."
+ },
+ "cierre": {
+  "tipo": "Pregunta reflexiva",
+  "hace_bucle": true,
+  "cta": "¿Y tú? ¿Ya tapaste tu hoyo?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, color blanco con borde negro",
+  "animacion": "Aparición tipo máquina de escribir o pop-in",
+  "subtitulos": "Centrados, palabra por palabra o frase corta"
+ },
+ "color_y_luz": "Paleta de colores saturados, fondo neutro para resaltar los personajes.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in suave",
+  "Panorámicas laterales"
+ ],
+ "efectos": [
+  "Sonido de agua fluyendo",
+  "Sonido de monedas",
+  "Efectos de error/éxito"
+ ],
+ "graficos_y_datos": "Uso de iconos simples (monedas, casas, documentos de deuda) para representar conceptos financieros.",
+ "sonido": {
+  "voz": "Narración en off clara, tono didáctico y cercano",
+  "musica": "Pista de fondo instrumental, tipo 'lo-fi' o 'upbeat' suave",
+  "efectos_sonido": [
+   "Agua",
+   "Monedas",
+   "Papeles",
+   "Risas"
+  ],
+  "mezcla": "Voz predominante, efectos integrados en la acción"
+ },
+ "que_lo_hace_premium": [
+  "Narrativa de fábula clara",
+  "Metáfora visual potente",
+  "Edición rítmica sincronizada con el audio",
+  "Cierre que invita a la interacción"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de fluidos",
+   "como_hacerlo_en_codigo": "Usar <Path> de SVG con interpolación para simular el flujo de agua que disminuye o aumenta."
+  },
+  {
+   "tecnica": "Sincronización de texto",
+   "como_hacerlo_en_codigo": "Utilizar el hook useCurrentFrame() para disparar la aparición de subtítulos según el tiempo de la voz en off."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de 'Fábulas Financieras' donde cada concepto complejo (interés compuesto, inflación) se explique con una analogía física simple."
+}

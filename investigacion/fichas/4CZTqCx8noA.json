@@ -1,0 +1,96 @@
+{
+ "id": "4CZTqCx8noA",
+ "url": "https://www.youtube.com/shorts/4CZTqCx8noA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "😱 ¡Te toca el GORDO de Navidad! ¿Cuánto dinero se queda HACIENDA? 💸 #Shorts #Lotería",
+ "canal": "Cerebro prestado ",
+ "vistas": 4693,
+ "ratio": 138,
+ "duracion_s": 57,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "¿Cuánto dinero se queda Hacienda si te toca la lotería de Navidad?",
+  "tecnica": "pregunta retórica con alto valor percibido",
+  "por_que_engancha": "toca un tema de interés general y curiosidad financiera inmediata"
+ },
+ "segundo_gancho": "el contraste entre el ganador y el cuñado que no gana nada",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "personaje en bar con décimo, sorteo en TV",
+   "tecnica_visual": "animación 3D estilo cartoon"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 25,
+   "que_se_ve": "comparación entre ganador y cuñado, montaña de dinero",
+   "tecnica_visual": "animación de personajes con escala dinámica"
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 57,
+   "que_se_ve": "explicación visual con pizza, cálculo final y cierre",
+   "tecnica_visual": "metáfora visual de pizza para explicar porcentajes"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 15,
+  "segundos_por_plano_medio": 3.8,
+  "comentario": "ritmo constante que mantiene la atención mediante cambios de plano y metáforas"
+ },
+ "momento_wow": {
+  "segundo": 29,
+  "que_pasa": "la metáfora de la pizza para explicar el desglose de impuestos"
+ },
+ "cierre": {
+  "tipo": "conclusión reflexiva",
+  "hace_bucle": true,
+  "cta": "ninguna explícita, el bucle invita a volver a ver"
+ },
+ "tipografia": {
+  "estilo": "bold, sans-serif, alta legibilidad",
+  "animacion": "pop-in con ligero rebote",
+  "subtitulos": "dinámicos, resaltando palabras clave en amarillo"
+ },
+ "color_y_luz": "paleta de colores vibrantes y saturados, iluminación tipo estudio de animación",
+ "camara_y_transiciones": [
+  "cortes directos",
+  "zoom in/out para enfatizar puntos clave"
+ ],
+ "efectos": [
+  "sonidos de monedas",
+  "efecto de dinero cayendo",
+  "sonidos de interfaz de calculadora"
+ ],
+ "graficos_y_datos": "uso de elementos visuales (pizza, billetes) para representar datos abstractos",
+ "sonido": {
+  "voz": "narración en off dinámica y clara",
+  "musica": "pista de fondo alegre y rítmica",
+  "efectos_sonido": [
+   "caja registradora",
+   "monedas",
+   "pop"
+  ],
+  "mezcla": "balanceada, la voz destaca sobre la música"
+ },
+ "que_lo_hace_premium": [
+  "uso de metáforas visuales creativas",
+  "animación fluida",
+  "narrativa con conflicto emocional"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "animación de pizza fraccionada",
+   "como_hacerlo_en_codigo": "usar SVG con path para cada porción y animar la propiedad 'transform' con 'spring' para separar las piezas"
+  },
+  {
+   "tecnica": "contador de dinero dinámico",
+   "como_hacerlo_en_codigo": "utilizar 'interpolate' de Remotion para animar un valor numérico que coincida con el movimiento de los billetes en pantalla"
+  }
+ ],
+ "idea_para_ALIGN": "crear un vídeo sobre el interés compuesto usando una analogía de una planta que crece, donde cada hoja es un año de inversión"
+}

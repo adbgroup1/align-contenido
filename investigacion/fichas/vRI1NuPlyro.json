@@ -1,0 +1,103 @@
+{
+ "id": "vRI1NuPlyro",
+ "url": "https://www.youtube.com/shorts/vRI1NuPlyro",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "How Hawala Works? (3D) by Professor of How",
+ "canal": "Professor Of How",
+ "vistas": 6883297,
+ "ratio": 0.4,
+ "duracion_s": 88,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas y Educación Financiera",
+ "hook": {
+  "texto_y_visual_0_3s": "El presentador señala a la cámara con una animación de transferencia de dinero entre Dubai e India.",
+  "tecnica": "Contraste visual entre el presentador y una animación 3D explicativa.",
+  "por_que_engancha": "Promete revelar un mecanismo secreto de transferencia de dinero, apelando a la curiosidad sobre lo prohibido."
+ },
+ "segundo_gancho": "La mención de que ni el gobierno ni los bancos pueden rastrear el dinero.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Presentador hablando y animación de manos intercambiando dinero.",
+   "tecnica_visual": "Split screen con superposición de elementos gráficos."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 11,
+   "que_se_ve": "Mapa animado con flujo de dinero y logos de instituciones tachados.",
+   "tecnica_visual": "Motion graphics 3D con iconos de entidades gubernamentales."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 48,
+   "que_se_ve": "Personajes 3D (Ramesh, Hawaladar, Madre) interactuando en un entorno simplificado.",
+   "tecnica_visual": "Storytelling visual con personajes low-poly."
+  },
+  {
+   "desde_s": 48,
+   "hasta_s": 88,
+   "que_se_ve": "Presentador alternando con gráficos de procesos y explicaciones de por qué no se detecta.",
+   "tecnica_visual": "Gráficos de texto dinámicos y animaciones de flujo de datos."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 4,
+  "comentario": "Ritmo rápido con cambios constantes entre el presentador y las animaciones para mantener la atención."
+ },
+ "momento_wow": {
+  "segundo": 25,
+  "que_pasa": "La revelación de que el número de serie de un billete de 10 rupias es la clave de seguridad (token) de la transacción."
+ },
+ "cierre": {
+  "tipo": "Resumen reflexivo",
+  "hace_bucle": false,
+  "cta": "No hay un CTA explícito, se enfoca en la retención de contenido educativo."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, con alto contraste.",
+  "animacion": "Aparición tipo máquina de escribir o pop-in.",
+  "subtitulos": "Dinámicos, resaltando palabras clave en color amarillo."
+ },
+ "color_y_luz": "Iluminación de estudio profesional con acentos de color en los gráficos para diferenciar entidades.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in digital en el presentador",
+  "Transiciones de cámara virtual en el entorno 3D"
+ ],
+ "efectos": [
+  "Sonidos de interfaz (clics, pop)",
+  "Sonidos de dinero (cash register)",
+  "Efectos de sonido de 'tachado' (X)"
+ ],
+ "graficos_y_datos": "Mapas 3D, iconos de instituciones, personajes 3D, billetes animados.",
+ "sonido": {
+  "voz": "Narración clara, entusiasta y con ritmo constante.",
+  "musica": "Música de fondo de suspenso/investigación con ritmo marcado.",
+  "efectos_sonido": [
+   "Whooshes",
+   "Sonidos de monedas",
+   "Sonidos de interfaz digital"
+  ],
+  "mezcla": "La voz está en primer plano con la música ligeramente atenuada durante las explicaciones."
+ },
+ "que_lo_hace_premium": [
+  "Uso de personajes 3D para simplificar conceptos complejos.",
+  "Sincronización perfecta entre el audio y las animaciones.",
+  "Subtítulos dinámicos que guían la lectura."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Mapa 3D con rutas animadas",
+   "como_hacerlo_en_codigo": "Usar 'react-three-fiber' para renderizar el mapa y 'interpolate' para mover el objeto de dinero a lo largo de un path SVG."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos resaltados",
+   "como_hacerlo_en_codigo": "Utilizar 'AbsoluteFill' con un array de objetos de tiempo y texto, aplicando un estilo condicional para cambiar el color de la palabra activa."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de 'Cómo funciona' sobre estafas financieras comunes usando el mismo estilo de personajes 3D para desmitificar procesos complejos."
+}

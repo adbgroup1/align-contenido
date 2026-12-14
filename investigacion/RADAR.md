@@ -75,7 +75,7 @@ de la ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo vist
 
 - **Mecanismo:** «así lo hicieron» abre una curiosidad que todos tienen, la metáfora literal la hace visible y el final da
   justicia, la prueba o una ironía (la veta real estaba a 10 pies).
-- **Evidencia (6 cuentas, todas G):** **esta noche:** Mapanomics [eyjjaajxWV4](https://www.youtube.com/shorts/eyjjaajxWV4)
+- **Evidencia (7 cuentas, todas G):** **tarde 14 dic (G):** Professor of How [vRI1NuPlyro](https://www.youtube.com/shorts/vRI1NuPlyro) «¿cómo funciona el hawala?» en 3D **6,9 M** (r 0,4, canal grande): presentador + maqueta 3D, ~4 s por plano, segundo gancho «ni el gobierno ni los bancos lo rastrean»; el mismo canal repite el molde 3D en otros temas (8,8 M). **Noche 14 dic:** Mapanomics [eyjjaajxWV4](https://www.youtube.com/shorts/eyjjaajxWV4)
   «así funcionaba la estafa de la mina de oro» 25 mil (**r 637**): el minero dispara oro a la pared («salar» la mina) ·
   Jacob's Clips [ZzHngSy_Syo](https://www.youtube.com/shorts/ZzHngSy_Syo) 627 mil (r 1.116; también #1): el blanqueo paso
   a paso y el billete marcado. De antes: RemacheZClips [FlXpuGfVdl4](https://www.youtube.com/shorts/FlXpuGfVdl4) **1,8 M (r

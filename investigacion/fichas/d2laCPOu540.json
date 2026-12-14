@@ -1,0 +1,97 @@
+{
+ "id": "d2laCPOu540",
+ "url": "https://www.youtube.com/shorts/d2laCPOu540",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Premanand Maharaj New Controversy (3D) by Professor of How",
+ "canal": "Professor Of How",
+ "vistas": 8780786,
+ "ratio": 0.5,
+ "duracion_s": 68,
+ "formato": "cara + gráficos",
+ "nicho": "Análisis de noticias / Explicación de controversias",
+ "hook": {
+  "texto_y_visual_0_3s": "Imagen de un hombre en cama de hospital con texto 'Premanand Maharaj Controversy'.",
+  "tecnica": "Contraste visual de alto impacto emocional.",
+  "por_que_engancha": "Utiliza una imagen impactante y un tema polémico para generar curiosidad inmediata."
+ },
+ "segundo_gancho": "El uso de una animación 3D que recrea la escena del cierre del ashram para validar la narrativa.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 12,
+   "que_se_ve": "Presentador hablando y clips de noticias.",
+   "tecnica_visual": "Corte directo a material de archivo."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 38,
+   "que_se_ve": "Animación 3D del ashram y los personajes.",
+   "tecnica_visual": "Modelado 3D con estilo minimalista."
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 68,
+   "que_se_ve": "Presentador alternando con animaciones 3D.",
+   "tecnica_visual": "Edición dinámica con transiciones rápidas."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 15,
+  "segundos_por_plano_medio": 4.5,
+  "comentario": "Ritmo rápido que mantiene la atención mediante cambios constantes entre el presentador y la animación."
+ },
+ "momento_wow": {
+  "segundo": 39,
+  "que_pasa": "El presentador revela que la historia es 'al revés', cambiando la percepción del espectador."
+ },
+ "cierre": {
+  "tipo": "Conclusión lógica",
+  "hace_bucle": false,
+  "cta": "Seguir al creador para más análisis."
+ },
+ "tipografia": {
+  "estilo": "Bold, sans-serif, alta legibilidad.",
+  "animacion": "Aparición tipo máquina de escribir o pop-in.",
+  "subtitulos": "Dinámicos, resaltando palabras clave en amarillo."
+ },
+ "color_y_luz": "Iluminación de estudio profesional con fondo oscuro para resaltar al presentador.",
+ "camara_y_transiciones": [
+  "Cortes secos",
+  "Zoom in digital",
+  "Transiciones de cámara virtual en 3D"
+ ],
+ "efectos": [
+  "Sonidos de interfaz",
+  "Efectos de sonido de 'bloqueo' de puerta",
+  "Ruido de ambiente"
+ ],
+ "graficos_y_datos": "Uso de infografías 3D para representar datos (ej. número de diálisis).",
+ "sonido": {
+  "voz": "Narración clara, tono serio y urgente.",
+  "musica": "Música de fondo tensa y rítmica.",
+  "efectos_sonido": [
+   "Sonido de candado",
+   "Sonido de maletas",
+   "Sonido de hospital"
+  ],
+  "mezcla": "Voz principal sobre música de fondo con ducking automático."
+ },
+ "que_lo_hace_premium": [
+  "Uso de animaciones 3D personalizadas",
+  "Edición de audio precisa",
+  "Narrativa estructurada"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de objetos 3D",
+   "como_hacerlo_en_codigo": "Usar @react-three/fiber para renderizar modelos GLTF y animar sus posiciones con spring."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos",
+   "como_hacerlo_en_codigo": "Utilizar el hook useCurrentFrame para sincronizar el texto con el audio y aplicar transformaciones CSS."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de 'Explicaciones en 3D' donde cada vídeo desmienta un mito financiero usando un estilo visual consistente."
+}

@@ -1,0 +1,97 @@
+{
+ "id": "j6xGtZi9YuU",
+ "url": "https://www.youtube.com/shorts/j6xGtZi9YuU",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Sheru Bhai Ne Maa Ke Liye Kharid Liya Railway Station! 🦁💸 #Shorts #IndianBikeDriving3D",
+ "canal": "Ash Extra",
+ "vistas": 8329232,
+ "ratio": 7.5,
+ "duracion_s": 113,
+ "formato": "grabación de pantalla",
+ "nicho": "Gaming / Entretenimiento viral",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto 'WAIT FOR END' con emoji de oficial, mostrando una escena dramática en miniatura.",
+  "tecnica": "Contraste visual y promesa de recompensa tardía.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el desenlace de un conflicto emocional exagerado."
+ },
+ "segundo_gancho": "La aparición del personaje 'Sheru' con dinero, cambiando el tono de la narrativa de tristeza a poder económico.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Personaje en juego 3D interactuando con una imagen superpuesta de una anciana y un oficial.",
+   "tecnica_visual": "Picture-in-picture (PiP) con gameplay de fondo."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 102,
+   "que_se_ve": "Gameplay de conducción, vuelo y acrobacias caóticas.",
+   "tecnica_visual": "Cortes rápidos sincronizados con la música."
+  },
+  {
+   "desde_s": 103,
+   "hasta_s": 113,
+   "que_se_ve": "Escena final de resolución con lluvia de dinero y helicópteros.",
+   "tecnica_visual": "Composición de capas múltiples."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 25,
+  "segundos_por_plano_medio": 4.5,
+  "comentario": "Ritmo frenético que mantiene la atención mediante cambios constantes de vehículo y entorno."
+ },
+ "momento_wow": {
+  "segundo": 109,
+  "que_pasa": "Lluvia masiva de dinero desde helicópteros sobre la estación de tren, transformando el entorno."
+ },
+ "cierre": {
+  "tipo": "Call to action directo",
+  "hace_bucle": true,
+  "cta": "Pedir suscripción a cambio de ver la transformación del botón de like."
+ },
+ "tipografia": {
+  "estilo": "Bold, sans-serif, con borde negro para legibilidad.",
+  "animacion": "Aparición súbita (pop-in).",
+  "subtitulos": "Dinámicos y centrados."
+ },
+ "color_y_luz": "Saturación alta, colores vibrantes típicos de juegos móviles.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom digital en momentos de acción",
+  "Transiciones de cámara en tercera persona"
+ ],
+ "efectos": [
+  "Stickers de memes (gatos llorando, etc.)",
+  "Partículas de dinero",
+  "Efectos de sonido de impacto"
+ ],
+ "graficos_y_datos": "Uso de elementos visuales superpuestos (PiP) para narrar una historia paralela.",
+ "sonido": {
+  "voz": "Narración en off con tono dramático y humorístico.",
+  "musica": "Pista de fondo con ritmo de tendencia (trending audio).",
+  "efectos_sonido": [
+   "Sonidos de motor",
+   "Explosiones",
+   "Sonido de dinero cayendo"
+  ],
+  "mezcla": "Voz clara sobre música con volumen reducido en diálogos."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización precisa de audio y video",
+  "Narrativa emocional que justifica la acción",
+  "Uso inteligente de stickers para retención"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Composición de capas PiP",
+   "como_hacerlo_en_codigo": "Usar AbsoluteFill para posicionar el video del juego y un componente 'AbsoluteFill' con 'top' y 'left' para la ventana de la historia."
+  },
+  {
+   "tecnica": "Lluvia de objetos (dinero)",
+   "como_hacerlo_en_codigo": "Crear un componente 'MoneyParticle' con 'spring' para la caída y 'random' para la posición inicial."
+  }
+ ],
+ "idea_para_ALIGN": "Utilizar la misma técnica de 'historia dentro de historia' para explicar conceptos financieros complejos, donde el gameplay representa la volatilidad del mercado y la historia emocional representa la gestión de riesgo."
+}
