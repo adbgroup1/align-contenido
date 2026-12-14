@@ -1,0 +1,134 @@
+{
+  "id": "Jb-br0Cqnfs",
+  "url": "https://www.youtube.com/shorts/Jb-br0Cqnfs",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "How 1 Olive Saved American Airlines $40,000 #animation #animatedhistory #money #airplane #shorts",
+  "canal": "StickVora",
+  "vistas": 10185,
+  "ratio": 130.6,
+  "duracion_s": 40,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas y Curiosidades de Negocios",
+  "hook": {
+    "texto_y_visual_0_3s": "¿Y si quitar una sola aceituna ahorrara 40.000$?",
+    "tecnica": "Pregunta contraintuitiva",
+    "por_que_engancha": "Promete un beneficio enorme mediante un detalle diminuto."
+  },
+  "segundo_gancho": "En 1987, el CEO de American Airlines buscaba recortar costes sin enfadar a pasajeros.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Personaje mirando ensalada con 3 aceitunas grandes.",
+      "tecnica_visual": "Primer plano con texto gigante animado."
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 9,
+      "que_se_ve": "CEO frente a un avión y luego en pasillo de primera clase.",
+      "tecnica_visual": "Corte de escenario y movimiento de personaje."
+    },
+    {
+      "desde_s": 9,
+      "hasta_s": 13,
+      "que_se_ve": "Reunión de directivos mostrando mapas y gráficos de recortes masivos.",
+      "tecnica_visual": "Plano medio con utilería gráfica en mesa."
+    },
+    {
+      "desde_s": 13,
+      "hasta_s": 17,
+      "que_se_ve": "CEO señalando el plato de comida en primera clase.",
+      "tecnica_visual": "Zoom in a la bandeja."
+    },
+    {
+      "desde_s": 17,
+      "hasta_s": 21,
+      "que_se_ve": "Ejecutivos riéndose del concepto de quitar una aceituna.",
+      "tecnica_visual": "Expresión facial animada y sincronizada."
+    },
+    {
+      "desde_s": 21,
+      "hasta_s": 26,
+      "que_se_ve": "Cocinero retirando una aceituna de múltiples platos en serie.",
+      "tecnica_visual": "Bucle de producción en masa."
+    },
+    {
+      "desde_s": 26,
+      "hasta_s": 31,
+      "que_se_ve": "Documento oficial de auditoría con la cifra de $40,000 en verde.",
+      "tecnica_visual": "Zoom en documento financiero."
+    },
+    {
+      "desde_s": 31,
+      "hasta_s": 35,
+      "que_se_ve": "Pasajero comiendo satisfecho sin notar la diferencia.",
+      "tecnica_visual": "Plano medio en cabina de avión."
+    },
+    {
+      "desde_s": 35,
+      "hasta_s": 40,
+      "que_se_ve": "Avión volando entre las nubes con la conclusión.",
+      "tecnica_visual": "Plano general exterior animado."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 11,
+    "segundos_por_plano_medio": 3.6,
+    "comentario": "Transiciones rápidas que acompañan la narración paso a paso."
+  },
+  "momento_wow": {
+    "segundo": 28,
+    "que_pasa": "Aparece el reporte de auditoría revelando el ahorro real de $40,000."
+  },
+  "cierre": {
+    "tipo": "Moraleja educativa",
+    "hace_bucle": true,
+    "cta": "Ninguna"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold mayúsculas en blanco con borde negro",
+    "animacion": "Aparición palabra por palabra sincronizada con el habla",
+    "subtitulos": "Texto inferior resaltando palabras clave en amarillo/verde"
+  },
+  "color_y_luz": "Estilo 3D minimalista con paleta corporativa y tonos cálidos en cabina.",
+  "camara_y_transiciones": [
+    "Cortes directos entre escenas",
+    "Zooms rápidos hacia elementos clave (bandeja, documento)"
+  ],
+  "efectos": [
+    "Modelado 3D estilizado tipo muñeco",
+    "Subtítulos dinámicos kinetic"
+  ],
+  "graficos_y_datos": "Mapa de rutas aéreas, propuesta de recortes y reporte final de auditoría.",
+  "sonido": {
+    "voz": "Locución narrativa fluida y envolvente en inglés",
+    "musica": "Pista instrumental de intriga y ritmo constante",
+    "efectos_sonido": [
+      "Pop al aparecer subtítulos",
+      "Risas de fondo"
+    ],
+    "mezcla": "Voz destacada en primer plano con música de fondo sutil"
+  },
+  "que_lo_hace_premium": [
+    "Animación 3D propia coherente",
+    "Excelente ritmo narrativo visual",
+    "Sincronización impecable de texto y voz"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Subtítulos dinámicos sincronizados",
+      "como_hacerlo_en_codigo": "Usar JSON de timestamps por palabra con useCurrentFrame() para renderizar span resaltado."
+    },
+    {
+      "tecnica": "Efecto Zoom In a documento/elemento",
+      "como_hacerlo_en_codigo": "Interpolación transform: scale(interpolate(frame, [0, 20], [1, 1.25])) con spring()."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar el ahorro de un café diario ($3) llevado a 10 años en fondos indexados usando animación 3D de una taza que se convierte en una montaña de dinero.",
+  "mecanismo_humor": "ironía (lo diminuto vale una fortuna)",
+  "estilo_visual": "3D estilizado tipo muñeco + kinetic",
+  "jerga": "inglés",
+  "fecha_ficha": "2026-12-14"
+}

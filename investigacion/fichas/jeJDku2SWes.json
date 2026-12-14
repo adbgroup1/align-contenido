@@ -1,0 +1,143 @@
+{
+  "id": "jeJDku2SWes",
+  "url": "https://www.youtube.com/shorts/jeJDku2SWes",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "Tipos de personas montando el árbol de Navidad 🎄😂 ¿Cuál eres tú? #humor #navidad",
+  "canal": "Situaciones Absurdas",
+  "vistas": 24469,
+  "ratio": 78.4,
+  "duracion_s": 35.5,
+  "formato": "motion sin cara",
+  "nicho": "Humor / Animación 2D / Costumbrismo",
+  "hook": {
+    "texto_y_visual_0_3s": "Plano general de 4 personajes familiares en fila con un árbol de navidad miniatura y banner superior 'MONTANDO EL ÁRBOL', audio: 'Tipos de personas montando el árbol de Navidad'.",
+    "tecnica": "Planteamiento de arquetipos con estructura de lista cómica relatable.",
+    "por_que_engancha": "Identificación inmediata con una situación doméstica universalmente conflictiva y caótica."
+  },
+  "segundo_gancho": "Aparición del rótulo '1. EL DE LAS LUCES' con zoom al padre enfadado exigiendo control total.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 2.8,
+      "que_se_ve": "Familia sentada en mesa con árbol navideño; cartel flotante anunciando el tema.",
+      "tecnica_visual": "Plano general de establecimiento, animación sutil de bocas y pestañeo."
+    },
+    {
+      "desde_s": 2.8,
+      "hasta_s": 6.3,
+      "que_se_ve": "Zoom al padre con ceño fruncido proclamando que desenreda las luces.",
+      "tecnica_visual": "Recorte de plano medio con overlay de número/icono tipo sticker en esquina."
+    },
+    {
+      "desde_s": 6.3,
+      "hasta_s": 9.8,
+      "que_se_ve": "La hija con el móvil sonriendo pidiendo pausa para la foto previa.",
+      "tecnica_visual": "Plano medio cerrado, prop animado (teléfono) y cejas expresivas."
+    },
+    {
+      "desde_s": 9.8,
+      "hasta_s": 13.5,
+      "que_se_ve": "La abuela observando con superioridad diciendo que recolocará todo.",
+      "tecnica_visual": "Mirada de reojo y cambio sutil de ángulo de cabeza."
+    },
+    {
+      "desde_s": 13.5,
+      "hasta_s": 16.8,
+      "que_se_ve": "El hijo desinteresado afirmando que solo pondrá la estrella al final.",
+      "tecnica_visual": "Expresión perezosa, boca ladeada."
+    },
+    {
+      "desde_s": 16.8,
+      "hasta_s": 17.8,
+      "que_se_ve": "Cartel amarillo 'TRES HORAS DESPUÉS' sobre fondo negro.",
+      "tecnica_visual": "Time card cómico estilo clásico con sonido seco."
+    },
+    {
+      "desde_s": 17.8,
+      "hasta_s": 20.8,
+      "que_se_ve": "Plano general cansado, luces ya colgadas por la habitación, padre sudando.",
+      "tecnica_visual": "Evolución escénica de fondo (iluminación ambiental, guirnaldas)."
+    },
+    {
+      "desde_s": 20.8,
+      "hasta_s": 26.6,
+      "que_se_ve": "Hija alarmada porque subió la foto; madre ordena borrarla para recolocar.",
+      "tecnica_visual": "Intercambio de planos cortos en ping-pong de diálogo."
+    },
+    {
+      "desde_s": 26.6,
+      "hasta_s": 32.7,
+      "que_se_ve": "El hijo pide la estrella; el padre le encasqueta la maraña de cables.",
+      "tecnica_visual": "Zoom dramático lento al rostro del padre y remate cómico."
+    },
+    {
+      "desde_s": 32.7,
+      "hasta_s": 35.5,
+      "que_se_ve": "Hijo decepcionado con tarjeta inferior preguntando '¿Cuál eres tú con el árbol?'.",
+      "tecnica_visual": "Overlay inferior con CTA de debate en comentarios."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 10,
+    "segundos_por_plano_medio": 3.5,
+    "comentario": "Cortes limpios y dinámicos basados en remates de diálogo rápido sin pausas muertas."
+  },
+  "momento_wow": {
+    "segundo": 30.5,
+    "que_pasa": "Giro irónico cuando el padre le pasa la maraña de luces al hijo holgazán con mirada fija perturbadora."
+  },
+  "cierre": {
+    "tipo": "Pregunta de interacción",
+    "hace_bucle": false,
+    "cta": "¿Cuál eres tú con el árbol?"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif geométrica gruesa y redondeada con borde oscuro pronunciado.",
+    "animacion": "Pop-in por palabra sincronizada con el habla.",
+    "subtitulos": "Color amarillo y blanco alternado, colocado en tercio inferior."
+  },
+  "color_y_luz": "Paleta nocturna cálida (azul marino en pared, tonos ocres, acento rojo/verde festivo).",
+  "camara_y_transiciones": [
+    "Cortes directos de plano general a plano medio",
+    "Paneo/reencuadre brusco entre personajes contiguos",
+    "Zoom in sutil de tensión en el remate final"
+  ],
+  "efectos": [
+    "Gota de sudor animada",
+    "Luces parpadeantes",
+    "Textura simple de vector plano con contornos gruesos"
+  ],
+  "graficos_y_datos": "Cartelas superiores enumeradas ('1 EL DE LAS LUCES') tipo badge para estructurar la narrativa.",
+  "sonido": {
+    "voz": "Doblaje multi-personaje expresivo y teatral en español peninsular.",
+    "musica": "Pista navideña orquestal ligera y alegre en segundo plano.",
+    "efectos_sonido": [
+      "Campanillas/glockenspiel",
+      "Pop de transición",
+      "Golpe cómico en time card"
+    ],
+    "mezcla": "Voces ultra comprimidas y al frente, música atenuada (-14dB)."
+  },
+  "que_lo_hace_premium": [
+    "Lip-sync y cambios de expresión facial coordinados con precisión",
+    "Coherencia en el diseño de personajes y estilo visual vectorial",
+    "Uso impecable de pausas y remates humorísticos"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Cartela superior numerada deslizante",
+      "como_hacerlo_en_codigo": "Usar spring({ frame, fps, config: { damping: 12 } }) para animar translateY de -100px a 0 con interpolación de opacidad al cambiar el índice del arquetipo."
+    },
+    {
+      "tecnica": "Intercambio de planos/enfoque por locutor",
+      "como_hacerlo_en_codigo": "Envolver la escena en un contenedor con transform: scale(zoom) translate(x, y) donde x e y son calculados dinámicamente según qué personaje tiene el audio activo en cada timestamp."
+    }
+  ],
+  "idea_para_ALIGN": "Estructurar 'Tipos de inversores en crisis': el que entra en pánico y vende, el que presume que compra en rebajas con el móvil, y el que se desentiende hasta jubilarse.",
+  "mecanismo_humor": "identificación + personaje tipo; remate visual del padre",
+  "estilo_visual": "2D con personaje, «tipos de personas» con banner fijo",
+  "jerga": "España (peninsular)",
+  "fecha_ficha": "2026-12-14"
+}

@@ -1,0 +1,131 @@
+{
+  "id": "7kUf1e27ZYg",
+  "url": "https://www.youtube.com/shorts/7kUf1e27ZYg",
+  "fuente": "gemini",
+  "modelo": "gemini-3.7-flash",
+  "titulo": "El secreto del dinero que los ricos conocen: el interés compuesto 💰📈",
+  "canal": "Reels al Toque ",
+  "vistas": 1562,
+  "ratio": 312.4,
+  "duracion_s": 54,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales / Ahorro e inversión",
+  "hook": {
+    "texto_y_visual_0_3s": "Personaje animado examinando un documento en un banco clásico con texto 'El banco no tenía un secreto'.",
+    "tecnica": "Curiosidad por revelación de misterio financiero.",
+    "por_que_engancha": "Plantea una supuesta regla oculta del sistema financiero que casi nadie aprovecha."
+  },
+  "segundo_gancho": "Mateo trabajando en archivos ganando lo justo hasta descubrir el interés compuesto.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5,
+      "que_se_ve": "Personaje estilo stickman leyendo un folio en un banco majestuoso.",
+      "tecnica_visual": "Personaje 2D sobre fondo ilustrado con iluminación volumétrica."
+    },
+    {
+      "desde_s": 5,
+      "hasta_s": 11,
+      "que_se_ve": "Mateo aburrido ordenando montañas de papeles en su oficina.",
+      "tecnica_visual": "Encuadre medio con animación facial y cambio de pose."
+    },
+    {
+      "desde_s": 11,
+      "hasta_s": 17,
+      "que_se_ve": "Mateo abre un libro y brotan monedas brillantes con gráficos.",
+      "tecnica_visual": "Efecto de partículas brillantes y resplandor al abrir el informe."
+    },
+    {
+      "desde_s": 17,
+      "hasta_s": 23,
+      "que_se_ve": "Cliente rico con corona revisando papeles rodeado de monedas doradas.",
+      "tecnica_visual": "Composición temática de riqueza con monedas apiladas e iluminación cálida."
+    },
+    {
+      "desde_s": 23,
+      "hasta_s": 29,
+      "que_se_ve": "Compañero de trabajo burlándose de la idea de ahorrar.",
+      "tecnica_visual": "Diálogo animado con expresiones caricaturescas y hojas volando."
+    },
+    {
+      "desde_s": 29,
+      "hasta_s": 35,
+      "que_se_ve": "Mateo analizando gráficos de crecimiento en su escritorio de noche.",
+      "tecnica_visual": "Iluminación de lámpara de escritorio focalizada y paneo sutil."
+    },
+    {
+      "desde_s": 35,
+      "hasta_s": 47,
+      "que_se_ve": "Mateo depositando monedas en un frasco; las monedas se multiplican mágicamente.",
+      "tecnica_visual": "Efectos luminosos mágicos y crecimiento del contenido del frasco."
+    },
+    {
+      "desde_s": 47,
+      "hasta_s": 54,
+      "que_se_ve": "Mateo sonriente en una azotea con periódicos mirando el atardecer sobre la ciudad.",
+      "tecnica_visual": "Zoom out gradual con partículas doradas y fondo panorámico detallado."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 8,
+    "segundos_por_plano_medio": 6.75,
+    "comentario": "Ritmo narrativo pausado tipo cuento, sincronizado con la voz en off pedagógica."
+  },
+  "momento_wow": {
+    "segundo": 44,
+    "que_pasa": "El frasco de ahorros emite un brillo mágico y las monedas aumentan visiblemente."
+  },
+  "cierre": {
+    "tipo": "Conclusión reflexiva e inspiradora",
+    "hace_bucle": false,
+    "cta": "Sin llamada a la acción explícita"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif geométrica en negrita con borde negro.",
+    "animacion": "Pop-in sincronizado palabra por palabra con resaltado en color magenta/amarillo.",
+    "subtitulos": "Subtítulos centrados en el tercio inferior optimizados para retención vertical."
+  },
+  "color_y_luz": "Contraste entre fondos realistas con iluminación ambiental cálida y personajes 2D minimalistas.",
+  "camara_y_transiciones": [
+    "Cortes limpios",
+    "Zooms digitales suaves",
+    "Paneos sutiles"
+  ],
+  "efectos": [
+    "Partículas flotantes de luz",
+    "Resplandor en monedas doradas",
+    "Rayos volumétricos solares"
+  ],
+  "graficos_y_datos": "Gráficas de líneas y barras impresas en hojas de papel analizadas por el personaje.",
+  "sonido": {
+    "voz": "Narrador en español neutro, tono explicativo y sereno.",
+    "musica": "Banda sonora acústica suave y emotiva con piano y cuerdas.",
+    "efectos_sonido": [
+      "Tintineo de monedas",
+      "Foley de papel",
+      "Risa burlona"
+    ],
+    "mezcla": "Voz al frente, efectos sonoros sutiles y música de fondo constante."
+  },
+  "que_lo_hace_premium": [
+    "Fondos ilustrados con gran detalle y profundidad atmosférica.",
+    "Expresividad eficaz en personajes con trazos sencillos.",
+    "Iluminación volumétrica integrada con los elementos 2D."
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Partículas mágicas sobre el frasco de ahorro",
+      "como_hacerlo_en_codigo": "Crear un array de partículas con coordenadas calculadas mediante useCurrentFrame(), aplicando opacidad y traslación vertical con interpolate."
+    },
+    {
+      "tecnica": "Subtítulos dinámicos palabra por palabra",
+      "como_hacerlo_en_codigo": "Mapear tokens de transcripción con timestamps, aplicando spring() en escala y cambio de color al token activo según el frame actual."
+    }
+  ],
+  "idea_para_ALIGN": "Narrar la diferencia entre interés simple y compuesto usando un personaje minimalista que interactúa con frascos o barras 3D que crecen con efectos visuales dinámicos.",
+  "mecanismo_humor": "ninguno",
+  "estilo_visual": "2D con personaje, explicativo con metáfora del frasco",
+  "jerga": "neutro",
+  "fecha_ficha": "2026-12-14"
+}

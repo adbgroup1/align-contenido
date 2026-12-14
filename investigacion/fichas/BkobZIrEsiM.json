@@ -1,0 +1,123 @@
+{
+  "id": "BkobZIrEsiM",
+  "url": "https://www.youtube.com/shorts/BkobZIrEsiM",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "Banco Papá: interés compuesto explicado por un niño #Shorts",
+  "canal": "ClaudeCuriosidades",
+  "vistas": 1189,
+  "ratio": 108.1,
+  "duracion_s": 54,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales",
+  "hook": {
+    "texto_y_visual_0_3s": "Niño stickman con monedas: 'Tienes 5 años y mente de millonario'.",
+    "tecnica": "Juego de rol e hipótesis inicial.",
+    "por_que_engancha": "Plantea una situación curiosa y cercana sobre dinero desde la infancia."
+  },
+  "segundo_gancho": "Explicación del interés compuesto con un cálculo sorprendente a 5 años.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5,
+      "que_se_ve": "Niño con 5 monedas y su padre.",
+      "tecnica_visual": "Personajes vectoriales y texto emergente."
+    },
+    {
+      "desde_s": 5,
+      "hasta_s": 14,
+      "que_se_ve": "Propuesta del trato 'Banco Papá' al 10% mensual.",
+      "tecnica_visual": "Cartel informativo flotante."
+    },
+    {
+      "desde_s": 14,
+      "hasta_s": 22,
+      "que_se_ve": "Aviso de que un 10% mensual no es realista.",
+      "tecnica_visual": "Fondo oscuro con overlay de advertencia."
+    },
+    {
+      "desde_s": 22,
+      "hasta_s": 30,
+      "que_se_ve": "Cálculo matemático del interés compuesto con calculadora.",
+      "tecnica_visual": "Animación de fórmula matemática y números."
+    },
+    {
+      "desde_s": 30,
+      "hasta_s": 36,
+      "que_se_ve": "El padre declara la quiebra del banco.",
+      "tecnica_visual": "Sello 'En Quiebra' animado sobre cartel."
+    },
+    {
+      "desde_s": 36,
+      "hasta_s": 43,
+      "que_se_ve": "Nuevos acuerdos y libreta de ahorro familiar.",
+      "tecnica_visual": "Cambio de escenario al banco."
+    },
+    {
+      "desde_s": 43,
+      "hasta_s": 54,
+      "que_se_ve": "Moraleja final y llamada a la acción hacia el canal.",
+      "tecnica_visual": "Tarjeta de CTA superpuesta."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 7,
+    "segundos_por_plano_medio": 7.7,
+    "comentario": "Pausado pero constante, enfocado en facilitar la comprensión conceptual."
+  },
+  "momento_wow": {
+    "segundo": 22,
+    "que_pasa": "Aparición de la calculadora gigante y el salto exponencial a 1522 monedas."
+  },
+  "cierre": {
+    "tipo": "Pregunta teaser y CTA",
+    "hace_bucle": false,
+    "cta": "Suscríbete para ver la historia completa en el canal."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif en negrita, blanca y amarilla.",
+    "animacion": "Aparición sincronizada por línea de voz.",
+    "subtitulos": "Ubicados en la zona inferior sobre caja oscura o contraste directo."
+  },
+  "color_y_luz": "Paleta ilustrada 2D con tonos amarillos, azules y marrones cálidos.",
+  "camara_y_transiciones": [
+    "Zooms in suaves para enfatizar personajes",
+    "Transiciones por corte directo con cambios de fondo"
+  ],
+  "efectos": [
+    "Ilustración vectorial 2D (stickmen)",
+    "Sellos y carteles flotantes",
+    "Overlays oscuros para notas aclaratorias"
+  ],
+  "graficos_y_datos": "Fórmula exponencial 5 * 1.1^60 ≈ 1522 y cartel de 'EN QUIEBRA'.",
+  "sonido": {
+    "voz": "Locución clara, pausada y didáctica.",
+    "musica": "Melodía de fondo sutil y curiosa.",
+    "efectos_sonido": [
+      "Pops al aparecer texto",
+      "Efecto de sello al quebrar"
+    ],
+    "mezcla": "Voz como elemento principal con música en segundo plano."
+  },
+  "que_lo_hace_premium": [
+    "Diseño de personajes sencillo pero expresivo",
+    "Explicación gráfica clara de conceptos complejos",
+    "Sincronización perfecta de audio y elementos en pantalla"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Contador exponencial numérico",
+      "como_hacerlo_en_codigo": "Usar `interpolate` con `frame` para calcular el valor exponencial y renderizarlo dinámicamente."
+    },
+    {
+      "tecnica": "Aparición de sello 'EN QUIEBRA'",
+      "como_hacerlo_en_codigo": "Aplicar `spring` en las propiedades `transform: scale` y `rotate` para dar un efecto de impacto."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar el interés compuesto mostrando croquetas que se duplican en el plato de una mascota cada mes.",
+  "mecanismo_humor": "inversión de roles (el niño banquero del papá)",
+  "estilo_visual": "2D stickman",
+  "jerga": "neutro",
+  "fecha_ficha": "2026-12-14"
+}

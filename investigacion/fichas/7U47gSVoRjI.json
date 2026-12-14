@@ -1,0 +1,120 @@
+{
+  "id": "7U47gSVoRjI",
+  "url": "https://www.youtube.com/shorts/7U47gSVoRjI",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "Sobrevive la posada · Parte 1 🎄 ¿A o B?",
+  "canal": "¿A Poco?",
+  "vistas": 1401,
+  "ratio": 77.8,
+  "duracion_s": 54,
+  "formato": "motion sin cara",
+  "nicho": "Comedia laboral / Storytelling interactivo",
+  "hook": {
+    "texto_y_visual_0_3s": "Texto 'SOBREVIVE LA POSADA' con personaje tembloroso sudando y narración: 'en los primeros 5 minutos ya la regaste'.",
+    "tecnica": "Empatía negativa y suspenso humorístico inmediato.",
+    "por_que_engancha": "Apela a una pesadilla social reconocible (arruinar un evento laboral)."
+  },
+  "segundo_gancho": "Llegar puntual cuando nadie ha llegado y descubrir que te tocó el jefe en el intercambio sin tener regalo.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Pantalla de título 'Sobrevive la Posada' y personaje sudando.",
+      "tecnica_visual": "Character animation 2D minimalista y badges de alerta."
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 13,
+      "que_se_ve": "Salón vacío a las 7:00 PM, Don Rogelio en escalera, mesa de comida.",
+      "tecnica_visual": "Paneo lateral horizontal 2D y sello gráfico 'Nadie llegó'."
+    },
+    {
+      "desde_s": 13,
+      "hasta_s": 22,
+      "que_se_ve": "Mayra de RRHH muestra la lista; resalta 'Tú -> Lic. Ramírez'.",
+      "tecnica_visual": "UI overlay tipo tarjeta con animación de stamp rojo."
+    },
+    {
+      "desde_s": 22,
+      "hasta_s": 30,
+      "que_se_ve": "Expresión de pánico, entra el jefe con regalo gigante para ti.",
+      "tecnica_visual": "Corte de reacción y entrada de personaje con props sobredimensionados."
+    },
+    {
+      "desde_s": 30,
+      "hasta_s": 39,
+      "que_se_ve": "Temporizador regresivo, inventario: botella de rompope abierta y servilleta con pluma.",
+      "tecnica_visual": "Display digital dinámico y aparición secuencial de ítems."
+    },
+    {
+      "desde_s": 39,
+      "hasta_s": 54,
+      "que_se_ve": "Menú de decisión interactiva: Opción A vs Opción B con countdown final.",
+      "tecnica_visual": "Card UI estilo videojuego 'Choose your own adventure' y contador a cero."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 14,
+    "segundos_por_plano_medio": 3.8,
+    "comentario": "Ágil y sincopado con la narración oral. Mantiene la tensión con mini-revelaciones cada 3 segundos."
+  },
+  "momento_wow": {
+    "segundo": 27,
+    "que_pasa": "El jefe entra con un regalo enorme envuelto en dorado directamente hacia el protagonista."
+  },
+  "cierre": {
+    "tipo": "Gamificación interactiva (cliffhanger con votación A/B)",
+    "hace_bucle": false,
+    "cta": "Vota A o B en comentarios y sígueme para la parte 2"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold y condensada, estilo sticker con bordes oscuros.",
+    "animacion": "Pop-in y tracking palabra por palabra sincrónico.",
+    "subtitulos": "Cápsulas flotantes de alto contraste con resaltado en amarillo."
+  },
+  "color_y_luz": "Paleta festiva plana: tonos pasteles de fondo con toques vivos en decoraciones y rojo de alerta.",
+  "camara_y_transiciones": [
+    "Cortes directos de escena",
+    "Paneos horizontales continuos",
+    "Zooms directos a tarjetas de UI"
+  ],
+  "efectos": [
+    "Sello stamp de impacto",
+    "Contador regresivo numérico",
+    "Líneas de movimiento / sudor de anime"
+  ],
+  "graficos_y_datos": "Tarjeta de emparejamiento del intercambio y menú de selección binaria interactiva.",
+  "sonido": {
+    "voz": "Locución cómica mexicana, expresiva y acelerada.",
+    "musica": "Tema cómico festivo de fondo a bajo volumen.",
+    "efectos_sonido": [
+      "Chime de timbre",
+      "Golpe de sello",
+      "Tic-tac de reloj",
+      "Whoosh de deslizamiento"
+    ],
+    "mezcla": "Voz al frente, efectos sonoros sincronizados con cada elemento visual, música tenue."
+  },
+  "que_lo_hace_premium": [
+    "Diseño vectorial cohesivo y caricaturesco",
+    "Gamificación efectiva que dispara comentarios",
+    "Timing cómico preciso entre audio y motion graphics"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Sello 'TE TOCÓ EL JEFE' con rebote",
+      "como_hacerlo_en_codigo": "Usar `spring({ frame, fps, config: { damping: 12, mass: 0.5 } })` interpolando scale de 2.5 a 1 con rotation de -10deg y reproducir SFX de slam."
+    },
+    {
+      "tecnica": "Menú interactivo de votación A/B con countdown",
+      "como_hacerlo_en_codigo": "Crear componente `Countdown` usando `Math.ceil((totalFrames - frame) / fps)` dentro de un círculo animado con `interpolate` en opacidad/escala."
+    }
+  ],
+  "idea_para_ALIGN": "Estructurar un Short: '¿Qué haces con tu primer aguinaldo?' A) Liquidar la tarjeta con 70% de interés B) Invertir en CETES. Cuenta regresiva para votar en comentarios y ver el impacto financiero en la parte 2.",
+  "mecanismo_humor": "identificación + dilema A/B (sobrevive la posada)",
+  "estilo_visual": "2D con personaje, elige tu camino A/B",
+  "jerga": "México: «la regaste» (natural)",
+  "fecha_ficha": "2026-12-14"
+}

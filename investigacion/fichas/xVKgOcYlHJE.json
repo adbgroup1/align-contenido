@@ -1,0 +1,131 @@
+{
+  "id": "xVKgOcYlHJE",
+  "url": "https://www.youtube.com/shorts/xVKgOcYlHJE",
+  "fuente": "gemini",
+  "modelo": "gemini-3.7-flash",
+  "titulo": "¿Cuánto le dura la quincena a un mexicano? 💸😂 #shorts",
+  "canal": "Hecho en Viernes",
+  "vistas": 2049,
+  "ratio": 51.2,
+  "duracion_s": 64.5,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales / Humor cotidiano",
+  "hook": {
+    "texto_y_visual_0_3s": "Encabezado '¿CUÁNTO LE DURA LA QUINCENA A UN MEXICANO?' con el personaje despertando entre su ángel y diablo.",
+    "tecnica": "Pregunta de alta identificación cultural y formato cómic interactivo.",
+    "por_que_engancha": "Toca un dolor universal (gastar la quincena rápido) mediante un gag visual dinámico."
+  },
+  "segundo_gancho": "A las 10:30 AM cae el depósito de $5,000 e inicia el drenaje acelerado de dinero.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 8,
+      "que_se_ve": "Despertador a las 7:00 AM, debate moral de 5 minutos más y susto al ver las 10:00 AM.",
+      "tecnica_visual": "Reloj digital animado, cambio de sol en ventana y bocadillos de diálogo tipo cómic."
+    },
+    {
+      "desde_s": 8,
+      "hasta_s": 19,
+      "que_se_ve": "Notificación de depósito de $5,000 en la calle. Un amigo le pide $500 prestados.",
+      "tecnica_visual": "Pop-up de notificación push de banco y contador de saldo superior."
+    },
+    {
+      "desde_s": 19,
+      "hasta_s": 27,
+      "que_se_ve": "Puesto de tacos 'El Güero'. Pide tacos extra tentado por el diablo; saldo baja a $4,260.",
+      "tecnica_visual": "Resta numérica en HUD superior con badge rojo (-$240)."
+    },
+    {
+      "desde_s": 27,
+      "hasta_s": 35,
+      "que_se_ve": "Llamada de mamá pidiendo para el gas. Transfiere $800; saldo baja a $3,460.",
+      "tecnica_visual": "Avatar circular de llamada entrante y modal de confirmación de transferencia."
+    },
+    {
+      "desde_s": 35,
+      "hasta_s": 42,
+      "que_se_ve": "Noche de fiesta ('Una y nos vamos'). Paga la ronda completa; saldo cae en picado a $40.",
+      "tecnica_visual": "Flashes de discoteca, botellas acumuladas y salto temporal agresivo (4:37 AM)."
+    },
+    {
+      "desde_s": 42,
+      "hasta_s": 53,
+      "que_se_ve": "En cama a las 5:12 AM recibe mensaje de su ex. Ángel y diablo se alían para prohibirle contestar, pero contesta.",
+      "tecnica_visual": "UI simulada de mensajería con typing effect."
+    },
+    {
+      "desde_s": 53,
+      "hasta_s": 64.5,
+      "que_se_ve": "Promesa de ahorrar la próxima quincena. Tentación de tacos nocturnos finales y el saldo llega a $0.",
+      "tecnica_visual": "Descuento final animado a $0 y sticker interactivo de llamada a la acción."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 8,
+    "segundos_por_plano_medio": 8,
+    "comentario": "Narrativa cronológica guiada por un reloj y una barra de saldo que mantienen la tensión constante."
+  },
+  "momento_wow": {
+    "segundo": 41,
+    "que_pasa": "El protagonista grita '¡Yo invito!' en el bar y el saldo colapsa de $3,460 a solo $40 en segundos."
+  },
+  "cierre": {
+    "tipo": "Pregunta de retención / CTA en pantalla",
+    "hace_bucle": false,
+    "cta": "¿A ti cuánto te dura? 👇"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif geométrica ultra-bold con borde negro y colores temáticos (amarillo, blanco, rojo).",
+    "animacion": "Pop-in elástico palabra por palabra coordinado con el doblaje.",
+    "subtitulos": "Subtítulos dinámicos de tamaño grande en el tercio superior/medio para forzar lectura."
+  },
+  "color_y_luz": "Paleta saturada y contrastada de estilo cartoon; iluminación nocturna en tonos azul/morado para el tramo nocturno.",
+  "camara_y_transiciones": [
+    "Cámara frontal fija tipo videojuego 2D",
+    "Transiciones directas por corte temporal",
+    "Micro-zooms sutiles de énfasis emocional"
+  ],
+  "efectos": [
+    "Bocadillos estilo cómic",
+    "Pop-ups UI simulando iOS/Android",
+    "Contador de saldo animado (decremento numérico)",
+    "Líneas de impacto cinético en sustos"
+  ],
+  "graficos_y_datos": "HUD superior persistente con saldo en pesos ($) y reloj digital indicador de la hora del día.",
+  "sonido": {
+    "voz": "Doblaje multi-personaje expresivo y cómico con acento mexicano.",
+    "musica": "Tema de fondo cómico y ligero que acelera sutilmente el gag.",
+    "efectos_sonido": [
+      "Campana de notificación bancaria",
+      "Ruido de caja registradora / 'cha-ching'",
+      "Alarma de reloj digital",
+      "Swoosh de transición rápida"
+    ],
+    "mezcla": "Voces al frente con ducking agresivo sobre música y SFX marcando cada gasto."
+  },
+  "que_lo_hace_premium": [
+    "HUD de 'gameficación' (dinero + hora) que engancha a ver el desenlace.",
+    "Excelente timing cómico entre el ángel y el demonio.",
+    "Diseño sonoro detallado para cada transacción monetaria."
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "HUD de saldo decreciente",
+      "como_hacerlo_en_codigo": "Crear un estado con interpolate(frame, [start, end], [saldoPrevio, saldoNuevo]) y formatearlo con Intl.NumberFormat; disparar un SFX de cobro en start."
+    },
+    {
+      "tecnica": "Badge flotante de gasto (-$X)",
+      "como_hacerlo_en_codigo": "Componente absoluto con spring() en translateY (-20 a -60px) y opacity (1 a 0) en una ventana de 25 frames."
+    },
+    {
+      "tecnica": "Reloj digital sincronizado",
+      "como_hacerlo_en_codigo": "Componente SVG de reloj donde la rotación de manecillas y el string digital cambian según hitos de frame predefinidos."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar este formato a 'El viaje de 100€ ahorrados': un HUD muestra cómo pequeñas compras hormiga liquidan el capital de inversión semanal.",
+  "mecanismo_humor": "identificación + exageración (el saldo que cae a lo largo del día)",
+  "estilo_visual": "2D cómic con ángel y diablo + reloj y barra de saldo (HUD)",
+  "jerga": "México: «quincena», «yo invito» (natural)",
+  "fecha_ficha": "2026-12-14"
+}

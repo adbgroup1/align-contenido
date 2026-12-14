@@ -1,0 +1,84 @@
+{
+  "id": "EGTq6W5eHS4",
+  "url": "https://www.youtube.com/shorts/EGTq6W5eHS4",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "la posada #Shorts #HumorMexicano #Comedia #HumorLaboral #PosadaNavideña",
+  "canal": "soycarlosexplora",
+  "vistas": 2116,
+  "ratio": 352.7,
+  "duracion_s": 15,
+  "formato": "otro",
+  "nicho": "Humor laboral / Comedia",
+  "hook": {
+    "texto_y_visual_0_3s": "Cartel impreso sobre laptop con mensaje de advertencia humorística y dibujo de pelea.",
+    "tecnica": "Setup visual directo e intriga por texto llamativo.",
+    "por_que_engancha": "Genera curiosidad inmediata sobre el contexto de la amenaza cómica."
+  },
+  "segundo_gancho": "Corte a sujeto sonriendo despreocupado con música festiva de cumbia.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5.5,
+      "que_se_ve": "Cámara en mano enfocando hoja impresa con advertencia cómica sobre teclado.",
+      "tecnica_visual": "Plano detalle cenital / handheld"
+    },
+    {
+      "desde_s": 5.5,
+      "hasta_s": 15,
+      "que_se_ve": "Hombre sosteniendo el cartel, sonriendo, tirándolo a cámara y bailando alegre.",
+      "tecnica_visual": "Plano medio frontal con remate cómico"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 1,
+    "segundos_por_plano_medio": 7.5,
+    "comentario": "Estructura binaria clásica de meme: setup estático y punchline en movimiento."
+  },
+  "momento_wow": {
+    "segundo": 11,
+    "que_pasa": "Arroja el papel hacia la lente ignorando la advertencia para bailar cumbia."
+  },
+  "cierre": {
+    "tipo": "Remate gestual y baile abrupto",
+    "hace_bucle": false,
+    "cta": "Sin CTA"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif genérica impresa en mayúsculas negritas",
+    "animacion": "Sin animación digital",
+    "subtitulos": "Sin subtítulos en pantalla"
+  },
+  "color_y_luz": "Luz ambiente de oficina, neutra y sin postproducción.",
+  "camara_y_transiciones": [
+    "Corte seco",
+    "Cámara en mano leve"
+  ],
+  "efectos": [
+    "Ninguno"
+  ],
+  "graficos_y_datos": "Ilustración prediseñada de dos niños peleando impresa en papel.",
+  "sonido": {
+    "voz": "Sin locución",
+    "musica": "Cumbia tropical festiva y bailable",
+    "efectos_sonido": [],
+    "mezcla": "Música continua sin mezclas ni SFX"
+  },
+  "que_lo_hace_premium": [],
+  "nota_calidad_visual_1_10": 3,
+  "recetas_remotion": [
+    {
+      "tecnica": "Transición de setup a remate mediante corte de beat",
+      "como_hacerlo_en_codigo": "Definir dos `<Sequence>` consecutivas sincronizadas con el frame exacto del cambio de compás musical usando `useCurrentFrame()`."
+    },
+    {
+      "tecnica": "Efecto de descarte / arrojar elemento",
+      "como_hacerlo_en_codigo": "Aplicar `spring()` a `transform: scale()` y `translateY()` aumentando tamaño y opacidad para simular salida hacia cámara."
+    }
+  ],
+  "idea_para_ALIGN": "Mostrar pantalla roja con alerta alarmante de finanzas ('No revises tu balance') y cambiar abruptamente con música festiva a un gráfico de ahorro alcanzado.",
+  "mecanismo_humor": "ironía (la advertencia que se ignora) + remate visual",
+  "estilo_visual": "grabación real, sin voz",
+  "jerga": "México, sin voz",
+  "fecha_ficha": "2026-12-14"
+}

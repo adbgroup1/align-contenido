@@ -1,0 +1,91 @@
+{
+  "id": "sKqTCxIFR_Q",
+  "url": "https://www.youtube.com/shorts/sKqTCxIFR_Q",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "Married Means Loss of Money 🤣 | Funny Animation #shorts",
+  "canal": "STIKZUNO",
+  "vistas": 35058,
+  "ratio": 574.7,
+  "duracion_s": 10.9,
+  "formato": "otro",
+  "nicho": "Humor / Finanzas cotidianas",
+  "hook": {
+    "texto_y_visual_0_3s": "Banner 'Married means loss of money 🤣' mientras un ladrón amenaza con cuchillo a una pareja.",
+    "tecnica": "Conflicto súbito de alta tensión",
+    "por_que_engancha": "Genera intriga cómica instantánea al combinar peligro físico y una premisa de finanzas de pareja."
+  },
+  "segundo_gancho": "A los 3s el marido muestra bolsillos vacíos: 'I don't have money, I'm married'.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 7.5,
+      "que_se_ve": "Animación 2D stickman donde un atracador se compadece del esposo arruinado y le regala dinero.",
+      "tecnica_visual": "Animación 2D de personajes con fondo nocturno estático ilustrado."
+    },
+    {
+      "desde_s": 7.5,
+      "hasta_s": 10.9,
+      "que_se_ve": "Corte a creador real en su setup riéndose a carcajadas con emoji superpuesto.",
+      "tecnica_visual": "Corte directo a metraje de reacción con emoji rebotando."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 1,
+    "segundos_por_plano_medio": 5.4,
+    "comentario": "Ritmo narrativo ágil de chiste de 2 tiempos: remate animado seguido de refuerzo social de risa."
+  },
+  "momento_wow": {
+    "segundo": 6.5,
+    "que_pasa": "Giro de guion: el criminal le entrega un fajo de billetes al hombre casado por empatía."
+  },
+  "cierre": {
+    "tipo": "Reacción en metraje real",
+    "hace_bucle": false,
+    "cta": "Ninguno"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold en caja amarilla fija superior",
+    "animacion": "Estática",
+    "subtitulos": "Sin subtítulos"
+  },
+  "color_y_luz": "Paleta nocturna en tonos fríos/grises con puntos de luz cálida en farolas; estudio cálido en la reacción.",
+  "camara_y_transiciones": [
+    "Plano general fijo ilustrado",
+    "Corte directo a plano medio de reacción"
+  ],
+  "efectos": [
+    "Animación 2D tipo puppet/cut-out",
+    "Emoji de risa con vibración/animación de escala"
+  ],
+  "graficos_y_datos": "Ninguno",
+  "sonido": {
+    "voz": "Doblaje de comedia en inglés con diferentes timbres de voz",
+    "musica": "Sin música de fondo destacable",
+    "efectos_sonido": [
+      "Risa humana exagerada al final"
+    ],
+    "mezcla": "Voces limpias en primer plano sin interferencias"
+  },
+  "que_lo_hace_premium": [
+    "Diseño de personajes expresivo pese a ser stickman",
+    "Sincronía de labios y lenguaje corporal claros",
+    "Remate cómico visualmente comprensible sin volumen"
+  ],
+  "nota_calidad_visual_1_10": 6.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Banner de encabezado contextual pegajoso",
+      "como_hacerlo_en_codigo": "Contenedor div absoluto superior con fondo amarillo, border-radius, tipografía bold y emoji, fijo durante toda la composición."
+    },
+    {
+      "tecnica": "Emoji reactivo con rebote continuo",
+      "como_hacerlo_en_codigo": "Uso de Math.sin(frame / frecuencia) * escala para generar un efecto wobble continuo en transform: scale/rotate."
+    }
+  ],
+  "idea_para_ALIGN": "Sketch corto donde un ahorrador extremo le muestra su presupuesto en Excel a un ladrón o cobrador, y el ladrón termina dándole consejos de inversión o dinero por pena.",
+  "mecanismo_humor": "giro (el ladrón le da dinero al casado) + ironía",
+  "estilo_visual": "2D stickman, doblaje en inglés",
+  "jerga": "inglés",
+  "fecha_ficha": "2026-12-14"
+}

@@ -156,6 +156,19 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
 - **La línea grosera citable** (OD1QQ6sOfvI, 156 mil, 3,9 % de likes): los comentarios top repiten el remate
   («Resumen: ALV»). Para nosotros, sin groserías fuertes: una línea final corta y citable.
 
+### Aprendido en la ronda del 14 dic, noche (25 fichas, **las 25 vistas por Gemini**)
+- **La quincena como marcador que se vacía:** «tu quincena dura menos que una mosca» (863TK6VXKzQ, r 1.373, locutor mexicano
+  coloquial) y «¿cuánto le dura la quincena a un mexicano?» (xVKgOcYlHJE: reloj, saldo, ángel y diablo; el remate es
+  «¡yo invito!»). Personaje tipo nuevo: **el patrocinador del grupo**, «millonario 2 días al mes» (zHlpu9WeBzc). En neutro:
+  «día de pago» en vez de «quincena».
+- **La posada:** el tío que pregunta «¿y tú para cuándo te casas, mija?» y el sobrino que contraataca (nG2XYKavPEs, r 165,
+  11 s); «Sobrevive la posada, ¿A o B?» (7U47gSVoRjI: «en los primeros 5 minutos ya la regaste»; te tocó el jefe en el
+  intercambio). La parte 2 bajó: mejor cerrado en un vídeo.
+- **«Tipos de personas en Navidad»** es el formato navideño con más vistas (3,7 M y 447 mil con cara; 24 mil, r 78, en 2D
+  con banner fijo y placas numeradas, jeJDku2SWes). Cierre siempre «¿cuál eres tú?».
+- **Jerga natural que se oyó:** «la regaste», «mija», «yo invito», «quincena». El humor de comentarios gira en torno a
+  identificarse («soy yo»).
+
 ### Aprendido en la ronda del 13 dic, noche (25 fichas, **las 25 vistas por Gemini**)
 - **El que te debe dinero** es un tema que se repite: Black Bodoke «¡Te deben 500 varos, wey!» (9vHmycge2CU, 138 mil): la
   excusa de **la abuelita que se muere por tercera vez en el año** y el billete marcado que vuelve pagando un six de

@@ -1,0 +1,121 @@
+{
+  "id": "ZzHngSy_Syo",
+  "url": "https://www.youtube.com/shorts/ZzHngSy_Syo",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "What If You Tried to Hide $10 Million?",
+  "canal": "Jacob's Clips ",
+  "vistas": 627005,
+  "ratio": 1115.7,
+  "duracion_s": 64,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas y Educación Financiera",
+  "hook": {
+    "texto_y_visual_0_3s": "Un personaje encuentra $10M en bolsas junto a un camión blindado con texto verde flotante.",
+    "tecnica": "Pregunta de escenario hipotético y dilema criminal/financiero.",
+    "por_que_engancha": "Genera curiosidad inmediata al plantear la fantasía de encontrar una fortuna y el reto de escapar."
+  },
+  "segundo_gancho": "Explicación paso a paso de cómo blanquear el dinero a través de un lavadero de coches.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5,
+      "que_se_ve": "Hallazgo de $10 millones en bolsas tras el camión.",
+      "tecnica_visual": "Texto emergente 3D y lluvia de billetes."
+    },
+    {
+      "desde_s": 5,
+      "hasta_s": 12,
+      "que_se_ve": "Esconde las bolsas en 4 lugares de la habitación de motel.",
+      "tecnica_visual": "Cortes rápidos y encuadres dramáticos."
+    },
+    {
+      "desde_s": 12,
+      "hasta_s": 20,
+      "que_se_ve": "Cambio de aspecto y compra en la gasolinera con billete de $10.",
+      "tecnica_visual": "Primer plano del billete entregado en caja."
+    },
+    {
+      "desde_s": 20,
+      "hasta_s": 35,
+      "que_se_ve": "Pasaporte falso, mudanza a Quietville y reglas de no gastar.",
+      "tecnica_visual": "Animación de interfaz de redes sociales y borrado de post."
+    },
+    {
+      "desde_s": 35,
+      "hasta_s": 44,
+      "que_se_ve": "Compra de lavadero de coches para lavar el dinero en 2 años.",
+      "tecnica_visual": "Transición de tiempo ('2 YEARS LATER')."
+    },
+    {
+      "desde_s": 44,
+      "hasta_s": 64,
+      "que_se_ve": "Escáner facial en el aeropuerto y revelación del arresto por el billete de $10.",
+      "tecnica_visual": "Efecto de interfaz de cámara, base de datos y sello 'CAUGHT'."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 32,
+    "segundos_por_plano_medio": 2,
+    "comentario": "Ritmo dinámico constante adaptado al estilo narrativo de storytelling corto."
+  },
+  "momento_wow": {
+    "segundo": 50,
+    "que_pasa": "Se revela que la policía rastreó el número de serie del billete de $10 gastado al inicio."
+  },
+  "cierre": {
+    "tipo": "Final irónico con giro argumental.",
+    "hace_bucle": false,
+    "cta": "Sin CTA explícito."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif gruesa estilo cómic (Impact / Bold Rounded).",
+    "animacion": "Palabra por palabra rebotando en la parte inferior.",
+    "subtitulos": "Subtítulos centrados en amarillo y blanco con borde negro."
+  },
+  "color_y_luz": "Paleta 3D tipo celular/arcade con colores saturados y sombras suaves.",
+  "camara_y_transiciones": [
+    "Cortes directos de alta frecuencia",
+    "Zoom in rápido a expresiones faciales",
+    "Planos de detalle a objetos clave (billete, pantalla, pasaporte)"
+  ],
+  "efectos": [
+    "Partículas de billetes cayendo",
+    "Sello de texto en pantalla 'CAUGHT'",
+    "Efecto de cámara de seguridad con retícula verde",
+    "Interfaz gráfica de base de datos de billetes"
+  ],
+  "graficos_y_datos": "Indicadores en pantalla de '$10 MILLION', '$10,000', listado de números de serie de billetes.",
+  "sonido": {
+    "voz": "Voz masculina narrativa en inglés con tono envolvente.",
+    "musica": "Pista electrónica/misterio de fondo a bajo volumen.",
+    "efectos_sonido": [
+      "Woosh de transiciones",
+      "Sonido de escáner",
+      "Golpe de máquina registradora",
+      "Efecto de cámara de fotos"
+    ],
+    "mezcla": "Voz en off predominante sobre efectos puntuales sincronizados."
+  },
+  "que_lo_hace_premium": [
+    "Estilo gráfico 3D cohesivo y expresivo.",
+    "Diseño de sonido detallado para cada acción.",
+    "Estructura narrativa sin vacíos que mantiene el interés hasta el giro final."
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Subtítulos sincrónicos con resalte por palabra",
+      "como_hacerlo_en_codigo": "Usar la data de tiempos de Whisper/TTS en un array de palabras, aplicando transform: scale() en el frame donde la palabra está activa usando la función interpolate de Remotion."
+    },
+    {
+      "tecnica": "Overlays de texto 3D emergente (Ej: $10 MILLION)",
+      "como_hacerlo_en_codigo": "Combinar spring() de Remotion para el escalado inicial con un componente absoluto en HTML/CSS estilizado con text-shadow profundo."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el formato de 'Historia de error financiero' para explicar el impacto de no declarar pequeños ingresos freelance o comisiones invisibles.",
+  "mecanismo_humor": "giro irónico (el billete de 10 $ que lo delata)",
+  "estilo_visual": "2D stickman + interfaz de cámara de seguridad",
+  "jerga": "inglés",
+  "fecha_ficha": "2026-12-14"
+}

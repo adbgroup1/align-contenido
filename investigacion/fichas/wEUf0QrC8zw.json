@@ -1,0 +1,120 @@
+{
+  "id": "wEUf0QrC8zw",
+  "url": "https://www.youtube.com/shorts/wEUf0QrC8zw",
+  "fuente": "gemini",
+  "modelo": "gemini-3.7-flash",
+  "titulo": "💰 El secreto para hacer crecer tu dinero mientras duermes | Interés compuesto #Shorts #menteanimada",
+  "canal": "Mente Animada",
+  "vistas": 6100,
+  "ratio": 203.3,
+  "duracion_s": 60,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales / Crecimiento financiero / Storytelling",
+  "hook": {
+    "texto_y_visual_0_3s": "Personaje pobre caminando en un mercado medieval mientras el texto resalta: 'El hombre más pobre del pueblo descubrió una regla...'",
+    "tecnica": "Curiosity gap con narrativa de underdog y promesa de riqueza pasiva",
+    "por_que_engancha": "Combina la fantasía aspiracional de ganar dinero durmiendo con una estética de animación accesible y contrastada."
+  },
+  "segundo_gancho": "Leo ahorra metódicamente 10 monedas al mes y sus amigos se burlan de él.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 6,
+      "que_se_ve": "Pobre caminando por mercado medieval, encuentra una moneda.",
+      "tecnica_visual": "Fondos detallados 2.5D con personaje estilo stickman animado superpuesto"
+    },
+    {
+      "desde_s": 6,
+      "hasta_s": 17,
+      "que_se_ve": "Leo contando y apilando monedas en su mesa, guardándolas en un cofre.",
+      "tecnica_visual": "Iluminación volumétrica, partículas flotantes y sincronización de SFX de monedas"
+    },
+    {
+      "desde_s": 17,
+      "hasta_s": 30,
+      "que_se_ve": "Amigos burlándose de él en la plaza del pueblo.",
+      "tecnica_visual": "Animación de personajes secundaria con poses cómicas exageradas"
+    },
+    {
+      "desde_s": 30,
+      "hasta_s": 42,
+      "que_se_ve": "Montaje de paso del tiempo apilando monedas y viendo las ganancias crecer.",
+      "tecnica_visual": "Transición temporal rápida con efectos de brillo y glow"
+    },
+    {
+      "desde_s": 42,
+      "hasta_s": 48,
+      "que_se_ve": "Llegada de la tormenta y crisis, la gente corriendo a las puertas del banco.",
+      "tecnica_visual": "Cambio drástico de paleta de color a tonos fríos y oscuros con lluvia"
+    },
+    {
+      "desde_s": 48,
+      "hasta_s": 60,
+      "que_se_ve": "Leo en su estudio abriendo un libro mientras montones masivos de oro aparecen alrededor.",
+      "tecnica_visual": "Zoom out revelador hacia pilas gigantes de monedas de oro con partículas mágicas"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 16,
+    "segundos_por_plano_medio": 3.75,
+    "comentario": "Ritmo narrativo medido, apoyado en transiciones de montaje de tiempo para mantener la atención."
+  },
+  "momento_wow": {
+    "segundo": 56,
+    "que_pasa": "Zoom out que revela montañas masivas de monedas de oro rodeando a Leo, visualizando el interés compuesto."
+  },
+  "cierre": {
+    "tipo": "Lección de vida / Revelación financiera",
+    "hace_bucle": false,
+    "cta": "Sin CTA explícito, enfocado en retención de historia."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold condensada, bordes negros gruesos",
+    "animacion": "Palabra por palabra con escalado pop y resaltado en color amarillo/rosa",
+    "subtitulos": "Subtítulos centrados en el tercio inferior optimizados para móvil"
+  },
+  "color_y_luz": "Contraste fuerte entre fondos pictóricos cálidos y fondos tormentosos azules durante la crisis; iluminación volumétrica dorada constante.",
+  "camara_y_transiciones": [
+    "Cortes directos al ritmo del guion",
+    "Zoom out cinemático para revelaciones de escala",
+    "Panorámicas laterales siguiendo movimiento de personajes"
+  ],
+  "efectos": [
+    "Partículas de polvo dorado en suspensión",
+    "Resplandores y glows en monedas",
+    "Efecto de lluvia y niebla oscura"
+  ],
+  "graficos_y_datos": "Metáfora visual de pilas de monedas crecientes en lugar de gráficos cuantitativos tradicionales.",
+  "sonido": {
+    "voz": "Voz masculina narrativa, tono de cuento/fábula envolvente",
+    "musica": "Banda sonora orquestal de corte medieval/misterioso que sube en tono heroico",
+    "efectos_sonido": [
+      "Tintineo metálico de monedas",
+      "Risas exageradas",
+      "Trueno y viento de tormenta",
+      "Apertura de cofre"
+    ],
+    "mezcla": "Voz prominente al centro, SFX bien paneados y música de fondo con sidechain sutil."
+  },
+  "que_lo_hace_premium": [
+    "Contraste intencional entre personaje minimalista (estilo meme/stickman) y fondos hiperdetallados estilo pintura digital",
+    "Diseño sonoro orgánico que refuerza cada interacción con dinero",
+    "Narrativa arquetípica de fábula aplicada a conceptos financieros reales"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Aparición progresiva de monedas con física elástica",
+      "como_hacerlo_en_codigo": "Mapear un array de monedas usando spring({frame, fps, delay: index * 3}) aplicando transform: translateY(interpolate(...)) con rebote."
+    },
+    {
+      "tecnica": "Partículas de brillo flotantes (dust motes)",
+      "como_hacerlo_en_codigo": "Generar N partículas con posiciones iniciales pseudoaleatorias y animar opacidad y transform con ruido Perlin o senos según frame."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar una parábola de inversión similar usando un personaje minimalista vectorizado sobre fondos temáticos para explicar el costo de oportunidad o el interés compuesto en apps financieras.",
+  "mecanismo_humor": "ninguno (fábula: el burlado que gana)",
+  "estilo_visual": "2D ilustrado, fábula medieval",
+  "jerga": "neutro",
+  "fecha_ficha": "2026-12-14"
+}

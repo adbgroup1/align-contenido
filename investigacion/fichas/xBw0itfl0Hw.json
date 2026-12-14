@@ -1,0 +1,120 @@
+{
+  "id": "xBw0itfl0Hw",
+  "url": "https://www.youtube.com/shorts/xBw0itfl0Hw",
+  "fuente": "gemini",
+  "modelo": "gemini-3.7-flash",
+  "titulo": "¿Adónde se fue el AGUINALDO en 10 minutos? 💸😭🇵🇾 #shorts",
+  "canal": "Chori007",
+  "vistas": 1079,
+  "ratio": 20.4,
+  "duracion_s": 30.6,
+  "formato": "otro",
+  "nicho": "Finanzas personales / Humor",
+  "hook": {
+    "texto_y_visual_0_3s": "Billetes saliendo de una cartera con el texto '¿ADÓNDE?' y locución '¿Adónde se fue el aguinaldo?'",
+    "tecnica": "Pregunta de dolor universal con metáfora visual inmediata",
+    "por_que_engancha": "Toca una frustración financiera compartida a final de año con humor visual."
+  },
+  "segundo_gancho": "Aparición de 'AGUINALDO' con pila de billetes que empieza a consumirse por gastos.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Billetes vuelan de una cartera frente a fondo rayado de colores.",
+      "tecnica_visual": "Emisión de partículas 2D hacia arriba con rotación aleatoria."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 8,
+      "que_se_ve": "Personaje sonriente cobrando y contando una pila creciente de billetes.",
+      "tecnica_visual": "Acumulación progresiva de capas SVG en eje Y."
+    },
+    {
+      "desde_s": 8,
+      "hasta_s": 13,
+      "que_se_ve": "Personaje achicado en esquina; listas de cuotas consumiendo billetes.",
+      "tecnica_visual": "Desplazamiento vertical de ítems (tarjeta, heladera, regalo) absorbiendo dinero."
+    },
+    {
+      "desde_s": 13,
+      "hasta_s": 18,
+      "que_se_ve": "Mesa con sidra, pan dulce y asado absorbiendo más billetes.",
+      "tecnica_visual": "Entrada con rebote de elementos gastronómicos navideños."
+    },
+    {
+      "desde_s": 18,
+      "hasta_s": 23,
+      "que_se_ve": "Hombre con una sola moneda; perro Firulais se la roba corriendo.",
+      "tecnica_visual": "Animación de paseo lateral rápida y cambio de expresión facial."
+    },
+    {
+      "desde_s": 23,
+      "hasta_s": 30.6,
+      "que_se_ve": "Pantalla final con CTA de suscripción y pregunta interactiva.",
+      "tecnica_visual": "Botón interactivo simulado con estado toggle y moneda rotando."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 6,
+    "segundos_por_plano_medio": 5.1,
+    "comentario": "Ritmo ágil y sincopado al compás de la enumeración de gastos típicos."
+  },
+  "momento_wow": {
+    "segundo": 20,
+    "que_pasa": "El perro Firulais se lleva corriendo la última moneda restante."
+  },
+  "cierre": {
+    "tipo": "Pregunta de debate a la comunidad + CTA animado",
+    "hace_bucle": false,
+    "cta": "Suscribite para ver qué pasa"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif redondeada, negrita, con trazo negro grueso estilo cómic.",
+    "animacion": "Pop con escala (spring) al nombrarse cada concepto.",
+    "subtitulos": "Subtítulos centrados en amarillo con borde negro sincronizados por frase."
+  },
+  "color_y_luz": "Paleta plana estilo cartoon con colores pastel saturados en franjas de fondo.",
+  "camara_y_transiciones": [
+    "Cámara frontal estática tipo viñeta",
+    "Cortes directos por cambio de plano temático",
+    "Wipe rápido hacia la pantalla final"
+  ],
+  "efectos": [
+    "Bouncing en objetos que caen",
+    "Trazo vectorial dinámico",
+    "Animación de ojos y boca por reemplazo de sprites"
+  ],
+  "graficos_y_datos": "Pila de billetes y lista vertical de pagos como metáfora de flujo de caja negativo.",
+  "sonido": {
+    "voz": "Voz masculina expresiva, tono humorístico y narrativo latinoamericano.",
+    "musica": "Tema cómico animado en pizzicato y vientos ligeros.",
+    "efectos_sonido": [
+      "Whoosh de billetes",
+      "Pop de ítems",
+      "Campana / tintineo de moneda",
+      "Click de botón"
+    ],
+    "mezcla": "Voz al frente bien comprimida con música de fondo sutil."
+  },
+  "que_lo_hace_premium": [
+    "Sincronía exacta entre audio, aparición de props y subtítulos",
+    "Expresividad y timing cómico bien medido",
+    "Consistencia visual en el estilo de ilustración vectorial"
+  ],
+  "nota_calidad_visual_1_10": 6,
+  "recetas_remotion": [
+    {
+      "tecnica": "Pila de billetes incremental",
+      "como_hacerlo_en_codigo": "Mapear un array con length interpolado por useCurrentFrame(), apilando SVGs con translateY(-index * 4) y scale pop con spring()."
+    },
+    {
+      "tecnica": "Desaparición de billetes hacia categorías de gasto",
+      "como_hacerlo_en_codigo": "Animar translateY y opacity del billete hacia el componente de gasto usando interpolate(frame, [start, end], [0, -200], { extrapolateRight: 'clamp' })."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el concepto a 'A dónde se va tu sueldo los primeros 5 días del mes', animando gastos fijos (alquiler, suscripciones, comida) devorando una barra de progreso salarial.",
+  "mecanismo_humor": "exageración + remate visual (el perro se lleva la última moneda)",
+  "estilo_visual": "2D objetos/billetes que se escapan",
+  "jerga": "Paraguay: «suscribite» (voseo)",
+  "fecha_ficha": "2026-12-14"
+}

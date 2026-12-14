@@ -1,0 +1,132 @@
+{
+  "id": "26O-sl7DT3k",
+  "url": "https://www.youtube.com/shorts/26O-sl7DT3k",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "Tipos de PERSONAS ABRIENDO los REGALOS de NAVIDAD🎁🤣",
+  "canal": "Ani Cat",
+  "vistas": 3673730,
+  "ratio": 0.2,
+  "duracion_s": 85,
+  "formato": "cara + gráficos",
+  "nicho": "Comedia / Entretenimiento familiar",
+  "hook": {
+    "texto_y_visual_0_3s": "Tres creadores frente a un árbol de Navidad gritando 'Tipos de personas abriendo regalos de Navidad' con cartel flotante.",
+    "tecnica": "Planteamiento directo de formato lista con energía vocal alta y tipografía llamativa.",
+    "por_que_engancha": "Genera curiosidad inmediata por categorización humorística y empatía temática."
+  },
+  "segundo_gancho": "Aparición de la placa rosa 'EL DESESPERADO' a los 0:03 con corte rápido a la acción acelerada.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3.5,
+      "que_se_ve": "Presentación grupal del tema con texto superior.",
+      "tecnica_visual": "Plano frontal dinámico con texto pop-up centrado."
+    },
+    {
+      "desde_s": 3.5,
+      "hasta_s": 12.8,
+      "que_se_ve": "Sketch 'El Desesperado': abre el regalo con violencia y celebra.",
+      "tecnica_visual": "Signos de interrogación flotantes, líneas de impacto anime rosa."
+    },
+    {
+      "desde_s": 12.8,
+      "hasta_s": 28.6,
+      "que_se_ve": "Sketch 'El que siempre quiere más': acumula regalos sin parar.",
+      "tecnica_visual": "Efecto de rayos de choque y acumulación rápida de objetos en pantalla."
+    },
+    {
+      "desde_s": 28.6,
+      "hasta_s": 41,
+      "que_se_ve": "Sketch 'El que intenta adivinar': agita el paquete y suposiciones absurdas.",
+      "tecnica_visual": "Interrogaciones flotantes y zoom punch al clímax."
+    },
+    {
+      "desde_s": 41,
+      "hasta_s": 52.8,
+      "que_se_ve": "Sketch 'El Grosero': rechaza el regalo despectivamente.",
+      "tecnica_visual": "Cortes de salto (jump cuts) y gesto de desdén a cámara."
+    },
+    {
+      "desde_s": 52.8,
+      "hasta_s": 70.5,
+      "que_se_ve": "Sketch 'El Delicado': intenta conservar el envoltorio y falla.",
+      "tecnica_visual": "Cámara lenta simulada con gestos lentos y rotura abrupta."
+    },
+    {
+      "desde_s": 70.5,
+      "hasta_s": 81.8,
+      "que_se_ve": "Sketch 'El Competitivo': compara y envidia el regalo ajeno.",
+      "tecnica_visual": "Líneas de velocidad radiales y plano enfatizado."
+    },
+    {
+      "desde_s": 81.8,
+      "hasta_s": 85,
+      "que_se_ve": "Llamada a la acción con micrófono en miniatura.",
+      "tecnica_visual": "Texto dinámico con rebote y cierre interactivo."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 26,
+    "segundos_por_plano_medio": 3.2,
+    "comentario": "Ritmo ágil y segmentado por micro-historias que reinician la atención cada 10-15 segundos."
+  },
+  "momento_wow": {
+    "segundo": 24,
+    "que_pasa": "Aparición frenética de regalos cayendo uno tras otro llenando el encuadre."
+  },
+  "cierre": {
+    "tipo": "Llamada a comentar directa (CTA)",
+    "hace_bucle": false,
+    "cta": "Comenta cuál eres tú sin trampa"
+  },
+  "tipografia": {
+    "estilo": "Bubble font infantil, blanca con borde negro grueso y sombras contrastadas.",
+    "animacion": "Entrada en escala (bounce/pop-in) y sacudidas breves.",
+    "subtitulos": "No usa subtitulado continuo; sólo etiquetas de categorías y palabras clave."
+  },
+  "color_y_luz": "Gama festiva y saturada (rosas, rojos, verdes) con iluminación frontal uniforme y brillante.",
+  "camara_y_transiciones": [
+    "Cortes directos entre sketches",
+    "Transición mediante pantalla gráfica rosa completa",
+    "Zoom-ins rápidos en momentos cómicos"
+  ],
+  "efectos": [
+    "Action lines / líneas de impacto de manga en color fucsia",
+    "Emojis e iconos gráficos flotantes (signos de interrogación)",
+    "Efectos de destello en aperturas"
+  ],
+  "graficos_y_datos": "Rótulos tipográficos tipo cartela identificativa para estructurar el contenido en secciones.",
+  "sonido": {
+    "voz": "Sobreactuada, expresiva y enérgica en primer plano.",
+    "musica": "Villancico pop rítmico de fondo constante.",
+    "efectos_sonido": [
+      "Whooshes cómicos",
+      "Risas",
+      "Campanillas navideñas",
+      "Rasgados de papel"
+    ],
+    "mezcla": "Voces al frente con música comprimida de soporte para no enmascarar diálogos."
+  },
+  "que_lo_hace_premium": [
+    "Consistencia de identidad visual en overlays rosa temáticos",
+    "Uso de overlays gráficos para enfatizar remates cómicos",
+    "Estructura episódica altamente predecible pero adictiva"
+  ],
+  "nota_calidad_visual_1_10": 7,
+  "recetas_remotion": [
+    {
+      "tecnica": "Líneas de impacto anime (Speedlines)",
+      "como_hacerlo_en_codigo": "Crear un SVG centrado con `polygon` en abanico rotados con `interpolate(frame, [0, 5], [0, 360])` y parpadeo de opacidad con `frame % 2 === 0`."
+    },
+    {
+      "tecnica": "Placas de título con animación elástica (Spring Pop-in)",
+      "como_hacerlo_en_codigo": "Usar `spring({ frame, fps, config: { damping: 12, stiffness: 200 } })` mapeado a `transform: scale(s)` sobre un div absoluto centrado."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el formato a 'Tipos de inversores abriendo su app bancaria': El Frugal, El Cripto-Desesperado, El que intenta adivinar el mercado y El que nunca está conforme.",
+  "mecanismo_humor": "identificación + personaje tipo (tipos de personas)",
+  "estilo_visual": "cara + gráficos (fuera de ALIGN); lista de arquetipos",
+  "jerga": "México, neutra; sin jerga marcada",
+  "fecha_ficha": "2026-12-14"
+}

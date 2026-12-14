@@ -1,0 +1,99 @@
+{
+  "id": "nG2XYKavPEs",
+  "url": "https://www.youtube.com/shorts/nG2XYKavPEs",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "Cuando tu tío te pregunta en la posada 😼🎄 #shorts",
+  "canal": "Funny Viral IA",
+  "vistas": 5780,
+  "ratio": 165.1,
+  "duracion_s": 11,
+  "formato": "otro",
+  "nicho": "Humor / Memes de IA",
+  "hook": {
+    "texto_y_visual_0_3s": "Gato naranja anciano con guayabera y lentes preguntando: '¿Y tú para cuándo te casas, mija?'",
+    "tecnica": "Relatabilidad cultural inmediata combinada con el absurdo visual de gatos humanizados por IA",
+    "por_que_engancha": "Activa un meme familiar universal (el tío incómodo en fiestas) en un formato visualmente llamativo y cómico"
+  },
+  "segundo_gancho": "Corte al gato joven que responde con un contraataque sarcástico: '¿Y usted para cuándo deja de tirar los vasos, tío?'",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3.5,
+      "que_se_ve": "Gato 'tío' con guayabera y vaso de ponche hablando a cámara con subtítulos centrales.",
+      "tecnica_visual": "Generación de video por IA con lip-sync y ambientación festiva detallada."
+    },
+    {
+      "desde_s": 3.5,
+      "hasta_s": 6.5,
+      "que_se_ve": "Plano y contraplano del gato joven con suéter navideño respondiendo la provocación.",
+      "tecnica_visual": "Corte de montaje dramático tipo sitcom, manteniendo consistencia visual de IA."
+    },
+    {
+      "desde_s": 6.5,
+      "hasta_s": 11,
+      "que_se_ve": "Regreso al tío gato; silencio incómodo, mirada desafiante y empuja el vaso de la mesa con la pata.",
+      "tecnica_visual": "Remate visual (punchline de comportamiento felino clásico) sincronizado con SFX."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 2,
+    "segundos_por_plano_medio": 3.6,
+    "comentario": "Estructura clásica de comedia: planteamiento, remate verbal y remate físico con pausas dramáticas bien medidas."
+  },
+  "momento_wow": {
+    "segundo": 9.5,
+    "que_pasa": "El gato tira deliberadamente el vaso con la pata manteniendo contacto visual."
+  },
+  "cierre": {
+    "tipo": "Remate cómico abrupto",
+    "hace_bucle": false,
+    "cta": "Ninguno implícito"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif redondeada y bold, blanca con sombra negra pronunciada",
+    "animacion": "Aparición estática por bloque de diálogo",
+    "subtitulos": "Centrados en el tercio inferior/medio, legibles sobre fondos complejos"
+  },
+  "color_y_luz": "Iluminación cálida nocturna de verbena/posada, con luces festivas de fondo y guirnaldas coloridas.",
+  "camara_y_transiciones": [
+    "Corte directo (campo y contracampo)",
+    "Cámaras estáticas tipo plano medio con ligero movimiento orgánico"
+  ],
+  "efectos": [
+    "Generación de video e interpolación de movimiento por IA",
+    "Lip-sync automatizado",
+    "Desenfoque de profundidad de campo (bokeh)"
+  ],
+  "graficos_y_datos": "Ninguno, narrativa enteramente visual/cinematográfica.",
+  "sonido": {
+    "voz": "Doblaje cómico en español neutro/mexicano (voz madura rasposa vs voz joven)",
+    "musica": "Música navideña tradicional de fondo a bajo volumen",
+    "efectos_sonido": [
+      "SFX de vaso golpeando la mesa y cayendo",
+      "Murmullo festivo de fondo"
+    ],
+    "mezcla": "Voces al frente con eco natural de exterior, balance adecuado con música y efectos"
+  },
+  "que_lo_hace_premium": [
+    "Consistencia estética en los personajes generados por IA",
+    "Expresiones faciales y sincronización labial convincente",
+    "Punchline físico que explota la naturaleza felina en un contexto humano"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Estructura de diálogo en plano/contraplano",
+      "como_hacerlo_en_codigo": "Alternar componentes de video o secuencias `<Sequence>` según marcas de tiempo del audio (`from`, `durationInFrames`), activando subtítulos correspondientes mediante un array de objetos con `startFrame` y `text`."
+    },
+    {
+      "tecnica": "Subtítulos centrados con reborde marcado",
+      "como_hacerlo_en_codigo": "Renderizar texto con CSS: `text-shadow: -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000;` para asegurar legibilidad total sin caja de fondo."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el meme a finanzas familiares en cenas navideñas: el tío preguntando '¿Y tú para cuándo compras casa, mija?' y la respuesta: '¿Y usted para cuándo deja de gastar el aguinaldo en tandas, tío?' seguido de un gráfico rápido de inflación vs rendimiento.",
+  "mecanismo_humor": "identificación (el tío de la posada) + remate visual del gato",
+  "estilo_visual": "IA con animales humanizados, doblaje",
+  "jerga": "México/neutro: «mija» (natural)",
+  "fecha_ficha": "2026-12-14"
+}

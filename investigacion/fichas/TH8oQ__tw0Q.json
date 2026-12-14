@@ -1,0 +1,120 @@
+{
+  "id": "TH8oQ__tw0Q",
+  "url": "https://www.youtube.com/shorts/TH8oQ__tw0Q",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "Él puso el triple… y ELLA ganó 🤯#shorts #interéscompuesto #finanzaspersonales #invertir #dinero",
+  "canal": "Letra Pequeña Consejos",
+  "vistas": 848,
+  "ratio": 53,
+  "duracion_s": 52,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales e inversión",
+  "hook": {
+    "texto_y_visual_0_3s": "Él invirtió el triple que ella y ella acabó con más dinero.",
+    "tecnica": "Paradoja inicial",
+    "por_que_engancha": "Plantea un resultado antiintuitivo que genera curiosidad inmediata."
+  },
+  "segundo_gancho": "¿Cómo es posible? (0:06)",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 6,
+      "que_se_ve": "Presentación de Ana y Leo con bolsas de dinero y la paradoja.",
+      "tecnica_visual": "Personajes 2D con texto pop-in y fondos dinámicos radiales."
+    },
+    {
+      "desde_s": 6,
+      "hasta_s": 16,
+      "que_se_ve": "Estrategia de Ana: aporta de los 25 a los 35 años y para.",
+      "tecnica_visual": "Animación de hucha, monedas cayendo y contador de edad."
+    },
+    {
+      "desde_s": 16,
+      "hasta_s": 25,
+      "que_se_ve": "Estrategia de Leo: empieza a los 35 e invierte 30 años seguidos.",
+      "tecnica_visual": "Calendario en avance rápido y personaje sudando."
+    },
+    {
+      "desde_s": 25,
+      "hasta_s": 34,
+      "que_se_ve": "Resultado a los 65 años mediante gráfica de líneas.",
+      "tecnica_visual": "Gráfica exponencial animada en SVG con avance temporal."
+    },
+    {
+      "desde_s": 35,
+      "hasta_s": 46,
+      "que_se_ve": "Explicación del interés compuesto como bola de nieve.",
+      "tecnica_visual": "Cofre con monedas y metáfora de bola de nieve rodando."
+    },
+    {
+      "desde_s": 47,
+      "hasta_s": 52,
+      "que_se_ve": "Llamada a la acción interactiva con botones Ana vs Leo.",
+      "tecnica_visual": "Botones tipo encuesta con cursor animado."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 18,
+    "segundos_por_plano_medio": 2.8,
+    "comentario": "Dinámico con cambios de color de fondo según personaje y estado."
+  },
+  "momento_wow": {
+    "segundo": 27,
+    "que_pasa": "La curva del gráfico de Ana supera a la de Leo exponencialmente."
+  },
+  "cierre": {
+    "tipo": "Pregunta a la audiencia",
+    "hace_bucle": false,
+    "cta": "Coméntalo en comentarios"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold con borde negro grueso (estilo gamer/social).",
+    "animacion": "Pop/scale al aparecer palabras clave.",
+    "subtitulos": "Grandes, amarillo/blanco en la parte inferior."
+  },
+  "color_y_luz": "Fondos radiales de alto contraste alternando azul (Leo), naranja (Ana), verde y morado.",
+  "camara_y_transiciones": [
+    "Zoom-in rápido",
+    "Barridos de color",
+    "Cortes directos por evento"
+  ],
+  "efectos": [
+    "Confeti",
+    "Partículas de brillo",
+    "Efecto bola de nieve rodando"
+  ],
+  "graficos_y_datos": "Gráfica exponencial SVG, contadores numéricos de euros y años.",
+  "sonido": {
+    "voz": "Voz en off sintética/locutor dinámica y enérgica en español.",
+    "musica": "Track synth-pop uptempo de fondo.",
+    "efectos_sonido": [
+      "Pops de texto",
+      "Ching de monedas",
+      "Whoosh de transición",
+      "Celebración/confeti"
+    ],
+    "mezcla": "Voz al frente, música baja constante y SFX enfatizando acciones visuales."
+  },
+  "que_lo_hace_premium": [
+    "Estilo visual consistente en personajes y tipografía",
+    "Uso efectivo del color como código de identidad para personajes",
+    "Gráficos explicativos claros y animados"
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Gráfica exponencial animada",
+      "como_hacerlo_en_codigo": "Animar `strokeDashoffset` de un `<path>` SVG usando `spring()` de Remotion."
+    },
+    {
+      "tecnica": "Lluvia de monedas continua",
+      "como_hacerlo_en_codigo": "Mapear un array de monedas con `interpolate(frame, [start, end], [y0, y1])` y desfases temporales."
+    }
+  ],
+  "idea_para_ALIGN": "Aplicar esta estructura de paradoja visual para comparar inversión pasiva vs. trading activo.",
+  "mecanismo_humor": "ninguno (paradoja)",
+  "estilo_visual": "gráfica + personajes 2D",
+  "jerga": "neutro (voz sintética)",
+  "fecha_ficha": "2026-12-14"
+}

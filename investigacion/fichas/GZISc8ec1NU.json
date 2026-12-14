@@ -1,0 +1,127 @@
+{
+  "id": "GZISc8ec1NU",
+  "url": "https://www.youtube.com/shorts/GZISc8ec1NU",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "What If You Bought Every House Except ONE? #shorts  #story  #animation #money  #viralshorts",
+  "canal": "REALITYexe",
+  "vistas": 26748,
+  "ratio": 424.6,
+  "duracion_s": 56,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales y bienes raíces",
+  "hook": {
+    "texto_y_visual_0_3s": "¿Qué pasaría si compras todas las casas de una calle menos una?",
+    "tecnica": "Pregunta contrafactual con vista aérea 2D estilo juego",
+    "por_que_engancha": "Plantea un dilema extremo de negocios que genera curiosidad inmediata."
+  },
+  "segundo_gancho": "El vecino rechaza ofertas millonarias obligando a construir un centro comercial.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Vista aérea del vecindario destacando una casa roja.",
+      "tecnica_visual": "Zoom in interactivo de mapa simulación."
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 12,
+      "que_se_ve": "Compra masiva de propiedades por el personaje.",
+      "tecnica_visual": "Animación de sellos 'SOLD' y billetes cayendo."
+    },
+    {
+      "desde_s": 13,
+      "hasta_s": 22,
+      "que_se_ve": "Rechazo de ofertas de 1M$ y 5M$ por el anciano.",
+      "tecnica_visual": "Expresiones de personajes y stacks de dinero."
+    },
+    {
+      "desde_s": 23,
+      "hasta_s": 28,
+      "que_se_ve": "Construcción del Mega Mall rodeando la casa.",
+      "tecnica_visual": "Efecto de humo y cambio rápido de estructuras."
+    },
+    {
+      "desde_s": 29,
+      "hasta_s": 40,
+      "que_se_ve": "El anciano monetiza el paso de gente vendiendo café.",
+      "tecnica_visual": "Icono de idea y lluvia constante de billetes."
+    },
+    {
+      "desde_s": 41,
+      "hasta_s": 50,
+      "que_se_ve": "Oferta de 20M$ y presentación del contrato.",
+      "tecnica_visual": "Torre gigante de dinero y zoom al documento."
+    },
+    {
+      "desde_s": 51,
+      "hasta_s": 56,
+      "que_se_ve": "Giro final: el comprador pierde sus bienes.",
+      "tecnica_visual": "Plano general de la propiedad y personaje triste."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 18,
+    "segundos_por_plano_medio": 3.1,
+    "comentario": "Ritmo constante con cambios de plano cada 2-4 segundos sincronizados con la voz."
+  },
+  "momento_wow": {
+    "segundo": 24,
+    "que_pasa": "Transformación instantánea del vecindario en un Mega Mall mediante nubes de humo."
+  },
+  "cierre": {
+    "tipo": "Giro irónico",
+    "hace_bucle": false,
+    "cta": "Sin CTA explícito"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif en negrita con borde negro",
+    "animacion": "Aparición palabra a palabra con rebote (pop)",
+    "subtitulos": "Texto inferior resaltado en amarillo y blanco"
+  },
+  "color_y_luz": "Paleta ilustrada limpia, colores saturados de alto contraste sin sombras complejas.",
+  "camara_y_transiciones": [
+    "Zoom in/out rápido",
+    "Desplazamiento vertical de cámara",
+    "Cortes directos de escena"
+  ],
+  "efectos": [
+    "Lluvia de billetes",
+    "Partículas de humo para construcciones",
+    "Pop-ups de dinero y señales",
+    "Bombilla de idea brillante"
+  ],
+  "graficos_y_datos": "Contadores visuales de dinero ($1M, $5M, $20M) y mapa interactivo.",
+  "sonido": {
+    "voz": "Narración enérgica y articulada",
+    "musica": "Pista instrumental alegre de fondo",
+    "efectos_sonido": [
+      "Caja registradora/monedas",
+      "Efecto pop visual",
+      "Murmullo de multitud",
+      "Golpe seco de puerta"
+    ],
+    "mezcla": "Voz principal en primer plano con SFX marcando acciones clave"
+  },
+  "que_lo_hace_premium": [
+    "Diseño de personajes e ilustración 2D coherente",
+    "Transiciones fluidas entre mapas y planos de personajes",
+    "Narrativa de alta retención basada en paradojas económicas"
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Billetes cayendo",
+      "como_hacerlo_en_codigo": "Renderizar lista de `<Img>` animando `translateY` con `interpolate(frame, ...)` y rotaciones aleatorias."
+    },
+    {
+      "tecnica": "Subtítulos emergentes",
+      "como_hacerlo_en_codigo": "Map de palabras asociadas a timestamps usando `spring()` para el escalado inicial de cada palabra."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar conceptos de monopolios o retención de activos inmobiliarios con casos reales animados.",
+  "mecanismo_humor": "lógica absurda + giro irónico (el vecino que no vende)",
+  "estilo_visual": "2D vista aérea tipo juego",
+  "jerga": "inglés",
+  "fecha_ficha": "2026-12-14"
+}

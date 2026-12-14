@@ -91,6 +91,28 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 14 dic (Investigación, ronda nocturna: 25 fichas de Gemini)
+- **H72 · El interés compuesto como fábula del burlado:** un P1 de interés compuesto contado como **revancha** (al que
+  ahorra o invierte poco se le ríen; al final el zoom out lo deja junto a una montaña de dinero) o con **paradoja en el
+  gancho** («él puso el triple y ella ganó») retiene y se guarda más que nuestros P1 explicativos (CETES 141) y que el split
+  A/B sin conflicto (W49-33). Fuera, 5 cuentas vistas por Gemini, 4 en español: Mente Animada r 203 (`wEUf0QrC8zw`), Reels al
+  Toque r 312 (`7kUf1e27ZYg`), Banco Papá r 108 (`BkobZIrEsiM`), Letra Pequeña r 53 (`TH8oQ__tw0Q`) y VikashKumar 592 mil,
+  r 333 (`Mg7Ik6N4RuI`, los compañeros se burlan del que elige la rupia). **Probar:** «Se reían de ella por invertir 50
+  dólares al mes» (Ana a los 22 contra Leo a los 32 con el triple; cifras hipotéticas, dichas como tal), 8 piezas, Alain
+  narra o 2D con personajes, remate con la montaña (técnica 17). Métrica: % que pasa de 3 s, tiempo visto, guardados por
+  1.000 vistas. Cruza con H62 y H65. RADAR #4.
+- **Refuerzo H38/H57 («¿Y si…?» con dinero, RADAR #1):** 6 cuentas nuevas esta noche, todas G: `ZzHngSy_Syo` 627 mil
+  (r 1.116), `GEe4b1NE4Ok` r 546 (la inflación como remate), `Dzyp7zJ5qhc` r 492 y `GZISc8ec1NU` r 425 (REALITYexe, 2 de 2,
+  «¿y si compraras todos los…?»), `ZsIRDa9cHio` r 245, `Jb-br0Cqnfs` r 131, más `KxDyRT3Q6zw` 9,2 M. Ya son 14 cuentas. La
+  variante con **giro macro** («¿y si a todos nos dieran el doble de aguinaldo?» → inflación) cubre el P2 que pide Alain.
+- **Refuerzo H69 (estafa por dentro, RADAR #3):** +2 cuentas G: Mapanomics «la mina salada» r 637 (`eyjjaajxWV4`) y Jacob's
+  Clips «esconder 10 millones» r 1.116 (`ZzHngSy_Syo`). Ya son 6.
+- **Refuerzo H70 (CTA a una persona concreta):** Tito Money cierra con «mándaselo al patrocinador de tu grupo»
+  (`zHlpu9WeBzc`, r 69). Ya son 2 cuentas con ese CTA.
+- **Indicio (sin hipótesis aún): saldo que se vacía en tiempo real** (RADAR #5): 5 cuentas en español con reloj + saldo
+  que baja (`863TK6VXKzQ` r 1.373, `xVKgOcYlHJE`, `zHlpu9WeBzc`, `xBw0itfl0Hw`, `1lkVKEMNGMk`). Es la siguiente variación de
+  La Calcu para el 20 dic (aguinaldo minuto a minuto), en 2D y no en `objetos`. Cuenta dentro de H57 (tope 2 variaciones).
+
 ### Abiertas el 13 dic (Semana, tanda 2)
 - **H71 · La misma euforia en tres épocas:** un tema de inversión contado como **flashback con el mismo personaje en
   varias épocas** (1637, 2000, 2026, repitiendo la misma frase) retiene más (% que pasa de 3 s, tiempo visto) que

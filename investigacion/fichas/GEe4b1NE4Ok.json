@@ -1,0 +1,125 @@
+{
+  "id": "GEe4b1NE4Ok",
+  "url": "https://www.youtube.com/shorts/GEe4b1NE4Ok",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "What If Every Step You Took Paid You $1? 👟💵",
+  "canal": "Milo What If Stories",
+  "vistas": 27862,
+  "ratio": 546.3,
+  "duracion_s": 24,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas hipotéticas y economía",
+  "hook": {
+    "texto_y_visual_0_3s": "¿Qué pasaría si cada paso te pagara $1? Personaje caminando con contador de dinero aumentando.",
+    "tecnica": "Pregunta contrafactual con recompensa visual instantánea",
+    "por_que_engancha": "Genera curiosidad sobre un escenario ideal y muestra dinero aumentando en tiempo real."
+  },
+  "segundo_gancho": "Demostración del impacto global: 5,000 pasos al día equivalen a $5,000 diarios.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Personaje caminando en casa; cada paso genera +$1 flotante.",
+      "tecnica_visual": "UI tipo juego en top bar y texto flotante animado."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 6,
+      "que_se_ve": "Caminata corta a la nevera ganando $12 con efecto de dinero cayendo.",
+      "tecnica_visual": "Zoom out y lluvia de billetes en 2D."
+    },
+    {
+      "desde_s": 6,
+      "hasta_s": 9,
+      "que_se_ve": "Extrapolación a nivel nacional: 5,000 pasos/día = $5,000.",
+      "tecnica_visual": "Transición de fondo a vista de vecindario urbano."
+    },
+    {
+      "desde_s": 9,
+      "hasta_s": 13,
+      "que_se_ve": "Consecuencias sociales: nadie usa coches ni ascensores, paseadores de perros millonarios.",
+      "tecnica_visual": "Animación de multitud en escaleras y paseador con muchos perros."
+    },
+    {
+      "desde_s": 13,
+      "hasta_s": 16,
+      "que_se_ve": "Bebé da su primer paso y gana dinero inmediatamente.",
+      "tecnica_visual": "Corte a escena interior con escala de personajes."
+    },
+    {
+      "desde_s": 16,
+      "hasta_s": 21,
+      "que_se_ve": "Hiperinflación: una hamburguesa sube de precio a $5,000.",
+      "tecnica_visual": "Cartel de precio con flecha roja de subida acelerada."
+    },
+    {
+      "desde_s": 21,
+      "hasta_s": 24,
+      "que_se_ve": "Al personaje le faltan 50 pasos y sale corriendo a caminarlos.",
+      "tecnica_visual": "Animación de carrera rápida y salida de encuadre."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 7,
+    "segundos_por_plano_medio": 3.4,
+    "comentario": "Frenético y continuo, adaptado al ritmo de la narración."
+  },
+  "momento_wow": {
+    "segundo": 18,
+    "que_pasa": "Giro narrativo donde la hiperinflación encarece la hamburguesa a $5,000."
+  },
+  "cierre": {
+    "tipo": "Humorístico",
+    "hace_bucle": false,
+    "cta": "Ninguno"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold en amarillo y blanco con borde negro",
+    "animacion": "Pop-in palabra por palabra",
+    "subtitulos": "Destacados al centro inferior en amarillo"
+  },
+  "color_y_luz": "Paleta de colores planos saturados estilo cartoon vector con contraste alto.",
+  "camara_y_transiciones": [
+    "Cortes directos rápidos",
+    "Zooms in/out de choque",
+    "Panoramica vertical en escaleras"
+  ],
+  "efectos": [
+    "Partículas de billetes cayendo",
+    "Textos flotantes con `+$1`",
+    "Indicador de precio animado con flecha de inflación"
+  ],
+  "graficos_y_datos": "Barra superior de UI estilizada como videojuego mostrando el saldo acumulado.",
+  "sonido": {
+    "voz": "Narración masculina en inglés alegre y enérgica",
+    "musica": "Pista electrónica upbeat de fondo",
+    "efectos_sonido": [
+      "Ka-ching de caja registradora",
+      "Pasos cartoon",
+      "Pop de texto"
+    ],
+    "mezcla": "Voz al frente con efectos marcados y música secundaria."
+  },
+  "que_lo_hace_premium": [
+    "Estilo gráfico limpio y coherente",
+    "Sincronización impecable entre animación, audio y UI",
+    "Giro narrativo ágil sobre conceptos económicos"
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "UI de contador e incremento `+$1`",
+      "como_hacerlo_en_codigo": "Uso de `spring()` para escalar la barra superior y mapeo de `useCurrentFrame()` para desplazar verticalmente la opacidad del texto `+$1`."
+    },
+    {
+      "tecnica": "Lluvia de billetes en 2D",
+      "como_hacerlo_en_codigo": "Array de partículas instanciadas con posiciones Y calculadas por frame mediante `interpolate()` y rotación aleatoria."
+    }
+  ],
+  "idea_para_ALIGN": "¿Qué pasaría si tu dinero se multiplicara por interés compuesto en tiempo real con cada compra no realizada?",
+  "mecanismo_humor": "lógica absurda + giro (la hiperinflación)",
+  "estilo_visual": "2D personaje + contador «+$1»",
+  "jerga": "inglés",
+  "fecha_ficha": "2026-12-14"
+}

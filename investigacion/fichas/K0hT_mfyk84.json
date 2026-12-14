@@ -1,0 +1,109 @@
+{
+  "id": "K0hT_mfyk84",
+  "url": "https://www.youtube.com/shorts/K0hT_mfyk84",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "Posada Navideña #shorts #humor #humorargentino #viral #comic #comedy",
+  "canal": "DERLIS21A",
+  "vistas": 2147881,
+  "ratio": 22.8,
+  "duracion_s": 115,
+  "formato": "cara + gráficos",
+  "nicho": "comedia y reacciones",
+  "hook": {
+    "texto_y_visual_0_3s": "Encabezado 'NO TE RÍAS' con emojis gigantes y presentador advirtiendo 'Uno se ríe, pero escuchen'",
+    "tecnica": "Desafío explícito con gancho de curiosidad auditiva",
+    "por_que_engancha": "Reta psicológicamente al espectador a no reírse ante una situación cómica prometida."
+  },
+  "segundo_gancho": "La presentación del primer premio de la rifa y la expectativa de que el protagonista veterano gane.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 24,
+      "que_se_ve": "Introducción y primer sorteo (pantalla de 60''); gana el empleado nuevo y el protagonista queda frustrado.",
+      "tecnica_visual": "Pantalla dividida tripartita sincronizada con reacción en vivo"
+    },
+    {
+      "desde_s": 24,
+      "hasta_s": 44,
+      "que_se_ve": "Segundo sorteo de motocicleta; gana la de administración mientras el hombre reniega.",
+      "tecnica_visual": "Cortes narrativos de sketches externos combinados con acting"
+    },
+    {
+      "desde_s": 44,
+      "hasta_s": 57,
+      "que_se_ve": "Tercer sorteo de refrigerador; gana gerencia.",
+      "tecnica_visual": "Estructura repetitiva de aumento de frustración cómica"
+    },
+    {
+      "desde_s": 57,
+      "hasta_s": 111,
+      "que_se_ve": "Sorteo de canasta y diálogo resignado con compañero; falsa esperanza.",
+      "tecnica_visual": "Plano medio y sobrehombro en el sketch superior"
+    },
+    {
+      "desde_s": 111,
+      "hasta_s": 115,
+      "que_se_ve": "Último premio vuelve a ganarlo el nuevo; el hombre se desmaya y el presentador estalla en risa.",
+      "tecnica_visual": "Clímax cómico y remate en reacción sincrónica"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 18,
+    "segundos_por_plano_medio": 6.3,
+    "comentario": "Ritmo guiado por el ritmo cómico y la narrativa progresiva de los premios."
+  },
+  "momento_wow": {
+    "segundo": 145,
+    "que_pasa": "El empleado recién ingresado gana el premio mayor por segunda vez consecutiva y el protagonista colapsa."
+  },
+  "cierre": {
+    "tipo": "Remate cómico y risa final del comentarista",
+    "hace_bucle": false,
+    "cta": "Sin llamada a la acción explícita"
+  },
+  "tipografia": {
+    "estilo": "Banner superior en negrita cómica con bordes amarillos y negros",
+    "animacion": "Estática",
+    "subtitulos": "Sin subtítulos integrados dinámicos"
+  },
+  "color_y_luz": "Composición multicolor naturalista sin corrección de color refinada; estética de meme de internet.",
+  "camara_y_transiciones": [
+    "Corte directo entre escenas del sketch",
+    "Composición fija multitira vertical"
+  ],
+  "efectos": [
+    "Split screen de tres paneles",
+    "Emojis animados superpuestos"
+  ],
+  "graficos_y_datos": "Sin infografías ni métricas visuales; apoyo visual basado únicamente en emojis.",
+  "sonido": {
+    "voz": "Voz en off cómica doblada sobre los sketches combinada con comentarios del streamer en directo",
+    "musica": "Música festiva de fondo en el video de la posada",
+    "efectos_sonido": [
+      "Risas en off",
+      "Gritos de sorpresa"
+    ],
+    "mezcla": "Audio superpuesto con micrófono en vivo saturando levemente en risas"
+  },
+  "que_lo_hace_premium": [
+    "Formato altamente viral por empatía situacional",
+    "Ritmo de comedia bien dosificado con remate circular"
+  ],
+  "nota_calidad_visual_1_10": 4,
+  "recetas_remotion": [
+    {
+      "tecnica": "Layout multi-panel responsivo",
+      "como_hacerlo_en_codigo": "Crear un AbsoluteFill con CSS Grid o flex-direction: column; colocar contenedores proporcionales con clips y videos independientes usando <OffthreadVideo> o <Video>."
+    },
+    {
+      "tecnica": "Banner de hook persistente",
+      "como_hacerlo_en_codigo": "Definir un componente Header estático con zIndex superior, texto estilizado con text-shadow y SVG emojis flotando suavemente con interpolación de spring()."
+    }
+  ],
+  "idea_para_ALIGN": "Estructurar un video financiero con el meme del 'inversor paciente vs el nuevo suertudo', mostrando cómo el nuevo que no sabe nada gana una operación riesgosa y el analista veterano pierde la paciencia, cerrando con una lección sobre consistencia vs suerte a largo plazo.",
+  "mecanismo_humor": "giro + reacción (el nuevo gana dos veces)",
+  "estilo_visual": "cara + gráficos, reacción de streamer",
+  "jerga": "Argentina («humor argentino»)",
+  "fecha_ficha": "2026-12-14"
+}

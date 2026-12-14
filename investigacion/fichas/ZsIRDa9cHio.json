@@ -1,0 +1,113 @@
+{
+  "id": "ZsIRDa9cHio",
+  "url": "https://www.youtube.com/shorts/ZsIRDa9cHio",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "What If Everyone Withdrew Their Money at Once? 😳 #shorts  #animation",
+  "canal": "Wait, It Gets Weird",
+  "vistas": 4906,
+  "ratio": 245.3,
+  "duracion_s": 26,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales y economía",
+  "hook": {
+    "texto_y_visual_0_3s": "Pregunta 'WHAT IF?' con dinero volando en un cajero y personaje retirando fondos.",
+    "tecnica": "Pregunta hipotética de alto impacto con animación 3D dinámica y física de billetes.",
+    "por_que_engancha": "Genera curiosidad inmediata sobre una situación financiera catastrófica."
+  },
+  "segundo_gancho": "Explicación gráfica de cómo el dinero del banco se agota visualmente en las bóvedas.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Personaje en cajero ATM intentando retirar todo su dinero junto a una multitud.",
+      "tecnica_visual": "Animación 3D con personajes 2D integrados (estilo híbrido)."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 7,
+      "que_se_ve": "Bóveda bancaria vaciándose y billetes cayendo por una rejilla.",
+      "tecnica_visual": "Simulación física de partículas/billetes y movimiento de cámara vertical."
+    },
+    {
+      "desde_s": 7,
+      "hasta_s": 12,
+      "que_se_ve": "Vista aérea del vecindario mostrando dinero fluyendo hacia hipotecas y préstamos.",
+      "tecnica_visual": "Plano cenital 3D con partículas de dinero conectando casas y negocios."
+    },
+    {
+      "desde_s": 12,
+      "hasta_s": 18,
+      "que_se_ve": "Multitud enfurecida frente al banco, el banco se cierra con letrero 'CLOSED'.",
+      "tecnica_visual": "Zooms rápidos y animación de letreros desplegables."
+    },
+    {
+      "desde_s": 18,
+      "hasta_s": 26,
+      "que_se_ve": "Escudo de protección FDIC de $250k protegiendo al personaje dentro de una burbuja.",
+      "tecnica_visual": "Efectos de campo de fuerza transparente y gráficos flotantes de escudo dorado."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 8,
+    "segundos_por_plano_medio": 3.2,
+    "comentario": "Ritmo ágil con transiciones continuas sin cortes bruscos para mantener el flujo visual."
+  },
+  "momento_wow": {
+    "segundo": 18,
+    "que_pasa": "Aparición del escudo protector 3D 'FDIC $250,000' envolviendo al personaje en una burbuja."
+  },
+  "cierre": {
+    "tipo": "Explicación tranquilizadora con dato clave y remate visual positivo.",
+    "hace_bucle": false,
+    "cta": "Sin CTA explícito, enfocado en retención e información."
+  },
+  "tipografia": {
+    "estilo": "Bold Sans-serif blanca con borde/sombra negra.",
+    "animacion": "Pop-in palabra por palabra en sincronía con la voz.",
+    "subtitulos": "Ubicados en el tercio inferior, texto resaltado y directo."
+  },
+  "color_y_luz": "Paleta saturada y limpia; tonos verdes para dinero, rojo para alerta/cierre y azul/dorado para seguridad FDIC.",
+  "camara_y_transiciones": [
+    "Movimiento vertical descendente (pantalla a bóveda)",
+    "Zoom out cenital a mapa de ciudad",
+    "Zoom in rápido a puerta de banco"
+  ],
+  "efectos": [
+    "Simulación de físicas para billetes cayendo",
+    "Campo de fuerza/burbuja de cristal transparente",
+    "Pop-ups 3D de estructuras y casas"
+  ],
+  "graficos_y_datos": "Insignia de escudo dorado FDIC con texto resumiendo la cobertura de $250,000.",
+  "sonido": {
+    "voz": "Voz en femenino en inglés, tono explicativo y dinámico.",
+    "musica": "Fondo instrumental rítmico de ritmo medio constante.",
+    "efectos_sonido": [
+      "Woosh de transiciones",
+      "Sonido de rejilla/metálico de bóveda",
+      "Pop de elementos visuales"
+    ],
+    "mezcla": "Voz clara en primer plano con efectos sonoros puntuales marcando la acción visual."
+  },
+  "que_lo_hace_premium": [
+    "Mezcla fluida entre entorno 3D Low-Poly y personajes 2D Stickman expresivos",
+    "Excelente sincronización de físicas de dinero con el guión",
+    "Transiciones de cámara orgánicas entre escalas (cajero, bóveda, ciudad)"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Billetes cayendo con físicas simples",
+      "como_hacerlo_en_codigo": "Usar `@remotion/three` o Canvas. Generar un array de posiciones y actualizar 'y' con gravedad/fórmula sinusoidal para balanceo."
+    },
+    {
+      "tecnica": "Subtítulos sincrónicos palabra por palabra",
+      "como_hacerlo_en_codigo": "Mapear un archivo JSON de transcripción con timestamps usando `useCurrentFrame()` para cambiar la palabra activa."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar '¿Qué pasa si cae el sistema de pagos digitales?' usando avatares 2D dentro de una ciudad 3D interactiva.",
+  "mecanismo_humor": "ninguno (hipótesis con tranquilizador final)",
+  "estilo_visual": "3D con física de billetes",
+  "jerga": "inglés",
+  "fecha_ficha": "2026-12-14"
+}

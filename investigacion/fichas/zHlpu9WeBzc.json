@@ -1,0 +1,118 @@
+{
+  "id": "zHlpu9WeBzc",
+  "url": "https://www.youtube.com/shorts/zHlpu9WeBzc",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "Invita a todos el día de pago. Lo que pasa el lunes nadie lo cuenta #Shorts",
+  "canal": "Tito Money",
+  "vistas": 1378,
+  "ratio": 68.9,
+  "duracion_s": 34,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales",
+  "hook": {
+    "texto_y_visual_0_3s": "Billetes cayendo y texto 'Es millonario 2 días al mes'.",
+    "tecnica": "Humor identificable",
+    "por_que_engancha": "Refleja el gasto impulsivo al cobrar el sueldo."
+  },
+  "segundo_gancho": "Se convierte en el patrocinador oficial del grupo al cobrar.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Avatar celebrando los días de pago (30 y 31) con dinero flotando.",
+      "tecnica_visual": "Animación de personajes 2D y partículas"
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 11,
+      "que_se_ve": "Avatar invitando comida, bebida y transporte a sus amigos.",
+      "tecnica_visual": "Pop-up de etiquetas y cambio de fondo a ambiente festivo"
+    },
+    {
+      "desde_s": 11,
+      "hasta_s": 15,
+      "que_se_ve": "Avatar vestido de ejecutivo junto a un gráfico de barras ascendente.",
+      "tecnica_visual": "Crecimiento de gráfico vectorial animado"
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 22,
+      "que_se_ve": "Llegada del lunes, saldo bancario en 0.00 y cara de preocupación.",
+      "tecnica_visual": "Transición de color frío y zoom a interfaz de saldo"
+    },
+    {
+      "desde_s": 22,
+      "hasta_s": 26,
+      "que_se_ve": "Reflexión sobre la amistad y el dinero con señal de prohibido.",
+      "tecnica_visual": "Overlay de icono de cancelación"
+    },
+    {
+      "desde_s": 26,
+      "hasta_s": 34,
+      "que_se_ve": "Llamado a la acción para compartir y pantalla de perfil del creador.",
+      "tecnica_visual": "Animación de botón de seguir e interacción"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 8,
+    "segundos_por_plano_medio": 4.25,
+    "comentario": "Ágil y adaptado a la locución cómica."
+  },
+  "momento_wow": {
+    "segundo": 17,
+    "que_pasa": "Aparición dramática del saldo 0.00 con gota de sudor animada."
+  },
+  "cierre": {
+    "tipo": "CTA directo",
+    "hace_bucle": false,
+    "cta": "Mándaselo al patrocinador de tu grupo / Sígueme para más"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif gruesa con borde negro estilo meme.",
+    "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+    "subtitulos": "Destacados en amarillo y verde según la palabra clave."
+  },
+  "color_y_luz": "Fondos degradados que varían por emoción: verde (dinero), morado (fiesta), azul oscuro (tensión/lunes).",
+  "camara_y_transiciones": [
+    "Cambios de color de fondo por escena",
+    "Ligeros zooms de escala en elementos clave"
+  ],
+  "efectos": [
+    "Billetes flotantes",
+    "Barras de gráfico animadas",
+    "Etiquetas emergentes"
+  ],
+  "graficos_y_datos": "UI de saldo bancario $0.00, calendario y gráfica de barras creciente.",
+  "sonido": {
+    "voz": "Locución masculina dinámica y sarcástica en español.",
+    "musica": "Pista instrumental alegre y de ritmo ligero.",
+    "efectos_sonido": [
+      "Sonido de pop al aparecer texto",
+      "Efecto de caja registradora",
+      "Click de interfaz"
+    ],
+    "mezcla": "Voz prominente sobre música de fondo continua."
+  },
+  "que_lo_hace_premium": [
+    "Estilo ilustrado cohesivo",
+    "Excelente código de color por estados de ánimo",
+    "Sincronización exacta entre audio y gráficos"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Billetes flotantes",
+      "como_hacerlo_en_codigo": "Usar interpolate en translateY y rotate con useCurrentFrame para simular caída oscilante."
+    },
+    {
+      "tecnica": "Gráfica de barras",
+      "como_hacerlo_en_codigo": "Aplicar spring() a la propiedad scaleY de cada barra con delay escalonado."
+    }
+  ],
+  "idea_para_ALIGN": "Crear componente de animación para balance de cuenta que pase de positivo a cero con expresiones de personaje cambiantes.",
+  "mecanismo_humor": "identificación + exageración (millonario 2 días al mes)",
+  "estilo_visual": "2D objetos + saldo HUD",
+  "jerga": "neutro latino",
+  "fecha_ficha": "2026-12-14"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "863TK6VXKzQ",
+  "url": "https://www.youtube.com/shorts/863TK6VXKzQ",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "Tu quincena dura menos que una mosca 😂💸 #shorts",
+  "canal": "Modo Monito",
+  "vistas": 1373,
+  "ratio": 1373,
+  "duracion_s": 28,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales y hábitos de gasto",
+  "hook": {
+    "texto_y_visual_0_3s": "Billete con alas volando: 'Tu dinero tiene menos esperanza de vida que una mosca'.",
+    "tecnica": "Metáfora visual exagerada y comparación absurda.",
+    "por_que_engancha": "Genera curiosidad inmediata y apela a un dolor financiero común con humor."
+  },
+  "segundo_gancho": "Contraste rápido: la mosca vive 3 semanas, tu quincena ni un solo día.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Billete con alas flotando sobre fondo celeste.",
+      "tecnica_visual": "Animación de aleteo y oscilación senoidal."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 5,
+      "que_se_ve": "Mosca animada en vuelo sobre fondo amarillo con badge informativo.",
+      "tecnica_visual": "Loop de movimiento horizontal con badge pop-up."
+    },
+    {
+      "desde_s": 5,
+      "hasta_s": 7,
+      "que_se_ve": "Billete volando sobre fondo rojo de alerta con texto '¡Ni un día!'.",
+      "tecnica_visual": "Cambio de paleta para generar tensión visual."
+    },
+    {
+      "desde_s": 7,
+      "hasta_s": 10,
+      "que_se_ve": "Personaje feliz ve saldo subir en app móvil con confeti.",
+      "tecnica_visual": "Contador numérico acelerado y partículas de confeti."
+    },
+    {
+      "desde_s": 10,
+      "hasta_s": 12,
+      "que_se_ve": "Personaje invitando platos de tacos humeantes.",
+      "tecnica_visual": "Aparición con pop elástico de comida animada."
+    },
+    {
+      "desde_s": 12,
+      "hasta_s": 14,
+      "que_se_ve": "Zapatilla cara con etiqueta de precio flotando sobre fondo lila.",
+      "tecnica_visual": "Animación de flotación y sticker con sello stamp."
+    },
+    {
+      "desde_s": 14,
+      "hasta_s": 17,
+      "que_se_ve": "Personaje sudando mientras el saldo bancario colapsa hasta $83.",
+      "tecnica_visual": "Contador regresivo rápido y cambio de expresión facial."
+    },
+    {
+      "desde_s": 17,
+      "hasta_s": 20,
+      "que_se_ve": "Sello rojo 'SIN PLAN' estampa sobre el personaje cabizbajo.",
+      "tecnica_visual": "Efecto stamp rotado con impacto visual."
+    },
+    {
+      "desde_s": 20,
+      "hasta_s": 24,
+      "que_se_ve": "Personaje marca checklist de ahorro y pagos fijos.",
+      "tecnica_visual": "Animación secuencial de checkmarks y desplazamiento de billete."
+    },
+    {
+      "desde_s": 24,
+      "hasta_s": 28,
+      "que_se_ve": "Personaje celebra con confeti y billete flotante bajo el texto 'Sin culpa'.",
+      "tecnica_visual": "Pose final optimista con loop de confeti."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 10,
+    "segundos_por_plano_medio": 2.8,
+    "comentario": "Rápido y dinámico. Cada frase del guion cambia el color del fondo y la composición."
+  },
+  "momento_wow": {
+    "segundo": 16,
+    "que_pasa": "El saldo cae vertiginosamente a $83 pesos con sonido de choque de realidad."
+  },
+  "cierre": {
+    "tipo": "Resolución práctica positiva",
+    "hace_bucle": false,
+    "cta": "Implícito (consejo educativo sin llamada a la acción explícita)"
+  },
+  "tipografia": {
+    "estilo": "Handwritten comic sans gruesa en mayúsculas, contorno negro.",
+    "animacion": "Sincronización karaoke palabra por palabra.",
+    "subtitulos": "Subtítulos centrados en la parte inferior sobre línea guía."
+  },
+  "color_y_luz": "Paleta plana 2D con fondos monocromáticos contrastantes que cambian en cada corte para reiniciar la atención.",
+  "camara_y_transiciones": [
+    "Cortes directos sincronizados con la locución",
+    "Cámara frontal estática 2D",
+    "Transiciones de fondo instantáneas por corte de plano"
+  ],
+  "efectos": [
+    "Partículas de confeti",
+    "Efecto estampilla / stamp",
+    "Vapor animado en vectores",
+    "Líneas de velocidad"
+  ],
+  "graficos_y_datos": "Mockup estilizado de pantalla móvil con saldo bancario dinámico y checklist animado.",
+  "sonido": {
+    "voz": "Locutor masculino enérgico con acento mexicano coloquial y expresivo.",
+    "musica": "Base acústica sutil y juguetona en segundo plano.",
+    "efectos_sonido": [
+      "Aleteo",
+      "Kaching de depósito",
+      "Pop de elementos",
+      "Whoosh",
+      "Stamp"
+    ],
+    "mezcla": "Voz al frente, música baja, SFX puntuales para acentuar gags."
+  },
+  "que_lo_hace_premium": [
+    "Diseño de personajes y props consistente estilo doodle limpio",
+    "Timing cómico preciso entre locución, expresiones y SFX",
+    "Variación constante del color de fondo que previene la fatiga visual"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Contador bancario animado",
+      "como_hacerlo_en_codigo": "Usa `interpolate(frame, [start, end], [7500, 83], { extrapolateRight: 'clamp' })` formateado con `Math.round()` dentro de un componente de texto."
+    },
+    {
+      "tecnica": "Flotación orgánica de billete/mosca",
+      "como_hacerlo_en_codigo": "Aplica transformaciones CSS con `Math.sin(frame / 5) * amplitude` en translateY y `Math.cos(frame / 10) * angle` en rotate."
+    },
+    {
+      "tecnica": "Efecto sello (Stamp)",
+      "como_hacerlo_en_codigo": "Combina `spring({ frame, fps, config: { damping: 12, mass: 0.5 } })` para escala de 2 a 1 con una rotación fija de -10deg."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el formato doodle con fondos monocromáticos alternos para explicar la regla 50/30/20 usando metáforas visuales absurdas de pérdida de dinero.",
+  "mecanismo_humor": "exageración + comparación absurda (la mosca)",
+  "estilo_visual": "doodle 2D sin cara, fondos monocromos, HUD de saldo",
+  "jerga": "México: «quincena» (natural)",
+  "fecha_ficha": "2026-12-14"
+}

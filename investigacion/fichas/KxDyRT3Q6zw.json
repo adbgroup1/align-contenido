@@ -1,0 +1,115 @@
+{
+  "id": "KxDyRT3Q6zw",
+  "url": "https://www.youtube.com/shorts/KxDyRT3Q6zw",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "Infinite Money Glitch 🤑🍫 #memes #animated #shorts",
+  "canal": "ItsSharkBait",
+  "vistas": 9169713,
+  "ratio": 9.8,
+  "duracion_s": 23,
+  "formato": "otro",
+  "nicho": "Humor / Animación / Sátira de negocios",
+  "hook": {
+    "texto_y_visual_0_3s": "Lucas comiendo chocolate y mostrando el truco visual del chocolate infinito.",
+    "tecnica": "Visual sorpresivo / Truco matemático clásico animado",
+    "por_que_engancha": "Genera curiosidad inmediata mediante un truco visual conocido y rápido."
+  },
+  "segundo_gancho": "Lucas imprime su propia marca y empieza a vender el chocolate infinito a otros personajes.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Demostración del truco del chocolate infinito.",
+      "tecnica_visual": "Cutout 2D y desplazamiento de capas"
+    },
+    {
+      "desde_s": 5,
+      "hasta_s": 7,
+      "que_se_ve": "Diseño e impresión del envoltorio 'Daffy Bar'.",
+      "tecnica_visual": "Cortes rápidos y animación de impresora"
+    },
+    {
+      "desde_s": 8,
+      "hasta_s": 14,
+      "que_se_ve": "Venta ambulante de chocolates a varios personajes populares.",
+      "tecnica_visual": "Collage de fondos y sprites de distintas series"
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 18,
+      "que_se_ve": "Lluvia de dinero y salto a lo Tío Gilito.",
+      "tecnica_visual": "Partículas de billetes y referencias pop"
+    },
+    {
+      "desde_s": 19,
+      "hasta_s": 23,
+      "que_se_ve": "Fábrica masiva con niños trabajando y Lucas como CEO multimillonario.",
+      "tecnica_visual": "Animación de silla giratoria, partículas y parallax"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 16,
+    "segundos_por_plano_medio": 1.4,
+    "comentario": "Ritmo hiperactivo tipo meme edit, optimizado para retención constante mediante cambios de plano cada segundo."
+  },
+  "momento_wow": {
+    "segundo": 19,
+    "que_pasa": "Aparición de los niños de South Park trabajando en la línea de ensamblaje mientras cae dinero."
+  },
+  "cierre": {
+    "tipo": "Remate cómico / Bucle implícito",
+    "hace_bucle": true,
+    "cta": "Sin CTA verbal; busca compartir por humor."
+  },
+  "tipografia": {
+    "estilo": "Estilo cómic / marca registrada en el envoltorio (Daffy Bar)",
+    "animacion": "Estática en utilería",
+    "subtitulos": "No incluye subtítulos de texto hablado."
+  },
+  "color_y_luz": "Colores planos saturados estilo cartoon clásico con iluminación focal puntual en la mesa.",
+  "camara_y_transiciones": [
+    "Cortes directos rápidos",
+    "Zoom in repentinos",
+    "Desplazamientos horizontales de cámara (pan)"
+  ],
+  "efectos": [
+    "Sistema de partículas (dinero cayendo)",
+    "Efecto de sonido sincronizado (SFX meme)",
+    "Rotación de capas (silla de oficina)",
+    "Filtros de tono/ojos rojos estilo meme"
+  ],
+  "graficos_y_datos": "Envoltorio de marca 'Daffy Bar' integrado sobre el objeto 2D.",
+  "sonido": {
+    "voz": "Efectos de voz y risas aceleradas de Lucas y memes",
+    "musica": "Pista rítmica acelerada con cambios de tema según el giro de la trama",
+    "efectos_sonido": [
+      "Pop de corte",
+      "Sonido de impresora",
+      "Caja registradora",
+      "Gritos de meme"
+    ],
+    "mezcla": "Satírica, con volumen alto y efectos exagerados"
+  },
+  "que_lo_hace_premium": [
+    "Cruce ingenioso de franquicias (SpongeBob, South Park, Happy Tree Friends, Disney)",
+    "Excelente sincronización entre narrativa visual y audio meme",
+    "Fluidez en la edición cutout 2D"
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Lluvia de billetes (Partículas)",
+      "como_hacerlo_en_codigo": "Usar un array de objetos renderizados con transform: translateY() calculado mediante useCurrentFrame() y Math.random() para posición X y rotación."
+    },
+    {
+      "tecnica": "Truco del chocolate infinito (Slide de capas)",
+      "como_hacerlo_en_codigo": "Dividir la barra en 3 componentes AbsoluteFill/Sequence y animar sus propiedades top/left con interpolate() lineal durante el corte."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar el interés compuesto usando una 'pila infinita de monedas' creada con un truco visual similar que escala exponencialmente.",
+  "mecanismo_humor": "lógica absurda (truco del chocolate infinito) + meme",
+  "estilo_visual": "2D meme/animación con referencias",
+  "jerga": "inglés, sin diálogo",
+  "fecha_ficha": "2026-12-14"
+}
