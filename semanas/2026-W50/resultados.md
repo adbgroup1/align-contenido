@@ -80,3 +80,8 @@
 - **No hubo publicación el 12 dic:** W-«Una vez al año» (13:30) y S&P 500 (19:30) en ERROR de Metricool: «You have reached your Metricool account limit» (IG y YouTube). Los del 13 y 14 dic siguen PENDING. Decisiones ya avisó del límite (commit 090fcb6).
 - Fed «botón» 174 (0,68×) pero 71 % y 14,7 s: retiene, no alcanza (igual que «Usted sabía»).
 - YouTube por vídeo y seguidores ganados: sin dato. Objetivo 10.000: mejor 2.649 (26,5 %).
+
+## Medida 14 dic 2026 (lunes, 10:00 Madrid) · Instagram Reels (Metricool)
+- Cifras idénticas a ayer en todos los reels (Lupe y Fer 1.239 / 69,3 % / 17,5 s; tanda 1.852; Calcu 1.569; bono 962; tomate 495; Fed 174). Metricool no devuelve ningún reel nuevo: **ninguna publicación el 12 ni el 13 dic** (S&P 500, «Una vez al año», «Trescientos al mes», bolsa/corrección: todos en ERROR «account limit», IG y YouTube). Pendientes 14, 15 y 16 dic 13:30 MX (paga extra España, aguinaldo en pastel, ticket).
+- Mediana fija 255; umbral DESPEGA 1.275. **Sin DESPEGA nuevo:** Lupe y Fer se queda en 1.239 (4,9×), sin cruzar. Objetivo 10.000: mejor 2.649 (26,5 %).
+- H41/H42: sin datos nuevos, sin veredicto. YouTube por vídeo y seguidores: sin dato.
