@@ -199,6 +199,15 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
 - **Detalles de época que disparan la nostalgia** (fzump98LY_k, 758 mil): «noche de quincena», el menú de imán del
   refri, la Valentina. El detalle concreto vale más que el dato.
 
+- **La piñata como mecánica de dinero** (15 dic, G): «si no cooperas para la posada, la piñata te pega» (Bt5QVo0rwMY, un golpe
+  por cada año sin pagar: la deuda que se cobra con intereses) · «el tío que movía la piñata» (4ZsRMMw5UF8, la trampa revelada:
+  el banco que te aleja la meta) · «12 diciembres y nadie la ha tocado» (DBIDZtXWMh0, escalada absurda: silla, escalera,
+  retroexcavadora; los precios que suben cada vez que llegas). Jerga natural: «cooperación», «dale, dale, dale», «tío».
+- **Lo que haces cada año sin saber qué significa** (15 dic, G, lUccy1vKmZw, 298 mil): «en las posadas te corren con un palo, y
+  no es broma». En dinero: «lo que firmas sin darte cuenta» (la letra pequeña del crédito o de la tarjeta).
+- **El intercambio de regalos** (15 dic, G): la caja que no es lo que parece con cuenta atrás grande arriba (ZOl1ZOXe3f4, 55 M)
+  y el ranking «regalos que dan coraje, espera al #1» (opNrRIDaYXM, 206 mil). En dinero: el regalo «barato» que era a 12 meses.
+
 ## C. Personajes tipo mexicanos reutilizables
 
 Hay que hacerlos **serie**: siempre el mismo diseño, la misma voz y sus frases propias. Las frases de abajo son

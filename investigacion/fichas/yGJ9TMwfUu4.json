@@ -1,0 +1,116 @@
+{
+ "id": "yGJ9TMwfUu4",
+ "url": "https://www.youtube.com/shorts/yGJ9TMwfUu4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Dejó dinero que nadie podía gastar en 200 AÑOS 💰⏳ (historia real) #shorts",
+ "canal": "Chispa Curiosa360",
+ "vistas": 4955,
+ "ratio": 13.8,
+ "duracion_s": 34,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y educación financiera",
+ "hook": {
+  "texto_y_visual_0_3s": "Un personaje con un testamento, texto grande: \"DEJÓ DINERO EN SU TESTAMENTO\"",
+  "tecnica": "Promesa de un beneficio o curiosidad extrema",
+  "por_que_engancha": "Plantea un misterio financiero con una restricción temporal que genera curiosidad inmediata sobre el resultado final."
+ },
+ "segundo_gancho": "La comparación directa entre dos ciudades (Boston vs Filadelfia) con el mismo capital inicial.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Personaje principal frente a un escritorio con un calendario y una caja de dinero.",
+   "tecnica_visual": "Animación 2D estilo cartoon con movimiento de cámara sutil."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 13,
+   "que_se_ve": "Contadores de dinero subiendo y un concejal burlándose.",
+   "tecnica_visual": "Uso de contadores numéricos animados que se actualizan dinámicamente."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 17,
+   "que_se_ve": "Lista de reglas en una ventana.",
+   "tecnica_visual": "Animación de checkmarks sobre una lista."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 28,
+   "que_se_ve": "Comparativa de crecimiento de los dos fondos.",
+   "tecnica_visual": "Gráficos de barras apiladas que crecen en tiempo real."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 34,
+   "que_se_ve": "Conclusión con el concejal y el puente cayendo.",
+   "tecnica_visual": "Animación de colapso físico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Ritmo rápido, marcado por la actualización constante de los números y los cambios de escena."
+ },
+ "momento_wow": {
+  "segundo": 27,
+  "que_pasa": "La revelación de la diferencia abismal entre los dos fondos tras 200 años."
+ },
+ "cierre": {
+  "tipo": "Lección moral",
+  "hace_bucle": true,
+  "cta": "No explícita, implícita en la moraleja de la gestión financiera."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, alta legibilidad",
+  "animacion": "Aparición tipo máquina de escribir o pop-in",
+  "subtitulos": "Centrados, con resaltado de palabras clave en amarillo/blanco"
+ },
+ "color_y_luz": "Paleta de colores planos, tonos verdes y marrones para dar sensación de oficina antigua/bancaria.",
+ "camara_y_transiciones": [
+  "Zoom in/out sutil",
+  "Cortes directos",
+  "Panorámicas rápidas"
+ ],
+ "efectos": [
+  "Sonidos de monedas",
+  "Sonido de caja registradora",
+  "Sonido de colapso",
+  "Ruido de ambiente de oficina"
+ ],
+ "graficos_y_datos": "Uso intensivo de contadores numéricos animados que reflejan el crecimiento del interés compuesto.",
+ "sonido": {
+  "voz": "Narración en off clara, tono informativo y dinámico",
+  "musica": "Jazz instrumental de fondo, estilo 'heist' o misterio ligero",
+  "efectos_sonido": [
+   "Monedas",
+   "Caja registradora",
+   "Sonido de papel",
+   "Efecto de caída"
+  ],
+  "mezcla": "Voz predominante con efectos sonoros sincronizados con las animaciones"
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta entre audio y elementos visuales",
+  "Uso de contadores dinámicos",
+  "Storytelling claro y conciso"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contadores animados",
+   "como_hacerlo_en_codigo": "Usar el hook 'useSpring' de Remotion para interpolar valores numéricos y mostrarlos en pantalla."
+  },
+  {
+   "tecnica": "Sincronización de audio",
+   "como_hacerlo_en_codigo": "Utilizar 'useCurrentFrame' para disparar eventos visuales en frames específicos basados en la pista de audio."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie sobre 'Experimentos financieros históricos' donde el usuario pueda interactuar con los números en pantalla mediante botones.",
+ "mecanismo_humor": "ninguno (experimento real de 200 años)",
+ "estilo_visual": "documental + contador",
+ "jerga": "neutra",
+ "suscriptores": 360,
+ "fecha_ficha": "2026-12-15"
+}

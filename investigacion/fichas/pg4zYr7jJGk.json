@@ -1,0 +1,120 @@
+{
+ "id": "pg4zYr7jJGk",
+ "url": "https://www.youtube.com/shorts/pg4zYr7jJGk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "THE ORIGINAL PONZI SCHEME, EXPLAINED IN 60 SECONDS  #ponzi #history #investing #shorts",
+ "canal": "The Papa's Stories",
+ "vistas": 13899,
+ "ratio": 365.8,
+ "duracion_s": 62,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas e historia",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel gigante que promete 50% de beneficio en 45 días frente a un edificio en 1920.",
+  "tecnica": "Promesa financiera extrema y contexto histórico impactante.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre si la promesa era real o una estafa masiva."
+ },
+ "segundo_gancho": "Demostrar que al principio sí pagó usando el vacío legal de los cupones postales internacionales.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Cartel de ganancias, personaje en 1920 atrayendo inversores.",
+   "tecnica_visual": "Presentación de personajes estilo 'stick figure' animado sobre fondo vectorizado."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 15,
+   "que_se_ve": "Explicación del truco con el cupón postal en Italia vs EEUU.",
+   "tecnica_visual": "Zooms dinámicos a elementos gráficos clave (cupones, sellos)."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 30,
+   "que_se_ve": "Filas de inversores, acumulación masiva de dinero y compras de lujo.",
+   "tecnica_visual": "Animación de contadores numéricos y multiplicación de personajes."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 42,
+   "que_se_ve": "Analista calculando cupones necesarios vs en circulación.",
+   "tecnica_visual": "Gráficos de pizarra con contadores tipo odómetro desbordándose."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 54,
+   "que_se_ve": "Metáfora del cubo con fuga de agua, colapso de bancos e inversores arruinados.",
+   "tecnica_visual": "Analogía visual en 3D/vector de un cubo perdiendo agua."
+  },
+  {
+   "desde_s": 54,
+   "hasta_s": 62,
+   "que_se_ve": "Muerte en la miseria y revelación del nombre 'Esquema Ponzi'.",
+   "tecnica_visual": "Transición de escena de hospital a rótulo final del concepto."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 2.2,
+  "comentario": "Ritmo constante sostenido por la voz narrativa y elementos gráficos en movimiento continuo."
+ },
+ "momento_wow": {
+  "segundo": 33,
+  "que_pasa": "El contador muestra 160M de cupones necesarios frente a solo 27k existentes en el mundo real."
+ },
+ "cierre": {
+  "tipo": "Revelación temática / Nombre del concepto histórico.",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito, enfocado en retención informativa."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa en caja de subtítulos con resaltado amarillo y rojo.",
+  "animacion": "Palabra por palabra sincrónica con la voz.",
+  "subtitulos": "Subtítulos centrados en la parte inferior sobre fondo semi-transparente."
+ },
+ "color_y_luz": "Paleta de tonos vintage (verdes, marrones y ladrillo) contrastados con rojos brillantes para datos de dinero y alertas.",
+ "camara_y_transiciones": [
+  "Zooms rápidos in/out",
+  "Desplazamientos laterales (pans)",
+  "Transiciones de corte directo con efectos de sonido"
+ ],
+ "efectos": [
+  "Contadores rodantes de números",
+  "Ilustración vectorial animada estilo 2D",
+  "Partículas de agua y efectos físicos simples"
+ ],
+ "graficos_y_datos": "Uso de números masivos, contadores estilo marcador, texto en carteles y esquemas con flechas.",
+ "sonido": {
+  "voz": "Masculina, narración rápida, estilo conversacional y divulgativo.",
+  "musica": "Fondo instrumental rítmico de misterio/suspenso sutil.",
+  "efectos_sonido": [
+   "Chirridos de caja registradora",
+   "Golpes secos de transición",
+   "Sonido de agua fluyendo"
+  ],
+  "mezcla": "Voz principal en primer plano muy clara, música en volumen bajo de apoyo."
+ },
+ "que_lo_hace_premium": [
+  "Estilo de animación vectorial coherente y limpio",
+  "Sincronización impecable entre audio, texto y elementos visuales",
+  "Uso eficaz de metáforas visuales para simplificar conceptos financieros"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador tipo odómetro",
+   "como_hacerlo_en_codigo": "Usar componentes interpolados con `interpolate` de Remotion para rodar dígitos verticalmente según la variable de frame."
+  },
+  {
+   "tecnica": "Subtítulos sincronizados palabra a palabra",
+   "como_hacerlo_en_codigo": "Mapear un archivo de subtítulos JSON con timestamps y aplicar estilos condicionales/escala a la palabra activa usando `useCurrentFrame()`."
+  }
+ ],
+ "idea_para_ALIGN": "Un vídeo corto sobre el colapso de FTX o la estafa de Bernie Madoff utilizando metáforas visuales vectoriales y contadores de pérdidas en tiempo real.",
+ "mecanismo_humor": "ironía histórica",
+ "estilo_visual": "documental (stick figures, contador odómetro)",
+ "jerga": "ninguna (inglés u otro idioma)",
+ "suscriptores": 38,
+ "fecha_ficha": "2026-12-15"
+}

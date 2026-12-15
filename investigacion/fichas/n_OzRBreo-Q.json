@@ -1,0 +1,126 @@
+{
+ "id": "n_OzRBreo-Q",
+ "url": "https://www.youtube.com/shorts/n_OzRBreo-Q",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "What If Everyone Was a Billionaire? 💰",
+ "canal": "Pocket Worlds Studios",
+ "vistas": 4230,
+ "ratio": 302.1,
+ "duracion_s": 30,
+ "formato": "motion sin cara",
+ "nicho": "Economía y macrofinanzas explicativa",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta '8 BILLION BILLIONAIRES?' mientras un contador se dispara a 8.200 millones entre rascacielos de dinero.",
+  "tecnica": "Escenario contrafáctico extremo + visualización de escala hiperbólica.",
+  "por_que_engancha": "Rompe la intuición popular sobre la riqueza absoluta mediante una premisa absurda pero visualmente verosímil."
+ },
+ "segundo_gancho": "Un fajo de billetes se estira verticalmente hasta superar al Burj Khalifa en altura física.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Contador global de multimillonarios creciendo exponencialmente en una metrópolis futurista con columnas de dinero.",
+   "tecnica_visual": "Cámara cenital en retroceso, HUD digital con contador acelerado y volumetría 3D."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Pila de billetes de 100$ elevándose desde un patio hasta sobrepasar el Burj Khalifa (1.092 m).",
+   "tecnica_visual": "Tilt vertical continuo y comparativa de escala con landmark reconocible."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 12,
+   "que_se_ve": "Vista orbital del planeta cubierto de billetes y pirámide colosal que supera 10.000x la riqueza terrestre actual.",
+   "tecnica_visual": "Zoom-out espacial y renderizado isométrico de masa monetaria frente a un bloque cúbico testigo."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 18,
+   "que_se_ve": "Autobús sin chófer, panadería cerrada y barra de pan cuyo precio sube de 3$ a millones en segundos.",
+   "tecnica_visual": "Ambiente desaturado, recorte silueteado y etiqueta de precio digitalizada en aceleración."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 24,
+   "que_se_ve": "Recreación en blanco y negro de Alemania en 1923 con carretilla de marcos y pilha gigante de billetes.",
+   "tecnica_visual": "Tratamiento de celuloide histórico/sepia con ticker cronológico de devaluación."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 30,
+   "que_se_ve": "Avenida llena de billetes tirados como hojas secas y persona saliendo con maletín.",
+   "tecnica_visual": "Profundidad de campo baja, silueta a contraluz y llamada a la interacción fija en pantalla."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 3.75,
+  "comentario": "Dinámico y constante; alterna cambios de escala dramáticos cada 3-4 segundos sin saturar la comprensión."
+ },
+ "momento_wow": {
+  "segundo": 7,
+  "que_pasa": "La línea verde de billetes supera con precisión métrica la aguja del Burj Khalifa."
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta con dilema moral",
+  "hace_bucle": false,
+  "cta": "¿Seguirías yendo a trabajar? Comenta abajo."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica bold condensada para títulos y fuente monoespaciada para marcadores de datos.",
+  "animacion": "Pop-in elástico con tracking numérico continuo.",
+  "subtitulos": "Centrados abajo con destacado por palabra clave en amarillo corporativo."
+ },
+ "color_y_luz": "Paleta contrastada: tonos oscuros/crepusculares con dorados brillantes para el dinero y gris sepia para el bloque histórico.",
+ "camara_y_transiciones": [
+  "Whip pan vertical de suelo a estratosfera",
+  "Zoom-out extremo de micro a macro espacial",
+  "Cortes limpios sincronizados con percusión"
+ ],
+ "efectos": [
+  "Niebla volumétrica y haze atmosférico",
+  "HUD digital semi-transparente superpuesto",
+  "Filtro de grano y aberración cromática sutil",
+  "Partículas de billetes dispersos con física"
+ ],
+ "graficos_y_datos": "Cajas de datos estilo widget superior que muestran métricas exactas (altura, toneladas, masa monetaria y precio).",
+ "sonido": {
+  "voz": "Narración en inglés grave, autoritaria y pausada con micro de estudio cercano.",
+  "musica": "Base atmosférica tensa con sintetizadores ascendentes y percusión sutil de pulso.",
+  "efectos_sonido": [
+   "Clickers de contador digital tipo teletipo",
+   "Whoosh de ascensión rápida de cámara",
+   "Ruido de multitudes lejanas",
+   "Golpe de portazo al final"
+  ],
+  "mezcla": "Voz en primer plano con ducking agresivo sobre la música; SFX marcan cada cambio de métrica."
+ },
+ "que_lo_hace_premium": [
+  "Uso magistral de la escala física para representar conceptos abstractos de valor.",
+  "Diseño 3D estilizado sin texturas fotorrealistas innecesarias, centrado en claridad infográfica.",
+  "Integración limpia entre UI/HUD de datos y espacio escénico 3D."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Ticker contador exponencial con formato dinámico",
+   "como_hacerlo_en_codigo": "Usar interpolate(frame, [0, fps * 3], [3428, 8200000000], { easing: Easing.bezier(0.16, 1, 0.3, 1) }) y formatear con Intl.NumberFormat('en-US')."
+  },
+  {
+   "tecnica": "Pila infinita de billetes comparativa con rascacielos",
+   "como_hacerlo_en_codigo": "En @remotion/three crear un CylinderGeometry alargado o instanced mesh de cajas escalando scale-y con interpolate() sincronizado con el scroll de la cámara virtual."
+  },
+  {
+   "tecnica": "Caja HUD flotante reactiva",
+   "como_hacerlo_en_codigo": "Contenedor React absoluto con backdrop-filter: blur, border-radius redondeado y datos numéricos pasados como props calculadas cuadro a cuadro."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el interés compuesto mostrando una pila de monedas que al inicio parece insignificante frente a un coche, pero en el año 25 supera rascacielos y satélites usando la misma técnica de cámara vertical ascendente.",
+ "mecanismo_humor": "exageración de escala",
+ "estilo_visual": "grafica / escala física (fajo vs Burj Khalifa)",
+ "jerga": "ninguna (inglés u otro idioma)",
+ "suscriptores": 14,
+ "fecha_ficha": "2026-12-15"
+}

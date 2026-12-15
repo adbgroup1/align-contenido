@@ -1,0 +1,108 @@
+{
+ "id": "amVgipl7ywY",
+ "url": "https://www.youtube.com/shorts/amVgipl7ywY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El peor regalo de intercambio navideño 💀🎁 #navidad #humor #shorts",
+ "canal": "Se tenía que contar y se contó",
+ "vistas": 24436,
+ "ratio": 139.6,
+ "duracion_s": 97,
+ "formato": "otro",
+ "nicho": "comedia familiar / entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Abuela sentada con teléfono y familiares bailando detrás anunciando el reto de la casita.",
+  "tecnica": "promesa de recompensa inmediata y formato lipsync/skit",
+  "por_que_engancha": "Genera curiosidad sobre quién ganará el premio y establece una dinámica competitiva divertida."
+ },
+ "segundo_gancho": "La abuela anuncia las reglas finales y revela quién fue el ganador inesperado.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Presentación del reto de la casita con la abuela y los participantes.",
+   "tecnica_visual": "plano general, baile coral"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 32,
+   "que_se_ve": "Primeros regalos entregados (caja pequeña, airfryer) y rechazo de la abuela.",
+   "tecnica_visual": "planos medios sucesivos, reacciones exageradas"
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 56,
+   "que_se_ve": "Entrega de suplementos de colágeno y conflicto entre participantes.",
+   "tecnica_visual": "cortes rápidos, zoom in a expresiones"
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 97,
+   "que_se_ve": "Entrega de llaves, anuncio del ganador y entrega de la casita de juguete decorativa.",
+   "tecnica_visual": "cámara lenta en el clímax, plano detalle de la casita"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 35,
+  "segundos_por_plano_medio": 2.7,
+  "comentario": "Ritmo muy dinámico con cortes frecuentes sincronizados con música y reacciones."
+ },
+ "momento_wow": {
+  "segundo": 55,
+  "que_pasa": "La abuela grita '¡Que se largue!' tras recibir un regalo indeseado y anuncia al ganador de forma dramática."
+ },
+ "cierre": {
+  "tipo": "humorístico / cliffhanger condicional",
+  "hace_bucle": false,
+  "cta": "amenaza cómica con regalar vacas y hieleras el próximo año si no se portan bien."
+ },
+ "tipografia": {
+  "estilo": "sin subtítulos de texto fijo en pantalla",
+  "animacion": "ninguna",
+  "subtitulos": "ausentes"
+ },
+ "color_y_luz": "iluminación natural de interior, colores vivos en vestuario",
+ "camara_y_transiciones": [
+  "plano fijo de la abuela",
+  "panorámicas rápidas de seguimiento",
+  "zoom in dramático"
+ ],
+ "efectos": [
+  "efectos de sonido de golpes",
+  "aplausos",
+  "música dramática de concurso"
+ ],
+ "graficos_y_datos": "ninguno",
+ "sonido": {
+  "voz": "actuación de voz alta, expresiva y cómica",
+  "musica": "pista de concurso de televisión con tensión y crescendos",
+  "efectos_sonido": [
+   "bofetadas",
+   "aplausos",
+   "efectos de suspenso"
+  ],
+  "mezcla": "voces claras sobre música de fondo y efectos bien colocados"
+ },
+ "que_lo_hace_premium": [
+  "actuación natural y expresiva de los personajes",
+  "edición sincrónica con los golpes de sonido",
+  "giro final inesperado que genera retención completa"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Transición de impacto sincronizada con golpes de audio",
+   "como_hacerlo_en_codigo": "Usar useAudioData o un sequence con spring physics para escalar o sacudir el contenedor de Remotion exactamente en el frame del golpe de sonido."
+  },
+  {
+   "tecnica": "Indicador visual de ganador estilo barra de progreso / ruleta",
+   "como_hacerlo_en_codigo": "Crear un componente con interpolate y spring para simular una selección aleatoria antes de revelar al ganador en pantalla."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un Short animado donde diferentes 'gastos hormiga' compiten por arruinar el presupuesto mensual de la abuela, revelando al ganador final (ej. el café diario) con efectos dramáticos similares.",
+ "mecanismo_humor": "personaje tipo (la abuela) + exageración",
+ "estilo_visual": "meme / actuado con cara",
+ "jerga": "piñata, posada, tío, cooperación (natural)",
+ "suscriptores": 175,
+ "fecha_ficha": "2026-12-15"
+}

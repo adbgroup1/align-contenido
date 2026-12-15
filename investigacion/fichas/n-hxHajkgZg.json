@@ -1,0 +1,118 @@
+{
+ "id": "n-hxHajkgZg",
+ "url": "https://www.youtube.com/shorts/n-hxHajkgZg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "The Typo That Beat the Stock Market",
+ "canal": "Ink & Why",
+ "vistas": 4437,
+ "ratio": 261,
+ "duracion_s": 81,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales e historia",
+ "hook": {
+  "texto_y_visual_0_3s": "Dos gemelos pagan a un hombre un error al día y se hacen ricos en 1834.",
+  "tecnica": "planteamiento de misterio con salto temporal y gancho financiero inusual",
+  "por_que_engancha": "genera curiosidad inmediata sobre cómo cometer errores intencionados puede generar riqueza."
+ },
+ "segundo_gancho": "La justicia francesa no tiene leyes contra hackear una torre de telégrafos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 12,
+   "que_se_ve": "Presentación de los gemelos y el soborno al operador en Tours.",
+   "tecnica_visual": "animación 3D estilo cartoon con personajes de palitos y dioramas minimalistas"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 30,
+   "que_se_ve": "Explicación del sistema de telégrafos ópticos del rey de Francia.",
+   "tecnica_visual": "panorámicas virtuales de torres de madera sobre colinas con animaciones de mensajes"
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 50,
+   "que_se_ve": "El sabotaje del operador de Tours, los errores intencionados y las ganancias bursátiles.",
+   "tecnica_visual": "transiciones dinámicas entre pantallas de precios y vistas aéreas de señales rojas"
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 68,
+   "que_se_ve": "La caída de los gemelos, la investigación policial y el juicio sin ley aplicable.",
+   "tecnica_visual": "primeros planos de libros de leyes abriéndose y juicios rápidos"
+  },
+  {
+   "desde_s": 68,
+   "hasta_s": 81,
+   "que_se_ve": "La metáfora moderna de los mensajes de texto y el salto temporal al casino de Montecarlo.",
+   "tecnica_visual": "animación de interfaz de smartphone combinada con escenarios de casino 3D"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "ritmo extremadamente ágil con cambios de plano constantes y movimientos de cámara dinámicos"
+ },
+ "momento_wow": {
+  "segundo": 68,
+  "que_pasa": "la conexión visual entre el hackeo del telégrafo antiguo y el 'escribiendo...' de un smartphone moderno"
+ },
+ "cierre": {
+  "tipo": "reflexión histórica con salto a otro evento",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, se apoya en el entretenimiento puro"
+ },
+ "tipografia": {
+  "estilo": "sans-serif bold gruesa en subtítulos dinámicos",
+  "animacion": "aparición palabra por palabra con resaltes de color",
+  "subtitulos": "centrales, grandes y con trazo negro para máxima legibilidad"
+ },
+ "color_y_luz": "paleta vibrante y cálida con tonos pasteles en los fondos naturales y contrastes marcados en las interfaces",
+ "camara_y_transiciones": [
+  "zoom in rápido",
+  "paneos orbitales",
+  "transiciones de corte directo al ritmo de la música",
+  "efecto dolly zoom"
+ ],
+ "efectos": [
+  "lluvia de monedas",
+  "confeti",
+  "partículas de polvo",
+  "efectos de error tipográfico flotante"
+ ],
+ "graficos_y_datos": "pizarras de cotizaciones bursátiles animadas con números que cambian en tiempo real",
+ "sonido": {
+  "voz": "narración masculina enérgica, clara y con tono de documental humorístico",
+  "musica": "banda sonora orchestral alegre y juguetona tipo misterio cómico",
+  "efectos_sonido": [
+   "monedas cayendo",
+   "campanas",
+   "escribir a máquina",
+   "silbidos de viento",
+   "clics de interfaz"
+  ],
+  "mezcla": "voces muy nítidas al frente, efectos de sonido muy presentes y música dinámica equilibrada"
+ },
+ "que_lo_hace_premium": [
+  "diseño de producción 3D cartoon muy pulido y coherente",
+  "metáforas visuales muy ingeniosas para conceptos históricos complejos",
+  "sincronización perfecta entre cada palabra de la voz y los elementos visuales"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "subtitulos dinámicos sincronizados con resaltes",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() junto con un array de tiempos de inicio y fin por palabra, aplicando interpolación de escala y color condicional."
+  },
+  {
+   "tecnica": "pizarra bursátil con números animados",
+   "como_hacerlo_en_codigo": "Crear un componente reutilizable que reciba valores numéricos y utilice interpolaciones de interpolate() para simular la fluctuación de precios en tiempo real."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar cómo funcionaba el arbitraje financiero en el siglo XIX usando animaciones isométricas de torres de comunicación y comparándolo con el High-Frequency Trading moderno.",
+ "mecanismo_humor": "lógica absurda real (el error a propósito)",
+ "estilo_visual": "documental isométrico",
+ "jerga": "ninguna (inglés u otro idioma)",
+ "suscriptores": 17,
+ "fecha_ficha": "2026-12-15"
+}

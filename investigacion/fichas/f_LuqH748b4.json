@@ -1,0 +1,121 @@
+{
+ "id": "f_LuqH748b4",
+ "url": "https://www.youtube.com/shorts/f_LuqH748b4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Why Gyms Make Money When You Don't Go Fictional Story #shorts",
+ "canal": "Bizruv - Business & Secrets ",
+ "vistas": 313939,
+ "ratio": 860.1,
+ "duracion_s": 68,
+ "formato": "motion sin cara",
+ "nicho": "Modelos de negocio y finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Un gimnasio con capacidad para 100 personas vende 2.000 membresías.",
+  "tecnica": "Paradoja de negocio provocativa",
+  "por_que_engancha": "Genera curiosidad inmediata sobre cómo el dueño maneja la sobrepoblación."
+ },
+ "segundo_gancho": "El mánager pide alquilar otro piso en enero, pero el dueño le dice que espere a febrero.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Personas entrenando en gimnasio abarrotado y pantalla de control con 2.000 miembros.",
+   "tecnica_visual": "Zoom dinámico y transición tipo slider"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 17,
+   "que_se_ve": "Colas en las máquinas y discusión entre el mánager y el dueño sobre los planos.",
+   "tecnica_visual": "Corte rápido con interfaz tipo cursor seleccionando elementos"
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 26,
+   "que_se_ve": "Llega febrero, el gimnasio se vacía pero los ingresos se mantienen altos.",
+   "tecnica_visual": "Panorámica de gimnasio casi vacío y gráfico financiero"
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 39,
+   "que_se_ve": "Mánager revisa reportes de asistencia y llama a un cliente inactivo.",
+   "tecnica_visual": "Efectos de clic con cursor e interfaz interactiva"
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 49,
+   "que_se_ve": "Cliente promete ir el próximo lunes mientras un técnico repara máquinas rotas.",
+   "tecnica_visual": "Pantalla dividida implícita y animación de personajes estilo cómic"
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 68,
+   "que_se_ve": "Comparativa entre miembros activos que gastan equipo y miembros inactivos que pagan sin ir.",
+   "tecnica_visual": "Animación de notificaciones de móvil y cobro automático de tarjeta"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 2.1,
+  "comentario": "Ritmo constante sostenido por la voz en off y transiciones visuales ágiles."
+ },
+ "momento_wow": {
+  "segundo": 43,
+  "que_pasa": "Aparece el icono de carpeta y se revela la verdadera razón del modelo de negocio: la procrastinación del cliente."
+ },
+ "cierre": {
+  "tipo": "Reflexión final",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito, busca retención y compartición."
+ },
+ "tipografia": {
+  "estilo": "Minimalista y moderna en interfaces digitales simuladas",
+  "animacion": "Aparición tipo pop-up e interacción con cursor",
+  "subtitulos": "No incluye subtítulos de texto superpuestos"
+ },
+ "color_y_luz": "Tonos oscuros con acentos neón azul y dorado en el gimnasio, cálidos en el hogar.",
+ "camara_y_transiciones": [
+  "Zooms in/out suaves hacia interfaces",
+  "Transiciones de barrido vertical y horizontal",
+  "Efecto de clic de cursor interactivo"
+ ],
+ "efectos": [
+  "Resplandor en tarjetas de pago",
+  "Notificaciones emergentes de smartphone",
+  "Animación de interfaz de software de gestión"
+ ],
+ "graficos_y_datos": "Planos arquitectónicos, tablas de asistencia, gráficas de barras e interfaces de cobro.",
+ "sonido": {
+  "voz": "Narración masculina envolvente en hindi con tono explicativo",
+  "musica": "Background lofi/dramático tenue que aumenta el misterio",
+  "efectos_sonido": [
+   "Clics de ratón",
+   "Sonido de llamada telefónica",
+   "Beep de pago contactless",
+   "Notificación de móvil"
+  ],
+  "mezcla": "Voz narrativa en primer plano, efectos de sonido sincronizados y música de fondo suave"
+ },
+ "que_lo_hace_premium": [
+  "Estilo visual consistente tipo ilustración cómic/anime pulido",
+  "Diseño de interfaz de usuario realista y estilizado",
+  "Narrativa bien coordinada con elementos visuales exactos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Cursor animado interactivo",
+   "como_hacerlo_en_codigo": "Uso de interpolate() en Remotion para animar la posición X/Y del cursor svg hacia un componente objetivo, aplicando scale con spring() en el frame del clic."
+  },
+  {
+   "tecnica": "Notificación emergente móvil",
+   "como_hacerlo_en_codigo": "Componente traducido en Y mediante spring({frame, fps, config: {damping: 12}}) combinado con fade in con interpolate(frame, [0, 10], [0, 1])."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el modelo de negocio del gimnasio mostrando cómo el cobro recurrente automático sin uso genera márgenes de beneficio del 80%.",
+ "mecanismo_humor": "ironía: el negocio gana con tu procrastinación",
+ "estilo_visual": "documental (ficción de personajes 2D)",
+ "jerga": "ninguna (inglés u otro idioma)",
+ "suscriptores": 365,
+ "fecha_ficha": "2026-12-15"
+}

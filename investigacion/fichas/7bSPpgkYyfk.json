@@ -1,0 +1,122 @@
+{
+ "id": "7bSPpgkYyfk",
+ "url": "https://www.youtube.com/shorts/7bSPpgkYyfk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "₹- The new money.  #animation #shorts #education #history #explainer #facts #trending",
+ "canal": "Curious Clippy",
+ "vistas": 204495,
+ "ratio": 181,
+ "duracion_s": 63,
+ "formato": "motion sin cara",
+ "nicho": "Historia y Finanzas / Curiosidades",
+ "hook": {
+  "texto_y_visual_0_3s": "Puestos de India y Pakistán en 2010 usando el mismo símbolo 'Rs'.",
+  "tecnica": "Enigma histórico visual y comparación directa.",
+  "por_que_engancha": "Genera curiosidad sobre el origen del símbolo ₹ actual frente al antiguo 'Rs'."
+ },
+ "segundo_gancho": "Un estudiante de la IIT ocultó un código visual en el símbolo actual.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Dos puestos de calle de India y Pakistán mostrando precios con 'Rs'.",
+   "tecnica_visual": "Animación de personajes estilo sticker con tipografía destacada."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 10,
+   "que_se_ve": "Introducción del estudiante e inspección con lupa del símbolo ₹.",
+   "tecnica_visual": "Zoom in rápido con efecto de lupa."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 23,
+   "que_se_ve": "Desfile de símbolos globales ($ £ ¥ €) frente a la falta de identidad de India.",
+   "tecnica_visual": "Personajes de monedas animadas sobre podios."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 32,
+   "que_se_ve": "Concurso nacional de 2009 y victoria de D. Udaya Kumar de IIT Bombay.",
+   "tecnica_visual": "Pila masiva de propuestas animadas con confeti."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 50,
+   "que_se_ve": "Desglose del diseño: combinación de 'Ra' en Devanagari, 'R' en latín y líneas de igualdad.",
+   "tecnica_visual": "Descomposición y composición vectorial paso a paso."
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 60,
+   "que_se_ve": "Lanzamiento en 2010 y retraso de 1 año para llegar al teclado.",
+   "tecnica_visual": "Animación de calendario, teclado y metáfora de caracol."
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 63,
+   "que_se_ve": "Puesto con nuevos precios en ₹ y botón 3D de Follow presionado.",
+   "tecnica_visual": "Llamado a la acción con botón interactivo animado."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Dinámico y continuo, adaptado al ritmo rápido de la narración en voz en off."
+ },
+ "momento_wow": {
+  "segundo": 45,
+  "que_pasa": "Reconstrucción visual donde el símbolo ₹ integra la bandera, las letras y el signo de igualdad."
+ },
+ "cierre": {
+  "tipo": "CTA directa con botón animado",
+  "hace_bucle": false,
+  "cta": "Presionar el botón de Follow"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif moderna en negrita.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Texto blanco y amarillo de alto contraste en el tercio inferior."
+ },
+ "color_y_luz": "Estética cartoon plana con sombras suaves y paleta viva (azul, amarillo, verde, rojo).",
+ "camara_y_transiciones": [
+  "Zooms rápidos hacia elementos clave",
+  "Desplazamientos laterales tipo cámara panorámica",
+  "Transiciones por corte directo"
+ ],
+ "efectos": [
+  "Efecto de lupa animada",
+  "Partículas de confeti",
+  "Descomposición de trazos de texto"
+ ],
+ "graficos_y_datos": "Infografía animada que explica la geometría y origen lingüístico del símbolo ₹.",
+ "sonido": {
+  "voz": "Voz en off masculina en Hindi, enérgica y articulada.",
+  "musica": "Pista instrumental upbeat de fondo.",
+  "efectos_sonido": [
+   "Pops de aparición",
+   "Swooshes de transición",
+   "Sonido de click de botón"
+  ],
+  "mezcla": "Voz prominente sobre música secundaria y efectos puntuales."
+ },
+ "que_lo_hace_premium": [
+  "Animación 2D fluida con gran atención a la narrativa visual.",
+  "Explicación técnica compleja simplificada de forma gráfica.",
+  "Diseño de sonido perfectamente sincronizado con el movimiento."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Desglose animado de piezas del logo (0:32 - 0:49)",
+   "como_hacerlo_en_codigo": "Crear componentes SVG independientes para cada elemento ('Ra', 'R', líneas '='). Usar `interpolate()` con `useCurrentFrame()` para animar la posición `transform: translate()` y la opacidad paso a paso según la secuencia temporal."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar la anatomía gráfica y significado oculto del símbolo de Bitcoin usando descomposición de trazos SVG animados.",
+ "mecanismo_humor": "ninguno (curiosidad de diseño oculto)",
+ "estilo_visual": "documental + trazos SVG",
+ "jerga": "ninguna (inglés u otro idioma)",
+ "suscriptores": 1130,
+ "fecha_ficha": "2026-12-15"
+}

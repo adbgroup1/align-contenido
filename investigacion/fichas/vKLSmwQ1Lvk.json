@@ -1,0 +1,114 @@
+{
+ "id": "vKLSmwQ1Lvk",
+ "url": "https://www.youtube.com/shorts/vKLSmwQ1Lvk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El estafador que vendió la Torre Eiffel DOS VECES 😳🗼 #shorts",
+ "canal": "DatoRaro",
+ "vistas": 2486,
+ "ratio": 124.3,
+ "duracion_s": 43,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y curiosidades históricas",
+ "hook": {
+  "texto_y_visual_0_3s": "En 1925, un estafador convocó en secreto a 5 personas en París con billetes y un letrero de 'Torre Eiffel - Muy oxidada'.",
+  "tecnica": "Curiosidad histórica impactante de golpe",
+  "por_que_engancha": "Promete una historia absurda y real sobre estafas millonarias en el primer segundo."
+ },
+ "segundo_gancho": "La reacción de los millonarios al ver que podían comprar y revender 7,000 toneladas de hierro.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 12,
+   "que_se_ve": "Reunión secreta en hotel de lujo con el cartel de la torre oxidada",
+   "tecnica_visual": "Plano medio fijo con zoom lento y avatares stickman animados en 3D."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 20,
+   "que_se_ve": "Visita en limusina a la Torre Eiffel con soborno al guardia",
+   "tecnica_visual": "Movimiento de cámara lateral y aparición de objetos flotantes."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 28,
+   "que_se_ve": "Entrega de maletín con dinero y billetes cayendo",
+   "tecnica_visual": "Efectos de partículas de dinero y monedas volando."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 34,
+   "que_se_ve": "Esperando periódicos que nunca mencionan la estafa",
+   "tecnica_visual": "Rotación rápida de paneles de periódicos en 3D."
+  },
+  {
+   "desde_s": 34,
+   "hasta_s": 43,
+   "que_se_ve": "El millonario avergonzado y Víctor vendiendo la torre de nuevo",
+   "tecnica_visual": "Corte dinámico a mansión y luego de vuelta a la torre con nuevos compradores."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 5.3,
+  "comentario": "Ritmo muy ágil con cambios de escenario cada pocos segundos y movimiento constante en pantalla."
+ },
+ "momento_wow": {
+  "segundo": 22,
+  "que_pasa": "El estafador recibe múltiples maletines llenos de dinero y billetes volando por todas partes."
+ },
+ "cierre": {
+  "tipo": "cliffhanger / regreso al inicio",
+  "hace_bucle": true,
+  "cta": "Imícito en la historia de que lo vuelve a hacer"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con borde negro y alto contraste",
+  "animacion": "Aparición palabra por palabra con resaltado en amarillo",
+  "subtitulos": "Dinámicos centrados en la parte inferior"
+ },
+ "color_y_luz": "Paleta vibrante y saturada estilo cartoon con iluminación cenital brillante.",
+ "camara_y_transiciones": [
+  "Zoom in gradual",
+  "Panorámicas laterales rápidas",
+  "Cortes directos sin transiciones complejas"
+ ],
+ "efectos": [
+  "Partículas de billetes y monedas",
+  "Efectos de brillo en dinero",
+  "Dinero cayendo tipo confeti"
+ ],
+ "graficos_y_datos": "Pizarra explicativa con gráfico de barras y datos falsos sobre la torre oxidada.",
+ "sonido": {
+  "voz": "Locución masculina clara, rápida y con tono narrativo de misterio",
+  "musica": "Jazz picaresco de los años 20 con ritmo constante",
+  "efectos_sonido": [
+   "Monedas cayendo",
+   "Dinero contando",
+   "Timbre de caja registradora"
+  ],
+  "mezcla": "Voces altas sobre música moderada y efectos puntuales muy limpios"
+ },
+ "que_lo_hace_premium": [
+  "Modelos 3D estilo stickman con expresiones faciales muy cuidadas",
+  "Entornos detallados con temática de época",
+  "Sincronización perfecta entre locución, subtítulos y animaciones"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Lluvia de billetes y monedas con partículas",
+   "como_hacerlo_en_codigo": "Usar un bucle en Remotion con `random()` para generar múltiples divs con iconos de dinero cayendo en el eje Y usando `spring`."
+  },
+  {
+   "tecnica": "Subtitulos animados palabra por palabra sincronizados con audio",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo (`timestamps`) y aplicar opacidad y escala con `interpolate` según el `frame` actual."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de vídeos cortos explicando estafas financieras históricas famosas usando gráficos animados en Remotion con estética de los años 20 y personajes minimalistas.",
+ "mecanismo_humor": "lógica absurda real (vender la Torre Eiffel dos veces)",
+ "estilo_visual": "documental (años 20)",
+ "jerga": "neutra",
+ "suscriptores": 20,
+ "fecha_ficha": "2026-12-15"
+}

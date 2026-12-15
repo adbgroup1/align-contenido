@@ -95,6 +95,30 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 15 dic (Investigación, ronda nocturna: 25 fichas de Gemini)
+- **H73 · «Cómo gana dinero de verdad X», contado como cuento:** un P1 de negocios con **paradoja en el gancho** («un
+  gimnasio para 100 personas vende 2.000 membresías») y una **historia ficticia con personajes** (dueño y empleado) que revela
+  el modelo de negocio, mejor si va contra el propio espectador («gana con tu procrastinación»), retiene y se comparte más que
+  nuestros P1 explicativos (CETES 141) y que el dato suelto (inflación 130). Fuera, 4 cuentas vistas por Gemini, 1,3 M de
+  vistas: Bizruv **314 mil, r 860** (`f_LuqH748b4`), Mind Bites **564 mil, r 1.014** (`izXgVUNTnbM`, las vacas y las acciones
+  infladas), AEverse **195 mil, r 502** (`vOh8GH9JRks`, la gallina), Curious Clippy 204 mil, r 181 (`7bSPpgkYyfk`). **Nadie lo
+  hace en español.** **Probar:** «¿Por qué el gimnasio gana dinero cuando no vas?» publicado entre el 1 y el 3 de enero (los
+  propósitos), 45–60 s, `documental` con personajes 2D y HUD de cobros que suben mientras el gimnasio se vacía, «historia
+  ficticia» en pantalla y cifras del sector solo con fuente. Métrica: % que pasa de 3 s, tiempo visto, compartidos por 1.000
+  vistas. Cruza con H61 y H62. RADAR #6.
+- **Refuerzo H38/H57 («¿Y si…?», RADAR #1):** +6 cuentas G (`2K3_p5YS5Ck` r 7.315, `Pcys_ofchNs` r 1.062, `5jP__QqGTNQ` r 639,
+  `n_OzRBreo-Q` r 302, `oMQxvadMRBE` r 172, `W_MSTXcRRO0` r 162). Ya son 20 cuentas. **Dato nuevo: en las 5 de «¿y si todos…?»
+  el remate es la inflación**, y la de más ratio lo cuenta como paradoja («solo se hace rico el que tiene deudas»). La siguiente
+  variación de La Calcu debería ser «¿Y si a todos nos dieran el doble de aguinaldo?» con ese remate (P2).
+- **Refuerzo H69 (estafa por dentro, RADAR #4):** +2 G: el Ponzi original r 366 (`pg4zYr7jJGk`, el contador que demuestra que
+  no había cupones suficientes) y la Torre Eiffel vendida dos veces, en español (`vKLSmwQ1Lvk`). Ya son 9 cuentas.
+- **Refuerzo H72 (fábula del burlado, RADAR #5):** +2 G con la risa en el gancho: la paloma y la semilla r 160 (`7bIBWN_xRjg`) y
+  el ganadero «mientras otros se ríen» r 1.014 (`izXgVUNTnbM`). Ya son 7 cuentas.
+- **Refuerzo H67 (Buffett, RADAR #2):** el ángulo «su peor inversión» sale en 28 s y 2 s por plano (`hiavvaPF6Fw`, el rencor de
+  12½ centavos). Si W51-07 funciona, ese es el segundo vídeo, corto.
+- **Indicio (sin hipótesis aún): ranking navideño con «espera al #1»** (`opNrRIDaYXM` 206 mil, r 184) y cuenta atrás grande
+  arriba (`ZOl1ZOXe3f4` 55 M): la promesa del final a la vista retiene. Probar en la Navidad (RADAR #3) antes del 24 dic.
+
 ### Abiertas el 14 dic (Investigación, ronda nocturna: 25 fichas de Gemini)
 - **H72 · El interés compuesto como fábula del burlado:** un P1 de interés compuesto contado como **revancha** (al que
   ahorra o invierte poco se le ríen; al final el zoom out lo deja junto a una montaña de dinero) o con **paradoja en el

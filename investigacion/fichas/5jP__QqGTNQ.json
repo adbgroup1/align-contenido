@@ -113,5 +113,10 @@
    "como_hacerlo_en_codigo": "Renderizar silueta SVG/PNG con filter: blur(), animando opacity de 0.6 a 0 y translateY ascendente continuo mediante useCurrentFrame()."
   }
  ],
- "idea_para_ALIGN": "Adaptar la metáfora a las finanzas reales: 'Qué pasa si ahorras el 90% de tus ingresos toda la vida', mostrando el choque entre acumular patrimonio sin disfrutar experiencias presentes."
+ "idea_para_ALIGN": "Adaptar la metáfora a las finanzas reales: 'Qué pasa si ahorras el 90% de tus ingresos toda la vida', mostrando el choque entre acumular patrimonio sin disfrutar experiencias presentes.",
+ "mecanismo_humor": "ninguno (premisa fantástica, final agridulce)",
+ "estilo_visual": "documental (personajes 2D, máquina)",
+ "jerga": "ninguna (inglés u otro idioma)",
+ "suscriptores": 35,
+ "fecha_ficha": "2026-12-15"
 }

@@ -1,0 +1,114 @@
+{
+ "id": "DBIDZtXWMh0",
+ "url": "https://www.youtube.com/shorts/DBIDZtXWMh0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Piñata imposible: 12 diciembres y nadie la ha tocado 🪅",
+ "canal": "THElectriCOC",
+ "vistas": 30283,
+ "ratio": 24.2,
+ "duracion_s": 59,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales (humor y narración)",
+ "hook": {
+  "texto_y_visual_0_3s": "El tío Chema lleva 12 diciembre jalando la cuerda y nadie la ha tocado nunca.",
+  "tecnica": "Curiosidad extrema + absurdo inmediato",
+  "por_que_engancha": "Plantea un misterio cotidiano exagerado que rompe las expectativas del espectador en los primeros segundos."
+ },
+ "segundo_gancho": "La sobrina se harta, sube una silla y luego una escalera para alcanzar la piñata.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "El tío Chema tirando de la cuerda de la piñata en el patio.",
+   "tecnica_visual": "Plano general animado con personaje excéntrico."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 15,
+   "que_se_ve": "La sobrina se sube a una silla molesta por no poder pegarle.",
+   "tecnica_visual": "Zoom in y cambio de plano a la sobrina enfadada."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 30,
+   "que_se_ve": "La sobrina usa una escalera, luego una retroexcavadora.",
+   "tecnica_visual": "Escalado vertical exagerado con travelling vertical rápido."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 45,
+   "que_se_ve": "Chema en lo alto del tanque de agua tirando con dos manos.",
+   "tecnica_visual": "Plano cenital descendente y paneo vertical extremo."
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 59,
+   "que_se_ve": "La cuerda se rompe, cae al niño pequeño y reflexión final de Chema.",
+   "tecnica_visual": "Desenlace cómico y primer plano emotivo del personaje."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "Ritmo muy dinámico con acelerones progresivos y escalada cómica constante."
+ },
+ "momento_wow": {
+  "segundo": 25,
+  "que_se_ve": "Aparece una retroexcavadora gigante para elevar a la sobrina hasta los cables de alta tensión."
+ },
+ "cierre": {
+  "tipo": "Reflexión filosófico-humorística",
+  "hace_bucle": false,
+  "cta": "Ninguna (enfoque puro de retención y entretenimiento)"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con borde negro y fondo blanco/amarillo",
+  "animacion": "Aparición palabra por palabra sincronizada con el ritmo de la voz",
+  "subtitulos": "Dinámicos y centrados en la parte inferior"
+ },
+ "color_y_luz": "Paleta nocturna cálida con luces festivas de colores tipo verbena mexicana.",
+ "camara_y_transiciones": [
+  "Zooms dinámicos",
+  "Panorámicas verticales extremas",
+  "Cortes directos al ritmo de la narración"
+ ],
+ "efectos": [
+  "Destellos de luz",
+  "Efecto de velocidad en las subidas",
+  "Lluvia de confeti y caramelos"
+ ],
+ "graficos_y_datos": "Sin gráficos estadísticos, uso de elementos narrativos visuales (metros de altura).",
+ "sonido": {
+  "voz": "Narración en off masculina expresiva, cómica y cercana",
+  "musica": "Música instrumental alegre estilo comedia que acelera el tempo",
+  "efectos_sonido": [
+   "Silbidos de viento en altura",
+   "Gritos de la multitud",
+   "Golpes de piñata"
+  ],
+  "mezcla": "Equilibrada, priorizando la voz y destacando los efectos cómicos"
+ },
+ "que_lo_hace_premium": [
+  "Animación fluida de personajes estilo monigote con expresividad alta",
+  "Escalada narrativa absurda pero coherente",
+  "Sincronización perfecta entre audio, texto y movimiento de cámara"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto de cámara vertical infinita (Zoom out masivo)",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() para interpolar la propiedad `scale` de un contenedor principal de 1 a 0.1 y desplazar el `translateY` hacia arriba para simular altura extrema."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo (timestamps) y aplicar `spring()` o `interpolate()` para cambiar la opacidad y escala de cada palabra activa."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en código donde un inversor intente batir al mercado subiendo cada vez más alto en activos de riesgo, aplicando la misma estructura narrativa de escalada cómica.",
+ "mecanismo_humor": "escalada absurda (silla → escalera → retroexcavadora)",
+ "estilo_visual": "3D cartoon",
+ "jerga": "piñata, posada, tío, cooperación (natural)",
+ "suscriptores": 1250,
+ "fecha_ficha": "2026-12-15"
+}

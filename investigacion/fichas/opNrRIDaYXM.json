@@ -1,0 +1,114 @@
+{
+ "id": "opNrRIDaYXM",
+ "url": "https://www.youtube.com/shorts/opNrRIDaYXM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "🎁😡 ¿Tú le volverías a hablar?",
+ "canal": "KaosRanks",
+ "vistas": 205873,
+ "ratio": 183.8,
+ "duracion_s": 40,
+ "formato": "otro",
+ "nicho": "Humor / Entretenimiento viral",
+ "hook": {
+  "texto_y_visual_0_3s": "Un hombre abriendo un regalo con cara de decepción cerca de un árbol de Navidad, con texto flotante 'Regalos que Dan Coraje' y lista enumerada del 1 al 5.",
+  "tecnica": "Curiosidad visual y cuenta regresiva inversa",
+  "por_que_engancha": "Genera intriga inmediata al enumerar un ranking de peor a mejor y muestra una reacción humana muy genuina."
+ },
+ "segundo_gancho": "El texto gigante '¡ESPERA AL #1!' en pantalla con colores llamativos para retener hasta el final.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Hombre abriendo un regalo junto al árbol.",
+   "tecnica_visual": "Texto superior con títulos y lista lateral numerada."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 7,
+   "que_se_ve": "Caja de zapatos que contiene 'pantunflas' hechas de pan de molde.",
+   "tecnica_visual": "Zoom in sobre el objeto absurdo."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 15,
+   "que_se_ve": "Regalo en bolsa que resulta ser plátanos.",
+   "tecnica_visual": "Corte rápido de reacción y risas."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 21,
+   "que_se_ve": "Bolsa con aire rotulada 'Aire de la Rosa de Guadalupe'.",
+   "tecnica_visual": "Plano medio con texto explicativo en pantalla."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 32,
+   "que_se_ve": "Tía enojada rompiendo un pantalón que le regalaron.",
+   "tecnica_visual": "Texto tipo meme 'cc a tu tía...' en la parte inferior."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 40,
+   "que_se_ve": "Hombre confundido sin saber abrir la bolsa y tirando la cinta.",
+   "tecnica_visual": "Efectos de sonido de sorpresa y animación de texto final."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 6.6,
+  "comentario": "Ritmo dinámico basado en compilación de clips virales cortos con pausas cómicas."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "La tía se enoja tanto que empieza a golpear las cosas con la ropa de regalo."
+ },
+ "cierre": {
+  "tipo": "Anticlímax humorístico",
+  "hace_bucle": false,
+  "cta": "Ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif con bordes negros (estilo meme/TikTok)",
+  "animacion": "Aparición estática con cambio de color en la lista lateral",
+  "subtitulos": "No usa subtítulos de voz, solo textos contextuales en pantalla"
+ },
+ "color_y_luz": "Iluminación casera típica de fiestas navideñas, tonos cálidos y flashazos de luz de fiesta.",
+ "camara_y_transiciones": [
+  "Cortes directos entre clips",
+  "Cámara en mano con movimiento natural"
+ ],
+ "efectos": [
+  "Efecto de sonido de sorpresa (Wow)",
+  "Risas grabadas",
+  "Zoom digital brusco"
+ ],
+ "graficos_y_datos": "Lista numérica vertical del 1 al 5 en el lateral izquierdo con indicadores animados.",
+ "sonido": {
+  "voz": "Audio original de las reacciones de los participantes",
+  "musica": "Música de fondo en tendencia con cortes de efectos de sonido",
+  "efectos_sonido": [
+   "Gritos de sorpresa",
+   "Efecto de asombro con metales/trompetas"
+  ],
+  "mezcla": "Audio ambiente predominante con música de fondo a volumen medio"
+ },
+ "que_lo_hace_premium": [
+  "Selección de clips altamente expresivos y absurdos",
+  "Estructura de cuenta regresiva clara desde el inicio",
+  "Uso de elementos visuales en pantalla para guiar la atención"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Lista numérica lateral interactiva estilo contador",
+   "como_hacerlo_en_codigo": "Usar un componente de React con `useState` o interpolación de Remotion (`spring`) para resaltar cada número del 1 al 5 conforme avanza el vídeo."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo estilo ranking animado en Remotion sobre '5 gastos hormiga que dan coraje en Navidad', usando gráficos interactivos que se tachen en pantalla.",
+ "mecanismo_humor": "identificación + ranking «espera al #1»",
+ "estilo_visual": "ranking (compilación de clips reales)",
+ "jerga": "neutra",
+ "suscriptores": 1120,
+ "fecha_ficha": "2026-12-15"
+}

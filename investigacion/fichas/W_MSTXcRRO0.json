@@ -1,0 +1,127 @@
+{
+ "id": "W_MSTXcRRO0",
+ "url": "https://www.youtube.com/shorts/W_MSTXcRRO0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "What If Everyone Had the SAME Amount of Money? 💰🌍 #shorts",
+ "canal": "FACTVERSE",
+ "vistas": 7638,
+ "ratio": 162.5,
+ "duracion_s": 65,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas y Economía Educativa",
+ "hook": {
+  "texto_y_visual_0_3s": "Planeta Tierra con signo de interrogación y transición rápida a stick figures recibiendo $50,000.",
+  "tecnica": "Pregunta contrafactual utópica con estímulo visual inmediato.",
+  "por_que_engancha": "Plantea un escenario hipotético universalmente atractivo sobre la igualdad económica."
+ },
+ "segundo_gancho": "Introducción de la escasez e inflación disparando precios al segundo 18.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Tierra animada, reparto masivo de $50,000 a todos los ciudadanos.",
+   "tecnica_visual": "Zoom in desde espacio a plano de personajes."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 12,
+   "que_se_ve": "Falsa utopía sin pobreza y aparición de cuenta atrás.",
+   "tecnica_visual": "Iconografía de reloj girando y cambio de expresiones."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 25,
+   "que_se_ve": "Compras masivas, falta de bienes y subida repentina de precios de casas.",
+   "tecnica_visual": "Animación de contadores de precios ascendiendo rápidamente."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 35,
+   "que_se_ve": "Trabajadores renunciando y empresas subiendo salarios a desesperadas.",
+   "tecnica_visual": "Desplazamiento horizontal de cinta transportadora e incremento numérico de sueldo."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 45,
+   "que_se_ve": "Diferencia entre tener dinero y patrimonio (bienes/empresas).",
+   "tecnica_visual": "Comparativa dividida en pantalla con activo vs pasivo."
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 57,
+   "que_se_ve": "Simulación mes a mes de un gastador vs un inversor con gráfico dinámico.",
+   "tecnica_visual": "Split-screen vertical con gráfico de línea y calendario pasando."
+  },
+  {
+   "desde_s": 57,
+   "hasta_s": 65,
+   "que_se_ve": "Retorno a la desigualdad inicial y plano final de la Tierra con pregunta.",
+   "tecnica_visual": "Zoom out progresivo al espacio creando bucle visual."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.6,
+  "comentario": "Dinámico y constante; cambia de plano cada vez que se introduce una nueva idea económica."
+ },
+ "momento_wow": {
+  "segundo": 48,
+  "que_pasa": "Evolución en pantalla dividida del balance mensual con gráfico de línea en tiempo real."
+ },
+ "cierre": {
+  "tipo": "Pregunta final con bucle perfecto al inicio.",
+  "hace_bucle": true,
+  "cta": "Pregunta abierta en audio para incentivar comentarios."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold moderna, estilo meme/infografía vertical.",
+  "animacion": "Pop-in palabra por palabra con bordes negros marcados.",
+  "subtitulos": "Texto amarillo y blanco centrado arriba y abajo."
+ },
+ "color_y_luz": "Paleta plana de 2D ilustración con tonos vibrantes sobre fondos neutros.",
+ "camara_y_transiciones": [
+  "Zoom in acelerado",
+  "Paneo vertical",
+  "Transición por corte limpio entre escenarios"
+ ],
+ "efectos": [
+  "Efectos de partículas/confeti",
+  "Bocadillos de diálogo tipo cómic",
+  "Líneas de movimiento"
+ ],
+ "graficos_y_datos": "Indicadores numéricos de dinero ($50K, $300K, $15/h a $250/h) y gráfico de línea temporal.",
+ "sonido": {
+  "voz": "Locución masculina en inglés, entusiasta y clara.",
+  "musica": "Tema instrumental tenue de fondo con ritmo constante.",
+  "efectos_sonido": [
+   "Pop de texto",
+   "Caja registradora",
+   "Reloj ticking",
+   "Sonido de viento/zoom"
+  ],
+  "mezcla": "Voz principal predominante con SFX punzantes en cada cambio visual."
+ },
+ "que_lo_hace_premium": [
+  "Narrativa secuencial perfecta basada en causa-efecto.",
+  "Estilo gráfico de stickman limpio pero altamente expresivo.",
+  "Sincronización exacta de audio y elementos gráficos."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico de línea dinámico con calendario sincronizado",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion mapeando frame a los valores del array de datos mensuales y renderizar con SVG Path."
+  },
+  {
+   "tecnica": "Contadores numéricos de dinero en ascenso",
+   "como_hacerlo_en_codigo": "Utilizar Math.round(interpolate(frame, [start, end], [50000, 30000000])) formateado a moneda."
+  }
+ ],
+ "idea_para_ALIGN": "Vídeo animado explicando qué pasaría si se eliminaran todas las deudas del mundo de un día para otro.",
+ "mecanismo_humor": "giro: la inflación",
+ "estilo_visual": "documental + grafica en split",
+ "jerga": "ninguna (inglés u otro idioma)",
+ "suscriptores": 47,
+ "fecha_ficha": "2026-12-15"
+}

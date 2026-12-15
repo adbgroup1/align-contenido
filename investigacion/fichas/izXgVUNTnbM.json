@@ -1,0 +1,133 @@
+{
+ "id": "izXgVUNTnbM",
+ "url": "https://www.youtube.com/shorts/izXgVUNTnbM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "गायों का ये खेल शेयर बाज़ार तक कैसे पहुँचा?",
+ "canal": "𝙈𝙞𝙣𝙙 𝘽𝙞𝙩𝙚𝙨",
+ "vistas": 563747,
+ "ratio": 1013.9,
+ "duracion_s": 77,
+ "formato": "motion sin cara",
+ "nicho": "Historia financiera y origen de términos de mercado",
+ "hook": {
+  "texto_y_visual_0_3s": "Un ganadero vierte una carretilla gigante de sal para 600 vacas mientras otros se ríen.",
+  "tecnica": "Curiosidad por acción absurda",
+  "por_que_engancha": "Genera intriga inmediata sobre la extraña estrategia del personaje."
+ },
+ "segundo_gancho": "Explicar cómo convirtió agua en dinero vendiendo carne.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "El ganadero da sal masiva a las vacas ante la burla de sus compañeros.",
+   "tecnica_visual": "Animación 3D estilizada con personajes stickman."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Noche: Las vacas sedientas lamen todo a su paso.",
+   "tecnica_visual": "Cambio de iluminación a tono nocturno."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 24,
+   "que_se_ve": "Llega el comprador adinerado a comprar vacas por libra.",
+   "tecnica_visual": "Presentación de personaje y cartel indicador."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 36,
+   "que_se_ve": "Las vacas beben desesperadamente del río y se hinchan.",
+   "tecnica_visual": "Deformación de mallas 3D y simulación de agua."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 49,
+   "que_se_ve": "Pesaje de vacas, la báscula se rompe y el comprador paga una fortuna.",
+   "tecnica_visual": "Zoom a dial animado y partículas de billetes."
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 60,
+   "que_se_ve": "Explicación gráfica X-Ray mostrando el peso del agua dentro de la vaca.",
+   "tecnica_visual": "UI Overlay estilo Rayos X con contador de peso."
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 68,
+   "que_se_ve": "Las vacas expulsan el agua en el camino arruinando al comprador.",
+   "tecnica_visual": "Efectos cómicos de fluidos y plano general."
+  },
+  {
+   "desde_s": 68,
+   "hasta_s": 77,
+   "que_se_ve": "Transición a Wall Street explicando el origen de 'Watered Stock'.",
+   "tecnica_visual": "Gráfico financiero 2D/3D desplomándose."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 26,
+  "segundos_por_plano_medio": 2.9,
+  "comentario": "Ritmo ágil y constante que combina narración histórica con comedia visual."
+ },
+ "momento_wow": {
+  "segundo": 51,
+  "que_pasa": "Aparición de interfaz tipo Rayos X analizando la anatomía interna de la vaca."
+ },
+ "cierre": {
+  "tipo": "Explicación del término financiero y remate humorístico",
+  "hace_bucle": false,
+  "cta": "Sin CTA"
+ },
+ "tipografia": {
+  "estilo": "Bold industrial en elementos HUD",
+  "animacion": "Conteo numérico y pop-in de etiquetas",
+  "subtitulos": "Sin subtítulos generales, solo texto en gráficos"
+ },
+ "color_y_luz": "Paleta cálida del viejo oeste que cambia a tonos nocturnos y luego a oficina moderna.",
+ "camara_y_transiciones": [
+  "Panorámicas de escenario",
+  "Zooms rápidos a báscula y gráficos",
+  "Cortes directos narrativos"
+ ],
+ "efectos": [
+  "Shader de Rayos X",
+  "Deformación de modelos 3D",
+  "Lluvia de billetes"
+ ],
+ "graficos_y_datos": "Dial de báscula en LBS, esquema anatómico con medidor y gráfico de acciones 'Cow & Co.'",
+ "sonido": {
+  "voz": "Locución cómica e instructiva",
+  "musica": "Tema estilo Western dinámico",
+  "efectos_sonido": [
+   "Succión de agua",
+   "Campanada de báscula",
+   "Sonido de dinero",
+   "Efecto de rayos X"
+  ],
+  "mezcla": "Voz principal destacada con efectos de sonido puntuales para enfatizar la comedia"
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D personalizada con excelente storytelling",
+  "Explicación gráfica clara de un concepto financiero abstracto",
+  "Diseño sonoro cómico perfectamente sincronizado"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Dial de Báscula Animado",
+   "como_hacerlo_en_codigo": "Usar interpolate(frame, [0, 30], [0, 180]) para rotar la aguja del indicador con interpolación e種e."
+  },
+  {
+   "tecnica": "HUD Rayos X con Contador",
+   "como_hacerlo_en_codigo": "Combinar un contenedor estático semi-transparente con un componente de texto animado usando Math.round(interpolate(frame, [0, 50], [0, 80])) + ' LBS'."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar conceptos financieros o de criptomonedas mediante parábolas animadas en 3D con tono humorístico.",
+ "mecanismo_humor": "personaje burlado + revelación (watered stock)",
+ "estilo_visual": "3D cartoon (ganadero, vacas, rayos X)",
+ "jerga": "ninguna (inglés u otro idioma)",
+ "suscriptores": 556,
+ "fecha_ficha": "2026-12-15"
+}

@@ -1,0 +1,109 @@
+{
+ "id": "Bt5QVo0rwMY",
+ "url": "https://www.youtube.com/shorts/Bt5QVo0rwMY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "DON CHUY NO COOPERÓ EN 7 POSADAS Y LA PIÑATA SE VENGÓ 🪅💥 #shorts",
+ "canal": "Pueblo Cuadrado",
+ "vistas": 11872,
+ "ratio": 3.1,
+ "duracion_s": 37,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y tradiciones",
+ "hook": {
+  "texto_y_visual_0_3s": "En este pueblo, si no das tu cooperación para la posada, la piñata te pega a ti",
+  "tecnica": "Advertencia con amenaza graciosa y visual llamativo de piñata enfadada",
+  "por_que_engancha": "Introduce un conflicto inmediato y una regla absurda pero peligrosa que genera curiosidad instantánea"
+ },
+ "segundo_gancho": "Don Chuy no ha cooperado en 7 posadas",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Personaje con sombrero y piñata enfadada flotando detrás en un pueblo colorido",
+   "tecnica_visual": "Zoom in rápido con texto grande dinámico"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 12,
+   "que_se_ve": "Diversos personajes huyendo o recibiendo golpes de piñatas y cascos de moto",
+   "tecnica_visual": "Cambios de plano rápidos y carteles flotantes de deudas"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 23,
+   "que_se_ve": "Don Chuy escondiéndose detrás del nacimiento y disfrazado de pastor",
+   "tecnica_visual": "Panorámicas laterales y notas musicales animadas"
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 37,
+   "que_se_ve": "La piñata cae sola sobre Don Chuy dándole golpes por cada año atrasado y pregunta final",
+   "tecnica_visual": "Efectos de giro de ojos, números apilados y primer plano de la piñata enfadada"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 15,
+  "segundos_por_plano_medio": 2.4,
+  "comentario": "Ritmo muy dinámico con cortes constantes en cada frase clave para mantener la atención alta"
+ },
+ "momento_wow": {
+  "segundo": 27,
+  "que_pasa": "La piñata se suelta sola, cae encima de Don Chuy y le pega siete veces, una por cada año"
+ },
+ "cierre": {
+  "tipo": "Pregunta interactiva",
+  "hace_bucle": true,
+  "cta": "¿Cuántas posadas debes tú?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de palo seco tipo videojuego o bloque",
+  "animacion": "Texto flotante con cambio de color y escala por palabra",
+  "subtitulos": "Palabras clave resaltadas en amarillo y blanco ocupando el tercio superior o inferior"
+ },
+ "color_y_luz": "Paleta vibrante y saturada estilo Roblox/animación 3D con iluminación diurna alegre",
+ "camara_y_transiciones": [
+  "Cortes directos sin transiciones complejas",
+  "Zooms in y out constantes",
+  "Panorámicas cortas"
+ ],
+ "efectos": [
+  "Estrellas de mareo",
+  "Notas musicales",
+  "Carteles flotantes de deudas",
+  "Ojos espirales"
+ ],
+ "graficos_y_datos": "Uso de carteles rectangulares con montos de dinero ($50, $200) y años (2020 a 2024)",
+ "sonido": {
+  "voz": "Narración masculina enérgica, narrativa y expresiva",
+  "musica": "Ritmo alegre de fondo con percusión festiva",
+  "efectos_sonido": [
+   "Golpes",
+   "Silbidos",
+   "Efectos de dibujos animados"
+  ],
+  "mezcla": "Voces y efectos muy destacados sobre la música"
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D consistente estilo Roblox",
+  "Sincronización milimétrica entre texto, voz y acción visual",
+  "Narrativa con arco de personaje muy entretenida"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Carteles flotantes de deudas con rebote",
+   "como_hacerlo_en_codigo": "Usar spring() de Remotion para animar la propiedad scale y translateY de un contenedor absolute con fondo amarillo y texto negro bold."
+  },
+  {
+   "tecnica": "Pila de años que caen uno sobre otro",
+   "como_hacerlo_en_codigo": "Mapear un array de años utilizando frame y delay secuencial para que cada caja aparezca con un efecto spring desde arriba."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en código sobre los 'gastos hormiga' navideños donde una alcancía furiosa persigue al avatar cada vez que compra algo innecesario.",
+ "mecanismo_humor": "regla absurda del pueblo + castigo exagerado (1 golpe por año)",
+ "estilo_visual": "3D cartoon (pueblo)",
+ "jerga": "piñata, posada, tío, cooperación (natural)",
+ "suscriptores": 3860,
+ "fecha_ficha": "2026-12-15"
+}

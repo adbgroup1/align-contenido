@@ -1,0 +1,126 @@
+{
+ "id": "7bIBWN_xRjg",
+ "url": "https://www.youtube.com/shorts/7bIBWN_xRjg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "What If You Start With Just 1 Seed? 🌱 The Power of Compound Interest! 🤯",
+ "canal": "Margin Notes",
+ "vistas": 2566,
+ "ratio": 160.4,
+ "duracion_s": 48,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Educación financiera",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano medio de paloma con texto 'If you lend a pigeon one seed you can get rich'.",
+  "tecnica": "Promesa de alto valor con premisa absurda.",
+  "por_que_engancha": "Combina la curiosidad financiera con una situación cómica e inesperada."
+ },
+ "segundo_gancho": "La burla del banquero en el segundo 11 reenfoca el desafío y eleva la tensión sobre si el sistema funcionará.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Personaje presenta el trato inicial con la paloma en un parque.",
+   "tecnica_visual": "Modelado 3D estilo cartoon con texto emergente."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "El personaje entrega la semilla y la paloma regresa al día siguiente con el doble.",
+   "tecnica_visual": "Cartel de conteo de días (Day 1 / Day 2) con movimiento de cámara rápido."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 15,
+   "que_se_ve": "El empleado del banco se burla del trato.",
+   "tecnica_visual": "Encuadre de reacción de personaje cómico."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 26,
+   "que_se_ve": "Escalado exponencial de semillas: Día 4, Día 10 (512 semillas).",
+   "tecnica_visual": "Multiplicación masiva de objetos 3D y letreros informativos."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 34,
+   "que_se_ve": "Día 20: El parque está inundado con 524,288 semillas. Banqueros hacen fila para pedir préstamos.",
+   "tecnica_visual": "Plano cenital panorámico y acumulación masiva de elementos."
+  },
+  {
+   "desde_s": 34,
+   "hasta_s": 41,
+   "que_se_ve": "Cartel explicativo de 'Interés Compuesto' descomponiendo el concepto.",
+   "tecnica_visual": "UI infográfica flotante en entorno 3D."
+  },
+  {
+   "desde_s": 41,
+   "hasta_s": 48,
+   "que_se_ve": "La paloma abre 'Pigeon Bank' y le presta una semilla al protagonista.",
+   "tecnica_visual": "Giro narrativo con loop continuo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 24,
+  "segundos_por_plano_medio": 2,
+  "comentario": "Cortes ágiles ajustados al ritmo de la narración en voz en off para maximizar retención."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "Revelación del parque cubierto completamente por montañas de semillas con el contador disparado."
+ },
+ "cierre": {
+  "tipo": "Loop narrativo / Remate cómico",
+  "hace_bucle": true,
+  "cta": "Ninguna"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa, centrada, alta legibilidad.",
+  "animacion": "Pop-in palabra por palabra en sincronía con la voz.",
+  "subtitulos": "Texto inferior resaltado en amarillo/blanco."
+ },
+ "color_y_luz": "Iluminación cálida estilo videojuego 3D (estilo Low-Poly/Cartoon) con colores saturados.",
+ "camara_y_transiciones": [
+  "Zoom in rápido a caras de personajes",
+  "Transiciones de corte directo en cambios de día",
+  "Plano general aéreo para mostrar acumulación"
+ ],
+ "efectos": [
+  "Partículas/Multiplicación de modelos 3D",
+  "Movimiento sutil de rebote en textos (Spring animation)",
+  "Filtro de desenfoque de profundidad"
+ ],
+ "graficos_y_datos": "Carteles estilizados de madera/metal que muestran el progreso numérico de días y semillas.",
+ "sonido": {
+  "voz": "Voz masculina entusiasta, narrativa y rápida.",
+  "musica": "Fondo instrumental alegre de ritmo moderado.",
+  "efectos_sonido": [
+   "Pop al aparecer texto",
+   "Sonido de caja registradora / Monedas",
+   "Risa de banquero"
+  ],
+  "mezcla": "Voz en off predominante con SFX puntuales y música atenuada."
+ },
+ "que_lo_hace_premium": [
+  "Renderizado 3D consistente con diseño de personajes simpático.",
+  "Explicación visual instantánea de un concepto abstracto.",
+  "Ritmo de edición perfecto sin silencios."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de semillas exponencial",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion sobre el frame para animar el número en el letrero y desacelerar al final usando Easing.out(Easing.quad)."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con tiempos exactos y aplicar scale mediante spring({ frame: currentFrame - wordStart, fps }) para el efecto pop."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el concepto de 'inflación' o 'interés compuesto en ETFs' usando personajes animados 3D en situaciones exageradas de acumulación visual.",
+ "mecanismo_humor": "personaje burlado + remate visual (montaña de semillas)",
+ "estilo_visual": "3D cartoon (paloma, banquero)",
+ "jerga": "ninguna (inglés u otro idioma)",
+ "suscriptores": 16,
+ "fecha_ficha": "2026-12-15"
+}

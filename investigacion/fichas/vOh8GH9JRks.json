@@ -1,0 +1,126 @@
+{
+ "id": "vOh8GH9JRks",
+ "url": "https://www.youtube.com/shorts/vOh8GH9JRks",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "ధనవంతులు ఇంకా ధనవంతులు ఎందుకు అవుతారు? ఒక్క కోడి కథ 🐔 #shorts",
+ "canal": "AEverse",
+ "vistas": 194661,
+ "ratio": 501.7,
+ "duracion_s": 81,
+ "formato": "motion sin cara",
+ "nicho": "Educación financiera y economía",
+ "hook": {
+  "texto_y_visual_0_3s": "Ricos vs pobres con montaña de monedas de oro y mano divina eliminando riqueza.",
+  "tecnica": "Pregunta contraintuitiva con metáfora visual de alto impacto.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre las desigualdades económicas usando animación colorida."
+ },
+ "segundo_gancho": "Una gallina explicando con una gráfica en pizarra el origen de las clases sociales.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Introducción de la brecha rica/pobre y aparición de la gallina como narradora.",
+   "tecnica_visual": "Zoom in y elementos en 2.5D sobre fondo de villa."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 19,
+   "que_se_ve": "Mano gigante retira la riqueza de todos, dejándolos en igualdad absoluta.",
+   "tecnica_visual": "Transición de color a escala de grises y animación de objetos volando."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 25,
+   "que_se_ve": "Grupo 1 recibe una gallina y la cocina esa misma noche.",
+   "tecnica_visual": "Escena nocturna con fuego animado y partículas."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 31,
+   "que_se_ve": "Grupo 2 conserva la gallina para consumir sus huevos.",
+   "tecnica_visual": "Animación de puesta de huevos y expresiones de personajes."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 50,
+   "que_se_ve": "Grupo 3 junta gallinas para cruzarlas y multiplicar la producción a largo plazo.",
+   "tecnica_visual": "Gráficos en pizarra y timelapse de crecimiento de gallineros."
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 66,
+   "que_se_ve": "Consecuencias: Grupo 1 protesta sin comida, Grupo 2 vive bien, Grupo 3 crea un imperio.",
+   "tecnica_visual": "División de escena y animación masiva de multitud de gallinas."
+  },
+  {
+   "desde_s": 66,
+   "hasta_s": 81,
+   "que_se_ve": "Resumen de las 3 clases sociales creadas y llamada a la acción para comentar.",
+   "tecnica_visual": "Plano general de la villa dividida y bocadillo de chat animado."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 3.6,
+  "comentario": "Ritmo narrativo constante apoyado por cambios visuales rápidos y progresión de tiempo."
+ },
+ "momento_wow": {
+  "segundo": 50,
+  "que_pasa": "Evolución veloz de un pequeño gallinero a un complejo industrial repleto de gallinas."
+ },
+ "cierre": {
+  "tipo": "Pregunta de opinión con CTA interactivo",
+  "hace_bucle": false,
+  "cta": "Comenta tu opinión sobre el experimento."
+ },
+ "tipografia": {
+  "estilo": "Bold Sans-serif redondeada con bordes oscuros",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz",
+  "subtitulos": "Destacados en amarillo y blanco en el tercio inferior"
+ },
+ "color_y_luz": "Colores saturados para riqueza/prosperidad y tonos desaturados/grises para la pobreza e igualdad inicial.",
+ "camara_y_transiciones": [
+  "Zooms rápidos hacia personajes",
+  "Desplazamiento vertical panorámico",
+  "Transiciones de desvanecimiento para pasos de tiempo"
+ ],
+ "efectos": [
+  "Emisión de partículas de monedas de oro",
+  "Fuego animado",
+  "Iconos flotantes de bocadillos de pensamiento"
+ ],
+ "graficos_y_datos": "Pizarra escolar animada con líneas de tendencia y ecuaciones simples (2=0, 3=muchas).",
+ "sonido": {
+  "voz": "Locución en telugu enérgica y narrativa estilo cuentacuentos",
+  "musica": "Fondo dinámico instrumental de estilo cómico-educativo",
+  "efectos_sonido": [
+   "Pop al aparecer textos",
+   "Sonidos de gallinas cacareando",
+   "Efecto mágico al desaparecer casas"
+  ],
+  "mezcla": "Voz prominente con efectos puntuales bien sincronizados"
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes y escenarios 2.5D coherente",
+  "Uso inteligente del color como metáfora narrativa",
+  "Excelente ritmo visual adaptado a la narración"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición de multitud de elementos (Gallinas/Casas)",
+   "como_hacerlo_en_codigo": "Mapear un array de posiciones con delay calculado usando interpolate() y spring() sobre la escala."
+  },
+  {
+   "tecnica": "Subtítulos sincronizados con pop",
+   "como_hacerlo_en_codigo": "Utilizar la API de timings por palabra y aplicar transform scale con spring de Remotion al inicio de cada frame clave."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar la diferencia entre gasto inmediato, ahorro e inversión sustituyendo las gallinas por billetes o activos financieros en una animación 2.5D similar.",
+ "mecanismo_humor": "fábula con animal que explica",
+ "estilo_visual": "3D cartoon (gallina en pizarra)",
+ "jerga": "ninguna (inglés u otro idioma)",
+ "suscriptores": 388,
+ "fecha_ficha": "2026-12-15"
+}

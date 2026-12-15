@@ -1,0 +1,120 @@
+{
+ "id": "hiavvaPF6Fw",
+ "url": "https://www.youtube.com/shorts/hiavvaPF6Fw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Why Buffett Called This His Worst Mistake #buffett #munger #shorts",
+ "canal": "The Patient Machine",
+ "vistas": 2388,
+ "ratio": 68.2,
+ "duracion_s": 28,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales e historia de inversores",
+ "hook": {
+  "texto_y_visual_0_3s": "Un personaje animado con una moneda con etiqueta de precio de 12 1/2¢ y texto gigante 'A 12 1/2-CENT GRUDGE'.",
+  "tecnica": "Curiosidad por pequeña injusticia absurda combinada con caricatura expresiva y zoom rápido.",
+  "por_que_engancha": "Introduce inmediatamente un conflicto pequeño pero intrigante sobre una cantidad insignificante de dinero asociado a una gran figura (Warren Buffett)."
+ },
+ "segundo_gancho": "A los 3 segundos aparece una señal de '$200 BILLION' rota por la mitad, conectando el rencor con una cifra astronómica.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Warren Buffett joven/caricaturizado mirando una moneda con una etiqueta de 12 1/2¢.",
+   "tecnica_visual": "Zoom in rápido, texto grande resaltado en amarillo y blanco."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 5,
+   "que_se_ve": "Señal de madera gigante partida que dice '$200 BILLION' con Buffett sorprendido abajo.",
+   "tecnica_visual": "Efecto de cartel agrietado, cambio de paleta a amarillo cálido."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 11,
+   "que_se_ve": "Buffett al teléfono en su oficina apuntando en un bloc '$11.50' y luego sosteniendo certificado frente a fábrica.",
+   "tecnica_visual": "Split visual de oficina a fábrica industrial con estilo cómic."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 17,
+   "que_se_ve": "Buffett abre carta y descubre que le ofrecen $11.375, sintiendo rabia extrema.",
+   "tecnica_visual": "Zoom en los números, distorsión de expresión facial, subtítulos con fondo negro/amarillo."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 22,
+   "que_se_ve": "Buffett furioso llama por teléfono para comprar en vez de vender y toma control de la fábrica.",
+   "tecnica_visual": "Animación dinámica de salto de plano, bloc cambia de 'SELL' a 'BUY'."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 28,
+   "que_se_ve": "Pizarra escolar con 'MONUMENTALLY STUPID', revelación de Berkshire Hathaway y moraleja final.",
+   "tecnica_visual": "Transición de pizarra a atardecer con dos personajes sonriendo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 2,
+  "comentario": "Ritmo extremadamente ágil con cambios de plano cada 1-2 segundos, ideal para retener la atención en formato Short."
+ },
+ "momento_wow": {
+  "segundo": 14,
+  "que_pasa": "Primer plano de Buffett con cara de total incredulidad al ver que le rebajaron 12 centavos y medio."
+ },
+ "cierre": {
+  "tipo": "moraleja o lección final",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, cierre narrativo fuerte"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa (estilo impact/comic bold)",
+  "animacion": "Palabras clave resaltadas en amarillo o blanco con ligero pop-up",
+  "subtitulos": "Dinámicos, palabra por palabra o frase corta centrada con caja de contraste"
+ },
+ "color_y_luz": "Paleta saturada y colorida tipo cómic con fondos rojos, amarillos y azules muy limpios.",
+ "camara_y_transiciones": [
+  "Zooms in y out constantes",
+  "Cortes directos (hard cuts)",
+  "Paneos horizontales rápidos"
+ ],
+ "efectos": [
+  "Vibración de pantalla en momentos de enfado",
+  "Efecto papel arrugado",
+  "Texturas de cómic"
+ ],
+ "graficos_y_datos": "Uso de números grandes resaltados ($11.50, $11.375, $200 BILLION) integrados en la escena.",
+ "sonido": {
+  "voz": "Locución masculina enérgica, profesional y con tono narrativo dinámico",
+  "musica": "Pista de fondo instrumental tipo misterio/comedia corporativa con ritmo alegre",
+  "efectos_sonido": [
+   "Whooshes en cada cambio de plano",
+   "Golpes secos (impactos)",
+   "Sonido de teléfono antiguo"
+  ],
+  "mezcla": "Voces muy altas y claras, efectos de sonido sincronizados exactamente con las acciones visuales"
+ },
+ "que_lo_hace_premium": [
+  "Ilustraciones vectoriales de alta calidad con estilo de animación consistente",
+  "Sincronización milimétrica entre la voz, los efectos de sonido y la aparición de texto",
+  "Dinámica narrativa muy fluida que convierte una anécdota aburrida en una historia épica"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Zoom y paneo dinámico sobre ilustraciones vectoriales",
+   "como_hacerlo_en_codigo": "Usar interpolations de Remotion (`interpolate`) para animar `scale` y `translate` del contenedor SVG basándose en el `frame` actual."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos resaltados por palabra",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo (`start` y `end`) y cambiar el color de fondo/texto (`backgroundColor`, `color`) usando `useCurrentFrame()`."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo similar en ALIGN contando cómo un error de cálculo de 1 céntimo en una gran empresa tecnológica generó una pérdida millonaria, usando personajes animados y gráficos flotantes en Remotion.",
+ "mecanismo_humor": "contraste ridículo: 12½ centavos contra 200.000 M$",
+ "estilo_visual": "documental (personaje caricatura)",
+ "jerga": "ninguna (inglés u otro idioma)",
+ "suscriptores": 35,
+ "fecha_ficha": "2026-12-15"
+}
