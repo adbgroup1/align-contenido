@@ -1,0 +1,85 @@
+{
+ "id": "xX7GfNOC5Ig",
+ "url": "https://www.youtube.com/shorts/xX7GfNOC5Ig",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Mi patrón cuando entregue el aguinaldo #humor #aguinaldo #diciembre #trabajo #posadasnavideñas",
+ "canal": "Irving Martínez Pérez",
+ "vistas": 26423,
+ "ratio": 143.6,
+ "duracion_s": 19,
+ "formato": "otro",
+ "nicho": "Humor laboral y finanzas",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto superior 'Mi patrón cuando entregue el aguinaldo' con actuación eufórica usando gorro y suéter navideño.",
+  "tecnica": "Relatabilidad cómica mediante lip-sync de audio viral.",
+  "por_que_engancha": "Conecta de inmediato con la expectativa social y cómica del pago del aguinaldo."
+ },
+ "segundo_gancho": "La entrega de un billete de denominación baja contrastada con el discurso de no malgastarlo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "El personaje aplaude eufórico expresando alegría exagerada por sus empleados.",
+   "tecnica_visual": "Plano medio fijo con actuación expresiva y vestuario temático brillante."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 15,
+   "que_se_ve": "Saca y desdobla un billete pequeño mientras da consejos financieros irónicos.",
+   "tecnica_visual": "Acercamiento leve del sujeto mostrando el billete a cámara."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 19,
+   "que_se_ve": "El personaje se despide apresuradamente agradeciendo de nuevo.",
+   "tecnica_visual": "Movimiento rápido fuera de cuadro para corte brusco."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 1,
+  "segundos_por_plano_medio": 19,
+  "comentario": "Secuencia continua sostenida por la energía de la actuación y el ritmo del audio original."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "Desdobla un billete de bajo valor tras una exagerada introducción festiva."
+ },
+ "cierre": {
+  "tipo": "Remate cómico con salida rápida de plano",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con fondo blanco semitransparente",
+  "animacion": "Estática",
+  "subtitulos": "Texto de título superior fijo durante todo el video"
+ },
+ "color_y_luz": "Luz casera cálida con alto contraste festivo (rojo y verde en vestuario).",
+ "camara_y_transiciones": [
+  "Cámara en mano vertical",
+  "Leve zoom manual sin cortes"
+ ],
+ "efectos": [
+  "Overlay de texto fijo en la zona superior"
+ ],
+ "graficos_y_datos": "Sin gráficos animados o datos en pantalla.",
+ "sonido": {
+  "voz": "Audio original en lip-sync de un monólogo cómico en español",
+  "musica": "Sin música de fondo",
+  "efectos_sonido": [],
+  "mezcla": "Audio de voz principal centrado con reverberación de habitación"
+ },
+ "que_lo_hace_premium": [
+  "Excelente sincronización labial y expresividad actoral",
+  "Vestuario altamente enfocado en el concepto temático"
+ ],
+ "nota_calidad_visual_1_10": 6.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Overlay de título fijo con fondo redondeado",
+   "como_hacerlo_en_codigo": "Usar un componente AbsoluteFill con un div superior posicionado mediante flexbox, estilizado con backgroundColor rgba, borderRadius y padding."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una animación donde un personaje 2D o emoji infla un billete gigante que al final se desinfla a una moneda de 1 peso para ilustrar la inflación en el aguinaldo."
+}

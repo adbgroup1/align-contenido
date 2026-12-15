@@ -28,7 +28,7 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
   contador sube, el fajo supera el Burj Khalifa, la ciudad cambia. **Casi siempre hay un giro de economía real al final, y
   en la variante «¿y si todos…?» es siempre la inflación:** el carrito lleno que compra una bolsa, la hamburguesa a 5.000 $.
   **Es el mecanismo de nuestra La Calcu (1.550, 6,1×) a lo grande.**
-- **Evidencia (20 cuentas, 19 con ficha G, r 131–7.315):** **esta noche (G):** StickBallStick [2K3_p5YS5Ck](https://www.youtube.com/shorts/2K3_p5YS5Ck)
+- **Evidencia (22 cuentas, 19 con ficha G, r 131–7.315):** **tarde 15 dic, variante «X gana tanto por segundo» con contador en directo (plan B, hoja de fotogramas):** Esto Pasó de Verdad [FjQi9MDjfZY](https://www.youtube.com/shorts/FjQi9MDjfZY) «CR7 YA HA GANADO 1,61 €… 77,86 €» mientras lo ves, cartel fijo de serie «DINERO ABSURDO #10» y cambio de unidad segundo → día (**r 46**, 16 s) · FamaTop [6rp9ouvnSsA](https://www.youtube.com/shorts/6rp9ouvnSsA) Snoop Dogg «30 $ por segundo» r 6,8 (clips con derechos: solo patrón). Es nuestro HUD de La Calcu tal cual: aplicable a la caída de Meta (≈6.370 US$ por segundo de ingresos medios 2025). **esta noche (G):** StickBallStick [2K3_p5YS5Ck](https://www.youtube.com/shorts/2K3_p5YS5Ck)
   «¿y si todos despertaran con 1 M$?» 7,3 mil (**r 7.315**, canal de 1 suscriptor): el dinero acaba de basura en el suelo ·
   Odd Ago [Pcys_ofchNs](https://www.youtube.com/shorts/Pcys_ofchNs) «a todos 1 M$ y **solo uno se hace rico**» 20 mil (**r 1.062**):
   el endeudado paga su hipoteca de 300.000 $ con 6 panes · Now What If [5jP__QqGTNQ](https://www.youtube.com/shorts/5jP__QqGTNQ)
@@ -84,7 +84,7 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
 - **Mecanismo:** la temporada que todos viven esta semana: **identificación** (cada arquetipo o momento es un mini-chiste y te
   buscas), **la trampa revelada** (el tío que movía la piñata, la caja de PS5 con calzones) o **la escalada absurda** (silla,
   escalera, retroexcavadora).
-- **Evidencia (27 cuentas en 30 días):** **esta noche (G):** Retro Arcade Games [ZOl1ZOXe3f4](https://www.youtube.com/shorts/ZOl1ZOXe3f4)
+- **Evidencia (31 cuentas en 30 días):** **tarde 15 dic, «mi jefe/patrón cuando entrega el aguinaldo» (4 cuentas pequeñas, r 5–144):** Irving Martínez [xX7GfNOC5Ig](https://www.youtube.com/shorts/xX7GfNOC5Ig) 26 mil (**r 144**, G): discurso épico de «no lo malgasten» y desdobla un billete mínimo (wow s 9) · chuy Martinez [70WlJlzB6U0](https://www.youtube.com/shorts/70WlJlzB6U0) r 23 (G) · Del plano al terreno [N19AcO-XLVc](https://www.youtube.com/shorts/N19AcO-XLVc) r 21 (G) · ERICK OROZCO [AqBCZQz9qz4](https://www.youtube.com/shorts/AqBCZQz9qz4) pareja repartiendo billetes en la mesa, 30 mil (r 16) · cotorreando con villela [PLxTa6MC7KU](https://www.youtube.com/shorts/PLxTa6MC7KU) cartel + «Yo»/«mi jefe» r 5,2. **Caduca el 20 dic** (fecha límite del aguinaldo en México); en neutro, «el bono de fin de año». **esta noche (G):** Retro Arcade Games [ZOl1ZOXe3f4](https://www.youtube.com/shorts/ZOl1ZOXe3f4)
   «yo en el intercambio de regalos» **55 M (r 429)**: cuenta atrás grande arriba y la caja que no es lo que parece · KaosRanks
   [opNrRIDaYXM](https://www.youtube.com/shorts/opNrRIDaYXM) «regalos que dan coraje» **206 mil (r 184)**: ranking 5→1 con
   «¡ESPERA AL #1!» · Don Joaquín [lUccy1vKmZw](https://www.youtube.com/shorts/lUccy1vKmZw) «las posadas: lo que cantas sin darte

@@ -1,0 +1,51 @@
+{
+ "id": "PLxTa6MC7KU",
+ "url": "https://www.youtube.com/shorts/PLxTa6MC7KU",
+ "titulo": "mi jefe queriendo sordearse con el aguinaldo #humor #memes #comedia",
+ "canal": "cotorreando con villela",
+ "vistas": 31845,
+ "suscriptores": 6150,
+ "ratio": 5.2,
+ "duracion_s": "PT10S",
+ "formato": "meme recortado sobre fondo de oficina con etiquetas «Yo» / «mi jefe»",
+ "formato_align": "meme con etiquetas sobre la cabeza",
+ "estructura": "cartel arriba con la situación → reacción del meme → remate en 10 s",
+ "nicho": "Comedia · aguinaldo",
+ "fuente": "claude (plan B: datos + hoja de 4 fotogramas; Gemini se colgó)",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel blanco arriba «Cuando mi jefe se hace p#jo con el aguinaldo» + etiquetas «Yo» y «mi jefe» sobre dos personajes",
+  "tecnica": "cartel fijo + etiquetas de rol (RADAR #10)",
+  "por_que_engancha": "identificación instantánea y 10 s: se repite"
+ },
+ "segundo_gancho": "el «Yo» estalla y le grita al jefe",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "el grito",
+ "cierre": {
+  "tipo": "10 s, bucle natural",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "ver hook",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [],
+ "nota_calidad_visual_1_10": 4,
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Usa un meme con derechos de otros (no apto tal cual). Patrón: cartel fijo + etiquetas sobre la cabeza (H66/H70), 4.ª cuenta de «el jefe y el aguinaldo» con r > 5 en 3 semanas (ver xX7GfNOC5Ig r 143, 70WlJlzB6U0 r 23). Para ALIGN: el jefe que entrega el bono con discurso épico y billete mínimo, en 2D propio. 31,8 mil, r 5,2.",
+ "apto_align": false,
+ "fecha_ficha": "2026-12-15",
+ "ronda": "tarde"
+}

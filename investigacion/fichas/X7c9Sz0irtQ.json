@@ -1,0 +1,51 @@
+{
+ "id": "X7c9Sz0irtQ",
+ "url": "https://www.youtube.com/shorts/X7c9Sz0irtQ",
+ "titulo": "Cuánto cobra Anuel por China? 🤑🎶 #shorts",
+ "canal": "curiosidadesss",
+ "vistas": 73801,
+ "suscriptores": 15900,
+ "ratio": 4.6,
+ "duracion_s": "PT1M16S",
+ "formato": "avatar 2D de un famoso + cifras flotantes de ingresos y gastos",
+ "formato_align": "famoso y su dinero (P3)",
+ "estructura": "pregunta en portada → cifra de ingresos → resta de gastos (los que firman, la disquera) → lo que queda → en qué se lo gasta",
+ "nicho": "Finanzas · famosos",
+ "fuente": "claude (plan B: datos + hoja de 4 fotogramas; Gemini se colgó)",
+ "hook": {
+  "texto_y_visual_0_3s": "Portada «¿Qué se compra Anuel con “China”?» con dos chapas: verde $2.374.685 y roja −$1.990.000 junto a un Bugatti",
+  "tecnica": "pregunta de famoso + cuenta con resta visible",
+  "por_que_engancha": "la cifra roja abre la pregunta «¿a dónde se va ese dinero?» (bucle abierto)"
+ },
+ "segundo_gancho": "«firman 15 personas, cobra hasta Shaggy» (el reparto de derechos)",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "la caja fuerte de su propia disquera ($4.749.370): ser dueño de tu música cambia la cuenta",
+ "cierre": {
+  "tipo": "76 s; cierre en el coche que se compraría",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "ver hook",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "RADAR #2/#6: «cómo gana dinero de verdad X» con resta visible (chapa verde y roja). Para ALIGN con Alain: «la canción de un famoso hizo X reproducciones: cuánto le llega de verdad», con fuente pública o sin cifra. 73,8 mil, r 4,6, 3.429 likes (4,6 %).",
+ "apto_align": true,
+ "fecha_ficha": "2026-12-15",
+ "ronda": "tarde"
+}

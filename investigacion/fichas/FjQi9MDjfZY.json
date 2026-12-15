@@ -1,0 +1,51 @@
+{
+ "id": "FjQi9MDjfZY",
+ "url": "https://www.youtube.com/shorts/FjQi9MDjfZY",
+ "titulo": "Por esto Cristiano gana 7 € mientras lees esto",
+ "canal": "Esto Pasó de Verdad",
+ "vistas": 4042,
+ "suscriptores": 87,
+ "ratio": 46.5,
+ "duracion_s": "PT16S",
+ "formato": "contador HUD en directo con personaje 2D (serie «Dinero absurdo #10»)",
+ "formato_align": "HUD de La Calcu",
+ "estructura": "gancho «mira este número» → contador que corre → cambio de unidad (segundo → día) → cofre",
+ "nicho": "Finanzas",
+ "fuente": "claude (plan B: datos + hoja de 4 fotogramas; Gemini se colgó)",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel fijo «DINERO ABSURDO #10» + «7 € POR SEGUNDO» y un marcador «CR7 YA HA GANADO 1,61 €» que corre desde el segundo 0; personaje de chistera señala: «Mira este número»",
+  "tecnica": "contador en vivo ligado al tiempo que llevas viendo",
+  "por_que_engancha": "el espectador mide su propio tiempo en dinero ajeno: cada segundo que se queda, la cifra sube (bucle sin voz)"
+ },
+ "segundo_gancho": "cambio de unidad: de «por segundo» a «+500.000 € al día»",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "el marcador pasa de 53 € a 77 € mientras el texto dice «millón al día»; cofre del tesoro",
+ "cierre": {
+  "tipo": "16 s, corte con el contador aún corriendo (invita a repetir)",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "ver hook",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Es el mecanismo de La Calcu (H57) con serie numerada en cartel fijo («Dinero absurdo #10», como RADAR #10). Para ALIGN: «Mientras Instagram y WhatsApp estuvieron caídos, Meta facturaba 6.370 US$ por segundo» (ingresos 2025 de 200.966 M US$, comunicado de Meta, ene 2026 → ≈22,9 M US$ por hora: es lo que factura de media, no lo que perdió). En neutro, dólares. Sin hablar mal de nadie.",
+ "apto_align": true,
+ "fecha_ficha": "2026-12-15",
+ "ronda": "tarde"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "AqBCZQz9qz4",
+ "url": "https://www.youtube.com/shorts/AqBCZQz9qz4",
+ "titulo": "Ya llego el aguinaldo 😅 #parati #viral #comedia #humor #risas",
+ "canal": "ERICK OROZCO",
+ "vistas": 30155,
+ "suscriptores": 1860,
+ "ratio": 16.2,
+ "duracion_s": "PT46S",
+ "formato": "sketch real en pareja contando billetes en la mesa",
+ "formato_align": "sketch de pareja con dinero",
+ "estructura": "llega el aguinaldo → reparto en la mesa → cada billete tiene destino → no queda nada",
+ "nicho": "Comedia · aguinaldo",
+ "fuente": "claude (plan B: datos + hoja de 4 fotogramas; Gemini se colgó)",
+ "hook": {
+  "texto_y_visual_0_3s": "Pareja en la mesa con billetes de 50 y 100 pesos en la mano; texto en pantalla de una palabra («TODO», «ANDAS»)",
+  "tecnica": "situación cotidiana reconocible + dinero físico en mano",
+  "por_que_engancha": "todo el mundo ha vivido el reparto del aguinaldo que no alcanza"
+ },
+ "segundo_gancho": "cada billete va a una deuda o gasto",
+ "escenas": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato (plan B): el montón se vacía sobre la mantelería",
+ "cierre": {
+  "tipo": "46 s; sin CTA",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "ver hook",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [],
+ "nota_calidad_visual_1_10": 5,
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "RADAR #3 (Navidad de humor) y #7 (el saldo que se vacía). En ALIGN: dos personajes con billetes que se van yendo de la mesa a etiquetas flotantes (tanda, tarjeta, posada, regalos) y un contador que baja. Neutro: «el bono de fin de año». 30 mil, r 16,2.",
+ "apto_align": true,
+ "fecha_ficha": "2026-12-15",
+ "ronda": "tarde"
+}

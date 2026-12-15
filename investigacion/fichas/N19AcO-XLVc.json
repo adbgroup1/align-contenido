@@ -1,0 +1,93 @@
+{
+ "id": "N19AcO-XLVc",
+ "url": "https://www.youtube.com/shorts/N19AcO-XLVc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "ya me ví con mi aguinaldo para comprar las cheves 🤣🤣 #humor #memes #obra #shorts",
+ "canal": "Del plano al terreno",
+ "vistas": 15576,
+ "ratio": 21.5,
+ "duracion_s": 15,
+ "formato": "cara + gráficos",
+ "nicho": "Humor financiero / Laboral",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto 'Ya me vi con mi aguinaldo' con niño desplegando billetes gigantes.",
+  "tecnica": "Meme visual exagerado + expectativa de pago navideño.",
+  "por_que_engancha": "Empatía inmediata sobre el cobro del aguinaldo."
+ },
+ "segundo_gancho": "Despliegue fluido de un abanico de billetes reales de $100 a mitad del vídeo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Niño recortado estirando un acordeón de billetes sobre fondo de obreros.",
+   "tecnica_visual": "Superposición PNG/Green screen con escalado lineal."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 8,
+   "que_se_ve": "Transición del acordeón al niño guardando el papel.",
+   "tecnica_visual": "Animación de máscara de recorte."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Apertura en abanico de billetes de 100 dólares y sonrisa a cámara.",
+   "tecnica_visual": "Rotación radial de capas de billetes en abanico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 5,
+  "comentario": "Sincronizado con la música festiva y ritmo acelerado."
+ },
+ "momento_wow": {
+  "segundo": 11,
+  "que_pasa": "Despliegue perfecto del abanico de billetes revelando el rostro."
+ },
+ "cierre": {
+  "tipo": "Pose fija de satisfacción.",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada con contorno negro.",
+  "animacion": "Estática",
+  "subtitulos": "Texto verde y amarillo arriba a la izquierda."
+ },
+ "color_y_luz": "Fondo urbano real con elementos recortados de alto contraste y saturación.",
+ "camara_y_transiciones": [
+  "Plano fijo de fondo",
+  "Transición por superposición de capas"
+ ],
+ "efectos": [
+  "Keying / Green screen",
+  "Animación de acordeón 2D",
+  "Despliegue radial de assets PNG"
+ ],
+ "graficos_y_datos": "Texto superpuesto y PNGs de billetes animados.",
+ "sonido": {
+  "voz": "Sin voz",
+  "musica": "Banda/cumbia alegre festiva",
+  "efectos_sonido": [
+   "Sonido acordeón/despliegue de billetes"
+  ],
+  "mezcla": "Música predominante y sincronizada con el movimiento."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización exacta del movimiento visual con la música",
+  "Uso efectivo del humor meme en formato vertical"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Despliegue de billetes en abanico",
+   "como_hacerlo_en_codigo": "Map de N elementos billete combinando interpolate(frame) en rotación Z desde un punto de pivote inferior central."
+  },
+  {
+   "tecnica": "Efecto acordeón 2D",
+   "como_hacerlo_en_codigo": "Modificar transform scaleX y translation usando sin(frame) para simular compresión y extensión repetida."
+  }
+ ],
+ "idea_para_ALIGN": "Vídeo corto comparando 'Cómo gastas tu aguinaldo' vs 'Cómo crece al invertirlo' usando abanicos de billetes y gráficos que suben."
+}
