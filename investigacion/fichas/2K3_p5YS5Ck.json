@@ -1,0 +1,113 @@
+{
+ "id": "2K3_p5YS5Ck",
+ "url": "https://www.youtube.com/shorts/2K3_p5YS5Ck",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "What If Everyone Got $1,000,000?",
+ "canal": "StickBallStick",
+ "vistas": 7315,
+ "ratio": 7315,
+ "duracion_s": 35,
+ "formato": "motion sin cara",
+ "nicho": "Economía y finanzas hipotéticas",
+ "hook": {
+  "texto_y_visual_0_3s": "Globo terráqueo estilizado con la pregunta: 'WHAT IF EVERYONE WOKE UP WITH $1,000,000?'",
+  "tecnica": "Pregunta de escenario extremo contrafáctico",
+  "por_que_engancha": "Apela a una fantasía universal de riqueza instantánea planteando una consecuencia inesperada."
+ },
+ "segundo_gancho": "Caída inmediata del 85% de trabajadores y abandono masivo de oficinas con billetes volando.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Tierra 3D en el espacio con texto superior planteando el dilema.",
+   "tecnica_visual": "Render 3D low-poly y tipografía flotante estilo HUD."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Stickmen celebrando con dinero y abandonando oficinas; contador de trabajadores cae a -85%.",
+   "tecnica_visual": "Estilo de juego hipercasual con indicadores flotantes y particle effects de papeles."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 17,
+   "que_se_ve": "Panadería desierta donde los precios de pan y agua saltan de $2 a $5,000.",
+   "tecnica_visual": "Pop-up UI interactivo con contadores numéricos acelerados."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 24,
+   "que_se_ve": "Multitud intentando comprar coches y jets; aviso de 'NOT ENOUGH CASH'.",
+   "tecnica_visual": "Agrupación masiva de agentes 3D y badges de precios disparándose."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 30,
+   "que_se_ve": "Stickman empujando carrito lleno de fajos de billetes por una calle llena de dinero tirado.",
+   "tecnica_visual": "Lluvia de partículas (billetes) y barra de valor colapsando al 0%."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 35,
+   "que_se_ve": "Tierra con luces apagándose y cifra de $100 trillones en pérdidas; transición de reinicio.",
+   "tecnica_visual": "Iluminación volumétrica y conexión en bucle con el hook."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 5.8,
+  "comentario": "Ritmo narrativo progresivo donde cada plano escala la gravedad de la hiperinflación visualmente."
+ },
+ "momento_wow": {
+  "segundo": 25,
+  "que_pasa": "El dinero pierde su valor y se convierte en basura en el suelo mientras un carrito entero compra solo una bolsa."
+ },
+ "cierre": {
+  "tipo": "Loop con remate catastrófico",
+  "hace_bucle": true,
+  "cta": "Implícito mediante reinicio de narración"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en mayúsculas, formato píldora tipo videojuego.",
+  "animacion": "Pop-in elástico y números rodantes en contadores.",
+  "subtitulos": "Subtítulos centrados en negro y amarillo, sincronizados palabra por palabra."
+ },
+ "color_y_luz": "Paleta vibrante y saturada estilo mobile game, contrastada con el espacio oscuro al inicio y final.",
+ "camara_y_transiciones": [
+  "Cortes directos entre escenas",
+  "Seguimiento frontal constante del sujeto principal en movimiento"
+ ],
+ "efectos": [
+  "Sistemas de partículas de billetes",
+  "Etiquetas de texto 3D ancladas",
+  "Contadores numéricos acelerados"
+ ],
+ "graficos_y_datos": "Indicadores superiores tipo HUD con porcentajes y precios tachados en rojo.",
+ "sonido": {
+  "voz": "Locución masculina dinámica, clara y con tono de divulgación intrigante.",
+  "musica": "Base rítmica sutil que acompaña la aceleración dramática.",
+  "efectos_sonido": [
+   "Chimes de dinero",
+   "Gasp de asombro",
+   "Sonidos de caja registradora y clicks de alerta"
+  ],
+  "mezcla": "Voz al frente con efectos de sonido puntuales en cada cambio de precio."
+ },
+ "que_lo_hace_premium": [
+  "Uso impecable de metáforas visuales claras para conceptos macroeconómicos abstractos",
+  "Retroalimentación numérica constante que mantiene los ojos pegados a la pantalla"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de precios en escalada",
+   "como_hacerlo_en_codigo": "Usar interpolate(frame, [start, end], [minPrice, maxPrice]) junto con Math.round y formateo de divisas con Intl.NumberFormat."
+  },
+  {
+   "tecnica": "HUD dinámico estilo videojuego",
+   "como_hacerlo_en_codigo": "Crear un componente con position absolute, spring() para la entrada con rebote, y badges SVG con colores semánticos (verde/rojo)."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el efecto de la inflación en el ahorro mostrando un billete de $100 que compra cada vez menos items en un carrito a lo largo de 10 años."
+}

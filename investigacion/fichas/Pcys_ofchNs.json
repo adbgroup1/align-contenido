@@ -1,0 +1,120 @@
+{
+ "id": "Pcys_ofchNs",
+ "url": "https://www.youtube.com/shorts/Pcys_ofchNs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "If Everyone Got $1,000,000, Only One Guy Gets Rich",
+ "canal": "Odd Ago",
+ "vistas": 20171,
+ "ratio": 1061.6,
+ "duracion_s": 48.6,
+ "formato": "motion sin cara",
+ "nicho": "educación financiera y economía",
+ "hook": {
+  "texto_y_visual_0_3s": "Monedas doradas gigantes caen del cielo en buzones mientras el narrador plantea qué pasaría si todos recibieran un millón.",
+  "tecnica": "Experimento mental contrafáctico con gancho visual dinámico.",
+  "por_que_engancha": "Despierta curiosidad inmediata mediante una fantasía financiera universal y animación llamativa."
+ },
+ "segundo_gancho": "A los 3-5s: 'Solo un tipo arruinado se hace rico', introduciendo una paradoja narrativa que rompe la expectativa común.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Monedas de 1M caen en buzones; vecinos celebran mientras el protagonista sostiene un papel con deuda.",
+   "tecnica_visual": "Entorno 3D con personajes 2D planos superpuestos (estilo cutout)."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 12,
+   "que_se_ve": "El pueblo renuncia a sus trabajos; banquero rico se burla del protagonista.",
+   "tecnica_visual": "Cámara en paneo semicircular y cambios de expresión facial."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 26,
+   "que_se_ve": "Panadería cerrada; clientes demandan pan y el panadero sube el precio de $5 a $50,000.",
+   "tecnica_visual": "Zoom a letrero, animación de tiza sobre pizarra para reescribir valor."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 35,
+   "que_se_ve": "Protagonista corre con su hipoteca al banco; banquero confiado es sorprendido.",
+   "tecnica_visual": "Travelling rápido siguiendo al personaje, corte a interior con iluminación dramática."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 46,
+   "que_se_ve": "Entrega 6 panes equivalentes a la deuda fija de $300k; banquero estupefacto pone sello de pagado.",
+   "tecnica_visual": "Gráfico explicativo de fondo (precios vs deuda fija), animación de estampilla."
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 48.6,
+   "que_se_ve": "Protagonista vuelve al exterior victorioso; cierre con loop conceptual.",
+   "tecnica_visual": "Paneo hacia el buzón inicial cerrando la historia."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 9,
+  "segundos_por_plano_medio": 5.4,
+  "comentario": "Montaje narrativo continuo apoyado en cámara 3D virtual que no satura de cortes pero mantiene dinamismo constante."
+ },
+ "momento_wow": {
+  "segundo": 39,
+  "que_pasa": "Paga una hipoteca entera de $300,000 con solo 6 hogazas de pan debido a la hiperinflación."
+ },
+ "cierre": {
+  "tipo": "Conclusión paradójica en bucle narrativo",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito, prioriza retención completa y viralidad de guardado."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa, caja alta y baja, con trazo negro perimetral.",
+  "animacion": "Palabra por palabra con ligero pop-in al ritmo del habla.",
+  "subtitulos": "Subtítulos centrados en el tercio inferior, texto blanco con palabras clave en amarillo."
+ },
+ "color_y_luz": "Paleta saturada y cálida diurna en exteriores; contraste dramático con tonos madera y luz cenital en el banco.",
+ "camara_y_transiciones": [
+  "Cámara virtual 3D con paneos orbitales continuos",
+  "Zooms dinámicos hacia puntos de interés",
+  "Transición espacial rápida de exterior a interior"
+ ],
+ "efectos": [
+  "Física de partículas para monedas que caen",
+  "Animación 2D cutout con rigging simple en extremidades",
+  "Gráficos cinéticos flotantes integrados en el fondo"
+ ],
+ "graficos_y_datos": "Gráfico de líneas en pared (Prices vs Fixed Debt) y pizarra de precios modificada para visualizar inflación de shock.",
+ "sonido": {
+  "voz": "Locución en off enérgica con voces actuadas caricaturescas para los personajes.",
+  "musica": "Pista orquestal/narrativa ligera que escala sutilmente en tensión.",
+  "efectos_sonido": [
+   "Campana de caja registradora",
+   "Monedas chocando metálicas",
+   "Golpe de puerta y sello de estampado",
+   "Murmullo de multitud"
+  ],
+  "mezcla": "Voz principal al frente (-2dB) con efectos de sala espaciales y música de fondo atenuada."
+ },
+ "que_lo_hace_premium": [
+  "Hibridación impecable entre fondo 3D renderizado y personajes estilo monigote 2D expresivos",
+  "Iluminación volumétrica y texturas cuidadas en el set",
+  "Storytelling visual que ilustra un concepto macroeconómico complejo sin tecnicismos pesados"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de valor numérico con tiza / pizarra",
+   "como_hacerlo_en_codigo": "Usar interpolate(frame, [start, end], [5, 50000]) formateado con Intl.NumberFormat y aplicar filtro SVG feTurbulence para borde estilo tiza."
+  },
+  {
+   "tecnica": "Personaje 2D flotando en espacio 3D (Billboard cutout)",
+   "como_hacerlo_en_codigo": "Integrar @remotion/three, mapear la textura 2D del monigote en un Sprite o MeshBasicMaterial plano bloqueando la rotación de cara a la cámara."
+  },
+  {
+   "tecnica": "Efecto de sello 'PAID IN FULL'",
+   "como_hacerlo_en_codigo": "Aplicar spring() a la escala (de 2.5 a 1.0) con rotación leve (-15deg) y disparar un audio de impacto exactamente en el frame de llegada."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar 'Cómo la inflación licúa tus deudas fijas' recreando la parábola de pagar una hipoteca fija con productos cotidianos inflados mediante avatares minimalistass."
+}

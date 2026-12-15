@@ -1,0 +1,117 @@
+{
+ "id": "5jP__QqGTNQ",
+ "url": "https://www.youtube.com/shorts/5jP__QqGTNQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "What If Money Could Buy You More Time to Live?",
+ "canal": "Now What If Mode ",
+ "vistas": 22363,
+ "ratio": 638.9,
+ "duracion_s": 41,
+ "formato": "motion sin cara",
+ "nicho": "Narrativa distópica / Reflexión financiera y tiempo",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje interactúa con máquina 'Time Exchange' que muestra '$1 = 1 MIN' y recibe '+1 MIN'. Subtítulo: 'WHAT IF YOU COULD BUY EXTRA YEARS OF LIFE'.",
+  "tecnica": "Planteamiento contrafactual ('What if') con metáfora visual directa y gamificada.",
+  "por_que_engancha": "Introduce inmediatamente una premisa fantástica pero comprensible: monetizar el tiempo de vida."
+ },
+ "segundo_gancho": "00:05 - Visualización de la desesperación colectiva donde tres personas se abalanzan sobre un billete en el suelo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Protagonista comprando tiempo en un quiosco de intercambio y pantalla explicando la tasa de conversión.",
+   "tecnica_visual": "Render 3D estilizado con UI digital superpuesta y HUD holográfico flotante."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 10,
+   "que_se_ve": "Gente peleando por dinero en la calle; magnate en rascacielos sumando miles de años a su vida.",
+   "tecnica_visual": "Contraste narrativo visual (pobreza vs. opulencia) y contadores numéricos exponenciales."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 16,
+   "que_se_ve": "Hospitales convertidos en 'Time Banks' y empleados demacrados trabajando horas extras por una semana extra.",
+   "tecnica_visual": "Animación de cambio de letrero comercial y degradación física del personaje (envejecimiento)."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 25,
+   "que_se_ve": "Protagonista obsesionado ahorrando, tachando metas, tirando pasajes a la basura y rechazando romance.",
+   "tecnica_visual": "Montaje rápido de sacrificios con zoom dinámico y progresión de tiempo."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 30,
+   "que_se_ve": "Protagonista anciano inserta todo su dinero y compra 100 años adicionales, rejuveneciendo.",
+   "tecnica_visual": "Efecto de partículas mágicas y rejuvenecimiento súbito del modelo 3D."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 41,
+   "que_se_ve": "Sale feliz con flores pero llega a un cementerio; ve las tumbas de sus conocidos y se queda solo.",
+   "tecnica_visual": "Giro dramático mediante paneo de cámara a lápidas y disolución de siluetas fantasmales."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo ágil y constante que acelera durante la fase de ahorro y desacelera deliberadamente para el impacto emocional final."
+ },
+ "momento_wow": {
+  "segundo": 27,
+  "que_pasa": "El personaje anciano deposita millones y un estallido de energía lo rejuvenece visualmente a su versión joven."
+ },
+ "cierre": {
+  "tipo": "Moraleja filosófica / Final reflexivo agridulce",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito; cierre contemplativo"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa, mayúsculas, contorno oscuro y sombra suave.",
+  "animacion": "Pop-in palabra por palabra con resaltado en amarillo brillante.",
+  "subtitulos": "Subtítulos centrados en el tercio inferior, alta legibilidad."
+ },
+ "color_y_luz": "Paleta contrastada entre tonos fríos urbanos y acentos cian/amarillo en interfaces holográficas, virando a atardecer nostálgico al final.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Zooms in pronunciados para enfatizar expresiones",
+  "Paneos descendentes hacia objetos clave",
+  "Travelling frontal siguiendo la carrera del personaje"
+ ],
+ "efectos": [
+  "HUD flotante con conteo regresivo",
+  "Efecto de partículas brillantes de rejuvenecimiento",
+  "Efecto de desvanecimiento/fantasmas translúcidos en banco del parque"
+ ],
+ "graficos_y_datos": "Indicadores digitales tipo videojuego (relojes de arena, saldos monetarios e incremento de años).",
+ "sonido": {
+  "voz": "Voz en off masculina en inglés, tono narrativo cinematográfico y reflexivo.",
+  "musica": "Banda sonora cinemática con piano y cuerdas que pasa de intrigante a melancólica.",
+  "efectos_sonido": [
+   "Chime de máquina digital",
+   "Foley de billete y pasos",
+   "Whoosh de energía mágica",
+   "Sonidos de viento sutil en el cementerio"
+  ],
+  "mezcla": "Voz predominante al frente con atmósfera musical envolvente y SFX marcando transiciones clave."
+ },
+ "que_lo_hace_premium": [
+  "Modelado y animación 3D estilizada consistente",
+  "Uso impecable de interfaz holográfica diegética",
+  "Narrativa visual clara sin depender únicamente del texto"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "HUD flotante de tiempo/dinero",
+   "como_hacerlo_en_codigo": "Crear un componente con Position absolute anclado a coordenadas 2D/3D, animando opacity y translateY con spring(). Formatear el contador con interpolación numérica matemática."
+  },
+  {
+   "tecnica": "Desvanecimiento de siluetas fantasmales",
+   "como_hacerlo_en_codigo": "Renderizar silueta SVG/PNG con filter: blur(), animando opacity de 0.6 a 0 y translateY ascendente continuo mediante useCurrentFrame()."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar la metáfora a las finanzas reales: 'Qué pasa si ahorras el 90% de tus ingresos toda la vida', mostrando el choque entre acumular patrimonio sin disfrutar experiencias presentes."
+}
