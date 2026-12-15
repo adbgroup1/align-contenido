@@ -1,60 +1,61 @@
-# Parrilla de temas · 14 dic 2026 (Director de temas)
+# Parrilla de temas · 15 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Cuarta parrilla. Cubre del 15 al 21 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan
+*Quinta parrilla. Cubre del 16 al 22 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan
 (W50-01, W50-06, W50-13, W50-18, W51-01 a W51-05, W50-21, W50-22 y W50-23; ojo: Metricool sigue con «account limit»,
-ver `EXPERIMENTOS.md`). Se encarga **un hueco libre por día el 15, 16, 20 y 21, y dos del 17 al 19** (10 encargos),
-más 3 de reserva. AHORRO: la parrilla de ayer tenía 5 encargos libres (E-4, E-9, E-7, E-16, E-12); hoy solo se
-actualiza la actualidad (vetas A y B) y se rellena el hueco nuevo del lunes 21.*
+3 días sin publicar según Resultados del 14 dic, ver `EXPERIMENTOS.md`). AHORRO: la parrilla de ayer tenía 6 encargos
+libres (E-4, E-9, E-7, E-16, E-12, E-17); hoy solo se actualiza la actualidad (vetas A y B) y se rellenan los huecos:
+el **martes 22** (nuevo) y un **segundo hueco el miércoles 16** para E-18, que ya está confirmado.*
 
-**Cambios de hoy (14 dic):**
-- **E-9 cambia de premisa (error corregido):** el oro **no** está en récord. Tocó un máximo de más de US$5.500 la onza
-  en enero de 2026, pero en los 11 primeros meses del año cayó un 16,4 % (World Gold Council) y va camino de su **peor
-  año desde 2013**; rondaba los US$3.789 hacia el 10 dic. El tema ahora es mejor: «el refugio que se hundió».
-- **E-17** (la comisión que se come el interés compuesto) sale de la reserva al **lunes 21**.
-- Entra **E-18** a la reserva (veta A, por confirmar: muerte de Lee Majors, «El hombre de los seis millones de dólares»).
-- E-14 (Buffett) pasa a «Encargados»: su hueco era hoy y W51-07 está Aprobado.
+**Cambios de hoy (15 dic):**
+- **E-18 confirmado y sube a la semana (mié 16):** AP (Andrew Dalton, 13 dic 2026) confirma la muerte de Lee Majors a
+  los 87 años ([ABC7/AP](https://abc7.com/post/lee-majors-star-million-dollar-man-fall-guy-dies-87/20157169/);
+  [Fox 5](https://www.fox5ny.com/news/lee-majors-dies)). Ya no es el bulo de 2020.
+- **E-19 nuevo (mar 22):** cómo saber si una acción está «cara»: el PER contado con un puesto de limonada (veta C,
+  subtema de inversión que aún no hemos tocado).
+- **E-20 nuevo a la reserva (exprés):** el S&P 500 volvió a cruzar la línea de corrección el lunes 14 (ver abajo).
+- E-3 pasa a «Encargados» (su hueco era hoy; W51-09 está Aprobado).
 
-Reparto (`GUIA.md` «v5 · 4»): **5 de 10 de inversión** (E-4, E-15, E-9, E-6, E-17), 3 de macro y noticias del mundo
-(E-3, E-7, E-12) y 2 de vida con dinero (E-8, E-16). De actualidad con caducidad: E-9, E-12, E-16, E-8.
+Reparto (`GUIA.md` «v5 · 4»): **7 de 11 de inversión** (E-4, E-18, E-15, E-9, E-6, E-17, E-19), 2 de macro y noticias
+del mundo (E-7, E-12) y 2 de vida con dinero (E-8, E-16). De actualidad con caducidad: E-18, E-9, E-12, E-16, E-8.
 
-**Para Alain (`GUIA.md` «v5 · 5», H65):** E-15 (W51-08). Si sale bien, E-9 o E-17.
+**Para Alain (`GUIA.md` «v5 · 5», H65):** E-15 (W51-08). Después, E-18 o E-19 (los dos en primera persona encajan);
+E-9 o E-17 si sale bien.
 
-**Vigilar esta semana (veta B):** Banxico anuncia su tasa el **jue 17 dic, 13:00 de México**; las encuestas esperan
-pausa en 6,25 % ([Maya Comunicación](https://mayacomunicacion.com.mx/banxico-tasa-17-diciembre-2026/)). Tasas está
-saturado: **solo exprés si sorprende**, y con personaje (MATAR el dato suelto). La Fed subió un cuarto de punto, a
-4,00–4,25 % (ya contado en W50-21). S&P 500: cerró el vie 11 en 7.066,17, a un 9,63 % del máximo del 6 oct
-([CEO Economy](https://ceoeconomy.com/article/nyse-market-close-2026-12-11)); si cruza el −10 %, la Investigación de
-tarde puede sacar la segunda parte de E-13 sin encargo nuevo. No he encontrado cierre ni futuros del lunes 14.
+**Vigilar esta semana (veta B):**
+- **S&P 500 en corrección otra vez:** el lunes 14 dic cayó un 1,15 % hasta **6.984,58** (Dow −1,01 % a 48.499,55;
+  Nasdaq −1,18 % a 23.308,75), por los bancos (JPMorgan −2,9 %), Nvidia y una Fed que proyecta dos subidas más en 2027
+  ([CNBC, 14 dic 2026](https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html);
+  [Informador](https://www.informador.mx/economia/wall-street-cierra-en-rojo-arrastrado-por-los-bancos-y-el-sector-tecnologico-20261214-0172.html);
+  [La Nación](https://www.lanacion.com.ar/estados-unidos/wall-street-cierra-a-la-baja-lastrada-por-multiples-preocupaciones-de-los-inversores-nid14122026/)).
+  La línea del −10 % desde el récord del 6 oct (≈7.819) está en ≈7.037 ([FinanceFeeds](https://financefeeds.com/s-p-500-7066-sunday-29-points-above-correction-line-bull-7287-bear-6910/)):
+  6.984,58 es ≈ −10,7 %. **Ojo:** otro medio da 7.021,65 (−0,63 %), también por debajo de la línea; y **no es la
+  primera vez**: el 20 nov cerró en 6.910,39, −11,6 % ([Prensa Mercosur, 23 nov](https://prensamercosur.org/2026/11/23/sp-500-en-correccion-tu-401k-y-el-riesgo-ia/)).
+  No pude abrir CNBC (dominio bloqueado en la nube): cifras de los resúmenes del buscador; que Investigación confirme el
+  cierre antes de citarlo. Ver E-20 (reserva).
+- **Jueves 17 dic, día de bancos centrales:** Banxico (13:00 de México; se espera pausa en 6,25 %,
+  [Maya Comunicación](https://mayacomunicacion.com.mx/banxico-tasa-17-diciembre-2026/)), BCE y Banco de Inglaterra
+  ([TMGM](https://www.tmgm.com/es/analysis/market-insight/morning-brief-2026-12-10)). Tasas está saturado: **solo exprés si
+  alguno sorprende**, y con personaje (MATAR el dato suelto).
 
-**Veta A hoy:** floja para el dinero. Lo del fin de semana (EFE vía [Infobae, 13 dic](https://www.infobae.com/america/agencias/2026/12/13/temas-del-dia-de-internacional-del-domingo-13-de-diciembre-de-2026-1200-gmt/)):
-cumbre del G20 en Miami sin acuerdos a la vista, nueva dimisión del primer ministro de Bélgica por el presupuesto,
-explosión en Serbia con 13 muertos, final del Mundial sub-17 España–Italia y la muerte de Lee Majors (E-18, reserva,
-**sin confirmar** en un medio grande). Nada con puente limpio para la parrilla de hoy salvo E-18.
+**Veta A hoy:** confirmado E-18. Lo demás del 13–14 dic sin puente limpio o demasiado local: campeonato de Cruz Azul
+(solo México), terremoto en China con al menos 61 muertos y la explosión en Serbia (tragedias: no), Sheinbaum presenta
+el Plan México a 250 empresas en EE. UU. (local), fallas de WhatsApp y Facebook del 10–11 dic (sin dato de dinero
+fiable) ([Telemundo, 14 dic](https://www.telemundo.com/noticias/noticias-telemundo/internacional/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-lunes-14-de-diciembre-de-2026-tmvo13254365);
+[Euronews, 14 dic](https://es.euronews.com/video/2026/12/14/ultimas-noticias-14-diciembre-2026-mediodia);
+[Uno TV](https://www.unotv.com/nacional/las-de-hoy-14-de-diciembre-de-2026/)).
 
-**Veta C/D/E/F:** sin nada nuevo hoy; la parrilla tira del banco (E-17 viene de T-29).
+**Veta C:** E-19 (PER). **Vetas D/E/F:** sin nada nuevo hoy. T-47 (Netflix–Warner) sigue sin verificar si la compra se
+cerró en 2026: no entra.
 
-**Recuerda (tablero, 11–13 dic):** el exprés de **dato suelto sin personaje** está en MATAR. Los encargos de
+**Recuerda (tablero, 11–14 dic):** el exprés de **dato suelto sin personaje** está en MATAR. Los encargos de
 actualidad se cuentan con historia, personaje o una cifra que sorprende, no como noticiero. Todo en **español
 neutro**: «tasas de interés», dólares (US$) y la moneda del país con su equivalencia. Estructura de 8 piezas
 (`GUIA.md` «v5 · 3»). ESCALAR: La Calcu + HUD de contador (H57, máx. 2 variaciones; GTA VI ya es la 1) y la plantilla
 Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 ## Esta semana
-
-### Mar 15 dic
-- **E-3 · GTA VI hizo 3.790 millones de dólares en un día: más que cualquier estreno de cine** · `P3` · inversión: no · caduca: no (se enfría en enero) · **→ W51-09** (Semana, 13 dic)
-  - **Por qué ahora:** salió el 19 nov 2026; Take-Two anunció el 20 nov US$3.790 millones en ventas del primer día,
-    más de 4 veces lo que hizo GTA V en sus primeras 24 h (~US$800 millones, 2013), y 32,5 millones de copias en
-    preventa ([Forbes Chile, 20 nov 2026](https://forbes.cl/life/2026-11-20/gta-6-recaudo-3-800-millones-de-dolares-en-ventas-el-primer-dia-el-mayor-lanzamiento-de-la-historia-en-el-sector-del-entretenimiento/); [Emol](https://www.emol.com/noticias/Economia/2026/11/20/1217744/gta-recaudacion.html)). Ganó en los The Game Awards del 10–11 dic y fue de lo más buscado el 11 dic ([Telemundo](https://www.telemundo.com/noticias/noticias-telemundo/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-viernes-11-de-diciembre-de-2026-tmvo13253545)); confirmar el premio exacto en fuente antes de citarlo.
-  - **Puente al dinero:** cómo gana dinero un videojuego que tardó 13 años: la apuesta de una empresa, el riesgo de
-    gastar años sin ingresos y por qué un solo producto puede mover el valor de una compañía.
-  - **Dato:** US$3.790 M el primer día (cifra de la empresa); Sensor Tower estimó menos, ~US$2.360 M: si se cita,
-    decir «según la empresa».
-  - **Ángulo:** la cuenta por minuto/segundo del primer día («cada segundo, X dólares») contra lo que gana una
-    persona en un año.
-  - **Cuidado legal:** sin imágenes ni música del juego (copyright): se dibuja en código; no recomendar la acción.
 
 ### Mié 16 dic
 - **E-4 · La empresa de robots que subió 460 % el primer día: qué es una salida a bolsa y qué pasa después** · `P1` · inversión: sí · caduca: no · **→ W51-12 (Devuelto 13 dic: sigue libre)**
@@ -66,6 +67,21 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Dato:** +460 % al cierre del debut; 8.000 veces la demanda; ingresos 2025 ≈ US$253 M (fuentes de arriba).
   - **Ángulo:** «8.000 personas querían el mismo pastel»: la fila para entrar y quién se queda con el último trozo.
   - **Cuidado legal:** no nombrar la acción como oportunidad; lo pasado con fecha y «no garantiza nada».
+
+- **E-18 · Murió «el hombre de los seis millones de dólares»: ¿cuánto serían hoy esos 6 millones?** · `P1` · inversión: sí · caduca: 21 dic · **confirmado (AP)** · candidato para Alain
+  - **Por qué ahora:** AP confirmó el 13 dic 2026 que Lee Majors murió a los 87 años; causa no revelada
+    ([ABC7/AP](https://abc7.com/post/lee-majors-star-million-dollar-man-fall-guy-dies-87/20157169/);
+    [Fox 5](https://www.fox5ny.com/news/lee-majors-dies); Telemundo habló del «luto en Hollywood» el 14 dic). La serie
+    (1973–78) se emitió en toda Latinoamérica.
+  - **Puente al dinero:** el título era una cifra «imposible» en 1973. Dos cuentas con la misma cifra de partida: lo
+    que valen hoy 6 millones de entonces (inflación) y lo que serían invertidos en un índice amplio (interés compuesto).
+  - **Dato:** sin dato todavía: la inflación, con la calculadora oficial del IPC de EE. UU. (BLS) y la fecha; el índice,
+    con una calculadora pública del S&P 500 con su nombre, «hipotético» y «no garantiza nada». Si no se verifica, el
+    guion no pone cifra.
+  - **Ángulo:** «Le pusieron precio a un hombre… y el precio se quedó viejo»: el contador de 1973 a 2026.
+  - **Cuidado legal:** respeto (nada de bromas sobre su muerte); sin su imagen ni la de la serie (se dibuja). **No el
+    mismo día ni el día siguiente que W51-07 (Buffett)**: Decisiones lo separa. No repetir la montaña rusa de W51-08 (ni publicarlos en días seguidos):
+    aquí manda la comparación inflación contra índice, no las crisis.
 
 ### Jue 17 dic
 - **E-15 · Tu dinero en una montaña rusa: 100 dólares en un índice amplio durante 30 años** · `P1` · inversión: sí · caduca: no · **para Alain** · **pedido de Andrés (buzón 11 dic)** · **→ W51-08** (Semana, 13 dic)
@@ -169,6 +185,23 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Cuidado legal:** no comparar ni nombrar administradoras, fondos ni bancos; no decir «cámbiate»; el porcentaje
     como concepto.
 
+### Mar 22 dic
+- **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no
+  - **Por qué ahora:** con la bolsa en corrección (E-20) y el debate de la burbuja de la IA (E-6), la pregunta de la
+    semana es «¿está cara o barata?». El PER (precio entre beneficio por acción) es la primera vara que usa cualquiera.
+    Es el subtema de inversión que el reparto de Alain pide («empresas y cómo analizarlas con PER») y aún no hemos tocado.
+  - **Puente al dinero:** si compras un puesto que gana 100 al año y pagas 2.000, tardas 20 años en recuperar lo que
+    pusiste con sus ganancias: eso es un PER de 20. Pagar más años por lo mismo solo tiene sentido si crees que va a
+    ganar mucho más.
+  - **Dato:** el PER medio histórico del S&P 500 y el actual, **solo de una fuente pública con fecha** (p. ej. la
+    serie de Shiller o S&P Dow Jones Indices); el CAPE de E-6 (39,9 en dic 2025 frente a 44,2 en dic 1999,
+    [CaixaBank Research](https://www.caixabankresearch.com/es/node/14133/printable/print)) vale si se dice que es otra
+    medida. Si no se verifica, el ejemplo del puesto va sin cifras reales.
+  - **Ángulo:** dos puestos de limonada iguales con precios distintos: «¿por cuál pagarías 50 años de ganancias?».
+    Remate: un PER alto no dice «vende», dice «el precio ya cuenta con mucho futuro».
+  - **Cuidado legal:** ninguna acción ni empresa como ejemplo de «cara» o «barata»; el PER como concepto; no decir que
+    el mercado «va a caer». No pegarse a E-4 (salida a bolsa) ni a E-6 el mismo día.
+
 ## Reserva (3)
 - **E-5 · Bad Bunny, 19.500 millones de reproducciones en 2026: ¿cuánto se paga por cada una?** · `P3` · inversión: no · caduca: 31 dic · además, TIME lo nombró «icono del año» el 10 dic ([Euronews](https://es.euronews.com/2026/12/10/dario-amodei-ceo-de-anthropic-es-la-persona-del-ano-2026-de-time))
   - **Por qué ahora:** Spotify Wrapped del 2 dic 2026: Bad Bunny, el artista más escuchado del mundo por quinta vez,
@@ -181,30 +214,29 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Cuidado legal:** sin su música ni su imagen; nada de afirmar cuánto cobra él (no es público).
 - **E-11 · El Gordo de Navidad: de 400.000 € el fisco se queda 72.000** · `P2` · inversión: no · caduca: 22 dic.
   Retención del 20 % por encima de 40.000 € por décimo ([Bankinter](https://www.bankinter.com/blog/finanzas-personales/calculadora-premios-loteria-hacienda)). Dato de España: el guion lo dice y da la equivalencia en dólares. **Sin promover el juego:** el ángulo es la cuenta del premio, no «compra lotería». Ojo: W51-06 (lotería en la oficina) está Devuelto; no repetir su ángulo.
-- **E-18 · Murió «el hombre de los seis millones de dólares»: ¿cuánto serían hoy esos 6 millones?** · `P1` · inversión: sí · caduca: 21 dic · **sin confirmar**
-  - **Por qué ahora:** EFE (vía [Infobae, 13 dic 2026](https://www.infobae.com/america/agencias/2026/12/13/temas-del-dia-de-internacional-del-domingo-13-de-diciembre-de-2026-1200-gmt/))
-    y [Wikipedia](https://en.wikipedia.org/wiki/Lee_Majors) dan por fallecido a Lee Majors el 12 dic, a los 87 años
-    (la serie de 1973–78 se emitió en Latinoamérica). **Hubo un bulo de su muerte en 2020** ([PolitiFact](https://politifact.com/factchecks/2020/jan/02/blog-posting/lee-majors-death-hoax-goes-viral-facebook/)):
-    no se usa hasta confirmarlo en una agencia o medio grande (AP, Reuters, EFE con nota propia).
-  - **Puente al dinero:** el título de la serie era una cifra «imposible» en 1973. Lo que valen hoy 6 millones de
-    entonces (inflación) contra lo que serían invertidos en un índice amplio (interés compuesto): dos cuentas, la misma
-    cifra de partida.
-  - **Dato:** sin dato todavía: la cuenta de inflación, con la calculadora oficial del IPC de EE. UU. (BLS) y la fecha;
-    la del índice, con una calculadora pública del S&P 500 con su nombre, «hipotético» y «no garantiza nada».
-  - **Ángulo:** «Le pusieron precio a un hombre… y el precio se quedó viejo»: el contador de 1973 a 2026.
-  - **Cuidado legal:** respeto (murió hace días, como Buffett en W51-07): nada de bromas; sin su imagen ni la de la
-    serie (se dibuja). No dos vídeos de «famoso que murió» en días seguidos.
+- **E-20 · La bolsa de EE. UU., otra vez en «corrección»: la segunda en un mes** · `P1` · inversión: sí · caduca: 19 dic · **exprés, solo si Investigación confirma el cierre**
+  - **Por qué ahora:** el S&P 500 cerró el lun 14 dic en ≈6.984,58 (−1,15 %), por debajo de la línea del −10 % desde el
+    récord del 6 oct (≈7.037); ya había estado ahí el 20 nov (6.910,39, −11,6 %). Fuentes en «Vigilar» arriba.
+  - **Puente al dinero:** es la segunda parte de E-13 (W50-23, que contó «a un pasito»): qué es una corrección, cada
+    cuánto pasa y que entrar y salir dos veces en un mes es lo normal del vaivén, no una señal.
+  - **Dato:** el cierre del 14 dic **confirmado en una fuente con cifra** (hay dos versiones); la frecuencia de las
+    correcciones, de una fuente histórica con nombre ([History of Market](https://historyofmarket.com/sp500/corrections/), verificar).
+  - **Ángulo:** el mismo personaje de W50-23 (Leo y su alcancía) cruzando la línea roja que ya vio: «te dije que era un
+    pasito… y lo dimos dos veces».
+  - **Cuidado legal:** Bolsa de EE. UU. va en 2 de los últimos 15: con este serían 3 y queda **saturado** después. No
+    predecir más caídas ni decir «compra la caída»; pasado con fecha.
 
 ## Saturados (no encargar salvo ESCALAR)
-*Últimos 15 vídeos publicados, programados o aprobados (W50-08 a W50-23, W51-01 a W51-05, W51-07, W51-09, W51-11).*
+*Últimos 15 vídeos publicados, programados o aprobados (sin cambios desde el 14 dic: no se ha publicado nada nuevo; W51-08 y W51-10 Aprobados).*
 - Aguinaldo / bono / paga extra · 4 (W51-04, W51-01, W50-15, W50-06)
 - Grupo de la familia o del trabajo, «Nunca, NUNCA» · 4 (W50-06, W50-14, W50-15, W50-16) — **la serie Tía Chuy
   está en ESCALAR**: puede volver (tope 2 por tanda), en neutro; H66 propone probarla como plantilla con regla nueva.
 - Precios, inflación, dólar y tasas · 5 (W50-08, W50-09, W50-19, W50-20, W50-21) — y el exprés de dato suelto, MATAR.
   E-13 no es este asunto: va de la bolsa y se cuenta con Alain, no como dato suelto.
 - Quincena · 2 (W49-29, W50-19): al límite, mejor no.
-- Bolsa de EE. UU. (S&P 500, caída) · 2 (W50-22, W50-23): E-6 va de burbujas en la historia, no de la caída de esta semana.
-- Muerte de un famoso · 1 (W51-07): E-18 solo si no sale el día siguiente a Buffett.
+- Bolsa de EE. UU. (S&P 500, caída) · 2 (W50-22, W50-23): E-6 va de burbujas en la historia y E-19 del PER, no de la caída de esta semana; E-20 sería la 3.ª (exprés).
+- Muerte de un famoso · 1 (W51-07): E-18 sí, pero no el mismo día ni el siguiente que Buffett.
+- Interés compuesto con cifra a 30 años · 2 (W51-07, W51-08) + E-17 y E-18 encargados: que cada uno lleve su ángulo (comisión; inflación contra índice), nunca dos seguidos.
 - Deudas y tarjeta · 2 (W51-02, W51-05): E-16 va de regalos y del «yo de enero», no del pago mínimo.
 
 ## Encargados
@@ -212,3 +244,4 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 - E-2 · Nvidia y la concentración del S&P 500 (100 dólares repartidos) · **W50-22** (para Alain · vídeo de prueba; espera el visto bueno de Andrés) · 11 dic
 - E-13 · La bolsa a un pasito de la «corrección» y cada cuánto pasa · **W50-23** (E-X · exprés, Investigación de tarde; Leo, alcancía; regla con línea roja; Aprobado) · 12 dic. Cierre de semana: S&P 500 −3,16 % hasta 7.066,17, a un 9,63 % del máximo del 6 oct ([CEO Economy, 11 dic 2026](https://ceoeconomy.com/article/nyse-market-close-2026-12-11)).
 - E-14 · Buffett: la fortuna contra la casa de 1958 · **W51-07** (para Alain; Aprobado 13 dic, espera hueco en Metricool) · 13 dic
+- E-3 · GTA VI: 3.790 millones en un día · **W51-09** (Aprobado; su hueco era el 15 dic, espera hueco en Metricool) · 15 dic
