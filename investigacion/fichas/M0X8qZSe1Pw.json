@@ -1,0 +1,130 @@
+{
+  "id": "M0X8qZSe1Pw",
+  "url": "https://www.youtube.com/shorts/M0X8qZSe1Pw",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "How the poor stay poor 🤡 | #business #richest #sherubhaiai  #money #shorts",
+  "canal": "Aftab Raahi ",
+  "vistas": 15497,
+  "ratio": 14.8,
+  "duracion_s": 86,
+  "formato": "cara + gráficos",
+  "nicho": "Finanzas personales y mentalidad de riqueza",
+  "hook": {
+    "texto_y_visual_0_3s": "Presentador pregunta cómo Sheru se hizo millonario a los 25 junto a gráfico de león rico.",
+    "tecnica": "Pregunta directa con contraste personaje rico/presentador",
+    "por_que_engancha": "Genera curiosidad sobre riqueza rápida mediante una fábula."
+  },
+  "segundo_gancho": "Transición de calendario retrocediendo 20 años para iniciar la historia.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5,
+      "que_se_ve": "Presentador introduce el caso del león Sheru.",
+      "tecnica_visual": "Plano medio con subtítulos dinámicos"
+    },
+    {
+      "desde_s": 6,
+      "hasta_s": 10,
+      "que_se_ve": "Animación de hojas de calendario pasando de 2028 a 2006.",
+      "tecnica_visual": "Animación 2D de volteo de páginas"
+    },
+    {
+      "desde_s": 10,
+      "hasta_s": 22,
+      "que_se_ve": "Sheru rico y su vecino gato pobre en la mina.",
+      "tecnica_visual": "Ilustración 2D de personajes"
+    },
+    {
+      "desde_s": 23,
+      "hasta_s": 29,
+      "que_se_ve": "Presentador reflexiona sobre la envidia entre amigos.",
+      "tecnica_visual": "Corte a cámara del hablante"
+    },
+    {
+      "desde_s": 30,
+      "hasta_s": 42,
+      "que_se_ve": "Ambos trabajan en la mina; el gato gasta todo su dinero de inmediato.",
+      "tecnica_visual": "Animación de estilo historieta"
+    },
+    {
+      "desde_s": 43,
+      "hasta_s": 106,
+      "que_se_ve": "El león ahorra, reinvierte contratando obreros y recupera su fortuna.",
+      "tecnica_visual": "Secuencia narrativa de progresión"
+    },
+    {
+      "desde_s": 107,
+      "hasta_s": 123,
+      "que_se_ve": "Metáfora visual del perro eligiendo un hueso sobre fajos de dinero.",
+      "tecnica_visual": "Animación demostrativa"
+    },
+    {
+      "desde_s": 124,
+      "hasta_s": 126,
+      "que_se_ve": "Presentador pide seguir la cuenta.",
+      "tecnica_visual": "Plano final con subtítulo de llamado a la acción"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 28,
+    "segundos_por_plano_medio": 3,
+    "comentario": "Cortes frecuentes alternando entre el narrador y la animación para evitar caída de retención."
+  },
+  "momento_wow": {
+    "segundo": 53,
+    "que_pasa": "El león usa sus pocos ahorros para contratar empleados en lugar de consumir, mostrando el concepto de apalancamiento."
+  },
+  "cierre": {
+    "tipo": "Llamada a la acción",
+    "hace_bucle": false,
+    "cta": "Sigue para ver más vídeos"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif gruesa, amarilla y blanca",
+    "animacion": "Aparición palabra por palabra (Pop-in)",
+    "subtitulos": "Ubicados en la zona inferior central con resalte amarillo"
+  },
+  "color_y_luz": "Fondo del hablante en tonos oscuros; animaciones muy saturadas y de alto contraste.",
+  "camara_y_transiciones": [
+    "Corte directo",
+    "Pase de página de calendario",
+    "Transición de humo"
+  ],
+  "efectos": [
+    "Subtítulos dinámicos",
+    "Efecto de lluvia de dinero",
+    "Burbujas de pensamiento"
+  ],
+  "graficos_y_datos": "Personajes animados representativos (León, Gato, Perro) simulando clases financieras.",
+  "sonido": {
+    "voz": "Locución enérgica, clara y de ritmo rápido.",
+    "musica": "Pista lo-fi/hip-hop suave de fondo.",
+    "efectos_sonido": [
+      "Swoosh",
+      "Monedas",
+      "Golpe de herramientas"
+    ],
+    "mezcla": "Voz principal en primer plano con música tenue."
+  },
+  "que_lo_hace_premium": [
+    "Narración en formato parábola accesible",
+    "Animaciones customizadas para ilustrar el concepto financiero",
+    "Subtitulado dinámico sincronizado al cuadro"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Calendario numérico de cuenta regresiva",
+      "como_hacerlo_en_codigo": "Usar `interpolate(frame, [0, 30], [2028, 2006])` redondeando valores y renderizando hojas con `rotateX`."
+    },
+    {
+      "tecnica": "Subtítulos con resaltado activo",
+      "como_hacerlo_en_codigo": "Mapear palabras y aplicar `spring()` de escala y cambio de color al coincidir el timestamp actual con la palabra."
+    }
+  ],
+  "idea_para_ALIGN": "Plantilla reutilizable de parábolas financieras con dos personajes animados que toman decisiones de dinero opuestas.",
+  "mecanismo_humor": "personaje tipo (el león)",
+  "estilo_visual": "cara + gráficos",
+  "jerga": "ninguna (inglés/hindi)"
+}

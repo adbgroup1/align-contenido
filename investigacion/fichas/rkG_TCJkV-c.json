@@ -1,0 +1,126 @@
+{
+  "id": "rkG_TCJkV-c",
+  "url": "https://www.youtube.com/shorts/rkG_TCJkV-c",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "Todos se van por Año Nuevo menos él 😅 #Humor #AñoNuevo #Shorts",
+  "canal": "Miax685",
+  "vistas": 488311,
+  "ratio": 6.6,
+  "duracion_s": 251,
+  "formato": "otro",
+  "nicho": "Humor y relaciones personales",
+  "hook": {
+    "texto_y_visual_0_3s": "Un motocarro entra bruscamente por la puerta de una casa casi atropellando al protagonista.",
+    "tecnica": "Acción repentina en primer plano con peligro inminente",
+    "por_que_engancha": "Genera sorpresa y tensión inmediata por el peligro real de atropello."
+  },
+  "segundo_gancho": "El descubrimiento de que vendieron su maíz para comprar fuegos artificiales",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Entrada brusca en moto a la casa",
+      "tecnica_visual": "Cámara subjetiva en movimiento"
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 15,
+      "que_se_ve": "Conversación sobre fuegos artificiales",
+      "tecnica_visual": "Planos medios y contraplanos con subtítulos dinámicos"
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 30,
+      "que_se_ve": "Descubrimiento del trueque del maíz",
+      "tecnica_visual": "Zoom rápido y reacción exagerada"
+    },
+    {
+      "desde_s": 30,
+      "hasta_s": 60,
+      "que_se_ve": "Discusión y preparación de maletas para irse",
+      "tecnica_visual": "Cámara en mano dinámica"
+    },
+    {
+      "desde_s": 60,
+      "hasta_s": 120,
+      "que_se_ve": "La chica se va y los amigos también deciden irse",
+      "tecnica_visual": "Secuencia de persecución y comedia física"
+    },
+    {
+      "desde_s": 120,
+      "hasta_s": 180,
+      "que_se_ve": "El protagonista intenta unirse al viaje sin éxito",
+      "tecnica_visual": "Tomas en carretera y caídas cómicas"
+    },
+    {
+      "desde_s": 180,
+      "hasta_s": 251,
+      "que_se_ve": "Soledad en casa y celebración nocturna",
+      "tecnica_visual": "Cambio de iluminación a nocturna con fuegos artificiales"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 85,
+    "segundos_por_plano_medio": 3,
+    "comentario": "Ritmo muy dinámico con cortes frecuentes que mantienen la atención alta."
+  },
+  "momento_wow": {
+    "segundo": 248,
+    "que_pasa": "Gran espectáculo de fuegos artificiales en solitario durante la noche"
+  },
+  "cierre": {
+    "tipo": "Emotivo y cómico",
+    "hace_bucle": false,
+    "cta": "Ninguna explícita"
+  },
+  "tipografia": {
+    "estilo": "Bold sans-serif con bordes negros",
+    "animacion": "Pop-in palabra por palabra",
+    "subtitulos": "Dinámicos centrados con cambio de color en palabras clave"
+  },
+  "color_y_luz": "Luz natural diurna que cambia a iluminación cálida de velas y fuegos artificiales de noche",
+  "camara_y_transiciones": [
+    "Cámara subjetiva",
+    "Cámara en mano",
+    "Zooms rápidos",
+    "Cortes directos"
+  ],
+  "efectos": [
+    "Efectos de signos de interrogación animados",
+    "Efectos de enfado animados"
+  ],
+  "graficos_y_datos": "Ninguno",
+  "sonido": {
+    "voz": "Diálogos enérgicos y expresivos en español",
+    "musica": "Banda sonora cómica y dramática según la escena",
+    "efectos_sonido": [
+      "Golpes",
+      "Frenazos",
+      "Risas",
+      "Explosiones de fuegos artificiales"
+    ],
+    "mezcla": "Voces claras sobre música y efectos de sonido prominentes"
+  },
+  "que_lo_hace_premium": [
+    "Actuación expresiva",
+    "Edición de ritmo rápido",
+    "Efectos visuales integrados con naturalidad",
+    "Narrativa humorística sólida"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Subtítulos dinámicos palabra por palabra",
+      "como_hacerlo_en_codigo": "Usar Sequence y interpolate para escalar cada palabra al tiempo exacto de audio."
+    },
+    {
+      "tecnica": "Iconos de reacción animados sobre la cabeza",
+      "como_hacerlo_en_codigo": "Posicionar componentes SVG con useCurrentFrame y efectos de rebote (spring)."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar la estructura de conflicto y resolución cómica a un sketch animado sobre finanzas personales, como gastar los ahorros en cosas innecesarias.",
+  "mecanismo_humor": "exageración + giro",
+  "estilo_visual": "otro (live action IA, 4 min)",
+  "jerga": "mexicana rural, natural"
+}

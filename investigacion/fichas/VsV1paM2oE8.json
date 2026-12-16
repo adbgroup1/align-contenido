@@ -1,0 +1,107 @@
+{
+  "id": "VsV1paM2oE8",
+  "url": "https://www.youtube.com/shorts/VsV1paM2oE8",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "El abuelo anunció su herencia en Navidad… y repartió sus DEUDAS 💸🎄 #shorts",
+  "canal": "HISTORIA EN CAOS",
+  "vistas": 5038,
+  "ratio": 11,
+  "duracion_s": 17,
+  "formato": "motion sin cara",
+  "nicho": "finanzas personales",
+  "hook": {
+    "texto_y_visual_0_3s": "El abuelo dijo que en la cena de Navidad anunciaría su herencia con un sobre en la mano.",
+    "tecnica": "Promesa de revelación impactante + personaje sonriente inocente",
+    "por_que_engancha": "Genera curiosidad inmediata sobre el reparto de dinero entre familiares codiciosos."
+  },
+  "segundo_gancho": "La familia llegó puntual por primera vez en 10 años al ver el cebo del dinero.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Abuelo sonriente con sobre en la mano frente a chimenea y árbol de navidad.",
+      "tecnica_visual": "Personaje 2D estático con parpadeo y subtítulo superior."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 6,
+      "que_se_ve": "Aparición de la tía y el primo a los lados, todos con sonrisa ambiciosa.",
+      "tecnica_visual": "Entrada escalonada de personajes con zoom sutil de cámara."
+    },
+    {
+      "desde_s": 6,
+      "hasta_s": 9,
+      "que_se_ve": "El abuelo abre el sobre y muestra letrero rojo de DEUDAS.",
+      "tecnica_visual": "Cambio de expresión de los familiares y aparición de tarjeta de deuda con precio."
+    },
+    {
+      "desde_s": 9,
+      "hasta_s": 14,
+      "que_se_ve": "Reparto de deudas: hipoteca a la tía, carro al primo y el perro al narrador.",
+      "tecnica_visual": "Planes secuenciales mostrando tarjetas flotantes de montos negativos."
+    },
+    {
+      "desde_s": 14,
+      "hasta_s": 17,
+      "que_se_ve": "El narrador con su perro y el abuelo con corazón flotando arriba.",
+      "tecnica_visual": "Corazón animado pulsando y llamada a la suscripción."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 5,
+    "segundos_por_plano_medio": 3.4,
+    "comentario": "Ritmo constante adaptado al compás de la narración y los giros de guion."
+  },
+  "momento_wow": {
+    "segundo": 7,
+    "que_pasa": "El giro inesperado donde la herencia no es dinero a repartir, sino deudas para los interesados."
+  },
+  "cierre": {
+    "tipo": "Suscripción con gancho de continuidad",
+    "hace_bucle": true,
+    "cta": "¡SUSCRÍBETE! mañana: otra historia de la familia"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold redondeada blanca con trazo negro",
+    "animacion": "Aparición pop-up sincronizada con la locución",
+    "subtitulos": "Palabra por palabra centrada en la parte superior del vídeo"
+  },
+  "color_y_luz": "Paleta navideña cálida con fondo verde tapizado y acentos rojos y dorados",
+  "camara_y_transiciones": [
+    "Cortes directos",
+    "Zoom in gradual en el gancho",
+    "Panorámicas estáticas con personajes anclados"
+  ],
+  "efectos": [
+    "Corazón flotante",
+    "Tarjetas de deudas con bordes rojos",
+    "Brillo estelar en el árbol"
+  ],
+  "graficos_y_datos": "Tarjetas informativas simulando facturas de deuda (Hipoteca $200M, Carro $80M)",
+  "sonido": {
+    "voz": "Narración en off masculina pausada, narrativa y con tono irónico",
+    "musica": "Villancico navideño alegre de fondo estilo instrumental",
+    "efectos_sonido": [
+      "Campanitas navideñas",
+      "Sonido de papel al abrir sobre"
+    ],
+    "mezcla": "Voces limpias y prominentes sobre música moderada"
+  },
+  "que_lo_hace_premium": [
+    "Animación vectorial limpia estilo infografía de autor",
+    "Giro narrativo con moraleja financiera y emocional",
+    "Sincronización milimétrica entre texto, voz y gestos de personajes"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Aparición de tarjetas de deudas flotantes",
+      "como_hacerlo_en_codigo": "Usar interpolate y spring de Remotion para animar la escala y opacidad de un contenedor flex con fondo rojo y texto blanco al cambiar el frame de la escena."
+    }
+  ],
+  "idea_para_ALIGN": "Crear una historia animada de finanzas donde un error de presupuesto familiar destruye las navidades y se resuelve con una app de control de gastos.",
+  "mecanismo_humor": "giro (la herencia son deudas)",
+  "estilo_visual": "documental (2D, narración irónica)",
+  "jerga": "neutra"
+}

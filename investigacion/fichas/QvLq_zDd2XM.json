@@ -1,0 +1,77 @@
+{
+  "id": "QvLq_zDd2XM",
+  "url": "https://www.youtube.com/shorts/QvLq_zDd2XM",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "El gimnasio ya sabe lo que harás en enero 💀🏋️",
+  "canal": "Zascazo",
+  "vistas": 8212,
+  "ratio": 55.1,
+  "duracion_s": 5,
+  "formato": "otro",
+  "nicho": "Humor / Memes / Entretenimiento",
+  "hook": {
+    "texto_y_visual_0_3s": "Meme tipo hilo de Twitter sobre propósitos de año nuevo y el gimnasio.",
+    "tecnica": "Relatabilidad y formato meme viral reconocible.",
+    "por_que_engancha": "Genera empatía inmediata con la contradicción entre ir al gimnasio y quedarse en el sofá."
+  },
+  "segundo_gancho": "La respuesta cómica de 'Tu sofá' reconfortando al usuario.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5,
+      "que_se_ve": "Captura fija tipo Twitter con tweets simulados de 'Yo', 'Tu gimnasio' y 'Tu sofá', sobre un GIF de Jordan Peele sudando etiquetado como 'Yo:'.",
+      "tecnica_visual": "Composición estática de meme con elemento animado intercalado (GIF/Vídeo sudando)."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 1,
+    "segundos_por_plano_medio": 5,
+    "comentario": "Imagen fija con animación interna continua. Ideal para lectura rápida de meme."
+  },
+  "momento_wow": {
+    "segundo": 0,
+    "que_pasa": "La aparición iterativa del giro de comedia en los tweets del sofá."
+  },
+  "cierre": {
+    "tipo": "Final abierto / Loop estático",
+    "hace_bucle": true,
+    "cta": "Ninguno"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif tipo Twitter (Chirp / Segoe UI / Helvetica).",
+    "animacion": "Sin animación, texto plano estilo captura.",
+    "subtitulos": "Sin subtítulos adicionales."
+  },
+  "color_y_luz": "Modo oscuro estilo interfaz de X/Twitter con alto contraste.",
+  "camara_y_transiciones": [
+    "Plano fijo estático"
+  ],
+  "efectos": [
+    "Loop de vídeo integrado (GIF Jordan Peele)"
+  ],
+  "graficos_y_datos": "Simulación de interfaz de red social con fotos de perfil e iconos de interacción.",
+  "sonido": {
+    "voz": "Sin voz",
+    "musica": "Sin música",
+    "efectos_sonido": [
+      "Sonido ambiental de grillos nocturnos"
+    ],
+    "mezcla": "Audio limpio ambiental constante."
+  },
+  "que_lo_hace_premium": [
+    "Simplicidad efectiva del formato meme",
+    "Uso inteligente del silencio/sonido de grillos para enfatizar la incomodidad humorística"
+  ],
+  "nota_calidad_visual_1_10": 6,
+  "recetas_remotion": [
+    {
+      "tecnica": "UI de Tweet estática con video/GIF incrustado",
+      "como_hacerlo_en_codigo": "Crear un contenedor Flexbox/Grid imitando Twitter. Usar el componente <OffthreadVideo /> o <Img /> para el GIF de reacción en la parte inferior."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar a finanzas: 'Este año sí ahorro el 50% de mi sueldo' -> Responde 'Tu cuenta bancaria' -> Responde 'Tus compras de Amazon'. GIF de reacción sudando al final.",
+  "mecanismo_humor": "identificación + personificación (el sofá responde)",
+  "estilo_visual": "chat (hilo de tuits)",
+  "jerga": "neutra"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "VZLW9edVvgY",
+  "url": "https://www.youtube.com/shorts/VZLW9edVvgY",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "How Petrol Pump Owners REALLY Make Money 💰 #petrolpump  #businessideas  #shorts #moneypsychology",
+  "canal": "MoneyScope",
+  "vistas": 8137,
+  "ratio": 203.4,
+  "duracion_s": 133,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales / Negocios",
+  "hook": {
+    "texto_y_visual_0_3s": "Texto 'PETROL = AMEER?' con personaje animado en una gasolinera.",
+    "tecnica": "Afirmación contraintuitiva y pregunta directa.",
+    "por_que_engancha": "Cuestiona el mito de que vender gasolina te hace millonario."
+  },
+  "segundo_gancho": "Desglose del margen real por litro (3-4 rupias vs costes operativos).",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 10,
+      "que_se_ve": "Personaje explica que el combustible es solo un gancho de tráfico.",
+      "tecnica_visual": "Zoom in a personaje estilo stickman 3D con bocas animadas."
+    },
+    {
+      "desde_s": 10,
+      "hasta_s": 25,
+      "que_se_ve": "Cálculo del margen real de gasolina (Rs 3-4/L) y diésel (Rs 2-3/L).",
+      "tecnica_visual": "Barras de progreso superior e insignias de precios con temblor."
+    },
+    {
+      "desde_s": 25,
+      "hasta_s": 48,
+      "que_se_ve": "Lista de gastos fijos: electricidad, sueldos, mantenimiento y evaporación.",
+      "tecnica_visual": "Carteles flotantes de texto e íconos de sudor/pérdida."
+    },
+    {
+      "desde_s": 48,
+      "hasta_s": 106,
+      "que_se_ve": "Las 5 fuentes reales de ingresos: nitrógeno/PUC, aceite, alquileres, tiendas y publicidad.",
+      "tecnica_visual": "Contador numerado del 1 al 5 en el margen superior."
+    },
+    {
+      "desde_s": 106,
+      "hasta_s": 149,
+      "que_se_ve": "Ventas al por mayor a transportistas y revalorización del terreno.",
+      "tecnica_visual": "Gráfico de barras en cartel publicitario con crecimiento de valor."
+    },
+    {
+      "desde_s": 149,
+      "hasta_s": 133,
+      "que_se_ve": "Resumen de los 5 puntos y llamada a la acción para comentar.",
+      "tecnica_visual": "Lista recapitulativa final en pantalla."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 35,
+    "segundos_por_plano_medio": 3.8,
+    "comentario": "Dinámico y constante, cambia de ángulo visual con cada nuevo concepto contable."
+  },
+  "momento_wow": {
+    "segundo": 64,
+    "que_pasa": "Comparativa de balanza: 1L de aceite genera el mismo beneficio que 30L de gasolina."
+  },
+  "cierre": {
+    "tipo": "Pregunta de interacción con resumen visual",
+    "hace_bucle": false,
+    "cta": "¿Cuál de estas 5 vías de ingreso te sorprendió más? Comenta el número."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif gruesa con bordes negros (estilo cómic/meme empresarial).",
+    "animacion": "Pop-in rápido y resaltados en amarillo/verde.",
+    "subtitulos": "Subtítulos automáticos palabra por palabra en la parte inferior."
+  },
+  "color_y_luz": "Paleta saturada primaria (rojo, azul, verde) con estética 3D tipo videojuego casual.",
+  "camara_y_transiciones": [
+    "Zoom digital dinámico al rostro",
+    "Panorámica lateral de seguimiento a vehículos",
+    "Cortes directos entre zonas de la gasolinera"
+  ],
+  "efectos": [
+    "Lluvia de billetes animados",
+    "Emoticonos de llanto y sudor",
+    "Gráficos de barras interactivos"
+  ],
+  "graficos_y_datos": "Indicadores flotantes de precios, barra de progreso superior de costes y tarjetas numéricas.",
+  "sonido": {
+    "voz": "Voz narrativa en hindi, expresiva y enérgica.",
+    "musica": "Fondo lo-fi / cómico de volumen bajo.",
+    "efectos_sonido": [
+      "Pop al aparecer texto",
+      "Ching de caja registradora",
+      "Sonido de monedas"
+    ],
+    "mezcla": "Voz prominente en primer plano con efectos sutiles de acentuación."
+  },
+  "que_lo_hace_premium": [
+    "Narrativa visual estructurada paso a paso con contador.",
+    "Uso de analogías visuales sencillas para conceptos financieros complejos."
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Barra de progreso de pasos superiores",
+      "como_hacerlo_en_codigo": "Usar interpolate de Remotion coordinado con frame activo para iluminar los círculos del 1 al 5."
+    },
+    {
+      "tecnica": "Balanza de comparación de beneficios",
+      "como_hacerlo_en_codigo": "Animar rotación de un contenedor mediante spring() apoyado en la diferencia de pesos numéricos."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar el modelo de negocio oculto detrás de los gimnasios low-cost mostrando por qué no les conviene que vayas a entrenar.",
+  "mecanismo_humor": "ninguno (mito desmontado)",
+  "estilo_visual": "documental (personaje 2D + margen por litro)",
+  "jerga": "ninguna (inglés/hindi)"
+}

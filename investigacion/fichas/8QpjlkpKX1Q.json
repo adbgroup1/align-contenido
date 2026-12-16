@@ -1,0 +1,115 @@
+{
+  "id": "8QpjlkpKX1Q",
+  "url": "https://www.youtube.com/shorts/8QpjlkpKX1Q",
+  "fuente": "gemini",
+  "modelo": "gemini-3.1-flash-lite",
+  "titulo": "Rich vs Poor on Christmas #shorts",
+  "canal": "K Logic Animation",
+  "vistas": 5634,
+  "ratio": 14.2,
+  "duracion_s": 27,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales y valores sociales",
+  "hook": {
+    "texto_y_visual_0_3s": "Texto en pantalla 'Rich People's Christmas' vs 'Poor People's Christmas' con personajes de Roblox.",
+    "tecnica": "Comparativa dicotómica inmediata.",
+    "por_que_engancha": "Utiliza un sesgo cognitivo de contraste que genera curiosidad instantánea sobre la diferencia de estilos de vida."
+  },
+  "segundo_gancho": "La inversión de roles donde el rico termina solo y el pobre comparte su cena, desafiando la expectativa inicial.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Comparativa de decoración de árboles de Navidad.",
+      "tecnica_visual": "Pantalla dividida horizontal."
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 8,
+      "que_se_ve": "Interacción con Santa Claus.",
+      "tecnica_visual": "Corte rápido entre escenarios."
+    },
+    {
+      "desde_s": 8,
+      "hasta_s": 12,
+      "que_se_ve": "Cena de Navidad.",
+      "tecnica_visual": "Simetría visual."
+    },
+    {
+      "desde_s": 12,
+      "hasta_s": 16,
+      "que_se_ve": "Apertura de regalos.",
+      "tecnica_visual": "Zoom in sutil."
+    },
+    {
+      "desde_s": 16,
+      "hasta_s": 20,
+      "que_se_ve": "Encuentro en la nieve.",
+      "tecnica_visual": "Cambio de perspectiva."
+    },
+    {
+      "desde_s": 20,
+      "hasta_s": 27,
+      "que_se_ve": "Final feliz grupal.",
+      "tecnica_visual": "Plano general de cierre."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 12,
+    "segundos_por_plano_medio": 2.25,
+    "comentario": "Ritmo acelerado sincronizado con el beat de la música para mantener la retención."
+  },
+  "momento_wow": {
+    "segundo": 18,
+    "que_pasa": "El personaje rico rompe la barrera de cristal, uniendo ambos mundos."
+  },
+  "cierre": {
+    "tipo": "Resolución moral",
+    "hace_bucle": true,
+    "cta": "Pregunta retórica sobre la riqueza."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold con borde negro",
+    "animacion": "Aparición estática centrada",
+    "subtitulos": "No tiene, usa títulos de contexto"
+  },
+  "color_y_luz": "Contraste entre tonos fríos (rico) y cálidos (pobre).",
+  "camara_y_transiciones": [
+    "Cortes directos",
+    "Sin transiciones suaves"
+  ],
+  "efectos": [
+    "Partículas de nieve",
+    "Iluminación ambiental"
+  ],
+  "graficos_y_datos": "Uso de assets 3D de Roblox para representar conceptos abstractos de riqueza.",
+  "sonido": {
+    "voz": "Canción popular (All I Want for Christmas)",
+    "musica": "Versión acelerada (sped up) para mayor energía",
+    "efectos_sonido": [
+      "Sonidos de interfaz",
+      "Ambiente navideño"
+    ],
+    "mezcla": "Música dominante con efectos integrados"
+  },
+  "que_lo_hace_premium": [
+    "Narrativa emocional",
+    "Sincronización musical perfecta",
+    "Estética reconocible"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Pantalla dividida dinámica",
+      "como_hacerlo_en_codigo": "Usar AbsoluteFill con flexbox para dividir el canvas y renderizar dos componentes de escena independientes."
+    },
+    {
+      "tecnica": "Sincronización de audio",
+      "como_hacerlo_en_codigo": "Utilizar el hook useCurrentFrame junto con un array de timestamps para disparar cambios de estado en la música."
+    }
+  ],
+  "idea_para_ALIGN": "Crear una serie de 'Finanzas de Personajes Ficticios' donde se comparen decisiones de ahorro vs gasto usando el mismo motor 3D.",
+  "mecanismo_humor": "giro moral (rico solo, pobre comparte)",
+  "estilo_visual": "3d (Roblox)",
+  "jerga": "ninguna (inglés)"
+}

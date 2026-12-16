@@ -1,0 +1,112 @@
+{
+  "id": "HduiCJQLZtc",
+  "url": "https://www.youtube.com/shorts/HduiCJQLZtc",
+  "fuente": "gemini",
+  "modelo": "gemini-3.1-flash-lite",
+  "titulo": "Vai passar o NATAL com a família? Presta atenção 🎄",
+  "canal": "Mr. Giuseppe Cadura",
+  "vistas": 48870,
+  "ratio": 12.5,
+  "duracion_s": 41,
+  "formato": "motion sin cara",
+  "nicho": "Humor / Entretenimiento",
+  "hook": {
+    "texto_y_visual_0_3s": "Texto 'NATAL EM FAMÍLIA' con personajes 3D estáticos y confeti.",
+    "tecnica": "Promesa de valor inmediata y formato visual llamativo.",
+    "por_que_engancha": "El espectador se identifica con la situación social estresante de las fiestas."
+  },
+  "segundo_gancho": "La transición rápida a la primera regla absurda mantiene la curiosidad.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Mesa de Navidad con personajes low-poly.",
+      "tecnica_visual": "Animación 3D simple"
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 11,
+      "que_se_ve": "Personaje principal interactuando con una nevera.",
+      "tecnica_visual": "Cortes rápidos"
+    },
+    {
+      "desde_s": 11,
+      "hasta_s": 22,
+      "que_se_ve": "El personaje se come la casa entera.",
+      "tecnica_visual": "Escalamiento y deformación"
+    },
+    {
+      "desde_s": 22,
+      "hasta_s": 31,
+      "que_se_ve": "Viaje en el tiempo para evitar una foto.",
+      "tecnica_visual": "Efecto de distorsión temporal"
+    },
+    {
+      "desde_s": 31,
+      "hasta_s": 41,
+      "que_se_ve": "Juicio legal por un regalo.",
+      "tecnica_visual": "Cambio de escenario súbito"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 12,
+    "segundos_por_plano_medio": 3.4,
+    "comentario": "Ritmo frenético con cambios constantes de escenario para evitar la fatiga visual."
+  },
+  "momento_wow": {
+    "segundo": 17,
+    "que_pasa": "El personaje se traga una casa entera de un bocado."
+  },
+  "cierre": {
+    "tipo": "Pregunta abierta",
+    "hace_bucle": true,
+    "cta": "Comenta qué regalo procesarías"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold, mayúsculas, color blanco con sombra.",
+    "animacion": "Aparición tipo pop-up sincronizada con la voz.",
+    "subtitulos": "Centralizados, palabra por palabra o frase corta."
+  },
+  "color_y_luz": "Paleta saturada y brillante, iluminación uniforme tipo estudio 3D.",
+  "camara_y_transiciones": [
+    "Cortes directos",
+    "Zoom in súbito",
+    "Transiciones de barrido"
+  ],
+  "efectos": [
+    "Partículas de confeti",
+    "Destellos",
+    "Efectos de sonido de dibujos animados"
+  ],
+  "graficos_y_datos": "Elementos 3D low-poly que actúan como iconos visuales.",
+  "sonido": {
+    "voz": "Narración rápida, tono irónico y entusiasta.",
+    "musica": "Loop navideño alegre con ritmo marcado.",
+    "efectos_sonido": [
+      "Sonidos de masticar",
+      "Sonidos de interfaz",
+      "Sonidos de magia"
+    ],
+    "mezcla": "Voces claras sobre música de fondo con ducking."
+  },
+  "que_lo_hace_premium": [
+    "Coherencia estética",
+    "Humor absurdo",
+    "Edición rítmica impecable"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Animación de objetos 3D",
+      "como_hacerlo_en_codigo": "Usar @react-three/fiber para renderizar modelos GLTF y controlar transformaciones mediante useFrame."
+    },
+    {
+      "tecnica": "Sincronización de texto",
+      "como_hacerlo_en_codigo": "Mapear un array de subtítulos con timestamps y usar interpolate para el efecto pop-up."
+    }
+  ],
+  "idea_para_ALIGN": "Aplicar la misma estética low-poly para explicar conceptos financieros complejos (ej. 'Cómo se come la inflación tus ahorros') usando la metáfora de comerse objetos.",
+  "mecanismo_humor": "lógica absurda (reglas de la familia)",
+  "estilo_visual": "3d (low-poly)",
+  "jerga": "portugués de Brasil"
+}

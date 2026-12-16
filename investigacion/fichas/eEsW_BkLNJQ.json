@@ -1,0 +1,109 @@
+{
+  "id": "eEsW_BkLNJQ",
+  "url": "https://www.youtube.com/shorts/eEsW_BkLNJQ",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "Mi familia hizo la cena de Navidad en casa de Sofi y no me invitaron 🎅 #shorts",
+  "canal": "Cartoncito Pregunta",
+  "vistas": 35030,
+  "ratio": 40.7,
+  "duracion_s": 15.6,
+  "formato": "motion sin cara",
+  "nicho": "Humor y animación corta",
+  "hook": {
+    "texto_y_visual_0_3s": "El hijo pregunta molesto por qué no lo invitaron a la cena de Navidad.",
+    "tecnica": "Conflicto directo y texto superior llamativo",
+    "por_que_engancha": "Genera curiosidad inmediata sobre la causa absurda del rechazo familiar."
+  },
+  "segundo_gancho": "La madre responde con indiferencia justificándose en la locación.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4.5,
+      "que_se_ve": "Plano medio de hijo y madre en mesa de diálogo.",
+      "tecnica_visual": "Animación 2D cutout con subtítulos inferiores"
+    },
+    {
+      "desde_s": 4.5,
+      "hasta_s": 6.5,
+      "que_se_ve": "Primer plano del hijo reclamando su parentesco.",
+      "tecnica_visual": "Corte a plano cerrado de énfasis"
+    },
+    {
+      "desde_s": 6.5,
+      "hasta_s": 9.5,
+      "que_se_ve": "Primer plano de la madre soñando con la comida de Sofi.",
+      "tecnica_visual": "Gráficos flotantes con corazones y pavo"
+    },
+    {
+      "desde_s": 9.5,
+      "hasta_s": 11.5,
+      "que_se_ve": "Primer plano del hijo confundido.",
+      "tecnica_visual": "Plano de reacción breve"
+    },
+    {
+      "desde_s": 11.5,
+      "hasta_s": 15.6,
+      "que_se_ve": "Plano medio general con la respuesta final de la madre.",
+      "tecnica_visual": "Plano medio de remate"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 4,
+    "segundos_por_plano_medio": 3.12,
+    "comentario": "Rápido y dinámico. Intercala planos cerrados para enfatizar las reacciones dramáticas."
+  },
+  "momento_wow": {
+    "segundo": 8,
+    "que_pasa": "Aparición cómica de un pavo asado con corazones flotantes."
+  },
+  "cierre": {
+    "tipo": "Remate cómico",
+    "hace_bucle": false,
+    "cta": "Sin CTA"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif gruesa con borde negro y texto destacado en amarillo/blanco.",
+    "animacion": "Aparición dinamica de palabras según el audio.",
+    "subtitulos": "Ubicados en la zona inferior con fondo de alto contraste."
+  },
+  "color_y_luz": "Colores planos pastel con contraste en los elementos clave.",
+  "camara_y_transiciones": [
+    "Cortes directos de plano",
+    "Zooms a primer plano para énfasis dramático"
+  ],
+  "efectos": [
+    "Elementos flotantes animados",
+    "Expresiones faciales articuladas"
+  ],
+  "graficos_y_datos": "Ilustración digital estilo cutout 2D simplificado.",
+  "sonido": {
+    "voz": "Voces actuadas con modulación cómica.",
+    "musica": "Fondo instrumental suave de estilo comedia.",
+    "efectos_sonido": [
+      "SFX de brillo/corazones",
+      "SFX de énfasis"
+    ],
+    "mezcla": "Voz prioritaria sobre música suave."
+  },
+  "que_lo_hace_premium": [
+    "Excelente sincronización labial y de ritmo cómico.",
+    "Diseño de personajes limpio y reconocible.",
+    "Cambios de plano oportunos que mantienen la atención."
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Animación de personajes Cutout",
+      "como_hacerlo_en_codigo": "Controlar rotaciones y traslaciones de SVG usando `interpolate` y `spring` sincronizados con el audio."
+    },
+    {
+      "tecnica": "Cambio de plano dinámico",
+      "como_hacerlo_en_codigo": "Encapsular escenas en `<Sequence>` variando `scale` y `translate` del contenedor."
+    }
+  ],
+  "idea_para_ALIGN": "Diálogo animado entre un usuario y su app sobre un gasto absurdo con cortes dramáticos.",
+  "mecanismo_humor": "identificación + ironía",
+  "estilo_visual": "documental (2D personajes, diálogo)",
+  "jerga": "mexicana ligera, natural"
+}

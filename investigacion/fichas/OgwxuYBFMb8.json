@@ -1,0 +1,135 @@
+{
+  "id": "OgwxuYBFMb8",
+  "url": "https://www.youtube.com/shorts/OgwxuYBFMb8",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "How Do All-You-Can-Eat Buffets Make Money? 🍽️",
+  "canal": "Business Math",
+  "vistas": 47064,
+  "ratio": 331.4,
+  "duracion_s": 88,
+  "formato": "motion sin cara",
+  "nicho": "Negocios y economía conductual",
+  "hook": {
+    "texto_y_visual_0_3s": "Texto 'YOU PAID $15' con personaje recibiendo platos y ticket de compra.",
+    "tecnica": "Curiosidad basada en paradoja de precio vs consumo masivo.",
+    "por_que_engancha": "Plantea una contradicción inmediata: comer mucho en un buffet pero el negocio sigue ganando."
+  },
+  "segundo_gancho": "A los 6s muestra 'HERE'S HOW' con fachada exterior y la premisa del modelo 'All you can eat'.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 6,
+      "que_se_ve": "Cliente acumulando platos en la barra y dueño sonriendo con caja registradora.",
+      "tecnica_visual": "Acumulación de elementos 2D y zoom out sutil."
+    },
+    {
+      "desde_s": 6,
+      "hasta_s": 15,
+      "que_se_ve": "Fachada del buffet y gráfica de pérdidas falsas corregida con sello 'WRONG'.",
+      "tecnica_visual": "Gráfico lineal animado con strokeDashoffset y badge con bounce."
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 31,
+      "que_se_ve": "Pila de platos bajo foco, distribución de consumidores y balanza de promedio.",
+      "tecnica_visual": "Spotlight radial, grid de avatares con opacidades y balanza con rotación física."
+    },
+    {
+      "desde_s": 31,
+      "hasta_s": 45,
+      "que_se_ve": "Línea de comida barata al inicio vs carnes al final con porciones medidas.",
+      "tecnica_visual": "Scroll horizontal simulado y comparación de escala de cucharas/pinzas."
+    },
+    {
+      "desde_s": 45,
+      "hasta_s": 53,
+      "que_se_ve": "Comparativa de tamaño de plato normal vs buffet y medidor de saciedad cerebral.",
+      "tecnica_visual": "Líneas de cota animadas y barra de progreso vertical interpolada."
+    },
+    {
+      "desde_s": 53,
+      "hasta_s": 104,
+      "que_se_ve": "Venta de bebidas con alto margen y llenado del estómago con líquido.",
+      "tecnica_visual": "Masking vertical de líquido y diagrama de barras de costes."
+    },
+    {
+      "desde_s": 104,
+      "hasta_s": 117,
+      "que_se_ve": "Eliminación de camareros/cocineros y gráfica de costes de personal.",
+      "tecnica_visual": "Tachado con X roja y gráfico de barras comparativo apilado."
+    },
+    {
+      "desde_s": 117,
+      "hasta_s": 128,
+      "que_se_ve": "Revisión final de los trucos del sistema y llamada a seguir la cuenta.",
+      "tecnica_visual": "Líneas punteadas de desglose técnico y botón de follow activado."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 26,
+    "segundos_por_plano_medio": 3.4,
+    "comentario": "Dinámico y constante, manteniendo atención con cambios visuales cada 2-4 segundos sincronizados con la narración."
+  },
+  "momento_wow": {
+    "segundo": 62,
+    "que_pasa": "Ilustración del estómago llenándose de refresco para bloquear visualmente el espacio del filete."
+  },
+  "cierre": {
+    "tipo": "Llamada a la acción con branding",
+    "hace_bucle": false,
+    "cta": "Follow for more business math"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif condensed en mayúsculas (estilo Impact o Bebas Neue) con trazos limpios.",
+    "animacion": "Pop con escala ligera y cambio de color para énfasis clave.",
+    "subtitulos": "Frases cortas centradas en la parte superior e inferior según la composición visual."
+  },
+  "color_y_luz": "Fondo oscuro con focos teatrales radiales dorados para dirigir la atención hacia el centro.",
+  "camara_y_transiciones": [
+    "Cortes directos sincronizados al beat",
+    "Wipe rápido con puerta de caja fuerte",
+    "Ligeros zooms continuos de escala"
+  ],
+  "efectos": [
+    "Efecto foco cónico (spotlight)",
+    "Glow neón en gráficos",
+    "Líneas guía punteadas"
+  ],
+  "graficos_y_datos": "Gráficas de líneas de trading, balanza de equilibrio, diagramas de barras de margen y medidores de nivel.",
+  "sonido": {
+    "voz": "Locución masculina neutra, firme, didáctica y con ritmo ágil.",
+    "musica": "Bajo continuo rítmico minimalista en segundo plano.",
+    "efectos_sonido": [
+      "Whoosh de aparición",
+      "Pop de elementos",
+      "Click de caja registradora",
+      "Golpe de sello"
+    ],
+    "mezcla": "Voz al frente y efectos con paneo sutil, música siempre subordinada."
+  },
+  "que_lo_hace_premium": [
+    "Diseño vectorial cohesivo y paleta controlada",
+    "Metáforas visuales claras sin sobrecarga de texto",
+    "Animaciones con curvas easing bien calibradas"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Llenado de líquido en silueta (estómago/vaso)",
+      "como_hacerlo_en_codigo": "Usa un SVG con clipPath rectangular cuya altura 'height' e 'y' se interpolan con spring() o interpolate(frame)."
+    },
+    {
+      "tecnica": "Balanza basculante interactiva",
+      "como_hacerlo_en_codigo": "Contenedor de barra con transform: rotate(deg) donde deg se calcula restando la masa interpolada de ambos lados."
+    },
+    {
+      "tecnica": "Gráficos de barras que crecen al compás",
+      "como_hacerlo_en_codigo": "Divs con flex-col y height interpolada de 0 a targetHeight usando spring({frame, fps, config: {damping: 12}})."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar 'Cómo los bancos ganan dinero con tus depósitos gratis' usando el mismo estilo de balanza y diagramas de flujo de efectivo.",
+  "mecanismo_humor": "remate visual (el estómago lleno de refresco)",
+  "estilo_visual": "documental (balanza y diagramas)",
+  "jerga": "ninguna (inglés)"
+}

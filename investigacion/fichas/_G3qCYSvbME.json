@@ -1,0 +1,120 @@
+{
+  "id": "_G3qCYSvbME",
+  "url": "https://www.youtube.com/shorts/_G3qCYSvbME",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "El recalentado de Navidad te dura hasta que te JUBILAS 🍗👴 #shorts",
+  "canal": "Fosforito Curioso",
+  "vistas": 11703,
+  "ratio": 24.8,
+  "duracion_s": 17,
+  "formato": "motion sin cara",
+  "nicho": "Humor / Estilo de vida",
+  "hook": {
+    "texto_y_visual_0_3s": "24 DE DICIEMBRE: La cena",
+    "tecnica": "Establecimiento de situación cotidiana relatable",
+    "por_que_engancha": "Genera empatía inmediata usando una tradición festiva común."
+  },
+  "segundo_gancho": "Aparición del 'recalentado' el 25 de diciembre iniciando la escalada cómica.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 2,
+      "que_se_ve": "Personaje 3D en mesa navideña cenando el 24 de diciembre.",
+      "tecnica_visual": "Render 3D estático con elementos festivos."
+    },
+    {
+      "desde_s": 2,
+      "hasta_s": 4,
+      "que_se_ve": "El calendario cambia al 25 de diciembre y aparece la olla de recalentado.",
+      "tecnica_visual": "Sustitución rápida de props y animación de vapor."
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 6,
+      "que_se_ve": "Cambio al 1 de enero, la misma olla sigue ahí.",
+      "tecnica_visual": "Transición rápida de fecha en calendario de pared."
+    },
+    {
+      "desde_s": 6,
+      "hasta_s": 9,
+      "que_se_ve": "Paso a San Valentín (14 Feb), la olla permanece.",
+      "tecnica_visual": "Cambio de icono en el calendario."
+    },
+    {
+      "desde_s": 9,
+      "hasta_s": 11,
+      "que_se_ve": "Llegada del Mundial (Junio) con un balón en mesa.",
+      "tecnica_visual": "Adición de prop temático en escena."
+    },
+    {
+      "desde_s": 11,
+      "hasta_s": 14,
+      "que_se_ve": "Año 2070, el personaje envejece pero la olla sigue hirviendo.",
+      "tecnica_visual": "Morphing/cambio de avatar a versión anciana."
+    },
+    {
+      "desde_s": 14,
+      "hasta_s": 17,
+      "que_se_ve": "Plano general con pregunta final para compartir.",
+      "tecnica_visual": "Zoom out leve y callout de interacción."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 7,
+    "segundos_por_plano_medio": 2.4,
+    "comentario": "Ritmo acelerado basado en la repetición del chiste con progresión temporal."
+  },
+  "momento_wow": {
+    "segundo": 12,
+    "que_pasa": "El personaje aparece envejecido en el año 2070 y la comida sigue intacta."
+  },
+  "cierre": {
+    "tipo": "Pregunta de interacción",
+    "hace_bucle": false,
+    "cta": "Envíaselo a quien todavía come recalentado"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif gruesa con borde negro y sombras",
+    "animacion": "Aparición fija con resaltado de palabras",
+    "subtitulos": "Texto inferior sincronizado estilo karaoke"
+  },
+  "color_y_luz": "Colores festivos cálidos (rojo y verde) con iluminación ambiental suave.",
+  "camara_y_transiciones": [
+    "Cámara fija frontal",
+    "Transición por corte seco para acelerar el tiempo"
+  ],
+  "efectos": [
+    "Partículas de vapor en la olla",
+    "Iluminación pulsante"
+  ],
+  "graficos_y_datos": "Calendario animado y modelo 3D con props temáticos.",
+  "sonido": {
+    "voz": "Voz masculina narrativa en tono cómico",
+    "musica": "Fondo navideño alegre",
+    "efectos_sonido": [
+      "Efecto de burbujeo",
+      "Pop de transición"
+    ],
+    "mezcla": "Voz principal destacada sobre fondo musical tenue"
+  },
+  "que_lo_hace_premium": [
+    "Estilo 3D 3D consistente y pulido",
+    "Humor narrativo bien sincronizado visualmente"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Ciclo de tiempo rápido (Calendario)",
+      "como_hacerlo_en_codigo": "Uso de useCurrentFrame() con interpolación de datos dentro de un array de fechas para cambiar props y textos secuencialmente."
+    },
+    {
+      "tecnica": "Efecto de vapor de olla",
+      "como_hacerlo_en_codigo": "Creación de un componente de partículas con transform Y y opacity animados según frame."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el formato para mostrar el efecto del interés compuesto o gastos hormiga a lo largo de los años (2024 a 2070) con un personaje envejeciendo.",
+  "mecanismo_humor": "exageración en el tiempo (el recalentado hasta 2070)",
+  "estilo_visual": "documental (2D, salto de fecha)",
+  "jerga": "mexicana («recalentado»), natural"
+}

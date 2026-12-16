@@ -1,0 +1,112 @@
+{
+  "id": "2FEuEfQRG9c",
+  "url": "https://www.youtube.com/shorts/2FEuEfQRG9c",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "Theaters ela sampadestay ? #shorts #ytshorts #business #theater",
+  "canal": "Edi Business",
+  "vistas": 262643,
+  "ratio": 74.2,
+  "duracion_s": 96,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas y Economía de Negocios",
+  "hook": {
+    "texto_y_visual_0_3s": "Visualización 3D isométrica de una taquilla de cine con precio de entrada (₹250).",
+    "tecnica": "Pregunta de curiosidad financiera sobre un gasto cotidiano.",
+    "por_que_engancha": "Genera curiosidad inmediata sobre el destino del dinero invertido en la entrada."
+  },
+  "segundo_gancho": "Explicación del reparto inicial donde el gobierno se lleva el 18% en impuestos antes de ganancias.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 14,
+      "que_se_ve": "Fachada y taquilla de cine 3D low-poly con personas comprando entradas.",
+      "tecnica_visual": "Animación 3D isométrica con textos flotantes dinámicos."
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 25,
+      "que_se_ve": "Desglose de la tarifa en monedas hacia un edificio gubernamental (GST).",
+      "tecnica_visual": "Separación de stacks de monedas con etiquetas en pantalla."
+    },
+    {
+      "desde_s": 26,
+      "hasta_s": 48,
+      "que_se_ve": "Reparto con distribuidores y gastos operativos (electricidad, plantilla, alquiler, proyector).",
+      "tecnica_visual": "Tránsito de objetos 3D y simuladores de gastos para mostrar ganancia casi nula."
+    },
+    {
+      "desde_s": 49,
+      "hasta_s": 65,
+      "que_se_ve": "Pausa/Intermedio con puesto de comida. Comparativa del coste de palomitas y refrescos.",
+      "tecnica_visual": "Gráficos de margen de beneficio (80-90%) con cambio de entorno."
+    },
+    {
+      "desde_s": 66,
+      "hasta_s": 82,
+      "que_se_ve": "Pantalla de cine proyectando anuncios de marcas y zona de aparcamiento.",
+      "tecnica_visual": "Zoom a pantalla de cine 3D con overlays de ingresos en miles/millones."
+    },
+    {
+      "desde_s": 83,
+      "hasta_s": 96,
+      "que_se_ve": "Resumen conceptual en el cuadro de oficina y llamada a la interacción/suscripción.",
+      "tecnica_visual": "Llamada a la acción con interfaz de comentarios y botón de suscripción 3D."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 24,
+    "segundos_por_plano_medio": 4,
+    "comentario": "Ritmo fluido con movimientos de cámara constantes que mantienen el interés sin saturar."
+  },
+  "momento_wow": {
+    "segundo": 51,
+    "que_pasa": "Aparición de la pantalla 'INTERVAL' indicando el verdadero modelo de negocio mediante comida rápida."
+  },
+  "cierre": {
+    "tipo": "Pregunta a la audiencia y CTA de suscripción.",
+    "hace_bucle": false,
+    "cta": "Comentar el precio del ticket local y suscribirse al canal."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif gruesa y redondeada tipo videojuego/infografía.",
+    "animacion": "Pop-in con escala y fade-in sincronizado con voz.",
+    "subtitulos": "Subtítulos dinámicos inferiores en blanco con resaltado amarillo."
+  },
+  "color_y_luz": "Paleta cálida con tonos amarillos, rojos y azules tipo maqueta 3D estilizada.",
+  "camara_y_transiciones": [
+    "Rotación isométrica de cámara 3D.",
+    "Zooms suaves a zonas de interés (oficina del dueño, pantalla, dulcería)."
+  ],
+  "efectos": [
+    "Partículas de monedas cayendo.",
+    "Resaltados circulares de enfoque (spotlight floor rings).",
+    "Pop-ups de etiquetas de precios."
+  ],
+  "graficos_y_datos": "Barras de precios, desgloses porcentuales y márgenes de beneficio flotantes.",
+  "sonido": {
+    "voz": "Voz narrativa masculina expresiva en idioma telugu.",
+    "musica": "Fondo dinámico instrumental de ritmo constante.",
+    "efectos_sonido": [
+      "Sonido de caja registradora",
+      "Pop de texto",
+      "Caja/Monedas"
+    ],
+    "mezcla": "Voz limpia en primer plano con música tenue de fondo."
+  },
+  "que_lo_hace_premium": [
+    "Modelado 3D interactivo consistente en todo el vídeo.",
+    "Explicación financiera compleja simplificada visualmente con metáforas sencillas."
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Modelado 3D e infografía integrada",
+      "como_hacerlo_en_codigo": "Utilizar @react-three/fiber con Three.js renderizando la escena isométrica e interconectando estados de React según la linea de tiempo de Remotion con interpolate()."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar el modelo de negocio real de los gimnasios o servicios de suscripción usando un escenario 3D isométrico similar.",
+  "mecanismo_humor": "giro (el negocio real es el intermedio)",
+  "estilo_visual": "documental (3D isométrico)",
+  "jerga": "ninguna (telugu)"
+}

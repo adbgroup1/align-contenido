@@ -1,0 +1,136 @@
+{
+  "id": "mjNO8_HgPP4",
+  "url": "https://www.youtube.com/shorts/mjNO8_HgPP4",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "Unlimited Chicken Thali Business: The Owner's Real Math 💰 #shorts",
+  "canal": "Anidoc Team ",
+  "vistas": 1561475,
+  "ratio": 289.7,
+  "duracion_s": 155,
+  "formato": "motion sin cara",
+  "nicho": "Negocios, economía y finanzas prácticas",
+  "hook": {
+    "texto_y_visual_0_3s": "Cliente comiendo platos acumulados por ₹249 frente al dueño sonriente; plantea la paradoja del bufé rentable.",
+    "tecnica": "Curiosity gap con contraste visual (montaña de comida vs. precio ridículo).",
+    "por_que_engancha": "Genera intriga inmediata sobre la viabilidad económica de un modelo que parece destinado a la quiebra."
+  },
+  "segundo_gancho": "A los 10-18s muestra que el dueño no pierde dinero, sino que gana con cada ración, prometiendo desglosar los números reales.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 18,
+      "que_se_ve": "Cliente glotón pidiendo pollo 5 veces por ₹249; el dueño sonríe.",
+      "tecnica_visual": "Plano 2.5D animado, zoom sutil, badges con precio de neón flotante."
+    },
+    {
+      "desde_s": 18,
+      "hasta_s": 37,
+      "que_se_ve": "Origen de Raju: inversión inicial de ₹6 Lakh, local lleno de clientes.",
+      "tecnica_visual": "Texto numérico flotante 3D, paneo vertical sobre restaurante abarrotado."
+    },
+    {
+      "desde_s": 37,
+      "hasta_s": 53,
+      "que_se_ve": "Optimización de compra: pasar del corte caro al pollo entero en mayorista y uso de caldo de huesos.",
+      "tecnica_visual": "Split visual con etiquetas de precios comparativos y animación de ollas humeantes."
+    },
+    {
+      "desde_s": 53,
+      "hasta_s": 107,
+      "que_se_ve": "Desglose de costes unitarios del plato (₹42 pollo, ₹20 salsa, ₹12 arroz...) y suma de ₹95.",
+      "tecnica_visual": "Infografía interactiva con líneas guía (callouts) hacia cada ingrediente en la bandeja."
+    },
+    {
+      "desde_s": 107,
+      "hasta_s": 122,
+      "que_se_ve": "Costes operativos (alquiler, luz, personal = ₹177) y margen neto unitario (₹72).",
+      "tecnica_visual": "Etiquetas de overheads distribuidas en el local y gráfico flotante de escudo protector verde."
+    },
+    {
+      "desde_s": 122,
+      "hasta_s": 139,
+      "que_se_ve": "Volumen mensual (3.900 platos): ventas de ₹9.71 Lakh y beneficio de ₹2.80 Lakh.",
+      "tecnica_visual": "Calendario mensual tachado y pilas de billetes creciendo verticalmente."
+    },
+    {
+      "desde_s": 139,
+      "hasta_s": 157,
+      "que_se_ve": "Venta cruzada: Masala Chaas (₹25 coste ₹7, +₹31.000 extra al mes).",
+      "tecnica_visual": "Zoom a producto de alto margen con etiqueta flotante y fila de vasos servidos en cadena."
+    },
+    {
+      "desde_s": 157,
+      "hasta_s": 222,
+      "que_se_ve": "Explicación del promedio: clientes que comen poco compensan a los que comen mucho.",
+      "tecnica_visual": "Balanza animada que equilibra al glotón con la masa de comensales moderados."
+    },
+    {
+      "desde_s": 222,
+      "hasta_s": 155,
+      "que_se_ve": "Pregunta de interacción comunitaria y llamada a suscripción.",
+      "tecnica_visual": "Bocadillo de cómic y botones animados de like/campana de neón."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 32,
+    "segundos_por_plano_medio": 4.8,
+    "comentario": "Ritmo explicativo moderado, apoyado en microanimaciones constantes y zooms lentos para mantener la atención técnica."
+  },
+  "momento_wow": {
+    "segundo": 55,
+    "que_pasa": "Aparición simultánea de líneas vectoriales vinculando cada porción de comida con su coste exacto en rupias."
+  },
+  "cierre": {
+    "tipo": "Pregunta de debate sobre precios locales + CTA suscripción.",
+    "hace_bucle": false,
+    "cta": "Pregunta directa en pantalla y animación de iconos sociales."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif geométrica gruesa y clara para cifras monetarias.",
+    "animacion": "Pop con rebote elástico (spring) y brillo de neón exterior.",
+    "subtitulos": "Sin subtítulos tradicionales de transcripción, uso exclusivo de etiquetas clave y datos numéricos."
+  },
+  "color_y_luz": "Tonos cálidos de restaurante tradicional indio, acentuados con brillos dorados y verdes para representar dinero y beneficios.",
+  "camara_y_transiciones": [
+    "Zooms digitales progresivos",
+    "Paneos verticales continuos",
+    "Transiciones por corte directo sincronizadas con la narración"
+  ],
+  "efectos": [
+    "Partículas de brillo dorado en datos clave",
+    "Efecto vapor animado en comida",
+    "Líneas de callout técnicas flotantes"
+  ],
+  "graficos_y_datos": "Infografías integradas diegéticamente: etiquetas flotantes de precio, desglose de plato tipo blueprint y balanza analítica.",
+  "sonido": {
+    "voz": "Locución masculina en hindi, pausada, didáctica y con inflexiones dramáticas de narrador.",
+    "musica": "Fondo instrumental rítmico acústico y discreto que no compite con la voz.",
+    "efectos_sonido": [
+      "Ching de caja registradora",
+      "Whoosh en apariciones de texto",
+      "Pop elástico en datos monetarios"
+    ],
+    "mezcla": "Voz en primerísimo plano con compresión notable; música al 15%."
+  },
+  "que_lo_hace_premium": [
+    "Ilustraciones estilizadas tipo cómic de alta coherencia visual.",
+    "Integración natural de métricas financieras sobre el entorno gráfico.",
+    "Visualización didáctica impecable de costes fijos vs. variables."
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Etiquetas de costes con líneas directas (Callouts sobre plato)",
+      "como_hacerlo_en_codigo": "Crear un componente SVG absoluto sobre la imagen con coordenadas relativas; usar `spring(frame)` para animar el strokeDashoffset de la línea y escalar el badge del precio."
+    },
+    {
+      "tecnica": "Pila de billetes en crecimiento según ingresos",
+      "como_hacerlo_en_codigo": "Mapear un array según `interpolate(frame, [start, end], [0, totalStack])`, apilar bloques visuales mediante flex-col-reverse con un offset escalonado y contador de texto animado."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el desglose a 'Por qué un café de 4€ te parece caro pero le deja un 70% de margen al negocio': desglosar grano, leche, taza, alquiler y personal con callouts animados en Remotion.",
+  "mecanismo_humor": "ninguno (paradoja de negocio)",
+  "estilo_visual": "documental (2D con callouts de coste)",
+  "jerga": "ninguna (hindi)"
+}

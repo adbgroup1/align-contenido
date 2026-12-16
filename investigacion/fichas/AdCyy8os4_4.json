@@ -1,0 +1,107 @@
+{
+  "id": "AdCyy8os4_4",
+  "url": "https://www.youtube.com/shorts/AdCyy8os4_4",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "Good Businesses vs Bad: The ROE Rule Every Investor Should Know #shorts",
+  "canal": "Being Wealthy 101",
+  "vistas": 104690,
+  "ratio": 49.2,
+  "duracion_s": 155,
+  "formato": "cara + gráficos",
+  "nicho": "Finanzas e Inversión",
+  "hook": {
+    "texto_y_visual_0_3s": "Texto: 'MOST BUSINESSES DESTROY VALUE / 80% ARE BAD BUSINESSES'. Plano medio de ponente hablando.",
+    "tecnica": "Afirmación contundente con contraste de color en subtítulos.",
+    "por_que_engancha": "Cuestiona el concepto de rentabilidad convencional de forma directa."
+  },
+  "segundo_gancho": "Definición cuantitativa de 'buen negocio' basada en el costo de capital.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 13,
+      "que_se_ve": "Ponente en sillón explicando la regla 80/20 de negocios.",
+      "tecnica_visual": "Texto dinámico superpuesto en amarillo, verde y rosa."
+    },
+    {
+      "desde_s": 14,
+      "hasta_s": 56,
+      "que_se_ve": "Ponente compara depósitos bancarios (7-8%) con ROE de grandes empresas.",
+      "tecnica_visual": "Plano medio con subtitulado palabra por palabra."
+    },
+    {
+      "desde_s": 57,
+      "hasta_s": 113,
+      "que_se_ve": "Recomendación de evitar empresas con ROE < 15%.",
+      "tecnica_visual": "Encuadre fijo con texto enfatizado."
+    },
+    {
+      "desde_s": 114,
+      "hasta_s": 200,
+      "que_se_ve": "Analogía con el rendimiento de combustible de un coche.",
+      "tecnica_visual": "Corte a plano más cerrado del ponente."
+    },
+    {
+      "desde_s": 201,
+      "hasta_s": 213,
+      "que_se_ve": "Intervención de la entrevistadora pidiendo ejemplos concretos.",
+      "tecnica_visual": "Plano medio de la entrevistadora."
+    },
+    {
+      "desde_s": 214,
+      "hasta_s": 255,
+      "que_se_ve": "Ejemplos de sectores con bajo ROE (infraestructura y estatales).",
+      "tecnica_visual": "Regreso a plano del ponente."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 6,
+    "segundos_por_plano_medio": 25,
+    "comentario": "Ritmo pausado estilo podcast, centrado en el contenido del discurso."
+  },
+  "momento_wow": {
+    "segundo": 42,
+    "que_pasa": "Mención de retornos del 100% e infinitos en empresas como Nestle o la Bolsa Nacional."
+  },
+  "cierre": {
+    "tipo": "Conclusión de concepto",
+    "hace_bucle": false,
+    "cta": "Sin CTA explícito"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif en negrita, mayúsculas, estilo Impact/Montserrat.",
+    "animacion": "Pop-in por bloque de texto.",
+    "subtitulos": "Cajas de color sólido (verde, magenta, negro) con texto blanco/amarillo."
+  },
+  "color_y_luz": "Iluminación de estudio suave con tonos cálidos y fondo de oficina moderno.",
+  "camara_y_transiciones": [
+    "Plano medio ponente",
+    "Plano medio entrevistadora",
+    "Cortes limpios sin transiciones complejas"
+  ],
+  "efectos": [
+    "Cajas de texto dinámicas detrás/sobre el orador"
+  ],
+  "graficos_y_datos": "Resaltado de porcentajes claves (80%, 20%, 15%, 100%) en pantalla.",
+  "sonido": {
+    "voz": "Voz de micrófono de condensador estilo podcast, limpia y ecualizada.",
+    "musica": "Sin música de fondo perceptibles.",
+    "efectos_sonido": [],
+    "mezcla": "Audio enfocado 100% en la voz limpia."
+  },
+  "que_lo_hace_premium": [
+    "Calidad de cámara y micrófonos de estudio profesional.",
+    "Tipografía de subtítulos limpia y bien coordinada."
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Subtítulos con caja de color dinámico",
+      "como_hacerlo_en_codigo": "Usar `<Sequence>` o calcular frames con `useCurrentFrame()`. Envolver el texto en un `<div style={{ backgroundColor: color, padding: '4px 8px' }}>` ajustando el background dinámicamente según la palabra activa."
+    }
+  ],
+  "idea_para_ALIGN": "Vídeo animado en Remotion comparando con gráficos de barras el ROE de distintos sectores frente al costo de capital.",
+  "mecanismo_humor": "ninguno",
+  "estilo_visual": "cara + gráficos (no aplicable al kit)",
+  "jerga": "ninguna (inglés)"
+}

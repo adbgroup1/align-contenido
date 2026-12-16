@@ -1,0 +1,132 @@
+{
+  "id": "cA-v_LN5xcU",
+  "url": "https://www.youtube.com/shorts/cA-v_LN5xcU",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "\"₹399 Unlimited Khana, Phir Bhi Malik Ameer Kaise? 😳\"। #हिंदी #business#businessnews #moneycontrol",
+  "canal": "Raaz Ki Baat",
+  "vistas": 32792,
+  "ratio": 936.9,
+  "duracion_s": 61,
+  "formato": "motion sin cara",
+  "nicho": "Negocios y psicología del consumo",
+  "hook": {
+    "texto_y_visual_0_3s": "Cliente devorando 5 platos en un buffet de 399 rupias mientras el dueño sonríe.",
+    "tecnica": "Paradoja visual y contraste de intereses",
+    "por_que_engancha": "Genera curiosidad inmediata sobre cómo el dueño gana dinero si el cliente come en exceso."
+  },
+  "segundo_gancho": "Aparición de un candado prometiendo que el último secreto es el más impactante.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 7,
+      "que_se_ve": "Cliente apilando platos y dueño sonriendo; surge la pregunta de negocio.",
+      "tecnica_visual": "Animación 2D plana con pop-ups y apilado progresivo de assets."
+    },
+    {
+      "desde_s": 7,
+      "hasta_s": 12,
+      "que_se_ve": "Pantalla de retención con candado y promesa del secreto final.",
+      "tecnica_visual": "Fondo oscuro de contraste con gráfico central tembloroso."
+    },
+    {
+      "desde_s": 12,
+      "hasta_s": 21,
+      "que_se_ve": "Barra de llenado de estómago; alimentos baratos al inicio y caros al final.",
+      "tecnica_visual": "Progress bar animada vinculada a cada plato seleccionado."
+    },
+    {
+      "desde_s": 21,
+      "hasta_s": 28,
+      "que_se_ve": "Cocinero sirviendo porciones diminutas con cucharas pequeñas.",
+      "tecnica_visual": "Uso de escala comparativa y microinteracciones de refill."
+    },
+    {
+      "desde_s": 28,
+      "hasta_s": 36,
+      "que_se_ve": "Venta de refrescos con alto margen y efecto de saciedad por gas.",
+      "tecnica_visual": "Partículas de gas/burbujas y medidor de costo vs precio."
+    },
+    {
+      "desde_s": 36,
+      "hasta_s": 44,
+      "que_se_ve": "Fila de comensales diversos mostrando el gasto promedio real.",
+      "tecnica_visual": "Etiquetas de precios flotantes con cálculo de media matemática."
+    },
+    {
+      "desde_s": 44,
+      "hasta_s": 53,
+      "que_se_ve": "Gráfico de barras apiladas desglosando costos, comida y margen neto.",
+      "tecnica_visual": "Animación de segmentos verticales estilo waterfall chart."
+    },
+    {
+      "desde_s": 53,
+      "hasta_s": 61,
+      "que_se_ve": "Comparativa final de pérdidas individuales vs ganancias globales.",
+      "tecnica_visual": "Split-screen comparativo y loop de salida."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 8,
+    "segundos_por_plano_medio": 7.6,
+    "comentario": "Pacing estructurado en lista numerada con micro-animaciones constantes para mantener la atención."
+  },
+  "momento_wow": {
+    "segundo": 47,
+    "que_pasa": "Desglose gráfico de costos unitarios mostrando matemáticamente cómo se genera el margen de 119 rupias."
+  },
+  "cierre": {
+    "tipo": "Pregunta reflexiva con loop visual sutil al inicio",
+    "hace_bucle": true,
+    "cta": "Pregunta de interacción para comentar en el vídeo"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif geométrica gruesa en Hindi, redondeada y amigable",
+    "animacion": "Pop-in elástico con tags flotantes",
+    "subtitulos": "Subtítulos inferiores destacados con palabras clave en amarillo y subrayados"
+  },
+  "color_y_luz": "Paleta cálida y pastel dominada por amarillos, beiges y acentos verdes de ganancia.",
+  "camara_y_transiciones": [
+    "Cortes directos entre secciones",
+    "Plano general fijo tipo escenario 2D",
+    "Desplazamiento horizontal de personajes"
+  ],
+  "efectos": [
+    "Burbujas flotantes",
+    "Destellos de brillo (sparkles)",
+    "Medidor de barra de progreso",
+    "Líneas de movimiento cómico"
+  ],
+  "graficos_y_datos": "Barras apiladas proporcionales, etiquetas numéricas sobre personajes y medidor de capacidad gástrica.",
+  "sonido": {
+    "voz": "Narración femenina enérgica, clara y con tono explicativo comercial",
+    "musica": "Pista acústica ligera y optimista en segundo plano",
+    "efectos_sonido": [
+      "Chime de aparición",
+      "Sonido de pop/burbuja",
+      "Efecto de dinero/caja registradora",
+      "Whoosh sutil"
+    ],
+    "mezcla": "Voz prominente al frente, efectos enfatizando datos y música muy baja"
+  },
+  "que_lo_hace_premium": [
+    "Diseño de personajes y props cohesivo",
+    "Uso inteligente de metáforas visuales (barra de estómago)",
+    "Claridad absoluta en la visualización de datos financieros"
+  ],
+  "nota_calidad_visual_1_10": 7,
+  "recetas_remotion": [
+    {
+      "tecnica": "Barra de llenado gástrico/progreso",
+      "como_hacerlo_en_codigo": "Controlar el width con interpolate(frame, [start, end], [0, targetWidth], { extrapolateRight: 'clamp' }) envuelto en spring para suavizado."
+    },
+    {
+      "tecnica": "Gráfico de barras apiladas dinámico",
+      "como_hacerlo_en_codigo": "Crear componentes de bloque apilados cuyo flex o height anime secuencialmente escalonando el frame inicial de cada spring()."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar cómo gana dinero un broker 'cero comisiones' mediante el flujo de órdenes (PFOF) usando personajes que compran acciones y un medidor de márgenes ocultos.",
+  "mecanismo_humor": "ninguno (paradoja de negocio)",
+  "estilo_visual": "documental (2D plano, barra de llenado, waterfall)",
+  "jerga": "ninguna (hindi)"
+}

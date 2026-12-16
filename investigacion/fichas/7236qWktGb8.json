@@ -1,0 +1,132 @@
+{
+  "id": "7236qWktGb8",
+  "url": "https://www.youtube.com/shorts/7236qWktGb8",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "പണക്കാരനും പാവപ്പെട്ടവനും തമ്മിലുള്ള വ്യത്യാസം 😳 | Rich vs Poor Malayalam #shorts #malayalam",
+  "canal": "KathaMotion",
+  "vistas": 60998,
+  "ratio": 287.7,
+  "duracion_s": 73,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales y economía explicada",
+  "hook": {
+    "texto_y_visual_0_3s": "Monedas cayendo sobre un personaje rico mientras se plantea por qué los ricos son más ricos y los pobres más pobres.",
+    "tecnica": "Pregunta dilema con metáfora visual de animación rápida.",
+    "por_que_engancha": "Aborda un problema social y financiero universal en los primeros tres segundos."
+  },
+  "segundo_gancho": "Un evento divino quita toda la riqueza mundial y da a cada persona exactamente una gallina para reiniciar la economía.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5,
+      "que_se_ve": "Introducción de la desigualdad y pizarra explicativa con un pollo.",
+      "tecnica_visual": "Zooms rápidos y gráfico interactivo en pizarra."
+    },
+    {
+      "desde_s": 5,
+      "hasta_s": 15,
+      "que_se_ve": "Dios elimina la riqueza y entrega una gallina a tres grupos en barriles.",
+      "tecnica_visual": "Animación de escala y caída de objetos."
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 23,
+      "que_se_ve": "El primer grupo cocina y consume su gallina inmediatamente por hambre.",
+      "tecnica_visual": "Cambio de iluminación a nocturno con hoguera animada."
+    },
+    {
+      "desde_s": 23,
+      "hasta_s": 30,
+      "que_se_ve": "El segundo grupo conserva la gallina para consumir huevos o criar.",
+      "tecnica_visual": "Transición suave de personajes y corazones flotantes."
+    },
+    {
+      "desde_s": 30,
+      "hasta_s": 40,
+      "que_se_ve": "El tercer grupo propone cooperar, crear un criadero masivo y repartir beneficios.",
+      "tecnica_visual": "Iconos de ideas, bocadillos de diálogo y esquema visual."
+    },
+    {
+      "desde_s": 40,
+      "hasta_s": 50,
+      "que_se_ve": "Paso del tiempo: incubación de huevos y nacimiento masivo de polluelos.",
+      "tecnica_visual": "Timelapse animado con eclosión de huevos en bucle."
+    },
+    {
+      "desde_s": 50,
+      "hasta_s": 60,
+      "que_se_ve": "Divergencia de clases: Grupo 1 protesta sin comida, Grupo 2 vive bien, Grupo 3 construye una granja gigantesca.",
+      "tecnica_visual": "Pano horizontal y vertical mostrando la escala del imperio agrícola."
+    },
+    {
+      "desde_s": 60,
+      "hasta_s": 73,
+      "que_se_ve": "Grupo 3 contrata al Grupo 1 pagándoles con huevos. Estructuración final de las clases sociales.",
+      "tecnica_visual": "Zoom out general mostrando la división final en tres estratos."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 21,
+    "segundos_por_plano_medio": 3.4,
+    "comentario": "Ritmo ágil y constante con transiciones continuas para mantener alta retención."
+  },
+  "momento_wow": {
+    "segundo": 47,
+    "que_se_ve": "Alejamiento de cámara que revela decenas de corrales y cientos de pollos multiplicados."
+  },
+  "cierre": {
+    "tipo": "Conclusión narrativa sobre la creación de estratos sociales.",
+    "hace_bucle": false,
+    "cta": "Sin CTA explícito."
+  },
+  "tipografia": {
+    "estilo": "Fuente sans-serif enmarcada en cajas negras translúcidas.",
+    "animacion": "Aparición por bloques de texto sincronizados con la voz.",
+    "subtitulos": "Subtítulos en Malayalam centrados en la parte inferior."
+  },
+  "color_y_luz": "Estilo cartoon colorido con paleta de tonos cálidos y cambios dramáticos de luz para la noche.",
+  "camara_y_transiciones": [
+    "Zooms in/out rápidos hacia elementos clave",
+    "Paneos verticales para mostrar escala",
+    "Cortes directos entre grupos de personajes"
+  ],
+  "efectos": [
+    "Monedas cayendo con física 2D",
+    "Humor gráfico mediante expresiones faciales",
+    "Partículas de brillo y hoguera"
+  ],
+  "graficos_y_datos": "Gráfico cartesiano animado en pizarra mostrando curvas de ricos vs. pobres y fórmulas ilustradas.",
+  "sonido": {
+    "voz": "Voz masculina narrativa en Malayalam, expresiva y de ritmo acelerado.",
+    "musica": "Tema instrumental alegre y cómico en segundo plano.",
+    "efectos_sonido": [
+      "Sonido de monedas",
+      "Cacareo de gallinas",
+      "Fuego crepitando",
+      "Popup de ideas",
+      "Cascarón rompiéndose"
+    ],
+    "mezcla": "Narración dominante con efectos de sonido puntuales bien enfatizados."
+  },
+  "que_lo_hace_premium": [
+    "Metáfora narrativa muy clara y accesible.",
+    "Animación de personajes rica en detalles humorísticos.",
+    "Diseño sonoro perfectamente coordinado con la acción."
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Multiplicación masiva de elementos (Pollos/Casas)",
+      "como_hacerlo_en_codigo": "Crear un array de posiciones y mapearlo renderizando componentes SVG usando `spring` de Remotion con un `delay` basado en el índice (`index * 3`)."
+    },
+    {
+      "tecnica": "Gráfico trazado en pizarra",
+      "como_hacerlo_en_codigo": "Utilizar un elemento `<path>` SVG animando la propiedad `strokeDashoffset` de `totalLength` a `0` mediante `interpolate(frame, [start, end], [length, 0])`."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar la diferencia entre activos y pasivos usando personajes que compran árboles frutales (activos) versus frutas cosechadas (consumo directo).",
+  "mecanismo_humor": "lógica absurda (todos reciben una gallina)",
+  "estilo_visual": "documental (2D caricatura, zoom out a granjas)",
+  "jerga": "ninguna (malayalam)"
+}

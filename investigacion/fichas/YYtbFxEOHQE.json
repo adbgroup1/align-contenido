@@ -1,0 +1,119 @@
+{
+  "id": "YYtbFxEOHQE",
+  "url": "https://www.youtube.com/shorts/YYtbFxEOHQE",
+  "fuente": "gemini",
+  "modelo": "gemini-3.8-flash",
+  "titulo": "How Do Buffets Work?",
+  "canal": "QuirkTales",
+  "vistas": 27947,
+  "ratio": 423.4,
+  "duracion_s": 55.43,
+  "formato": "motion sin cara",
+  "nicho": "Estrategia de negocios / Finanzas de restaurantes",
+  "hook": {
+    "texto_y_visual_0_3s": "Plano exterior del buffet y corte al interior con clientes comiendo; locución plantea el dilema de comida ilimitada.",
+    "tecnica": "Planteamiento de problema contraintuitivo",
+    "por_que_engancha": "Genera curiosidad inmediata sobre la viabilidad financiera del modelo buffet."
+  },
+  "segundo_gancho": "A los 5 segundos muestra que un comensal consumió $40 en camarones cobrando solo $15.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 6.8,
+      "que_se_ve": "Fachada y transición al mostrador; cliente gordo come platos gigantes de camarón.",
+      "tecnica_visual": "Cortes rápidos y carteles emergentes de precios"
+    },
+    {
+      "desde_s": 6.8,
+      "hasta_s": 16.5,
+      "que_se_ve": "Caja registradora con precio de entrada; cliente vuelve directamente a por más marisco.",
+      "tecnica_visual": "Animación de personajes 2D y burbujas de diálogo"
+    },
+    {
+      "desde_s": 16.5,
+      "hasta_s": 29.8,
+      "que_se_ve": "Estrategia de poner carbohidratos baratos primero, pinzas pequeñas y salado.",
+      "tecnica_visual": "Zoom a bandejas de comida y cambios de utilería"
+    },
+    {
+      "desde_s": 29.8,
+      "hasta_s": 38.9,
+      "que_se_ve": "Venta de bebidas caras ($3) con margen brutal frente a coste ($0.10).",
+      "tecnica_visual": "Infografía superpuesta con etiquetas de precios comparativos"
+    },
+    {
+      "desde_s": 38.9,
+      "hasta_s": 47.7,
+      "que_se_ve": "Compensación con abuelas y niños comiendo porciones mínimas al mismo precio.",
+      "tecnica_visual": "Popups simultáneos de etiquetas de $15 sobre cada cliente"
+    },
+    {
+      "desde_s": 47.7,
+      "hasta_s": 55.43,
+      "que_se_ve": "Fuente de chocolate, resumen del buffet y vuelta al exterior.",
+      "tecnica_visual": "Travelling de cámara hacia atrás hasta plano general inicial"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 18,
+    "segundos_por_plano_medio": 3.08,
+    "comentario": "Dinámico con micro-escenas que ilustran un punto económico específico cada 2-3 segundos."
+  },
+  "momento_wow": {
+    "segundo": 35.5,
+    "que_pasa": "Gráfico comparando el coste del refresco (10¢) contra el precio de venta ($3) ilustrando el margen real."
+  },
+  "cierre": {
+    "tipo": "Loop narrativo / Conclusión cómica",
+    "hace_bucle": true,
+    "cta": "Sin CTA explícito"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold con borde negro redondeado",
+    "animacion": "Pop/scale al ritmo de cada palabra hablada",
+    "subtitulos": "Subtítulos dinámicos centrados palabra por palabra"
+  },
+  "color_y_luz": "Paleta saturada y brillante estilo cartoon, predominio de rojos, amarillos y suelos ajedrezados.",
+  "camara_y_transiciones": [
+    "Cortes directos al ritmo de la voz",
+    "Zooms de cámara suaves en 2.5D",
+    "Travelling lateral para recorrer la barra de comida"
+  ],
+  "efectos": [
+    "Burbujas de pensamiento tipo cómic",
+    "Steam/humo 2D sobre la comida caliente",
+    "Etiquetas UI flotantes con cifras"
+  ],
+  "graficos_y_datos": "Badges de precios flotantes ($15, $40, $3, 10¢) aplicados con estética sticker.",
+  "sonido": {
+    "voz": "Locución masculina enérgica, clara y con tono divulgativo y cómico",
+    "musica": "Pista instrumental uptempo y juguetona de fondo a volumen moderado",
+    "efectos_sonido": [
+      "Ching de caja registradora",
+      "Pop de textos",
+      "Sonido de masticar/tragar",
+      "Golpes cómicos"
+    ],
+    "mezcla": "Voz prioritaria al frente con sidechain sutil sobre la música de fondo"
+  },
+  "que_lo_hace_premium": [
+    "Narrativa visual que ejemplifica conceptos de negocio con metáforas claras",
+    "Animaciones fluidas de personajes con lenguaje corporal expresivo",
+    "Excelente sincronización de efectos de sonido con gags visuales"
+  ],
+  "nota_calidad_visual_1_10": 7.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Etiquetas de precio flotantes con rebote",
+      "como_hacerlo_en_codigo": "Usar spring({ frame, fps, config: { damping: 12 } }) en interpolate([0, 1], [0, 1]) para la escala del div flotante."
+    },
+    {
+      "tecnica": "Barrido horizontal continuo entre secciones del restaurante",
+      "como_hacerlo_en_codigo": "Contenedor SVG/div ancho animando translateX con interpolate(frame, [start, end], [0, -offset]) y interpolación suave."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar 'Cómo los bancos ganan dinero con tus ahorros' mostrando visualmente cómo usan tu depósito de $1,000 para prestar $9,000 a otros con tipos altos mientras a ti te dan 1%.",
+  "mecanismo_humor": "ironía (el cliente cree que gana)",
+  "estilo_visual": "documental (2D, gráfico coste vs precio)",
+  "jerga": "ninguna (inglés)"
+}
