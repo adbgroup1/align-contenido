@@ -1,0 +1,115 @@
+{
+ "id": "bYmey5V_cK0",
+ "url": "https://www.youtube.com/shorts/bYmey5V_cK0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Descubrió el TRUCO para hacerse millonario! #negocios #dinero",
+ "canal": "Desclasificadooo",
+ "vistas": 125827,
+ "ratio": 61.1,
+ "duracion_s": 57,
+ "formato": "motion sin cara",
+ "nicho": "Historias de finanzas y trucos promocionales",
+ "hook": {
+  "texto_y_visual_0_3s": "¡COMPRÓ TODOS LOS YOGURES! Hombre celebrando ante estantes vacíos.",
+  "tecnica": "Curiosidad visual e hipérbole inmediata.",
+  "por_que_engancha": "Genera intriga sobre la razón absurda de vaciar un supermercado."
+ },
+ "segundo_gancho": "Replicate el acto en una segunda tienda y revela que busca hacerse millonario.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Compra masiva de yogures en dos tiendas y diálogo con el cajero.",
+   "tecnica_visual": "Zoom in rápido y bocadillos de diálogo."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 20,
+   "que_se_ve": "Explicación del fallo en la promoción de la marca de yogur.",
+   "tecnica_visual": "Desglose visual del envase con animación de etiquetas y fechas."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 30,
+   "que_se_ve": "Cálculo del beneficio por yogur a 0.25$ y acumulación de 12.000 envases.",
+   "tecnica_visual": "Pirámide 3D creciendo con contador dinámico."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 38,
+   "que_se_ve": "Esposa enojada, trabajo manual de despegar etiquetas y prisa por el plazo.",
+   "tecnica_visual": "Expresiones faciales exageradas y temporizador."
+  },
+  {
+   "desde_s": 38,
+   "hasta_s": 46,
+   "que_se_ve": "Donación al Centro Solidario y deducción fiscal del gasto.",
+   "tecnica_visual": "Aparición de certificado fiscal en pantalla."
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 57,
+   "que_se_ve": "Ganador del sorteo, vacaciones de lujo y cambio de reglas por la empresa.",
+   "tecnica_visual": "Lluvia de boletos, avión animado y sello de aviso."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 21,
+  "segundos_por_plano_medio": 2.7,
+  "comentario": "Narración muy ágil adaptada al estilo de aceleración informativa."
+ },
+ "momento_wow": {
+  "segundo": 44,
+  "que_pasa": "Revelación de la jugada maestra: donar el yogur para deducir impuestos mientras se queda con los boletos."
+ },
+ "cierre": {
+  "tipo": "Resolución de la historia + CTA de suscripción",
+  "hace_bucle": false,
+  "cta": "Botón flotante 'Suscríbete para más'"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa, amarilla y blanca con contorno negro.",
+  "animacion": "Aparición por palabras claves con salto ligero.",
+  "subtitulos": "Subtítulos centrados en zona inferior con resaltado."
+ },
+ "color_y_luz": "Paleta saturada plana estilo cel-shading en entorno 3D/2D.",
+ "camara_y_transiciones": [
+  "Punch-in zooms",
+  "Cortes directos rápidos",
+  "Desplazamiento horizontal de cámara"
+ ],
+ "efectos": [
+  "Lluvia de billetes y códigos",
+  "Contadores numéricos animados",
+  "Gráficos de texto 3D"
+ ],
+ "graficos_y_datos": "Pirámide acumulativa con contador de 0 a 12.000, documento fiscal desplegable e infografía de equivalencia 25¢ = 100 participaciones.",
+ "sonido": {
+  "voz": "Locución masculina entusiasta, rápida y envolvente.",
+  "musica": "Tema instrumental cómico y acelerado en segundo plano.",
+  "efectos_sonido": [
+   "Pop de texto",
+   "Sonido de caja registradora",
+   "Deslizamiento de papel"
+  ],
+  "mezcla": "Voz principal en primer plano con música comprimida de fondo."
+ },
+ "que_lo_hace_premium": [
+  "Modelado y animación 3D de personajes y props constante",
+  "Clarity en la simplificación de conceptos matemáticos/financieros",
+  "Diseño de sonido dinámico acorde a cada acción"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador incremental de pirámide",
+   "como_hacerlo_en_codigo": "Usar interpolate() ligado a frame de la composición para actualizar el valor entero y escalar el objeto 3D en la escena."
+  },
+  {
+   "tecnica": "Aparición tipo pop de subtítulos/recursos",
+   "como_hacerlo_en_codigo": "Aplicar spring() sobre la propiedad transform: scale() controlando damping y mass para un efecto rebote suave."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar un caso real de arbitraje de tarjetas de crédito o puntos de fidelidad usando personajes 3D simples y esquemas de dinero en pantalla."
+}

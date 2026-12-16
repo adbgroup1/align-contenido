@@ -1,0 +1,113 @@
+{
+ "id": "ofBcOqrJvh4",
+ "url": "https://www.youtube.com/shorts/ofBcOqrJvh4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Su patrona le negó el aguinaldo… y ella tenía los recibos firmados 😱",
+ "canal": "Confesión Revelada",
+ "vistas": 29540,
+ "ratio": 80.9,
+ "duracion_s": 63,
+ "formato": "otro",
+ "nicho": "Derechos laborales / Entretenimiento dramático",
+ "hook": {
+  "texto_y_visual_0_3s": "Empleado sostiene sobre vacío de aguinaldo frente a árbol navideño.",
+  "tecnica": "Conflicto directo de injusticia social.",
+  "por_que_engancha": "Empatía inmediata ante el atropello a un derecho laboral."
+ },
+ "segundo_gancho": "Exhibición física de 12 años de recibos de pago como prueba.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 9,
+   "que_se_ve": "Carmen confronta a su empleadora por el sobre vacío.",
+   "tecnica_visual": "Primer plano dramático con delantal y sobre."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 19,
+   "que_se_ve": "Doña Silvia justifica el no pago minimizando la situación.",
+   "tecnica_visual": "Contraplano en espacio de alto nivel adquisitivo."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 29,
+   "que_se_ve": "Carmen muestra paquete de recibos de 12 años.",
+   "tecnica_visual": "Plano detalle de prueba documental."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 39,
+   "que_se_ve": "Silvia la amenaza con el despido e invalida su esfuerzo.",
+   "tecnica_visual": "Plano medio con lenguaje corporal intimidante."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 49,
+   "que_se_ve": "Carmen renuncia y amenaza con demanda laboral.",
+   "tecnica_visual": "Acción física: retirarse el delantal en señal de renuncia."
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 59,
+   "que_se_ve": "Silvia cede y paga; Carmen exige respeto a la ley.",
+   "tecnica_visual": "Intercambio en plano medio de resolución de conflicto."
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 63,
+   "que_se_ve": "Cierre con logo de la serie.",
+   "tecnica_visual": "Animación de branding 3D."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 10,
+  "segundos_por_plano_medio": 6.3,
+  "comentario": "Cortes de plano/contraplano sincronizados con giros de tensión en el diálogo."
+ },
+ "momento_wow": {
+  "segundo": 50,
+  "que_pasa": "La empleadora cede de inmediato al mencionar la autoridad laboral."
+ },
+ "cierre": {
+  "tipo": "Resolución moral con pantalla de título.",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito, enfocado en branding."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif negrita con borde inferior oscuro.",
+  "animacion": "Reemplazo de líneas de texto según voz.",
+  "subtitulos": "Ubicación inferior en amarillo y blanco para resaltar diálogo key."
+ },
+ "color_y_luz": "Iluminación cálida de interiores con contraste festivo navideño.",
+ "camara_y_transiciones": [
+  "Plano y contraplano directo",
+  "Acercamientos progresivos en clímax emocional"
+ ],
+ "efectos": [
+  "Subtítulos dinámicos contextuales",
+  "Overlay de título 3D al final"
+ ],
+ "graficos_y_datos": "Emblema 3D con textura metálica y fondo de tapiz rojo al cierre.",
+ "sonido": {
+  "voz": "Diálogos limpios con acento e intencionalidad dramática.",
+  "musica": "Fondo instrumental de tensión cinemática continua.",
+  "efectos_sonido": [
+   "Foley de sobres y papeles rugiendo"
+  ],
+  "mezcla": "Voz prominente sobre cama musical tenue."
+ },
+ "que_lo_hace_premium": [
+  "Actuación y dirección de arte cuidadas",
+  "Encuadre vertical pensado para estética de telenovela corta",
+  "Edición precisa de ritmo dramático"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos sincronizados por palabras claves",
+   "como_hacerlo_en_codigo": "Mapear array de tiempos por frase e iterar con Sequence y composición de texto formateado en React."
+  }
+ ],
+ "idea_para_ALIGN": "Recrear este formato de caso de justicia laboral usando personajes 2D/3D animados para explicar conceptos financieros o derechos del trabajador."
+}

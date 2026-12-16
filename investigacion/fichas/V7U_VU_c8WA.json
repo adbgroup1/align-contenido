@@ -1,0 +1,107 @@
+{
+ "id": "V7U_VU_c8WA",
+ "url": "https://www.youtube.com/shorts/V7U_VU_c8WA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "¿Cuánto deja vender pollos asados al carbón? #shorts #negocios #emprender",
+ "canal": "Más allá del Dinero",
+ "vistas": 279939,
+ "ratio": 30.6,
+ "duracion_s": 122,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y emprendimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Muestra $27,000 para arrancar un puesto de pollos asados con animación de asador.",
+  "tecnica": "Cifra de inversión inicial e impacto visual directo.",
+  "por_que_engancha": "Genera curiosidad sobre la rentabilidad real de un negocio cotidiano."
+ },
+ "segundo_gancho": "A los 0:08 plantea la duda clave: ¿cuánto te queda de ganancia neta por cada pollo?",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 12,
+   "que_se_ve": "Introducción con montos de inversión y precio de venta del paquete de pollo.",
+   "tecnica_visual": "Ilustración 2D isometrica sobre fondo interactivo."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 27,
+   "que_se_ve": "Explicación breve del proceso de elaboración del pollo asado al carbón.",
+   "tecnica_visual": "Animación esquema tipo cuaderno con vectores e íconos."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 47,
+   "que_se_ve": "Desglose de inversión inicial (asador, toldo, congelador, insumos).",
+   "tecnica_visual": "Lista animada de compras estilo libreta de apuntes."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 108,
+   "que_se_ve": "Desglose de costos unitarios, margen por medio pollo y ganancia semanal.",
+   "tecnica_visual": "Simulación de ticket de compra recibo animado con cifras."
+  },
+  {
+   "desde_s": 108,
+   "hasta_s": 122,
+   "que_se_ve": "Riesgos del negocio, consejo de aprovechamiento de merma y CTA final.",
+   "tecnica_visual": "Gráficas de barras, iconos explicativos y personaje final animado."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 35,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Dinámico y constante; cambia elementos gráficos en pantalla cada 2-3 segundos para mantener la atención."
+ },
+ "momento_wow": {
+  "segundo": 75,
+  "que_pasa": "Demuestra matemáticamente que vender medios pollos genera $20 pesos más de ganancia que vender pollos enteros."
+ },
+ "cierre": {
+  "tipo": "Consejo práctico contra mermas + CTA de suscripción.",
+  "hace_bucle": false,
+  "cta": "Sígueme para ver mis videos completos."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa moderna con bordes redondeados y tipografía manuscrita secundaria.",
+  "animacion": "Pop-in escala con rebote y desplazamiento vertical.",
+  "subtitulos": "Palabra por palabra resaltada en amarillo y blanco en la zona inferior."
+ },
+ "color_y_luz": "Fondo cuadriculado beige claro estilo libreta, con acentos en amarillo, rojo y verde para cifras clave.",
+ "camara_y_transiciones": [
+  "Desplazamiento vertical (scroll down/up)",
+  "Transiciones de escala (zoom in en tickets y listas)"
+ ],
+ "efectos": [
+  "Ilustraciones 2D estilo sketch con sombras suaves",
+  "Resaltados tipo plumón marcador sobre texto"
+ ],
+ "graficos_y_datos": "Tickets de compra dinámicos, listas de precios, gráficas de barras de ventas por día y fórmulas matemáticas simples.",
+ "sonido": {
+  "voz": "Voz masculina en off clara, entusiasta y con excelente modulación.",
+  "musica": "Lofi hip-hop de fondo alegre y de volumen moderado.",
+  "efectos_sonido": [
+   "Pop al aparecer texto",
+   "Swoosh en transiciones",
+   "Sonido de caja registradora/dinero"
+  ],
+  "mezcla": "Voz en primer plano, efectos puntuales bien sincronizados y música de fondo nivelada."
+ },
+ "que_lo_hace_premium": [
+  "Estética visual unificada de cuaderno/apuntes muy limpia",
+  "Animación fluida de datos financieros complejos estructurados de forma sencilla",
+  "Excelente diseño de sonido que acompaña cada cambio gráfico"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Ticket desplegable tipo cascada",
+   "como_hacerlo_en_codigo": "Usar `spring()` de Remotion interpolando la altura (`height`) y traslación Y de elementos absolutos mapeados desde un array de costos."
+  },
+  {
+   "tecnica": "Efecto resaltador de texto (marcador)",
+   "como_hacerlo_en_codigo": "Animar un contenedor div con `background-color` semi-transparente modificando su `width` de 0% a 100% mediante `interpolate()` según el `frame` actual."
+  }
+ ],
+ "idea_para_ALIGN": "Analizar la rentabilidad de poner un puesto de café frío/boba tea usando la misma plantilla visual de libreta y desglose en ticket animado."
+}

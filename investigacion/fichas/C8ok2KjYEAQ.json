@@ -1,0 +1,106 @@
+{
+ "id": "C8ok2KjYEAQ",
+ "url": "https://www.youtube.com/shorts/C8ok2KjYEAQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.7-flash",
+ "titulo": "Se sintió MILLONARIO con el aguinaldo… hasta que llegó la cuenta 😂💸",
+ "canal": "Novela y Drama",
+ "vistas": 44397,
+ "ratio": 1,
+ "duracion_s": 92,
+ "formato": "otro",
+ "nicho": "Finanzas personales y comedia cotidiana",
+ "hook": {
+  "texto_y_visual_0_3s": "Hombre uniformado llega eufórico agitando su teléfono diciendo que 'ya cayó el dinero'.",
+  "tecnica": "Apertura con alta energía y frase coloquial de alivio financiero.",
+  "por_que_engancha": "Genera empatía inmediata con la sensación universal de cobrar el aguinaldo o sueldo."
+ },
+ "segundo_gancho": "A los 8 segundos la mujer le recuerda con ironía que ayer ahorraba servilletas y hoy gasta como millonario.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 15,
+   "que_se_ve": "Llegada del protagonista a casa anunciando el depósito a su pareja.",
+   "tecnica_visual": "Plano medio fijo con actuación expresiva."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 23,
+   "que_se_ve": "El hombre vestido de civil justificando su deseo de aparentar y gastar.",
+   "tecnica_visual": "Corte de elipsis temporal con cambio de vestuario."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 46,
+   "que_se_ve": "Pareja en tienda de electrónica comprando un televisor gigante innecesario.",
+   "tecnica_visual": "Plano conjunto con escenografía comercial realista."
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 110,
+   "que_se_ve": "Restaurante: piden comida cara e invitan la mesa de conocidos por orgullo.",
+   "tecnica_visual": "Cortes entre diálogo de pareja y reacción del mesero."
+  },
+  {
+   "desde_s": 111,
+   "hasta_s": 132,
+   "que_se_ve": "Llega la cuenta exorbitante y se da cuenta de que no tiene dinero ni para el taxi.",
+   "tecnica_visual": "Remate cómico con expresión de arrepentimiento y punchline."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 6.5,
+  "comentario": "Ritmo teatral de comedia de situación, apoyado en el timing cómico de los diálogos y pausas dramáticas."
+ },
+ "momento_wow": {
+  "segundo": 111,
+  "que_pasa": "El mesero presenta la cuenta que incluye la comida de la otra mesa invitada, quebrando el presupuesto."
+ },
+ "cierre": {
+  "tipo": "Remate humorístico / Punchline moralizante",
+  "hace_bucle": false,
+  "cta": "Sin llamada a la acción explícita"
+ },
+ "tipografia": {
+  "estilo": "No utiliza tipografía en pantalla",
+  "animacion": "Ninguna",
+  "subtitulos": "Sin subtítulos quemados"
+ },
+ "color_y_luz": "Iluminación cálida y natural de sitcom, colores realistas y saturación equilibrada.",
+ "camara_y_transiciones": [
+  "Cortes directos entre escenas",
+  "Planos fijos a nivel de ojo",
+  "Cambios de plano por diálogo y reacción"
+ ],
+ "efectos": [
+  "Ninguno visual digital (live-action tradicional)"
+ ],
+ "graficos_y_datos": "Sin elementos gráficos sobreimpresos.",
+ "sonido": {
+  "voz": "Diálogos grabados con micrófono de solapa, claros y con modulación dramática.",
+  "musica": "Sin música de fondo, solo sonido ambiental y voces.",
+  "efectos_sonido": [
+   "Ambiente de tienda",
+   "Murmullo de restaurante"
+  ],
+  "mezcla": "Prioridad absoluta a la inteligibilidad de la voz de los actores."
+ },
+ "que_lo_hace_premium": [
+  "Excelente timing cómico y química actoral.",
+  "Locaciones reales bien iluminadas (casa, tienda, restaurante).",
+  "Guion relatable que ilustra la trampa del gasto desmedido."
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador decreciente de aguinaldo",
+   "como_hacerlo_en_codigo": "Crear un componente con interpolate() que reduzca una cifra de saldo disponible tras cada evento/escena."
+  },
+  {
+   "tecnica": "Visualización de bola de nieve de gastos hormiga",
+   "como_hacerlo_en_codigo": "Usar spring() de Remotion para apilar tarjetas de compras que van sumando a una barra de deuda en rojo."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar esta narrativa en animación: un monigote recibe su nómina y una barra verde sobre su cabeza se vacía drásticamente con cada 'gustito' hasta quedar en rojo antes de fin de mes."
+}

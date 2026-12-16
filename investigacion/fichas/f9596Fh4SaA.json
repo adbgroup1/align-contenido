@@ -1,0 +1,94 @@
+{
+ "id": "f9596Fh4SaA",
+ "url": "https://www.youtube.com/shorts/f9596Fh4SaA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "¿Cómo ganan dinero los desguaces?",
+ "canal": "MYdaily",
+ "vistas": 23431,
+ "ratio": 95.2,
+ "duracion_s": 25,
+ "formato": "otro",
+ "nicho": "Finanzas personales / Curiosidades",
+ "hook": {
+  "texto_y_visual_0_3s": "¿Por qué los desguaces compran coches para luego aplastarlos?",
+  "tecnica": "Pregunta retórica que desafía la lógica común",
+  "por_que_engancha": "Plantea una duda sobre un proceso cotidiano que parece un desperdicio de dinero, generando curiosidad inmediata."
+ },
+ "segundo_gancho": "En realidad no pierden dinero...",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Garra mecánica levantando un coche",
+   "tecnica_visual": "Corte directo con zoom"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 15,
+   "que_se_ve": "Diferentes tomas de la garra moviendo chatarra",
+   "tecnica_visual": "Cortes rápidos sincronizados con la voz"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 25,
+   "que_se_ve": "Coche siendo compactado en un bloque",
+   "tecnica_visual": "Cámara lenta y planos detalle"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 4.1,
+  "comentario": "Ritmo dinámico, los cortes coinciden con el énfasis de la voz."
+ },
+ "momento_wow": {
+  "segundo": 15,
+  "que_pasa": "La revelación de que el valor está en el peso del metal tras el despiece."
+ },
+ "cierre": {
+  "tipo": "Informativo",
+  "hace_bucle": true,
+  "cta": "Ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, mayúsculas, color blanco con sombra",
+  "animacion": "Aparición tipo máquina de escribir o pop-in",
+  "subtitulos": "Centrados, resaltando palabras clave en amarillo"
+ },
+ "color_y_luz": "Colores desaturados, luz natural de día nublado",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom digital para enfatizar"
+ ],
+ "efectos": [
+  "Vibración de cámara (shake) al impactar la garra",
+  "Desenfoque de movimiento"
+ ],
+ "graficos_y_datos": "Texto superpuesto que resume el punto clave de cada frase",
+ "sonido": {
+  "voz": "Narración en off, tono entusiasta y claro",
+  "musica": "Beat de fondo tipo lo-fi con ritmo marcado",
+  "efectos_sonido": [
+   "Sonido metálico de la garra",
+   "Ruido de compactación"
+  ],
+  "mezcla": "Voz clara sobre música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta entre audio y vídeo",
+  "Edición dinámica que mantiene la atención",
+  "Uso de subtítulos estratégicos"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico sincronizado",
+   "como_hacerlo_en_codigo": "Usar 'useCurrentFrame' y 'interpolate' para animar la aparición de subtítulos al ritmo de la voz."
+  },
+  {
+   "tecnica": "Efecto de zoom en vídeo",
+   "como_hacerlo_en_codigo": "Aplicar un transform: scale() con una interpolación lineal para dar dinamismo a planos estáticos."
+  }
+ ],
+ "idea_para_ALIGN": "Utilizar una pantalla dividida donde a la izquierda se ve el proceso de desguace y a la derecha un gráfico de barras que sube conforme se retiran piezas valiosas (motor, batería, chatarra)."
+}

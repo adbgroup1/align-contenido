@@ -1,0 +1,103 @@
+{
+ "id": "LOkaRlkV4h4",
+ "url": "https://www.youtube.com/shorts/LOkaRlkV4h4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "El secreto financiero que Raúl ignoró #finanzas #dinero #shorts",
+ "canal": "Monigote Animado",
+ "vistas": 3150,
+ "ratio": 112.5,
+ "duracion_s": 160,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y reflexión",
+ "hook": {
+  "texto_y_visual_0_3s": "Un primer plano de dos manos agarrando una muñeca con un reloj, con el texto 'Le agarraron la muñeca delante de toda la mesa'.",
+  "tecnica": "Narrativa de misterio y conflicto social.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre una situación social incómoda y poco común."
+ },
+ "segundo_gancho": "La comparación visual de los relojes en una balanza (segundo 36).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 35,
+   "que_se_ve": "Contexto de la cena y presentación de los personajes.",
+   "tecnica_visual": "Plano medio y detalle con estilo de ilustración animada."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 45,
+   "que_se_ve": "Balanza comparando el valor de los relojes.",
+   "tecnica_visual": "Infografía animada 2D."
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 124,
+   "que_se_ve": "Flashbacks de la vida de Raúl y su padre.",
+   "tecnica_visual": "Transiciones suaves con estilo de viñeta."
+  },
+  {
+   "desde_s": 125,
+   "hasta_s": 160,
+   "que_se_ve": "Compra del reloj y resolución de la historia.",
+   "tecnica_visual": "Plano detalle y zoom in."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 7.2,
+  "comentario": "Ritmo pausado, enfocado en la narrativa emocional más que en el corte rápido."
+ },
+ "momento_wow": {
+  "segundo": 36,
+  "que_pasa": "La revelación visual de la diferencia de precio mediante una balanza, simplificando un concepto financiero complejo."
+ },
+ "cierre": {
+  "tipo": "Abierto",
+  "hace_bucle": false,
+  "cta": "Vídeo completo en el canal"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, legible y centrada.",
+  "animacion": "Aparece sincronizada con la voz en off.",
+  "subtitulos": "Presentes en todo el vídeo, resaltando palabras clave."
+ },
+ "color_y_luz": "Paleta cálida y nostálgica, con tonos ocres y marrones.",
+ "camara_y_transiciones": [
+  "Zoom lento",
+  "Paneo lateral",
+  "Cortes directos"
+ ],
+ "efectos": [
+  "Sonido de reloj (tic-tac)",
+  "Sonido de 'pi-pi' digital",
+  "Efecto de desenfoque en fondos"
+ ],
+ "graficos_y_datos": "Uso de infografías minimalistas para representar valores monetarios y tiempo.",
+ "sonido": {
+  "voz": "Narración profunda y calmada, tipo audiolibro.",
+  "musica": "Piano melancólico con ritmo constante.",
+  "efectos_sonido": [
+   "Tic-tac",
+   "Sonido de monedas",
+   "Ambiente de restaurante"
+  ],
+  "mezcla": "Voz en primer plano, música de fondo sutil."
+ },
+ "que_lo_hace_premium": [
+  "Calidad de ilustración consistente",
+  "Narrativa emocional potente",
+  "Sincronización perfecta entre audio y visual"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Balanza animada",
+   "como_hacerlo_en_codigo": "Usar `interpolate` para rotar el contenedor de la balanza según los valores de los relojes."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos",
+   "como_hacerlo_en_codigo": "Mapear un array de objetos con `start` y `end` para renderizar el texto con `Sequence`."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de vídeos sobre 'El costo real de las cosas' usando balanzas animadas para comparar gastos cotidianos vs. inversiones."
+}

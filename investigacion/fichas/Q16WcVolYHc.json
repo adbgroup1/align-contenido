@@ -1,0 +1,100 @@
+{
+ "id": "Q16WcVolYHc",
+ "url": "https://www.youtube.com/shorts/Q16WcVolYHc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Crónica de un aguinaldo 📺🐒 #Shorts",
+ "canal": "Mono de oficio",
+ "vistas": 48078,
+ "ratio": 4.6,
+ "duracion_s": 75,
+ "formato": "otro",
+ "nicho": "Finanzas personales / Humor financiero",
+ "hook": {
+  "texto_y_visual_0_3s": "Mono reportero en traje con micrófono entrevista a un hombre: 'le dimos seguimiento a un aguinaldo'",
+  "tecnica": "Disrupción visual surrealista + premisa de experimento social",
+  "por_que_engancha": "El absurdo del personaje reportero sumado a un tema de alta identificación cultural genera intriga inmediata."
+ },
+ "segundo_gancho": "La afirmación confiada del protagonista de que 'este año sí lo va a invertir en algo que dure'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 18,
+   "que_se_ve": "15 de diciembre: cobro del aguinaldo y promesa de inversión.",
+   "tecnica_visual": "Plano medio fijo con deepfake/puppet facial en mono sobre cuerpo real."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 37,
+   "que_se_ve": "18 de diciembre: compra de pantalla de 80 pulgadas a 18 meses.",
+   "tecnica_visual": "Corte temporal, utilería exagerada en hombro del personaje."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 55,
+   "que_se_ve": "24 de diciembre: compras navideñas excesivas y sobre vacío.",
+   "tecnica_visual": "Ambiente nocturno con iluminación festiva y saturación de props."
+  },
+  {
+   "desde_s": 55,
+   "hasta_s": 75,
+   "que_se_ve": "2 de enero: camino a empeñar la pantalla para la cuesta de enero.",
+   "tecnica_visual": "Cierre cíclico irónico con remate periodístico a cámara."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 18.7,
+  "comentario": "Ritmo teatral estructurado por episodios temporales bien delimitados que construyen un gag progresivo."
+ },
+ "momento_wow": {
+  "segundo": 56,
+  "que_pasa": "Reaparición del protagonista cargando la TV hacia la casa de empeño apenas 18 días después."
+ },
+ "cierre": {
+  "tipo": "Remate humorístico periodístico ('Regresamos al estudio')",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con borde oscuro y tarjeta blanca para fechas",
+  "animacion": "Aparición instantánea de etiquetas de fecha y subtítulos sincronizados palabra a palabra",
+  "subtitulos": "Texto centralizado inferior con resaltado en amarillo y blanco"
+ },
+ "color_y_luz": "Luz natural diurna en exteriores, tono cálido nocturno en Navidad y gris invernal en enero.",
+ "camara_y_transiciones": [
+  "Corte directo entre fechas",
+  "Cámara al hombro estilo reportaje callejero"
+ ],
+ "efectos": [
+  "Rastreo y animación facial digital sobre cabeza de primate",
+  "Incrustación de voz sincronizada (lipsync)"
+ ],
+ "graficos_y_datos": "Cartelas de calendario superpuestas para estructurar la cronología del gasto.",
+ "sonido": {
+  "voz": "Doblaje cómico expresivo con contraste entre reportero formal y entrevistado casual",
+  "musica": "Fondo sutil estilo comedia y ambiente festivo",
+  "efectos_sonido": [
+   "Ruido de viento exterior",
+   "Murmullo urbano"
+  ],
+  "mezcla": "Diálogos al frente con balance estéreo limpio"
+ },
+ "que_lo_hace_premium": [
+  "Sincronización labial creíble en el mono",
+  "Estructura narrativa en 4 actos perfectamente equilibrada",
+  "Excelente timing cómico aplicado a educación financiera"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Badge de fecha estilo notificación temporal",
+   "como_hacerlo_en_codigo": "Crear un componente DateCard que use spring({frame, fps}) para escalar de 0.8 a 1 con opacidad y cambiar el texto según el currentFrame del timeline."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos con resaltado por palabra",
+   "como_hacerlo_en_codigo": "Importar transcripción JSON sincronizada y mapear palabras aplicando condición frame >= start && frame < end para cambiar el color a amarillo."
+  }
+ ],
+ "idea_para_ALIGN": "Estructurar un vídeo animado en 4 fechas clave que muestre la curva de agotamiento del aguinaldo comparando dos caminos: gasto impulsivo en meses sin intereses vs. inversión en CETES."
+}

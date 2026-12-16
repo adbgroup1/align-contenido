@@ -1,6 +1,6 @@
 # RADAR · lo que funciona fuera ahora
 
-*Lo reescribe Investigación cada noche (GUIA.md, «v5 · 1»). Última: **16 dic 2026, noche.** Base: las 601 fichas de
+*Lo reescribe Investigación cada noche (GUIA.md, «v5 · 1»). Última: **16 dic 2026, noche** (+ refuerzo de la tarde del 16 en #1 y #7). Base: las 601 fichas de
 `investigacion/fichas/` (el sistema arrancó el 19 nov: son las de los últimos 27 días). **Esta noche, 25 fichas nuevas, las
 25 de Gemini, que vio cada vídeo entero con imagen y sonido** (gemini-3.8-flash, 3.6-flash, 3.5-flash, 3.5-flash-lite y
 3.1-flash-lite; 503 pasajeros, sin caer al plan B). 26 consultas en 8 tandas, 419 candidatos nuevos de los últimos 30 días.
@@ -40,7 +40,7 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
   puntos de la tarjeta, con la abuela detective). **De antes:** Bizruv [f_LuqH748b4](https://www.youtube.com/shorts/f_LuqH748b4)
   el gimnasio **314 mil (r 860)** · Mind Bites [izXgVUNTnbM](https://www.youtube.com/shorts/izXgVUNTnbM) las vacas y la sal **564 mil
   (r 1.014)** · AEverse [vOh8GH9JRks](https://www.youtube.com/shorts/vOh8GH9JRks) la gallina **195 mil (r 502)** · Curious Clippy
-  7bSPpgkYyfk r 181. **Casi todas indias o en inglés: en español sigue sin hacerlo nadie.**
+  7bSPpgkYyfk r 181. **Casi todas indias o en inglés.** **Refuerzo 16 dic, tarde (3 cuentas más, G):** en **español** ya hay una que despega: Más allá del Dinero [V7U_VU_c8WA](https://www.youtube.com/shorts/V7U_VU_c8WA) «¿cuánto deja vender pollos asados?» **280 mil (r 31)**, libreta + ticket animado, wow «el medio pollo deja más que el entero» (mismo canal: boneless 48,6 mil); ElRinconDeEconomIA [hD8OaqNZoOU](https://www.youtube.com/shorts/hD8OaqNZoOU) «¿cómo gana Spotify si es gratis?» **r 103**, la cuota partida 3/7 en un segundo y cierre «¿tú pagas o aguantas anuncios?»; MYdaily [f9596Fh4SaA](https://www.youtube.com/shorts/f9596Fh4SaA) los desguaces **r 95**. Van 15 cuentas: el hueco en español se está llenando, **hay que llegar antes**.
 - **Gancho de 0–3 s:** **la cifra pagada en grande contra la montaña de lo que se lleva** («PAGASTE 15 $» + 5 platos) y el dueño
   sonriendo. Segundo gancho a los 5–10 s: la cifra que «demuestra» que el negocio pierde (40 $ de camarones), y luego «así lo hacen».
 - **Ritmo visto por Gemini:** 3,1–4,8 s por plano, 55–155 s; **lista numerada de trucos (1→5 arriba)** con el más fuerte al final y
@@ -140,6 +140,7 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
 - **Mecanismo:** un marcador que solo baja y un reloj que avanza; cada gasto es un chiste; remate en el gasto absurdo.
 - **Evidencia (5 cuentas, G, en español; sin fichas nuevas):** Modo Monito [863TK6VXKzQ](https://www.youtube.com/shorts/863TK6VXKzQ)
   r 1.373 · Hecho en Viernes [xVKgOcYlHJE](https://www.youtube.com/shorts/xVKgOcYlHJE) r 51 · Tito Money zHlpu9WeBzc r 69.
+- **Refuerzo 16 dic, tarde (2 cuentas MX, G):** Mono de oficio [Q16WcVolYHc](https://www.youtube.com/shorts/Q16WcVolYHc) «Crónica de un aguinaldo» 48 mil (r 4,6): un reportero absurdo sigue el aguinaldo por **fechas** (día 1, día 18: la tele va al empeño); Novela y Drama [C8ok2KjYEAQ](https://www.youtube.com/shorts/C8ok2KjYEAQ) «se sintió millonario con el aguinaldo… hasta la cuenta» 44 mil. El mismo mecanismo contado por días en vez de por horas.
 - **En ALIGN:** **«Tu aguinaldo, minuto a minuto»** (19–20 dic), 2D con personaje. Técnica 20. **¿Probado?** La Calcu con HUD; el día
   por horas, no.
 
