@@ -693,6 +693,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-16"
+  },
+  {
+   "id": "W52-05",
+   "estilo": "documental",
+   "formato": "y si todos, tres caminos + HUD",
+   "cierre": "pregunta",
+   "pista": "minimal-ambient-tech.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-16"
   }
  ]
 }

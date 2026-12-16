@@ -1,0 +1,44 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "calcu": "j7e3J6ksqsziQcIGyAWI"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "Alguien aprieta el botón: todo el dinero desaparece y a cada uno le dan mil dólares."
+  },
+  {
+   "id": "promesa",
+   "personaje": "calcu",
+   "texto": "[excited] ¡Diez años! ¡A ver quién sigue con dinero!"
+  },
+  {
+   "id": "uno",
+   "texto": "El uno se compra la tele más grande del barrio. Diez años después, es un pisapapeles."
+  },
+  {
+   "id": "bucle",
+   "texto": "Y el más prudente es el que más pierde sin moverse."
+  },
+  {
+   "id": "dos",
+   "texto": "El dos los guarda en el colchón. Con cuatro por ciento de inflación al año, sus mil dólares compran como seiscientos setenta y seis de hoy."
+  },
+  {
+   "id": "burla",
+   "personaje": "calcu",
+   "texto": "[sarcastic] Te ganó la inflación sin moverte del colchón."
+  },
+  {
+   "id": "tres",
+   "texto": "El tres los invierte. Con un siete por ciento anual hipotético, llega a unos mil novecientos sesenta y siete."
+  },
+  {
+   "id": "cierre",
+   "personaje": "calcu",
+   "texto": "[sarcastic] Y el uno ya pide otro reinicio. ¿Tú cuál serías: uno, dos o tres?"
+  }
+ ]
+}

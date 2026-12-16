@@ -1,0 +1,697 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "U9TSK9KHMlMU2qkeXlQP + j7e3J6ksqsziQcIGyAWI",
+ "reparto": {
+  "narrador": "narrador",
+  "calcu": "j7e3J6ksqsziQcIGyAWI"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Alguien aprieta el botón: todo el dinero desaparece y a cada uno le dan mil dólares.",
+   "archivo": "hook.mp3",
+   "segundos": 5.067755,
+   "palabras": [
+    {
+     "t": "Alguien",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "aprieta",
+     "inicio": 0.293,
+     "fin": 0.56
+    },
+    {
+     "t": "el",
+     "inicio": 0.587,
+     "fin": 0.64
+    },
+    {
+     "t": "botón:",
+     "inicio": 0.7,
+     "fin": 1.68
+    },
+    {
+     "t": "todo",
+     "inicio": 1.712,
+     "fin": 1.84
+    },
+    {
+     "t": "el",
+     "inicio": 1.867,
+     "fin": 1.92
+    },
+    {
+     "t": "dinero",
+     "inicio": 1.966,
+     "fin": 2.24
+    },
+    {
+     "t": "desaparece",
+     "inicio": 2.28,
+     "fin": 2.96
+    },
+    {
+     "t": "y",
+     "inicio": 3.08,
+     "fin": 3.2
+    },
+    {
+     "t": "a",
+     "inicio": 3.28,
+     "fin": 3.36
+    },
+    {
+     "t": "cada",
+     "inicio": 3.392,
+     "fin": 3.52
+    },
+    {
+     "t": "uno",
+     "inicio": 3.58,
+     "fin": 3.76
+    },
+    {
+     "t": "le",
+     "inicio": 3.787,
+     "fin": 3.84
+    },
+    {
+     "t": "dan",
+     "inicio": 3.9,
+     "fin": 4.08
+    },
+    {
+     "t": "mil",
+     "inicio": 4.16,
+     "fin": 4.4
+    },
+    {
+     "t": "dólares.",
+     "inicio": 4.453,
+     "fin": 5.04
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "calcu",
+   "voz": "j7e3J6ksqsziQcIGyAWI",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Diez años! ¡A ver quién sigue con dinero!",
+   "archivo": "promesa.mp3",
+   "segundos": 3.160816,
+   "palabras": [
+    {
+     "t": "¡Diez",
+     "inicio": 0.24,
+     "fin": 0.48
+    },
+    {
+     "t": "años!",
+     "inicio": 0.624,
+     "fin": 1.36
+    },
+    {
+     "t": "¡A",
+     "inicio": 1.44,
+     "fin": 1.6
+    },
+    {
+     "t": "ver",
+     "inicio": 1.64,
+     "fin": 1.76
+    },
+    {
+     "t": "quién",
+     "inicio": 1.8,
+     "fin": 2
+    },
+    {
+     "t": "sigue",
+     "inicio": 2.067,
+     "fin": 2.4
+    },
+    {
+     "t": "con",
+     "inicio": 2.44,
+     "fin": 2.56
+    },
+    {
+     "t": "dinero!",
+     "inicio": 2.629,
+     "fin": 3.12
+    }
+   ]
+  },
+  {
+   "id": "uno",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "El uno se compra la tele más grande del barrio. Diez años después, es un pisapapeles.",
+   "archivo": "uno.mp3",
+   "segundos": 5.485714,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "uno",
+     "inicio": 0.22,
+     "fin": 0.4
+    },
+    {
+     "t": "se",
+     "inicio": 0.453,
+     "fin": 0.56
+    },
+    {
+     "t": "compra",
+     "inicio": 0.606,
+     "fin": 0.88
+    },
+    {
+     "t": "la",
+     "inicio": 0.907,
+     "fin": 0.96
+    },
+    {
+     "t": "tele",
+     "inicio": 1.024,
+     "fin": 1.28
+    },
+    {
+     "t": "más",
+     "inicio": 1.36,
+     "fin": 1.6
+    },
+    {
+     "t": "grande",
+     "inicio": 1.646,
+     "fin": 1.92
+    },
+    {
+     "t": "del",
+     "inicio": 1.96,
+     "fin": 2.08
+    },
+    {
+     "t": "barrio.",
+     "inicio": 2.12,
+     "fin": 3.04
+    },
+    {
+     "t": "Diez",
+     "inicio": 3.08,
+     "fin": 3.28
+    },
+    {
+     "t": "años",
+     "inicio": 3.328,
+     "fin": 3.52
+    },
+    {
+     "t": "después,",
+     "inicio": 3.57,
+     "fin": 4
+    },
+    {
+     "t": "es",
+     "inicio": 4.16,
+     "fin": 4.48
+    },
+    {
+     "t": "un",
+     "inicio": 4.507,
+     "fin": 4.56
+    },
+    {
+     "t": "pisapapeles.",
+     "inicio": 4.6,
+     "fin": 5.44
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y el más prudente es el que más pierde sin moverse.",
+   "archivo": "bucle.mp3",
+   "segundos": 3.239184,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "el",
+     "inicio": 0.107,
+     "fin": 0.16
+    },
+    {
+     "t": "más",
+     "inicio": 0.22,
+     "fin": 0.4
+    },
+    {
+     "t": "prudente",
+     "inicio": 0.46,
+     "fin": 0.96
+    },
+    {
+     "t": "es",
+     "inicio": 1.093,
+     "fin": 1.36
+    },
+    {
+     "t": "el",
+     "inicio": 1.387,
+     "fin": 1.44
+    },
+    {
+     "t": "que",
+     "inicio": 1.48,
+     "fin": 1.6
+    },
+    {
+     "t": "más",
+     "inicio": 1.66,
+     "fin": 1.84
+    },
+    {
+     "t": "pierde",
+     "inicio": 1.92,
+     "fin": 2.32
+    },
+    {
+     "t": "sin",
+     "inicio": 2.38,
+     "fin": 2.56
+    },
+    {
+     "t": "moverse.",
+     "inicio": 2.627,
+     "fin": 3.2
+    }
+   ]
+  },
+  {
+   "id": "dos",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "El dos los guarda en el colchón. Con cuatro por ciento de inflación al año, sus mil dólares compran como seiscientos setenta y seis de hoy.",
+   "archivo": "dos.mp3",
+   "segundos": 7.47102,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "dos",
+     "inicio": 0.18,
+     "fin": 0.48
+    },
+    {
+     "t": "los",
+     "inicio": 0.54,
+     "fin": 0.72
+    },
+    {
+     "t": "guarda",
+     "inicio": 0.754,
+     "fin": 0.96
+    },
+    {
+     "t": "en",
+     "inicio": 0.987,
+     "fin": 1.04
+    },
+    {
+     "t": "el",
+     "inicio": 1.067,
+     "fin": 1.12
+    },
+    {
+     "t": "colchón.",
+     "inicio": 1.16,
+     "fin": 2.04
+    },
+    {
+     "t": "Con",
+     "inicio": 2.15,
+     "fin": 2.48
+    },
+    {
+     "t": "cuatro",
+     "inicio": 2.514,
+     "fin": 2.72
+    },
+    {
+     "t": "por",
+     "inicio": 2.78,
+     "fin": 2.96
+    },
+    {
+     "t": "ciento",
+     "inicio": 3,
+     "fin": 3.2
+    },
+    {
+     "t": "de",
+     "inicio": 3.227,
+     "fin": 3.28
+    },
+    {
+     "t": "inflación",
+     "inicio": 3.312,
+     "fin": 3.76
+    },
+    {
+     "t": "al",
+     "inicio": 3.787,
+     "fin": 3.84
+    },
+    {
+     "t": "año,",
+     "inicio": 3.92,
+     "fin": 4.32
+    },
+    {
+     "t": "sus",
+     "inicio": 4.36,
+     "fin": 4.48
+    },
+    {
+     "t": "mil",
+     "inicio": 4.54,
+     "fin": 4.72
+    },
+    {
+     "t": "dólares",
+     "inicio": 4.773,
+     "fin": 5.12
+    },
+    {
+     "t": "compran",
+     "inicio": 5.16,
+     "fin": 5.44
+    },
+    {
+     "t": "como",
+     "inicio": 5.488,
+     "fin": 5.68
+    },
+    {
+     "t": "seiscientos",
+     "inicio": 5.733,
+     "fin": 6.32
+    },
+    {
+     "t": "setenta",
+     "inicio": 6.36,
+     "fin": 6.64
+    },
+    {
+     "t": "y",
+     "inicio": 6.68,
+     "fin": 6.72
+    },
+    {
+     "t": "seis",
+     "inicio": 6.768,
+     "fin": 6.96
+    },
+    {
+     "t": "de",
+     "inicio": 7.04,
+     "fin": 7.2
+    },
+    {
+     "t": "hoy.",
+     "inicio": 7.24,
+     "fin": 7.44
+    }
+   ]
+  },
+  {
+   "id": "burla",
+   "personaje": "calcu",
+   "voz": "j7e3J6ksqsziQcIGyAWI",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Te ganó la inflación sin moverte del colchón.",
+   "archivo": "burla.mp3",
+   "segundos": 2.76898,
+   "palabras": [
+    {
+     "t": "Te",
+     "inicio": 0.071,
+     "fin": 0.08
+    },
+    {
+     "t": "ganó",
+     "inicio": 0.16,
+     "fin": 0.48
+    },
+    {
+     "t": "la",
+     "inicio": 0.507,
+     "fin": 0.56
+    },
+    {
+     "t": "inflación",
+     "inicio": 0.608,
+     "fin": 1.2
+    },
+    {
+     "t": "sin",
+     "inicio": 1.26,
+     "fin": 1.44
+    },
+    {
+     "t": "moverte",
+     "inicio": 1.507,
+     "fin": 1.92
+    },
+    {
+     "t": "del",
+     "inicio": 1.96,
+     "fin": 2.08
+    },
+    {
+     "t": "colchón.",
+     "inicio": 2.16,
+     "fin": 2.72
+    }
+   ]
+  },
+  {
+   "id": "tres",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "El tres los invierte. Con un siete por ciento anual hipotético, llega a unos mil novecientos sesenta y siete.",
+   "archivo": "tres.mp3",
+   "segundos": 5.955918,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "tres",
+     "inicio": 0.144,
+     "fin": 0.4
+    },
+    {
+     "t": "los",
+     "inicio": 0.46,
+     "fin": 0.64
+    },
+    {
+     "t": "invierte.",
+     "inicio": 0.68,
+     "fin": 1.44
+    },
+    {
+     "t": "Con",
+     "inicio": 1.52,
+     "fin": 1.76
+    },
+    {
+     "t": "un",
+     "inicio": 1.813,
+     "fin": 1.92
+    },
+    {
+     "t": "siete",
+     "inicio": 1.96,
+     "fin": 2.08
+    },
+    {
+     "t": "por",
+     "inicio": 2.14,
+     "fin": 2.32
+    },
+    {
+     "t": "ciento",
+     "inicio": 2.36,
+     "fin": 2.56
+    },
+    {
+     "t": "anual",
+     "inicio": 2.613,
+     "fin": 2.8
+    },
+    {
+     "t": "hipotético,",
+     "inicio": 2.84,
+     "fin": 3.68
+    },
+    {
+     "t": "llega",
+     "inicio": 3.712,
+     "fin": 3.88
+    },
+    {
+     "t": "a",
+     "inicio": 3.9,
+     "fin": 3.92
+    },
+    {
+     "t": "unos",
+     "inicio": 3.984,
+     "fin": 4.24
+    },
+    {
+     "t": "mil",
+     "inicio": 4.28,
+     "fin": 4.4
+    },
+    {
+     "t": "novecientos",
+     "inicio": 4.453,
+     "fin": 5.04
+    },
+    {
+     "t": "sesenta",
+     "inicio": 5.08,
+     "fin": 5.44
+    },
+    {
+     "t": "y",
+     "inicio": 5.48,
+     "fin": 5.52
+    },
+    {
+     "t": "siete.",
+     "inicio": 5.56,
+     "fin": 5.92
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "calcu",
+   "voz": "j7e3J6ksqsziQcIGyAWI",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y el uno ya pide otro reinicio. ¿Tú cuál serías: uno, dos o tres?",
+   "archivo": "cierre.mp3",
+   "segundos": 6.034286,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.152,
+     "fin": 0.16
+    },
+    {
+     "t": "el",
+     "inicio": 0.213,
+     "fin": 0.32
+    },
+    {
+     "t": "uno",
+     "inicio": 0.42,
+     "fin": 0.72
+    },
+    {
+     "t": "ya",
+     "inicio": 0.827,
+     "fin": 1.04
+    },
+    {
+     "t": "pide",
+     "inicio": 1.08,
+     "fin": 1.44
+    },
+    {
+     "t": "otro",
+     "inicio": 1.504,
+     "fin": 1.76
+    },
+    {
+     "t": "reinicio.",
+     "inicio": 1.824,
+     "fin": 2.481
+    },
+    {
+     "t": "¿Tú",
+     "inicio": 2.76,
+     "fin": 3.2
+    },
+    {
+     "t": "cuál",
+     "inicio": 3.227,
+     "fin": 3.36
+    },
+    {
+     "t": "serías:",
+     "inicio": 3.42,
+     "fin": 4.24
+    },
+    {
+     "t": "uno,",
+     "inicio": 4.34,
+     "fin": 4.88
+    },
+    {
+     "t": "dos",
+     "inicio": 4.96,
+     "fin": 5.2
+    },
+    {
+     "t": "o",
+     "inicio": 5.32,
+     "fin": 5.44
+    },
+    {
+     "t": "tres?",
+     "inicio": 5.52,
+     "fin": 6
+    }
+   ]
+  }
+ ]
+}
