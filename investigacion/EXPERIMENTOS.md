@@ -25,6 +25,11 @@
 
 **Lo nuevo:** **W49-19 (Don Chema, 3 dic) NO se publicó en Instagram:** Metricool da ERROR porque la cuenta no cumple el requisito de seguidores de los Trial Reels (en YouTube sí salió, VZ_d1SedDac, sin dato de vistas). H15 sigue sin prueba en IG: reprogramar como reel normal y no usar más Trial Reel. Intercambio $300 (W49-17) a ≈1,5 d: **189 vistas (0,7×), 62,7 %, 10,3 s**; hormigas (W49-15) a ≈3 d: **179 (0,7×), 60,5 %**, estancado. Las dos historias en pesos de 26–30 nov en adelante no repiten el 68 %: lo que retuvo fue personaje + conflicto con cifra comparada (gimnasio, Ana y Pablo), no la moneda. H9 (contador que crece) con 1 vídeo: indicio en contra, pendiente de W49-22 (4 dic). Sigue habiendo 0 compartidos y 1 comentario fijo en todos; guardados solo con CTA de guardar. YouTube por vídeo: sin dato.
 
+### Producción 16 dic: qué pieza prueba qué (Aprobado, a la espera de Decisiones)
+- **W52-02** («Bajó 50 %. Subió 50 %. ¿Estás igual?», pregunta trampa SÍ/NO en pizarrón, tobogán/escalera, narra Alain, 48,8 s, nota 8,0) → **H75** + H62 + H65. Mide % que pasa de 3 s y comentarios por 1.000 vistas. **Caduca el 23 dic.**
+- **W52-05** («¿Y si mañana todos empezáramos con 1.000 $?», tres caminos + HUD de La Calcu, documental 2D, voz Brian + La Calcu, 45,0 s, nota 7,8) → **H57** (variación 2 de 2, la última hasta medir) + H38 + H62. Compara vistas a 24 h con las 1.550 de W50-20.
+- **W52-03** («El regalo a 12 meses», collage, Santi crece y el robot se degrada, bucle al fotograma 0, 26,6 s, nota 8,0) → **H76** + H70. Comedia sin lección. **Publicar antes del 24 dic.** Mide % que llega al final y compartidos.
+
 ### Producción 14 dic: qué pieza prueba qué (Aprobado, a la espera de Decisiones)
 - **W51-08** (montaña rusa 3D, «100 dólares, 30 años, 3 caídas», narra Alain, plano continuo con estaciones 1/5→5/5, 47,1 s, nota 7,6) → **H64** + **H48** (3D) + H63 + H65. Primer 3D publicado: mide tiempo visto y guardados (CTA guardar).
 - **W51-10** («Esta vez es diferente» en 1637, 2000 y 2026, el Eufórico + Alain, documental, 43,5 s, nota 7,6) → **H71** + H62 + H65. Mide % que pasa de 3 s y comentarios (CTA «¿en qué época vive tu tío?»).
