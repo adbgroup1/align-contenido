@@ -54,7 +54,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 ## Esta semana
 
 ### Mié 16 dic
-- **E-21 · Nvidia perdió la mitad en dos meses: por qué caer un 50 % exige subir un 100 %** · `P1` · inversión: sí · caduca: 23 dic · **exprés** · candidato para Alain
+- **E-21 · Nvidia perdió la mitad en dos meses: por qué caer un 50 % exige subir un 100 %** · `P1` · inversión: sí · caduca: 23 dic · **exprés** · candidato para Alain · **→ W52-02** (Semana, 16 dic)
   - **Por qué ahora:** el martes 15 dic 2026 Nvidia cerró en US$119,18, mínimo del año y un −50 % desde su máximo de
     cierre del 6 oct (US$239,24); se han esfumado unos 2,8–2,9 billones de dólares de valor de mercado. Causas
     citadas: el informe trimestral (10-Q) retrasado reveló investigaciones de la SEC, el Departamento de Justicia y el
@@ -123,7 +123,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Cuidado legal:** ninguno especial; sin marcas de restaurantes.
 
 ### Vie 18 dic
-- **E-9 · El «refugio» que se hundió: el oro marcó récord en enero y en 2026 va camino de su peor año desde 2013** · `P1` · inversión: sí · caduca: 31 dic
+- **E-9 · El «refugio» que se hundió: el oro marcó récord en enero y en 2026 va camino de su peor año desde 2013** · `P1` · inversión: sí · caduca: 31 dic · **→ W52-04** (Semana, 16 dic)
   - **Por qué ahora:** según el World Gold Council (perspectivas para 2027, recogidas por CNBC y otros), el oro cayó un
     **16,4 % en los 11 primeros meses de 2026**, su peor año desde 2013 (−27 %), tras tocar un récord de más de
     **US$5.500 la onza en enero**; hacia el 10 dic cotizaba cerca de **US$3.789** ([Nation Thailand](https://www.nationthailand.com/business/40074491);
@@ -161,7 +161,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
     ([Yahoo Finance](https://finance.yahoo.com/markets/article/ai-mania-is-fueling-bubble-like-concentration-in-the-sp-500-135754198.html)); CAPE 39,9 en dic 2025 frente a 44,2 en dic 1999 ([CaixaBank Research](https://www.caixabankresearch.com/es/node/14133/printable/print)). Tulipanes: cifras solo de fuente histórica citada.
   - **Ángulo:** tres épocas, la misma cara de euforia; el remate no dice «es burbuja» sino «nadie lo sabe hasta después».
   - **Cuidado legal:** no predecir caídas ni decir «vende»; el riesgo como concepto.
-- **E-16 · Los regalos de Navidad con tarjeta: el que paga es tu yo de enero** · `P4` · inversión: no · caduca: 24 dic
+- **E-16 · Los regalos de Navidad con tarjeta: el que paga es tu yo de enero** · `P4` · inversión: no · caduca: 24 dic · **→ W52-03** (Semana, 16 dic)
   - **Por qué ahora:** la última semana de compras antes de Navidad en todo el mundo hispano.
   - **Puente al dinero:** pagar a meses o con la tarjeta no hace el regalo más barato: lo traslada a enero, y si
     solo pagas el mínimo, los intereses lo encarecen.
@@ -191,7 +191,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
     recomendar invertir en petroleras ni en materias primas.
 
 ### Lun 21 dic
-- **E-22 · *Avengers: Doomsday* costó unos 700 millones de dólares: ¿cuánto tiene que recaudar para no perder?** · `P3` · inversión: no · caduca: 28 dic
+- **E-22 · *Avengers: Doomsday* costó unos 700 millones de dólares: ¿cuánto tiene que recaudar para no perder?** · `P3` · inversión: no · caduca: 28 dic · **→ W52-01** (Semana, 16 dic)
   - **Por qué ahora:** se estrena esta semana (funciones desde el mié 16 en Latinoamérica, vie 18 en EE. UU.) y es de
     lo más comentado del día ([Telemundo, 15 dic 2026](https://www.telemundo.com/noticias/noticias-telemundo/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-martes-15-de-diciembre-de-2026-tmvo13254770)).
     Llega con la peor crítica de la saga (51 % en Rotten Tomatoes, [El Tiempo MX](https://eltiempomx.com/noticia/2026/avengers-doomsday-se-estrena-en-mexico-con-la-peor-critica-de-la-saga.html)).
@@ -211,7 +211,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
     genéricas); no decir que la película «fracasó» o «es mala»: hechos con fuente. No recomendar la acción de Disney.
 
 ### Mar 22 dic
-- **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no
+- **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no · **→ W52-06** (Semana, 16 dic)
   - **Por qué ahora:** con la bolsa en corrección (E-20) y el debate de la burbuja de la IA (E-6), la pregunta de la
     semana es «¿está cara o barata?». El PER (precio entre beneficio por acción) es la primera vara que usa cualquiera.
     Es el subtema de inversión que el reparto de Alain pide («empresas y cómo analizarlas con PER») y aún no hemos tocado.
@@ -252,7 +252,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Cuidado legal:** sin su música ni su imagen; nada de afirmar cuánto cobra él (no es público).
 - **E-11 · El Gordo de Navidad: de 400.000 € el fisco se queda 72.000** · `P2` · inversión: no · caduca: 22 dic.
   Retención del 20 % por encima de 40.000 € por décimo ([Bankinter](https://www.bankinter.com/blog/finanzas-personales/calculadora-premios-loteria-hacienda)). Dato de España: el guion lo dice y da la equivalencia en dólares. **Sin promover el juego:** el ángulo es la cuenta del premio, no «compra lotería». Ojo: W51-06 (lotería en la oficina) está Devuelto; no repetir su ángulo.
-- **E-23 · «¿Qué harías con un millón?»: el quiz que separa gastar, guardar e invertir** · `P1` · inversión: sí · caduca: no · (del banco, T-24)
+- **E-23 · «¿Qué harías con un millón?»: el quiz que separa gastar, guardar e invertir** · `P1` · inversión: sí · caduca: no · (del banco, T-24) · **→ W52-05** (Semana, 16 dic)
   - **Por qué ahora:** reserva atemporal para cuando caduquen los exprés; la pregunta se discute en los comentarios de
     un Short viral de interés compuesto (video M9pj4LZoxSw, `investigacion/datos/`).
   - **Puente al dinero:** tres personajes con la misma cifra (un millón en la moneda que diga el guion, con su
