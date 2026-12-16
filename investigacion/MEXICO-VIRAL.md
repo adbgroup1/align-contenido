@@ -208,6 +208,13 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
 - **El intercambio de regalos** (15 dic, G): la caja que no es lo que parece con cuenta atrás grande arriba (ZOl1ZOXe3f4, 55 M)
   y el ranking «regalos que dan coraje, espera al #1» (opNrRIDaYXM, 206 mil). En dinero: el regalo «barato» que era a 12 meses.
 
+- **El recalentado y la cena de Navidad** (16 dic, G): el recalentado que dura años, con fechas que avanzan y el personaje que
+  envejece hasta 2070 (_G3qCYSvbME, r 25, CTA «envíaselo a quien todavía come recalentado») · la torre imposible de platos
+  y la mamá que avisa (H8JS58cZ-J4, r 30, «se armó») · «¿quién se acabó el recalentado?» como misterio con culpable
+  (JMSQlyVBLaE) · el primo que aparenta ser CEO en la cena (hWheuJwyagM, r 20) · el abuelo que anuncia herencia y reparte
+  deudas (VsV1paM2oE8). En dinero: «las compras a meses de diciembre te duran hasta 2027», «¿quién se gastó el dinero del
+  mes?», «lo que cuesta aparentar en la cena». Jerga natural: «recalentado», «se armó», «táper». En neutro: «las sobras».
+
 ## C. Personajes tipo mexicanos reutilizables
 
 Hay que hacerlos **serie**: siempre el mismo diseño, la misma voz y sus frases propias. Las frases de abajo son

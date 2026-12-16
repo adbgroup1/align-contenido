@@ -95,6 +95,24 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 16 dic (Investigación, ronda nocturna: 25 fichas de Gemini)
+- **H74 · El buffet: «crees que le ganas al negocio y está diseñado para eso»:** un P1 de negocios con la **cifra pagada en grande
+  contra la montaña de lo que te llevas** («PAGASTE 15 $» + 5 platos), **3 trucos numerados arriba (1/3, 2/3, 3/3) con candado en
+  el último** y el coste pegado a cada objeto (técnica 23: callouts, balanza, el estómago que se llena de refresco) retiene y se
+  comparte más que nuestros P1 explicativos (CETES 141) y que el dato suelto (inflación 130). Fuera, **4 cuentas distintas con el
+  mismo tema en 3 semanas**, todas vistas por Gemini: Anidoc Team **1,56 M, r 290** (`mjNO8_HgPP4`), Raaz Ki Baat **r 937**
+  (`cA-v_LN5xcU`, el candado), QuirkTales **r 423** (`YYtbFxEOHQE`), Business Math **r 331** (`OgwxuYBFMb8`). **Nadie lo hace en
+  español.** **Probar:** «¿Cómo gana dinero un buffet si comes todo lo que quieras?», 35–50 s, `documental` con comensal y dueño
+  en 2D, progreso visible (`PROGRESO: sí`, cruza con H64), cifras «de ejemplo» en pantalla salvo fuente, cierre «¿cuál de los 3 no
+  sabías? comenta el número». Métrica: % que pasa de 3 s, tiempo visto, comentarios con número y compartidos por 1.000 vistas. Si
+  gana, serie «¿cómo gana dinero…?» (el cine, el banco con tu cuenta gratis, los puntos de la tarjeta) sin «parte N». RADAR #1.
+- **Refuerzo H73 (cómo gana dinero X como cuento, RADAR #1):** +8 cuentas G esta noche (las 4 del buffet, el cine `2FEuEfQRG9c`
+  263 mil, la gasolinera `VZLW9edVvgY` r 203, «0 camiones» `2YERAIMJGWM` r 198, la abuela que paga en efectivo `7cb8nemzYyY` r 166).
+  Ya son 12 cuentas y 2,3 M: **sube al #1 del radar.** El gimnasio del 1–3 ene sigue en pie; el buffet (H74) puede ir antes, sin fecha.
+- **Refuerzo H70 (CTA a una persona concreta):** «envíaselo a quien todavía come recalentado» (`_G3qCYSvbME`, r 25) en la Navidad.
+- **Indicio (sin hipótesis aún): fechas que avanzan con el personaje que envejece** (`_G3qCYSvbME`: el recalentado del 24 dic hasta
+  2070). Para la cuesta de enero: «las compras a meses de diciembre te duran hasta…». 1 cuenta: en observación (RADAR, fuera del top).
+
 ### Abiertas el 15 dic (Investigación, ronda nocturna: 25 fichas de Gemini)
 - **H73 · «Cómo gana dinero de verdad X», contado como cuento:** un P1 de negocios con **paradoja en el gancho** («un
   gimnasio para 100 personas vende 2.000 membresías») y una **historia ficticia con personajes** (dueño y empleado) que revela
