@@ -1,0 +1,318 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "tomkxGQGz4b1kE0EM722 + ajOR9IDAaubDK5qtLUqQ + JddqVF50ZSIR7SRbJE6u",
+ "reparto": {
+  "narrador": "narrador",
+  "beto": "tomkxGQGz4b1kE0EM722",
+  "santi": "JddqVF50ZSIR7SRbJE6u"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "beto",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡A doce meses! ¡Ni se siente!",
+   "archivo": "hook.mp3",
+   "segundos": 2.507755,
+   "palabras": [
+    {
+     "t": "¡A",
+     "inicio": 0.06,
+     "fin": 0.08
+    },
+    {
+     "t": "doce",
+     "inicio": 0.187,
+     "fin": 0.56
+    },
+    {
+     "t": "meses!",
+     "inicio": 0.667,
+     "fin": 1.32
+    },
+    {
+     "t": "¡Ni",
+     "inicio": 1.38,
+     "fin": 1.52
+    },
+    {
+     "t": "se",
+     "inicio": 1.6,
+     "fin": 1.76
+    },
+    {
+     "t": "siente!",
+     "inicio": 1.84,
+     "fin": 2.48
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Vamos a ver cuánto dura cada cosa.",
+   "archivo": "promesa.mp3",
+   "segundos": 2.272653,
+   "palabras": [
+    {
+     "t": "Vamos",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "a",
+     "inicio": 0.36,
+     "fin": 0.4
+    },
+    {
+     "t": "ver",
+     "inicio": 0.46,
+     "fin": 0.64
+    },
+    {
+     "t": "cuánto",
+     "inicio": 0.72,
+     "fin": 1.12
+    },
+    {
+     "t": "dura",
+     "inicio": 1.16,
+     "fin": 1.36
+    },
+    {
+     "t": "cada",
+     "inicio": 1.424,
+     "fin": 1.68
+    },
+    {
+     "t": "cosa.",
+     "inicio": 1.776,
+     "fin": 2.24
+    }
+   ]
+  },
+  {
+   "id": "enero",
+   "personaje": "santi",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Papá, ya no prende!",
+   "archivo": "enero.mp3",
+   "segundos": 2.507755,
+   "palabras": [
+    {
+     "t": "¡Papá,",
+     "inicio": 0.2,
+     "fin": 0.8
+    },
+    {
+     "t": "ya",
+     "inicio": 0.853,
+     "fin": 0.96
+    },
+    {
+     "t": "no",
+     "inicio": 1.013,
+     "fin": 1.12
+    },
+    {
+     "t": "prende!",
+     "inicio": 1.187,
+     "fin": 2.48
+    }
+   ]
+  },
+  {
+   "id": "marzo",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y aún falta lo mejor.",
+   "archivo": "marzo.mp3",
+   "segundos": 1.567347,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "aún",
+     "inicio": 0.16,
+     "fin": 0.4
+    },
+    {
+     "t": "falta",
+     "inicio": 0.467,
+     "fin": 0.8
+    },
+    {
+     "t": "lo",
+     "inicio": 0.853,
+     "fin": 0.96
+    },
+    {
+     "t": "mejor.",
+     "inicio": 1.04,
+     "fin": 1.52
+    }
+   ]
+  },
+  {
+   "id": "junio",
+   "personaje": "beto",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Bueno… de maceta se ve bonito.",
+   "archivo": "junio.mp3",
+   "segundos": 3.004082,
+   "palabras": [
+    {
+     "t": "Bueno…",
+     "inicio": 0.624,
+     "fin": 1.2
+    },
+    {
+     "t": "de",
+     "inicio": 1.227,
+     "fin": 1.28
+    },
+    {
+     "t": "maceta",
+     "inicio": 1.36,
+     "fin": 1.76
+    },
+    {
+     "t": "se",
+     "inicio": 1.813,
+     "fin": 1.92
+    },
+    {
+     "t": "ve",
+     "inicio": 1.947,
+     "fin": 2
+    },
+    {
+     "t": "bonito.",
+     "inicio": 2.06,
+     "fin": 2.96
+    }
+   ]
+  },
+  {
+   "id": "septiembre",
+   "personaje": "santi",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Qué robot?",
+   "archivo": "septiembre.mp3",
+   "segundos": 1.410612,
+   "palabras": [
+    {
+     "t": "¿Qué",
+     "inicio": 0.112,
+     "fin": 0.16
+    },
+    {
+     "t": "robot?",
+     "inicio": 0.253,
+     "fin": 1.36
+    }
+   ]
+  },
+  {
+   "id": "noviembre",
+   "personaje": "santi",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Papá, para Navidad quiero otro igual.",
+   "archivo": "noviembre.mp3",
+   "segundos": 2.35102,
+   "palabras": [
+    {
+     "t": "Papá,",
+     "inicio": 0,
+     "fin": 0.64
+    },
+    {
+     "t": "para",
+     "inicio": 0.672,
+     "fin": 0.8
+    },
+    {
+     "t": "Navidad",
+     "inicio": 0.86,
+     "fin": 1.36
+    },
+    {
+     "t": "quiero",
+     "inicio": 1.406,
+     "fin": 1.68
+    },
+    {
+     "t": "otro",
+     "inicio": 1.728,
+     "fin": 1.92
+    },
+    {
+     "t": "igual.",
+     "inicio": 1.973,
+     "fin": 2.32
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "beto",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡A doce meses! ¡Ni se siente!",
+   "archivo": "cierre.mp3",
+   "segundos": 2.507755,
+   "palabras": [
+    {
+     "t": "¡A",
+     "inicio": 0.072,
+     "fin": 0.16
+    },
+    {
+     "t": "doce",
+     "inicio": 0.24,
+     "fin": 0.56
+    },
+    {
+     "t": "meses!",
+     "inicio": 0.68,
+     "fin": 1.36
+    },
+    {
+     "t": "¡Ni",
+     "inicio": 1.4,
+     "fin": 1.52
+    },
+    {
+     "t": "se",
+     "inicio": 1.573,
+     "fin": 1.68
+    },
+    {
+     "t": "siente!",
+     "inicio": 1.76,
+     "fin": 2.48
+    }
+   ]
+  }
+ ]
+}

@@ -705,6 +705,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-16"
+  },
+  {
+   "id": "W52-03",
+   "estilo": "collage",
+   "formato": "salto de fechas",
+   "cierre": "bucle",
+   "pista": "lay-back.mp3",
+   "tema": "general",
+   "materia": "finanzas",
+   "leccion": "no",
+   "cta": "si",
+   "fecha": "2026-12-16"
   }
  ]
 }

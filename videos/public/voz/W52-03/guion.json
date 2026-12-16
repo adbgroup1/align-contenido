@@ -1,0 +1,14 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador", "beto": "tomkxGQGz4b1kE0EM722", "santi": "JddqVF50ZSIR7SRbJE6u" },
+ "escenas": [
+  { "id": "hook", "personaje": "beto", "texto": "[excited] ¡A doce meses! ¡Ni se siente!" },
+  { "id": "promesa", "texto": "Vamos a ver cuánto dura cada cosa." },
+  { "id": "enero", "personaje": "santi", "texto": "[childlike] ¡Papá, ya no prende!" },
+  { "id": "marzo", "texto": "Y aún falta lo mejor." },
+  { "id": "junio", "personaje": "beto", "texto": "[sighs] Bueno… de maceta se ve bonito." },
+  { "id": "septiembre", "personaje": "santi", "texto": "[bored] ¿Qué robot?" },
+  { "id": "noviembre", "personaje": "santi", "texto": "Papá, para Navidad quiero otro igual." },
+  { "id": "cierre", "personaje": "beto", "texto": "[excited] ¡A doce meses! ¡Ni se siente!" }
+ ]
+}
