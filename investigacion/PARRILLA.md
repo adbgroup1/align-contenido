@@ -1,53 +1,49 @@
-# Parrilla de temas · 15 dic 2026 (Director de temas)
+# Parrilla de temas · 16 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Quinta parrilla. Cubre del 16 al 22 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan
-(W50-01, W50-06, W50-13, W50-18, W51-01 a W51-05, W50-21, W50-22 y W50-23; ojo: Metricool sigue con «account limit»,
-3 días sin publicar según Resultados del 14 dic, ver `EXPERIMENTOS.md`). AHORRO: la parrilla de ayer tenía 6 encargos
-libres (E-4, E-9, E-7, E-16, E-12, E-17); hoy solo se actualiza la actualidad (vetas A y B) y se rellenan los huecos:
-el **martes 22** (nuevo) y un **segundo hueco el miércoles 16** para E-18, que ya está confirmado.*
+*Sexta parrilla. Cubre del 16 al 23 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan
+(W50-01, W50-06, W50-13, W50-18, W51-01 a W51-05, W50-21, W50-22 y W50-23). AHORRO: la parrilla de ayer tenía 8
+encargos libres; hoy solo se actualiza la actualidad (vetas A y B) y se rellena el hueco nuevo del **miércoles 23**.
+Notion (16 dic): W51-07 a W51-11 Aprobados, W51-06 y W51-12 Devueltos; sin filas W52 todavía.*
 
-**Cambios de hoy (15 dic):**
-- **E-18 confirmado y sube a la semana (mié 16):** AP (Andrew Dalton, 13 dic 2026) confirma la muerte de Lee Majors a
-  los 87 años ([ABC7/AP](https://abc7.com/post/lee-majors-star-million-dollar-man-fall-guy-dies-87/20157169/);
-  [Fox 5](https://www.fox5ny.com/news/lee-majors-dies)). Ya no es el bulo de 2020.
-- **E-19 nuevo (mar 22):** cómo saber si una acción está «cara»: el PER contado con un puesto de limonada (veta C,
-  subtema de inversión que aún no hemos tocado).
-- **E-20 nuevo a la reserva (exprés):** el S&P 500 volvió a cruzar la línea de corrección el lunes 14 (ver abajo).
-- E-3 pasa a «Encargados» (su hueco era hoy; W51-09 está Aprobado).
+**Cambios de hoy (16 dic):**
+- **E-21 nuevo, exprés (mié 16, el primero):** Nvidia cerró el martes 15 en **US$119,18**, mínimo del año, un **−50 %**
+  desde su máximo de cierre del 6 oct (US$239,24): unos 2,8–2,9 billones de dólares de valor de mercado esfumados.
+  El ángulo no es Nvidia: es la matemática de las pérdidas (para recuperar un −50 % hace falta un +100 %).
+- **E-20 se retira (absorbido por E-21):** la corrección del S&P 500 ya no es noticia de un día (el martes 15 cerró en
+  **6.893,46**, −1,30 %, ≈ −11,8 % desde el récord) y Bolsa de EE. UU. quedaría saturada con los dos. Si hay hueco
+  para uno, E-21.
+- **E-22 nuevo (lun 21):** *Avengers: Doomsday* se estrena esta semana (funciones desde el mié 16 en Latinoamérica,
+  vie 18 en EE. UU.) con un coste estimado de unos US$700 M entre producción y publicidad: ¿cuánto tiene que recaudar
+  para no perder dinero? Va el lunes para usar la cifra real del primer fin de semana.
+- **E-17 pasa al mié 23** (hueco nuevo) para dejar el lunes a E-22.
 
-Reparto (`GUIA.md` «v5 · 4»): **7 de 11 de inversión** (E-4, E-18, E-15, E-9, E-6, E-17, E-19), 2 de macro y noticias
-del mundo (E-7, E-12) y 2 de vida con dinero (E-8, E-16). De actualidad con caducidad: E-18, E-9, E-12, E-16, E-8.
+Reparto (`GUIA.md` «v5 · 4»): **8 de 13 de inversión** (E-21, E-4, E-18, E-15, E-9, E-6, E-19, E-17), 3 de macro y
+noticias del mundo o empresas (E-7, E-12, E-22) y 2 de vida con dinero (E-8, E-16). De actualidad con caducidad: E-21,
+E-18, E-9, E-12, E-16, E-8, E-22.
 
-**Para Alain (`GUIA.md` «v5 · 5», H65):** E-15 (W51-08). Después, E-18 o E-19 (los dos en primera persona encajan);
-E-9 o E-17 si sale bien.
+**Para Alain (`GUIA.md` «v5 · 5», H65):** E-15 (W51-08). Después, **E-21** (primera persona: «yo también he visto
+una inversión caer a la mitad»), E-18 o E-19; E-9 o E-17 si sale bien.
 
 **Vigilar esta semana (veta B):**
-- **S&P 500 en corrección otra vez:** el lunes 14 dic cayó un 1,15 % hasta **6.984,58** (Dow −1,01 % a 48.499,55;
-  Nasdaq −1,18 % a 23.308,75), por los bancos (JPMorgan −2,9 %), Nvidia y una Fed que proyecta dos subidas más en 2027
-  ([CNBC, 14 dic 2026](https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html);
-  [Informador](https://www.informador.mx/economia/wall-street-cierra-en-rojo-arrastrado-por-los-bancos-y-el-sector-tecnologico-20261214-0172.html);
-  [La Nación](https://www.lanacion.com.ar/estados-unidos/wall-street-cierra-a-la-baja-lastrada-por-multiples-preocupaciones-de-los-inversores-nid14122026/)).
-  La línea del −10 % desde el récord del 6 oct (≈7.819) está en ≈7.037 ([FinanceFeeds](https://financefeeds.com/s-p-500-7066-sunday-29-points-above-correction-line-bull-7287-bear-6910/)):
-  6.984,58 es ≈ −10,7 %. **Ojo:** otro medio da 7.021,65 (−0,63 %), también por debajo de la línea; y **no es la
-  primera vez**: el 20 nov cerró en 6.910,39, −11,6 % ([Prensa Mercosur, 23 nov](https://prensamercosur.org/2026/11/23/sp-500-en-correccion-tu-401k-y-el-riesgo-ia/)).
-  No pude abrir CNBC (dominio bloqueado en la nube): cifras de los resúmenes del buscador; que Investigación confirme el
-  cierre antes de citarlo. Ver E-20 (reserva).
-- **Jueves 17 dic, día de bancos centrales:** Banxico (13:00 de México; se espera pausa en 6,25 %,
-  [Maya Comunicación](https://mayacomunicacion.com.mx/banxico-tasa-17-diciembre-2026/)), BCE y Banco de Inglaterra
-  ([TMGM](https://www.tmgm.com/es/analysis/market-insight/morning-brief-2026-12-10)). Tasas está saturado: **solo exprés si
-  alguno sorprende**, y con personaje (MATAR el dato suelto).
+- **Martes 15 dic, tercer día de caídas:** S&P 500 −1,30 % a **6.893,46**; Dow −1,62 % a **47.713,51** (borra lo que
+  ganaba en 2026); Nasdaq −0,87 % a **23.106**. Causa citada: precios al productor de noviembre más altos de lo esperado.
+  Oracle +~10 % tras resultados; Pfizer −4,86 % por previsiones de 2027; IPC de México −0,36 % a 68.113,19
+  ([El Financiero, 15 dic 2026](https://www.elfinanciero.com.mx/mercados/2026/12/15/bmv-wall-street-hoy-15-de-diciembre-de-2026/);
+  [El CEO](https://elceo.com/mercados/bmv-ipc-wall-street-hoy-15-de-diciembre-de-2026-cierre/);
+  [Columna Digital](https://columnadigital.com/wall-street-cierra-baja-s-p-500-pierde-1-30-dow-jones-1-62-nasdaq-0-87/)).
+  La línea del −10 % desde el récord del 6 oct (≈7.819) está en ≈7.037: 6.893 es ≈ −11,8 %. WebFetch no abre esos
+  dominios en la nube: cifras de los resúmenes del buscador (coinciden entre fuentes); que Investigación confirme.
+- **Jueves 17 dic, día de bancos centrales:** Banxico (se espera pausa en 6,25 %), BCE y Banco de Inglaterra
+  ([Maya Comunicación](https://mayacomunicacion.com.mx/banxico-tasa-17-diciembre-2026/)). Tasas está saturado: **solo
+  exprés si alguno sorprende**, y con personaje (MATAR el dato suelto).
 
-**Veta A hoy:** confirmado E-18. Lo demás del 13–14 dic sin puente limpio o demasiado local: campeonato de Cruz Azul
-(solo México), terremoto en China con al menos 61 muertos y la explosión en Serbia (tragedias: no), Sheinbaum presenta
-el Plan México a 250 empresas en EE. UU. (local), fallas de WhatsApp y Facebook del 10–11 dic (sin dato de dinero
-fiable) ([Telemundo, 14 dic](https://www.telemundo.com/noticias/noticias-telemundo/internacional/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-lunes-14-de-diciembre-de-2026-tmvo13254365);
-[Euronews, 14 dic](https://es.euronews.com/video/2026/12/14/ultimas-noticias-14-diciembre-2026-mediodia);
-[Uno TV](https://www.unotv.com/nacional/las-de-hoy-14-de-diciembre-de-2026/)).
-
-**Veta C:** E-19 (PER). **Vetas D/E/F:** sin nada nuevo hoy. T-47 (Netflix–Warner) sigue sin verificar si la compra se
-cerró en 2026: no entra.
+**Veta A hoy:** E-22 (*Avengers: Doomsday*). Lo demás del 15 dic sin puente limpio o demasiado local: la derrota de
+los Steelers y el John Cena Classic ([Telemundo, 15 dic](https://www.telemundo.com/noticias/noticias-telemundo/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-martes-15-de-diciembre-de-2026-tmvo13254770)),
+el swap de Argentina con EE. UU. y la inflación argentina de noviembre (1,5 %; local), la inflación británica estable
+en 3,6 %. **Veta C:** E-21 (la asimetría de las pérdidas). **Vetas D/E/F:** E-22 cubre la D; nada nuevo en E y F.
+T-47 (Netflix–Warner) sigue sin verificar: no entra.
 
 **Recuerda (tablero, 11–14 dic):** el exprés de **dato suelto sin personaje** está en MATAR. Los encargos de
 actualidad se cuentan con historia, personaje o una cifra que sorprende, no como noticiero. Todo en **español
@@ -58,6 +54,28 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 ## Esta semana
 
 ### Mié 16 dic
+- **E-21 · Nvidia perdió la mitad en dos meses: por qué caer un 50 % exige subir un 100 %** · `P1` · inversión: sí · caduca: 23 dic · **exprés** · candidato para Alain
+  - **Por qué ahora:** el martes 15 dic 2026 Nvidia cerró en US$119,18, mínimo del año y un −50 % desde su máximo de
+    cierre del 6 oct (US$239,24); se han esfumado unos 2,8–2,9 billones de dólares de valor de mercado. Causas
+    citadas: el informe trimestral (10-Q) retrasado reveló investigaciones de la SEC, el Departamento de Justicia y el
+    de Comercio ([Diario.mx, 15 dic 2026](https://diario.mx/economia/2026/dec/15/pierde-accion-de-nvidia-50-de-valor-desde-maximo-historico-1153287.html);
+    [El Día](http://www.eldia.com/el-mundo/wall-street-volvio-a-caer-y-nvidia-perdio-el-50-desde-octubre-el-mundo_1797376262);
+    [Investing.com](https://es.investing.com/news/stock-market-news/nvidia-pierde-29-billones-en-valor-de-mercado-con-sus-acciones-cayendo-un-50-desde-maximos-3966503);
+    [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-2026-low-190000488.html)).
+    Hace dos meses era la empresa estrella de la IA.
+  - **Puente al dinero:** las pérdidas y las ganancias no son simétricas: 100 dólares que caen un 50 % quedan en 50, y
+    para volver a 100 hay que ganar un 100 %. Por eso pesa tanto no tener todo en una sola acción (diversificar),
+    aunque sea la más famosa del mundo.
+  - **Dato:** US$239,24 (6 oct) → US$119,18 (15 dic), −50 %; ≈ US$2,8–2,9 billones de valor perdido (fuentes de
+    arriba; usar «según…» y el rango, porque varían). La tabla de recuperación es aritmética: −10 % → +11 %,
+    −25 % → +33 %, −50 % → +100 %, −90 % → +900 %.
+  - **Ángulo:** «Bajó 50 %. Sube 50 %. ¿Ya estás igual?» — No: 100 → 50 → 75. El contador que baja rápido y la
+    escalera que hay que volver a subir. Con personaje, no como noticiero.
+  - **Cuidado legal:** no decir que Nvidia «está barata», «va a rebotar» ni «vende»; de las investigaciones, solo lo
+    publicado («según…»), sin juzgar a Jensen Huang ni a nadie. Sin logotipos. No repetir el ángulo de W50-22
+    (concentración del S&P 500): aquí manda la asimetría de las pérdidas. Bolsa de EE. UU. pasa a 3 de 15:
+    **saturado** después de este.
+
 - **E-4 · La empresa de robots que subió 460 % el primer día: qué es una salida a bolsa y qué pasa después** · `P1` · inversión: sí · caduca: no · **→ W51-12 (Devuelto 13 dic: sigue libre)**
   - **Por qué ahora:** la fiebre de la IA y los robots sigue; Unitree (robots humanoides, China) debutó en Shanghái en
     agosto de 2026, llegó a +600 % intradía y cerró +460 %, con una demanda de 8.000 veces la oferta y US$904 M
@@ -173,17 +191,24 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
     recomendar invertir en petroleras ni en materias primas.
 
 ### Lun 21 dic
-- **E-17 · Una comisión del 0,5 % parece nada: lo que se come en 30 años de interés compuesto** · `P1` · inversión: sí · caduca: no
-  - **Por qué ahora:** la Consar (México) bajará la comisión media de las Afore de 0,538 % a 0,529 % en 2027, tercer
-    año seguido de baja (Expansión, 30 nov 2026; Crónica, 1 dic 2026; banco T-29). La historia se entiende en cualquier
-    país: todo fondo o plan de retiro cobra un porcentaje al año.
-  - **Puente al dinero:** el interés compuesto también funciona al revés: una mordida pequeña cada año, sobre un saldo
-    que crece, se acumula.
-  - **Dato:** 0,538 % y 0,529 % (fuentes de arriba). La cuenta a 30 años, **hipotética** y con la fórmula a la vista
-    (mismo saldo, mismo rendimiento supuesto, con y sin comisión); nada de rendimientos reales prometidos.
-  - **Ángulo:** «la hormiga que se come el pastel una migaja por año»: contador que muestra lo que se va.
-  - **Cuidado legal:** no comparar ni nombrar administradoras, fondos ni bancos; no decir «cámbiate»; el porcentaje
-    como concepto.
+- **E-22 · *Avengers: Doomsday* costó unos 700 millones de dólares: ¿cuánto tiene que recaudar para no perder?** · `P3` · inversión: no · caduca: 28 dic
+  - **Por qué ahora:** se estrena esta semana (funciones desde el mié 16 en Latinoamérica, vie 18 en EE. UU.) y es de
+    lo más comentado del día ([Telemundo, 15 dic 2026](https://www.telemundo.com/noticias/noticias-telemundo/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-martes-15-de-diciembre-de-2026-tmvo13254770)).
+    Llega con la peor crítica de la saga (51 % en Rotten Tomatoes, [El Tiempo MX](https://eltiempomx.com/noticia/2026/avengers-doomsday-se-estrena-en-mexico-con-la-peor-critica-de-la-saga.html)).
+    El lunes 21 ya habrá cifra real del primer fin de semana.
+  - **Puente al dinero:** cómo gana dinero una película: de cada boleto el cine se queda una parte, por eso se dice
+    que necesita recaudar unas 2,5 veces lo que costó. Es el negocio de las apuestas grandes: mucho dinero arriesgado
+    para un solo fin de semana.
+  - **Dato:** coste estimado ≈ US$400 M de producción + ≈ US$300 M de publicidad; necesitaría ≈ US$1.500 M para no
+    perder dinero ([Bloomberg Línea](https://www.bloomberglinea.com/estilo-de-vida/avengers-doomsday-necesitaria-recaudar-al-menos-us1500-millones-para-recuperar-su-inversion/);
+    [Mundiario, 15 dic 2026](https://www.mundiario.com/cineseries/avengers-doomsday-seria-peliculas-mas-caras-historia-hollywood/20261215210533458598.html)).
+    **Estimaciones, no cifras oficiales** (Disney no las publica): «según…». El primer fin de semana, solo la cifra
+    real publicada (Deadline, Box Office Mojo o prensa que la cite); las proyecciones (270–470 M en EE. UU.) no valen
+    como resultado.
+  - **Ángulo:** el marcador de la taquilla subiendo contra la línea de «punto de equilibrio»: «Ya recaudó X… y todavía
+    pierde dinero». Remate: la misma cuenta que hace cualquier negocio (cuánto puse, cuánto me queda de lo que vendo).
+  - **Cuidado legal:** sin imágenes, personajes, logotipos ni música de Marvel o Disney (todo se dibuja con siluetas
+    genéricas); no decir que la película «fracasó» o «es mala»: hechos con fuente. No recomendar la acción de Disney.
 
 ### Mar 22 dic
 - **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no
@@ -202,6 +227,19 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Cuidado legal:** ninguna acción ni empresa como ejemplo de «cara» o «barata»; el PER como concepto; no decir que
     el mercado «va a caer». No pegarse a E-4 (salida a bolsa) ni a E-6 el mismo día.
 
+### Mié 23 dic
+- **E-17 · Una comisión del 0,5 % parece nada: lo que se come en 30 años de interés compuesto** · `P1` · inversión: sí · caduca: no
+  - **Por qué ahora:** la Consar (México) bajará la comisión media de las Afore de 0,538 % a 0,529 % en 2027, tercer
+    año seguido de baja (Expansión, 30 nov 2026; Crónica, 1 dic 2026; banco T-29). La historia se entiende en cualquier
+    país: todo fondo o plan de retiro cobra un porcentaje al año.
+  - **Puente al dinero:** el interés compuesto también funciona al revés: una mordida pequeña cada año, sobre un saldo
+    que crece, se acumula.
+  - **Dato:** 0,538 % y 0,529 % (fuentes de arriba). La cuenta a 30 años, **hipotética** y con la fórmula a la vista
+    (mismo saldo, mismo rendimiento supuesto, con y sin comisión); nada de rendimientos reales prometidos.
+  - **Ángulo:** «la hormiga que se come el pastel una migaja por año»: contador que muestra lo que se va.
+  - **Cuidado legal:** no comparar ni nombrar administradoras, fondos ni bancos; no decir «cámbiate»; el porcentaje
+    como concepto.
+
 ## Reserva (3)
 - **E-5 · Bad Bunny, 19.500 millones de reproducciones en 2026: ¿cuánto se paga por cada una?** · `P3` · inversión: no · caduca: 31 dic · además, TIME lo nombró «icono del año» el 10 dic ([Euronews](https://es.euronews.com/2026/12/10/dario-amodei-ceo-de-anthropic-es-la-persona-del-ano-2026-de-time))
   - **Por qué ahora:** Spotify Wrapped del 2 dic 2026: Bad Bunny, el artista más escuchado del mundo por quinta vez,
@@ -214,27 +252,29 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Cuidado legal:** sin su música ni su imagen; nada de afirmar cuánto cobra él (no es público).
 - **E-11 · El Gordo de Navidad: de 400.000 € el fisco se queda 72.000** · `P2` · inversión: no · caduca: 22 dic.
   Retención del 20 % por encima de 40.000 € por décimo ([Bankinter](https://www.bankinter.com/blog/finanzas-personales/calculadora-premios-loteria-hacienda)). Dato de España: el guion lo dice y da la equivalencia en dólares. **Sin promover el juego:** el ángulo es la cuenta del premio, no «compra lotería». Ojo: W51-06 (lotería en la oficina) está Devuelto; no repetir su ángulo.
-- **E-20 · La bolsa de EE. UU., otra vez en «corrección»: la segunda en un mes** · `P1` · inversión: sí · caduca: 19 dic · **exprés, solo si Investigación confirma el cierre**
-  - **Por qué ahora:** el S&P 500 cerró el lun 14 dic en ≈6.984,58 (−1,15 %), por debajo de la línea del −10 % desde el
-    récord del 6 oct (≈7.037); ya había estado ahí el 20 nov (6.910,39, −11,6 %). Fuentes en «Vigilar» arriba.
-  - **Puente al dinero:** es la segunda parte de E-13 (W50-23, que contó «a un pasito»): qué es una corrección, cada
-    cuánto pasa y que entrar y salir dos veces en un mes es lo normal del vaivén, no una señal.
-  - **Dato:** el cierre del 14 dic **confirmado en una fuente con cifra** (hay dos versiones); la frecuencia de las
-    correcciones, de una fuente histórica con nombre ([History of Market](https://historyofmarket.com/sp500/corrections/), verificar).
-  - **Ángulo:** el mismo personaje de W50-23 (Leo y su alcancía) cruzando la línea roja que ya vio: «te dije que era un
-    pasito… y lo dimos dos veces».
-  - **Cuidado legal:** Bolsa de EE. UU. va en 2 de los últimos 15: con este serían 3 y queda **saturado** después. No
-    predecir más caídas ni decir «compra la caída»; pasado con fecha.
+- **E-23 · «¿Qué harías con un millón?»: el quiz que separa gastar, guardar e invertir** · `P1` · inversión: sí · caduca: no · (del banco, T-24)
+  - **Por qué ahora:** reserva atemporal para cuando caduquen los exprés; la pregunta se discute en los comentarios de
+    un Short viral de interés compuesto (video M9pj4LZoxSw, `investigacion/datos/`).
+  - **Puente al dinero:** tres personajes con la misma cifra (un millón en la moneda que diga el guion, con su
+    equivalencia en dólares) y tres caminos a 10 años: gastarlo, dejarlo quieto con inflación, invertirlo
+    diversificado (hipotético, «no garantiza nada»).
+  - **Dato:** sin dato propio: si el guion pone una inflación o un rendimiento, de fuente oficial con fecha; si no, sin cifras.
+  - **Ángulo:** quiz o punto de vista («¿cuál de los tres eres?»), comentarios como respuesta.
+  - **Cuidado legal:** ningún producto, fondo ni banco; el rendimiento como supuesto, nunca prometido.
+
+- **E-20 · retirado el 16 dic (absorbido por E-21):** la corrección del S&P 500 ya no es noticia de un día y Bolsa
+  de EE. UU. se saturaría. Si vuelve a hacer falta, que cuente «cada cuánto pasa una corrección» (fuente histórica
+  con nombre), no el cierre del día.
 
 ## Saturados (no encargar salvo ESCALAR)
-*Últimos 15 vídeos publicados, programados o aprobados (sin cambios desde el 14 dic: no se ha publicado nada nuevo; W51-08 y W51-10 Aprobados).*
+*Últimos 15 vídeos publicados, programados o aprobados (16 dic: W51-07 a W51-11 Aprobados; nada nuevo publicado).*
 - Aguinaldo / bono / paga extra · 4 (W51-04, W51-01, W50-15, W50-06)
 - Grupo de la familia o del trabajo, «Nunca, NUNCA» · 4 (W50-06, W50-14, W50-15, W50-16) — **la serie Tía Chuy
   está en ESCALAR**: puede volver (tope 2 por tanda), en neutro; H66 propone probarla como plantilla con regla nueva.
 - Precios, inflación, dólar y tasas · 5 (W50-08, W50-09, W50-19, W50-20, W50-21) — y el exprés de dato suelto, MATAR.
   E-13 no es este asunto: va de la bolsa y se cuenta con Alain, no como dato suelto.
 - Quincena · 2 (W49-29, W50-19): al límite, mejor no.
-- Bolsa de EE. UU. (S&P 500, caída) · 2 (W50-22, W50-23): E-6 va de burbujas en la historia y E-19 del PER, no de la caída de esta semana; E-20 sería la 3.ª (exprés).
+- Bolsa de EE. UU. (S&P 500, caída) · 2 (W50-22, W50-23): E-6 va de burbujas en la historia y E-19 del PER, no de la caída de esta semana; **E-21 es la 3.ª: después, saturado.**
 - Muerte de un famoso · 1 (W51-07): E-18 sí, pero no el mismo día ni el siguiente que Buffett.
 - Interés compuesto con cifra a 30 años · 2 (W51-07, W51-08) + E-17 y E-18 encargados: que cada uno lleve su ángulo (comisión; inflación contra índice), nunca dos seguidos.
 - Deudas y tarjeta · 2 (W51-02, W51-05): E-16 va de regalos y del «yo de enero», no del pago mínimo.

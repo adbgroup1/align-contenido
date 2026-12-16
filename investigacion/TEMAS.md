@@ -62,7 +62,7 @@ Campos: `materia` (inversion · finanzas · vida) · `publico` (mexico · genera
 
 
 - **T-23 · Bola de nieve de deudas: pagar primero la más chica** · `finanzas` `general` · Consejo que repite un comentario en un Short de finanzas MX («anota todo lo que gastas… paga primero la más chica y ve así con bola», video leuRxaiteX4, en `investigacion/datos/`); Rankia lo explica como «bola de nieve» (blog, 2026). Ojo: deuda se usó en W49-13; ángulo nuevo: duelo bola de nieve contra avalancha.
-- **T-24 · «¿Qué harías con un millón de pesos?»** · `inversion` `general` · Pregunta que se discute en comentarios de un Short viral de interés compuesto (video M9pj4LZoxSw, `investigacion/datos/`). Conviene como quiz o POV, sin recomendar nada.
+- **T-24 · «¿Qué harías con un millón de pesos?»** (→ E-23, reserva de la parrilla, 16 dic) · `inversion` `general` · Pregunta que se discute en comentarios de un Short viral de interés compuesto (video M9pj4LZoxSw, `investigacion/datos/`). Conviene como quiz o POV, sin recomendar nada.
 
 ## Cultura del momento
 
