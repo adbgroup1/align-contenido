@@ -1,7 +1,7 @@
 # Guiones · 2026-W52 · Tanda 1
 
 Agente 4 · 16 dic 2026. 6 guiones (Ideas 2, 1, 4, 3, 6 y 5), todo `DIBUJO:` en código, en español latino neutro, cada
-uno sobre su encargo de `PARRILLA.md`. Alain narra W52-02, W52-04 y W52-06 (ninguno en `documental`). Cifras
+uno sobre su encargo de `PARRILLA.md`. Alain narra W52-02, W52-04 y W52-06 (ninguno en `documental`). Tras el manager (Modo A): W52-01, W52-04 y W52-05 con los cambios del punch-up; W52-06, Devuelto. Cifras
 calculadas con script (fórmulas en cada guion). El texto completo va también dentro de cada fila de Notion.
 
 ---
@@ -10,12 +10,12 @@ calculadas con script (fórmulas en cada guion). El texto completo va también d
 
 | # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
 |---|---|---|---|---|---|
-| 1 | narrador | Setecientos millones de dólares en taquilla… y todavía pierde dinero. | TAQUILLA: 700.000.000 $ → PIERDE DINERO | DIBUJO: estilo `documental`. Marcador de taquilla gigante arriba que gira en verde hasta 700.000.000 $ y de golpe se pone ROJO con el sello «PIERDE DINERO». Abajo, el Productor (silueta genérica con gorra y megáfono) se rasca la cabeza frente a un cine dibujado | 1 GANCHO |
-| 2 | narrador | Es la película más cara del año. Hay tres secretos, y el tercero lo has pagado tú. | LA PELÍCULA MÁS CARA DEL AÑO · 1/3 · 2/3 · 🔒3/3 | DIBUJO: tres chapas numeradas arriba, la 3 con candado. Rótulo pequeño «costó ≈700 M $ según estimaciones de prensa» | 2 PROMESA · PROGRESO |
-| 3 | narrador | Uno: de cada boleto, más o menos la mitad se la queda el cine. Setecientos de taquilla son unos trescientos cincuenta para el estudio. | 1/3 · ½ BOLETO = EL CINE | DIBUJO: un boleto gigante se rompe por la mitad; Dora (dueña del cine, delantal de rayas) se guarda una mitad en el bolsillo del delantal y sonríe. El Productor mira su mitad | 3 CUERPO · BROMA |
+| 1 | narrador | La película más cara del año necesita recaudar mil quinientos millones de dólares… solo para no perder. | PARA NO PERDER: 1.500.000.000 $ (según estimaciones) | DIBUJO: estilo `documental`. Marcador de taquilla gigante arriba que corre en verde y se queda muy lejos de la meta «1.500.000.000 $»; se pone ROJO con el sello «AÚN PIERDE». Abajo, el Productor (silueta genérica con gorra y megáfono) se rasca la cabeza frente a un cine dibujado | 1 GANCHO |
+| 2 | narrador | ¿Por qué tanto? Hay tres secretos, y el tercero lo has pagado tú. | LA PELÍCULA MÁS CARA DEL AÑO · 1/3 · 2/3 · 🔒3/3 | DIBUJO: tres chapas numeradas arriba, la 3 con candado. Rótulo pequeño «costó ≈700 M $ según estimaciones de prensa» | 2 PROMESA · PROGRESO |
+| 3 | narrador | Uno: de cada boleto, más o menos la mitad se la queda el cine. Si recauda setecientos, al estudio le llegan unos trescientos cincuenta. | 1/3 · ½ BOLETO = EL CINE | DIBUJO: un boleto gigante se rompe por la mitad; Dora (dueña del cine, delantal de rayas) se guarda una mitad en el bolsillo del delantal y sonríe. El Productor mira su mitad | 3 CUERPO · BROMA |
 | 4 | productor | [nervous] ¿Y eso es lo peor? | | DIBUJO: el Productor se asoma a la chapa 2/3, que tiembla | 4 BUCLE |
 | 5 | narrador | Dos: la publicidad. Se estima que costó cuatrocientos millones hacerla… y otros trescientos contarte que existe. | 2/3 · 400 M PELÍCULA + 300 M ANUNCIOS | DIBUJO: dos montones de billetes; el de los anuncios se convierte en carteles que tapan la ciudad entera. El marcador sigue rojo: «NECESITA ≈1.500 M $» | 5 CUERPO · WOW |
-| 6 | narrador | Por eso necesitaría recaudar unos mil quinientos millones solo para no perder. Y el tercer secreto es el que paga los otros dos. | 🔒3/3 | DIBUJO: el candado de la chapa 3 vibra; zoom a la puerta del cine | 6 BUCLE |
+| 6 | narrador | Por eso hacen falta esos mil quinientos solo para empatar. Y el tercer secreto es el que paga los otros dos. | 🔒3/3 | DIBUJO: el candado de la chapa 3 vibra; zoom a la puerta del cine | 6 BUCLE |
 | 7 | narrador | Tres: el cine gana más con las palomitas que con la película. Lo que cobra en la dulcería le ayuda a bajar el precio del boleto. | 3/3 · EL NEGOCIO ES EL INTERMEDIO | DIBUJO: el candado se abre; Dora llena una cubeta de palomitas gigante y su caja registradora suena sin parar; el Productor intenta entrar a ver su propia película y Dora le cobra las palomitas | 7 CUERPO FINAL · GIRO · BROMA |
 | 8 | narrador | ¿Cuál de los tres no sabías? Comenta el número. | ¿1, 2 O 3? · Cifras estimadas por prensa. Contenido informativo, no es asesoramiento financiero | DIBUJO: el Productor, sentado en la butaca, con una cubeta de palomitas y el ticket de la dulcería que cae hasta el suelo | 8 CIERRE · CTA |
 
@@ -28,7 +28,7 @@ calculadas con script (fórmulas en cada guion). El texto completo va también d
 - **ESTRUCTURA:** 8 · **PROGRESO:** sí (chapas 1/3–3/3 con candado)
 - **REPARTO:** narrador → rotación neutra · productor → voz masculina de personaje (rotación) · Dora sin voz.
 - **Remates alternativos:** (a) «¿Cuál de los tres no sabías?» (elegido) · (b) «La próxima vez que compres palomitas, estás produciendo la película.» · (c) Dora: «Película no sé… palomitas, siempre.»
-- **Notas de producción:** **los 700 M de taquilla del gancho son ilustrativos** (es lo que costó): en pantalla «costó ≈700 M $ según estimaciones de prensa». Si el lunes 21 ya hay recaudación real publicada del primer fin de semana (Deadline o Box Office Mojo), se puede sustituir el marcador por esa cifra con su fuente; si no, se queda así. **Sin nombre, logotipos, personajes ni música de la película o del estudio**: «la película más cara del año» y siluetas genéricas. No decir que «fracasó» ni que «es mala». Sin cadenas de cines con nombre en pantalla.
+- **Notas de producción:** **(manager, vuelta 2)** el gancho ya no afirma una taquilla que no ha ocurrido: usa la meta estimada de ≈1.500 M $ con «según estimaciones» en pantalla; los 700 M de la escena 3 son un «si recauda». Si ya hay recaudación real publicada (Deadline o Box Office Mojo), se puede añadir con su fuente. **Sin nombre, logotipos, personajes ni música de la película o del estudio**: «la película más cara del año» y siluetas genéricas. No decir que «fracasó» ni que «es mala». Sin cadenas de cines con nombre en pantalla.
 
 ---
 
@@ -88,13 +88,13 @@ calculadas con script (fórmulas en cada guion). El texto completo va también d
 
 | # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
 |---|---|---|---|---|---|
-| 1 | tranquilino | [sighs] Ahora sí… a dormir tranquilo. | ENERO 2026 · ORO: RÉCORD ▲ | DIBUJO: estilo `banco`. Arriba, una app de inversión inventada con el valor de la barra en verde (sin cifra en $: solo la barra al 100 %). Abajo, don Tranquilino (señor bajito de bata azul y gorro de dormir con pompón) se acuesta abrazado a una barra de oro | 1 GANCHO |
+| 1 | tranquilino | Oro: lo más seguro del mundo. [sighs] Ahora sí… a dormir tranquilo. | ENERO 2026 · ORO: RÉCORD ▲ | DIBUJO: estilo `banco`. Arriba, una app de inversión inventada con el valor de la barra en verde (sin cifra en $: solo la barra al 100 %). Abajo, don Tranquilino (señor bajito de bata azul y gorro de dormir con pompón) se acuesta abrazado a una barra de oro | 1 GANCHO |
 | 2 | alain | Este señor compró oro en enero porque es lo más seguro. Te cuento cómo durmió este año. | ENE · FEB · MAR … NOV | DIBUJO: Alain aparece en la esquina, `POSE: habla`; un calendario de meses arriba, el de enero encendido | 2 PROMESA · PROGRESO |
 | 3 | alain | Febrero: baja un poquito. Cuenta ovejitas. | FEB ▼ | DIBUJO: la barra de la app baja un poco; don Tranquilino cuenta ovejas que saltan la valla | 3 CUERPO · BROMA |
 | 4 | alain | [mischievously] Y en marzo… todavía no había pasado lo peor. | MAR ▼▼ | DIBUJO: las ovejas ahora son lingotes que no logran saltar la valla | 4 BUCLE |
 | 5 | alain | El récord fue en enero. Desde ahí, el oro llegó a perder casi un treinta y cinco por ciento, según el Consejo Mundial del Oro. | DESDE EL RÉCORD: ≈ −35 % · Datos pasados: no garantizan nada | DIBUJO: la barra de la app cae a dos tercios; don Tranquilino duerme con un ojo abierto y la barra de oro bajo la almohada «para que no se escape» | 5 CUERPO · WOW |
 | 6 | alain | ¿Sabes cuándo fue la última vez que el oro tuvo un año así? | ¿CUÁNDO? | DIBUJO: un calendario viejo que gira hacia atrás, años volando | 6 BUCLE |
-| 7 | alain | En dos mil trece. De enero a noviembre, menos dieciséis por ciento: su peor año en más de una década. Yo también tengo una inversión «segura» que me quita el sueño. [laughs] | ENE–NOV 2026: −16,4 % · PEOR AÑO DESDE 2013 | DIBUJO: «2013» se clava en la pantalla; don Tranquilino, en NOV, con ojeras hasta las rodillas, abrazado a la barra. Alain `POSE: carcajada` | 7 CUERPO FINAL · WOW · BROMA |
+| 7 | alain | En dos mil trece. De enero a noviembre, menos dieciséis por ciento: su peor año en más de una década. El único que durmió bien todo el año… fue el oro. [laughs] | ENE–NOV 2026: −16,4 % · PEOR AÑO DESDE 2013 | DIBUJO: «2013» se clava en la pantalla; don Tranquilino, en NOV, con ojeras hasta las rodillas, abrazado a la barra. Alain `POSE: carcajada` | 7 CUERPO FINAL · WOW · BROMA |
 | 8 | alain | Refugio no quiere decir que no baja. Ningún activo es seguro: solo más o menos arriesgado. | REFUGIO ≠ NO BAJA · Esto no es una recomendación de inversión. Contenido informativo, no es asesoramiento financiero | DIBUJO: don Tranquilino, por fin, se duerme… abrazado a una almohada normal; la barra de oro, en la mesita, con su propio gorro de dormir | 8 CIERRE · REMATE |
 
 - **ENCARGO:** E-9 · **Hipótesis:** H62 (inversión con enganche) + H64 (progreso: meses) + H65 (Alain). Métrica: % que pasa de 3 s y tiempo visto frente a los P1 explicativos (CETES 141).
@@ -120,8 +120,8 @@ calculadas con script (fórmulas en cada guion). El texto completo va también d
 | 4 | narrador | Y el que creías más prudente… es el que más pierde sin moverse. | 2 · ¿? | DIBUJO: Guardo se acuesta sobre el colchón con los billetes dentro, muy satisfecho | 4 BUCLE |
 | 5 | narrador | El dos los guarda en el colchón. Con una inflación del cuatro por ciento al año, sus mil dólares compran como seiscientos setenta y seis de hoy. | 2 · GUARDO: ≈676 $ de hoy · Ejemplo hipotético | DIBUJO: los billetes del colchón se encogen a cada año del HUD; Guardo los mide con una regla | 5 CUERPO · WOW |
 | 6 | calcu | [sarcastic] Te ganó la inflación sin moverte del colchón. | | DIBUJO: La Calcu se ríe tanto que se le borra la pantalla | 6 BROMA · BUCLE |
-| 7 | narrador | El tres los invierte. Con un siete por ciento al año, hipotético, llega a unos mil novecientos sesenta y siete. Y en diez años… volverían a ser ricos los mismos. | 3 · INVIERTO: ≈1.967 $ · Ejemplo hipotético: no garantiza nada | DIBUJO: el montón de Invierto crece año a año; al llegar a AÑO 10, la ciudad vuelve a tener edificios altos y bajos: zoom out, los tres en su lugar de siempre | 7 CUERPO FINAL · GIRO |
-| 8 | calcu | ¿Y tú cuál serías: el uno, el dos o el tres? | ¿1, 2 O 3? · Contenido informativo, no es asesoramiento financiero | DIBUJO: el botón rojo «REINICIAR» vuelve a aparecer y parpadea | 8 CIERRE · CTA |
+| 7 | narrador | El tres los invierte. Con un siete por ciento al año, hipotético, llega a unos mil novecientos sesenta y siete. | 3 · INVIERTO: ≈1.967 $ · Ejemplo hipotético: no garantiza nada | DIBUJO: el montón de Invierto crece año a año; al llegar a AÑO 10, la ciudad vuelve a tener edificios altos y bajos: zoom out, los tres en su lugar de siempre | 7 CUERPO FINAL · GIRO |
+| 8 | calcu | [sarcastic] Y el uno ya está pidiendo otro reinicio. ¿Tú cuál serías: el uno, el dos o el tres? | ¿1, 2 O 3? · Contenido informativo, no es asesoramiento financiero | DIBUJO: el botón rojo «REINICIAR» vuelve a aparecer y parpadea; Gasto, con el pisapapeles en una mano, estira la otra para apretarlo | 8 CIERRE · CTA |
 
 - **ENCARGO:** E-23 · **Hipótesis:** H57 (La Calcu + HUD, **variación 2 de 2**, en 2D y con remate) + H38 («¿Y si…?») + H62. Métrica: vistas a 24 h frente a 1.550 de W50-20, comentarios con 1/2/3.
 - **Fuentes:** sin dato real: **ejemplo hipotético** con la fórmula a la vista (script): 1.000 × 1,07^10 = 1.967,15; 1.000 / 1,04^10 = 675,56. El 7 % y el 4 % son supuestos, no rendimientos prometidos ni inflación de ningún país.
@@ -131,7 +131,7 @@ calculadas con script (fórmulas en cada guion). El texto completo va también d
 - **ESTILO:** `documental` 2D + HUD de La Calcu · **CIERRE:** `pregunta` · **TEMA:** `general` · **MATERIA:** `inversion` · **LECCION:** `si` · **CTA:** `si` (comentar) · **FORMATO:** «¿Y si todos…?» con tres caminos
 - **ESTRUCTURA:** 8 · **PROGRESO:** sí (HUD AÑO 0→10)
 - **REPARTO:** narrador → rotación neutra · calcu → la voz de La Calcu de W50-20.
-- **Remates alternativos:** (a) «Y en diez años volverían a ser ricos los mismos.» (elegido) · (b) La Calcu: «Yo me quedo los mil. Soy calculadora, no gasto.» · (c) Gasto, con el pisapapeles: «¿Otro reinicio?»
+- **Remates alternativos:** (a) La Calcu: «Y el uno ya está pidiendo otro reinicio.» (elegido por el manager) · (a2) «Y en diez años volverían a ser ricos los mismos.» · (b) La Calcu: «Yo me quedo los mil. Soy calculadora, no gasto.» · (c) Gasto, con el pisapapeles: «¿Otro reinicio?»
 - **Notas de producción:** «Ejemplo hipotético» en pantalla mientras salen 676 $ y 1.967 $. Ni fondo, ni banco, ni producto. No es `objetos` (saturado): La Calcu va solo en el HUD.
 
 ---

@@ -95,6 +95,22 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 16 dic (Semana, W52 tanda 1)
+- **H75 · La pregunta trampa de cálculo en el gancho:** un P1 que abre con una pregunta de respuesta «obvia» y falsa
+  («−50 % y luego +50 %: ¿vuelves a 100?», botones SÍ/NO en pantalla) retiene (% que pasa de 3 s) y saca más comentarios por
+  1.000 vistas que nuestros P1 explicativos (CETES 141), porque el que contesta mal en su cabeza se queda para ver por qué.
+  Fuera: RADAR «dilema de dos opciones» (13 cuentas; `pmQAiOOCOCk`). Prueba: **W52-02** (E-21, Alain); en reserva, W52-06
+  (el PER como dilema A/B, Devuelto por cartera). Cruza con H62 y H65.
+- **H76 · Fechas que avanzan con el personaje que crece:** un sketch de vida con dinero contado en saltos de fecha grandes
+  (24 DIC → ENE → … → NOV) con **una cifra fija arriba** que sigue (la cuota 1 de 12 → 12 de 12) y el personaje que cambia
+  (el niño crece, el regalo se rompe) se ve hasta el final y se repite más que un sketch en una sola escena. Fuera: Fosforito
+  Curioso «el recalentado te dura hasta que te jubilas» (`_G3qCYSvbME`, indicio del 16 dic) + la cuenta atrás grande arriba
+  (`ZOl1ZOXe3f4`, 55 M). Prueba: **W52-03** (E-16, publicar antes del 24 dic). Métrica: % que llega al final y compartidos
+  por 1.000 vistas (con H70: «envíaselo a quien todavía paga la Navidad pasada»).
+- **Qué prueba cada pieza de la tanda (Revisión manager OK):** W52-01 cine → **H73** (RADAR #1) · W52-02 −50/+50 → **H75** ·
+  W52-03 regalo a 12 meses → **H76** + H70 · W52-04 oro → H62 + H64 (RADAR #7) · W52-05 el reinicio → **H57 (variación 2 de 2:
+  la última hasta medir)** + H38.
+
 ### Abiertas el 16 dic (Investigación, ronda nocturna: 25 fichas de Gemini)
 - **H74 · El buffet: «crees que le ganas al negocio y está diseñado para eso»:** un P1 de negocios con la **cifra pagada en grande
   contra la montaña de lo que te llevas** («PAGASTE 15 $» + 5 platos), **3 trucos numerados arriba (1/3, 2/3, 3/3) con candado en
