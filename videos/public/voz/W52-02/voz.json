@@ -1,0 +1,691 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v4",
+ "voz": "2MReRxwHryPADP3eO7Va",
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Bajó cincuenta por ciento. Luego subió cincuenta. ¿Vuelves a estar igual?",
+   "archivo": "hook.mp3",
+   "segundos": 4.91102,
+   "palabras": [
+    {
+     "t": "Bajó",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 0.4,
+     "fin": 0.88
+    },
+    {
+     "t": "por",
+     "inicio": 1.04,
+     "fin": 1.2
+    },
+    {
+     "t": "ciento.",
+     "inicio": 1.333,
+     "fin": 2
+    },
+    {
+     "t": "Luego",
+     "inicio": 2.08,
+     "fin": 2.32
+    },
+    {
+     "t": "subió",
+     "inicio": 2.4,
+     "fin": 2.64
+    },
+    {
+     "t": "cincuenta.",
+     "inicio": 2.72,
+     "fin": 3.68
+    },
+    {
+     "t": "¿Vuelves",
+     "inicio": 3.72,
+     "fin": 4.08
+    },
+    {
+     "t": "a",
+     "inicio": 4.14,
+     "fin": 4.2
+    },
+    {
+     "t": "estar",
+     "inicio": 4.26,
+     "fin": 4.32
+    },
+    {
+     "t": "igual?",
+     "inicio": 4.4,
+     "fin": 4.96
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Casi todos dicen que sí. En veinte segundos ves por qué no.",
+   "archivo": "promesa.mp3",
+   "segundos": 4.04898,
+   "palabras": [
+    {
+     "t": "Casi",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "todos",
+     "inicio": 0.4,
+     "fin": 0.72
+    },
+    {
+     "t": "dicen",
+     "inicio": 0.8,
+     "fin": 0.96
+    },
+    {
+     "t": "que",
+     "inicio": 1.04,
+     "fin": 1.12
+    },
+    {
+     "t": "sí.",
+     "inicio": 1.2,
+     "fin": 1.68
+    },
+    {
+     "t": "En",
+     "inicio": 1.92,
+     "fin": 2.08
+    },
+    {
+     "t": "veinte",
+     "inicio": 2.12,
+     "fin": 2.32
+    },
+    {
+     "t": "segundos",
+     "inicio": 2.4,
+     "fin": 2.96
+    },
+    {
+     "t": "ves",
+     "inicio": 3.12,
+     "fin": 3.28
+    },
+    {
+     "t": "por",
+     "inicio": 3.36,
+     "fin": 3.44
+    },
+    {
+     "t": "qué",
+     "inicio": 3.52,
+     "fin": 3.6
+    },
+    {
+     "t": "no.",
+     "inicio": 3.72,
+     "fin": 4.08
+    }
+   ]
+  },
+  {
+   "id": "prueba1",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Cien dólares bajan a la mitad: cincuenta. Suben un cincuenta por ciento… de cincuenta: setenta y cinco. Te faltan veinticinco.",
+   "archivo": "prueba1.mp3",
+   "segundos": 8.907755,
+   "palabras": [
+    {
+     "t": "Cien",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "dólares",
+     "inicio": 0.32,
+     "fin": 0.72
+    },
+    {
+     "t": "bajan",
+     "inicio": 0.8,
+     "fin": 1.12
+    },
+    {
+     "t": "a",
+     "inicio": 1.147,
+     "fin": 1.173
+    },
+    {
+     "t": "la",
+     "inicio": 1.2,
+     "fin": 1.24
+    },
+    {
+     "t": "mitad:",
+     "inicio": 1.28,
+     "fin": 2
+    },
+    {
+     "t": "cincuenta.",
+     "inicio": 2.04,
+     "fin": 3.04
+    },
+    {
+     "t": "Suben",
+     "inicio": 3.12,
+     "fin": 3.28
+    },
+    {
+     "t": "un",
+     "inicio": 3.36,
+     "fin": 3.44
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 3.52,
+     "fin": 3.84
+    },
+    {
+     "t": "por",
+     "inicio": 3.92,
+     "fin": 4
+    },
+    {
+     "t": "ciento…",
+     "inicio": 4.08,
+     "fin": 4.88
+    },
+    {
+     "t": "de",
+     "inicio": 4.96,
+     "fin": 5.04
+    },
+    {
+     "t": "cincuenta:",
+     "inicio": 5.08,
+     "fin": 5.92
+    },
+    {
+     "t": "setenta",
+     "inicio": 6,
+     "fin": 6.32
+    },
+    {
+     "t": "y",
+     "inicio": 6.36,
+     "fin": 6.4
+    },
+    {
+     "t": "cinco.",
+     "inicio": 6.48,
+     "fin": 7.12
+    },
+    {
+     "t": "Te",
+     "inicio": 7.52,
+     "fin": 7.6
+    },
+    {
+     "t": "faltan",
+     "inicio": 7.68,
+     "fin": 8
+    },
+    {
+     "t": "veinticinco.",
+     "inicio": 8.04,
+     "fin": 8.96
+    }
+   ]
+  },
+  {
+   "id": "doble",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Para volver a cien no basta un cincuenta: hace falta el doble.",
+   "archivo": "doble.mp3",
+   "segundos": 4.205714,
+   "palabras": [
+    {
+     "t": "Para",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "volver",
+     "inicio": 0.347,
+     "fin": 0.56
+    },
+    {
+     "t": "a",
+     "inicio": 0.6,
+     "fin": 0.64
+    },
+    {
+     "t": "cien",
+     "inicio": 0.72,
+     "fin": 0.96
+    },
+    {
+     "t": "no",
+     "inicio": 1.2,
+     "fin": 1.36
+    },
+    {
+     "t": "basta",
+     "inicio": 1.4,
+     "fin": 1.68
+    },
+    {
+     "t": "un",
+     "inicio": 1.72,
+     "fin": 1.76
+    },
+    {
+     "t": "cincuenta:",
+     "inicio": 1.84,
+     "fin": 2.8
+    },
+    {
+     "t": "hace",
+     "inicio": 2.84,
+     "fin": 3.04
+    },
+    {
+     "t": "falta",
+     "inicio": 3.12,
+     "fin": 3.36
+    },
+    {
+     "t": "el",
+     "inicio": 3.44,
+     "fin": 3.52
+    },
+    {
+     "t": "doble.",
+     "inicio": 3.6,
+     "fin": 4.24
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Y espera a ver lo que pide un menos noventa.",
+   "archivo": "bucle.mp3",
+   "segundos": 3.004082,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.08,
+     "fin": 0.16
+    },
+    {
+     "t": "espera",
+     "inicio": 0.24,
+     "fin": 0.68
+    },
+    {
+     "t": "a",
+     "inicio": 0.72,
+     "fin": 0.76
+    },
+    {
+     "t": "ver",
+     "inicio": 0.8,
+     "fin": 0.96
+    },
+    {
+     "t": "lo",
+     "inicio": 1.04,
+     "fin": 1.12
+    },
+    {
+     "t": "que",
+     "inicio": 1.16,
+     "fin": 1.2
+    },
+    {
+     "t": "pide",
+     "inicio": 1.28,
+     "fin": 1.52
+    },
+    {
+     "t": "un",
+     "inicio": 1.56,
+     "fin": 1.6
+    },
+    {
+     "t": "menos",
+     "inicio": 1.68,
+     "fin": 1.92
+    },
+    {
+     "t": "noventa.",
+     "inicio": 2,
+     "fin": 2.96
+    }
+   ]
+  },
+  {
+   "id": "real",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "La acción más famosa de la inteligencia artificial cayó a la mitad desde octubre. Para volver, tiene que duplicarse.",
+   "archivo": "real.mp3",
+   "segundos": 6.765714,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "acción",
+     "inicio": 0.28,
+     "fin": 0.48
+    },
+    {
+     "t": "más",
+     "inicio": 0.56,
+     "fin": 0.72
+    },
+    {
+     "t": "famosa",
+     "inicio": 0.8,
+     "fin": 1.16
+    },
+    {
+     "t": "de",
+     "inicio": 1.2,
+     "fin": 1.28
+    },
+    {
+     "t": "la",
+     "inicio": 1.32,
+     "fin": 1.36
+    },
+    {
+     "t": "inteligencia",
+     "inicio": 1.44,
+     "fin": 1.92
+    },
+    {
+     "t": "artificial",
+     "inicio": 2,
+     "fin": 2.56
+    },
+    {
+     "t": "cayó",
+     "inicio": 2.64,
+     "fin": 2.96
+    },
+    {
+     "t": "a",
+     "inicio": 3,
+     "fin": 3.04
+    },
+    {
+     "t": "la",
+     "inicio": 3.08,
+     "fin": 3.12
+    },
+    {
+     "t": "mitad",
+     "inicio": 3.24,
+     "fin": 3.6
+    },
+    {
+     "t": "desde",
+     "inicio": 3.68,
+     "fin": 3.84
+    },
+    {
+     "t": "octubre.",
+     "inicio": 3.96,
+     "fin": 4.8
+    },
+    {
+     "t": "Para",
+     "inicio": 4.88,
+     "fin": 4.96
+    },
+    {
+     "t": "volver,",
+     "inicio": 5,
+     "fin": 5.6
+    },
+    {
+     "t": "tiene",
+     "inicio": 5.64,
+     "fin": 5.84
+    },
+    {
+     "t": "que",
+     "inicio": 5.88,
+     "fin": 5.92
+    },
+    {
+     "t": "duplicarse.",
+     "inicio": 5.96,
+     "fin": 6.8
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Y el menos noventa? Pide un novecientos por ciento. La escalera ni cabe en el video. Por eso nadie serio pone todo en una sola acción.",
+   "archivo": "wow.mp3",
+   "segundos": 8.515918,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "el",
+     "inicio": 0.2,
+     "fin": 0.24
+    },
+    {
+     "t": "menos",
+     "inicio": 0.32,
+     "fin": 0.48
+    },
+    {
+     "t": "noventa?",
+     "inicio": 0.56,
+     "fin": 1.44
+    },
+    {
+     "t": "Pide",
+     "inicio": 1.48,
+     "fin": 1.68
+    },
+    {
+     "t": "un",
+     "inicio": 1.76,
+     "fin": 1.84
+    },
+    {
+     "t": "novecientos",
+     "inicio": 1.92,
+     "fin": 2.56
+    },
+    {
+     "t": "por",
+     "inicio": 2.64,
+     "fin": 2.72
+    },
+    {
+     "t": "ciento.",
+     "inicio": 2.8,
+     "fin": 3.6
+    },
+    {
+     "t": "La",
+     "inicio": 3.64,
+     "fin": 3.68
+    },
+    {
+     "t": "escalera",
+     "inicio": 3.8,
+     "fin": 4.08
+    },
+    {
+     "t": "ni",
+     "inicio": 4.2,
+     "fin": 4.32
+    },
+    {
+     "t": "cabe",
+     "inicio": 4.36,
+     "fin": 4.56
+    },
+    {
+     "t": "en",
+     "inicio": 4.64,
+     "fin": 4.72
+    },
+    {
+     "t": "el",
+     "inicio": 4.76,
+     "fin": 4.8
+    },
+    {
+     "t": "video.",
+     "inicio": 5,
+     "fin": 5.6
+    },
+    {
+     "t": "Por",
+     "inicio": 5.68,
+     "fin": 5.76
+    },
+    {
+     "t": "eso",
+     "inicio": 5.88,
+     "fin": 6
+    },
+    {
+     "t": "nadie",
+     "inicio": 6.08,
+     "fin": 6.4
+    },
+    {
+     "t": "serio",
+     "inicio": 6.48,
+     "fin": 6.8
+    },
+    {
+     "t": "pone",
+     "inicio": 6.92,
+     "fin": 7.04
+    },
+    {
+     "t": "todo",
+     "inicio": 7.12,
+     "fin": 7.36
+    },
+    {
+     "t": "en",
+     "inicio": 7.4,
+     "fin": 7.44
+    },
+    {
+     "t": "una",
+     "inicio": 7.52,
+     "fin": 7.6
+    },
+    {
+     "t": "sola",
+     "inicio": 7.68,
+     "fin": 7.84
+    },
+    {
+     "t": "acción.",
+     "inicio": 8.04,
+     "fin": 8.56
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Tú qué contestaste al principio? Sé honesto.",
+   "archivo": "cierre.mp3",
+   "segundos": 2.847347,
+   "palabras": [
+    {
+     "t": "¿Tú",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "qué",
+     "inicio": 0.24,
+     "fin": 0.32
+    },
+    {
+     "t": "contestaste",
+     "inicio": 0.48,
+     "fin": 0.88
+    },
+    {
+     "t": "al",
+     "inicio": 0.92,
+     "fin": 0.96
+    },
+    {
+     "t": "principio?",
+     "inicio": 1.04,
+     "fin": 1.92
+    },
+    {
+     "t": "Sé",
+     "inicio": 2,
+     "fin": 2.08
+    },
+    {
+     "t": "honesto.",
+     "inicio": 2.12,
+     "fin": 2.88
+    }
+   ]
+  }
+ ]
+}

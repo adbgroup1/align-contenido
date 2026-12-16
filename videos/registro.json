@@ -681,6 +681,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-14"
+  },
+  {
+   "id": "W52-02",
+   "estilo": "libreta",
+   "formato": "pregunta trampa",
+   "cierre": "bucle",
+   "pista": "lofi-polaroids.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-16"
   }
  ]
 }

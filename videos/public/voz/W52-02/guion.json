@@ -1,0 +1,39 @@
+{
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "Bajó cincuenta por ciento. Luego subió cincuenta. ¿Vuelves a estar igual?"
+  },
+  {
+   "id": "promesa",
+   "texto": "Casi todos dicen que sí. En veinte segundos ves por qué no."
+  },
+  {
+   "id": "prueba1",
+   "texto": "Cien dólares bajan a la mitad: cincuenta. Suben un cincuenta por ciento… de cincuenta: setenta y cinco. [laughs] Te faltan veinticinco."
+  },
+  {
+   "id": "doble",
+   "texto": "Para volver a cien no basta un cincuenta: hace falta el doble."
+  },
+  {
+   "id": "bucle",
+   "texto": "[mischievously] Y espera a ver lo que pide un menos noventa."
+  },
+  {
+   "id": "real",
+   "texto": "La acción más famosa de la inteligencia artificial cayó a la mitad desde octubre. Para volver, tiene que duplicarse."
+  },
+  {
+   "id": "wow",
+   "texto": "¿Y el menos noventa? Pide un novecientos por ciento. La escalera ni cabe en el video. Por eso nadie serio pone todo en una sola acción."
+  },
+  {
+   "id": "cierre",
+   "texto": "¿Tú qué contestaste al principio? Sé honesto."
+  }
+ ]
+}
