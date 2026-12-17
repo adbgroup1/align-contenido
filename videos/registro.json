@@ -717,6 +717,18 @@
    "leccion": "no",
    "cta": "si",
    "fecha": "2026-12-16"
+  },
+  {
+   "id": "W52-01",
+   "estilo": "documental",
+   "formato": "como-gana-dinero-x",
+   "cierre": "pregunta",
+   "pista": "long-day.mp3",
+   "tema": "general",
+   "materia": "vida",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-17"
   }
  ]
 }

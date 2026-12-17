@@ -1,0 +1,682 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "tomkxGQGz4b1kE0EM722 + U9TSK9KHMlMU2qkeXlQP",
+ "reparto": {
+  "narrador": "narrador",
+  "productor": "U9TSK9KHMlMU2qkeXlQP"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "La película más cara del año necesita mil quinientos millones de dólares… solo para no perder.",
+   "archivo": "hook.mp3",
+   "segundos": 5.564082,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "película",
+     "inicio": 0.124,
+     "fin": 0.48
+    },
+    {
+     "t": "más",
+     "inicio": 0.56,
+     "fin": 0.8
+    },
+    {
+     "t": "cara",
+     "inicio": 0.848,
+     "fin": 1.04
+    },
+    {
+     "t": "del",
+     "inicio": 1.08,
+     "fin": 1.2
+    },
+    {
+     "t": "año",
+     "inicio": 1.26,
+     "fin": 1.44
+    },
+    {
+     "t": "necesita",
+     "inicio": 1.493,
+     "fin": 1.92
+    },
+    {
+     "t": "mil",
+     "inicio": 1.98,
+     "fin": 2.16
+    },
+    {
+     "t": "quinientos",
+     "inicio": 2.213,
+     "fin": 2.72
+    },
+    {
+     "t": "millones",
+     "inicio": 2.773,
+     "fin": 3.2
+    },
+    {
+     "t": "de",
+     "inicio": 3.227,
+     "fin": 3.28
+    },
+    {
+     "t": "dólares…",
+     "inicio": 3.36,
+     "fin": 4.24
+    },
+    {
+     "t": "solo",
+     "inicio": 4.288,
+     "fin": 4.48
+    },
+    {
+     "t": "para",
+     "inicio": 4.528,
+     "fin": 4.72
+    },
+    {
+     "t": "no",
+     "inicio": 4.8,
+     "fin": 4.96
+    },
+    {
+     "t": "perder.",
+     "inicio": 5.029,
+     "fin": 5.52
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Por qué tanto? Tres secretos, y el tercero lo pagaste tú.",
+   "archivo": "promesa.mp3",
+   "segundos": 3.552653,
+   "palabras": [
+    {
+     "t": "¿Por",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "qué",
+     "inicio": 0.12,
+     "fin": 0.24
+    },
+    {
+     "t": "tanto?",
+     "inicio": 0.32,
+     "fin": 0.8
+    },
+    {
+     "t": "Tres",
+     "inicio": 1,
+     "fin": 1.36
+    },
+    {
+     "t": "secretos,",
+     "inicio": 1.417,
+     "fin": 2
+    },
+    {
+     "t": "y",
+     "inicio": 2.08,
+     "fin": 2.16
+    },
+    {
+     "t": "el",
+     "inicio": 2.187,
+     "fin": 2.24
+    },
+    {
+     "t": "tercero",
+     "inicio": 2.3,
+     "fin": 2.72
+    },
+    {
+     "t": "lo",
+     "inicio": 2.747,
+     "fin": 2.8
+    },
+    {
+     "t": "pagaste",
+     "inicio": 2.84,
+     "fin": 3.2
+    },
+    {
+     "t": "tú.",
+     "inicio": 3.28,
+     "fin": 3.52
+    }
+   ]
+  },
+  {
+   "id": "uno",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Uno: más o menos la mitad de cada boleto es del cine. Si recauda setecientos, al estudio le llegan unos trescientos cincuenta.",
+   "archivo": "uno.mp3",
+   "segundos": 7.967347,
+   "palabras": [
+    {
+     "t": "Uno:",
+     "inicio": 0,
+     "fin": 0.96
+    },
+    {
+     "t": "más",
+     "inicio": 1,
+     "fin": 1.12
+    },
+    {
+     "t": "o",
+     "inicio": 1.16,
+     "fin": 1.2
+    },
+    {
+     "t": "menos",
+     "inicio": 1.253,
+     "fin": 1.52
+    },
+    {
+     "t": "la",
+     "inicio": 1.547,
+     "fin": 1.6
+    },
+    {
+     "t": "mitad",
+     "inicio": 1.66,
+     "fin": 1.92
+    },
+    {
+     "t": "de",
+     "inicio": 1.973,
+     "fin": 2.08
+    },
+    {
+     "t": "cada",
+     "inicio": 2.128,
+     "fin": 2.32
+    },
+    {
+     "t": "boleto",
+     "inicio": 2.373,
+     "fin": 2.8
+    },
+    {
+     "t": "es",
+     "inicio": 2.827,
+     "fin": 2.88
+    },
+    {
+     "t": "del",
+     "inicio": 2.92,
+     "fin": 3.04
+    },
+    {
+     "t": "cine.",
+     "inicio": 3.12,
+     "fin": 3.52
+    },
+    {
+     "t": "Si",
+     "inicio": 3.733,
+     "fin": 4.16
+    },
+    {
+     "t": "recauda",
+     "inicio": 4.24,
+     "fin": 4.64
+    },
+    {
+     "t": "setecientos,",
+     "inicio": 4.7,
+     "fin": 5.52
+    },
+    {
+     "t": "al",
+     "inicio": 5.573,
+     "fin": 5.68
+    },
+    {
+     "t": "estudio",
+     "inicio": 5.72,
+     "fin": 6
+    },
+    {
+     "t": "le",
+     "inicio": 6.053,
+     "fin": 6.16
+    },
+    {
+     "t": "llegan",
+     "inicio": 6.192,
+     "fin": 6.4
+    },
+    {
+     "t": "unos",
+     "inicio": 6.448,
+     "fin": 6.64
+    },
+    {
+     "t": "trescientos",
+     "inicio": 6.704,
+     "fin": 7.28
+    },
+    {
+     "t": "cincuenta.",
+     "inicio": 7.32,
+     "fin": 7.92
+    }
+   ]
+  },
+  {
+   "id": "peor",
+   "personaje": "productor",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Y eso es lo peor?",
+   "archivo": "peor.mp3",
+   "segundos": 1.959184,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0.43,
+     "fin": 0.56
+    },
+    {
+     "t": "eso",
+     "inicio": 0.62,
+     "fin": 0.8
+    },
+    {
+     "t": "es",
+     "inicio": 0.827,
+     "fin": 0.88
+    },
+    {
+     "t": "lo",
+     "inicio": 0.933,
+     "fin": 1.04
+    },
+    {
+     "t": "peor?",
+     "inicio": 1.093,
+     "fin": 1.92
+    }
+   ]
+  },
+  {
+   "id": "dos",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Dos: se estima que hacerla costó cuatrocientos millones… y contarte que existe, otros trescientos.",
+   "archivo": "dos.mp3",
+   "segundos": 6.347755,
+   "palabras": [
+    {
+     "t": "Dos:",
+     "inicio": 0,
+     "fin": 0.6
+    },
+    {
+     "t": "se",
+     "inicio": 0.667,
+     "fin": 0.8
+    },
+    {
+     "t": "estima",
+     "inicio": 0.84,
+     "fin": 1.2
+    },
+    {
+     "t": "que",
+     "inicio": 1.22,
+     "fin": 1.28
+    },
+    {
+     "t": "hacerla",
+     "inicio": 1.333,
+     "fin": 1.68
+    },
+    {
+     "t": "costó",
+     "inicio": 1.728,
+     "fin": 2
+    },
+    {
+     "t": "cuatrocientos",
+     "inicio": 2.057,
+     "fin": 2.8
+    },
+    {
+     "t": "millones…",
+     "inicio": 2.871,
+     "fin": 3.76
+    },
+    {
+     "t": "y",
+     "inicio": 3.8,
+     "fin": 3.84
+    },
+    {
+     "t": "contarte",
+     "inicio": 3.904,
+     "fin": 4.4
+    },
+    {
+     "t": "que",
+     "inicio": 4.42,
+     "fin": 4.48
+    },
+    {
+     "t": "existe,",
+     "inicio": 4.56,
+     "fin": 5.32
+    },
+    {
+     "t": "otros",
+     "inicio": 5.367,
+     "fin": 5.6
+    },
+    {
+     "t": "trescientos.",
+     "inicio": 5.648,
+     "fin": 6.32
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Por eso necesita mil quinientos solo para empatar. Y el tercer secreto paga los otros dos.",
+   "archivo": "bucle.mp3",
+   "segundos": 5.32898,
+   "palabras": [
+    {
+     "t": "Por",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "eso",
+     "inicio": 0.14,
+     "fin": 0.32
+    },
+    {
+     "t": "necesita",
+     "inicio": 0.373,
+     "fin": 0.8
+    },
+    {
+     "t": "mil",
+     "inicio": 0.84,
+     "fin": 0.96
+    },
+    {
+     "t": "quinientos",
+     "inicio": 1.013,
+     "fin": 1.52
+    },
+    {
+     "t": "solo",
+     "inicio": 1.584,
+     "fin": 1.84
+    },
+    {
+     "t": "para",
+     "inicio": 1.872,
+     "fin": 2
+    },
+    {
+     "t": "empatar.",
+     "inicio": 2.053,
+     "fin": 2.56
+    },
+    {
+     "t": "Y",
+     "inicio": 2.88,
+     "fin": 3.2
+    },
+    {
+     "t": "el",
+     "inicio": 3.227,
+     "fin": 3.28
+    },
+    {
+     "t": "tercer",
+     "inicio": 3.326,
+     "fin": 3.6
+    },
+    {
+     "t": "secreto",
+     "inicio": 3.667,
+     "fin": 4.08
+    },
+    {
+     "t": "paga",
+     "inicio": 4.16,
+     "fin": 4.4
+    },
+    {
+     "t": "los",
+     "inicio": 4.44,
+     "fin": 4.56
+    },
+    {
+     "t": "otros",
+     "inicio": 4.613,
+     "fin": 4.88
+    },
+    {
+     "t": "dos.",
+     "inicio": 4.96,
+     "fin": 5.28
+    }
+   ]
+  },
+  {
+   "id": "tres",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Tres: el cine gana más con las palomitas que con la película. La dulcería le ayuda a bajar el precio del boleto.",
+   "archivo": "tres.mp3",
+   "segundos": 6.765714,
+   "palabras": [
+    {
+     "t": "Tres:",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "el",
+     "inicio": 0.587,
+     "fin": 0.96
+    },
+    {
+     "t": "cine",
+     "inicio": 1.024,
+     "fin": 1.28
+    },
+    {
+     "t": "gana",
+     "inicio": 1.32,
+     "fin": 1.52
+    },
+    {
+     "t": "más",
+     "inicio": 1.56,
+     "fin": 1.68
+    },
+    {
+     "t": "con",
+     "inicio": 1.72,
+     "fin": 1.84
+    },
+    {
+     "t": "las",
+     "inicio": 1.88,
+     "fin": 2
+    },
+    {
+     "t": "palomitas",
+     "inicio": 2.04,
+     "fin": 2.56
+    },
+    {
+     "t": "que",
+     "inicio": 2.58,
+     "fin": 2.64
+    },
+    {
+     "t": "con",
+     "inicio": 2.68,
+     "fin": 2.8
+    },
+    {
+     "t": "la",
+     "inicio": 2.827,
+     "fin": 2.88
+    },
+    {
+     "t": "película.",
+     "inicio": 2.951,
+     "fin": 3.92
+    },
+    {
+     "t": "La",
+     "inicio": 4.053,
+     "fin": 4.32
+    },
+    {
+     "t": "dulcería",
+     "inicio": 4.38,
+     "fin": 4.88
+    },
+    {
+     "t": "le",
+     "inicio": 4.907,
+     "fin": 4.96
+    },
+    {
+     "t": "ayuda",
+     "inicio": 5,
+     "fin": 5.2
+    },
+    {
+     "t": "a",
+     "inicio": 5.24,
+     "fin": 5.28
+    },
+    {
+     "t": "bajar",
+     "inicio": 5.32,
+     "fin": 5.6
+    },
+    {
+     "t": "el",
+     "inicio": 5.627,
+     "fin": 5.68
+    },
+    {
+     "t": "precio",
+     "inicio": 5.737,
+     "fin": 6.08
+    },
+    {
+     "t": "del",
+     "inicio": 6.1,
+     "fin": 6.16
+    },
+    {
+     "t": "boleto.",
+     "inicio": 6.213,
+     "fin": 6.72
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Cuál de los tres no sabías? Comenta el número.",
+   "archivo": "cierre.mp3",
+   "segundos": 2.507755,
+   "palabras": [
+    {
+     "t": "¿Cuál",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "de",
+     "inicio": 0.187,
+     "fin": 0.24
+    },
+    {
+     "t": "los",
+     "inicio": 0.28,
+     "fin": 0.4
+    },
+    {
+     "t": "tres",
+     "inicio": 0.448,
+     "fin": 0.64
+    },
+    {
+     "t": "no",
+     "inicio": 0.667,
+     "fin": 0.72
+    },
+    {
+     "t": "sabías?",
+     "inicio": 0.78,
+     "fin": 1.6
+    },
+    {
+     "t": "Comenta",
+     "inicio": 1.64,
+     "fin": 1.92
+    },
+    {
+     "t": "el",
+     "inicio": 1.947,
+     "fin": 2
+    },
+    {
+     "t": "número.",
+     "inicio": 2.046,
+     "fin": 2.48
+    }
+   ]
+  }
+ ]
+}

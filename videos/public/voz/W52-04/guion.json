@@ -1,0 +1,42 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "alain",
+  "tranquilino": "HxRDsm0E8jdUUrG0lqbK"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "tranquilino",
+   "texto": "[old man, sleepy] Oro: lo más seguro del mundo. [sighs] Ahora sí… a dormir tranquilo."
+  },
+  {
+   "id": "promesa",
+   "texto": "Compró oro en enero porque es lo más seguro. Mira cómo durmió este año."
+  },
+  {
+   "id": "feb",
+   "texto": "Febrero: baja un poquito. Cuenta ovejitas."
+  },
+  {
+   "id": "mar",
+   "texto": "[mischievously] Y en marzo… todavía no había pasado lo peor."
+  },
+  {
+   "id": "wow",
+   "texto": "El récord fue en enero. Desde ahí llegó a perder casi un treinta y cinco por ciento, según el Consejo Mundial del Oro."
+  },
+  {
+   "id": "cuando",
+   "texto": "¿Cuándo fue la última vez que el oro tuvo un año así?"
+  },
+  {
+   "id": "trece",
+   "texto": "En dos mil trece. De enero a noviembre, menos dieciséis por ciento: su peor año en más de una década. El único que durmió bien… fue el oro. [laughs]"
+  },
+  {
+   "id": "cierre",
+   "texto": "Refugio no quiere decir que no baja. Ningún activo es seguro del todo."
+  }
+ ]
+}

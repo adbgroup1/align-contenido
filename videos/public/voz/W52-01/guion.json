@@ -1,0 +1,42 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "productor": "U9TSK9KHMlMU2qkeXlQP"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "La película más cara del año necesita mil quinientos millones de dólares… solo para no perder."
+  },
+  {
+   "id": "promesa",
+   "texto": "¿Por qué tanto? Tres secretos, y el tercero lo pagaste tú."
+  },
+  {
+   "id": "uno",
+   "texto": "Uno: más o menos la mitad de cada boleto es del cine. Si recauda setecientos, al estudio le llegan unos trescientos cincuenta."
+  },
+  {
+   "id": "peor",
+   "personaje": "productor",
+   "texto": "[nervous] ¿Y eso es lo peor?"
+  },
+  {
+   "id": "dos",
+   "texto": "Dos: se estima que hacerla costó cuatrocientos millones… y contarte que existe, otros trescientos."
+  },
+  {
+   "id": "bucle",
+   "texto": "Por eso necesita mil quinientos solo para empatar. Y el tercer secreto paga los otros dos."
+  },
+  {
+   "id": "tres",
+   "texto": "Tres: el cine gana más con las palomitas que con la película. La dulcería le ayuda a bajar el precio del boleto."
+  },
+  {
+   "id": "cierre",
+   "texto": "¿Cuál de los tres no sabías? Comenta el número."
+  }
+ ]
+}
