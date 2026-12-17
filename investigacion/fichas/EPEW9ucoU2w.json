@@ -1,0 +1,55 @@
+{
+ "id": "EPEW9ucoU2w",
+ "url": "https://www.youtube.com/shorts/EPEW9ucoU2w",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin dato",
+ "titulo": "Tu tarjeta de crédito: 50 días sin pagar intereses",
+ "canal": "DescifraTodo",
+ "vistas": 291167,
+ "ratio": 54.6,
+ "duracion_s": 62,
+ "formato": "motion 2D plano, fondo azul marino",
+ "nicho": "Finanzas personales / tarjeta de crédito",
+ "hook": {
+  "texto_y_visual_0_3s": "Promesa secreta contra el banco: «50 días gratis y al banco no le conviene que lo sepas»",
+  "tecnica": "Secreto que el sistema no te cuenta + calendario con fecha de corte",
+  "por_que_engancha": "13.007 likes con 5.330 suscriptores: guardable. Los comentarios piden más («más vídeos de estos») y discuten detalles (¿qué es compra fuerte?, el seguro en Perú): público de varios países."
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Calendario con corte 10 y pago 30, «+20 días»",
+   "tecnica_visual": "calendario animado con días resaltados"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Tarjeta diablo tachada y monstruo %",
+   "tecnica_visual": "icono con tachado"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Monstruo % que come",
+   "tecnica_visual": "personaje-villano"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "cta": "pregunta en la descripción"
+ },
+ "tipografia": {
+  "estilo": "subtítulo de 1–2 palabras, blanco con borde negro",
+  "animacion": "sin dato"
+ },
+ "color_y_luz": "Calendario de diciembre con CORTE el 10 y pago el 30 y chapa «+20 días»; tarjeta con cuernos de diablo tachada; monstruo rojo «%» que come (los intereses como personaje). Fondo azul marino liso, iconos centrados en círculo.",
+ "camara_y_transiciones": "sin dato",
+ "efectos": [],
+ "graficos_y_datos": "Calendario de diciembre con CORTE el 10 y pago el 30 y chapa «+20 días»; tarjeta con cuernos de diablo tachada; monstruo rojo «%» que come (los intereses como personaje). Fondo azul marino liso, iconos centrados en círculo.",
+ "sonido": "sin dato",
+ "que_lo_hace_premium": "13.007 likes con 5.330 suscriptores: guardable. Los comentarios piden más («más vídeos de estos») y discuten detalles (¿qué es compra fuerte?, el seguro en Perú): público de varios países.",
+ "nota_calidad_visual_1_10": "8 (por la miniatura y 3 fotogramas)",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Los intereses como monstruo «%» que se come el saldo si pasas de la fecha: personaje-villano para E-17 (comisiones). El calendario con el tramo gratis en amarillo se copia en concepto en Remotion fácil.",
+ "fecha": "2026-12-17"
+}

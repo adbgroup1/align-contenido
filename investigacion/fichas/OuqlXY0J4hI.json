@@ -1,0 +1,123 @@
+{
+ "id": "OuqlXY0J4hI",
+ "url": "https://www.youtube.com/shorts/OuqlXY0J4hI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Si te toca el GORDO no cobras 400.000 € 😱 Qué hacer #loteriadenavidad #elgordo #shorts #españa",
+ "canal": "Horizonte Oculto",
+ "vistas": 65407,
+ "ratio": 307.1,
+ "duracion_s": 99,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Educación financiera",
+ "hook": {
+  "texto_y_visual_0_3s": "Premisas impactantes: '¿Sabías que si te toca el Gordo no cobras todo?' con gráfico de billete y cifra tachada.",
+  "tecnica": "Desmitificación financiera inmediata y contraste numérico visual.",
+  "por_que_engancha": "Genera curiosidad sobre la pérdida de dinero e impuestos de forma directa."
+ },
+ "segundo_gancho": "Muestra el premio real neto (328.000 €) en los primeros 7 segundos antes de estructurar los consejos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 9,
+   "que_se_ve": "Premio bruto 400.000€ tachado y transformado en 328.000€ netos sobre fondo dorado.",
+   "tecnica_visual": "Texto cinético con tachado animado y contador de dinero."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 15,
+   "que_se_ve": "Punto 1: Candado animado rodeado de globos de texto con símbolos de euro.",
+   "tecnica_visual": "Iconografía vectorial centralizada con pop de elementos."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 29,
+   "que_se_ve": "Punto 2: Décimo de lotería, foto con móvil y reverso firmado con DNI.",
+   "tecnica_visual": "Simulación de interfaz de smartphone y efecto firma trazada."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 41,
+   "que_se_ve": "Punto 3: Comparativa visual entre Administración de Loterías (cancelada) y Banco.",
+   "tecnica_visual": "Transición de descarte visual e icono de caja fuerte."
+  },
+  {
+   "desde_s": 41,
+   "hasta_s": 53,
+   "que_se_ve": "Punto 4: Gráfico de barra vertical desglosando el tramo exento (40k€) y retención del 20%.",
+   "tecnica_visual": "Infografía animada de barra de progreso con cálculo automático."
+  },
+  {
+   "desde_s": 53,
+   "hasta_s": 106,
+   "que_se_ve": "Puntos clave sobre décimo compartido, reloj de 3 meses y lista de decisiones impulsivas.",
+   "tecnica_visual": "División de monedas en pilas, reloj analógico animado y botones con 'X' roja."
+  },
+  {
+   "desde_s": 106,
+   "hasta_s": 139,
+   "que_se_ve": "Lluvia de billetes desapareciendo, maletín de asesor e inserción de llamado a la acción.",
+   "tecnica_visual": "Partículas de billetes dispersos y caja de texto interactiva final."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 5.5,
+  "comentario": "Dinámico y modular; cambia de esquema visual cada 5-8 segundos sincronizado con la numeración de los consejos."
+ },
+ "momento_wow": {
+  "segundo": 49,
+  "que_pasa": "La barra vertical de impuestos desglosa en tiempo real el pellizco de 72.000€ para Hacienda."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción (CTA) sobre fondo neutro.",
+  "hace_bucle": true,
+  "cta": "¿Y tú qué harías si te tocara el Gordo?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra-bold (tipo Montserrat/Inter) en caja alta con sombras y bordes pronunciados.",
+  "animacion": "Pop de entrada por palabra con escalado de tamaño.",
+  "subtitulos": "Subtítulos dinámicos en la parte inferior resaltados en amarillo y blanco."
+ },
+ "color_y_luz": "Fondo principal en degradado dorado/marrón cálido con tarjetas de contenido en azul medianoche y rojo para alertas.",
+ "camara_y_transiciones": [
+  "Desplazamientos laterales rápidos entre secciones numeradas",
+  "Zoom-in hacia iconos principales",
+  "Efecto de sacudida leve en apariciones de texto impactante"
+ ],
+ "efectos": [
+  "Tachado de números",
+  "Efecto de trazado de firma",
+  "Partículas de billetes cayendo",
+  "Llenado gradual de barra gráfica"
+ ],
+ "graficos_y_datos": "Simulación vectorial de décimo de lotería, iconos explicativos, infografía de barra de impuestos y contador de tiempo.",
+ "sonido": {
+  "voz": "Locución masculina profesional, enérgica y clara en español neutro.",
+  "musica": "Pista de fondo corporativa/explicativa de ritmo medio constante.",
+  "efectos_sonido": [
+   "Swooshes de transición",
+   "Sonido de caja registradora / monedas",
+   "Pop de texto",
+   "Efecto de rotulador/firma"
+  ],
+  "mezcla": "Voz en primer plano limpia con efectos integrados a volumen medio-alto."
+ },
+ "que_lo_hace_premium": [
+  "Diseño vectorial uniforme y profesional",
+  "Animaciones fluidas sincronizadas con la voz",
+  "Excelente estructura narrativa numerada altamente didáctica"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Barra de progreso de impuestos dividida",
+   "como_hacerlo_en_codigo": "Usar interpolate() basado en frame para controlar la altura (height) del div con background verde/rojo y opacity para las etiquetas."
+  },
+  {
+   "tecnica": "Subtítulos emergentes con resalte",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con timestamps usando spring() para la escala y cambiando el color condicionalmente según el frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Vídeo animado sobre 'Qué hacer si te suben la hipoteca': 5 pasos visuales numerados con gráficos de barras interactivos sobre ahorro e interés."
+}

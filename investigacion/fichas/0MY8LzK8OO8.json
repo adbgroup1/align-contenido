@@ -1,0 +1,55 @@
+{
+ "id": "0MY8LzK8OO8",
+ "url": "https://www.youtube.com/shorts/0MY8LzK8OO8",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin dato",
+ "titulo": "«¡Te pago con mi aguinaldo!»… mi tía le debía a TODA la familia",
+ "canal": "Historias Cúbicas Roblox",
+ "vistas": 156106,
+ "ratio": 28.1,
+ "duracion_s": 17,
+ "formato": "3D estilo Roblox",
+ "nicho": "Humor familiar / deudas",
+ "hook": {
+  "texto_y_visual_0_3s": "La tía que pide prestado a todos «¡te pago con mi aguinaldo!» en la foto con Santa",
+  "tecnica": "Personaje familiar deudor + pagaré con cifra (−$500) en pantalla",
+  "por_que_engancha": "Pocos comentarios; uno pregunta qué es el aguinaldo (público no mexicano: el término no es neutro)."
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "La tía en «Foto con Santa»",
+   "tecnica_visual": "personaje 3D con cartel de escenario"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Sobrino llorando con pagaré y «−$500»",
+   "tecnica_visual": "cifra en rojo superpuesta"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "La tía en la fiesta, «mi mamá»",
+   "tecnica_visual": "giro: el aguinaldo se lo da su mamá"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "cta": "pregunta en la descripción"
+ },
+ "tipografia": {
+  "estilo": "subtítulo de 1–2 palabras, blanco con borde negro",
+  "animacion": "sin dato"
+ },
+ "color_y_luz": "Pagaré «te pago con mi aguinaldo $500» en la mano y «−$500» grande en rojo sobre el que presta; subtítulo con palabra clave en amarillo.",
+ "camara_y_transiciones": "sin dato",
+ "efectos": [],
+ "graficos_y_datos": "Pagaré «te pago con mi aguinaldo $500» en la mano y «−$500» grande en rojo sobre el que presta; subtítulo con palabra clave en amarillo.",
+ "sonido": "sin dato",
+ "que_lo_hace_premium": "Pocos comentarios; uno pregunta qué es el aguinaldo (público no mexicano: el término no es neutro).",
+ "nota_calidad_visual_1_10": "7 (por la miniatura y 3 fotogramas)",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "La tía (RADAR #7, familia) con su lista de deudas que crece en un HUD; en neutro, «paga extra de diciembre» en vez de aguinaldo. Cierre con la pregunta «¿le prestas a la familia en diciembre?».",
+ "fecha": "2026-12-17"
+}

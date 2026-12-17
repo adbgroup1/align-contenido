@@ -1,0 +1,55 @@
+{
+ "id": "7f_Unk_hYZc",
+ "url": "https://www.youtube.com/shorts/7f_Unk_hYZc",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin dato",
+ "titulo": "Cocinero con IA vs. licenciado con título… ¿quién gana?",
+ "canal": "Temerario Millonario",
+ "vistas": 46119,
+ "ratio": 447.6,
+ "duracion_s": 59,
+ "formato": "dibujo 2D de palitos (cocina y hospital)",
+ "nicho": "Finanzas personales / trabajo e IA",
+ "hook": {
+  "texto_y_visual_0_3s": "Duelo de dos personajes con rol en el sombrero (gorro de chef contra birrete) y la pregunta «¿quién gana?» en el título",
+  "tecnica": "Dilema de dos opciones con personaje (RADAR #5): título contra habilidades",
+  "por_que_engancha": "Los comentarios discuten quién gana y hacen chistes del dibujo: la pregunta binaria abre el debate. 1.468 likes con 103 suscriptores."
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "El cocinero de cerca, subtítulo «Quiero la»",
+   "tecnica_visual": "primer plano de personaje"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "El licenciado con birrete delante de una factura de hospital",
+   "tecnica_visual": "cambio de personaje y de escenario"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Plano abierto de la cocina, «La IA no»",
+   "tecnica_visual": "plano general"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "cta": "pregunta en la descripción"
+ },
+ "tipografia": {
+  "estilo": "subtítulo de 1–2 palabras, blanco con borde negro",
+  "animacion": "sin dato"
+ },
+ "color_y_luz": "Escenarios con detalle (cocina con mantel a cuadros, hospital con factura «$4,800»), subtítulo de una palabra blanca con borde negro en el centro.",
+ "camara_y_transiciones": "sin dato",
+ "efectos": [],
+ "graficos_y_datos": "Escenarios con detalle (cocina con mantel a cuadros, hospital con factura «$4,800»), subtítulo de una palabra blanca con borde negro en el centro.",
+ "sonido": "sin dato",
+ "que_lo_hace_premium": "Los comentarios discuten quién gana y hacen chistes del dibujo: la pregunta binaria abre el debate. 1.468 likes con 103 suscriptores.",
+ "nota_calidad_visual_1_10": "7 (por la miniatura y 3 fotogramas)",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Duelo «el que estudió contra el que aprendió a usar X» con cifra de lo que cobra cada uno al final del año; sin juzgar, cierre con «¿tú qué elegirías?». Encaja con H75 (dilema) y RADAR #5.",
+ "fecha": "2026-12-17"
+}

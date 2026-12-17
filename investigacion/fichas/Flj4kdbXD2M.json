@@ -1,0 +1,55 @@
+{
+ "id": "Flj4kdbXD2M",
+ "url": "https://www.youtube.com/shorts/Flj4kdbXD2M",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin dato",
+ "titulo": "La cabra en la casa: por qué tu sueldo nunca te llega",
+ "canal": "Antes del éxito",
+ "vistas": 88603,
+ "ratio": 68.1,
+ "duracion_s": 58,
+ "formato": "dibujo 2D de palitos",
+ "nicho": "Finanzas personales / parábola",
+ "hook": {
+  "texto_y_visual_0_3s": "Parábola antigua con un título de dinero: «por qué tu sueldo nunca te llega»",
+  "tecnica": "Parábola o fábula vieja aplicada al dinero (RADAR #4 metáfora visual)",
+  "por_que_engancha": "Comentarios de «buena moraleja» y «qué buena analogía»; uno discute (hay que pagar buenos sueldos): la moraleja abre debate. 3.193 likes con 1.300 suscriptores."
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Familia apretada en la casa con la cabra",
+   "tecnica_visual": "caos de personajes y plumas"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "La cabra en la mesa, «¡MEEEE!»",
+   "tecnica_visual": "onomatopeya grande"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Salto al presente: oficina, flecha verde, calendario",
+   "tecnica_visual": "cambio de época"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "subtítulo de 1–2 palabras, blanco con borde negro",
+  "animacion": "sin dato"
+ },
+ "color_y_luz": "Casa llena de animales (cabra, gallinas, plumas volando), «¡MEEEE!» como onomatopeya en rojo; al ~75 % salta al presente: oficina con flecha verde que sube y calendario.",
+ "camara_y_transiciones": "sin dato",
+ "efectos": [],
+ "graficos_y_datos": "Casa llena de animales (cabra, gallinas, plumas volando), «¡MEEEE!» como onomatopeya en rojo; al ~75 % salta al presente: oficina con flecha verde que sube y calendario.",
+ "sonido": "sin dato",
+ "que_lo_hace_premium": "Comentarios de «buena moraleja» y «qué buena analogía»; uno discute (hay que pagar buenos sueldos): la moraleja abre debate. 3.193 likes con 1.300 suscriptores.",
+ "nota_calidad_visual_1_10": "7 (por la miniatura y 3 fotogramas)",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Fábula antigua → la quincena hoy (inflación del estilo de vida: subes de sueldo y metes otra «cabra»). Dibujo en código, P2, sin cifra obligatoria.",
+ "fecha": "2026-12-17"
+}

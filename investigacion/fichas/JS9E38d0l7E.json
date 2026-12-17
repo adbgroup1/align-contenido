@@ -1,0 +1,45 @@
+{
+ "id": "JS9E38d0l7E",
+ "url": "https://www.youtube.com/shorts/JS9E38d0l7E",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin dato",
+ "titulo": "Mi jefe: Imagínate que no te pague el aguinaldo.",
+ "canal": "Chambeadores",
+ "vistas": 77252,
+ "ratio": 208.8,
+ "duracion_s": 10,
+ "formato": "meme: texto fijo arriba + clip de reacción de un pódcast",
+ "nicho": "Humor laboral / aguinaldo",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel fijo «Mi jefe: Imagínate que no te pague el aguinaldo» + «Yo en corto:» sobre un clip de reacción",
+  "tecnica": "Meme de 10 s jefe contra empleado (RADAR #3/#7)",
+  "por_que_engancha": "Comentarios de risa pura y uno que sigue el chiste («pues supongo que te mando al cielo»): el chiste completa el que mira."
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Texto fijo + clip de reacción",
+   "tecnica_visual": "meme de cartel fijo"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "subtítulo de 1–2 palabras, blanco con borde negro",
+  "animacion": "sin dato"
+ },
+ "color_y_luz": "Fondo de sala de control y clip de personas reales: material ajeno (copyright).",
+ "camara_y_transiciones": "sin dato",
+ "efectos": [],
+ "graficos_y_datos": "Fondo de sala de control y clip de personas reales: material ajeno (copyright).",
+ "sonido": "sin dato",
+ "que_lo_hace_premium": "Comentarios de risa pura y uno que sigue el chiste («pues supongo que te mando al cielo»): el chiste completa el que mira.",
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "No adaptable tal cual (clip ajeno). Patrón: frase del jefe arriba, reacción del personaje abajo, 10 s y en bucle. Aguinaldo saturado en casa: sirve para otro tema.",
+ "fecha": "2026-12-17"
+}

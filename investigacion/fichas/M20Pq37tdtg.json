@@ -1,0 +1,55 @@
+{
+ "id": "M20Pq37tdtg",
+ "url": "https://www.youtube.com/shorts/M20Pq37tdtg",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin dato",
+ "titulo": "Construyó su propia ruta y empezó a ganar dinero",
+ "canal": "Plan Absurdo",
+ "vistas": 40231,
+ "ratio": 410.5,
+ "duracion_s": 58,
+ "formato": "dibujo 2D de palitos + plano 3D de carretera",
+ "nicho": "Cómo gana dinero X / historia real",
+ "hook": {
+  "texto_y_visual_0_3s": "Caso real absurdo (un hombre construye su carretera privada y cobra peaje) contado como «cómo gana dinero X»",
+  "tecnica": "Historia real de negocio con paradoja (RADAR #1)",
+  "por_que_engancha": "871 likes con 98 suscriptores (r 410): la acción absurda del principio retiene. Un comentario dice que pasó algo parecido en Costa Rica: el público lo conecta con su país."
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Abuelita en la caseta de peaje £2",
+   "tecnica_visual": "personaje + cartel con precio"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Cola de coches en 3D por el camino nuevo",
+   "tecnica_visual": "plano 3D isométrico"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Fila rápida de un parque de diversiones, «espera 120 min»",
+   "tecnica_visual": "analogía visual con cartel"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "subtítulo de 1–2 palabras, blanco con borde negro",
+  "animacion": "sin dato"
+ },
+ "color_y_luz": "Caseta «PEAJE £2» con abuelita cobrando; cola de coches junto a la carretera cortada; comparación con la «fila rápida» de un parque de diversiones al ~75 %.",
+ "camara_y_transiciones": "sin dato",
+ "efectos": [],
+ "graficos_y_datos": "Caseta «PEAJE £2» con abuelita cobrando; cola de coches junto a la carretera cortada; comparación con la «fila rápida» de un parque de diversiones al ~75 %.",
+ "sonido": "sin dato",
+ "que_lo_hace_premium": "871 likes con 98 suscriptores (r 410): la acción absurda del principio retiene. Un comentario dice que pasó algo parecido en Costa Rica: el público lo conecta con su país.",
+ "nota_calidad_visual_1_10": "7 (por la miniatura y 3 fotogramas)",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "«¿Pagarías 2 dólares por no hacer fila?»: la fila rápida (parque, aeropuerto, peaje) como negocio que vende tu tiempo. Analogía cotidiana al 75 % como en este vídeo.",
+ "fecha": "2026-12-17"
+}

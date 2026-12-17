@@ -50,6 +50,7 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
   Estilo `documental` con personajes 2D (comensal + dueño) y HUD de cobros; vale para Alain (primera persona: «yo también creía
   que le ganaba al buffet»). **Legal:** «historia ficticia» o «cifras de ejemplo» en pantalla; sin nombrar marcas salvo dato público.
 - **Público:** neutro. **¿Probado?** W52-01 (el cine, H73) en Revisión manager OK; el buffet (H74), no. Ninguno publicado.
+- **Refuerzo 17 dic, tarde (2 cuentas en español, plan B con fotogramas):** Plan Absurdo [M20Pq37tdtg](https://www.youtube.com/shorts/M20Pq37tdtg) «construyó su propia carretera y cobra peaje» **40 mil (r 410)**: caseta «PEAJE £2» y, al ~75 %, la analogía de la «fila rápida» del parque de diversiones (el negocio es vender tu tiempo); Girotoon [jYGXhPQM7pY](https://www.youtube.com/shorts/jYGXhPQM7pY) «prohibieron el vino y vendió ladrillos de uva» **r 164**: el cartel con el aviso que dice lo contrario de lo que vende. Van 21 cuentas.
 
 ## 2 · «¿Es negocio vender…?»: la cuenta de un negocio de calle en una libreta, con el giro del margen · NUEVO
 
@@ -141,6 +142,7 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
   pagos con interés?». Estilo `split` o `documental` con 2 personajes y dos montones que crecen (técnica 17) + contador de días arriba
   (H64). **H75.** **Legal:** «ejemplo hipotético» en pantalla.
 - **Público:** neutro. **¿Probado?** W52-02 (−50/+50, pregunta trampa SÍ/NO) aprobado, sin publicar. La carrera con contador, no.
+- **Refuerzo 17 dic, tarde (1 cuenta en español, plan B):** Temerario Millonario [7f_Unk_hYZc](https://www.youtube.com/shorts/7f_Unk_hYZc) «cocinero con IA contra licenciado con título: ¿quién gana?» **46 mil (r 448)**: dos personajes con el rol en el sombrero (gorro de chef contra birrete) y la pregunta binaria, que llena los comentarios.
 
 ## 6 · Historias de bolsa: un detalle pequeño, una cifra enorme (el inversor legendario, su peor error, el golpe histórico)
 
