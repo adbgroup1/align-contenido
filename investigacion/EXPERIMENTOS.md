@@ -25,6 +25,9 @@
 
 **Lo nuevo:** **W49-19 (Don Chema, 3 dic) NO se publicó en Instagram:** Metricool da ERROR porque la cuenta no cumple el requisito de seguidores de los Trial Reels (en YouTube sí salió, VZ_d1SedDac, sin dato de vistas). H15 sigue sin prueba en IG: reprogramar como reel normal y no usar más Trial Reel. Intercambio $300 (W49-17) a ≈1,5 d: **189 vistas (0,7×), 62,7 %, 10,3 s**; hormigas (W49-15) a ≈3 d: **179 (0,7×), 60,5 %**, estancado. Las dos historias en pesos de 26–30 nov en adelante no repiten el 68 %: lo que retuvo fue personaje + conflicto con cifra comparada (gimnasio, Ana y Pablo), no la moneda. H9 (contador que crece) con 1 vídeo: indicio en contra, pendiente de W49-22 (4 dic). Sigue habiendo 0 compartidos y 1 comentario fijo en todos; guardados solo con CTA de guardar. YouTube por vídeo: sin dato.
 
+### Decisiones 17 dic (agente 7): programado en Metricool (hora MX)
+- W51-07 Buffett (H67) 17 dic 19:30 (2.ª del día, ≥4 h tras la frutinovela de 13:30; H41/H42) · W52-02 (H75) 19 dic 13:30 · W51-09 GTA/Calcu (H57 var. 1) 20 dic 13:30 · W52-03 (H76) 21 dic 13:30. Metricool ya deja programar (el «account limit» del 12–16 dic no se repite hoy). Tía Chuy parte 3 del 20 dic no está en la cola: W51-11 queda para ≥22 dic.
+
 ### Producción 17 dic: qué pieza prueba qué (Aprobado, a la espera de Decisiones)
 - **W52-01** («La película más cara del año necesita 1.500 M $… solo para no perder», cómo gana dinero de verdad el cine, 3 secretos con candado, documental 2D + marcador de taquilla, voz Mario + productor Brian, 45,7 s, nota 7,5) → **H73** (primera prueba, RADAR #1) + H61 + H64. Mide % que pasa de 3 s, tiempo visto y comentarios con número por 1.000 vistas.
 - **W52-04** («Compró oro para dormir tranquilo», app inventada que solo baja + calendario ENE→NOV, don Tranquilino + Alain, 47,0 s, nota 7,5) → **H62** + H64 + H65. CTA: no (sin CTA). Compara % que pasa de 3 s y tiempo visto con los P1 explicativos (CETES 141).
