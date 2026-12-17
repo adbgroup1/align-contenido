@@ -1,13 +1,30 @@
-# Parrilla de temas · 16 dic 2026 (Director de temas)
+# Parrilla de temas · 17 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Sexta parrilla. Cubre del 16 al 23 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan
-(W50-01, W50-06, W50-13, W50-18, W51-01 a W51-05, W50-21, W50-22 y W50-23). AHORRO: la parrilla de ayer tenía 8
-encargos libres; hoy solo se actualiza la actualidad (vetas A y B) y se rellena el hueco nuevo del **miércoles 23**.
-Notion (16 dic): W51-07 a W51-11 Aprobados, W51-06 y W51-12 Devueltos; sin filas W52 todavía.*
+*Séptima parrilla. Cubre del 17 al 24 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan.
+AHORRO: la parrilla de ayer tenía 6 encargos libres (E-4, E-18, E-7, E-12, E-17, E-19); hoy solo se actualiza la
+actualidad (vetas A y B) y se rellena el hueco nuevo del **jueves 24**. Notion (17 dic): W52-02, W52-03, W52-05
+Aprobados; W52-01 y W52-04 en «Revisión manager OK»; **W52-06 (E-19) Devuelto: E-19 vuelve a estar libre**.
+WebFetch sigue sin abrir medios desde la nube: cifras de los resúmenes del buscador, coincidentes entre fuentes.*
 
-**Cambios de hoy (16 dic):**
+**Cambios de hoy (17 dic):**
+- **E-24 nuevo (jue 24):** Tesla y SpaceX rompieron el 7 dic su fusión de unos US$3,4–3,5 billones porque no se
+  pusieron de acuerdo en cuánto valía cada una, con Elon Musk a los dos lados de la mesa. Tesla cayó ≈10 % ese día.
+  El ángulo no es Musk: es **qué es valorar una empresa** y por qué ni su dueño sabe cuánto vale.
+- **E-19 vuelve a libre** (W52-06 devuelto el 16 dic). Sigue en el mar 22.
+- **Cierre del mié 16 (veta B):** rebote. S&P 500 +1,17 % a **6.974,08**, Nasdaq +1,48 %, Dow +0,43 % a 47.916,42
+  ([Portfolio Terminal](https://portfolio-terminal.com/markets/stock-market-close/december-16-2026);
+  [Bloomberg Línea](https://bloomberglinea.com/mercados/sp-500-repunta-con-las-tecnologicas-y-micron-avanza-tras-su-acuerdo-con-apple)).
+  Los chips sumaron ≈US$530.000 M en un día (Micron +≈8 % por un acuerdo de US$8.500 M con Apple; mensaje de más
+  exportaciones de chips a China) y aun así el índice de semiconductores sigue ≈36 % bajo su récord de junio
+  ([Benzinga](https://www.benzinga.com/markets/equities/26/12/64233275/chip-stocks-530-billion-micron-apple-deal-trump-hoover);
+  [Seoul Economic Daily, 17 dic](https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq)).
+  Bolsa de EE. UU. está **saturada** (W50-22, W50-23, W52-02): no se encarga; si W52-02 (E-21) sale después del
+  rebote, el guion puede usarlo como prueba de la asimetría (subir un día no recupera un −50 %).
+
+<details><summary>Cambios del 16 dic (para contexto)</summary>
+
 - **E-21 nuevo, exprés (mié 16, el primero):** Nvidia cerró el martes 15 en **US$119,18**, mínimo del año, un **−50 %**
   desde su máximo de cierre del 6 oct (US$239,24): unos 2,8–2,9 billones de dólares de valor de mercado esfumados.
   El ángulo no es Nvidia: es la matemática de las pérdidas (para recuperar un −50 % hace falta un +100 %).
@@ -19,14 +36,23 @@ Notion (16 dic): W51-07 a W51-11 Aprobados, W51-06 y W51-12 Devueltos; sin filas
   para no perder dinero? Va el lunes para usar la cifra real del primer fin de semana.
 - **E-17 pasa al mié 23** (hueco nuevo) para dejar el lunes a E-22.
 
-Reparto (`GUIA.md` «v5 · 4»): **8 de 13 de inversión** (E-21, E-4, E-18, E-15, E-9, E-6, E-19, E-17), 3 de macro y
-noticias del mundo o empresas (E-7, E-12, E-22) y 2 de vida con dinero (E-8, E-16). De actualidad con caducidad: E-21,
-E-18, E-9, E-12, E-16, E-8, E-22.
+</details>
 
-**Para Alain (`GUIA.md` «v5 · 5», H65):** E-15 (W51-08). Después, **E-21** (primera persona: «yo también he visto
-una inversión caer a la mitad»), E-18 o E-19; E-9 o E-17 si sale bien.
+Reparto (`GUIA.md` «v5 · 4»): **9 de 14 de inversión** (E-21, E-4, E-18, E-15, E-9, E-6, E-19, E-17, E-24), 3 de macro
+y noticias del mundo o empresas (E-7, E-12, E-22) y 2 de vida con dinero (E-8, E-16). De actualidad con caducidad:
+E-21, E-18, E-9, E-12, E-16, E-8, E-22, E-24. **Libres hoy: E-4, E-18, E-7, E-12, E-19, E-17, E-24** (+ reserva E-5, E-11).
+
+**Para Alain (`GUIA.md` «v5 · 5», H65):** E-15 (W51-08) y E-21 (W52-02). Después, **E-24** (Alain como el que
+vende su puesto y no se pone de acuerdo en el precio), E-18 o E-19; E-17 si sale bien.
 
 **Vigilar esta semana (veta B):**
+- **Hoy jueves 17 dic, bancos centrales:** Banxico (se espera pausa en 6,25 %), BCE y Banco de Inglaterra. Tasas
+  sigue saturado: **solo exprés si alguno sorprende**, con personaje. Que Investigación de tarde lo mire.
+- **Veta A del 16 dic sin puente limpio:** choque de dos aviones en tierra en el JFK, la seguridad del metro de Nueva
+  York ([Telemundo, 16 dic 2026](https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-miercoles-16-de-diciembre-de-2026-tmvo13255142)),
+  noticias de seguridad en México (locales). «Lo más buscado en español en Google en EE. UU. en 2026» (CNN, 16 dic)
+  queda para el resumen del año si hace falta: E-7 ya cubre el Mundial.
+- *Del 16 dic:*
 - **Martes 15 dic, tercer día de caídas:** S&P 500 −1,30 % a **6.893,46**; Dow −1,62 % a **47.713,51** (borra lo que
   ganaba en 2026); Nasdaq −0,87 % a **23.106**. Causa citada: precios al productor de noviembre más altos de lo esperado.
   Oracle +~10 % tras resultados; Pfizer −4,86 % por previsiones de 2027; IPC de México −0,36 % a 68.113,19
@@ -211,7 +237,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
     genéricas); no decir que la película «fracasó» o «es mala»: hechos con fuente. No recomendar la acción de Disney.
 
 ### Mar 22 dic
-- **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no · **→ W52-06** (Semana, 16 dic)
+- **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no · **→ W52-06 (Devuelto 16 dic: sigue libre)**
   - **Por qué ahora:** con la bolsa en corrección (E-20) y el debate de la burbuja de la IA (E-6), la pregunta de la
     semana es «¿está cara o barata?». El PER (precio entre beneficio por acción) es la primera vara que usa cualquiera.
     Es el subtema de inversión que el reparto de Alain pide («empresas y cómo analizarlas con PER») y aún no hemos tocado.
@@ -240,6 +266,32 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Cuidado legal:** no comparar ni nombrar administradoras, fondos ni bancos; no decir «cámbiate»; el porcentaje
     como concepto.
 
+### Jue 24 dic
+- **E-24 · Tesla y SpaceX no se pusieron de acuerdo en cuánto valían… y las dos son de Elon Musk** · `P1` · inversión: sí · caduca: 31 dic · candidato para Alain
+  - **Por qué ahora:** el 7 dic 2026 Tesla y SpaceX dieron por terminadas sus conversaciones de fusión (un canje de
+    acciones que habría creado una empresa de unos US$3,4–3,5 billones) porque sus comités especiales no se pusieron
+    de acuerdo en la valoración; Tesla lo comunicó a la SEC. Tesla cerró ese día ≈ −10,4 % (llegó a −12 %) y SpaceX
+    ≈ −2,9 % (antes de la apertura subía); se discutía si eran ≈2,5 o ≈3 acciones de SpaceX por cada una de Tesla
+    ([Bloomberg Línea](https://www.bloomberglinea.com/negocios/tesla-y-spacex-ponen-fin-a-las-conversaciones-sobre-una-fusion-tras-no-lograr-un-acuerdo/?outputType=amp);
+    [FXStreet, 7 dic 2026](https://www.fxstreet.es/news/las-acciones-de-tesla-se-desploman-un-12-tras-fracasar-las-conversaciones-sobre-la-fusion-con-spacex-202612071513);
+    [El Periódico de la Energía](https://elperiodicodelaenergia.com/tesla-y-spacex-rompen-las-negociaciones-para-fusionarse-y-las-acciones-de-tesla-se-desploman-mas-de-un-9/);
+    [Híbridos y Eléctricos](https://www.hibridosyelectricos.com/coches/tesla-y-spacex-rompen-las-negociaciones-fracasa-el-plan-de-elon-musk-para-crear-un-gigante-de-34-billones-de-dolares_91180_102.html)).
+    El hombre más famoso de los negocios, a los dos lados de la mesa.
+  - **Puente al dinero:** cuánto vale una empresa no está escrito en ningún sitio: es lo que alguien está dispuesto a
+    pagar hoy por lo que cree que ganará mañana. Por eso dos empresas del mismo dueño no se ponen de acuerdo, y por
+    eso una acción puede caer un 10 % en un día sin que la empresa cambie nada. Qué es un canje de acciones y por qué
+    los accionistas votan.
+  - **Dato:** 7 dic 2026; ≈US$3,4–3,5 billones de valor combinado; Tesla −10,4 % al cierre (Reuters, citado) o −8,7 %
+    antes de la apertura (Bloomberg): usar «según…» y el momento; canje ≈2,5–3 acciones de SpaceX por una de Tesla
+    (versiones de prensa, «se discutía»). Lo que no se publicó (los términos exactos del desacuerdo): sin dato.
+  - **Ángulo:** «Ni el dueño sabe cuánto vale»: dos puestos del mismo vendedor que quieren juntarse, y la balanza que
+    nunca se queda quieta (contador de cuántas acciones de una por cada una de la otra). Remate: si ni con toda la
+    información se ponen de acuerdo, el precio de una acción es una opinión, no una verdad.
+  - **Cuidado legal:** no decir que Tesla o SpaceX «están caras/baratas», ni «compra/vende»; solo hechos publicados
+    («según…»), sin juzgar a Musk ni a los comités. Sin logotipos, cohetes de marca ni su cara (silueta genérica o
+    Alain). No el mismo día que E-19 (PER) ni seguido de E-21 (Nvidia), para no encadenar acciones de EE. UU.
+  - **Nochebuena:** si Decisiones ve que el 24 rinde poco, puede ir el 26–28 (caduca el 31).
+
 ## Reserva (3)
 - **E-5 · Bad Bunny, 19.500 millones de reproducciones en 2026: ¿cuánto se paga por cada una?** · `P3` · inversión: no · caduca: 31 dic · además, TIME lo nombró «icono del año» el 10 dic ([Euronews](https://es.euronews.com/2026/12/10/dario-amodei-ceo-de-anthropic-es-la-persona-del-ano-2026-de-time))
   - **Por qué ahora:** Spotify Wrapped del 2 dic 2026: Bad Bunny, el artista más escuchado del mundo por quinta vez,
@@ -267,6 +319,9 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   con nombre), no el cierre del día.
 
 ## Saturados (no encargar salvo ESCALAR)
+*17 dic: Bolsa de EE. UU. ya en 3 (W50-22, W50-23, W52-02): saturado. Interés compuesto suma W52-05 (quiz del
+millón, Aprobado): 3 → E-17 y E-18 con su ángulo propio y separados. Tarjeta suma W52-03 (cuotas a 12 meses): 3 →
+saturado hasta enero.*
 *Últimos 15 vídeos publicados, programados o aprobados (16 dic: W51-07 a W51-11 Aprobados; nada nuevo publicado).*
 - Aguinaldo / bono / paga extra · 4 (W51-04, W51-01, W50-15, W50-06)
 - Grupo de la familia o del trabajo, «Nunca, NUNCA» · 4 (W50-06, W50-14, W50-15, W50-16) — **la serie Tía Chuy
