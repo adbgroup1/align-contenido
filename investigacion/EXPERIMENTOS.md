@@ -25,6 +25,10 @@
 
 **Lo nuevo:** **W49-19 (Don Chema, 3 dic) NO se publicó en Instagram:** Metricool da ERROR porque la cuenta no cumple el requisito de seguidores de los Trial Reels (en YouTube sí salió, VZ_d1SedDac, sin dato de vistas). H15 sigue sin prueba en IG: reprogramar como reel normal y no usar más Trial Reel. Intercambio $300 (W49-17) a ≈1,5 d: **189 vistas (0,7×), 62,7 %, 10,3 s**; hormigas (W49-15) a ≈3 d: **179 (0,7×), 60,5 %**, estancado. Las dos historias en pesos de 26–30 nov en adelante no repiten el 68 %: lo que retuvo fue personaje + conflicto con cifra comparada (gimnasio, Ana y Pablo), no la moneda. H9 (contador que crece) con 1 vídeo: indicio en contra, pendiente de W49-22 (4 dic). Sigue habiendo 0 compartidos y 1 comentario fijo en todos; guardados solo con CTA de guardar. YouTube por vídeo: sin dato.
 
+### Producción 17 dic: qué pieza prueba qué (Aprobado, a la espera de Decisiones)
+- **W52-01** («La película más cara del año necesita 1.500 M $… solo para no perder», cómo gana dinero de verdad el cine, 3 secretos con candado, documental 2D + marcador de taquilla, voz Mario + productor Brian, 45,7 s, nota 7,5) → **H73** (primera prueba, RADAR #1) + H61 + H64. Mide % que pasa de 3 s, tiempo visto y comentarios con número por 1.000 vistas.
+- **W52-04** («Compró oro para dormir tranquilo», app inventada que solo baja + calendario ENE→NOV, don Tranquilino + Alain, 47,0 s, nota 7,5) → **H62** + H64 + H65. CTA: no (sin CTA). Compara % que pasa de 3 s y tiempo visto con los P1 explicativos (CETES 141).
+
 ### Producción 16 dic: qué pieza prueba qué (Aprobado, a la espera de Decisiones)
 - **W52-02** («Bajó 50 %. Subió 50 %. ¿Estás igual?», pregunta trampa SÍ/NO en pizarrón, tobogán/escalera, narra Alain, 48,8 s, nota 8,0) → **H75** + H62 + H65. Mide % que pasa de 3 s y comentarios por 1.000 vistas. **Caduca el 23 dic.**
 - **W52-05** («¿Y si mañana todos empezáramos con 1.000 $?», tres caminos + HUD de La Calcu, documental 2D, voz Brian + La Calcu, 45,0 s, nota 7,8) → **H57** (variación 2 de 2, la última hasta medir) + H38 + H62. Compara vistas a 24 h con las 1.550 de W50-20.

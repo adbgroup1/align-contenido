@@ -729,6 +729,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-17"
+  },
+  {
+   "id": "W52-04",
+   "estilo": "banco",
+   "formato": "marcador-baja-calendario",
+   "cierre": "remate",
+   "pista": "quiet-courtyard.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-17"
   }
  ]
 }
