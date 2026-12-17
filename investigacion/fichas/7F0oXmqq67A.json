@@ -1,0 +1,93 @@
+{
+ "id": "7F0oXmqq67A",
+ "url": "https://www.youtube.com/shorts/7F0oXmqq67A",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Would You Push The Button for a Billion Dollars? 💰😳 #animation #wouldyoudare",
+ "canal": "VORTEX BLOX",
+ "vistas": 23559,
+ "ratio": 302,
+ "duracion_s": 17,
+ "formato": "motion sin cara",
+ "nicho": "dilemas morales y finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta extrema sobre dinero y vidas humanas con ilustración de dos personajes animados.",
+  "tecnica": "Contraste extremo y dilema moral impactante",
+  "por_que_engancha": "Genera curiosidad inmediata y obliga a pensar qué harías tú en esa situación."
+ },
+ "segundo_gancho": "La duplicación de la cifra a 2 mil millones de dólares a mitad del video.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Entrevista animada entre dos mujeres hablando de ganar mil millones y la muerte de 2000 personas.",
+   "tecnica_visual": "Animación 2D sencilla estilo webtoon con subtítulos dinámicos de colores."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 9,
+   "que_se_ve": "Se eleva la apuesta a 2 mil millones de dólares y la reacción dubitativa de la entrevistada.",
+   "tecnica_visual": "Corte de plano y aparición de iconos animados de dinero."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 17,
+   "que_se_ve": "La entrevistada responde de forma graciosa 'yeah' mientras abajo se ve un gameplay de Roblox.",
+   "tecnica_visual": "Split-screen vertical combinando la animación superior y el juego inferior."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 3.4,
+  "comentario": "Ritmo rápido con cortes precisos al cambiar de frase y mantener la atención dividida."
+ },
+ "momento_wow": {
+  "segundo": 6,
+  "que_pasa": "La oferta sube a 2 mil millones de dólares con un efecto sonoro impactante."
+ },
+ "cierre": {
+  "tipo": "Final abrupto con humor",
+  "hace_bucle": false,
+  "cta": "Ninguna explícita, fomenta comentarios orgánicos"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa estilo meme/gaming",
+  "animacion": "Texto flotante con cambio de color palabra por palabra (verde/blanco)",
+  "subtitulos": "Centrales, destacados y con fuerte contraste"
+ },
+ "color_y_luz": "Tonos pastel apagados en la animación superior y violeta vibrante en el juego inferior.",
+ "camara_y_transiciones": [
+  "Split-screen vertical estático",
+  "Cortes directos sin transiciones complejas"
+ ],
+ "efectos": [
+  "Iconos flotantes de dinero",
+  "Efectos de sonido tipo cartoon"
+ ],
+ "graficos_y_datos": "Indicadores visuales de progreso y montos de dinero animados de forma muy simple.",
+ "sonido": {
+  "voz": "Voces sintéticas agudas y expresivas tipo doblaje de animación",
+  "musica": "Fondo instrumental rítmico y alegre",
+  "efectos_sonido": [
+   "Campanillas",
+   "Sonidos de UI"
+  ],
+  "mezcla": "Voces claras por encima de la música y efectos"
+ },
+ "que_lo_hace_premium": [
+  "Combinación de animación de personajes propia con gameplay de fondo para retener dos tipos de audiencia",
+  "Subtítulos dinámicos impecables"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Split-screen vertical con animación superior y video inferior",
+   "como_hacerlo_en_codigo": "Usar un contenedor flex column con dos divs de altura 50%, insertando el componente <Sequence> de Remotion para la animación y el video de fondo."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con colores llamativos",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con timestamps usando useCurrentFrame() para cambiar el color condicionalmente con interpolateColors."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video similar en Remotion donde un personaje animado en código responda a dilemas financieros extremos usando componentes interactivos simulados."
+}

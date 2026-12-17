@@ -1,0 +1,88 @@
+{
+ "id": "8IOvPWIWly0",
+ "url": "https://www.youtube.com/shorts/8IOvPWIWly0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Boss Gets Rich, Employee Does All the Work 💰",
+ "canal": "StickNova",
+ "vistas": 44551,
+ "ratio": 781.6,
+ "duracion_s": 11,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y desigualdad laboral",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano general de tres niveles jerárquicos corporativos con monedas cayendo y música animada.",
+  "tecnica": "Contraste visual inmediato de clases y roles corporativos mediante animación de personajes.",
+  "por_que_engancha": "Genera curiosidad y empatía instantánea con la situación de esfuerzo desigual del empleado frente al jefe."
+ },
+ "segundo_gancho": "Aparición de monedas mágicas que cambian la actitud del empleado a eufórico en el segundo 7.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Empleado exhausto girando una rueda mientras el jefe y el gerente acumulan monedas.",
+   "tecnica_visual": "Plano estático con animación cíclica de engranajes y monedas descendiendo por poleas."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 11,
+   "que_se_ve": "El empleado recibe monedas doradas, sus ojos brillan y celebra con dinero alrededor.",
+   "tecnica_visual": "Animación de partículas de monedas y cambio de expresión facial del protagonista."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 11,
+  "comentario": "Plano continuo estilo infografía animada con microanimaciones sincronizadas al ritmo musical."
+ },
+ "momento_wow": {
+  "segundo": 7,
+  "que_pasa": "Las monedas empiezan a flotar y el empleado pasa de estar estresado a tener ojos de dólar felices."
+ },
+ "cierre": {
+  "tipo": "Final abierto con bucle visual",
+  "hace_bucle": true,
+  "cta": "Sin llamada a la acción explícita textual, invita a reflexionar sobre el sistema financiero."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica corporativa minimalista",
+  "animacion": "Texto estático en etiquetas de rol (Boss, Manager, Employee)",
+  "subtitulos": "Sin subtítulos de texto hablado, narración puramente visual y musical"
+ },
+ "color_y_luz": "Paleta corporativa limpia con tonos grises y azules en oficinas, contrastando con amarillo brillante y dorado para el dinero.",
+ "camara_y_transiciones": [
+  "Plano general fijo tipo sección transversal de edificio"
+ ],
+ "efectos": [
+  "Partículas de monedas",
+  "Gotas de sudor animadas",
+  "Brillos en los ojos de los personajes"
+ ],
+ "graficos_y_datos": "Representación metafórica de jerarquía salarial mediante poleas, monedas y niveles de oficina.",
+ "sonido": {
+  "voz": "Efectos sonoros vocales caricaturizados",
+  "musica": "Musiquilla alegre tipo juego arcade clásico o de consola retro",
+  "efectos_sonido": [
+   "Sonido de monedas tintineando",
+   "Giro de engranajes metálicos"
+  ],
+  "mezcla": "Efectos y música perfectamente sincronizados con cada elemento visual que cae."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes limpio y expresivo",
+  "Sincronización impecable del audio con las animaciones de monedas",
+  "Estructura narrativa visual clara sin necesidad de texto"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Caída sincronizada de monedas mediante física o interpolación",
+   "como_hacerlo_en_codigo": "Usar interpolate en Remotion combinado con useCurrentFrame para animar la posición Y de las monedas y el giro de los engranajes con una función spring."
+  },
+  {
+   "tecnica": "Cambio de expresiones faciales de los personajes",
+   "como_hacerlo_en_codigo": "Mapear estados del personaje (triste, neutral, feliz) condicionados por el frame actual usando componentes SVG condicionales en React."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo vertical en Remotion que contraste visualmente el ahorro tradicional frente al interés compuesto con una estructura de ascensor financiero de tres pisos."
+}

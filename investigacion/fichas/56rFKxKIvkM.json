@@ -1,0 +1,100 @@
+{
+ "id": "56rFKxKIvkM",
+ "url": "https://www.youtube.com/shorts/56rFKxKIvkM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Mi tía hacía trampa en las sillas de la posada… hasta que GANÓ 🪑😂",
+ "canal": "Historias Cúbicas Roblox",
+ "vistas": 104752,
+ "ratio": 18.9,
+ "duracion_s": 16,
+ "formato": "otro",
+ "nicho": "Comedia / Animación 3D",
+ "hook": {
+  "texto_y_visual_0_3s": "Tía haciendo trampa en el juego de las sillas con un control remoto.",
+  "tecnica": "Conflicto humorístico inmediato",
+  "por_que_engancha": "Plantea una trampa cómica que genera expectativa sobre el castigo final."
+ },
+ "segundo_gancho": "La tía elimina a todos manipulando la música para ganar fácilmente.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Tía tramposa parando la música para ganarle la silla a otros.",
+   "tecnica_visual": "Plano medio con texto animado"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Elimina al abuelo y se proclama ganadora.",
+   "tecnica_visual": "Cortes rápidos de acción"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 11,
+   "que_se_ve": "Se sienta sola en la silla exigiendo su premio.",
+   "tecnica_visual": "Zoom in a personaje"
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 16,
+   "que_se_ve": "Le entregan platos sucios y basura como premio por 'llevárselo todo'.",
+   "tecnica_visual": "Aparición con rebote de objetos"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 2.2,
+  "comentario": "Edición ágil coordinada con la narración para mantener atención constante."
+ },
+ "momento_wow": {
+  "segundo": 12,
+  "que_pasa": "Giro irónico: el premio por ganar es limpiar toda la fiesta."
+ },
+ "cierre": {
+  "tipo": "Remate cómico",
+  "hace_bucle": false,
+  "cta": ""
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde negro",
+  "animacion": "Aparición por palabra clave",
+  "subtitulos": "Texto grande centrado"
+ },
+ "color_y_luz": "Paleta cálida y festiva saturada.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Zooms de énfasis"
+ ],
+ "efectos": [
+  "Pop de objetos",
+  "Efectos de impacto"
+ ],
+ "graficos_y_datos": "Icono de contador de sillas en la esquina superior izquierda.",
+ "sonido": {
+  "voz": "Locución cómica rápida",
+  "musica": "Música tradicional festiva",
+  "efectos_sonido": [
+   "Golpe seco",
+   "Pop de aparición",
+   "Detención de audio"
+  ],
+  "mezcla": "Voz principal en primer plano con efectos acentuados"
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D fluida y expresiva",
+  "Excelente sincronización de chistes visuales con audio"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador dinámico en UI",
+   "como_hacerlo_en_codigo": "Uso de useCurrentFrame para decrementar contador numérico sincronizado con audio."
+  },
+  {
+   "tecnica": "Aparición con efecto Bounce",
+   "como_hacerlo_en_codigo": "Interpolación de escala mediante spring() para entrada elástica de objetos."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar un error financiero con una historia corta animada donde la 'ventaja fácil' termina saliendo cara."
+}

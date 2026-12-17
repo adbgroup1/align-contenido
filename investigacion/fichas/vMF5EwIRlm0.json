@@ -1,0 +1,105 @@
+{
+ "id": "vMF5EwIRlm0",
+ "url": "https://www.youtube.com/shorts/vMF5EwIRlm0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "$1,000,000 Now Or A Penny That Doubles Daily? 🪙 #shorts",
+ "canal": "Which One Are You",
+ "vistas": 29534,
+ "ratio": 51.9,
+ "duracion_s": 29,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y crecimiento exponencial",
+ "hook": {
+  "texto_y_visual_0_3s": "¿Prefieres 1.000.000$ ahora o 1 céntimo duplicado cada día? Dos monigotes deciden en rojo y azul.",
+  "tecnica": "Dilema binario extremo + visualización inmediata de las opciones con botones y dinero cayendo",
+  "por_que_engancha": "Activa la curiosidad matemática y plantea un reto clásico de crecimiento exponencial de forma muy visual y rápida."
+ },
+ "segundo_gancho": "Día 10: 10 días para 5$ (burla) seguido de un 'Just wait' que anticipa el cambio de tendencia.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Dos personajes eligen entre 1 millón de dólares en efectivo y 1 céntimo.",
+   "tecnica_visual": "Texto superior grande, pantalla dividida rojo/azul, animación de caída de dinero y moneda."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 10,
+   "que_se_ve": "Días 1 a 10. El de la izquierda se ríe nadando en billetes mientras el de la derecha acumula unas pocas monedas.",
+   "tecnica_visual": "Contador de días dinámico, subtítulos de mofa ('You picked one cent?!', '10 days for $5?!')."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 20,
+   "que_se_ve": "Días 11 a 24. La pila de monedas empieza a crecer exponencialmente y el monigote gris empieza a preocuparse.",
+   "tecnica_visual": "Cámara hace zoom out para mostrar cómo crece la montaña de monedas; expresiones faciales de sorpresa."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 29,
+   "que_se_ve": "Días 25 a 30. La pila de monedas supera el millón de dólares, el gris entra en pánico y el blanco festeja encima de su fortuna.",
+   "tecnica_visual": "Lluvia de monedas doradas, explosión de confeti/brillos azules, final con pregunta al espectador."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 15,
+  "segundos_por_plano_medio": 1.9,
+  "comentario": "El ritmo se acelera conforme avanzan los días, saltando de 1 en 1 a incrementos de varios días para mantener la tensión."
+ },
+ "momento_wow": {
+  "segundo": 22,
+  "que_pasa": "El día 28 la pila del céntimo duplicado supera oficialmente el millón de dólares ($1,342,177)."
+ },
+ "cierre": {
+  "tipo": "Pregunta interactiva + Bucle",
+  "hace_bucle": true,
+  "cta": "¿Cuál elegirías tú?"
+ },
+ "tipografia": {
+  "estilo": "Impact/Sans-serif gruesa con borde negro y sombra para máxima legibilidad sobre cualquier fondo",
+  "animacion": "Aparición tipo pop-up con ligera escala y vibración en palabras clave",
+  "subtitulos": "Dinámicos, centrados, resaltando palabras clave en amarillo"
+ },
+ "color_y_luz": "Contraste fuerte entre rojo (dinero rápido/estancado) y azul vibrante (crecimiento exponencial/éxito final), con iluminación cenital sobre los personajes.",
+ "camara_y_transiciones": [
+  "Split screen inicial",
+  "Zoom out gradual conforme crece la montaña de monedas",
+  "Cortes directos sincronizados con los efectos de sonido"
+ ],
+ "efectos": [
+  "Lluvia de billetes verdes",
+  "Lluvia de monedas doradas",
+  "Partículas de brillo y destellos en el clímax",
+  "Burbujas de texto tipo cómic"
+ ],
+ "graficos_y_datos": "Contador de días en la parte superior ('DAY X') y contadores de dinero que se actualizan de forma realista según la progresión matemática.",
+ "sonido": {
+  "voz": "Efectos de voz estilo caricatura (risas, murmullos, gritos)",
+  "musica": "Pista de ritmo electrónico ascendente y tensional que acelera el tempo",
+  "efectos_sonido": [
+   "Ding de monedas",
+   "Whoosh en cada salto de día",
+   "Risas burlonas",
+   "Grito de desesperación final"
+  ],
+  "mezcla": "Efectos de sonido muy presentes y sincronizados al milisegundo con las acciones visuales"
+ },
+ "que_lo_hace_premium": [
+  "Animación fluida de los monigotes con rigging expresivo",
+  "Sincronización perfecta entre la matemática real y la animación visual de las pilas de dinero",
+  "Diseño sonoro muy rico que guía la emoción del espectador en cada día"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador numérico exponencial sincronizado con días",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() para calcular Math.pow(2, day) * 0.01 y formatearlo como moneda con Intl.NumberFormat dentro de un componente interpolado."
+  },
+  {
+   "tecnica": "Escalado de pila de objetos (monedas/billetes)",
+   "como_hacerlo_en_codigo": "Mapear la altura del div o contenedor 3D/2D usando interpolate() en función del valor del día para que la montaña crezca de manera fluida y proporcional."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo en Remotion donde se compare el interés simple frente al interés compuesto usando cubos 3D apilados en tiempo real según la inversión del usuario."
+}

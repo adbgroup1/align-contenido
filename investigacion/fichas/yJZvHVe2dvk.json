@@ -1,0 +1,121 @@
+{
+ "id": "yJZvHVe2dvk",
+ "url": "https://www.youtube.com/shorts/yJZvHVe2dvk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Why Does Coca-Cola Pay Warren Buffett's Company $2.3 Million a Day?",
+ "canal": "Inside The Margin",
+ "vistas": 266465,
+ "ratio": 218.4,
+ "duracion_s": 162,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas e Inversión",
+ "hook": {
+  "texto_y_visual_0_3s": "'WHO PAYS WHOM?' Lata de Coca-Cola enviando monedas a Berkshire Hathaway con la cifra '$2.3M a day'.",
+  "tecnica": "Pregunta intrigante + dato financiero extremo.",
+  "por_que_engancha": "Enfrenta dos marcas gigantes con un pago diario descomunal, generando curiosidad sobre el mecanismo."
+ },
+ "segundo_gancho": "Aclara que Berkshire no ha comprado acciones de Coca-Cola desde 1994 y aun así cobra cheques cada vez mayores.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 12,
+   "que_se_ve": "Introducción de los pagos diarios ($2.3M) y anuales ($848M) recibidos en 4 cheques gigantes.",
+   "tecnica_visual": "Contador de dinero animado y lluvia de monedas 3D/2D."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 36,
+   "que_se_ve": "Descarte de teorías (sin servicios/asesoría) e historial de compras congelado desde 1994.",
+   "tecnica_visual": "Iconos con marcas 'X' rojas y línea temporal de compras."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 60,
+   "que_se_ve": "Origen en 1988 tras el crash bursátil, compra secreta con permiso de la SEC hasta acumular 400M de acciones por $1.3B.",
+   "tecnica_visual": "Gráfico de línea descendente (crash) y candado SEC animado."
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 90,
+   "que_se_ve": "Desglose matemático: $0.53 por acción trimestral = $212M cada 3 meses.",
+   "tecnica_visual": "Ecuación matemática en pantalla con tipografía brillante."
+  },
+  {
+   "desde_s": 90,
+   "hasta_s": 130,
+   "que_se_ve": "Evolución de dividendos (1994 a 2026) y concepto 'Yield on Cost' (65% de retorno anual sobre inversión inicial).",
+   "tecnica_visual": "Gráfico de barras progresivo y indicador circular de porcentaje."
+  },
+  {
+   "desde_s": 130,
+   "hasta_s": 152,
+   "que_se_ve": "Modelo de negocio de Coca-Cola (embotelladores asumen costes, Coca-Cola vende concentrado con 30% margen).",
+   "tecnica_visual": "Diagrama de flujo con fábricas, camiones y gráfico de queso."
+  },
+  {
+   "desde_s": 152,
+   "hasta_s": 162,
+   "que_se_ve": "Comparativa de invertir $1.3B hoy vs 1994. Lección final: el tiempo le gana al trading.",
+   "tecnica_visual": "Gráfico comparativo de dos barras y reloj de arena."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 38,
+  "segundos_por_plano_medio": 4.2,
+  "comentario": "Ritmo fluido constante, apoyado en la voz narrativa sin pausas largas, manteniendo flujo visual con transiciones de datos."
+ },
+ "momento_wow": {
+  "segundo": 135,
+  "que_pasa": "Explicación del 'Yield on Cost': Berkshire recupera el 65% de su inversión inicial en efectivo cada año."
+ },
+ "cierre": {
+  "tipo": "Lección de valor + CTA",
+  "hace_bucle": false,
+  "cta": "Más desgloses en el canal @InsideTheMarginFinance"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra bold (estilo Impact/Montserrat Heavy) en amarillo, verde y blanco.",
+  "animacion": "Resaltado por palabra/frase con pop-in ligero.",
+  "subtitulos": "Centrados en parte inferior/media con alto contraste."
+ },
+ "color_y_luz": "Fondo degradado púrpura a azul marino con elementos financieros neón en verde ($) y naranja.",
+ "camara_y_transiciones": [
+  "Desplazamiento vertical de elementos",
+  "Zooms in suaves al destacar gráficos",
+  "Fade out ligero entre bloques temáticos"
+ ],
+ "efectos": [
+  "Lluvia de monedas y partículas brillantes",
+  "Contadores de números acelerados",
+  "Iconografía financiera iluminada"
+ ],
+ "graficos_y_datos": "Gráficos de barras en crecimiento, diagramas de pastel para margen operativo y comparativas numéricas claras.",
+ "sonido": {
+  "voz": "Masculina en inglés, tono documental, pausado y seguro.",
+  "musica": "Synthwave/Ambient electrónico de fondo sobrio.",
+  "efectos_sonido": [
+   "Woosh de transición",
+   "Sonido de monedas cayendo",
+   "Pop al aparecer texto"
+  ],
+  "mezcla": "Voz prominente al frente, música baja en fondo."
+ },
+ "que_lo_hace_premium": [
+  "Diseño vectorial impecable y coherencia cromática",
+  "Visualización simplificada de conceptos financieros complejos",
+  "Animación de datos extremadamente fluida"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de números animado",
+   "como_hacerlo_en_codigo": "Usar `useCurrentFrame()` e `interpolate(frame, [0, 30], [valorInicial, valorFinal], {extrapolateRight: 'clamp'})` formateado con Intl.NumberFormat."
+  },
+  {
+   "tecnica": "Gráfico de barras escalonado",
+   "como_hacerlo_en_codigo": "Mapear array de datos aplicando un delay `spring({frame: frame - index * 5, fps})` al alto de cada barra."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el poder del interés compuesto o la rentabilidad por dividendo de una empresa hispana usando la misma estructura de barras e historia paso a paso."
+}

@@ -1,0 +1,108 @@
+{
+ "id": "6q7dXQIL1MM",
+ "url": "https://www.youtube.com/shorts/6q7dXQIL1MM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "How Dollar Stores Make Money Selling Everything for $1",
+ "canal": "QuirkTales",
+ "vistas": 28055,
+ "ratio": 412.6,
+ "duracion_s": 50,
+ "formato": "motion sin cara",
+ "nicho": "negocios y economía",
+ "hook": {
+  "texto_y_visual_0_3s": "El personaje muestra una caja de cereal a $1 en una tienda de dólar.",
+  "tecnica": "Planteamiento directo de premisa de negocio",
+  "por_que_engancha": "Genera curiosidad inmediata sobre la viabilidad de vender todo a un dólar."
+ },
+ "segundo_gancho": "Aparece la factura de $2 del proveedor, generando un conflicto de margen de beneficio.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Explicación del modelo de tienda de dólar y problema de costes de proveedor.",
+   "tecnica_visual": "Animación 2D con overlay de texto e invoice flotante."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 15,
+   "que_se_ve": "Petición a fábrica de cajas más pequeñas y comparación con supermercados.",
+   "tecnica_visual": "Tránsito de personaje a cinta transportadora industrial."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 28,
+   "que_se_ve": "Mudanza a pueblo remoto y construcción masiva de tiendas económicas.",
+   "tecnica_visual": "Mapa en perspectiva con crecimiento de tiendas a lo largo de la carretera."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 41,
+   "que_se_ve": "Incremento de costes, cambio silencioso de precios a $1.25 y estantes de $5.",
+   "tecnica_visual": "Animación de subida de precios y adición de pasillos nuevos."
+  },
+  {
+   "desde_s": 41,
+   "hasta_s": 50,
+   "que_se_ve": "Incorporación de productos variados y felicitación final del negocio.",
+   "tecnica_visual": "Plano general de tienda llena con personajes sonrientes."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4.1,
+  "comentario": "Ritmo ágil y constante sincronizado con la narración sin pausas."
+ },
+ "momento_wow": {
+  "segundo": 29,
+  "que_pasa": "Transición rápida mostrando la multiplicación de tiendas en hilera por la autopista."
+ },
+ "cierre": {
+  "tipo": "resumen satisfactorio",
+  "hace_bucle": false,
+  "cta": "ninguna"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif moderna y en negrita",
+  "animacion": "Aparición palabra por palabra tipo karaoke",
+  "subtitulos": "Texto blanco con fondo negro centrado abajo"
+ },
+ "color_y_luz": "Paleta saturada y brillante estilo dibujo animado, alta visibilidad.",
+ "camara_y_transiciones": [
+  "Panorámica lateral continua",
+  "Cortes directos de escena",
+  "Zoom de alejamiento para perspectiva"
+ ],
+ "efectos": [
+  "Pop-up de elementos de texto",
+  "Líneas de movimiento estilo cómic",
+  "Ilustración vectorial dinámica"
+ ],
+ "graficos_y_datos": "Facturas simuladas, precios destacados en carteles gráficos y etiquetas.",
+ "sonido": {
+  "voz": "Voz masculina en inglés rápida y expresiva",
+  "musica": "Fondo instrumental rítmico de bajo volumen",
+  "efectos_sonido": [
+   "Pop al aparecer precios",
+   "Cash register / caja registradora"
+  ],
+  "mezcla": "Voz principal priorizada al 100% sobre la música"
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes y assets coherente",
+  "Narrativa clara simplificando economía compleja",
+  "Sincronización impecable de audio y elementos en pantalla"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Autopista infinita con tiendas repetidas",
+   "como_hacerlo_en_codigo": "Usar un bucle de componentes posicionados con interpolate() según el frame actual sobre el eje Z/Y."
+  },
+  {
+   "tecnica": "Efecto de cambio de cartel de precio",
+   "como_hacerlo_en_codigo": "Animar propiedad de rotación/traducción del rodillo sobre el texto con spring() de Remotion."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el modelo de negocio de las tarjetas de crédito o interés compuesto usando stick figures y cambios de escala de moneda."
+}

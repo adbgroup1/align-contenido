@@ -1,0 +1,115 @@
+{
+ "id": "ZNHgRgu_d4E",
+ "url": "https://www.youtube.com/shorts/ZNHgRgu_d4E",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Ek Dukaan, 3 Dhandhe = ₹90,000 🤯 #shorts",
+ "canal": "Stixio",
+ "vistas": 341635,
+ "ratio": 165.8,
+ "duracion_s": 87,
+ "formato": "motion sin cara",
+ "nicho": "Emprendimiento y modelos de negocio",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano de la tienda en calle principal con texto sobre el alquiler más caro (35,000/mes).",
+  "tecnica": "Planteamiento de paradoja financiera inicial.",
+  "por_que_engancha": "Genera curiosidad sobre cómo ganar dinero alquilando un local caro sin vender productos propios."
+ },
+ "segundo_gancho": "La burla de los vecinos y el dilema de pagar 35k sin inventario.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 12,
+   "que_se_ve": "Presentación del local caro y la idea de no poner inventario.",
+   "tecnica_visual": "Zoom in a la tienda y animación 2D de personajes tipo stickman."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 30,
+   "que_se_ve": "Identificación de 3 vendedores ambulantes (desayuno, almuerzo, noche) y sus horarios.",
+   "tecnica_visual": "Desplazamiento lateral de cámara mostrando cada puesto callejero."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 44,
+   "que_se_ve": "Firma de contrato, adecuación con casilleros y división del alquiler en 3 turnos.",
+   "tecnica_visual": "Gráficos flotantes con cifras de ingresos por turno."
+  },
+  {
+   "desde_s": 44,
+   "hasta_s": 57,
+   "que_se_ve": "Aparición de problemas (limpieza, luz) y actualización de reglas del local.",
+   "tecnica_visual": "Iconos de conflicto y cambios de expresión en los personajes."
+  },
+  {
+   "desde_s": 57,
+   "hasta_s": 76,
+   "que_se_ve": "Inclusión de servicios extra (limpieza, nevera, empaque) cobrando una tarifa diaria.",
+   "tecnica_visual": "Pop-ups de billetes y desglose numérico en pantalla."
+  },
+  {
+   "desde_s": 76,
+   "hasta_s": 87,
+   "que_se_ve": "Cálculo del beneficio neto final y escalado a 3 locales.",
+   "tecnica_visual": "Calculadora gráfica animada y resumen monetario."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 2.7,
+  "comentario": "Ritmo constante apoyado en narrativa tipo voz en off que mantiene la atención."
+ },
+ "momento_wow": {
+  "segundo": 76,
+  "que_pasa": "Desglose matemático donde se demuestra cómo gana 30,000 netos sin vender productos."
+ },
+ "cierre": {
+  "tipo": "Lección de negocio / Conclusión analítica",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito, enfocado en retención por valor educativo."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde blanco y sombra.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Subtítulos amarillos y blancos en la parte inferior."
+ },
+ "color_y_luz": "Paleta plana de ilustración 2D, tonos amarillos y rojos de alta saturación para captar atención.",
+ "camara_y_transiciones": [
+  "Zooms rápidos hacia el rostro o cartel",
+  "Panorámicas horizontales a lo largo de la calle",
+  "Cortes directos entre escenas"
+ ],
+ "efectos": [
+  "Pop-up de números y texto",
+  "Iconos flotantes de enfado/dinero",
+  "Transiciones de cartelera"
+ ],
+ "graficos_y_datos": "Cifras financieras flotantes (35k, 47k, 30k) resaltadas en cajas de color.",
+ "sonido": {
+  "voz": "Voz en off en hindi rápida, expresiva y enérgica.",
+  "musica": "Fondo instrumental rítmico de ritmo moderado.",
+  "efectos_sonido": [
+   "Swoosh de transición",
+   "Sonido de caja registradora/dinero",
+   "Pop de elementos visuales"
+  ],
+  "mezcla": "Voz prominente sobre la música de fondo."
+ },
+ "que_lo_hace_premium": [
+  "Animación fluida de personajes y escenarios",
+  "Excelente sincronización de datos numéricos con la voz",
+  "Estructura narrativa muy clara de problema-solución-escalabilidad"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de ingresos dinámico",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion para animar números de 0 a la cifra deseada combinando useCurrentFrame()."
+  },
+  {
+   "tecnica": "Aparición tipo Pop-up con rebote",
+   "como_hacerlo_en_codigo": "Aplicar spring() en la propiedad scale del elemento visual con damping bajo para efecto de rebote."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar un modelo de negocio de subarriendo o 'Cloud Kitchen' adaptado al público hispanohablante usando animación 2D y desgloses financieros en pantalla."
+}

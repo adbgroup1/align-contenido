@@ -1,0 +1,94 @@
+{
+ "id": "PHpOcuXxUqs",
+ "url": "https://www.youtube.com/shorts/PHpOcuXxUqs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "¿Qué pasaría si fueras una piñata? 🪅💀",
+ "canal": "Danonin",
+ "vistas": 12458,
+ "ratio": 78.8,
+ "duracion_s": 7.5,
+ "formato": "motion sin cara",
+ "nicho": "Animación / Entretenimiento / Curiosidades",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje 3D piñata colgado. Texto: '¿Qué pasaría si fueras una piñata?'",
+  "tecnica": "Pregunta hipotética absurda en 3D",
+  "por_que_engancha": "Genera curiosidad inmediata por la premisa cómica y el diseño visual dinámico."
+ },
+ "segundo_gancho": "Día 1: Te invitan a una posada.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 1.8,
+   "que_se_ve": "Personaje vestido de piñata balanceándose.",
+   "tecnica_visual": "Animación 3D de personaje con física de movimiento."
+  },
+  {
+   "desde_s": 1.8,
+   "hasta_s": 4.2,
+   "que_se_ve": "Abuela con venda le pega al personaje; explotan caramelos y aparece 'Muerto'.",
+   "tecnica_visual": "Corte rápido, simulación de partículas y texto emergente."
+  },
+  {
+   "desde_s": 4.2,
+   "hasta_s": 7.5,
+   "que_se_ve": "El personaje reaparece y se transforma en mosquito llamando a seguir la cuenta.",
+   "tecnica_visual": "Reemplazo de modelo 3D y llamado a la acción."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ultra rápido y cómico, adaptado a retención extrema."
+ },
+ "momento_wow": {
+  "segundo": 3.8,
+  "que_pasa": "La piñata explota liberando caramelos 3D y mostrando el cartel 'Muerto'."
+ },
+ "cierre": {
+  "tipo": "CTA directo con cliffhanger",
+  "hace_bucle": false,
+  "cta": "Sígueme mañana serás un mosquito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde negro y sombra contrastante",
+  "animacion": "Aparición tipo pop por palabra",
+  "subtitulos": "Ubicados al centro y abajo con palabras resaltadas"
+ },
+ "color_y_luz": "Paleta saturada y festiva con iluminación plana 3D de alta visibilidad.",
+ "camara_y_transiciones": [
+  "Cámara frontal fija",
+  "Transición por corte directo entre poses"
+ ],
+ "efectos": [
+  "Emisor de partículas (dulces 3D)",
+  "Efecto de escala 'pop' en textos"
+ ],
+ "graficos_y_datos": "Modelado 3D estilo cartoon sin elementos de datos complejos.",
+ "sonido": {
+  "voz": "Voz de IA neutra, clara y acelerada",
+  "musica": "Tema festivo sutil de fondo",
+  "efectos_sonido": [
+   "Golpe de palo",
+   "Explosión/Disparo de caramelos"
+  ],
+  "mezcla": "Voz sobresaliente con efectos puntuales para enfatizar la comedia"
+ },
+ "que_lo_hace_premium": [
+  "Renderizado 3D fluido",
+  "Física de partículas bien integrada",
+  "Ritmo sin silencios ni pausas muertas"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Explosión de partículas (dulces/monedas)",
+   "como_hacerlo_en_codigo": "Renderizar componentes en Canvas 2D/Three.js actualizando posición X/Y/Z con gravedad y velocidad aleatoria usando `useCurrentFrame()`."
+  },
+  {
+   "tecnica": "Subtítulos Dinámicos Pop",
+   "como_hacerlo_en_codigo": "Animar `scale` de 0 a 1 usando `spring({ frame, fps, config: { damping: 12 } })` sincronizado con el timestamp del audio."
+  }
+ ],
+ "idea_para_ALIGN": "¿Qué pasaría si tu tarjeta de crédito fuera una piñata? Día 1: Pagas solo el mínimo (explotan billetes quemados/intereses). Sígueme para salvar tu dinero."
+}

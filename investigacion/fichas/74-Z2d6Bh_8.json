@@ -1,0 +1,96 @@
+{
+ "id": "74-Z2d6Bh_8",
+ "url": "https://www.youtube.com/shorts/74-Z2d6Bh_8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Don't Miss This Money Puzzle! 💸🧠 #brainchallenge #shorts",
+ "canal": "Fast by pixush ",
+ "vistas": 27553,
+ "ratio": 14,
+ "duracion_s": 35,
+ "formato": "motion sin cara",
+ "nicho": "Acertijos de lógica y finanzas",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande 'SAHI JAWAB?' con un stickman animado y signos de interrogación flotando.",
+  "tecnica": "Desafío directo al intelecto del espectador.",
+  "por_que_engancha": "Establece una apuesta personal: si aciertas, eres inteligente. Esto activa el sesgo de confirmación."
+ },
+ "segundo_gancho": "Promesa de un 'twist' financiero que hace que el espectador se quede para no ser engañado.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Stickman con bombilla encendiéndose.",
+   "tecnica_visual": "Animación de personaje tipo 'stick figure' con expresiones dinámicas."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 11,
+   "que_se_ve": "Señal de STOP roja y moneda de oro.",
+   "tecnica_visual": "Cambio de paleta de colores a rojo para crear urgencia."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 35,
+   "que_se_ve": "Escenario de tienda, billetes y elementos de interfaz de usuario.",
+   "tecnica_visual": "Storytelling visual con iconos simples y texto legible."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.9,
+  "comentario": "Ritmo rápido, cada 2-3 segundos hay un cambio visual o de texto para mantener la retención."
+ },
+ "momento_wow": {
+  "segundo": 26,
+  "que_pasa": "El planteamiento del problema matemático que parece simple pero confunde al usuario."
+ },
+ "cierre": {
+  "tipo": "Interactivo",
+  "hace_bucle": true,
+  "cta": "Comenta tu respuesta"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, alta legibilidad.",
+  "animacion": "Aparición tipo 'pop-in' sincronizada con la voz.",
+  "subtitulos": "Dinámicos, cambian de color según la importancia de la palabra."
+ },
+ "color_y_luz": "Fondo azul oscuro espacial con acentos neón (amarillo, blanco, rojo).",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom sutil en elementos clave"
+ ],
+ "efectos": [
+  "Brillo (glow) en iconos",
+  "Partículas flotantes",
+  "Efecto de sonido de 'ding' al acertar"
+ ],
+ "graficos_y_datos": "Iconografía minimalista (tienda, moneda, billetes) que facilita la comprensión rápida.",
+ "sonido": {
+  "voz": "Voz en off masculina, enérgica y desafiante.",
+  "musica": "Beat electrónico de suspenso con ritmo constante.",
+  "efectos_sonido": [
+   "Sonido de moneda",
+   "Sonido de 'stop'",
+   "Sonido de escritura"
+  ],
+  "mezcla": "Voz clara sobre música de fondo con compresión alta."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta entre audio y texto",
+  "Estética visual coherente (stickman)",
+  "Gamificación del contenido"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de texto con Spring",
+   "como_hacerlo_en_codigo": "Usar 'spring' de 'remotion' para animar la escala y opacidad de los subtítulos al ritmo del audio."
+  },
+  {
+   "tecnica": "Gestión de estado para el stickman",
+   "como_hacerlo_en_codigo": "Crear un componente 'Stickman' que acepte props de 'pose' (pensando, señalando, parado) para cambiar dinámicamente."
+  }
+ ],
+ "idea_para_ALIGN": "Utilizar el mismo formato de stickman pero para explicar conceptos de inversión (ej: interés compuesto) mediante una analogía de 'crecimiento de una planta' en lugar de una tienda."
+}

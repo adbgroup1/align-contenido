@@ -1,0 +1,121 @@
+{
+ "id": "vs7fgg8Utqw",
+ "url": "https://www.youtube.com/shorts/vs7fgg8Utqw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Gold Is Down 32%. Time to Buy? #shorts",
+ "canal": "Pakistan Decoded",
+ "vistas": 112009,
+ "ratio": 7.4,
+ "duracion_s": 211,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / oro",
+ "hook": {
+  "texto_y_visual_0_3s": "El oro baja un 32% desde máximos históricos mientras se muestran lingotes dorados y un gráfico gigante con números rojos.",
+  "tecnica": "Shock visual con gran porcentaje en negativo + revelación de caída abrupta.",
+  "por_que_engancha": "Atrapa inmediatamente la atención por la contradicción de que un activo seguro sufra una caída tan severa."
+ },
+ "secondo_gancho": "Aparece un rótulo con '¿Es buen momento para comprar oro?' justo cuando se discuten precios en Pakistán.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Lingotes de oro y porcentaje gigante -32% en rojo.",
+   "tecnica_visual": "Texto dinámico con tipografía gruesa y fondo de cuadrícula estilo financiero."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 12,
+   "que_se_ve": "Gráficos de precio por onza con barras amarillas y rojas comparando enero de 2026 vs noviembre de 2026.",
+   "tecnica_visual": "Barras estadísticas animadas progresivamente con números resaltados."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 27,
+   "que_se_ve": "Joyería en Pakistán y precios por tola con caídas masivas en rupias.",
+   "tecnica_visual": "Imágenes de archivo de mercados locales mezcladas con comparativas de precios tabulares."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 56,
+   "que_se_ve": "Datos del World Gold Council mostrando compras récord de bancos centrales y ETFs.",
+   "tecnica_visual": "Captura estilo documento oficial con recuadros resaltados en amarillo y verde."
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 115,
+   "que_se_ve": "Las 3 razones de la caída del oro explicadas con gráficos de línea ascendente y descendente.",
+   "tecnica_visual": "Gráficos de tendencia temporal con anotaciones claras en estilo de pizarra financiera."
+  },
+  {
+   "desde_s": 115,
+   "hasta_s": 151,
+   "que_se_ve": "Mención a los mayores IPOs (SpaceX) y subidas de tipos de la Fed en EE. UU.",
+   "tecnica_visual": "Recortes de noticias de medios como Reuters y Bloomberg simulados con tipografía limpia."
+  },
+  {
+   "desde_s": 151,
+   "hasta_s": 211,
+   "que_se_ve": "Cita histórica de J.P. Morgan, conclusión de corto vs largo plazo y llamada a la acción final.",
+   "tecnica_visual": "Cita en tarjeta minimalista con marca corporativa verde y cierre de loop."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Ritmo dinámico y constante, con transiciones rápidas en cada cambio de argumento o dato estadístico."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "Se revela el giro argumental: el oro cae, pero los bancos centrales están comprando agresivamente más que nunca."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción con invitación a seguir la cuenta.",
+  "hace_bucle": true,
+  "cta": "Sigue a Pakistan Decoded para más historias sobre dinero."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa en titulares, combinada con números en negrita y fuente tipo máquina de escribir para subtítulos secundarios.",
+  "animacion": "Aparición tipo pop-in y desplazamiento vertical rápido sincronizado con la locución.",
+  "subtitulos": "Dinámicos, centrados, con palabras clave resaltadas en color amarillo o rojo según el contexto."
+ },
+ "color_y_luz": "Paleta basada en blanco hueso con cuadrícula fina (estilo papel milimetrado), acentuada con verde corporativo, rojo advertencia y amarillo oro.",
+ "camara_y_transiciones": [
+  "Zoom in y zoom out sutiles en imágenes fijas",
+  "Transiciones de corte directo y deslizamiento lateral de gráficos",
+  "Efecto parallax en gráficos estadísticos"
+ ],
+ "efectos": [
+  "Destellos sutiles en los lingotes de oro",
+  "Sombras proyectadas en tarjetas de datos",
+  "Subrayado animado en textos clave"
+ ],
+ "graficos_y_datos": "Gráficos de barras comparativas, gráficos de líneas de evolución de precios, tarjetas de cotización financiera estilo Bloomberg y recortes de notas de prensa simulados.",
+ "sonido": {
+  "voz": "Locución masculina en urdu con tono profesional, claro y seguro, con excelente dicción.",
+  "musica": "Pista de fondo instrumental de tipo lo-fi corporativo con ritmo sutil que genera tensión y curiosidad.",
+  "efectos_sonido": [
+   "Whooshes en cada cambio de pantalla",
+   "Clicks digitales al revelar números",
+   "Campanilla suave en momentos clave"
+  ],
+  "mezcla": "Voz principal alta y clara, efectos de sonido a volumen medio y música de fondo controlada para no enmascarar la locución."
+ },
+ "que_lo_hace_premium": [
+  "Uso impecable de gráficos de datos animados con estética financiera pulida.",
+  "Coherencia visual estricta basada en papel milimetrado y paleta de 3 colores.",
+  "Estructura narrativa sólida que transforma un dato simple en una investigación compleja y atractiva."
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico de líneas animado por puntos clave con coordenadas temporales",
+   "como_como_hacerlo_en_codigo": "Usar Interpolate de Remotion para animar la propiedad 'strokeDashoffset' de un path SVG conectando nodos de coordenadas X/Y basados en los años y precios."
+  },
+  {
+   "tecnica": "Tarjetas de datos flotantes con aparición escalonada (stagger)",
+   "como_hacerlo_en_codigo": "Aplicar spring() combinado con useCurrentFrame() para retrasar la aparición de cada tarjeta de estadística según su índice en el array de datos."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en código para ALIGN que explique la fluctuación del precio del bitcóin o las tecnológicas usando la misma estructura de 3 razones y gráficos de papel milimetrado."
+}

@@ -100,6 +100,32 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 17 dic (Investigación, ronda nocturna: 25 fichas de Gemini)
+- **H77 · «¿Es negocio vender…?» con la libreta de cuentas:** un P1/P3 que abre con **la cifra de arranque en grande sobre el
+  producto** («9.685 para arrancar»), hace la cuenta en una **libreta o papel cuadriculado con ticket que suma** y remata con un
+  **giro de margen** («el mismo kilo vendido en tacos deja casi el doble») retiene (tiempo visto) y se guarda más que nuestros P1
+  explicativos (CETES 141). Fuera, **en español y con canal pequeño**: Más allá del Dinero (9,7 mil subs) carnitas **459 mil (r 47)**
+  (`DQEEakvIYF8`), pozole **277 mil (r 29)** (`otPdHULlGQI`), pollos asados **280 mil** (`V7U_VU_c8WA`, 16 dic), y sin ficha tacos
+  al pastor 210 mil y hamburguesas 141 mil: **5 vídeos seguidos por encima de 140 mil**; El Numerito ya lo copia (`z_9rlrM28kM`,
+  r 37); en hindi, Stixio «una tienda, 3 negocios» **342 mil (r 166)** (`ZNHgRgu_d4E`). Todo visto por Gemini. **Probar:** «¿Es
+  negocio vender tamales en diciembre?» (o ponche, o rosca de Reyes del 6 ene), 35–50 s, estilo `pizarra` en variante libreta
+  (técnica 24), cifras «de ejemplo» en pantalla salvo fuente, giro de margen en la pieza 7 y cierre «¿en tu ciudad a cuánto
+  está?» (comentarios). Métrica: tiempo medio visto, guardados y comentarios por 1.000 vistas. Si gana, serie sin «parte N» (la
+  rosca, el puesto de elotes, el café de especialidad) y versión de empresa grande para el 60 % de inversión (Alain: «cómo gana
+  dinero una empresa»). Cruza con H73/H74. RADAR #2. **Legal:** negocio genérico, sin marcas; nunca «pon este negocio».
+- **Refuerzo H75 (pregunta trampa) y del dilema de dos opciones (RADAR #5):** el centavo que se duplica contra el millón
+  (`vMF5EwIRlm0`, r 52: «día 10: 5 $… espera», el día 28 supera el millón; cierre «¿cuál elegirías?» con bucle) es interés
+  compuesto puro contado como dilema; más «1 M o 10 $ cada vez que te molesta» (`LxtQPPJl9ec`, r 333), el botón de los mil millones
+  (`7F0oXmqq67A`, r 302) y «trabajo contra negocio» **16,6 M** (`jrdV4d0hoes`, sin voz). El dilema con cifra que crece pasa de 13 a
+  17 cuentas y entra en el top 10. Para W52-02 y lo siguiente: **el «espera…» a mitad (el lado que parece perder) es el bucle abierto**.
+- **Refuerzo H76 (fechas que avanzan con el personaje que crece):** «¿y si hubieras crecido esperando GTA 6?» (`OO4Mmni3FHA`,
+  **r 844**, 125 mil): 13 años como cronología de vida, año a año, y bucle final. Ya son 2 cuentas (con `_G3qCYSvbME`) y el patrón
+  entra en el radar (#10). Para ALIGN: «Si hubieras puesto 10 dólares al mes desde que salió GTA 5» (2013→2026, cifra con fuente).
+- **Refuerzo H73/H74 (cómo gana dinero X, RADAR #1):** +4 cuentas nuevas G (y QuirkTales otra vez): el autolavado (`H6tldtF3QuA`, **r 719**: «el lavado no es el
+  negocio», las suscripciones), la tienda de todo a 1 $ (`6q7dXQIL1MM`, r 413), la lata gigante a 99 ¢ (`K8OF1YBfSGY`, r 530), Coca-Cola
+  que paga 2,3 M$ al día a Berkshire (`yJZvHVe2dvk`, **266 mil, r 218**: *yield on cost*, dividendos que crecen sin comprar más) y
+  la tienda que gana sin vender (`ZNHgRgu_d4E`). **Coca-Cola/Berkshire es el puente a inversión que faltaba** (dividendos, P1 de Alain).
+
 ### Abiertas el 16 dic (Semana, W52 tanda 1)
 - **H75 · La pregunta trampa de cálculo en el gancho:** un P1 que abre con una pregunta de respuesta «obvia» y falsa
   («−50 % y luego +50 %: ¿vuelves a 100?», botones SÍ/NO en pantalla) retiene (% que pasa de 3 s) y saca más comentarios por

@@ -156,6 +156,20 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
 - **La línea grosera citable** (OD1QQ6sOfvI, 156 mil, 3,9 % de likes): los comentarios top repiten el remate
   («Resumen: ALV»). Para nosotros, sin groserías fuertes: una línea final corta y citable.
 
+### Aprendido en la ronda del 17 dic, noche (25 fichas, **las 25 vistas por Gemini**)
+- **La posada como sketch exprés de 16–19 s con giro irónico** (Historias Cúbicas, 3D tipo bloques, 3 vídeos de 72 a 161 mil:
+  `RU_yBrd12Rs` «cobró 500 a todo el edificio… y se le olvidó pagar a ella», `56rFKxKIvkM` la tía que gana las sillas y el premio es
+  limpiar, `MTX37uY9Bzs` las cubetas que apartan la calle y el repartidor de 200 tamales que usa el mismo pretexto). Mecanismo:
+  **personaje tipo (la organizadora, la tía tramposa, la vecina de las cubetas) + su truco se le vuelve en contra**. Doblaje
+  multi-voz con acento latino, 1,6–2,2 s por plano, cierre «¿VÁLIDO O NO?». Para ALIGN: «La que organiza la tanda de la posada
+  y es la única que no ha pagado» (P4, cifras de ejemplo).
+- **«¿Qué pasaría si fueras una piñata?»** (`PHpOcuXxUqs`, r 79, 7,5 s): «Día 1…» y el final «mañana serás un mosquito» como
+  promesa de serie. Para ALIGN: «¿Qué pasaría si fueras un billete en diciembre?».
+- **«¿Es negocio vender…?» con la libreta de cuentas** (Más allá del Dinero, 9,7 mil subs: carnitas **459 mil**, pozole **277 mil**,
+  y sin ver: tacos al pastor 210 mil, hamburguesas 141 mil; El Numerito copia el formato, `z_9rlrM28kM`, r 37). Palabras que usan:
+  «¿cuánto te queda de verdad?», «si nada más abres sábado y domingo», «para arrancar». Comentarios: sin dato (Gemini no los lee).
+  Técnica 24.
+
 ### Aprendido en la ronda del 14 dic, noche (25 fichas, **las 25 vistas por Gemini**)
 - **La quincena como marcador que se vacía:** «tu quincena dura menos que una mosca» (863TK6VXKzQ, r 1.373, locutor mexicano
   coloquial) y «¿cuánto le dura la quincena a un mexicano?» (xVKgOcYlHJE: reloj, saldo, ángel y diablo; el remate es

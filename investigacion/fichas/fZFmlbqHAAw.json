@@ -1,0 +1,114 @@
+{
+ "id": "fZFmlbqHAAw",
+ "url": "https://www.youtube.com/shorts/fZFmlbqHAAw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Gold Crash Explained: Kya Ab Sona Kharidna Chahiye?",
+ "canal": "Explain By Harsh",
+ "vistas": 396632,
+ "ratio": 230.6,
+ "duracion_s": 213,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Gold crash y imagen de PM Narendra Modi con lingote de oro y gráfico en caída",
+  "tecnica": "Shock visual con figura política y caída de mercado",
+  "por_que_engancha": "Genera curiosidad inmediata mezclando geopolítica y dinero"
+ },
+ "second_gancho": "La verdad detrás del desplome que los medios no cuentan",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Título The Great Gold Crash y Modi con oro",
+   "tecnica_visual": "Split screen superior con imagen ilustrativa y inferior con presentador"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 15,
+   "que_se_ve": "Gráfico de caída del oro de peak a actual",
+   "tecnica_visual": "Animación de línea de tendencia descendente con porcentajes"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 38,
+   "que_se_ve": "Cálculo de pérdida para inversores y razones oficiales",
+   "tecnica_visual": "Tablas de comparación y barras de crecimiento/decrecimiento"
+  },
+  {
+   "desde_s": 38,
+   "hasta_s": 117,
+   "que_se_ve": "Razones de la caída: Furia, Deuda y tipos de interés",
+   "tecnica_visual": "Uso de recortes de periódicos y grillas de pérdidas"
+  },
+  {
+   "desde_s": 117,
+   "hasta_s": 175,
+   "que_se_ve": "Análisis futuro y oportunidades",
+   "tecnica_visual": "Gráficos de proyección futura con zonas de presión"
+  },
+  {
+   "desde_s": 175,
+   "hasta_s": 213,
+   "que_se_ve": "Estrategia de compra en dips y cierre",
+   "tecnica_visual": "Animación de pasos y llamada a la acción"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 35,
+  "segundos_por_plano_medio": 6,
+  "comentario": "Dinámico con transiciones rápidas y apoyo visual constante en cada frase"
+ },
+ "momento_wow": {
+  "segundo": 60,
+  "que_pasa": "Explicación de cómo perder 1.5 lakhs en un segundo por apalancamiento"
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción con consejo de investigación y follow",
+  "hace_bucle": false,
+  "cta": "Seguir para más videos de finanzas"
+ },
+ "tipografia": {
+  "estilo": "Serif elegante combinada con sans-serif moderna para datos",
+  "animacion": "Entrada escalonada y resaltado de palabras clave en amarillo",
+  "subtitulos": "Dinámicos y sincronizados con la voz"
+ },
+ "color_y_luz": "Paleta cálida con tonos dorados, negros y acentos en rojo para caídas",
+ "camara_y_transiciones": [
+  "Corte directo",
+  "Zoom in sutil",
+  "Desplazamiento vertical de gráficos"
+ ],
+ "efectos": [
+  "Transiciones de pantalla tipo papel cuadriculado",
+  "Brillos en barras de datos"
+ ],
+ "graficos_y_datos": "Gráficos de líneas animados, barras de comparación, tablas financieras y recortes de noticias estilo UI moderna",
+ "sonido": {
+  "voz": "Clara, enfática y rápida",
+  "musica": "De tensión financiera corporativa",
+  "efectos_sonido": [
+   "Whooshes",
+   "Clicks de datos",
+   "Sonidos de alerta"
+  ],
+  "mezcla": "Voces limpias con música de fondo en volumen medio"
+ },
+ "que_lo_hace_premium": [
+  "Uso impecable de gráficos animados sincronizados con el guion",
+  "Estética de cuaderno con retícula que da sensación de análisis financiero profundo",
+  "Ritmo dinámico sin saturar visualmente"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico de línea con caída animada",
+   "como_hacerlo_en_codigo": "Usar Interpolate y Path de SVG para animar el trazo del gráfico de izquierda a derecha con puntos clave resaltados."
+  },
+  {
+   "tecnica": "Grillas de pérdida de posiciones",
+   "como_hacerlo_en_codigo": "Generar una matriz de elementos con bucles map en React, cambiando condicionalmente el color de gris a rojo según el estado de la animación."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una plantilla en Remotion con fondo de papel cuadriculado y gráficos financieros modulares para explicar caídas de criptomonedas o acciones."
+}

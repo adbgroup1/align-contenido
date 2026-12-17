@@ -1,0 +1,127 @@
+{
+  "id": "DQEEakvIYF8",
+  "url": "https://www.youtube.com/shorts/DQEEakvIYF8",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "¿Es negocio vender carnitas? #shorts #negocios #emprender",
+  "canal": "Más allá del Dinero",
+  "vistas": 459300,
+  "ratio": 47.4,
+  "duracion_s": 132,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas de negocios locales / Emprendimiento",
+  "hook": {
+    "texto_y_visual_0_3s": "Texto gigante con cifra de inversión sobre vídeo real de carnitas hirviendo en cazo.",
+    "tecnica": "Anclaje de precio + estímulo visual de comida real",
+    "por_que_engancha": "Genera curiosidad inmediata sobre la rentabilidad de un negocio popular y cotidiano."
+  },
+  "segundo_gancho": "¿Cuánto te queda de verdad por cada taco? Vamos a hacer las cuentas.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 8,
+      "que_se_ve": "Vídeo real de cazo de carnitas y animación de taco con desglose visual.",
+      "tecnica_visual": "Superposición de tipografía bold sobre vídeo real y transición a hoja de papel."
+    },
+    {
+      "desde_s": 8,
+      "hasta_s": 23,
+      "que_se_ve": "Explicación ilustrada del proceso de cocción de carnitas sobre fondo de libreta.",
+      "tecnica_visual": "Ilustración 2D con animaciones de cocción y temporizador."
+    },
+    {
+      "desde_s": 23,
+      "hasta_s": 41,
+      "que_se_ve": "Desglose de costos de arranque (cazo, quemador, mesa, insumos) en lista estilo ticket/recibo.",
+      "tecnica_visual": "Entrada secuencial de ítems con sumatoria progresiva."
+    },
+    {
+      "desde_s": 41,
+      "hasta_s": 50,
+      "que_se_ve": "Conversión de carne cruda a cocida y rendimiento en número de tacos.",
+      "tecnica_visual": "Báscula animada y multiplicador de íconos de tacos."
+    },
+    {
+      "desde_s": 50,
+      "hasta_s": 114,
+      "que_se_ve": "Costos unitarios por taco, comparativa kilo vs taco y ganancia por venta de manteca.",
+      "tecnica_visual": "Recibo interactivo, barras comparativas y resalte numérico en verde."
+    },
+    {
+      "desde_s": 114,
+      "hasta_s": 148,
+      "que_se_ve": "El truco del chef (naranja y leche) y cálculo de ganancia semanal con recuperación de inversión.",
+      "tecnica_visual": "Calendario animado con marcas de verificación y barra de progreso de retorno."
+    },
+    {
+      "desde_s": 148,
+      "hasta_s": 201,
+      "que_se_ve": "Riesgos del negocio (madrugadas, quemaduras, alza de insumos) y consejo final.",
+      "tecnica_visual": "Gráfica de tendencia alcista e ilustraciones de advertencia."
+    },
+    {
+      "desde_s": 201,
+      "hasta_s": 212,
+      "que_se_ve": "Outro animado con avatar 2D llamando a la suscripción.",
+      "tecnica_visual": "Personaje animado sobre marco de reproductor de vídeo."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 42,
+    "segundos_por_plano_medio": 3.1,
+    "comentario": "Ritmo constante sustentado en cambios de elementos gráficos cada 2-3 segundos sobre lienzo de cuadrícula."
+  },
+  "momento_wow": {
+    "segundo": 112,
+    "que_pasa": "Comparación visual que demuestra cómo vender por tacos genera casi el doble que vender por kilo."
+  },
+  "cierre": {
+    "tipo": "Llamado a la acción con avatar animado",
+    "hace_bucle": false,
+    "cta": "Sígueme para ver mis vídeos completos"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold redondeada tipo cómic/infografía",
+    "animacion": "Pop-in escala con rebote y resaltados de texto",
+    "subtitulos": "Palabra por palabra en amarillo/blanco en la parte inferior"
+  },
+  "color_y_luz": "Fondo beige claro de hoja cuadriculada con acentos en amarillo, verde dinero y rojo alerta.",
+  "camara_y_transiciones": [
+    "Desplazamiento vertical fluido (scroll de papel)",
+    "Zoom in/out en datos clave",
+    "Transiciones por corte limpio"
+  ],
+  "efectos": [
+    "Lienzo de libreta de papel",
+    "Simulación de ticket fiscal desglosado",
+    "Checkmarks animados en listas y calendarios"
+  ],
+  "graficos_y_datos": "Tablas de precios, gráficos de barras comparativos, lista de presupuesto y calendario semanal.",
+  "sonido": {
+    "voz": "Locución masculina dinámica, clara y expresiva en español neutro/mexicano.",
+    "musica": "Fondo acústico/pop suave de tempo medio.",
+    "efectos_sonido": [
+      "Pop de aparición de elementos",
+      "Ching de caja registradora",
+      "Swoosh de transiciones"
+    ],
+    "mezcla": "Voz prominente en primer plano con música de fondo atenuada."
+  },
+  "que_lo_hace_premium": [
+    "Diseño infográfico coherente tipo libreta de apuntes",
+    "Desglose financiero realista y bien investigado",
+    "Animaciones limpias con timing perfecto según locución"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Ticket financiero desglosado",
+      "como_hacerlo_en_codigo": "Usar un componente Sequence con layout flexbox, donde cada renglón se anima mediante interpolate() variando opacity y translateY en función del frame."
+    },
+    {
+      "tecnica": "Scroll infinito de hoja cuadriculada",
+      "como_hacerlo_en_codigo": "Crear un SVG de cuadrícula repetida y desplazar la posición translateY del contenedor background según la propiedad frame usando modulo %."
+    }
+  ],
+  "idea_para_ALIGN": "Realizar un desglose financiero en animación 2D sobre la rentabilidad de un puesto de churros o tacos de canasta usando la plantilla de libreta."
+}

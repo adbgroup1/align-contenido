@@ -1,26 +1,24 @@
 # RADAR · lo que funciona fuera ahora
 
-*Lo reescribe Investigación cada noche (GUIA.md, «v5 · 1»). Última: **16 dic 2026, noche** (+ refuerzo de la tarde del 16 en #1 y #7). Base: las 601 fichas de
-`investigacion/fichas/` (el sistema arrancó el 19 nov: son las de los últimos 27 días). **Esta noche, 25 fichas nuevas, las
-25 de Gemini, que vio cada vídeo entero con imagen y sonido** (gemini-3.8-flash, 3.6-flash, 3.5-flash, 3.5-flash-lite y
-3.1-flash-lite; 503 pasajeros, sin caer al plan B). 26 consultas en 8 tandas, 419 candidatos nuevos de los últimos 30 días.
-Se buscó sobre todo **«cómo gana dinero de verdad X»** (el #6 de ayer, para ver si aguantaba), **bolsa y PER** (E-19, E-20),
-**comedia de cena de Navidad, recalentado y propósitos de año nuevo** y **personajes animados con dinero**.*
+*Lo reescribe Investigación cada noche (GUIA.md, «v5 · 1»). Última: **17 dic 2026, noche**. Base: las 634 fichas de
+`investigacion/fichas/` (el sistema arrancó el 19 nov: son las de los últimos 28 días). **Esta noche, 25 fichas nuevas, las 25 de
+Gemini, que vio cada vídeo entero con imagen y sonido** (3.7-flash, 3.6-flash, 3.5-flash, flash-latest, 3.5-flash-lite y
+3.1-flash-lite; 503 y 429 pasajeros; se arregló un cuelgue de `ver-videos.mjs`: ahora corta a los 3 min por modelo). 19 consultas en
+6 tandas, 303 candidatos nuevos de los últimos 30 días. Se buscó sobre todo **«cómo gana dinero / cuánto deja un negocio» en
+español**, **dilemas con dinero** (para H75), **la caída del oro** (E-9, W52-04), **posada, intercambio y año nuevo con humor** y
+**ETF, PER y bonos animados** (sin nada viral: los explicativos puros no despegan fuera tampoco).*
 
-**Hoy sube al #1:** **«cómo gana dinero de verdad X»** (de 4 a **12 cuentas**, r 74–1.014, **2,3 M de vistas**). La sorpresa: **el
-buffet libre por sí solo está en 4 cuentas distintas en 3 semanas** (Anidoc **1,56 M**, Raaz Ki Baat **r 937**, QuirkTales r 423,
-Business Math r 331), con el mismo mecanismo: *tú crees que le ganas al negocio y el negocio está diseñado para eso*. **Sube:**
-**la Navidad de humor** suma la **cena y el recalentado** (8 cuentas nuevas, mexicanas casi todas; caduca el 25 dic, el
-recalentado aguanta hasta el 27). **Baja:** «¿y si…?» pasa al #2 (sin cuentas grandes nuevas; +1 la gallina para todos, r 288).
-**Nada nuevo fuera** para la gráfica de bolsa con caída (Deflug r 195, sin personaje): el S&P en corrección (E-20) solo con
-personaje.
+**Entra hoy:** **#2 «¿Es negocio vender…?» con la libreta de cuentas**: un canal en español de 9,7 mil subs encadena carnitas
+**459 mil**, pollos 280 mil, pozole 277 mil, pastor 210 mil y hamburguesas 141 mil, y ya tiene copias (El Numerito). Y **#5 el dilema
+de dos opciones con la cifra que crece** (de 13 a 17 cuentas: el centavo que se duplica, «trabajo contra negocio» 16,6 M). **Sube:**
+#1 «cómo gana dinero X» (+4 cuentas, autolavado r 719, y Coca-Cola/Berkshire r 218 como puente a dividendos) y la Navidad (+la posada
+en 3 vídeos de 72–161 mil). **Baja:** «NUNCA DIGAS» y el chat familiar salen del top 10 (sin cuentas nuevas; el chat, saturado en casa).
 
-**Ideas: cita el número** («Patrón: RADAR #1 · fichas mjNO8_HgPP4, cA-v_LN5xcU»). Vistas = las de YouTube en la fecha de la
+**Ideas: cita el número** («Patrón: RADAR #2 · fichas DQEEakvIYF8, otPdHULlGQI»). Vistas = las de YouTube en la fecha de la
 ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto entero).
 
 ---
-
-## 1 · «Cómo gana dinero de verdad X»: la paradoja de un negocio que parece perder, resuelta con sus números · SUBE (era #6)
+## 1 · «Cómo gana dinero de verdad X»: la paradoja de un negocio que parece perder, resuelta con sus números · SUBE
 
 - **Mecanismo:** una **paradoja de negocio** que el espectador ha vivido (comes 5 platos por 15 $; el gimnasio vende 2.000
   membresías para 100 plazas; la gasolinera casi no gana con la gasolina) y la respuesta se **ve pegada al producto**: cada ración
@@ -40,7 +38,7 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
   puntos de la tarjeta, con la abuela detective). **De antes:** Bizruv [f_LuqH748b4](https://www.youtube.com/shorts/f_LuqH748b4)
   el gimnasio **314 mil (r 860)** · Mind Bites [izXgVUNTnbM](https://www.youtube.com/shorts/izXgVUNTnbM) las vacas y la sal **564 mil
   (r 1.014)** · AEverse [vOh8GH9JRks](https://www.youtube.com/shorts/vOh8GH9JRks) la gallina **195 mil (r 502)** · Curious Clippy
-  7bSPpgkYyfk r 181. **Casi todas indias o en inglés.** **Refuerzo 16 dic, tarde (3 cuentas más, G):** en **español** ya hay una que despega: Más allá del Dinero [V7U_VU_c8WA](https://www.youtube.com/shorts/V7U_VU_c8WA) «¿cuánto deja vender pollos asados?» **280 mil (r 31)**, libreta + ticket animado, wow «el medio pollo deja más que el entero» (mismo canal: boneless 48,6 mil); ElRinconDeEconomIA [hD8OaqNZoOU](https://www.youtube.com/shorts/hD8OaqNZoOU) «¿cómo gana Spotify si es gratis?» **r 103**, la cuota partida 3/7 en un segundo y cierre «¿tú pagas o aguantas anuncios?»; MYdaily [f9596Fh4SaA](https://www.youtube.com/shorts/f9596Fh4SaA) los desguaces **r 95**. Van 15 cuentas: el hueco en español se está llenando, **hay que llegar antes**.
+  7bSPpgkYyfk r 181. **Casi todas indias o en inglés.** **Esta noche, 17 dic (+4 cuentas nuevas y 1 repetida, G):** BUILD IT TWICE [H6tldtF3QuA](https://www.youtube.com/shorts/H6tldtF3QuA) «el autolavado gana 2 M$ al año» **59 mil (r 719)**: 25 $ por 3 min y a los 7 s «el lavado no es el negocio» (son las suscripciones; dos botes de monedas como wow) · Shorts Inteligents [K8OF1YBfSGY](https://www.youtube.com/shorts/K8OF1YBfSGY) la lata gigante a 99 ¢ **r 530** · QuirkTales [6q7dXQIL1MM](https://www.youtube.com/shorts/6q7dXQIL1MM) la tienda de todo a 1 $ **r 413** (la factura de 2 $ del proveedor como conflicto) · Stixio [ZNHgRgu_d4E](https://www.youtube.com/shorts/ZNHgRgu_d4E) «una tienda, 3 negocios» **342 mil (r 166)** · Inside The Margin [yJZvHVe2dvk](https://www.youtube.com/shorts/yJZvHVe2dvk) «¿por qué Coca-Cola paga a Berkshire 2,3 M$ al día?» **266 mil (r 218)**: «¿quién le paga a quién?» y el *yield on cost* (cobra cada año una parte enorme de lo que invirtió, sin comprar más desde 1994): **el puente de este patrón a dividendos e inversión**. Van **19 cuentas** (QuirkTales ya contaba). **Refuerzo 16 dic, tarde (3 cuentas más, G):** en **español** ya hay una que despega: Más allá del Dinero [V7U_VU_c8WA](https://www.youtube.com/shorts/V7U_VU_c8WA) «¿cuánto deja vender pollos asados?» **280 mil (r 31)**, libreta + ticket animado, wow «el medio pollo deja más que el entero» (mismo canal: boneless 48,6 mil); ElRinconDeEconomIA [hD8OaqNZoOU](https://www.youtube.com/shorts/hD8OaqNZoOU) «¿cómo gana Spotify si es gratis?» **r 103**, la cuota partida 3/7 en un segundo y cierre «¿tú pagas o aguantas anuncios?»; MYdaily [f9596Fh4SaA](https://www.youtube.com/shorts/f9596Fh4SaA) los desguaces **r 95**. Van 15 cuentas: el hueco en español se está llenando, **hay que llegar antes**.
 - **Gancho de 0–3 s:** **la cifra pagada en grande contra la montaña de lo que se lleva** («PAGASTE 15 $» + 5 platos) y el dueño
   sonriendo. Segundo gancho a los 5–10 s: la cifra que «demuestra» que el negocio pierde (40 $ de camarones), y luego «así lo hacen».
 - **Ritmo visto por Gemini:** 3,1–4,8 s por plano, 55–155 s; **lista numerada de trucos (1→5 arriba)** con el más fuerte al final y
@@ -48,12 +46,36 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
   en tu ciudad?» (técnica 23, nueva).
 - **En ALIGN:** **«¿Cómo gana dinero un buffet si comes todo lo que quieras?»** (H74; 3 trucos con contador 1/3 arriba y candado en
   el 3.º; cifras como ejemplo o con fuente) · **«¿Por qué el gimnasio gana cuando no vas?»** (1–3 ene, H73) · «¿Quién paga tus puntos
-  de la tarjeta?» (la abuela detective, P1) · «¿Cómo gana el banco con tu cuenta gratis?» · «¿A dónde va tu entrada de cine?».
+  de la tarjeta?» (la abuela detective, P1) · «¿Cómo gana el banco con tu cuenta gratis?» · «¿A dónde va tu entrada de cine?» · **«¿Por qué Coca-Cola le paga a Buffett millones al día?»** (dividendos, P1, para Alain; cifra con fuente: carta de Berkshire) · «¿Cómo gana un autolavado si cobra tan poco?» (las suscripciones).
   Estilo `documental` con personajes 2D (comensal + dueño) y HUD de cobros; vale para Alain (primera persona: «yo también creía
   que le ganaba al buffet»). **Legal:** «historia ficticia» o «cifras de ejemplo» en pantalla; sin nombrar marcas salvo dato público.
-- **Público:** neutro. **¿Probado?** No.
+- **Público:** neutro. **¿Probado?** W52-01 (el cine, H73) en Revisión manager OK; el buffet (H74), no. Ninguno publicado.
 
-## 2 · «¿Y si…?» con dinero a escala física: una cifra imposible convertida en tamaño, tiempo o negocio · el remate es la inflación
+## 2 · «¿Es negocio vender…?»: la cuenta de un negocio de calle en una libreta, con el giro del margen · NUEVO
+
+- **Mecanismo:** promete **una cuenta que todos se han preguntado** frente al puesto de la esquina («¿cuánto deja?») y la hace
+  delante de ti, número a número: la cifra de arranque gigante en el segundo 0, el ticket que suma, la báscula del rendimiento y
+  **un giro de margen** que nadie esperaba («el mismo kilo vendido en tacos deja casi el doble»; «el medio pollo deja más que el
+  entero»). Es P3 (cómo gana dinero un negocio) en el idioma y la comida de nuestro público.
+- **Evidencia (3 cuentas G + 2 vídeos más sin ficha; en español casi todo):** Más allá del Dinero (9,7 mil subs)
+  [DQEEakvIYF8](https://www.youtube.com/shorts/DQEEakvIYF8) «¿es negocio vender carnitas?» **459 mil (r 47)** ·
+  [otPdHULlGQI](https://www.youtube.com/shorts/otPdHULlGQI) «¿cuánto deja un puesto de pozole?» **277 mil (r 29)** ·
+  [V7U_VU_c8WA](https://www.youtube.com/shorts/V7U_VU_c8WA) pollos asados **280 mil** (16 dic) · y sin ficha, tacos al pastor 210 mil
+  (nwkbDvru-aw) y hamburguesas al carbón 141 mil (Uiq0qE-YZdA): **5 seguidos por encima de 140 mil con un canal pequeño**. El Numerito
+  [z_9rlrM28kM](https://www.youtube.com/shorts/z_9rlrM28kM) **r 37**, mismo formato y mismo giro (kilo 170 $ contra tacos 300 $) ·
+  en hindi, Stixio [ZNHgRgu_d4E](https://www.youtube.com/shorts/ZNHgRgu_d4E) 342 mil y ArmorMoney (p5mxcanb9gk, r 43, sin ficha).
+- **Gancho de 0–3 s:** **«$9.685 PARA ARRANCAR»** en amarillo gigante sobre el producto que hierve; segundo gancho: «¿cuánto te queda
+  de verdad? Si nada más abres sábado y domingo».
+- **Ritmo visto por Gemini:** 3,1–6,4 s por plano, largos (130–210 s: en ALIGN, 35–50 s con 3 cuentas, no 10); libreta con renglones,
+  ticket que entra línea a línea con total que corre, báscula, íconos de tacos que se multiplican; cierre «comenta cómo pides tus
+  tacos» y «mañana, las cuentas de otro negocio» (serie por plantilla, no por continuación: encaja con H66).
+- **En ALIGN:** **«¿Es negocio vender tamales en diciembre?»** (de temporada, 18–24 dic) · «¿Cuánto deja una rosca de Reyes?» (2–6 ene)
+  · «¿Cuánto deja un puesto de elotes?» · versión de empresa grande para inversión: «¿cuánto le deja a un cine cada palomita?». Estilo
+  `pizarra` en variante libreta + técnica 24 (ticket, báscula) + La Calcu si hace falta; Alain en primera persona («hice las cuentas
+  y no me lo creía»). **Legal:** cifras «de ejemplo» en pantalla salvo fuente; negocio genérico; nunca «monta este negocio». **H77.**
+- **Público:** México y Latinoamérica (neutro con comida pan-latina). **¿Probado?** No.
+
+## 3 · «¿Y si…?» con dinero a escala física: una cifra imposible convertida en tamaño, tiempo o negocio · el remate es la inflación
 
 - **Mecanismo:** una pregunta absurda y concreta («¿y si todos despertáramos con un millón?») y la respuesta se *ve*: el contador
   sube, el fajo supera el Burj Khalifa, la ciudad cambia. **En la variante «¿y si todos…?» el remate es siempre la inflación.** Es el
@@ -75,11 +97,11 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
 - **Público:** neutro. **¿Probado?** A medias: La Calcu (W50-20, 1.550) y W51-09 GTA VI (aprobado, sin publicar). «¿Y si todos…?»
   con remate de inflación, **no**.
 
-## 3 · Navidad de humor: el intercambio, la posada, la cena, el recalentado y el tío (caduca entre el 20 y el 27 dic) · SUBE
+## 4 · Navidad de humor: la posada, el intercambio, la cena, el recalentado y el tío (caduca entre el 20 y el 27 dic) · SUBE
 
 - **Mecanismo:** la temporada que todos viven esta semana: **identificación** (te buscas en cada arquetipo), **la trampa revelada**
   (la caja de PS5 con calzones, la herencia que son deudas) o **la escalada absurda** (el recalentado que dura hasta 2070).
-- **Evidencia (39 cuentas en 30 días):** **esta noche (G), la cena y el recalentado:** Cartoncito Pregunta [eEsW_BkLNJQ](https://www.youtube.com/shorts/eEsW_BkLNJQ)
+- **Evidencia (41 cuentas en 30 días):** **esta noche (G), la posada:** Historias Cúbicas, 3D de bloques, 16–19 s, 3 vídeos: [RU_yBrd12Rs](https://www.youtube.com/shorts/RU_yBrd12Rs) «cobró 500 a todo el edificio para la posada… y se le olvidó pagar a ella» **161 mil (r 29)** (el cartel de pagos con todos marcados menos ella) · [56rFKxKIvkM](https://www.youtube.com/shorts/56rFKxKIvkM) la tía que gana las sillas con trampa y el premio es limpiar **105 mil** · [MTX37uY9Bzs](https://www.youtube.com/shorts/MTX37uY9Bzs) las cubetas que apartan la calle **72 mil**, cierre «¿VÁLIDO O NO?» · Danonin [PHpOcuXxUqs](https://www.youtube.com/shorts/PHpOcuXxUqs) «¿qué pasaría si fueras una piñata?» **r 79** en 7,5 s. **esta noche (G), la cena y el recalentado:** Cartoncito Pregunta [eEsW_BkLNJQ](https://www.youtube.com/shorts/eEsW_BkLNJQ)
   «hicieron la cena en casa de Sofi y no me invitaron» 35 mil (**r 41**), diálogo de 16 s · VIDA EXE [H8JS58cZ-J4](https://www.youtube.com/shorts/H8JS58cZ-J4)
   «Papá Beto + el recalentado» r 30 (la torre imposible de platos) · Fosforito Curioso [_G3qCYSvbME](https://www.youtube.com/shorts/_G3qCYSvbME)
   «el recalentado te dura hasta que te jubilas» r 25: **fechas que avanzan y el personaje que envejece**, CTA «envíaselo a quien…» ·
@@ -94,27 +116,47 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
   26O-sl7DT3k 3,7 M · DERLIS21A K0hT_mfyk84 2,1 M.
 - **Gancho de 0–3 s:** fecha o lista numerada a la vista («24 DE DICIEMBRE»; «¡espera al #1!»); la queja o la pregunta de
   identificación («¿por qué no me invitaron?»).
-- **En ALIGN:** **«Las compras a meses de diciembre te duran hasta…»** (fechas que avanzan, el personaje envejece y la cuota sigue:
+- **En ALIGN:** **«La que organiza la tanda de la posada y es la única que no ha pagado»** (16–20 s, giro del cartel de pagos; cifras de ejemplo) · **«Las compras a meses de diciembre te duran hasta…»** (fechas que avanzan, el personaje envejece y la cuota sigue:
   cruza con la cuesta de enero; publicar 26–28 dic) · **«El primo que aparenta en la cena de Navidad»** (lo que cuesta aparentar,
   cifra hipotética) · **«El intercambio de regalos»** con cuenta atrás arriba · **«5 regalos que te salen más caros de lo que crees,
   espera al #1»** (`ranking`) · «¿Se heredan las deudas?» con el abuelo y el sobre (dato legal con fuente por país).
 - **¿Probado?** W51-04 «Partí mi aguinaldo con la familia» (programado el 15 dic). Cena, recalentado, ranking e intercambio, no.
 
-## 4 · Historias de bolsa: un detalle pequeño, una cifra enorme (el inversor legendario, su peor error, el golpe histórico)
+## 5 · El dilema de dos opciones con la cifra que crece: «¿prefieres A o B?» y el lado que parece perder gana · ENTRA
+
+- **Mecanismo:** una elección que todos contestan en la cabeza en 1 segundo (el millón ya o el centavo que se duplica) y **un
+  contador que les lleva la contraria**; a mitad, un «espera…» cuando el lado elegido por casi todos va ganando. Es la pregunta trampa
+  de H75 en forma de carrera. El cierre «¿cuál elegirías?» saca comentarios y el final enlaza con el principio.
+- **Evidencia (17 cuentas; esta noche 4 G):** Which One Are You [vMF5EwIRlm0](https://www.youtube.com/shorts/vMF5EwIRlm0) «1 M$ ahora o un
+  centavo que se duplica cada día» **r 52**: «día 10: 5 $» con burla, «espera», el día 28 pasa el millón (1.342.177 $) ·
+  Toonix USA [LxtQPPJl9ec](https://www.youtube.com/shorts/LxtQPPJl9ec) «1 M$ o 10 $ cada vez que te molesta» **r 333** (la pareja acaba
+  pinchándose a propósito para farmear) · VORTEX BLOX [7F0oXmqq67A](https://www.youtube.com/shorts/7F0oXmqq67A) el botón de los mil
+  millones **r 302** (la oferta se duplica a mitad) · ThoughtShine [jrdV4d0hoes](https://www.youtube.com/shorts/jrdV4d0hoes) «trabajo o
+  negocio: mándaselo a tu bro» **16,6 M (r 186)**, sin voz, solo música y dos caminos. De antes: VORALYXO pmQAiOOCOCk (el puesto barato
+  contra el caro, r 26) y otras 12 cuentas de fichas anteriores. En contra: el acertijo de dinero sin contador (Fast by pixush
+  [74-Z2d6Bh_8](https://www.youtube.com/shorts/74-Z2d6Bh_8), r 14): sin carrera visible, rinde poco.
+- **Gancho de 0–3 s:** la pregunta escrita en dos colores (rojo/azul) con un personaje a cada lado y las dos cifras ya en pantalla.
+- **En ALIGN:** **«¿1.000 dólares hoy o 1 centavo que se duplica cada día durante un mes?»** (interés compuesto, matemática pura, sin
+  rentabilidad prometida) · «¿Ahorrar 100 al mes o invertirlos? Dos hermanos, 30 años» (hipotético) · «¿Aguinaldo entero hoy o 12
+  pagos con interés?». Estilo `split` o `documental` con 2 personajes y dos montones que crecen (técnica 17) + contador de días arriba
+  (H64). **H75.** **Legal:** «ejemplo hipotético» en pantalla.
+- **Público:** neutro. **¿Probado?** W52-02 (−50/+50, pregunta trampa SÍ/NO) aprobado, sin publicar. La carrera con contador, no.
+
+## 6 · Historias de bolsa: un detalle pequeño, una cifra enorme (el inversor legendario, su peor error, el golpe histórico)
 
 - **Mecanismo:** una paradoja que no encaja (la mayor fortuna y la casa de 31.500 $; un rencor de 12½ centavos; un dedo que pierde
   225 M$) contada como cadena de anécdotas con cifra. La muerte de Buffett (1 dic 2026) da el «por qué ahora».
-- **Evidencia (23 cuentas en 16 días, 6 idiomas; sin fichas nuevas esta noche):** The Patient Machine [hiavvaPF6Fw](https://www.youtube.com/shorts/hiavvaPF6Fw)
+- **Evidencia (24 cuentas en 17 días, 6 idiomas):** **esta noche (G):** Inside The Margin [yJZvHVe2dvk](https://www.youtube.com/shorts/yJZvHVe2dvk) «Coca-Cola paga a Berkshire 2,3 M$ al día» **266 mil (r 218)**, 162 s: la cartera que no compra desde 1994 y cobra más cada año (lo cruza con el #1). The Patient Machine [hiavvaPF6Fw](https://www.youtube.com/shorts/hiavvaPF6Fw)
   r 68 · Ink & Why [n-hxHajkgZg](https://www.youtube.com/shorts/n-hxHajkgZg) r 261 · Drawn to the point [KmoI8hpc56g](https://www.youtube.com/shorts/KmoI8hpc56g)
   r 194 · Golden Capital [WT88-_P8tiA](https://www.youtube.com/shorts/WT88-_P8tiA) r 174 · Ticker Tales [kMD6weHY6Ow](https://www.youtube.com/shorts/kMD6weHY6Ow)
   **2,7 M (r 2.666)** · Daybreak Radio QKsm_mu_tIQ 1,9 M · callMeKD u_Tf2zaCf-A 637 mil · Lo Sabías tdMCqCm6m94 513 mil en español.
 - **Gancho de 0–3 s:** las dos cifras enfrentadas o la acción en marcha (el dedo en la tecla).
 - **En ALIGN:** **W51-07** (Buffett, «la fortuna contra la casa», Alain, aprobado): **publicar antes del 18 dic**. Segundo ángulo:
-  «La peor inversión de Buffett empezó por 12 centavos» (28–35 s). Serie «un error, una fortuna» sin «parte N». **Legal:** cifras con
+  «La peor inversión de Buffett empezó por 12 centavos» (28–35 s). Serie «un error, una fortuna» sin «parte N». Tercer ángulo: **«Buffett no compra Coca-Cola desde 1994 y cada año le paga más»** (dividendos crecientes, cifra con fuente de la carta anual). **Legal:** cifras con
   fuente; nunca «compra X».
 - **¿Probado?** W51-07 aprobado, sin publicar (Metricool bloqueado). **Urge.**
 
-## 5 · La estafa por dentro: un fraude de dinero con una metáfora física y la prueba en pantalla
+## 7 · La estafa por dentro: un fraude de dinero con una metáfora física y la prueba en pantalla
 
 - **Mecanismo:** «así lo hicieron» + una metáfora literal + **un contador que demuestra que era imposible**; final con justicia o ironía.
 - **Evidencia (9 cuentas, todas G; sin fichas nuevas):** The Papa's Stories [pg4zYr7jJGk](https://www.youtube.com/shorts/pg4zYr7jJGk)
@@ -125,7 +167,15 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
   que no hay dinero suficiente) · el SMS falso del banco. **H69.** **Legal:** casos con fuente, para defenderse.
 - **¿Probado?** No.
 
-## 6 · El interés compuesto como fábula del burlado: al que ahorra poco se le ríen y acaba ganando
+## 8 · Regla absurda del pueblo con un número visible: «en este pueblo, si…»
+
+- **Mecanismo:** una regla nueva y una etiqueta que la cuenta; el remate es la consecuencia al límite.
+- **Evidencia (15 cuentas):** esta noche (G), ClipCentral123 [pM4DCrV0Kw0](https://www.youtube.com/shorts/pM4DCrV0Kw0) «en este pueblo, cada rechazo te hace más rico» 47 mil (r 8), contador de oro sobre cada personaje · Pueblo Cuadrado [Bt5QVo0rwMY](https://www.youtube.com/shorts/Bt5QVo0rwMY) · Pueblo Raro eFZ0PwabpY4 r 318 ·
+  En.este.pueblo w673S7bD2E0 1,1 M · Inexplicable Stories z3YX4LJ2tJc 2,2 M.
+- **En ALIGN:** «En este pueblo, la deuda te sigue con intereses». Técnica 18. **¿Probado?** W50-21, W51-03 y W51-11 llevan etiqueta
+  sobre la cabeza; sin medir.
+
+## 9 · El interés compuesto como fábula del burlado: al que ahorra poco se le ríen y acaba ganando
 
 - **Mecanismo:** el interés compuesto contado como **revancha**: algo pequeño y raro, los demás se ríen, la escala lo deja rodeado de oro.
 - **Evidencia (8 cuentas, G, r 15–1.014):** **esta noche:** Aftab Raahi M0X8qZSe1Pw (el león que contrata en vez de consumir, r 15,
@@ -135,7 +185,7 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
 - **En ALIGN:** «Se reían de ella por invertir 50 dólares al mes» (cifras hipotéticas). Alain o personajes 2D; montaña final
   (técnica 17). **H72.** **¿Probado?** No.
 
-## 7 · El saldo que se vacía en tiempo real: el día de cobro contado por horas
+## 10 · El saldo que se vacía en tiempo real: el día de cobro contado por horas
 
 - **Mecanismo:** un marcador que solo baja y un reloj que avanza; cada gasto es un chiste; remate en el gasto absurdo.
 - **Evidencia (5 cuentas, G, en español; sin fichas nuevas):** Modo Monito [863TK6VXKzQ](https://www.youtube.com/shorts/863TK6VXKzQ)
@@ -144,34 +194,19 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
 - **En ALIGN:** **«Tu aguinaldo, minuto a minuto»** (19–20 dic), 2D con personaje. Técnica 20. **¿Probado?** La Calcu con HUD; el día
   por horas, no.
 
-## 8 · Regla absurda del pueblo con un número visible: «en este pueblo, si…»
-
-- **Mecanismo:** una regla nueva y una etiqueta que la cuenta; el remate es la consecuencia al límite.
-- **Evidencia (14 cuentas):** Pueblo Cuadrado [Bt5QVo0rwMY](https://www.youtube.com/shorts/Bt5QVo0rwMY) · Pueblo Raro eFZ0PwabpY4 r 318 ·
-  En.este.pueblo w673S7bD2E0 1,1 M · Inexplicable Stories z3YX4LJ2tJc 2,2 M.
-- **En ALIGN:** «En este pueblo, la deuda te sigue con intereses». Técnica 18. **¿Probado?** W50-21, W51-03 y W51-11 llevan etiqueta
-  sobre la cabeza; sin medir.
-
-## 9 · Chat familiar con personajes fijos y una situación nueva y cerrada en cada vídeo
-
-- **Evidencia (19 cuentas; sin fichas nuevas):** Semigenius l--OwGwASEc 2,1 M · Rusos Reaccionan HpohmJKtfSA 2,4 M · Stickaroo
-  GfUBcnsQYoc r 325. Pariente nuevo (G): el hilo de tuits donde contesta el sofá (Zascazo [QvLq_zDd2XM](https://www.youtube.com/shorts/QvLq_zDd2XM),
-  r 55 en 5 s): **un objeto que responde** («Este año sí ahorro» → contesta tu cuenta).
-- **En ALIGN:** estilo `chat` solo con variante. **¿Probado?** Tía Chuy 2.649, 1.655, 1.843; clones 123–198. **Saturado** (abajo).
-
-## 10 · La regla prohibida en un cartel fijo arriba: «NUNCA DIGAS…»
-
-- **Evidencia (4 cuentas + W49-25):** Casa de Mi Amá KQiu_CdjSIM r 291 · Reglas para Sobrevivir B1JZgqeeQ2o r 175 · En.este.pueblo
-  w673S7bD2E0 1,1 M · esta noche, en Brasil, las reglas numeradas para la Navidad en familia (HduiCJQLZtc, r 12,5).
-- **En ALIGN:** «Nunca digas “me subieron el sueldo” en la cena de Navidad». **H66.** **¿Probado?** W51-11, aprobado, sin publicar.
-
 ---
 
-**Fuera del top 10 (siguen valiendo):** **dilema de dos opciones con la cifra que crece** (13 cuentas; esta noche, el puesto barato
-contra el caro en 12 s sin voz, VORALYXO pmQAiOOCOCk, 60 mil, r 26) · **animación mexicana doblada** (5 cuentas) · **frutinovela** (5
-cuentas; W51-05 sin medir) · **la curiosidad del objeto de todos los días** («¿por qué el dólar se escribe con $?», 1 cuenta) ·
-**gráfica de bolsa que cae con noticia del día** (Deflug dRv0ISuM8cY, r 195, sin personaje: para E-20 hace falta personaje) ·
-**el salto de fechas con personaje que envejece** (1 cuenta, _G3qCYSvbME; en observación).
+**Fuera del top 10 (siguen valiendo):** **chat familiar con personajes fijos** (19 cuentas; saturado en casa: Tía Chuy 2.649, 1.655,
+1.843 y clones 123–198) · **«NUNCA DIGAS…» en cartel fijo** (4 cuentas; W51-11 aprobado, sin publicar; H66) · **fechas que avanzan con
+el personaje que envejece** (**sube**: 2 cuentas, The If Clause [OO4Mmni3FHA](https://www.youtube.com/shorts/OO4Mmni3FHA) «¿y si hubieras
+crecido esperando GTA 6?» **125 mil, r 844**, 13 años año a año con bucle, y Fosforito _G3qCYSvbME; W52-03 lo prueba, H76) · **«Tipos de
+personas en…» un estreno o una fecha** (Kuriox [2GzuEydrNPk](https://www.youtube.com/shorts/2GzuEydrNPk) **396 mil, r 616**, 2D con lista
+numerada; técnica 21; para ALIGN: «tipos de inversores cuando cae la bolsa») · **la caída del oro explicada en papel cuadriculado**
+(Explain By Harsh [fZFmlbqHAAw](https://www.youtube.com/shorts/fZFmlbqHAAw) **397 mil, r 231**: el apalancamiento que borra 1,5 lakh en un
+segundo; Pakistan Decoded [vs7fgg8Utqw](https://www.youtube.com/shorts/vs7fgg8Utqw) «el oro baja 32 %», giro: los bancos centrales compran;
+con Deflug, 3 cuentas: útil para W52-04 y E-9, siempre sin «¿es momento de comprar?») · **la idea absurda que se hizo millonaria** (Sensei
+Truko [-_09QM2JuyM](https://www.youtube.com/shorts/-_09QM2JuyM), píxeles a 1 $, r 16, low-poly, CTA «comenta PIXEL») · **animación
+mexicana doblada** (5 cuentas) · **frutinovela** (5 cuentas; W51-05 sin medir).
 
 ## Saturado en nuestro perfil (no hacer más de esto hasta nuevo aviso)
 
@@ -184,4 +219,4 @@ cuentas; W51-05 sin medir) · **la curiosidad del objeto de todos los días** (�
 - **Explicativo con CTA «mándaselo / guárdalo»** (CETES 141), **dato suelto sin personaje** (inflación 130), **reto de casillas** (123),
   **contador pequeño en una esquina** (H9) y **«pagar el mínimo» con cifra** (H12).
 - **«Parte N» como gancho de continuación:** falla fuera en 5 cuentas, salvo la frutinovela.
-- **Ojo:** del 12 al 15 dic no se ha publicado nada (Metricool «account limit»): todo lo «sin medir» sigue sin medir.
+- **Ojo:** del 12 al 16 dic no se ha publicado nada (Metricool «account limit»): todo lo «sin medir» sigue sin medir.

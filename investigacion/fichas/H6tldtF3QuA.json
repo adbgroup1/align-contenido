@@ -1,0 +1,147 @@
+{
+ "id": "H6tldtF3QuA",
+ "url": "https://www.youtube.com/shorts/H6tldtF3QuA",
+ "fuente": "gemini",
+ "modelo": "gemini-flash-latest",
+ "titulo": "How Car Washes Secretly Make $2 Million a Year / #business #carwash #entrepreneurship #finance",
+ "canal": "BUILD IT TWICE",
+ "vistas": 58951,
+ "ratio": 718.9,
+ "duracion_s": 75,
+ "formato": "motion sin cara",
+ "nicho": "Negocios y Finanzas",
+ "hook": {
+  "texto_y_visual_0_3s": "Coche rojo saliendo de túnel de lavado con etiqueta de $25 por lavado de 3 min.",
+  "tecnica": "Contraste de valor inmediato (precio vs. tiempo).",
+  "por_que_engancha": "Plantea una cifra llamativa y un margen oculto al instante."
+ },
+ "segundo_gancho": "A los 7 segundos revela que el lavado individual no es el verdadero negocio.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Coche rojo saliendo de lavado y desglose de costes en etiqueta ($3).",
+   "tecnica_visual": "Cámara en seguimiento y etiqueta 3D con llamada de datos."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 10,
+   "que_se_ve": "Personaje dueño mostrando billete y corte de cinta inaugural.",
+   "tecnica_visual": "Animación de personajes 2D sobre entorno 3D cel-shaded."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 18,
+   "que_se_ve": "Vehículo azul recorriendo el túnel automático con cepillos y espuma.",
+   "tecnica_visual": "Tracking de cámara lateral continuo con assets estilizados."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 28,
+   "que_se_ve": "Pantalla interactiva de precios y bidones de aditivos químicos.",
+   "tecnica_visual": "UI digital animada con ticks de selección y medidores de coste."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 35,
+   "que_se_ve": "Zona de aspiradoras gratuitas y comparativa con competidor viejo.",
+   "tecnica_visual": "Panorámica de establecimiento y contraste visual satírico."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 42,
+   "que_se_ve": "Tótem de suscripción de $25/mes y barrera automática con lectura de matrícula.",
+   "tecnica_visual": "Animación de escaneo UI overlay y apertura mecánica."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 48,
+   "que_se_ve": "Calendario comparando frecuencia de cliente normal vs miembro del club.",
+   "tecnica_visual": "Infografía animada con sellos temporales y notificaciones push."
+  },
+  {
+   "desde_s": 48,
+   "hasta_s": 56,
+   "que_se_ve": "Frascos llenándose de monedas ($75 vs $300) y billetes en secadores.",
+   "tecnica_visual": "Física de monedas apiladas y proporción gráfica 3 de 4."
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 64,
+   "que_se_ve": "Vista aérea del negocio, beneficios de 1-2M y personaje con fajos.",
+   "tecnica_visual": "Vista isométrica/aérea y contadores de beneficio neto."
+  },
+  {
+   "desde_s": 64,
+   "hasta_s": 70,
+   "que_se_ve": "Ticket gigante saliendo del tótem ($5-8M coste) y avenida con túneles.",
+   "tecnica_visual": "Exageración cómica de ticket impreso y traveling por ciudad."
+  },
+  {
+   "desde_s": 70,
+   "hasta_s": 75,
+   "que_se_ve": "Cartel modificado a 'Es una suscripción (con jabón)' y burbujas.",
+   "tecnica_visual": "Reemplazo de tipografía en letrero con efecto de sello."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 21,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Dinámico, guiado por la cadencia de la locución y transiciones de cámara continuas."
+ },
+ "momento_wow": {
+  "segundo": 49,
+  "que_pasa": "Los dos botes de cristal llenándose de monedas muestran la diferencia abismal de ingresos anuales."
+ },
+ "cierre": {
+  "tipo": "Remate conceptual",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito, enfocado en retención total."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold redondeada con borde negro.",
+  "animacion": "Pop de palabras sincronizado con audio.",
+  "subtitulos": "Una o dos líneas centrales inferiores con alto contraste."
+ },
+ "color_y_luz": "Estética cel shading brillante, saturada, con paleta primaria (azul, amarillo, rojo).",
+ "camara_y_transiciones": [
+  "Traveling lateral continuo",
+  "Cortes directos en cambios de concepto",
+  "Zoom in a pantallas UI",
+  "Vistas cenitales e isométricas"
+ ],
+ "efectos": [
+  "Partículas de burbujas y espuma",
+  "Luz estroboscópica y neones en túnel",
+  "Shaders cel-shaded estilo cómic"
+ ],
+ "graficos_y_datos": "Precios flotantes, etiquetas de desglose, infografía de calendario, botes de acumulación de efectivo y UI de pago.",
+ "sonido": {
+  "voz": "Masculina enérgica, clara, estilo narrador explicativo.",
+  "musica": "Base funk/lo-fi discreta que mantiene el pulso rítmico.",
+  "efectos_sonido": [
+   "Chorro de agua y rodillos",
+   "Bip de tarjeta y caja registradora",
+   "Caída de monedas y claxon",
+   "Papel saliendo de impresora"
+  ],
+  "mezcla": "Voz al frente, efectos sonoros puntuales marcando cada elemento gráfico."
+ },
+ "que_lo_hace_premium": [
+  "Coherencia estilística en 3D cel-shaded",
+  "Física e interacciones creíbles en la infografía",
+  "Diseño de sonido diegético sincronizado a la perfección"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Llenado de frasco con monedas",
+   "como_hacerlo_en_codigo": "Usa useCurrentFrame con interpolación de altura para una máscara y array de monedas con springs escalonados en Y."
+  },
+  {
+   "tecnica": "Calendario dinámico con sellos de coches",
+   "como_hacerlo_en_codigo": "Mapea meses en grid CSS y calcula opacity y scale con spring() activado según el frame correspondiente a la locución."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el modelo de suscripciones de gimnasios: comparar la cuota mensual baja con el coste real por visita de quien nunca asiste."
+}

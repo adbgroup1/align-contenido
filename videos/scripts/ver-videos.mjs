@@ -72,6 +72,8 @@ const verCon = async (url, modelo) => {
   const r = await fetch(`${BASE}/models/${modelo}:generateContent`, {
     method: "POST",
     headers: { "Content-Type": "application/json", "x-goog-api-key": KEY },
+    // 17 dic: sin límite, un modelo colgado tenía la petición 5 min antes de «fetch failed».
+    signal: AbortSignal.timeout(Number(process.env.GEMINI_TIMEOUT_MS ?? 180000)),
     body: JSON.stringify({
       contents: [{ parts: [{ file_data: { file_uri: url } }, { text: PROMPT }] }],
       generationConfig: { responseMimeType: "application/json", temperature: 0.3 },
@@ -100,6 +102,8 @@ const ver = async (url) => {
         ultimo = e;
         console.log(`  ${modelo}: ${e.message.slice(0, 90)}`);
         if (e.status === 429 || e.status === 404 || e.status === 403) agotados.add(modelo);
+        // Red caída o colgada con ese modelo (timeout o «fetch failed»): no se vuelve a probar en esta ronda.
+        else if (!e.status && !(e instanceof SyntaxError)) agotados.add(modelo);
         else if (e.status === 400) throw e; // el vídeo no se puede ver (privado, bloqueado…): no es cosa del modelo
         else if (e instanceof SyntaxError) continue; // JSON mal formado: otro modelo
       }

@@ -1,0 +1,109 @@
+{
+ "id": "MTX37uY9Bzs",
+ "url": "https://www.youtube.com/shorts/MTX37uY9Bzs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Apartó toda la calle con cubetas… y se quedó sin sus 200 tamales 🪣😂",
+ "canal": "Historias Cúbicas Roblox",
+ "vistas": 72149,
+ "ratio": 13,
+ "duracion_s": 18,
+ "formato": "motion sin cara",
+ "nicho": "Humor y comedia cotidiana",
+ "hook": {
+  "texto_y_visual_0_3s": "Mujer animada apartando la calle completa con cubetas gritando '¡Está apartado!'.",
+  "tecnica": "Conflicto relatable y exageración cómica inmediata.",
+  "por_que_engancha": "Conecta al instante con una costumbre popular muy reconocida y frustrante."
+ },
+ "segundo_gancho": "Un repartidor de 200 tamales llega y no encuentra dónde estacionarse por las cubetas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Personaje 3D bloqueando la calle con cubetas.",
+   "tecnica_visual": "Corte rápido con texto flotante animado."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Close-ups a las cubetas etiquetadas para las visitas y el árbol.",
+   "tecnica_visual": "Plano detalle dinámico con movimiento de cámara vertical."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 11,
+   "que_se_ve": "Repartidor de tamales confundido ante la calle llena de cubetas.",
+   "tecnica_visual": "Plano medio con aparición de nota de pedido en pantalla."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 15,
+   "que_se_ve": "El repartidor niega la entrega usando la misma frase '¡Apartado!' y se va.",
+   "tecnica_visual": "Zoom a la cara del repartidor y corte a la camioneta marchándose."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 18,
+   "que_se_ve": "Mujer llorando sin sus tamales y llamada a la acción en texto.",
+   "tecnica_visual": "Plano medio con overlay de pregunta final."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 11,
+  "segundos_por_plano_medio": 1.6,
+  "comentario": "Ritmo cómico muy acelerado con cortes en cada remate de voz."
+ },
+ "momento_wow": {
+  "segundo": 14,
+  "que_pasa": "El repartidor usa el mismo pretexto de la vecina para no entregar los 200 tamales e irse."
+ },
+ "cierre": {
+  "tipo": "Pregunta de debate",
+  "hace_bucle": false,
+  "cta": "¿VÁLIDO O NO?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde negro y fondo amarillo/blanco.",
+  "animacion": "Pop de escala por palabra al ritmo de la voz.",
+  "subtitulos": "Texto dinámico grande en el tercio inferior y central."
+ },
+ "color_y_luz": "Estética nocturna festiva con luces cálidas, papel picado colorido y alto contraste.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Zooms in expresivos a las caras de los personajes",
+  "Movimiento de cámara picado en la vista de la calle"
+ ],
+ "efectos": [
+  "Lágrimas animadas estilo historieta",
+  "Texto con efecto rebotante (spring)",
+  "Iluminación ambiental festiva"
+ ],
+ "graficos_y_datos": "Cartel 3D emergente representando la orden de compra de 200 tamales.",
+ "sonido": {
+  "voz": "Locución actuada con tono cómico, dramático y exagerado.",
+  "musica": "Tema festivo de fondo a volumen moderado.",
+  "efectos_sonido": [
+   "Pop de texto",
+   "Motor de camioneta arrancando",
+   "Efecto de llanto cómico"
+  ],
+  "mezcla": "Voz prominente al frente con efectos puntuales sincronizados al corte."
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D estilo Roblox/blocky muy limpia y expresiva",
+  "Excelente sincronización entre locución, acting 3D y subtítulos",
+  "Estructura narrativa perfecta para formato corto"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos rebotantes por palabra",
+   "como_hacerlo_en_codigo": "Usar `spring()` de Remotion afectando `transform: scale()` sincronizado con los timestamps del audio de voz."
+  },
+  {
+   "tecnica": "Overlay de nota de pedido 3D/2D",
+   "como_hacerlo_en_codigo": "Animar propiedad `translateY` de un componente `<Img />` o `<AbsoluteFill>` usando `interpolate()` con easing para entrada suave."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un Short animado donde un personaje 'aparta' o congela sobres de dinero para aguinaldo/gastos navideños antes de que los 'antojos' intenten gastárselo."
+}

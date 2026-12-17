@@ -1,0 +1,109 @@
+{
+ "id": "pM4DCrV0Kw0",
+ "url": "https://www.youtube.com/shorts/pM4DCrV0Kw0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "In This Town, Every Rejection Makes You Richer 💰 #roblox",
+ "canal": "ClipCentral123",
+ "vistas": 47401,
+ "ratio": 8.3,
+ "duracion_s": 140,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / gaming (Roblox)",
+ "hook": {
+  "texto_y_visual_0_3s": "Lluvia de monedas y personaje flotando con texto llamativo sobre reglas de pueblo",
+  "tecnica": "promesa de ganancia instantánea + visual de dinero cayendo",
+  "por_que_engancha": "combina estética atractiva de Roblox con una mecánica de juego muy visual y curiosa"
+ },
+ "segundo_gancho": "La regla del viernes al atardecer donde el más pobre es lanzado por el muro",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 15,
+   "que_se_ve": "Introducción de las reglas del pueblo y cómo llueve dinero al decir no",
+   "tecnica_visual": "animación 3D de Roblox con contadores de dinero flotantes"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 30,
+   "que_se_ve": "Presentación del protagonista Theo, el más pobre del pueblo",
+   "tecnica_visual": "zoom in en personaje con hoodie verde y pocas monedas"
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 60,
+   "que_se_ve": "Ascenso de Bryce el rico y el descubrimiento de la fuente del dinero",
+   "tecnica_visual": "montaña de oro gigante y contadores dinámicos"
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 105,
+   "que_se_ve": "La gran revelación de que cada 'no' genera dinero para quien lo dice",
+   "tecnica_visual": "secuencia rápida de interacciones escolares con monedas volando"
+  },
+  {
+   "desde_s": 105,
+   "hasta_s": 140,
+   "que_se_ve": "El enfrentamiento final y el giro de la trama donde Bryce pierde todo",
+   "tecnica_visual": "atardecer rosa dramático y lanzamiento de la montaña de oro"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 42,
+  "segundos_por_plano_medio": 3.3,
+  "comentario": "ritmo dinámico con cortes frecuentes sincronizados con efectos de sonido y acciones"
+ },
+ "momento_wow": {
+  "segundo": 130,
+  "que_pasa": "la montaña entera de oro de Bryce sale volando por los aires por un 'no'"
+ },
+ "cierre": {
+  "tipo": "moraleja final con giro irónico",
+  "hace_bucle": false,
+  "cta": ""
+ },
+ "tipografia": {
+  "estilo": "fuente gruesa sans-serif estilo meme/gaming",
+  "animacion": "aparición palabra por palabra con escala y cambio de color",
+  "subtitulos": "centrados, grandes, con fondo negro o contraste fuerte"
+ },
+ "color_y_luz": "colores vibrantes tipo Roblox, cambiando a tonos rosados/morados en escenas de atardecer",
+ "camara_y_transiciones": [
+  "zoom in rápido en puntos clave",
+  "panorámicas verticales",
+  "cortes directos sin transiciones suaves"
+ ],
+ "efectos": [
+  "partículas de monedas doradas cayendo",
+  "brillos en los contadores",
+  "sombras dramáticas"
+ ],
+ "graficos_y_datos": "contadores de monedas flotantes sobre cada personaje que cambian en tiempo real",
+ "sonido": {
+  "voz": "narrador masculino con tono enérgico y narrativo de storytelling",
+  "musica": "beats de fondo lúdicos y misteriosos estilo juego",
+  "efectos_sonido": [
+   "sonido de monedas tintineando",
+   "campanadas",
+   "efectos de interfaz"
+  ],
+  "mezcla": "voces efectistas altas, música en segundo plano equilibrada"
+ },
+ "que_lo_hace_premium": [
+  "sincronización perfecta entre la narrativa y los contadores de dinero",
+  "narrativa de 'underdog' muy bien estructurada",
+  "estética 3D limpia y reconocible"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "contador de dinero flotante dinámico",
+   "como_hacerlo_en_codigo": "Usar interpolate y spring de Remotion para animar números ascendentes dentro de un componente absoluteFill con estilo de caja dorada."
+  },
+  {
+   "tecnica": "aparición de texto palabra por palabra estilo karaoke",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con delays calculados usando useCurrentFrame y aplicar transformaciones scale y opacity."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado con avatares minimalistas donde cada vez que un usuario dice 'gasto innecesario', se visualice una alcancía perdiendo dinero en tiempo real con contadores dinámicos."
+}

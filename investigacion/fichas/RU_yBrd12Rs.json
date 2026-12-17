@@ -1,0 +1,109 @@
+{
+ "id": "RU_yBrd12Rs",
+ "url": "https://www.youtube.com/shorts/RU_yBrd12Rs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.7-flash",
+ "titulo": "Cobró 500 a todo el edificio para la posada… y se le olvidó pagar a ella 🫔💰",
+ "canal": "Historias Cúbicas Roblox",
+ "vistas": 161225,
+ "ratio": 29,
+ "duracion_s": 19,
+ "formato": "otro",
+ "nicho": "animación narrativa y finanzas cotidianas",
+ "hook": {
+  "texto_y_visual_0_3s": "Señora exigiendo dinero con alcancía y cartel: '¡El que no coopera, no come!'",
+  "tecnica": "Conflicto inmediato y regla moral autoritaria expuesta de golpe",
+  "por_que_engancha": "Genera indignación y curiosidad por ver la resolución del abuso"
+ },
+ "segundo_gancho": "Corte a la lista de pagos donde los vecinos van entregando billetes uno a uno",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Vecina recolectando $500 frente a la puerta del edificio con alcancía de cerdito.",
+   "tecnica_visual": "Plano medio animado 2D con banner superior y subtítulos dinámicos"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Vecinos y el abuelo pagando sus cuotas; el niño intenta comer y lo rechazan.",
+   "tecnica_visual": "Cortes rápidos de interacción personaje a personaje con dinero entrando al cerdo"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 11,
+   "que_se_ve": "Señalan la lista oficial en la puerta: el departamento 3°B no tiene marca de pago.",
+   "tecnica_visual": "Primer plano a la lista tipo checklist con casillas verdes y una vacía"
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 15,
+   "que_se_ve": "Los vecinos le aplican su propia regla y le retiran el plato de comida.",
+   "tecnica_visual": "Plano grupal con cambio drástico de roles y expresiones faciales"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 19,
+   "que_se_ve": "La organizadora sola y triste con el dinero recaudado pero el plato vacío.",
+   "tecnica_visual": "Zoom lento al personaje con contraste visual alcancía llena vs plato vacío"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 9,
+  "segundos_por_plano_medio": 2.1,
+  "comentario": "Dinámico y picado, sincronizado con las frases del diálogo para maximizar tensión y resolución rápida"
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "Primer plano del cartel mostrando que la organizadora es la única sin palomita de pago"
+ },
+ "cierre": {
+  "tipo": "ironía / lección moral",
+  "hace_bucle": false,
+  "cta": "ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold redondeada con borde negro y sombras",
+  "animacion": "Palabra por palabra con escala pop",
+  "subtitulos": "Texto central inferior de alto contraste con colores alternados"
+ },
+ "color_y_luz": "Paleta festiva pero desaturada en pasillo, contrastando tonos rosados cálidos de la señora con verdes fríos del pasillo",
+ "camara_y_transiciones": [
+  "Cortes directos al ritmo de la voz",
+  "Zoom in a detalles clave (lista y alcancía)",
+  "Reencuadres sutiles para enfatizar expresiones"
+ ],
+ "efectos": [
+  "Bouncing en tipografía",
+  "Partículas sutiles de fondo",
+  "Microanimaciones en ojos y manos"
+ ],
+ "graficos_y_datos": "Checklist de departamentos tipo infografía integrada en el escenario",
+ "sonido": {
+  "voz": "Doblaje expresivo multi-personaje con acento latino cómico/dramático",
+  "musica": "Base acústica ligera navideña en segundo plano",
+  "efectos_sonido": [
+   "Chime de moneda/alcancía",
+   "Pop cómico",
+   "Whoosh de movimientos de brazos"
+  ],
+  "mezcla": "Voces al frente con música muy atenuada para priorizar la historia"
+ },
+ "que_lo_hace_premium": [
+  "Acting y lip-sync bien sincronizados con la narración",
+  "Storytelling visual con moraleja clara sobre finanzas comunitarias",
+  "Diseño de arte consistente y caricaturesco"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Checklist dinámico animado",
+   "como_hacerlo_en_codigo": "Crear un array de items con spring(); activar 'check' mediante interpolate() con delay escalonado y cambiar la última casilla a estado false con borde parpadeante."
+  },
+  {
+   "tecnica": "Subtítulos estilo pop palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear tokens de transcripción con timestamps; aplicar transform: scale(spring({frame, fps, config: {damping: 12}})) condicional al frame activo."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar la fábula al presupuesto familiar o de oficina: 'El que exige ahorrar pero gasta en secreto', mostrando un dashboard animado que revela al culpable de descuadrar el fondo común."
+}

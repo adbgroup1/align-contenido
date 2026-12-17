@@ -1,0 +1,143 @@
+{
+ "id": "2GzuEydrNPk",
+ "url": "https://www.youtube.com/shorts/2GzuEydrNPk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Tipos de personas en el estreno de AVENGERS: DOOMSDAY 🍿",
+ "canal": "Kuriox",
+ "vistas": 396340,
+ "ratio": 616.4,
+ "duracion_s": 62,
+ "formato": "motion sin cara",
+ "nicho": "Entretenimiento y Pop Culture",
+ "hook": {
+  "texto_y_visual_0_3s": "Póster de 'Avengers: Doomsday' con el texto 'Tipos de personas en el estreno'.",
+  "tecnica": "Premisa humorística basada en un evento de tendencia.",
+  "por_que_engancha": "Genera curiosidad e identificación rápida en la audiencia."
+ },
+ "segundo_gancho": "Presentación acelerada de la lista numerada ('1. El fan número 1').",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Póster de cine animado de Doctor Doom.",
+   "tecnica_visual": "Texto enmarcado sobre ilustración en movimiento."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 12,
+   "que_se_ve": "Personaje con cartel 'Doom es mi papá'.",
+   "tecnica_visual": "Aparición de elemento gráfico flotante."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 18,
+   "que_se_ve": "Tres personas en la sala; una hace preguntas.",
+   "tecnica_visual": "Bocadillo de texto animado estilo cómic."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 25,
+   "que_se_ve": "Personaje mirando el móvil y haciendo muecas.",
+   "tecnica_visual": "Expresión facial exagerada y texto flotante."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 31,
+   "que_se_ve": "Personaje robando palomitas al vecino.",
+   "tecnica_visual": "Animación de interacción entre personajes."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 37,
+   "que_se_ve": "Personaje aplaudiendo eufórico.",
+   "tecnica_visual": "Efectos de destellos sobre el personaje."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 42,
+   "que_se_ve": "Pareja en el cine: uno grita y la otra duerme.",
+   "tecnica_visual": "Simbolismo gráfico (iconos de sueño 'Zzz')."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 48,
+   "que_se_ve": "Personaje llorando por refresco derramado.",
+   "tecnica_visual": "Gota de agua/lágrima y caída del vaso animada."
+  },
+  {
+   "desde_s": 48,
+   "hasta_s": 51,
+   "que_se_ve": "Personaje corriendo al baño en el clímax.",
+   "tecnica_visual": "Texto impactante 'BOOM!' y desplazamiento rápido."
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 58,
+   "que_se_ve": "Chica yéndose temprano y viéndolo luego en el celular.",
+   "tecnica_visual": "Cambio de escenario (sala a casa) por corte."
+  },
+  {
+   "desde_s": 58,
+   "hasta_s": 62,
+   "que_se_ve": "Mosaico con todos los personajes y botón de suscripción.",
+   "tecnica_visual": "Composición multi-personaje con CTA animado."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 11,
+  "segundos_por_plano_medio": 5.6,
+  "comentario": "Estructura de lista con transiciones constantes por cada punto humorístico."
+ },
+ "momento_wow": {
+  "segundo": 55,
+  "que_pasa": "Giro narrativo donde la chica descubre por celular que se perdió lo mejor."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción + Botón CTA",
+  "hace_bucle": false,
+  "cta": "Suscríbete a Curiox"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con trazo negro y sombra.",
+  "animacion": "Aparición palabra por palabra sincronizada con el audio.",
+  "subtitulos": "Texto inferior en caja amarilla/blanca con resalte."
+ },
+ "color_y_luz": "Paleta saturada 2D, contraste alto con fondos oscuros tipo sala de cine.",
+ "camara_y_transiciones": [
+  "Cortes directos entre escenas",
+  "Panorámica sutil de entrada/salida"
+ ],
+ "efectos": [
+  "Bocadillos de texto",
+  "Brillos/destellos en aplausos",
+  "Iconos animantes (reloj, Zzz)"
+ ],
+ "graficos_y_datos": "Ilustraciones vectoriales de estilo dibujo animado (flat 2D).",
+ "sonido": {
+  "voz": "Locución masculina dinámica y cómica.",
+  "musica": "Pista instrumental de fondo rápida e incitante.",
+  "efectos_sonido": [
+   "Pop al aparecer texto",
+   "Grito cósmico"
+  ],
+  "mezcla": "Voz sobresaliente al frente, música en plano secundario medio."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes consistente",
+  "Sincronización impecable de subtítulos y voz",
+  "Formato de lista altamente enganchante"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos por palabra",
+   "como_hacerlo_en_codigo": "Usar `useCurrentFrame()` para mapear cada palabra según los tiempos del archivo de transcripción (JSON de Whisper) y cambiar opacidad o escala del componente `<Text>`."
+  },
+  {
+   "tecnica": "Entrada de personajes por lista numerada",
+   "como_hacerlo_en_codigo": "Crear un componente `<Sequence>` por cada punto de la lista usando `interpolate()` en `translateY` o `scale` con un efecto `spring` de Remotion para darle rebote."
+  }
+ ],
+ "idea_para_ALIGN": "'9 Tipos de inversores cuando cae el mercado': Adaptar la estructura humorística usando personajes ilustrados en 2D para mostrar reacciones ante crisis financieras."
+}

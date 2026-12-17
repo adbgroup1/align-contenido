@@ -1,0 +1,103 @@
+{
+ "id": "jrdV4d0hoes",
+ "url": "https://www.youtube.com/shorts/jrdV4d0hoes",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Job vs Business: Send This to Your Bro 🤝 #shorts #jobvsbusiness #bro #motivation",
+ "canal": "ThoughtShine Daily Motivation",
+ "vistas": 16607712,
+ "ratio": 186.2,
+ "duracion_s": 54,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y desarrollo personal",
+ "hook": {
+  "texto_y_visual_0_3s": "Una bifurcación en el camino con dos opciones: 'BUSINESS' y '9-5 JOB'.",
+  "tecnica": "Visualización de dilema existencial",
+  "por_que_engancha": "Presenta un conflicto binario inmediato con el que la audiencia se identifica al instante."
+ },
+ "segundo_gancho": "La aparición de 'YOU' y 'BRO' que se separan del grupo masivo, creando una narrativa de 'nosotros contra el mundo'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Multitud caminando hacia el '9-5 JOB', dos personajes se desvían hacia 'BUSINESS'.",
+   "tecnica_visual": "Animación de personajes tipo stickman con movimiento fluido."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 13,
+   "que_se_ve": "Intercambio de objetos y decisiones (riesgo vs seguridad).",
+   "tecnica_visual": "Cambio de accesorios (corbatas, maletines) mediante cortes rápidos."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 23,
+   "que_se_ve": "Los personajes superan obstáculos mientras otros fracasan.",
+   "tecnica_visual": "Uso de planos de seguimiento para mostrar progreso."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 54,
+   "que_se_ve": "Momentos de dificultad, apoyo mutuo y llegada final a la mansión.",
+   "tecnica_visual": "Transiciones de cámara suave y cambios de iluminación ambiental."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 15,
+  "segundos_por_plano_medio": 3.6,
+  "comentario": "Ritmo constante que acelera ligeramente en los momentos de superación."
+ },
+ "momento_wow": {
+  "segundo": 39,
+  "que_pasa": "La apertura de las puertas con el letrero 'SUCCESS' tras un largo camino de dificultades."
+ },
+ "cierre": {
+  "tipo": "Final feliz con mensaje de éxito",
+  "hace_bucle": true,
+  "cta": "Implícita a través de la narrativa de éxito compartido."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, estilo burbuja de diálogo.",
+  "animacion": "Aparece con efecto pop-in.",
+  "subtitulos": "No tiene, usa etiquetas de texto sobre los personajes."
+ },
+ "color_y_luz": "Paleta oscura con acentos de luz cálida en momentos de éxito y tonos fríos en momentos de fracaso.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in suave",
+  "Panorámicas laterales"
+ ],
+ "efectos": [
+  "Sonidos de pasos",
+  "Efectos de interfaz (pop)",
+  "Sonido ambiental de lluvia y ciudad"
+ ],
+ "graficos_y_datos": "Uso de iconos simples (maletín, teléfono, libro) para representar conceptos financieros.",
+ "sonido": {
+  "voz": "Sin voz en off, narrativa puramente visual y musical.",
+  "musica": "Lo-fi hip hop con ritmo constante y motivador.",
+  "efectos_sonido": [
+   "Pasos",
+   "Sonido de puertas",
+   "Notificaciones de móvil"
+  ],
+  "mezcla": "Equilibrada, priorizando la música sobre los efectos."
+ },
+ "que_lo_hace_premium": [
+  "Narrativa visual clara sin necesidad de texto complejo",
+  "Uso inteligente de la psicología del espectador",
+  "Sincronización perfecta entre música y acciones"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Movimiento de personajes en grupo",
+   "como_hacerlo_en_codigo": "Usar 'interpolate' para calcular la posición X e Y de múltiples instancias de un componente 'Stickman' basándose en el tiempo."
+  },
+  {
+   "tecnica": "Transiciones de accesorios",
+   "como_hacerlo_en_codigo": "Condicionales de renderizado (if/else) dentro del componente del personaje para cambiar el prop 'accessory' en frames específicos."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de 'dilemas financieros' donde el usuario deba elegir entre dos caminos, mostrando las consecuencias a largo plazo de cada uno mediante animaciones similares."
+}

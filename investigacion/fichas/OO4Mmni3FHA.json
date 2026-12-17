@@ -1,0 +1,102 @@
+{
+ "id": "OO4Mmni3FHA",
+ "url": "https://www.youtube.com/shorts/OO4Mmni3FHA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "What If You Grew Up Waiting For GTA 6? #shorts #gta6 #gta5 #gta  #animation #whatif #comedy",
+ "canal": "The If Clause",
+ "vistas": 124951,
+ "ratio": 844.3,
+ "duracion_s": 81,
+ "formato": "motion sin cara",
+ "nicho": "entretenimiento / cultura pop / juegos",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta directa sobre el primer recuerdo de GTA 5 con personaje animado en 2013",
+  "tecnica": "Curiosidad y nostalgia instantánea",
+  "por_que_engancha": "Genera conexión emocional inmediata con el espectador mediante un recuerdo compartido de la infancia."
+ },
+ "segundo_gancho": "La espera de 13 años estructurada como una cronología de vida que avanza con cada año.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 12,
+   "que_se_ve": "Personajes de monigotes jugando en 2013, pantalla apagada y calendario cayendo.",
+   "tecnica_visual": "Animación 2D minimalista estilo monigote con cambios de año numéricos."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 35,
+   "que_se_ve": "Evolución temporal de 2014 a 2019: PlayStation 4, hermano pequeño creciendo, escuela y primer trabajo.",
+   "tecnica_visual": "Secuencia cronológica rápida con iconos contextuales y gráficos flotantes."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 60,
+   "que_se_ve": "Llegada de PS5, pandemia de 2021, tráiler repetido 400 veces y retrasos de fecha.",
+   "tecnica_visual": "Tachado de calendarios, contador de reproducciones gigante y cambio de color en fechas."
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 81,
+   "que_se_ve": "Llegada del día de lanzamiento en 2026, el hermano toma el control y ciclo reiniciado con otro niño.",
+   "tecnica_visual": "Transición de reloj a medianoche, cambio de personaje y fundido a bucle."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo muy dinámico impulsado por el salto de años y eventos vitales consecutivos."
+ },
+ "momento_wow": {
+  "segundo": 57,
+  "que_pasa": "El reloj marca las 00:00 de 2026 y el hermano pequeño le roba el mando en el último segundo."
+ },
+ "cierre": {
+  "tipo": "Bucle narrativo",
+  "hace_bucle": true,
+  "cta": "Pregunta final para comentarios sobre cuánto tiempo esperó el espectador"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa estilo meme / impacto",
+  "animacion": "Texto flotante con resaltado amarillo por palabra clave",
+  "subtitulos": "Sí, dinámicos centrados en pantalla"
+ },
+ "color_y_luz": "Paleta nocturna en tonos azules oscuros con contraste brillante en amarillo para el texto y los elementos clave.",
+ "camara_y_transiciones": [
+  "Cortes secos sincronizados con los cambios de año",
+  "Zoom in y out sutil en elementos clave como calendarios y mandos"
+ ],
+ "efectos": [
+  "Iconos de notificaciones flotantes",
+  "Contadores animados",
+  "Efectos de tachado en carteles de fechas"
+ ],
+ "graficos_y_datos": "Calendarios animados, contadores de reproducciones de tráiler y cronología de años.",
+ "sonido": {
+  "voz": "Narración masculina profunda, pausada y nostálgica con tono cinematográfico",
+  "musica": "Pista ambiental de suspense y nostalgia con crescendo rítmico",
+  "efectos_sonido": [
+   "Clics de reloj",
+   "Sonidos de UI",
+   "Pitidos de cuenta atrás"
+  ],
+  "mezcla": "Voz muy clara al frente con efectos sutiles perfectamente sincronizados."
+ },
+ "que_lo_hace_premium": [
+  "Narrativa emocional muy trabajada que conecta el paso del tiempo real con un videojuego",
+  "Animación fluida y expresiva con monigotes sencillos pero llenos de vida",
+  "Estructura de bucle perfecta que invita a ver el vídeo otra vez"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Cambio dinámico de años con efectos de calendario cayendo",
+   "como_hacerlo_en_codigo": "Usar interpolate y spring de Remotion para animar la rotación y caída de elementos tipo hoja de calendario usando componentes JSX condicionales por año."
+  },
+  {
+   "tecnica": "Contadores y métricas flotantes gigantes sincronizadas con audio",
+   "como_hacerlo_en_codigo": "Emplear useCurrentFrame() para calcular el valor del contador numérico de forma exponencial o lineal acompañado de un efecto scale con muelle."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta misma estructura narrativa de cronología temporal y envejecimiento a la evolución de la riqueza personal y los errores financieros comunes a lo largo de 13 años."
+}

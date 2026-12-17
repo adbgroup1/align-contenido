@@ -1,0 +1,136 @@
+{
+ "id": "-_09QM2JuyM",
+ "url": "https://www.youtube.com/shorts/-_09QM2JuyM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Cómo ganar dinero con una idea absurda: vendió píxeles a $1 #ideasdenegocios",
+ "canal": "Sensei Truko",
+ "vistas": 25077,
+ "ratio": 15.7,
+ "duracion_s": 83,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Este chico vendió píxeles de computadora por un millón de dólares y unos hackers casi se lo quitan todo",
+  "tecnica": "promesa de gran cantidad de dinero + conflicto de amenaza inminente",
+  "por_que_engancha": "combina riqueza extrema con peligro repentino, generando curiosidad inmediata por saber cómo pasó y cómo sobrevivió."
+ },
+ "segundo_gancho": "A los 21 años sin querer endeudarse para ir a la universidad, ideó el negocio más tonto y rentable del mundo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Personaje junto a monitor con dibujo de una casa y sol",
+   "tecnica_visual": "animación 3D estilo low poly con subtítulos dinámicos gigantes"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Hackers oscuros frente a pantallas rojas de error",
+   "tecnica_visual": "cambio de escenario a zona oscura y amenazante"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 15,
+   "que_se_ve": "Joven frente a universidad y luego pensando con bombilla",
+   "tecnica_visual": "transiciones rápidas de escenarios y elementos flotantes"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 24,
+   "que_se_ve": "Monitor con cuadrícula vacía y primer cliente comprando un píxel",
+   "tecnica_visual": "zoom in al monitor y aparición de contador de días"
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 30,
+   "que_se_ve": "Noticias en TV mostrando la página web y múltiples compradores",
+   "tecnica_visual": "pantalla de televisión simulada dentro de la animación"
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 40,
+   "que_se_ve": "Globo terráqueo con cubos cayendo y aglomeración frente a cartel",
+   "tecnica_visual": "rotación 3D del planeta y multiplicación de avatares"
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 58,
+   "que_se_ve": "Correos de extorsión, servidores hackeados y pantalla de error 503",
+   "tecnica_visual": "efectos de glitch y pantallas rojas intermitentes"
+  },
+  {
+   "desde_s": 58,
+   "hasta_s": 68,
+   "que_se_ve": "Subasta final, martillo y lluvia de billetes con la cifra final",
+   "tecnica_visual": "animación festiva con partículas de dinero cayendo"
+  },
+  {
+   "desde_s": 68,
+   "hasta_s": 83,
+   "que_se_ve": "Sabio animado explicando el principio de escasez y llamada a la acción",
+   "tecnica_visual": "personaje secundario tipo maestro y texto final para comentar"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "ritmo vertiginoso constante con cambios de plano cada 2 o 3 segundos para mantener la atención sin fatiga visual"
+ },
+ "momento_wow": {
+  "segundo": 48,
+  "que_pasa": "miles de computadoras atacan simultáneamente la página y aparece el error 503 durante 6 días cuando estaba a punto de llegar al millón"
+ },
+ "cierre": {
+  "tipo": "moraleja de escasez + CTA de comentarios",
+  "hace_bucle": false,
+  "cta": "comenta PIXEL y te digo cómo aplicar la escasez en tu negocio"
+ },
+ "tipografia": {
+  "estilo": "fuente sans-serif bold, tipo Montserrat o Fredoka",
+  "animacion": "aparición palabra por palabra con escala y cambio de color amarillo en palabras clave",
+  "subtitulos": "centrados, cortos, máximo 3 palabras visibles simultáneamente"
+ },
+ "color_y_luz": "paleta vibrante y cálida en tonos madera y azul, contrastada con rojo intenso en momentos de peligro y hacker",
+ "camara_y_transiciones": [
+  "zoom in y zoom out agresivos",
+  "paneos laterales rápidos",
+  "cortes directos sin fundidos",
+  "rotación de cámara orbital en escenas globales"
+ ],
+ "efectos": [
+  "glitch digital",
+  "partículas de dinero",
+  "bombilla de ideas flotante",
+  "efectos de sonido de interfaz y caja registradora"
+ ],
+ "graficos_y_datos": "cuadrícula de un millón de píxeles interactiva que se va llenando de colores y marcas comerciales progresivamente",
+ "sonido": {
+  "voz": "narrador enérgico, tono rápido y conversacional en español latino",
+  "musica": "beats electrónicos de fondo con tensión creciente y clímax triunfal",
+  "efectos_sonido": [
+   "clics de ratón",
+   "campana de subasta",
+   "alarma de hackeo",
+   "dinero cayendo"
+  ],
+  "mezcla": "voces muy altas y claras, efectos sincronizados perfectamente con cada acción visual"
+ },
+ "que_lo_hace_premium": [
+  "consistencia de personajes 3D estilo low poly",
+  "sincronización milimétrica entre narración, texto en pantalla y eventos visuales",
+  "narrativa de storytelling con arco dramático claro (problema, solución, éxito, crisis, clímax, moraleja)"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado",
+   "como_hacerlo_en_codigo": "Usar un array de palabras con timestamps, interpolar `scale` de 1 a 1.2 en el frame exacto usando `spring()` y cambiar `color` a amarillo en la palabra activa."
+  },
+  {
+   "tecnica": "Cuadrícula interactiva de píxeles que se llenan",
+   "como_hacerlo_en_codigo": "Crear un componente Grid con bucle CSS Grid de 1000x1000 celdas, usando `interpolate()` para cambiar colores de celdas según el frame y simular compras progresivas."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video vertical animado en Remotion sobre cómo un creador de contenido pasó de 0 a 100k seguidores usando una sola estrategia contraintuitiva, aplicando el mismo ritmo de cortes rápidos y subtítulos dinámicos."
+}

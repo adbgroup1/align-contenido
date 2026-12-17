@@ -1,0 +1,81 @@
+{
+ "id": "nHajg6mpCso",
+ "url": "https://www.youtube.com/shorts/nHajg6mpCso",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "They Told Tyler Perry It Wouldn't Make Money, So He Kept 100% #shorts",
+ "canal": "The Million Minute",
+ "vistas": 29980,
+ "ratio": 70.4,
+ "duracion_s": 20,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales y negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Título superior en amarillo 'TYLER PERRY TOLD IT WON'T MAKE MONEY, KEPT 100%' y el orador hablando con micrófono en primer plano",
+  "tecnica": "Contraste de opinión fuerte con promesa de éxito y titular llamativo arriba",
+  "por_que_engancha": "Genera curiosidad inmediata sobre cómo alguien logró retener el 100% pese a que le dijeron que no funcionaría"
+ },
+ "segundo_gancho": "Mencionar la cifra millonaria de la nómina anual para validar su autoridad y generar asombro",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Tyler Perry en sofá blanco hablando con micrófono y subtítulos dinámicos palabra por palabra centrados",
+   "tecnica_visual": "Plano medio corto con subtítulos grandes resaltados en amarillo y blanco"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 20,
+   "que_se_ve": "Continuación de la charla con inserción de cuadro inferior de 'OUR TAKE' con consejo resumido",
+   "tecnica_visual": "Caja de texto inferior flotante y subtítulos con palabras clave resaltadas"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 1,
+  "segundos_por_plano_medio": 20,
+  "comentario": "Plano prácticamente continuo con mínima variación de escala y uso muy fuerte de subtítulos animados para mantener el ritmo"
+ },
+ "momento_wow": {
+  "segundo": 15,
+  "que_pasa": "Dice que su nómina del año pasado fue de 152 millones de dólares"
+ },
+ "cierre": {
+  "tipo": "frase contundente de liderazgo",
+  "hace_bucle": false,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con alta legibilidad en móvil",
+  "animacion": "Texto flotante y resaltado de palabras clave en amarillo",
+  "subtitulos": "Centrales, estilo Alex Hormozi, cortos y muy dinámicos"
+ },
+ "color_y_luz": "Fondo corporativo azul oscuro y neutro, iluminación de estudio profesional de alta calidad",
+ "camara_y_transiciones": [
+  "Plano medio fijo con ligero zoom in digital"
+ ],
+ "efectos": [
+  "Subtítulos dinámicos automáticos con resaltado de color"
+ ],
+ "graficos_y_datos": "Caja inferior 'OUR TAKE: If they think it's worth nothing, own all of it.'",
+ "sonido": {
+  "voz": "Voz grave, clara, enérgica y cercana de orador profesional",
+  "musica": "Fondo musical corporativo inspirador de baja intensidad",
+  "efectos_sonido": [
+   "pops de texto opcionales"
+  ],
+  "mezcla": "Voz nítida sobre música de fondo suave"
+ },
+ "que_lo_hace_premium": [
+  "Iluminación profesional de entrevista",
+  "Subtítulos impecables con código de colores",
+  "Autoridad y carisma del orador con una cifra final impactante"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado en amarillo",
+   "como_hacerlo_en_codigo": "Uso de useCurrentFrame y un array de palabras con marcas de tiempo (timestamps) para cambiar el color de fill y aplicar una ligera animación de escala a la palabra activa usando spring()"
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado con avatares o gráficos de barras que muestren cómo retener el 100% de la propiedad intelectual frente a aceptar tratos de discografías o productoras tradicionales."
+}

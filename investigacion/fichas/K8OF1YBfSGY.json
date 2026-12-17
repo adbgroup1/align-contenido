@@ -1,0 +1,128 @@
+{
+ "id": "K8OF1YBfSGY",
+ "url": "https://www.youtube.com/shorts/K8OF1YBfSGY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Why Selling More for Less Actually Works 🤯 #business #money #shorts",
+ "canal": "Shorts Inteligents",
+ "vistas": 28109,
+ "ratio": 530.4,
+ "duracion_s": 58,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y estrategia empresarial",
+ "hook": {
+  "texto_y_visual_0_3s": "Dos tipos vendieron té helado en una lata gigante de cerveza por el precio de una botella pequeña.",
+  "tecnica": "Contraste de escala y oferta absurda",
+  "por_que_engancha": "Plantea una anomalía de mercado imposible que despierta curiosidad inmediata."
+ },
+ "segundo_gancho": "Alrededor del segundo 16 revela el giro: nombran el producto como un estado que no visitaron y ponen el precio impreso en la lata.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Mostrador de tienda con lata gigante de Iced Tea y botella pequeña.",
+   "tecnica_visual": "Personajes 2D estilo cartoon sobre fondo 3D cel-shaded."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Furgoneta de reparto y calle de Brooklyn.",
+   "tecnica_visual": "Plano general con movimiento de cámara lateral."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Oficina corporativa y despacho de los rivales riéndose.",
+   "tecnica_visual": "Zoom in rápido sobre expresiones faciales."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 24,
+   "que_se_ve": "Fábrica y aplicación de la etiqueta de 99 centavos.",
+   "tecnica_visual": "Gráficos flotantes y comparativa de precios."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 35,
+   "que_se_ve": "Tienda con dueño enfadado y rivales comprando anuncios de TV.",
+   "tecnica_visual": "Transiciones rápidas con carteles de precios subiendo."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 43,
+   "que_se_ve": "Oficina con jefes confundidos y explicación de costes.",
+   "tecnica_visual": "Iconos de interrogación y gráficos de costes."
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 51,
+   "que_se_ve": "Pizzería comparando tamaño grande y mediano.",
+   "tecnica_visual": "Panorámica horizontal sobre mostradores de pizza."
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 58,
+   "que_se_ve": "Pila gigantesca de latas y los creadores convertidos en multimillonarios.",
+   "tecnica_visual": "Plano cenital descendente con explosión de monedas."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 2.6,
+  "comentario": "Ritmo muy ágil con cambios de escenario constantes y refuerzo visual de cada concepto económico."
+ },
+ "momento_wow": {
+  "segundo": 33,
+  "que_pasa": "La lata gigante mantiene su precio de 99 céntimos mientras todo lo demás se encarece por la inflación del aluminio."
+ },
+ "cierre": {
+  "tipo": "Resolución inspiradora con moraleja",
+  "hace_bucle": false,
+  "cta": "Sin llamada a la acción explícita, centrado en el storytelling de retención."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa y redondeada tipo cómic",
+  "animacion": "Texto flotante con aparición palabra por palabra y subrayado dinámico en amarillo y rojo",
+  "subtitulos": "Centrados con resaltes de color en las palabras clave"
+ },
+ "color_y_luz": "Paleta vibrante estilo dibujos animados modernos con predominio de rojos, azules y tonos cálidos en exteriores.",
+ "camara_y_transiciones": [
+  "Zooms dinámicos en momentos de sorpresa",
+  "Pans laterales para mostrar entornos",
+  "Cortes secos sincronizados con la voz en off"
+ ],
+ "efectos": [
+  "Destellos dorados en precios y monedas",
+  "Líneas de gráficos financieros ascendentes",
+  "Partículas de dinero flotando"
+ ],
+ "graficos_y_datos": "Gráficos de líneas de aluminio ascendentes, carteles de precios con estrellas rojas y etiquetas de dólares.",
+ "sonido": {
+  "voz": "Locución masculina dinámica, clara y con tono narrativo de misterio y revelación",
+  "musica": "Beats de hip-hop lo-fi alegre con subidas de tensión orquestales",
+  "efectos_sonido": [
+   "Ding de caja registradora",
+   "Silbidos de gráficos",
+   "Sonido de monedas",
+   "Efectos de zoom"
+  ],
+  "mezcla": "Voces al frente, efectos de sonido claros y música equilibrada sin saturar"
+ },
+ "que_lo_hace_premium": [
+  "Estilo de animación 2D integrado en entornos 3D limpios",
+  "Explicación visual de conceptos complejos de economía de escala",
+  "Sincronización milimétrica entre locución, gráficos y efectos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Zoom in dramático con gráficos flotantes sincronizados",
+   "como_hacerlo_en_codigo": "Usar interpolate() en Remotion sobre la propiedad scale de una vista 3D basada en el frame actual, combinándolo con useCurrentFrame() para activar la aparición de elementos SVG como estrellas o carteles de precios con resorte (spring)."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con cambio de color",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo, calculando qué palabra mostrar según frameToTime() y aplicando un componente Text con animación de opacidad y escala mediante interpolate."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video similar explicando cómo los modelos de suscripción ocultan costes usando comparativas visuales extremas entre productos cotidianos animados en 3D."
+}

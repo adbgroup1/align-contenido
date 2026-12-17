@@ -1,0 +1,116 @@
+{
+ "id": "otPdHULlGQI",
+ "url": "https://www.youtube.com/shorts/otPdHULlGQI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Cuánto deja un puesto de pozole? #shorts #negocios #emprender",
+ "canal": "Más allá del Dinero",
+ "vistas": 276811,
+ "ratio": 28.6,
+ "duracion_s": 206,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / emprendimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto gigante amarillo sobre fondo rojo con cifra '$9,685 para arrancar' y vídeo de olla de pozole burbujeando",
+  "tecnica": "Shock financiero inicial con cifra exacta + pregunta de dolor económico",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el costo real de iniciar un negocio de comida popular con poco dinero"
+ },
+ "segundo_gancho": "¿Cuánto te queda de verdad? Si nada más abres sábado y domingo",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Título de arranque, imagen de olla de pozole con ingredientes alrededor y desglose de costos iniciales",
+   "tecnica_visual": "Zoom in rápido con elementos gráficos flotantes y texto grande en negrita"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 24,
+   "que_se_ve": "Definición visual de qué es el pozole, ingredientes principales (maíz, puerco, salsa) y complementos",
+   "tecnica_visual": "Iconografía animada sobre fondo estilo cuaderno cuadriculado"
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 46,
+   "que_se_ve": "Lista de compras iniciales para arrancar con precios individuales y total de 12,000 pesos",
+   "tecnica_visual": "Tabla tipo checklist con precios resaltados en amarillo y subrayados"
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 110,
+   "que_se_ve": "Cálculo detallado por plato: costos de ingredientes, gas, plato, cuchara y ganancia neta por porción",
+   "tecnica_visual": "Ticket de compra animado que se despliega línea por línea con montos"
+  },
+  {
+   "desde_s": 110,
+   "hasta_s": 144,
+   "que_se_ve": "Análisis de márgenes, truco de la carne mixta (maciza + cabeza) y proyecciones de ganancia semanal y mensual",
+   "tecnica_visual": "Gráficas de barras comparativas y tachado de elementos incorrectos con rojo"
+  },
+  {
+   "desde_s": 144,
+   "hasta_s": 206,
+   "que_se_ve": "Desventajas operativas (desveladas, peso de la olla, desperdicio) y consejo final para maximizar ventas",
+   "tecnica_visual": "Mockup de celular mostrando chat de WhatsApp con pedidos de vecinos y pantalla de YouTube"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 6.4,
+  "comentario": "Ritmo dinámico constante con cambios de plano cada pocos segundos y entradas de texto sincronizadas con la locución"
+ },
+ "momento_wow": {
+  "segundo": 112,
+  "que_se_ve": "Revelación de que el maíz (que es casi todo el plato) cuesta solo 4 pesos, mientras que la carne se lleva la mitad del gasto"
+ },
+ "cierre": {
+  "tipo": "CTA a suscripción con animación de alcancía y personaje",
+  "hace_bucle": false,
+  "cta": "Sígueme para ver mis videos completos"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa estilo cómic/impacto con trazo negro y colores de alto contraste (amarillo, blanco, rojo)",
+  "animacion": "Pop-in elástico palabra por palabra sincronizado con la voz",
+  "subtitulos": "Quemados en pantalla con resaltado en color en palabras clave"
+ },
+ "color_y_luz": "Fondo estilo papel cuadriculado blanco/beige con elementos en rojo, amarillo brillante y verde para llamadas a la acción",
+ "camara_y_transiciones": [
+  "Zoom in y zoom out agresivos",
+  "Desplazamiento vertical de listas y tickets",
+  "Cortes directos sin transiciones complejas"
+ ],
+ "efectos": [
+  "Pop de aparición de elementos",
+  "Tachado en rojo",
+  "Iluminación de montos con círculos rojos animados"
+ ],
+ "graficos_y_datos": "Infografías animadas estilo 2.5D de ollas, ingredientes, billetes, tickets de caja y tablas de costos",
+ "sonido": {
+  "voz": "Locución masculina dinámica, cercana, con tono de mentor financiero accesible",
+  "musica": "Beats de lo-fi / hip-hop instrumental con ritmo alegre y constante de fondo",
+  "efectos_sonido": [
+   "Whooshes en cada cambio de escena",
+   "Clicks de caja registradora",
+   "Pop de aparición"
+  ],
+  "mezcla": "Voz alta y clara por encima de la música de fondo, efectos de sonido bien ubicados sin saturar"
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes y objetos 3D/2.5D consistentes",
+  "Desglose financiero hiper detallado y realista",
+  "Estructura narrativa de problema-solución-consejo experto",
+  "Sincronización perfecta entre texto animado y locución"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Ticket de compra animado línea por línea",
+   "como_hacerlo_en_codigo": "Usar un componente de contenedor con overflow hidden y animar la propiedad `height` o `translateY` de una lista de elementos usando `spring()` con retrasos escalonados por índice."
+  },
+  {
+   "tecnica": "Texto con aparición palabra por palabra resaltado en color",
+   "como_hacerlo_en_codigo": "Dividir el string en array de palabras, calcular el frame de aparición de cada una usando `fps`, y aplicar escala con `spring({ frame: frame - delay })` combinada con cambio condicional de color."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un generador automático en Remotion donde ingreses costos de ingredientes y precio de venta de cualquier platillo de comida rápida y te exporte un video vertical con desglose de ganancias y ticket animado."
+}

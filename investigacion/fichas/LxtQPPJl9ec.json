@@ -1,0 +1,96 @@
+{
+ "id": "LxtQPPJl9ec",
+ "url": "https://www.youtube.com/shorts/LxtQPPJl9ec",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "$1M Now or $10 Every Time She Annoys You? 😂 #shorts",
+ "canal": "Toonix USA",
+ "vistas": 17292,
+ "ratio": 332.5,
+ "duracion_s": 31,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / dilemas de dinero",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta dilema sobre un millón de dólares frente a pequeñas cantidades recurrentes con icono de gorra y personaje animado.",
+  "tecnica": "Pregunta de elección binaria impactante y contador visual superior.",
+  "por_que_engancha": "Genera curiosidad matemática inmediata y establece un conflicto cómico y relatable de pareja."
+ },
+ "segundo_gancho": "La revelación de que ya se han acumulado varias instancias de molestia en pocas horas del día.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Dos personajes animados sentados en el sofá discutiendo el dilema de $1M o $10 por cada molestia.",
+   "tecnica_visual": "Plano general estático con texto superpuesto en caja superior y bocadillos de diálogo."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 17,
+   "que_se_ve": "Zoom al personaje con gorra contando las veces que le ha molestado su pareja hoy.",
+   "tecnica_visual": "Cambio de plano a plano medio del personaje que argumenta con calculadora."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 31,
+   "que_se_ve": "Secuencia rápida de conteo de dinero en pantalla (+10$), contador verde superior actualizándose y cierre cómico.",
+   "tecnica_visual": "Animación de burbujas flotantes con montos de dinero y contador total sincronizado con efectos de sonido."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 3.8,
+  "comentario": "Dinámico y rítmico, acelerando los cortes en la sección final de acumulación de dinero."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "La pareja empieza a pincharse a propósito para farmear dinero y se ponen de acuerdo en repartirlo 50-50."
+ },
+ "cierre": {
+  "tipo": "Giro cómico inesperado / humor de pareja",
+  "hace_bucle": false,
+  "cta": "Sin llamada a la acción explícitamente hablada, diseñado para retención y repetición."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con colores de alto contraste (blanco, naranja y verde para dinero).",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz en off.",
+  "subtitulos": "Dinámicos, resaltando palabras clave en color naranja brillante."
+ },
+ "color_y_luz": "Fondo nocturno azul oscuro con iluminación cálida de lámpara y contraste vibrante en elementos verdes de dinero.",
+ "camara_y_transiciones": [
+  "Plano general fijo",
+  "Zoom in narrativo al argumentar",
+  "Cortes directos sin transiciones complejas"
+ ],
+ "efectos": [
+  "Contador de dinero animado en tiempo real",
+  "Burbujas flotantes de +$10",
+  "Calculadora en mano del personaje"
+ ],
+ "graficos_y_datos": "Contador superior flotante con fondo verde 'TOTAL: $30', '$40', '$60' que actualiza dinámicamente el valor acumulado.",
+ "sonido": {
+  "voz": "Doblaje dual expresivo y cómico con voces diferenciadas para él y ella.",
+  "musica": "Loop instrumental sutil y divertido de fondo con ritmo de comedia.",
+  "efectos_sonido": [
+   "Sonido de caja registradora / notificación al sumar dinero",
+   "Efectos de pulsación o 'poke'"
+  ],
+  "mezcla": "Voces limpias en primer plano, efectos de dinero resaltados y música a volumen medio-bajo."
+ },
+ "que_lo_hace_premium": [
+  "Animación vectorial limpia y expresiva de personajes",
+  "Sincronización perfecta entre la narrativa verbal, los contadores visuales y los efectos de sonido",
+  "Guion ingenioso con un giro final de resolución cooperativa"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de dinero flotante reactivo a eventos",
+   "como_hacerlo_en_codigo": "Crear un componente de React con estado `total` que incremente mediante `useSpring` de `remotion` y dispare un componente de partículas o texto flotante `+$10` cada vez que se actualice la variable."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado de color",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo (`timestamps`) y aplicar clases CSS o estilos inline condicionales usando `useCurrentFrame()` para destacar en naranja la palabra activa."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de dilema financiero de pareja a código con Remotion, usando avatares vectoriales automatizados y gráficos de contadores en tiempo real sobre inversiones o gastos de pareja."
+}
