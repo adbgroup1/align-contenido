@@ -1,14 +1,35 @@
-# Parrilla de temas · 17 dic 2026 (Director de temas)
+# Parrilla de temas · 18 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Séptima parrilla. Cubre del 17 al 24 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan.
-AHORRO: la parrilla de ayer tenía 6 encargos libres (E-4, E-18, E-7, E-12, E-17, E-19); hoy solo se actualiza la
-actualidad (vetas A y B) y se rellena el hueco nuevo del **jueves 24**. Notion (17 dic): W52-02, W52-03, W52-05
-Aprobados; W52-01 y W52-04 en «Revisión manager OK»; **W52-06 (E-19) Devuelto: E-19 vuelve a estar libre**.
-WebFetch sigue sin abrir medios desde la nube: cifras de los resúmenes del buscador, coincidentes entre fuentes.*
+*Octava parrilla. Cubre del 18 al 25 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan.
+AHORRO: la parrilla de ayer tenía 7 encargos libres (E-4, E-18, E-7, E-12, E-19, E-17, E-24); hoy solo se actualiza la
+actualidad (vetas A y B) y se rellena el hueco nuevo del **viernes 25**. Notion (18 dic): W52-02, W52-03, W51-07 y
+W51-09 **Programados**; W52-01, W52-04 y W52-05 Aprobados; W52-06 (E-19) sigue Devuelto. Sin filas nuevas.
+WebFetch sigue sin abrir medios desde la nube (hoy tampoco admiralmarkets.com): cifras de los resúmenes del buscador.*
 
-**Cambios de hoy (17 dic):**
+**Cambios de hoy (18 dic):**
+- **E-25 nuevo (vie 25, Navidad):** el índice de precios de «Los doce días de Navidad» (PNC, 43.º año) cuesta
+  **US$52.983,24** en 2026, +2,7 %; los músicos subieron un 3,3 % y los objetos un 1,6 %. El ángulo: **por qué los
+  servicios (la gente) suben más que las cosas** y qué es la inflación de verdad. P2 de actualidad, con fecha.
+- **E-26 nuevo, a reserva:** qué es un bono contado con Japón, que pagó casi cero durante décadas y en 2026 tocó su
+  rendimiento a 10 años más alto desde los noventa. Subtema de inversión que aún no hemos tocado (bonos).
+- **E-23 sale de la reserva** (ya es W52-05, Aprobado): pasa a Encargados. La reserva queda E-5, E-11, E-26.
+- **Recuento de saturados** sobre los últimos 15 (W50-23 a W52-05, sin los devueltos): los W50 de tasas e inflación ya
+  salieron de la ventana. Ver «Saturados».
+- **Veta B (17 dic):** sin cierre de Wall Street ni decisiones de Banxico, BCE y Banco de Inglaterra localizados en
+  fuentes públicas a las 08:30 UTC. Contexto: según Ámbito (16 dic), el S&P 500 iba −4,9 % en las 10 primeras ruedas
+  de diciembre y puede cerrar 4 meses seguidos en rojo ([Ámbito, 16 dic 2026](https://www.ambito.com/alerta-wall-street-el-sp-500-se-encamina-cerrar-el-peor-ultimo-cuatrimestre-1941-n6356497)).
+  Bolsa de EE. UU. sigue al límite (W50-23, W52-02): **no se encarga**. El BCE llegaba con una subida al 2,75 %
+  descontada ([CaixaBank Research](https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales-122)):
+  si se confirma, es dato de contexto para E-26, no un exprés de tasas (dato suelto = MATAR).
+- **Veta A (17–18 dic):** *Avengers: Doomsday* se estrena hoy en EE. UU.; aún no hay taquilla real (solo preventa:
+  récord de Marvel de US$16,5 M en 24 h, [Vandal](https://vandal.elespanol.com/random/ya-esta-arrasando-la-nueva-pelicula-de-los-vengadores-suma-ya-40-millones-en-taquilla-y-apunta-a-romper-records/44009.html)): E-22 (W52-01) sigue esperando la cifra del fin de semana.
+  Los resúmenes de Google 2026 (Mundial, *Toy Story 5*) ya los cubre E-7. G-20 sin acuerdos (La Jornada, 16 dic): sin
+  puente limpio. Vetas C, D y F: nada nuevo mejor que lo que ya hay.
+
+<details><summary>Cambios del 17 dic (para contexto)</summary>
+
 - **E-24 nuevo (jue 24):** Tesla y SpaceX rompieron el 7 dic su fusión de unos US$3,4–3,5 billones porque no se
   pusieron de acuerdo en cuánto valía cada una, con Elon Musk a los dos lados de la mesa. Tesla cayó ≈10 % ese día.
   El ángulo no es Musk: es **qué es valorar una empresa** y por qué ni su dueño sabe cuánto vale.
@@ -22,6 +43,8 @@ WebFetch sigue sin abrir medios desde la nube: cifras de los resúmenes del busc
   [Seoul Economic Daily, 17 dic](https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq)).
   Bolsa de EE. UU. está **saturada** (W50-22, W50-23, W52-02): no se encarga; si W52-02 (E-21) sale después del
   rebote, el guion puede usarlo como prueba de la asimetría (subir un día no recupera un −50 %).
+
+</details>
 
 <details><summary>Cambios del 16 dic (para contexto)</summary>
 
@@ -38,15 +61,16 @@ WebFetch sigue sin abrir medios desde la nube: cifras de los resúmenes del busc
 
 </details>
 
-Reparto (`GUIA.md` «v5 · 4»): **9 de 14 de inversión** (E-21, E-4, E-18, E-15, E-9, E-6, E-19, E-17, E-24), 3 de macro
-y noticias del mundo o empresas (E-7, E-12, E-22) y 2 de vida con dinero (E-8, E-16). De actualidad con caducidad:
-E-21, E-18, E-9, E-12, E-16, E-8, E-22, E-24. **Libres hoy: E-4, E-18, E-7, E-12, E-19, E-17, E-24** (+ reserva E-5, E-11).
+Reparto (`GUIA.md` «v5 · 4»): **9 de 15 de inversión** (E-21, E-4, E-18, E-15, E-9, E-6, E-19, E-17, E-24), 4 de macro
+y noticias del mundo o empresas (E-7, E-12, E-22, E-25) y 2 de vida con dinero (E-8, E-16). De actualidad con caducidad:
+E-21, E-18, E-9, E-12, E-16, E-8, E-22, E-24, E-25. **Libres hoy: E-4, E-18, E-7, E-12, E-19, E-17, E-24, E-25**
+(+ reserva E-5, E-11, E-26). Si sobra un hueco, E-26 (inversión) antes que E-5.
 
 **Para Alain (`GUIA.md` «v5 · 5», H65):** E-15 (W51-08) y E-21 (W52-02). Después, **E-24** (Alain como el que
 vende su puesto y no se pone de acuerdo en el precio), E-18 o E-19; E-17 si sale bien.
 
 **Vigilar esta semana (veta B):**
-- **Hoy jueves 17 dic, bancos centrales:** Banxico (se espera pausa en 6,25 %), BCE y Banco de Inglaterra. Tasas
+- **Jueves 17 dic, bancos centrales (resultado sin localizar el 18 dic):** Banxico (se espera pausa en 6,25 %), BCE y Banco de Inglaterra. Tasas
   sigue saturado: **solo exprés si alguno sorprende**, con personaje. Que Investigación de tarde lo mire.
 - **Veta A del 16 dic sin puente limpio:** choque de dos aviones en tierra en el JFK, la seguridad del metro de Nueva
   York ([Telemundo, 16 dic 2026](https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-miercoles-16-de-diciembre-de-2026-tmvo13255142)),
@@ -292,6 +316,29 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
     Alain). No el mismo día que E-19 (PER) ni seguido de E-21 (Nvidia), para no encadenar acciones de EE. UU.
   - **Nochebuena:** si Decisiones ve que el 24 rinde poco, puede ir el 26–28 (caduca el 31).
 
+### Vie 25 dic
+- **E-25 · Los regalos de «Los doce días de Navidad» cuestan 52.983 dólares: por qué los músicos suben más que los regalos** · `P2` · inversión: no · caduca: 27 dic
+  - **Por qué ahora:** es Navidad, y el índice de precios de Navidad que publica el banco PNC desde hace 43 años (lo
+    que costaría comprar todos los regalos de la canción) salió a principios de diciembre: **US$52.983,24 en 2026,
+    +2,7 %** frente a los US$51.569,72 de 2025 (cifra reajustada). Los «artistas» (tamborileros, gaiteros, bailarinas)
+    subieron un **3,3 %**; los objetos y animales, un **1,6 %**. Lo que más subió: los doce tamborileros, **+8,4 %**
+    ([PNC, dic 2026](https://www.pnc.com/insights/es/wealth-management/markets-economy/the-cost-of-christmas-rises-in-pncs-2026-index.html);
+    [ConsumerAffairs](https://www.consumeraffairs.com/news/the-12-days-of-christmas-gifts-cost-nearly-53000-in-2026-120226.html);
+    [Webull/PR](https://www.webull.com/news/16018285593568256)).
+  - **Puente al dinero:** la inflación no sube igual para todo: las cosas se fabrican cada vez más baratas, pero una
+    hora de trabajo de una persona no; por eso los servicios (el corte de pelo, el plomero, la fiesta) suben más que
+    los productos. Y por eso el dinero quieto pierde poder de compra año tras año.
+  - **Dato:** los de arriba (PNC, con su nombre: «según el índice de un banco de EE. UU.», es un juego, no un dato
+    oficial). El IPC oficial de EE. UU. que cita la misma nota (3,7 %): usar solo si se confirma con la fecha del BLS;
+    si no, sin cifra oficial. Precios en dólares, sin pasar a otras monedas inventadas.
+  - **Ángulo:** «Tu verdadero amor te regaló 52.983 dólares… y los que más subieron fueron los músicos»: el carrito
+    de la canción con dos contadores (cosas +1,6 %, personas +3,3 %). Canción en dominio público: se puede citar la letra
+    tradicional, **no** una grabación con derechos (melodía propia o efectos de Openverse).
+  - **Cuidado legal:** PNC es la fuente, no se recomienda el banco ni se usa su logotipo; nada de «compra antes de que
+    suba». Sin localismos: la canción es anglosajona, el guion la presenta («una canción navideña en inglés…»).
+  - **Saturación:** inflación ya no está en la ventana de los 15, pero que no salga pegado a E-12 (petróleo y
+    gasolina) ni a E-9 (oro).
+
 ## Reserva (3)
 - **E-5 · Bad Bunny, 19.500 millones de reproducciones en 2026: ¿cuánto se paga por cada una?** · `P3` · inversión: no · caduca: 31 dic · además, TIME lo nombró «icono del año» el 10 dic ([Euronews](https://es.euronews.com/2026/12/10/dario-amodei-ceo-de-anthropic-es-la-persona-del-ano-2026-de-time))
   - **Por qué ahora:** Spotify Wrapped del 2 dic 2026: Bad Bunny, el artista más escuchado del mundo por quinta vez,
@@ -304,21 +351,29 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Cuidado legal:** sin su música ni su imagen; nada de afirmar cuánto cobra él (no es público).
 - **E-11 · El Gordo de Navidad: de 400.000 € el fisco se queda 72.000** · `P2` · inversión: no · caduca: 22 dic.
   Retención del 20 % por encima de 40.000 € por décimo ([Bankinter](https://www.bankinter.com/blog/finanzas-personales/calculadora-premios-loteria-hacienda)). Dato de España: el guion lo dice y da la equivalencia en dólares. **Sin promover el juego:** el ángulo es la cuenta del premio, no «compra lotería». Ojo: W51-06 (lotería en la oficina) está Devuelto; no repetir su ángulo.
-- **E-23 · «¿Qué harías con un millón?»: el quiz que separa gastar, guardar e invertir** · `P1` · inversión: sí · caduca: no · (del banco, T-24) · **→ W52-05** (Semana, 16 dic)
-  - **Por qué ahora:** reserva atemporal para cuando caduquen los exprés; la pregunta se discute en los comentarios de
-    un Short viral de interés compuesto (video M9pj4LZoxSw, `investigacion/datos/`).
-  - **Puente al dinero:** tres personajes con la misma cifra (un millón en la moneda que diga el guion, con su
-    equivalencia en dólares) y tres caminos a 10 años: gastarlo, dejarlo quieto con inflación, invertirlo
-    diversificado (hipotético, «no garantiza nada»).
-  - **Dato:** sin dato propio: si el guion pone una inflación o un rendimiento, de fuente oficial con fecha; si no, sin cifras.
-  - **Ángulo:** quiz o punto de vista («¿cuál de los tres eres?»), comentarios como respuesta.
-  - **Cuidado legal:** ningún producto, fondo ni banco; el rendimiento como supuesto, nunca prometido.
+- **E-26 · Japón pagó casi cero durante décadas y ahora su bono paga lo más alto desde los 90: qué es un bono** · `P1` · inversión: sí · caduca: no (el dato se fecha)
+  - **Por qué ahora:** en 2026 el rendimiento del bono japonés a 10 años superó el 2,8 % en julio, su nivel más alto
+    desde mayo de 1997 ([Trading Economics](https://tradingeconomics.com/japan/government-bond-yield/news/512286)), y
+    según un análisis de bróker tocó ≈3,1 % intradía en octubre (de segunda mano: confirmar o no usar). Los bancos
+    centrales están subiendo tasas (Fed, E-1; el BCE en sept 2026 y, según lo descontado, en dic).
+  - **Puente al dinero:** un bono es prestarle dinero a un país o a una empresa a cambio de un interés fijo. Cuando
+    las tasas nuevas suben, los bonos viejos que pagan menos valen menos: el balancín precio–tasa. Por eso «seguro» no
+    quiere decir «no baja» (como el oro de E-9, pero con otra causa).
+  - **Dato:** las cifras de arriba con «según…» y fecha; la del BCE, solo del comunicado oficial.
+  - **Ángulo:** el balancín: de un lado el bono viejo al 1 %, del otro el nuevo al 3 %; «¿quién te compraría el tuyo?».
+  - **Cuidado legal:** ni un bono, fondo ni banco con nombre; no decir «ahora conviene comprar bonos»; concepto.
+
 
 - **E-20 · retirado el 16 dic (absorbido por E-21):** la corrección del S&P 500 ya no es noticia de un día y Bolsa
   de EE. UU. se saturaría. Si vuelve a hacer falta, que cuente «cada cuánto pasa una corrección» (fuente histórica
   con nombre), no el cierre del día.
 
 ## Saturados (no encargar salvo ESCALAR)
+*18 dic, recuento sobre los últimos 15 publicados, programados o aprobados (W50-23, W51-01, 02, 04, 05, 07, 08, 09,
+10, 11 y W52-01 a 05; sin devueltos): **saturados** Deudas y tarjeta · 3 (W51-02, W51-05, W52-03) e Interés compuesto ·
+3 (W51-07, W51-08, W52-05). Al límite: Bolsa de EE. UU. · 2 (W50-23, W52-02), Aguinaldo · 2 (W51-01, W51-04).
+Precios, inflación y tasas · 0 en la ventana (los W50 salieron): E-25 y E-26 pueden ir, pero no dos seguidos. La lista
+de abajo es la del 17 dic, para contexto.*
 *17 dic: Bolsa de EE. UU. ya en 3 (W50-22, W50-23, W52-02): saturado. Interés compuesto suma W52-05 (quiz del
 millón, Aprobado): 3 → E-17 y E-18 con su ángulo propio y separados. Tarjeta suma W52-03 (cuotas a 12 meses): 3 →
 saturado hasta enero.*
@@ -335,6 +390,7 @@ saturado hasta enero.*
 - Deudas y tarjeta · 2 (W51-02, W51-05): E-16 va de regalos y del «yo de enero», no del pago mínimo.
 
 ## Encargados
+- E-23 · «¿Qué harías con un millón?» (quiz) · **W52-05** (Aprobado) · 16 dic
 - E-1 · La Fed subió las tasas: efecto dominó hasta tu tarjeta · **W50-21** (exprés, Investigación de tarde) · 11 dic
 - E-2 · Nvidia y la concentración del S&P 500 (100 dólares repartidos) · **W50-22** (para Alain · vídeo de prueba; espera el visto bueno de Andrés) · 11 dic
 - E-13 · La bolsa a un pasito de la «corrección» y cada cuánto pasa · **W50-23** (E-X · exprés, Investigación de tarde; Leo, alcancía; regla con línea roja; Aprobado) · 12 dic. Cierre de semana: S&P 500 −3,16 % hasta 7.066,17, a un 9,63 % del máximo del 6 oct ([CEO Economy, 11 dic 2026](https://ceoeconomy.com/article/nyse-market-close-2026-12-11)).
