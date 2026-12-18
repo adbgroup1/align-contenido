@@ -1,0 +1,62 @@
+{
+ "id": "S5Ed7bF_4jc",
+ "url": "https://www.youtube.com/shorts/S5Ed7bF_4jc",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "¿Cuánto deja DE VERDAD un puesto de tamales? Te sorprende 🫔 #shorts #tamales #negocio",
+ "canal": "Moneda de Barrio",
+ "vistas": 1693,
+ "ratio": 19.0,
+ "duracion_s": 81,
+ "formato": "motion sin cara, personaje 3D estilo Pixar",
+ "nicho": "Negocios / cuánto deja (México)",
+ "hook": {
+  "texto_y_visual_0_3s": "«¿CUÁNTO DEJA?» gigante con el tendero gritando de alegría, la olla de tamales humeando y la etiqueta «$21»",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Precio de un tamal que todos conocen + promesa «te sorprende»; fuente (sondeo, GCMA) en la descripción"
+ },
+ "segundo_gancho": "Pantalla «ESTIMACIÓN» y el tendero «a ver, a ojo de…»",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Fondo de rayos amarillos, el tendero «A VER,»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Rótulo «ESTIMACIÓN» sobre fondo morado"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Mercado con costales; botón «SUSCRITO» y calendario: «cada semana»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "serie / suscripción",
+  "hace_bucle": "sin dato",
+  "cta": "suscribirse para una cuenta cada semana"
+ },
+ "tipografia": {
+  "estilo": "Sans gruesa blanca con contorno; etiqueta roja de precio",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra a palabra"
+ },
+ "color_y_luz": "Fondos de rayos amarillos y morados, cálido",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": "sin dato",
+ "estilo_visual": "personaje 3D (IA) + fondos de rayos",
+ "mecanismo_humor": "personaje tipo",
+ "jerga": "«a ojo», «puesto»",
+ "que_lo_hace_premium": [
+  "Etiqueta de precio pegada al producto",
+  "Rótulo «ESTIMACIÓN» como aviso legal visual"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Tamales en diciembre (H77): la etiqueta «ESTIMACIÓN» en pantalla resuelve el límite legal de las cifras de ejemplo. Los comentarios son todos precios de su ciudad (Cancún 30–35, «los doy a 40»): el cierre «¿a cuánto está en tu ciudad?» trae comentarios seguro.",
+ "fecha_ficha": "2026-12-18"
+}

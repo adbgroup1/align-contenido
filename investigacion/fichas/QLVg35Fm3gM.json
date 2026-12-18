@@ -1,0 +1,94 @@
+{
+ "id": "QLVg35Fm3gM",
+ "url": "https://www.youtube.com/shorts/QLVg35Fm3gM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¡Max ya hizo sus propósitos de Año Nuevo… y Toby no le cree! 😂🎯",
+ "canal": "CAMACHO360",
+ "vistas": 12346,
+ "ratio": 11.3,
+ "duracion_s": 11,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales (humor y deseos financieros)",
+ "hook": {
+  "texto_y_visual_0_3s": "Dos perros con gorro de fiesta frente a una mesa llena de comida y un árbol de Navidad de fondo, mientras suena un diálogo humorístico sobre deseos.",
+  "tecnica": "Situación absurda y entrañable con animales personificados para captar la atención instantánea.",
+  "por_que_engancha": "Genera curiosidad inmediata y ternura, rompiendo las expectativas del espectador sobre un vídeo de finanzas tradicional."
+ },
+ "segundo_gancho": "La confusión entre deseos de Año Nuevo y prioridades gastronómicas en clave de humor.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Plano general de dos perros en una mesa navideña hablando sobre los 12 deseos.",
+   "tecnica_visual": "Plano estático con alta calidad fotorrealista e iluminación cálida."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 8,
+   "que_se_ve": "Conversación sobre prioridades culinarias en lugar de deseos abstractos.",
+   "tecnica_visual": "Plano medio con sincronización labial simulada y expresiones sutiles."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 11,
+   "que_se_ve": "Reacción final con fuegos artificiales de fondo y risas.",
+   "tecnica_visual": "Efecto de fuegos artificiales y cambio de expresión cómica."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 11,
+  "comentario": "Plano secuencia continuo sostenido por la fuerza del diálogo y la actuación de los personajes."
+ },
+ "momento_wow": {
+  "segundo": 8,
+  "que_pasa": "Los perros confunden deseos con platos de comida como prioridades financieras/personales con un toque de humor."
+ },
+ "cierre": {
+  "tipo": "humorístico / abrupto",
+  "hace_bucle": false,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "ninguna en pantalla",
+  "animacion": "sin texto superpuesto",
+  "subtitulos": "no usa subtítulos"
+ },
+ "color_y_luz": "Paleta cálida navideña con tonos dorados, luces de árbol y contraste cinematográfico.",
+ "camara_y_transiciones": [
+  "plano fijo de alta estabilidad",
+  "sin cortes aparentes"
+ ],
+ "efectos": [
+  "fuegos artificiales de fondo",
+  "sincronización de voz y gestos"
+ ],
+ "graficos_y_datos": "ninguno",
+ "sonido": {
+  "voz": "diálogo doblado con voces masculinas humorísticas",
+  "musica": "ambiente navideño sutil y alegre",
+  "efectos_sonido": [
+   "risa final",
+   "ambiente de fiesta"
+  ],
+  "mezcla": "voces nítidas sobre fondo musical equilibrado"
+ },
+ "que_lo_hace_premium": [
+  "calidad de renderizado fotorrealista",
+  "expresiones de los animales muy cuidadas",
+  "humor inteligente aplicado a la gestión de prioridades"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contenedor de escena navideña con elementos animados en capas",
+   "como_hacerlo_en_codigo": "Usar componentes AbsoluteFill de Remotion para superponer un fondo de salón navideño, luces parpadeantes con interpolate y elementos de UI flotantes."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de diálogo cómico entre dos avatares o mascotas animadas en Remotion para explicar el dilema entre gastar en caprichos vs. invertir en el futuro.",
+ "mecanismo_humor": "diálogo de malentendido",
+ "estilo_visual": "mascotas 3D con gorro",
+ "jerga": "neutra",
+ "fecha_ficha": "2026-12-18"
+}

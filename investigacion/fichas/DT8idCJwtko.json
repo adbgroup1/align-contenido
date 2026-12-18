@@ -1,0 +1,98 @@
+{
+ "id": "DT8idCJwtko",
+ "url": "https://www.youtube.com/shorts/DT8idCJwtko",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El aguinaldo le duró menos que un suspiro 😂🍻 #frutinovelas #historiasanimadas",
+ "canal": "Distrito3",
+ "vistas": 2429,
+ "ratio": 173.5,
+ "duracion_s": 20,
+ "formato": "otro",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Un hombre sucio y alegre contando dinero de repente con gran emoción",
+  "tecnica": "Contraste visual y emocional extremo inicial (alegría con dinero)",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el origen de esa gran cantidad de dinero"
+ },
+ "segundo_gancho": "El salto temporal cómico de 'Dos horas después' hacia la absoluta ruina y arrepentimiento",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "Un hombre alegre contando fajos de billetes en un taller",
+   "tecnica_visual": "Plano medio con subtítulos dinámicos de palabras resaltadas en color"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 12,
+   "que_se_ve": "Transición de intertítulo clásico de Bob Esponja: 'Dos horas después'",
+   "tecnica_visual": "Pantalla de caricatura con texto animado"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 20,
+   "que_se_ve": "El mismo hombre llorando en un bar con monedas y cerveza",
+   "tecnica_visual": "Plano medio con iluminación baja y subtítulos dramáticos"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 6.6,
+  "comentario": "Ritmo rápido con cambio drástico de tono a la mitad"
+ },
+ "momento_wow": {
+  "segundo": 8,
+  "que_pasa": "La transición humorística de 'dos horas después' que destruye la ilusión financiera"
+ },
+ "cierre": {
+  "tipo": "lamentación humorística",
+  "hace_bucle": false,
+  "cta": "ninguna"
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif con bordes negros marcados estilo meme",
+  "animacion": "Pop-in palabra por palabra",
+  "subtitulos": "Automáticos con resaltado en color en palabras clave"
+ },
+ "color_y_luz": "De luz diurna brillante en taller a luz tenue y cálida de bar nocturno",
+ "camara_y_transiciones": [
+  "Corte directo",
+  "Intertítulo animado estilo meme"
+ ],
+ "efectos": [
+  "Subtítulos dinámicos",
+  "Efecto de salto temporal icónico"
+ ],
+ "graficos_y_datos": "Ninguno",
+ "sonido": {
+  "voz": "Actuación de voz muy expresiva y cómica en español",
+  "musica": "Música alegre al inicio que cambia a melodía triste",
+  "efectos_sonido": [
+   "Risas",
+   "Llanto"
+  ],
+  "mezcla": "Voz alta y clara sobre efectos y música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Excelente actuación cómica",
+  "Transición de meme reconocible",
+  "Narrativa clara de causa y efecto financiero"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Transición de tiempo estilo Bob Esponja",
+   "como_hacerlo_en_codigo": "Usar un componente AbsoluteFill con fondo texturizado verde y texto centrado escalando con useSpring y delay."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos de palabras resaltadas",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con timestamps y cambiar el color de color dinámicamente según frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en código donde un avatar o gráfico muestre cómo gastar el aguinaldo en una hora, usando la misma estructura de antes y después con gráficos de barras decrecientes.",
+ "mecanismo_humor": "giro temporal («dos horas después») + personaje tipo",
+ "estilo_visual": "frutinovela / personaje 3D",
+ "jerga": "«aguinaldo», borrachera; mexicana natural",
+ "fecha_ficha": "2026-12-18"
+}

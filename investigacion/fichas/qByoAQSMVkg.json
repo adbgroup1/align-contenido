@@ -1,0 +1,101 @@
+{
+ "id": "qByoAQSMVkg",
+ "url": "https://www.youtube.com/shorts/qByoAQSMVkg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Quién se COMIÓ los TAMALES de México? 🫔😱 ¿1, 2 o 3? #countryballs",
+ "canal": "Luna y los Países",
+ "vistas": 277169,
+ "ratio": 16.5,
+ "duracion_s": 16,
+ "formato": "motion sin cara",
+ "nicho": "entretenimiento / humor countryballs",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje principal enfadado preguntando '¿Quién se comió mis tamales güey?' con texto grande centrado y parpadeante.",
+  "tecnica": "Conflicto directo y pregunta misteriosa en los primeros 3 segundos con texto en pantalla muy llamativo.",
+  "por_que_engancha": "Genera curiosidad inmediata y usa lenguaje coloquial reconocible para retener al espectador."
+ },
+ "segundo_gancho": "La pista de las hojas misteriosas alrededor del minuto 10 para relanzar la intriga antes de la resolución.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "México enfadado frente a una mesa vacía y olla de tamales.",
+   "tecnica_visual": "Zoom in rápido y expresiones faciales exageradas estilo countryballs."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 10,
+   "que_se_ve": "Los sospechosos (Perú, Guatemala, EE.UU.) se defienden uno por uno mostrando su comida.",
+   "tecnica_visual": "Paginación con números 1, 2, 3 flotantes y acercamientos a cada personaje."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 16,
+   "que_se_ve": "Pista visual en la mesa y pregunta final para adivinar al culpable.",
+   "tecnica_visual": "Transición de plano general con opciones numeradas para interactuar."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 2.6,
+  "comentario": "Dinámico y constante, perfecto para mantener la atención en plataformas verticales."
+ },
+ "momento_wow": {
+  "segundo": 10,
+  "que_pasa": "Aparece la pista clave de las hojas de plátano junto con la luna detective."
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta al espectador",
+  "hace_bucle": false,
+  "cta": "¿1, 2 o 3?"
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif estilo meme con bordes negros marcados",
+  "animacion": "Pop-in y escala dinámica por palabra",
+  "subtitulos": "Sincronizados palabra por palabra con cambio de color amarillo"
+ },
+ "color_y_luz": "Paleta vibrante y saturada con fondos coloridos y decoración festiva.",
+ "camara_y_transiciones": [
+  "Zooms dinámicos",
+  "Cortes directos sincronizados con el audio",
+  "Desplazamientos laterales"
+ ],
+ "efectos": [
+  "Gotas de sudor animadas",
+  "Efecto de enfado con vapor",
+  "Brillos estelares"
+ ],
+ "graficos_y_datos": "Números numéricos circulares 1, 2 y 3 flotando sobre los sospechosos.",
+ "sonido": {
+  "voz": "Doblaje express animado y caricaturesco con acentos característicos",
+  "musica": "Ritmo instrumental latino alegre y misterioso de fondo",
+  "efectos_sonido": [
+   "Whooshes en cada cambio",
+   "Golpes secos",
+   "Burbujas o sorpresa"
+  ],
+  "mezcla": "Voces y efectos muy destacados por encima de la música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Animación fluida de personajes vectoriales",
+  "Sincronización perfecta entre diálogos, texto y efectos visuales",
+  "Diseño de expresiones muy pulido"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar useVideoFrame() para calcular el índice activo en un array de palabras y aplicar escala CSS con spring()."
+  },
+  {
+   "tecnica": "Números flotantes interactivos",
+   "como_hacerlo_en_codigo": "Posicionar elementos con absolute y animar su opacidad y translateY usando interpolaciones basadas en el tiempo de entrada."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo estilo misterio financiero donde el espectador deba adivinar qué error de ahorro cometió uno de tres personajes.",
+ "mecanismo_humor": "misterio de 3 sospechosos (¿1, 2 o 3?) + identificación",
+ "estilo_visual": "countryballs + texto parpadeante",
+ "jerga": "«güey», tamales; mexicana natural",
+ "fecha_ficha": "2026-12-18"
+}

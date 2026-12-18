@@ -1,0 +1,61 @@
+{
+ "id": "tgLbFiwZNlk",
+ "url": "https://www.youtube.com/shorts/tgLbFiwZNlk",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Unlimited Pani Puri ₹50 : How Does the Vendor Still Make Money? 🥟 #shorts",
+ "canal": "Anidoc Team ",
+ "vistas": 147890,
+ "ratio": 24.1,
+ "duracion_s": 172,
+ "formato": "motion sin cara, ilustración IA semirrealista",
+ "nicho": "Negocios / cómo gana dinero (India)",
+ "hook": {
+  "texto_y_visual_0_3s": "«Pani puri ilimitado por 50 ₹: ¿cómo gana el vendedor?» con el vendedor sonriente y el pulgar arriba",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Paradoja de lo ilimitado a precio fijo (el buffet de la calle); el primer comentario lo resume: «define ilimitado, ahí está el truco»"
+ },
+ "segundo_gancho": "El puesto «RAHUL'S» lleno de clientas",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Vendedor con toalla al hombro, pulgar arriba"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "El puesto lleno de gente de noche, cartel «RAHUL'S»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "El vendedor señala el menú: los extras con precio"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Sin texto grande en los fotogramas",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "Cálido nocturno, bombillas",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": "sin dato",
+ "estilo_visual": "ilustración IA semirrealista",
+ "mecanismo_humor": "ninguno (curiosidad)",
+ "jerga": "hindi",
+ "que_lo_hace_premium": [
+  "Personaje con nombre (Rahul) y puesto propio: historia, no explicación"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Tercer «ilimitado a precio fijo» de Anidoc Team (buffet 1,56 M, granja, pani puri 148 mil): la plantilla se repite en el mismo canal y sigue rindiendo → serie por plantilla (H66). En ALIGN: «Refill ilimitado de refresco por 25: ¿cómo gana el cine?» o «aguas frescas ilimitadas». RADAR #1.",
+ "fecha_ficha": "2026-12-18"
+}

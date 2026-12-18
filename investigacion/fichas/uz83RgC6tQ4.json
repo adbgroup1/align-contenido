@@ -1,0 +1,106 @@
+{
+ "id": "uz83RgC6tQ4",
+ "url": "https://www.youtube.com/shorts/uz83RgC6tQ4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "México revive al burrito sabanero 🤑👍 #countryballs #humor #polandball #memes #shorts",
+ "canal": "Countryballs Dominicano 🇩🇴",
+ "vistas": 406531,
+ "ratio": 81.6,
+ "duracion_s": 44,
+ "formato": "motion sin cara",
+ "nicho": "entretenimiento y memes de countryballs",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande arriba 'NO PUEDE SER YA ES DICIEMBRE' con emoji asombrado, y México en el centro con gorro navideño.",
+  "tecnica": "Urgencia temporal + shock visual instantáneo",
+  "por_que_engancha": "Conecta con un sentimiento universal de sorpresa por el paso del tiempo usando personajes reconocibles y expresivos."
+ },
+ "segundo_gancho": "El cruce con Estados Unidos que interrumpe la escena de manera humorística a los 10 segundos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 9,
+   "que_se_ve": "México con gorro navideño hablando de revivir su burrito sabanero.",
+   "tecnica_visual": "Texto dinámico con bordes negros y cambios rápidos de expresión en los ojos."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 20,
+   "que_se_ve": "Aparece Estados Unidos con gafas de sol mandando a callar a México.",
+   "tecnica_visual": "Cambio de escenario a color amarillo y texto flotante."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 35,
+   "que_se_ve": "México toca música navideña con un bloque de notas de Minecraft en la cabeza.",
+   "tecnica_visual": "Incorporación de elementos pop-culture de videojuegos."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 44,
+   "que_se_ve": "Aparece Bolivia y luego una explosión repentina.",
+   "tecnica_visual": "Giro absurdo de humor con meme de explosión real."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 5.5,
+  "comentario": "Ritmo dinámico basado en el compás de la música y cambios de gag visual."
+ },
+ "momento_wow": {
+  "segundo": 42,
+  "que_pasa": "La bomba nuclear cae sobre el mapa justo cuando sonaba la música navideña."
+ },
+ "cierre": {
+  "tipo": "abrupto con explosión",
+  "hace_bucle": false,
+  "cta": "ninguna"
+ },
+ "tipografia": {
+  "estilo": "Futura Bold o similar con trazo negro grueso y relleno blanco",
+  "animacion": "Pop-in por palabras con ligero rebote",
+  "subtitulos": "Sincronizados palabra por palabra"
+ },
+ "color_y_luz": "Paleta saturada y brillante típica de memes de internet con mapas de fondo.",
+ "camara_y_transiciones": [
+  "Cortes directos sin transiciones suaves",
+  "Zoom in repentino en expresiones clave"
+ ],
+ "efectos": [
+  "Efectos de sonido de meme (bruh, risas)",
+  "Gorro navideño animado",
+  "Objetos flotantes (bloque de música, bomba)"
+ ],
+ "graficos_y_datos": "Mapas vectoriales estilizados de fondo para ubicar a los países.",
+ "sonido": {
+  "voz": "Voz de loquendo clásica acelerada y con tono cómico",
+  "musica": "Remix cumbiero del Burrito Sabanero mezclado con chiptune",
+  "efectos_sonido": [
+   "Risitas",
+   "Explosión",
+   "Sonidos de UI"
+  ],
+  "mezcla": "Audio fuerte y saturado intencionalmente para estilo shitpost"
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta entre los gestos de los personajes y la pista musical",
+  "Uso inteligente de elementos icónicos de internet (Minecraft, Countryballs)",
+  "Edición humorística sin tiempos muertos"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico con rebote por palabras",
+   "comentario": "Usar spring() de Remotion para animar la escala de cada palabra según el timestamp del audio."
+  },
+  {
+   "tecnica": "Movimiento flotante de personajes",
+   "comentario": "Aplicar Math.sin() en la propiedad translateY para simular que los countryballs flotan o respiran."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo estilo countryballs donde dos países discuten sobre finanzas personales y ahorro de emergencia de forma humorística.",
+ "mecanismo_humor": "personaje tipo + escalada absurda",
+ "estilo_visual": "countryballs + texto grande arriba",
+ "jerga": "«NO PUEDE SER YA ES DICIEMBRE»; neutra-meme",
+ "fecha_ficha": "2026-12-18"
+}

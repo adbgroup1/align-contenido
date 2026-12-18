@@ -1,0 +1,61 @@
+{
+ "id": "gjSVRd6AFNw",
+ "url": "https://www.youtube.com/shorts/gjSVRd6AFNw",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Poultry Farm Business: Big Income or Big Loss? (Full Breakdown) #shorts",
+ "canal": "Anidoc Team ",
+ "vistas": 114206,
+ "ratio": 20.1,
+ "duracion_s": 160,
+ "formato": "motion sin cara, ilustración IA semirrealista",
+ "nicho": "Negocios / cuánto deja (India)",
+ "hook": {
+  "texto_y_visual_0_3s": "El granjero sonriendo con un fajo de billetes y «₹6 Lakh» en dorado: «Big income or big loss?»",
+  "tecnica": "sin dato",
+  "por_que_engancha": "La cifra final prometida en el segundo 0 + la duda de si es pérdida"
+ },
+ "segundo_gancho": "La cuenta con los pollitos y el contador «2,50…» que sube",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Granjero con fajo y «₹6 Lakh»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Caja de pollitos con cifra «2,50…» que se escribe encima"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "De noche, el granjero hace cuentas en la mesa con «₹2.52 lakh» en verde"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Cifras doradas 3D con brillo",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "Luz cálida de atardecer, verdes",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Contadores en dorado y verde",
+ "sonido": "sin dato",
+ "estilo_visual": "ilustración IA semirrealista + cifra flotante",
+ "mecanismo_humor": "ninguno (comentarios se burlan de los precios irreales: «18 el huevo, 400 el pollo 😂»)",
+ "jerga": "hindi",
+ "que_lo_hace_premium": [
+  "Cifra flotante 3D sobre el objeto que la produce"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Refuerza RADAR #1/#2 (Anidoc Team ya tenía el buffet 1,56 M): los comentarios castigan las cifras irreales → en ALIGN cifras «de ejemplo» realistas y pedir «¿a cuánto está en tu ciudad?»: la corrección del público también es comentario.",
+ "fecha_ficha": "2026-12-18"
+}

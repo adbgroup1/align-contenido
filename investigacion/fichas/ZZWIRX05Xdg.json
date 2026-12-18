@@ -1,0 +1,113 @@
+{
+ "id": "ZZWIRX05Xdg",
+ "url": "https://www.youtube.com/shorts/ZZWIRX05Xdg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.7-flash",
+ "titulo": "Cambios navideños #countryballs #navidad",
+ "canal": "Mexi",
+ "vistas": 1296347,
+ "ratio": 40.8,
+ "duracion_s": 46,
+ "formato": "motion sin cara",
+ "nicho": "Animación / Countryballs / Comedia",
+ "hook": {
+  "texto_y_visual_0_3s": "Countryball de México interpela a EE.UU. sobre el inicio de la Navidad con zoom dinámico.",
+  "tecnica": "Conflicto directo y diálogo de apertura rápido con corte en movimiento.",
+  "por_que_engancha": "Establece inmediatamente el conflicto festivo y la identidad de los personajes."
+ },
+ "segundo_gancho": "Aparición del rayo/destello morado en los ojos de México anunciando una transformación global.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 9,
+   "que_se_ve": "Diálogo entre México y EE.UU. sobre la llegada de diciembre sobre el mapa.",
+   "tecnica_visual": "Cortes alternados con zoom punch y movimiento elástico."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 15,
+   "que_se_ve": "Destello y transformación: ambos adoptan skins festivas con gorro y texturas navideñas.",
+   "tecnica_visual": "Brillo de partículas, sustitución de assets y zoom out general."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 27,
+   "que_se_ve": "Argentina y Polonia reclaman por qué Sudamérica no tiene diseño navideño.",
+   "tecnica_visual": "Panorámica rápida sobre el mapa y cambios de escala según el turno de voz."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 35,
+   "que_se_ve": "México 'navideñiza' a Perú, Argentina y otros países sudamericanos.",
+   "tecnica_visual": "Efectos de destello rápido y swap de capas vectoriales en sincronía con SFX."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 46,
+   "que_se_ve": "La Tierra completa en el espacio gira y se transforma antes de cerrar con música.",
+   "tecnica_visual": "Transición a plano espacial con rotación de esfera y outro musical."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Rápido y sincronizado al diálogo cómico por turnos."
+ },
+ "momento_wow": {
+  "segundo": 10,
+  "que_pasa": "Efecto de transformación súbita que altera las texturas de las countryballs con temática navideña."
+ },
+ "cierre": {
+  "tipo": "Outro cómico/musical con plano general de la Tierra",
+  "hace_bucle": false,
+  "cta": "Ninguno explícito"
+ },
+ "tipografia": {
+  "estilo": "Sin texto tipográfico en pantalla",
+  "animacion": "N/A",
+  "subtitulos": "Sin subtítulos integrados"
+ },
+ "color_y_luz": "Paleta vectorial plana saturada con iluminación lateral suave en los bordes de los personajes.",
+ "camara_y_transiciones": [
+  "Cortes directos de plano contraplano",
+  "Zoom in / zoom out rápidos",
+  "Paneo sobre el mapa geográfico"
+ ],
+ "efectos": [
+  "Destellos luminosos en ojos",
+  "Partículas de brillo estilo cómic",
+  "Deformación squash and stretch en los ojos"
+ ],
+ "graficos_y_datos": "Mapas vectoriales estilizados de fondo con personajes circulares superpuestos.",
+ "sonido": {
+  "voz": "Doblaje cómico multivoz con moduladores tipo Loquendo/TTS",
+  "musica": "Música navideña enérgica y outro beat upbeat",
+  "efectos_sonido": [
+   "Gritos cómicos",
+   "Campanillas navideñas",
+   "Golpes secos"
+  ],
+  "mezcla": "Voces al frente con música ambiental de fondo atenuada durante diálogos"
+ },
+ "que_lo_hace_premium": [
+  "Diseño vectorial limpio de personajes y mapa",
+  "Timing cómico preciso entre cambios de plano y líneas de voz",
+  "Expresiones oculares adaptables que transmiten emociones variadas"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Rebote elástico en entrada de personaje",
+   "como_hacerlo_en_codigo": "Usar spring({ frame, fps, config: { damping: 12, mass: 0.5, stiffness: 100 } }) aplicado a transform: scale()."
+  },
+  {
+   "tecnica": "Intercambio instantáneo de textura/skin",
+   "como_hacerlo_en_codigo": "Alternar src de SVG según frame con una superposición temporal de flash blanco opacidad 1 -> 0 en 4 frames."
+  }
+ ],
+ "idea_para_ALIGN": "Representar diferentes divisas o tipos de activos (Dólar, Euro, Bitcoin, Oro) como esferas animadas que reaccionan cómicamente a una subida de tipos de interés, cambiando sus 'skins' de ricas a quebradas según su desempeño.",
+ "mecanismo_humor": "personaje tipo (país = estereotipo) + lógica absurda",
+ "estilo_visual": "countryballs: esferas con bandera sobre mapa, 2D vectorial",
+ "jerga": "neutra; voz TTS tipo Loquendo",
+ "fecha_ficha": "2026-12-18"
+}

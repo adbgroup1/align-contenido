@@ -1,0 +1,62 @@
+{
+ "id": "jznhDVMHl0M",
+ "url": "https://www.youtube.com/shorts/jznhDVMHl0M",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "¿Cuánto se gana vendiendo tacos de canasta? #shorts #negocios #emprender",
+ "canal": "Más allá del Dinero",
+ "vistas": 4120,
+ "ratio": 0.4,
+ "duracion_s": 118,
+ "formato": "motion sin cara, ilustración sobre fondo blanco (libreta)",
+ "nicho": "Negocios / cuánto deja (México)",
+ "hook": {
+  "texto_y_visual_0_3s": "«¿Cuánto se gana vendiendo tacos de canasta?» con «$6,500 para arrancar» (descripción) y la cuenta «150 × $9 = $1,350 EN UNA MAÑANA»",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Cifra de arranque + la cuenta grande de una mañana; mismo canal de las carnitas 459 mil (RADAR #2)"
+ },
+ "segundo_gancho": "«EL TRUCO»: el taco de frijol o papa cuesta $1.50 y el de adobo o chicharrón $4: no todos dejan lo mismo",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "«150 × $9 = $1,350 · EN UNA MAÑANA» con billetes"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Tortilla chica → 4 guisados (papa, frijol, chicharrón, adobo)"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«EL TRUCO»: dos tacos con su costo en tarjetas, $1.50 contra $4"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "serie",
+  "hace_bucle": "sin dato",
+  "cta": "comentarios piden el siguiente («haz de un laboratorio de tortas»)"
+ },
+ "tipografia": {
+  "estilo": "Cifras azul marino con contorno amarillo, rótulos verdes en mayúsculas",
+  "animacion": "sin dato",
+  "subtitulos": "Cifra grande en lugar de subtítulos"
+ },
+ "color_y_luz": "Fondo blanco, cifras en azul y amarillo",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": "sin dato",
+ "estilo_visual": "pizarra / libreta blanca con ilustraciones recortadas",
+ "mecanismo_humor": "ninguno",
+ "jerga": "«tacos de canasta», «guisado»",
+ "que_lo_hace_premium": [
+  "Cada número es la escena",
+  "El giro del margen (el guisado barato deja más) en el último cuarto"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Sexto vídeo del canal en la plantilla del #2 (4,1 mil vistas en su primer día; el canal ya tiene 10,1 mil subs): la plantilla sigue viva. Para ALIGN (H77): mismo esqueleto con el giro del margen, pero para inversión: «¿Cuánto deja un cajero automático?» o «¿cuánto deja una máquina de refrescos?» (P1/P3).",
+ "fecha_ficha": "2026-12-18"
+}

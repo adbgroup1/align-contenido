@@ -1,0 +1,62 @@
+{
+ "id": "JZgLf0Z00kU",
+ "url": "https://www.youtube.com/shorts/JZgLf0Z00kU",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "JOB vs BUSINESS 💰 | The Truth About Making Money! 🔥 #Shorts",
+ "canal": "STICK TOONS ",
+ "vistas": 37741,
+ "ratio": 712.1,
+ "duracion_s": 10,
+ "formato": "motion sin cara, palitos en pantalla partida",
+ "nicho": "Dinero / trabajo contra negocio",
+ "hook": {
+  "texto_y_visual_0_3s": "Pantalla partida: arriba «JOB» el ciclista pedalea y las monedas van por un tubo al jefe; abajo «BUSINESS» van a su propio tarro",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Se entiende sin una palabra en 10 s (lo dice el comentario top) y hace bucle"
+ },
+ "segundo_gancho": "El jefe se ríe mientras el tarro de abajo se llena",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Las dos bicis pedaleando; tubo arriba al jefe, tarro abajo"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Las monedas salen por el tubo al jefe; abajo caen al tarro"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "El jefe sonríe con la boca llena de monedas; el tarro de abajo casi lleno"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "bucle",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Sans negra simple, rótulos JOB / BOSS / BUSINESS",
+  "animacion": "sin dato",
+  "subtitulos": "sin subtítulos (mudo)"
+ },
+ "color_y_luz": "Papel beige, trazo negro, monedas doradas como único color",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Tubo de monedas y tarro que se llena",
+ "sonido": "sin dato",
+ "estilo_visual": "split screen de palitos (dibujo en código)",
+ "mecanismo_humor": "ironía visual",
+ "jerga": "ninguna",
+ "que_lo_hace_premium": [
+  "Una sola metáfora física, sin texto ni voz: se entiende en cualquier idioma",
+  "10 s con bucle: se ve 3 veces"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Vídeo mudo de 8–10 s en pantalla partida para P1: «AHORRAR / INVERTIR»: las mismas monedas, arriba al tarro que no crece, abajo a una maceta que da monedas. Se dibuja en código (palitos + tubo). Ya hubo «trabajo contra negocio» 16,6 M (RADAR #5): ahora son 2 cuentas con el split mudo.",
+ "fecha_ficha": "2026-12-18"
+}

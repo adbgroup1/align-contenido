@@ -1,0 +1,124 @@
+{
+ "id": "iOAD0pwMuMI",
+ "url": "https://www.youtube.com/shorts/iOAD0pwMuMI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "México y el burrito sabanero parte 2 #countryballs #navidad",
+ "canal": "countryballs Argentina",
+ "vistas": 729442,
+ "ratio": 40.5,
+ "duracion_s": 48,
+ "formato": "motion sin cara",
+ "nicho": "Countryballs humor/geopolítica",
+ "hook": {
+  "texto_y_visual_0_3s": "México countryball con ojos negros grandes hablando sobre 'el burrito sabanero' y Navidad con caja musical al lado",
+  "tecnica": "Uso de personaje meme conocido (Countryball) con música navideña pegadiza y temática festiva temporal",
+  "por_que_engancha": "Genera curiosidad inmediata al mezclar geografía/política con chistes virales y humor absurdo de internet"
+ },
+ "segundo_gancho": "Aparición repentina de Colombia con un rifle amenazando a México por la canción",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "México hablando de Navidad y el burrito sabanero junto a una caja musical",
+   "tecnica_visual": "Zoom in sutil sobre México, aparición de caja musical estilo Minecraft"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 15,
+   "que_se_ve": "Colombia interrumpiendo con un arma para evitar la repetición del villancico",
+   "tecnica_visual": "Corte rápido a mapa de Sudamérica, adición de arma en sprite"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 21,
+   "que_se_ve": "México con gorro de Navidad poniendo la música de nuevo",
+   "tecnica_visual": "Aparición de gorro navideño con animación elástica"
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 26,
+   "que_se_ve": "EE.UU. durmiendo en la cama y despertándose sobresaltado",
+   "tecnica_visual": "Efecto de vibración y sonido de ronquido/alarma"
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 33,
+   "que_se_ve": "México bailando con sombrero de Navidad y diferentes países reaccionando",
+   "tecnica_visual": "Rotación y rebote rítmico del personaje (squash and stretch)"
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 39,
+   "que_se_ve": "España y Argentina reaccionando a la música con una explosión y caja de regalo",
+   "tecnica_visual": "Cortes dinámicos entre países, partículas de explosión"
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 48,
+   "que_se_ve": "México bailando alegremente hasta que EE.UU. le lanza una bomba atómica",
+   "tecnica_visual": "Zoom out rápido, caída de bomba nuclear con símbolo de radiación"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4,
+  "comentario": "Ritmo muy dinámico ligado al compás de la música navideña y los gags humorísticos"
+ },
+ "momento_wow": {
+  "segundo": 46,
+  "que_pasa": "EE.UU. deja caer una bomba nuclear sobre México para detener la música"
+ },
+ "cierre": {
+  "tipo": "Corte abrupto en negro con detonación",
+  "hace_bucle": false,
+  "cta": "Ninguna"
+ },
+ "tipografia": {
+  "estilo": "Sin subtítulos fijos de texto largo, uso de memes de texto ocasionales",
+  "animacion": "Ninguna destacada",
+  "subtitulos": "No usa subtítulos tradicionales, se basa en audio y expresiones visuales"
+ },
+ "color_y_luz": "Paleta de colores brillante y saturada típica de mapas web e imágenes de internet",
+ "camara_y_transiciones": [
+  "Cortes directos sin transiciones complejas",
+  "Zooms y sartenes digitales (pan) sobre el mapa mundi"
+ ],
+ "efectos": [
+  "Efectos de sonido de memes (bruh sound, explosiones, ronquidos)",
+  "Rebote y escalado elástico de personajes"
+ ],
+ "graficos_y_datos": "Mapa geográfico mundial vectorial estilizado estilo juego",
+ "sonido": {
+  "voz": "Voces sintéticas modificadas en tono (TTS acelerado)",
+  "musica": "Villancico 'El Burrito Sabanero' en bucle rítmico",
+  "efectos_sonido": [
+   "Ronquidos",
+   "Disparos",
+   "Explosiones",
+   "Sonidos de memes"
+  ],
+  "mezcla": "Música alta y efectos de sonido superpuestos con picos de volumen cómicos"
+ },
+ "que_lo_hace_premium": [
+  "Uso impecable del tiempo cómico sincrónico con la música",
+  "Animación expresiva de personajes estáticos mediante deformación y props",
+  "Dinámica de narrativa visual rápida sin tiempos muertos"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto de rebote elástico (Squash and Stretch) sincronizado con música",
+   "comentario": "Implementar usando useCurrentFrame y funciones trigonométricas (Math.sin) para escalar el ancho y alto del componente en bucle."
+  },
+  {
+   "tecnica": "Aparición de props flotantes (gorros, armas, bombas) sobre personajes",
+   "comentario": "Posicionar elementos hijos con coordenadas relativas al contenedor del Countryball usando AbsoluteFill y interpolación de posición."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un Short de finanzas donde un Countryball (ej. Argentina o Venezuela) intente ahorrar con una alcancía y otros países le arruinen el plan con la inflación o deudas de forma humorística.",
+ "mecanismo_humor": "personaje tipo + escalada absurda (de la canción a la bomba)",
+ "estilo_visual": "countryballs sobre mapa",
+ "jerga": "mexicana de meme («burrito sabanero»); natural",
+ "fecha_ficha": "2026-12-18"
+}

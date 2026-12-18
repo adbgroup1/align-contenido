@@ -107,6 +107,34 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 18 dic (Investigación, ronda nocturna: 25 fichas, 10 de Gemini y 15 de Claude con fotogramas)
+- **H78 · Las monedas-bola: personajes fijos con estereotipo que reaccionan a la noticia del día:** un P2/P1 de macro contado con
+  **el peso, el dólar, el euro, el oro y el bitcoin como bolas con cara y manía fija** (el dólar presumido, el peso que aguanta, el
+  bitcoin que no duerme, el oro abuelo), que **chocan en el segundo 0** y reaccionan cada uno a su manera al mismo hecho (la Fed sube
+  tasas; el balance del año), con voces de caricatura y 2,5–5 s por plano, supera la mediana y retiene más (% que pasa de 3 s) que
+  nuestro macro explicativo sin personaje (Fed «botón» 179, 0,70×). **Fuera:** el meme de los «países-bola» de México en **10 cuentas
+  en 30 días**: Mexi **1,30 M (r 41)** (`ZZWIRX05Xdg`), countryballs Argentina **729 mil** (`iOAD0pwMuMI`), Countryballs Dominicano
+  **407 mil (r 82)** (`uz83RgC6tQ4`), Luna y los Países **445 mil** y **277 mil** (`kZ8l8qir00s`, `qByoAQSMVkg`), más Boxi 529 mil,
+  Mandes lodes 414 mil y 3 más sin ficha (5 vistos por Gemini). **Dentro:** es el motor de **Lupe y Fer** (1.241, 4,9×: el dólar sube,
+  una brinda y otra llora) y de la Tía Chuy (personaje fijo + reacción), sin repetir el chat saturado. **Probar:** «La Fed sube tasas:
+  así reacciona cada moneda» o «El 31 de diciembre cada moneda hace su balance de 2026» (cifras reales con fuente y fecha), 30–45 s,
+  estilo nuevo `bolas` (círculo con ojos, squash & stretch, swap de skin con flash: todo en código; nuestro diseño, sin banderas ni arte
+  ajeno). Variante corta (b): reto de 16–18 s **«¿Cuál de las 3 se quedó sin aguinaldo? ¿1, 2 o 3?»** con pistas, sin resolver (cierre
+  a comentarios; Luna y los Países 277 mil). Métrica: % que pasa de 3 s, compartidos y comentarios por 1.000 vistas frente a Fed 179 y
+  Lupe y Fer 1.241. Si gana, personajes fijos de serie por plantilla (H66), nunca «parte N». RADAR #3. **Legal:** nada de «compra
+  dólares/oro»; cifras con fuente.
+- **Refuerzo H74 (el buffet) y RADAR #1:** CandyBite **r 324 en 48 s** (`qn9gpcjwb-U`): un cartel por truco arriba («pinzas diminutas»,
+  «niños: dos nuggets, mismo precio») y cierre «¿a qué estación vas primero?». El buffet ya está en 5 cuentas y cabe en <50 s. Más
+  «ilimitado a precio fijo» (pani puri 148 mil, `tgLbFiwZNlk`) y «cerrado y aun así gana» (136 mil, r 44, `p5mxcanb9gk`). Van 25 cuentas.
+- **Refuerzo H77 (¿es negocio vender…?):** un 2.º canal en español, Moneda de Barrio (89 subs): tamales **r 19** (`S5Ed7bF_4jc`) y
+  rosca de Reyes **r 16** (`iHQ4jp_eFZM`), con fuentes en la descripción y el rótulo **«ESTIMACIÓN»** en pantalla (así se cumplen los
+  límites legales con cifras de ejemplo); todos los comentarios del tamal son precios de su ciudad. Y Más allá del Dinero, 6.º vídeo
+  en la plantilla (tacos de canasta, `jznhDVMHl0M`, giro «el de frijol cuesta $1.50, el de adobo $4»). **Tamales antes del 24 dic.**
+- **Refuerzo de la variante «¿y si todos…?» con remate de inflación (RADAR #4, H57):** 4 cuentas nuevas, las 4 acaban en inflación o
+  escasez: imprimir dinero infinito **r 588** (`2OZiITT-NEw`, la sopa que dobla de precio mientras la comes + HUD arriba), «todos
+  cobran lo mismo» r 78, «despiertas con mil millones… y todos también» r 335, «el pueblo donde todo era gratis» r 106. Siguiente
+  variación de La Calcu tras medir W52-05: **«¿Por qué no imprimimos dinero para todos?»** (Hungría 1946, dato público).
+
 ### Abiertas el 17 dic (Investigación, ronda nocturna: 25 fichas de Gemini)
 - **H77 · «¿Es negocio vender…?» con la libreta de cuentas:** un P1/P3 que abre con **la cifra de arranque en grande sobre el
   producto** («9.685 para arrancar»), hace la cuenta en una **libreta o papel cuadriculado con ticket que suma** y remata con un

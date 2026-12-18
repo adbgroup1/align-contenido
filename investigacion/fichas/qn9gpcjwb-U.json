@@ -1,0 +1,62 @@
+{
+ "id": "qn9gpcjwb-U",
+ "url": "https://www.youtube.com/shorts/qn9gpcjwb-U",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "How Buffets Still Make Money On You #viral #animatedstories #cartoon",
+ "canal": "CandyBite :3",
+ "vistas": 16211,
+ "ratio": 324.2,
+ "duracion_s": 48,
+ "formato": "motion sin cara, cartoon 2D/3D de cabezas redondas",
+ "nicho": "Negocios / buffet",
+ "hook": {
+  "texto_y_visual_0_3s": "«HOW BUFFETS WORK · ALL YOU CAN EAT · $15» con el chef en la puerta",
+  "tecnica": "sin dato",
+  "por_que_engancha": "La misma pregunta que el buffet de 1,56 M (pagas 15 y comes 40 de camarones) en 48 s, con trucos rotulados"
+ },
+ "segundo_gancho": "Cada truco con cartel verde arriba: «TINIEST TONGS EVER! · shrimp moved to back», «KIDS: TWO NUGGETS · all pay the same price»",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "El chef y una clienta con pinzas diminutas; cartel «TINIEST TONGS EVER!»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "La puerta del buffet: «ALL YOU CAN EAT · $15»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Fuente de chocolate; cartel «KIDS: TWO NUGGETS · ALL PAY THE SAME PRICE»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«Which station do YOU hit first?» (comentarios)"
+ },
+ "tipografia": {
+  "estilo": "Cartel verde oscuro con borde y título amarillo + subtítulo blanco; subtítulo abajo con palabra resaltada en amarillo",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra a palabra con resaltado"
+ },
+ "color_y_luz": "Interiores claros, colores de cartoon",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Carteles de truco numerables",
+ "sonido": "sin dato",
+ "estilo_visual": "cartoon de cabezas redondas + cartel de truco arriba",
+ "mecanismo_humor": "identificación (te ves haciendo trampa en el buffet) + ironía",
+ "jerga": "ninguna",
+ "que_lo_hace_premium": [
+  "Un cartel por truco: el progreso se ve",
+  "48 s: la versión corta del patrón funciona (r 323)"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Confirma que el buffet de H74 cabe en 45 s: «¿Cómo gana un buffet si comes todo lo que quieras?» con 3 carteles de truco (pinzas pequeñas, el pan en la entrada, el refresco) y cierre «¿a qué estación vas primero?». RADAR #1.",
+ "fecha_ficha": "2026-12-18"
+}

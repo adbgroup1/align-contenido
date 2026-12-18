@@ -1,0 +1,61 @@
+{
+ "id": "fUv1Aw7ndsg",
+ "url": "https://www.youtube.com/shorts/fUv1Aw7ndsg",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "What If Everyone Became a Billionaire Tomorrow?",
+ "canal": "Nexalph Studio",
+ "vistas": 2347,
+ "ratio": 335.3,
+ "duracion_s": 76,
+ "formato": "motion sin cara, 3D muñeco de palo",
+ "nicho": "Economía / what if / inflación",
+ "hook": {
+  "texto_y_visual_0_3s": "«You wake up with $1,000,000,000… and so does everyone» con el personaje despertando en la cama",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Fantasía en segunda persona (tú) con el giro anunciado: el café de 450.000 $"
+ },
+ "segundo_gancho": "Precios absurdos (leche a 10 M$)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Dos personajes frente a una casa: «Okay, forget breakfast—»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "El personaje sentado en la cama: «You wake up,»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Primer plano del personaje preocupado, fondo de ciudad nocturna"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«What's the VERY first thing YOU'D buy before prices…?»"
+ },
+ "tipografia": {
+  "estilo": "Sans blanca con contorno, abajo",
+  "animacion": "sin dato",
+  "subtitulos": "Por frase"
+ },
+ "color_y_luz": "3D suave, azules y verdes",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": "sin dato",
+ "estilo_visual": "3D estilizado (muñeco de palo)",
+ "mecanismo_humor": "lógica absurda",
+ "jerga": "ninguna",
+ "que_lo_hace_premium": [
+  "Segunda persona: el protagonista eres tú"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Misma pregunta en neutro y en segunda persona: «Mañana despiertas con mil millones… y todo el mundo también». Remate de inflación con la etiqueta de precio que salta en el café. RADAR #3 (c), ya probado a medias con W52-05.",
+ "fecha_ficha": "2026-12-18"
+}

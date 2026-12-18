@@ -1,0 +1,61 @@
+{
+ "id": "JciVfHQ9aiM",
+ "url": "https://www.youtube.com/shorts/JciVfHQ9aiM",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Gold Mein Rhenium Powder Milakar Scam 😱 #gold #scam #shorts #money #education",
+ "canal": "Fintech Neeraj",
+ "vistas": 2411248,
+ "ratio": 5.0,
+ "duracion_s": 66,
+ "formato": "con cara (creador frente a cámara + recreación en joyería)",
+ "nicho": "Finanzas / estafa del oro (India)",
+ "hook": {
+  "texto_y_visual_0_3s": "Miniatura «GOLD FRAUD» con la bolsa de polvo de renio, la lupa sobre el sello 916 y la cara de sorpresa",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Una estafa nueva que pasa el control (el sello 916) en algo que el público compra para ahorrar: miedo y utilidad"
+ },
+ "segundo_gancho": "La escena actuada en la joyería («Fake? It's pure 22K gold»)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Vendedor en joyería: «Fake? What are you saying, sir? It's pure 22K gold»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "El creador explica: «but reduces the actual amount of gold in it»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Vuelve la portada con la bolsa de polvo y el sello bajo la lupa"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Titular amarillo/blanco grueso con contorno rojo y cinta de peligro",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulos en caja negra"
+ },
+ "color_y_luz": "Dorados y rojos saturados de joyería",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Lupa sobre el sello de pureza",
+ "sonido": "sin dato",
+ "estilo_visual": "cara + recreación (no adaptable tal cual)",
+ "mecanismo_humor": "ninguno",
+ "jerga": "hinglish",
+ "que_lo_hace_premium": [
+  "La prueba física en pantalla (la bolsa con etiqueta y el sello bajo la lupa)"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "RADAR #7 (la estafa por dentro) + oro (E-9): «El oro que pasa todas las pruebas y vale menos» contado con una balanza y el sello bajo la lupa; los comentarios piden la solución: cerrar con «cómo se comprueba» (fuente oficial). Público: neutro. 2,4 M de vistas en un canal de 483 mil (r 5).",
+ "fecha_ficha": "2026-12-18"
+}

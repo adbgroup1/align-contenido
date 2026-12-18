@@ -1,0 +1,67 @@
+{
+ "id": "dS6-dqFFtlQ",
+ "url": "https://www.youtube.com/shorts/dS6-dqFFtlQ",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "La Michoacana no tiene dueño… y deja muy buen dinero #Shorts",
+ "canal": "Así Facturan",
+ "vistas": 1672,
+ "ratio": 11.1,
+ "duracion_s": 97,
+ "formato": "motion sin cara, 3D de bloques",
+ "nicho": "Negocios / cómo gana dinero (México)",
+ "hook": {
+  "texto_y_visual_0_3s": "Título-paradoja «La Michoacana no tiene dueño… y deja muy buen dinero»; el local rosa con monedas que caen y el rótulo «mismas ganancias»",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Paradoja de una marca que todos conocen en México (no tiene dueño) + promesa de la cifra («cuánto deja una paleta»)"
+ },
+ "segundo_gancho": "«Se paga con las ganancias»: el modelo de paisanos que se prestan para abrir su local",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Tienda rosa en 3D de bloques, monedas cayendo, rótulo «SE PAGA CON LAS GANANCIAS»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "El fundador enseña el oficio a una fila de paisanos en un taller («LES ENSEÑÓ EL OFICIO»)"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Mapa de México con cientos de puntos rosas: «entre 8 mil y…» locales"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta al público",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Y tú, eres team paleta de…?» (comentarios)"
+ },
+ "tipografia": {
+  "estilo": "Sans gruesa blanca con contorno, cifras en amarillo; rótulo verde tipo etiqueta",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulos palabra a palabra arriba"
+ },
+ "color_y_luz": "Pasteles saturados, rosa marca y lila de fondo, luz suave de 3D tipo juguete",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Mapa de México con puntos de locales",
+ "sonido": "sin dato",
+ "estilo_visual": "3D de bloques (low-poly tipo juguete) + mapa",
+ "mecanismo_humor": "ninguno (curiosidad)",
+ "jerga": "neutra mexicana («paisanos», «team paleta»)",
+ "que_lo_hace_premium": [
+  "Mundo 3D coherente de bloques",
+  "Mapa con puntos que se multiplican como prueba visual de la escala"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Mapa que se llena de puntos",
+   "como_hacerlo_en_codigo": "SVG del mapa + N círculos con spring escalonado (delay = i*0.5 frames) y contador que sube a la par"
+  }
+ ],
+ "idea_para_ALIGN": "P3/P1 «¿Quién es el dueño de…?»: una marca enorme sin dueño único (franquicia social, cooperativa) con el mapa que se llena de puntos; para ALIGN, versión inversión: «¿de quién es Walmart? de millones de personas que compran una acción» (cifra con fuente).",
+ "fecha_ficha": "2026-12-18"
+}

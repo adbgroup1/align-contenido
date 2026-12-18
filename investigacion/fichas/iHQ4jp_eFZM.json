@@ -1,0 +1,62 @@
+{
+ "id": "iHQ4jp_eFZM",
+ "url": "https://www.youtube.com/shorts/iHQ4jp_eFZM",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "¿Cuánto deja una ROSCA DE REYES? Costco vs panadería de barrio 👑 #shorts #roscadereyes #costco",
+ "canal": "Moneda de Barrio",
+ "vistas": 1435,
+ "ratio": 16.1,
+ "duracion_s": 80,
+ "formato": "motion sin cara, personaje 3D estilo Pixar",
+ "nicho": "Negocios / cuánto deja (México)",
+ "hook": {
+  "texto_y_visual_0_3s": "Don con delantal y lápiz en la oreja guiñando un ojo bajo papel picado: «A ojo de…»; título «¿Cuánto deja una ROSCA DE REYES? Costco vs panadería de barrio»",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Temporada (6 de enero) + comparación de dos precios que todos conocen + la cuenta prometida"
+ },
+ "segundo_gancho": "La rosca con los Reyes Magos y «La rosca deja…»",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "El personaje con calculadora y libreta frente a la rosca: «que aquí sacamos»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Primer plano guiñando: «a ojo de»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "La rosca con tres Reyes en 3D y el rótulo «LA ROSCA»: «La rosca deja…»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "serie",
+  "hace_bucle": "sin dato",
+  "cta": "suscribirse («cada semana»)"
+ },
+ "tipografia": {
+  "estilo": "Sans gruesa blanca con contorno, subtítulos en mayúsculas",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra a palabra al centro"
+ },
+ "color_y_luz": "Azul cobalto de fondo + papel picado multicolor, luz cálida",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": "sin dato",
+ "estilo_visual": "personaje 3D (IA) + bodegón",
+ "mecanismo_humor": "personaje tipo (el tendero pícaro)",
+ "jerga": "«a ojo de buen cubero», «de barrio»",
+ "que_lo_hace_premium": [
+  "Personaje fijo de serie (el tendero)",
+  "Fuentes citadas en la descripción (Merca2.0, preventa Costco)"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "RADAR #2 para el 2–6 ene: «¿Cuánto deja una rosca de Reyes?» en `pizarra` libreta; nuestro personaje fijo de serie haría las cuentas. El canal es de 89 subs y ya saca r 16: hay hueco.",
+ "fecha_ficha": "2026-12-18"
+}

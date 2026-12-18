@@ -229,6 +229,14 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
   deudas (VsV1paM2oE8). En dinero: «las compras a meses de diciembre te duran hasta 2027», «¿quién se gastó el dinero del
   mes?», «lo que cuesta aparentar en la cena». Jerga natural: «recalentado», «se armó», «táper». En neutro: «las sobras».
 
+- **Los «países-bola» en Navidad** (18 dic, G; 10 cuentas, 38 mil–1,3 M): México como personaje con su manía de temporada (el
+  villancico en bucle, el gorro, los tamales) y los demás países que reaccionan; escalada absurda y voz tipo Loquendo
+  (ZZWIRX05Xdg, iOAD0pwMuMI, uz83RgC6tQ4). Variante de reto de 16–18 s: «encuentra a México antes de que la abuela le ponga el
+  gorro» (kZ8l8qir00s, 445 mil, la chancla como remate) y «¿quién se comió los tamales? ¿1, 2 o 3?» (qByoAQSMVkg, 277 mil). En
+  dinero: las monedas-bola (H78). POV mudo de temporada: «cuando los vecinos ya sacaron los cohetitos» (v2iepNneta4, r 22). Jerga
+  natural: «güey» (en boca del personaje mexicano), «cohetitos», «el burrito sabanero», «la abuela», «a ojo de buen cubero»
+  (Moneda de Barrio, iHQ4jp_eFZM). En neutro: «los fuegos artificiales», «a ojo».
+
 ## C. Personajes tipo mexicanos reutilizables
 
 Hay que hacerlos **serie**: siempre el mismo diseño, la misma voz y sus frases propias. Las frases de abajo son

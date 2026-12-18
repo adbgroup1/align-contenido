@@ -1,0 +1,62 @@
+{
+ "id": "0LyBsJjL5j0",
+ "url": "https://www.youtube.com/shorts/0LyBsJjL5j0",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "The Town Where Everything Was Free  #animation #animatedshort #3danimation",
+ "canal": "Vibeify Clips",
+ "vistas": 4328,
+ "ratio": 105.6,
+ "duracion_s": 90,
+ "formato": "motion sin cara, 3D de juguete",
+ "nicho": "Economía / fábula",
+ "hook": {
+  "texto_y_visual_0_3s": "Un multimillonario con cartel «$3 BILLION» construye un pueblo donde todo es gratis",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Fantasía (todo gratis) con promesa de giro: «su solución creó justo lo que quería eliminar»"
+ },
+ "segundo_gancho": "Todos dejan de trabajar",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Dos personajes descansando en la playa: «at the beach»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "El hombre del bigote con el cartel «$3 BILLION»: «this man»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Calle con panadería y un deportivo amarillo: «better»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "giro moral",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Sans blanca con contorno, palabra a palabra centrada abajo",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra a palabra"
+ },
+ "color_y_luz": "3D luminoso, cielo azul, colores de juguete",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Cartel con «$3 BILLION»",
+ "sonido": "sin dato",
+ "estilo_visual": "3D estilizado (personajes cabeza-bola) / fábula",
+ "mecanismo_humor": "giro irónico",
+ "jerga": "ninguna",
+ "que_lo_hace_premium": [
+  "Mundo 3D limpio",
+  "La cifra en un cartel físico que sujeta el personaje"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Fábula «El pueblo donde todo era gratis» para explicar por qué el dinero (y los precios) existen: P2 macro sin gráficos, con giro (vuelve el trueque o la escasez).",
+ "fecha_ficha": "2026-12-18"
+}

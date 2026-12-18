@@ -1,0 +1,61 @@
+{
+ "id": "p5mxcanb9gk",
+ "url": "https://www.youtube.com/shorts/p5mxcanb9gk",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Dukaan Band, Phir Bhi ₹42,500 Mahine Ki Kamai? 😳 #youtubeshorts #shorts  #hindishorts #business",
+ "canal": "ArmorMoney",
+ "vistas": 136143,
+ "ratio": 43.9,
+ "duracion_s": 112,
+ "formato": "motion sin cara, personaje 2D caricatura",
+ "nicho": "Negocios / ingreso extra (India)",
+ "hook": {
+  "texto_y_visual_0_3s": "«La tienda cerrada y aun así gana 42.500 ₹ al mes» con la persiana bajada",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Paradoja (cerrado = gana) + cuenta completa; los comentarios hacen la cuenta ellos mismos («1500-300=1200×30=36,000»)"
+ },
+ "segundo_gancho": "Etiquetas de cifra en cápsulas: «4 CHAI THELA · ₹300 ROZ KIRAYA»",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Tendero con chaleco y el puesto de té alquilado: «₹300 renta diaria»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Escalera de noche: «ahorro diario ₹1.000»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«LUGAR = INGRESO · el espacio vacío también sirve»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "moraleja",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Cápsulas de color (verde, azul, naranja) con cifra en blanco, subtítulo grueso abajo",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra a palabra"
+ },
+ "color_y_luz": "Nocturno azul con luces cálidas",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": "sin dato",
+ "estilo_visual": "2D caricatura (documental) con cápsulas de cifra",
+ "mecanismo_humor": "ninguno; los comentarios lo leen como picaresca («creí que iba a vender alcohol por la escalera 😂»)",
+ "jerga": "hindi",
+ "que_lo_hace_premium": [
+  "Cápsulas apiladas: cada ingreso es un rótulo que se suma"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "«Tu casa gana dinero mientras duermes… si la alquilas por horas» no: mejor P1 → «Tu dinero también tiene horario cerrado»: lo que gana una cuenta que no paga nada de noche contra una que sí (cifras con fuente). Patrón: cerrado y aun así gana.",
+ "fecha_ficha": "2026-12-18"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "x3EDwqnt41I",
+ "url": "https://www.youtube.com/shorts/x3EDwqnt41I",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Stocks, Gold AND Bitcoin All Fell. One Reason. #shorts #animation #story",
+ "canal": "QuantSavora",
+ "vistas": 1584,
+ "ratio": 68.9,
+ "duracion_s": 28,
+ "formato": "motion sin cara, dibujo a mano",
+ "nicho": "Inversión / macro (tasas)",
+ "hook": {
+  "texto_y_visual_0_3s": "«Stocks, gold AND Bitcoin all fell. One reason.» con el bote de ahorro que se llena mientras «risky bets» se vacía",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Misterio de una sola causa para tres caídas (promesa de explicación corta)"
+ },
+ "segundo_gancho": "El edificio del banco central con el medidor de tasas y el calendario «8–9 dic»",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Monedas que saltan de «RISKY BETS» al tarro «SAVINGS»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Banco central con un velocímetro «INTEREST RATES» y nota «Expected: rates up in December»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Personaje con gafas y corbata, explicando"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Cursiva manuscrita abajo; rótulos a mano",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra a palabra en cursiva"
+ },
+ "color_y_luz": "Papel crema con tinta negra y amarillo de acento",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": "sin dato",
+ "estilo_visual": "pizarra / dibujo a mano sobre papel",
+ "mecanismo_humor": "ninguno",
+ "jerga": "ninguna",
+ "que_lo_hace_premium": [
+  "Metáfora física de las tasas: el dinero se muda de tarro",
+  "Velocímetro como medidor de tasas"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Para un P1 macro: «Todo bajó a la vez. Un solo culpable.» con el tarro de ahorro que se llena cuando suben las tasas (estilo `pizarra`). Ojo: nuestro Fed «botón» (179) fue explicativo sin personaje: meter personaje con cifra comparada.",
+ "fecha_ficha": "2026-12-18"
+}

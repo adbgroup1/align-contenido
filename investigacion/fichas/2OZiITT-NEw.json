@@ -1,0 +1,67 @@
+{
+ "id": "2OZiITT-NEw",
+ "url": "https://www.youtube.com/shorts/2OZiITT-NEw",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Why Can't Countries Just Print INFINITE Money? 💸 #didyouknow #animation #helpmemakethismakesense",
+ "canal": "Dr. Curious",
+ "vistas": 5289,
+ "ratio": 587.7,
+ "duracion_s": 60,
+ "formato": "motion sin cara, personajes 2D sobre fondos ilustrados",
+ "nicho": "Macro / inflación / historia",
+ "hook": {
+  "texto_y_visual_0_3s": "«Why can't countries just print infinite money?» y la sopa que cuesta 10 → 20 mientras te la comes («PRICES x2 EVERY 15 HRS»)",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Pregunta infantil que todos se han hecho + un caso real extremo (Hungría 1946) convertido en escena cotidiana"
+ },
+ "segundo_gancho": "El HUD de arriba («PRINTED: $1,000,000 EACH») que sube mientras los personajes reaccionan",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Café: el niño pide sopa y la pizarra marca 10 P y luego 20 P; rótulo «x2 EVERY 15 HOURS!»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "El banquero con gafas: «Cool.»; cartel arriba «PRINTED: $1,000,000 EACH»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Billete con 20 ceros arriba, el niño grita «it's literal trash?!»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "remate",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Sans blanca gruesa con contorno negro, abajo; HUD en cápsula roja/verde arriba",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra a palabra abajo"
+ },
+ "color_y_luz": "Fondos pintados cálidos (sepia, granate) con personajes planos de color vivo",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Cápsula HUD con cifra que crece y billete con 20 ceros",
+ "sonido": "sin dato",
+ "estilo_visual": "documental 2D con HUD de cifra arriba",
+ "mecanismo_humor": "exageración + reacción del personaje",
+ "jerga": "ninguna",
+ "que_lo_hace_premium": [
+  "HUD fijo arriba con la cifra que escala",
+  "Fondo de época pintado, no plano"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "HUD de cifra que duplica",
+   "como_hacerlo_en_codigo": "Cápsula arriba con valor = base*2**Math.floor(frame/fps) formateado con toLocaleString; flash rojo en cada salto"
+  }
+ ],
+ "idea_para_ALIGN": "«¿Por qué no imprimimos dinero para todos?» con La Calcu de HUD arriba y la sopa que dobla de precio mientras la comes (Hungría 1946, dato público). Cruza RADAR #3 (remate inflación) y H57.",
+ "fecha_ficha": "2026-12-18"
+}

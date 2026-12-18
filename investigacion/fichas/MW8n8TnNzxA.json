@@ -1,0 +1,67 @@
+{
+ "id": "MW8n8TnNzxA",
+ "url": "https://www.youtube.com/shorts/MW8n8TnNzxA",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "what if everyone got paid the same amount?",
+ "canal": "What If Shorts",
+ "vistas": 7553,
+ "ratio": 77.9,
+ "duracion_s": 35,
+ "formato": "motion sin cara, personajes cubo",
+ "nicho": "Economía / what if",
+ "hook": {
+  "texto_y_visual_0_3s": "«What if everyone got paid the same amount?» con una cuadrícula de personajes cubo, todos con la etiqueta «$50K»",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Pregunta hipotética que todos han pensado y que divide opiniones (la descripción pide votar)"
+ },
+ "segundo_gancho": "Consecuencias absurdas que escalan: los cuadros malos, el viernes libre",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Dos personajes con «$50K» delante de cuadros mal pintados: «So are bad paintings»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Muro de personajes iguales con «$50K»: «Everyone earns the exact same salary now»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Cartel «FRIDAY OFF!» con confeti sobre rayos morados"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«Would you…?» en la descripción"
+ },
+ "tipografia": {
+  "estilo": "Sans redondeada blanca con sombra, subtítulo arriba",
+  "animacion": "sin dato",
+  "subtitulos": "Una frase por plano, arriba"
+ },
+ "color_y_luz": "Fondos planos (crema, azul cobalto, rayos morados), personajes de colores primarios",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Etiquetas de salario sobre cada personaje",
+ "sonido": "sin dato",
+ "estilo_visual": "3D de bloques / personajes cubo con etiqueta de cifra",
+ "mecanismo_humor": "lógica absurda (consecuencias en cadena)",
+ "jerga": "ninguna",
+ "que_lo_hace_premium": [
+  "Etiqueta de cifra pegada a cada personaje: el dato se ve sin leer",
+  "Fondos de rayos para el giro"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Etiqueta de cifra sobre el personaje",
+   "como_hacerlo_en_codigo": "Componente <Etiqueta valor> anclado al pecho del personaje, que cambia con interpolate y un pop de escala al actualizar"
+  }
+ ],
+ "idea_para_ALIGN": "RADAR #3 variante «¿y si todos…?»: «¿Y si todos ganáramos lo mismo?» → nadie quiere el trabajo duro, suben los precios de lo escaso; cierre «¿quién tendría que ganar más?» (comentarios). Etiqueta de sueldo sobre cada personaje 2D.",
+ "fecha_ficha": "2026-12-18"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "rhV3vLm0baE",
+ "url": "https://www.youtube.com/shorts/rhV3vLm0baE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Si vas al gimnasio en enero pasa ESTO 🏋️💸 #shorts",
+ "canal": "IMPERIOS MALDITOS",
+ "vistas": 3914,
+ "ratio": 8.8,
+ "duracion_s": 13,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / humor fitness",
+ "hook": {
+  "texto_y_visual_0_3s": "Mira lo que pasa si vas al gimnasio en enero. (Personaje en recepción)",
+  "tecnica": "Pregunta abierta con situación cotidiana exagerada",
+  "por_que_engancha": "Genera curiosidad inmediata y conecta con un propósito de año nuevo universal."
+ },
+ "segundo_gancho": "Te lanzan por la ventana al primer día de entrenamiento",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Recepción de gimnasio estilo voxel/minecraft",
+   "tecnica_visual": "Plano general inicial con texto superior"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 5,
+   "que_se_ve": "Acercamiento a la recepcionista y cliente",
+   "tecnica_visual": "Corte de cámara y zoom in con subtítulos dinámicos"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 8,
+   "que_se_ve": "Cliente levantando peso y volando por la ventana",
+   "tecnica_visual": "Transición rápida de acción exagerada"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 13,
+   "que_se_ve": "Persona en el sofá pagando la cuota hasta 2040",
+   "tecnica_visual": "Salto temporal y bucle final con CTA"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 2.6,
+  "comentario": "Ritmo muy ágil, cortes precisos en cada frase clave para mantener la retención alta."
+ },
+ "momento_wow": {
+  "segundo": 7,
+  "que_pasa": "El personaje sale volando por la ventana con la barra de pesas."
+ },
+ "cierre": {
+  "tipo": "CTA de suscripción con bucle",
+  "hace_bucle": true,
+  "cta": "Suscríbete para más vídeos así."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa estilo meme/gaming",
+  "animacion": "Texto flotante con cambio de color por palabra",
+  "subtitulos": "Palabra por palabra centrado arriba"
+ },
+ "color_y_luz": "Paleta minimalista estilo low-poly con iluminación plana",
+ "camara_y_transiciones": [
+  "Cortes secos",
+  "Zoom in automáticos",
+  "Movimientos de cámara dinámicos tipo juego"
+ ],
+ "efectos": [
+  "Billetes volando",
+  "Textos emergentes",
+  "Efecto de vuelo"
+ ],
+ "graficos_y_datos": "Banners inferiores con fechas y conceptos clave",
+ "sonido": {
+  "voz": "Voz en off masculina enérgica y rápida",
+  "musica": "Beat de fondo cómico y dinámico",
+  "efectos_sonido": [
+   "Whooshes",
+   "Sonidos de UI",
+   "Impactos"
+  ],
+  "mezcla": "Voces altas y claras sobre música equilibrada"
+ },
+ "que_lo_hace_premium": [
+  "Estilo visual voxel coherente y limpio",
+  "Animaciones fluidas y expresivas",
+  "Edición de sonido milimétrica"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar Sequence y interpolate para escalar cada palabra según el currentTime del audio."
+  },
+  {
+   "tecnica": "Transiciones de salto de cámara 3D",
+   "como_hacerlo_en_codigo": "Utilizar @remotion/three para cambiar las coordenadas de la cámara entre escenas voxel."
+  }
+ ],
+ "idea_para_ALIGN": "Hacer un vídeo similar sobre los gastos ocultos de las suscripciones de streaming usando gráficos 3D en Remotion.",
+ "mecanismo_humor": "exageración + remate visual (sale por la ventana)",
+ "estilo_visual": "3D de bloques con voz en off rápida",
+ "jerga": "neutra",
+ "fecha_ficha": "2026-12-18"
+}
