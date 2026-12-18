@@ -349,7 +349,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Ángulo:** «Tu canción favorita, la que pusiste 300 veces este año, le dejó… esto». Cuántas reproducciones
     hacen falta para pagar un café.
   - **Cuidado legal:** sin su música ni su imagen; nada de afirmar cuánto cobra él (no es público).
-- **E-11 · El Gordo de Navidad: de 400.000 € el fisco se queda 72.000** · `P2` · inversión: no · caduca: 22 dic.
+- **E-11 · El Gordo de Navidad: de 400.000 € el fisco se queda 72.000** · `P2` · inversión: no · caduca: 22 dic · **exprés → W51-13** (Investigación de tarde, 18 dic; Revisión manager OK).
   Retención del 20 % por encima de 40.000 € por décimo ([Bankinter](https://www.bankinter.com/blog/finanzas-personales/calculadora-premios-loteria-hacienda)). Dato de España: el guion lo dice y da la equivalencia en dólares. **Sin promover el juego:** el ángulo es la cuenta del premio, no «compra lotería». Ojo: W51-06 (lotería en la oficina) está Devuelto; no repetir su ángulo.
 - **E-26 · Japón pagó casi cero durante décadas y ahora su bono paga lo más alto desde los 90: qué es un bono** · `P1` · inversión: sí · caduca: no (el dato se fecha)
   - **Por qué ahora:** en 2026 el rendimiento del bono japonés a 10 años superó el 2,8 % en julio, su nivel más alto
