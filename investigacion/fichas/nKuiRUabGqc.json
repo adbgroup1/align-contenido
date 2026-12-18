@@ -1,0 +1,115 @@
+{
+ "id": "nKuiRUabGqc",
+ "url": "https://www.youtube.com/shorts/nKuiRUabGqc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "¿Y si todo el mundo viera cuánto dinero tienes, flotando encima de tu cabeza? 💸",
+ "canal": "¿Y si...?",
+ "vistas": 12671,
+ "ratio": 452.5,
+ "duracion_s": 40,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y concienciación social",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje animado con 32,50 € flotando sobre su cabeza mientras la voz plantea un escenario hipotético.",
+  "tecnica": "Pregunta contrafactual con elemento visual llamativo flotante.",
+  "por_que_engancha": "Genera curiosidad inmediata al materializar el saldo bancario públicamente."
+ },
+ "segundo_gancho": "Aparición de un personaje en coche de lujo con un saldo negativo (-12.000 €), rompiendo expectativas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 9,
+   "que_se_ve": "Introducción de Lucas caminando por la calle con su saldo flotante.",
+   "tecnica_visual": "Animación 2D de personajes con bocadillos emergentes."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 14,
+   "que_se_ve": "Conductor con traje y coche caro mostrando saldo negativo.",
+   "tecnica_visual": "Contraste visual entre apariencia y cifra financiera."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 18,
+   "que_se_ve": "Abuela con carrito de compra mostrando saldo millonario.",
+   "tecnica_visual": "Subversión de estereotipos mediante gráficos de dinero."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 23,
+   "que_se_ve": "Cita en restaurante donde se miran los saldos en lugar de a los ojos.",
+   "tecnica_visual": "Enfoque de cámara hacia las etiquetas flotantes."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 30,
+   "que_se_ve": "Plano general de la calle con estadísticas del INE y transeúntes cabizbajos.",
+   "tecnica_visual": "Overlay de datos estadísticos y animación de multitud."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 40,
+   "que_se_ve": "Lucas cobra su sueldo, se corona rey efímero y vuelve a su saldo inicial al pagar el alquiler.",
+   "tecnica_visual": "Efectos de confeti, corona animada y transición de expresión facial."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.3,
+  "comentario": "Ritmo ágil y constante sincronizado con la narración locutada."
+ },
+ "momento_wow": {
+  "segundo": 32,
+  "que_pasa": "El personaje cobra 1.100 €, le aparece una corona con confeti, e inmediatamente vuelve a 32,50 € tras el alquiler."
+ },
+ "cierre": {
+  "tipo": "Bucle narrativo / Final cómico",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada y en negrita.",
+  "animacion": "Aparición palabra por palabra con resaltado amarillo.",
+  "subtitulos": "Ubicados en el centro inferior, tamaño grande y legibilidad alta."
+ },
+ "color_y_luz": "Paleta plana de ilustración digital con tonos cálidos y contraste alto en las etiquetas de texto.",
+ "camara_y_transiciones": [
+  "Panorámica lateral siguiendo al personaje",
+  "Zoom in rápido a expresiones faciales",
+  "Cortes directos entre escenas"
+ ],
+ "efectos": [
+  "Confeti animado",
+  "Etiquetas flotantes estilo UI",
+  "Cambios de expresión vectorial"
+ ],
+ "graficos_y_datos": "Carteles flotantes tipo 'badge' mostrando importes en euros y cartel superior con dato del INE.",
+ "sonido": {
+  "voz": "Locución masculina en español, tono narrativo y divertido.",
+  "musica": "Fondo lo-fi / cómico suave.",
+  "efectos_sonido": [
+   "Pop al aparecer cifras",
+   "Sonido de caja registradora / cobro",
+   "Efecto de desinflado/decepción"
+  ],
+  "mezcla": "Voz principal predominante con efectos puntualizando acciones."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes consistente",
+  "Sincronización perfecta de voz, texto y animación",
+  "Narrativa visual clara y altamente identificable"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Badge flotante de saldo",
+   "como_hacerlo_en_codigo": "Usar interpolate() para un suave movimiento vertical sinoidal (y-offset) vinculado al frame actual."
+  },
+  {
+   "tecnica": "Subtítulos palabra a palabra",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con timestamps y aplicar condicional para cambiar background/color según frame activo."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado que visualice el interés compuesto como un personaje cuya bola de nieve crece sobre su cabeza al caminar."
+}

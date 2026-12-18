@@ -1,0 +1,122 @@
+{
+ "id": "ju2MoGCxfrY",
+ "url": "https://www.youtube.com/shorts/ju2MoGCxfrY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Décimo compartido: cómo evitar que Hacienda te cobre dos veces el Gordo",
+ "canal": "Quién Paga",
+ "vistas": 57128,
+ "ratio": 432.8,
+ "duracion_s": 55,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales e impuestos",
+ "hook": {
+  "texto_y_visual_0_3s": "¿Sabías que si compartes el Gordo, Hacienda te puede cobrar dos veces?",
+  "tecnica": "Pregunta contraintuitiva con impacto visual inmediato",
+  "por_que_engancha": "Genera miedo a perder dinero por un error común en la lotería."
+ },
+ "segundo_gancho": "Explicación gráfica del doble impuesto por donación no justificada.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Cuatro manos sujetan un décimo mientras unos alicates de Hacienda lo cortan.",
+   "tecnica_visual": "Ilustración 2D con animaciones de recorte y efectos de partículas."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 11,
+   "que_se_ve": "Pila de lingotes/dinero sufriendo el primer recorte del 20% de Hacienda.",
+   "tecnica_visual": "Animación de bloques apilados y contadores numéricos dinámicos."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 16,
+   "que_se_ve": "Cuatro amigos repartiéndose el dinero en partes iguales.",
+   "tecnica_visual": "Personajes vectoriales alegres con columnas de dinero ajustadas."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 31,
+   "que_se_ve": "Un solo cobrador entrega regalos que son recortados otra vez por Hacienda.",
+   "tecnica_visual": "Metáfora visual de cajas de regalo recortadas por tijeras/alicates."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 41,
+   "que_se_ve": "Demostración del truco: fotocopia con nombres, DNI, porcentaje y firmas.",
+   "tecnica_visual": "Animación de escritura manual simulada sobre papel fotocopiado."
+  },
+  {
+   "desde_s": 41,
+   "hasta_s": 46,
+   "que_se_ve": "El grupo acude junto al banco para cobrar individualmente sin penalización.",
+   "tecnica_visual": "Transición a fachada de banco con validación verde."
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 55,
+   "que_se_ve": "Calendario retrocediendo fecha y cena navideña familiar con CTA final.",
+   "tecnica_visual": "Animación de calendario deshojable y escena festiva."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3,
+  "comentario": "Dinámico y constante, cambiando de plano con cada idea explicativa."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "Aparición del segundo tijeretazo impositivo dentro de la caja de regalo."
+ },
+ "cierre": {
+  "tipo": "CTA humorístico de compartir",
+  "hace_bucle": false,
+  "cta": "Envíaselo a quien siempre discute de política en la cena."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada, moderna y legible",
+  "animacion": "Aparición palabra por palabra sincronizada con la locución",
+  "subtitulos": "Texto resaltado en amarillo y blanco en el centro superior/inferior"
+ },
+ "color_y_luz": "Paleta festiva navideña (rojo, verde, dorado) con fondos oscuros para destacar los gráficos.",
+ "camara_y_transiciones": [
+  "Zooms in/out suaves",
+  "Desplazamientos verticales de cámara",
+  "Cortes limpios por tema"
+ ],
+ "efectos": [
+  "Partículas de confeti y monedas",
+  "Efecto de corte mecánico con alicates",
+  "Pop-ups de cartas y regalos"
+ ],
+ "graficos_y_datos": "Barras de dinero, desglose numérico claro en euros y porcentajes impositivos.",
+ "sonido": {
+  "voz": "Voz en off masculina, clara, didáctica y expresiva",
+  "musica": "Fondo musical festivo y dinámico a volumen moderado",
+  "efectos_sonido": [
+   "Sonido de tijeras/corte",
+   "Tintineo de monedas",
+   "Pop de elementos visuales",
+   "Trazos de lápiz"
+  ],
+  "mezcla": "Voz destacada sobre la música de fondo y SFX integrados en cada acción."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes e ilustraciones muy cuidado",
+  "Explicación didáctica de un tema complejo con metáforas simples",
+  "Sincronización perfecta entre audio, texto y gráficos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Pila de dinero recortada",
+   "como_hacerlo_en_codigo": "Usar spring() para animar la altura de divs apilados y ajustar translateY según el valor restado."
+  },
+  {
+   "tecnica": "Escritura simulada de firmas",
+   "como_hacerlo_en_codigo": "Interpola strokeDashoffset en SVG según el frame de la composición para revelar las firmas gradualmente."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar gráficamente cómo tributar la venta de criptomonedas o acciones compartidas usando metáforas visuales de recortes."
+}

@@ -1,0 +1,96 @@
+{
+ "id": "7vLt9sYEurY",
+ "url": "https://www.youtube.com/shorts/7vLt9sYEurY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Tu tía se enteró de tu aguinaldo 💸 #Shorts",
+ "canal": "El Tío Todólogo",
+ "vistas": 8244,
+ "ratio": 144.6,
+ "duracion_s": 36,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / humor financiero",
+ "hook": {
+  "texto_y_visual_0_3s": "POV: Tu tía se enteró de tu aguinaldo. Personaje con cara de picara y mano en la boca.",
+  "tecnica": "POV con texto en cintillo superior navideño y expresión exagerada del personaje",
+  "por_que_engancha": "Toca un dolor universal (familia entera enterándose de tus ingresos) combinado con humor y formato meme de tendencia."
+ },
+ "segundo_gancho": "El dinero en tu bolsa corre peligro, mejor yo te lo cuido.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Título POV y tía con mano en la boca sonriendo junto a árbol de navidad",
+   "tecnica_visual": "Plano medio fijo con texto superior tipo meme"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 14,
+   "que_se_ve": "Diálogo sobre la madre avisando en el grupo familiar",
+   "tecnica_visual": "Gestos de manos del personaje, animación 2D vectorial"
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 20,
+   "que_se_ve": "Aparecen billetes saliendo de la riñonera del personaje",
+   "tecnica_visual": "Animación de elementos gráficos (dinero) saliendo de un contenedor"
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 36,
+   "que_se_ve": "Propuesta de inversión absurda con frascos de Super Vital y cobro de custodia",
+   "tecnica_visual": "Interacción con producto ficticio en mesa y cierre con sonido de caja registradora"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 1,
+  "segundos_por_plano_medio": 36,
+  "comentario": "Plano secuencia estático con cambios en expresiones faciales y aparición de props animados"
+ },
+ "momento_wow": {
+  "segundo": 14,
+  "que_pasa": "Los billetes físicos se meten dentro de la riñonera con una animación fluida"
+ },
+ "cierre": {
+  "tipo": "Remate humorístico de cobro por custodia",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, formato puramente de entretenimiento"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con bordes oscuros para legibilidad en cualquier fondo",
+  "animacion": "Aparición estática superior en caja estilo meme",
+  "subtitulos": "No usa subtítulos de transcripción, sólo el texto inicial POV"
+ },
+ "color_y_luz": "Paleta cálida navideña con predominio de rojos, verdes y tonos madera",
+ "camara_y_transiciones": [
+  "plano fijo general",
+  "sin cortes de cámara bruscos"
+ ],
+ "efectos": [
+  "aparición de billetes animados",
+  "sonido de caja registradora al final",
+  "efectos de parpadeo y cambio de expresión"
+ ],
+ "graficos_y_datos": "Caja de Super Vital y billetes verdes como elementos metafóricos del ahorro y estafa",
+ "sonido": {
+  "voz": "Doblaje latino profesional con acento y tono cómico de tía entrometida",
+  "musica": "Fondo navideño instrumental suave",
+  "efectos_sonido": [
+   "sonido de caja registradora"
+  ],
+  "mezcla": "Voz clara al frente, música de fondo a volumen moderado"
+ },
+ "que_lo_hace_premium": [
+  "personaje vectorial original bien riggeado",
+  "expresiones faciales dinámicas",
+  "guion cómico con alta identificación cultural"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición de billetes saliendo de un contenedor",
+   "como_hacerlo_en_codigo": "Usar interpolate y spring de Remotion para animar la posición Y y opacidad de elementos SVG de dinero emergiendo desde un div con overflow hidden."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo similar usando un personaje animado en Remotion que explique de forma sarcástica los peligros de dejar el aguinaldo en manos de familiares."
+}

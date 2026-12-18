@@ -1,0 +1,62 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-18",
+ "id": "zuwYDVHmHbU",
+ "titulo": "¿Qué trae el aguinaldo de un papá mexicano? 💸 | Posada | Maxi, ep. 43",
+ "canal": "Maxi",
+ "vistas": 31444,
+ "ratio": 9.6,
+ "duracion_s": 66,
+ "formato": "3D de juguete con robot protagonista y familia mexicana, serie numerada",
+ "nicho": "Comedia familiar mexicana / aguinaldo",
+ "hook": {
+  "texto_y_visual_0_3s": "El papá arrulla un sobre «AGUINALDO» como un recién nacido (según la descripción) junto al robot Maxi",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Exageración visual: el aguinaldo tratado como un bebé"
+ },
+ "segundo_gancho": "«¡Por seguridad!»: el papá esconde el aguinaldo; aparece la mamá con delantal",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Papá con el sobre AGUINALDO gigante y Maxi en la mesa, papel picado arriba"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "La mamá le quita el sobre («¡La cabecita!»)"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Tarjeta final «Diccionario de Maxi · Palabras aprendidas 43 · ‘¿Y mi aguinaldo?’ = ya lo tiene mamá · Próximo episodio»"
+  }
+ ],
+ "cierre": {
+  "tipo": "tarjeta de serie con contador de episodios y avance del siguiente",
+  "hace_bucle": "no",
+  "cta": "«¿En qué pista adivinaron?» (descripción)"
+ },
+ "tipografia": {
+  "estilo": "Rótulo blanco con contorno arriba; tarjeta tipo videojuego con número enorme",
+  "animacion": "sin dato",
+  "subtitulos": "Frase corta arriba"
+ },
+ "color_y_luz": "Colores saturados de fiesta (papel picado), luz de día",
+ "graficos_y_datos": "Contador «Palabras aprendidas 43»",
+ "estilo_visual": "3D de juguete (estilo `3d`) + tarjeta HUD final",
+ "mecanismo_humor": "exageración + personaje tipo (la mamá que se queda el dinero)",
+ "jerga": "mexicana («¿Y mi aguinaldo?»)",
+ "que_lo_hace_premium": [
+  "Serie con número de episodio y diccionario que crece (progreso visible entre vídeos)",
+  "Avance del próximo episodio en la tarjeta final"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "idea_para_ALIGN": "Maxi (ya en H57) sigue sacando 12–83 mil por episodio: la tarjeta final con contador de la serie («Palabras aprendidas 43») es progreso visible entre vídeos (H64) y avance del siguiente. Para Tía Chuy o La Calcu: tarjeta «Cuentas sacadas: N · próxima: …» al final de cada pieza.",
+ "url": "https://www.youtube.com/shorts/zuwYDVHmHbU"
+}

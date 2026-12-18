@@ -76,6 +76,8 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
 - **Público:** México y Latinoamérica (neutro con comida pan-latina). **¿Probado?** No.
 - **Refuerzo 18 dic, noche (+1 cuenta en español y 1 vídeo más del canal líder, plan B):** Más allá del Dinero, 6.º vídeo seguido en la plantilla: tacos de canasta [jznhDVMHl0M](https://www.youtube.com/shorts/jznhDVMHl0M) **4,1 mil en su primer día** («150 × $9 = $1,350 en una mañana» y el giro «EL TRUCO»: el de frijol cuesta $1.50 y el de adobo $4) · **Moneda de Barrio** (89 subs), un tendero 3D fijo «a ojo de buen cubero»: tamales [S5Ed7bF_4jc](https://www.youtube.com/shorts/S5Ed7bF_4jc) **r 19** y rosca de Reyes Costco contra panadería [iHQ4jp_eFZM](https://www.youtube.com/shorts/iHQ4jp_eFZM) **r 16**, con fuentes en la descripción y un rótulo **«ESTIMACIÓN»** en pantalla (resuelve el límite legal). **Todos los comentarios del tamal son precios de su ciudad** («en Cancún 30–35», «yo los doy a 40»): el cierre «¿a cuánto está en tu ciudad?» trae comentarios seguro. Van 5 cuentas. **Tamales: publicar antes del 24 dic; rosca: 2–6 ene.**
 
+- **Refuerzo 18 dic, tarde (plan B con fotogramas):** Negocios y Dinero [DpwxPmZqaak](https://www.youtube.com/shorts/DpwxPmZqaak) «¿cuánto gana una frutería con 20 melones al día?» **r 312** (4 subs, España, 3D de juguete): «+100 € en caja» pintado en la pared y los gastos que se restan como lista encima de los personajes. La cuenta en el decorado, no en un gráfico aparte.
+
 ## 3 · «Países-bola» de México: cada país es un personaje con su estereotipo y su voz, y chocan por algo de la semana · NUEVO
 
 - **Mecanismo:** personajes **fijos y reconocibles al instante** (una bola con la bandera = un país con su manía) que **chocan en el
@@ -128,6 +130,8 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
 - **Público:** neutro. **¿Probado?** A medias: La Calcu (W50-20, 1.550) y W51-09 GTA VI (aprobado, sin publicar). «¿Y si todos…?»
   con remate de inflación, **no**.
 - **Refuerzo 18 dic, noche (+4 cuentas, plan B con fotogramas):** Dr. Curious [2OZiITT-NEw](https://www.youtube.com/shorts/2OZiITT-NEw) «¿por qué no imprimir dinero infinito?» **r 588**: la sopa que pasa de 10 a 20 mientras te la comes (Hungría 1946) y un **HUD arriba «PRINTED: $1,000,000 EACH»** · What If Shorts [MW8n8TnNzxA](https://www.youtube.com/shorts/MW8n8TnNzxA) «¿y si todos cobráramos lo mismo?» **r 78**, etiqueta «$50K» sobre cada personaje · Nexalph [fUv1Aw7ndsg](https://www.youtube.com/shorts/fUv1Aw7ndsg) «despiertas con mil millones… y todos también» **r 335** (en segunda persona) · Vibeify [0LyBsJjL5j0](https://www.youtube.com/shorts/0LyBsJjL5j0) «el pueblo donde todo era gratis» **r 106** (fábula 3D: todos dejan de trabajar). Van 27 cuentas; **las 4 nuevas acaban en inflación o escasez**. Para ALIGN: **«¿Por qué no imprimimos dinero para todos?»** con La Calcu de HUD.
+
+- **Refuerzo 18 dic, tarde (G):** ¿Y si...? [nKuiRUabGqc](https://www.youtube.com/shorts/nKuiRUabGqc) «¿y si todos vieran cuánto dinero tienes, flotando encima de tu cabeza?» 12,7 mil, **r 453**: 32,50 € sobre el personaje; el del coche de lujo lleva −12.000 €; cobra 1.100 €, corona y confeti, y tras el alquiler vuelve a 32,50 € (bucle). Es la etiqueta sobre la cabeza de W51-11 hecha serie. Van 28 cuentas.
 
 ## 5 · Navidad de humor: la posada, el intercambio, la cena, el recalentado y el tío (caduca entre el 20 y el 27 dic)
 
@@ -212,6 +216,8 @@ ficha. «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto ente
 - **En ALIGN:** **«Tu aguinaldo, minuto a minuto»** (19–20 dic), 2D con personaje. Técnica 20. **¿Probado?** La Calcu con HUD; el día
   por horas, no.
 - **Refuerzo 18 dic, noche (G):** Distrito3 [DT8idCJwtko](https://www.youtube.com/shorts/DT8idCJwtko) el aguinaldo que dura «dos horas» **r 174** (salto de tiempo con la música que pasa de alegre a triste). Tercera variante del mismo mecanismo (horas, días y ahora «dos horas después»). **Aguinaldo: 19–21 dic.**
+
+- **Refuerzo 18 dic, tarde (G + nuestro exprés):** Fonsi AI Clips [1BJ_hbv9nIg](https://www.youtube.com/shorts/1BJ_hbv9nIg) «seis años pagando el gimnasio» 6,9 mil, **r 861** en 12 s: la tarjeta con «−2.160 €» y lluvia de euros en el segundo 4. Variante «el premio que encoge»: el Gordo de 400.000 € que baja a 328.000 (`OuqlXY0J4hI` r 307, ayer) → **W51-13 EXPRÉS** (Décimo con cara + HUD que encoge). **¿Probado?** W51-13 lo prueba (sale 18–21 dic).
 
 ## 10 · El interés compuesto como fábula del burlado: al que ahorra poco se le ríen y acaba ganando
 

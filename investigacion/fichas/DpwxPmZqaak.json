@@ -1,0 +1,62 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-18",
+ "id": "DpwxPmZqaak",
+ "titulo": "¿Cuánto gana una frutería con 20 melones al día? #shorts",
+ "canal": "Negocios y Dinero",
+ "vistas": 1247,
+ "ratio": 311.8,
+ "duracion_s": 21,
+ "formato": "3D de personajes de vinilo sin cara humana, en un local",
+ "nicho": "Negocios de barrio / margen",
+ "hook": {
+  "texto_y_visual_0_3s": "Frutero 3D de gorro negro delante de una pila de sandías, «+100 € en caja» en la pared",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Pregunta de cuánto deja un negocio que todos ven a diario (RADAR #2)"
+ },
+ "segundo_gancho": "«¿El beneficio limpio?» con los gastos restados en la pared (−40 € mayorista, −20 € alquiler, −10 € suministros)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "El frutero cuenta «la caja» con +100 € en la pared"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Aparece el ayudante detrás del mostrador con billetes"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Tres personajes; los gastos bajan como lista en la pared; el cliente de rojo cruzado de brazos"
+  }
+ ],
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Subtítulo blanco con palabra clave en amarillo; cifras grandes pintadas en la pared",
+  "animacion": "sin dato",
+  "subtitulos": "2–3 palabras, abajo"
+ },
+ "color_y_luz": "Verde menta apagado y madera, luz suave de estudio",
+ "graficos_y_datos": "Ingresos y gastos escritos en la pared del local, como lista que se resta",
+ "estilo_visual": "3D de juguete (estilo `3d`)",
+ "mecanismo_humor": "ninguno (cliente enfadado como contrapunto)",
+ "jerga": "neutra de España («beneficio», «suministros»)",
+ "que_lo_hace_premium": [
+  "La cuenta escrita en el decorado, no en un gráfico aparte",
+  "Personajes 3D limpios y repetibles"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "idea_para_ALIGN": "RADAR #2 confirmado en España con un canal de 4 subs (r 312): la cifra de caja en la pared y los gastos que bajan encima del personaje. Para E-19 (PER con un puesto) o un «¿cuánto deja un puesto de tamales en Navidad?» en neutro, estilo `3d` o `objetos`, con la cuenta pintada en el fondo.",
+ "url": "https://www.youtube.com/shorts/DpwxPmZqaak"
+}

@@ -1,0 +1,62 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-18",
+ "id": "FS_zNGWQc74",
+ "titulo": "Lotería de Navidad: tu décimo de 20 € vale 14 (la cuenta real) 🎄",
+ "canal": "Dinero Claro",
+ "vistas": 1471,
+ "ratio": 40.9,
+ "duracion_s": 29,
+ "formato": "Texto grande sobre fotos de archivo (Wikimedia) con marca del canal",
+ "nicho": "Lotería / valor esperado (España)",
+ "hook": {
+  "texto_y_visual_0_3s": "«TU DÉCIMO DE 20 € VALE 14 €» en verde enorme sobre la cola de una administración",
+  "tecnica": "sin dato",
+  "por_que_engancha": "Contradice el precio que todos conocen con una cifra exacta"
+ },
+ "segundo_gancho": "«70 € vuelven en premios / 30 € NO VUELVEN» con sello rojo",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "70 € en verde y el sello rojo «30 € NO VUELVEN» sobre fondo oscuro de luces navideñas"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Vuelve el titular «vale 14 €» sobre la cola"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Encuesta de dos botones «¿Cuánto vale tu décimo? 20 € / 14 €» y botón «SUSCRÍBETE»"
+  }
+ ],
+ "cierre": {
+  "tipo": "pregunta con dos botones",
+  "hace_bucle": "sin dato",
+  "cta": "Suscríbete (botón en pantalla)"
+ },
+ "tipografia": {
+  "estilo": "Sans negra muy gruesa, verde y blanco; sello rojo inclinado",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra clave en verde, abajo"
+ },
+ "color_y_luz": "Negro con verde neón y rojo; fotos reales",
+ "graficos_y_datos": "«de cada 100 € se juegan, 70 vuelven en premios» (2.870 M de 4.100 M de emisión, según la descripción; sin verificar por nosotros)",
+ "estilo_visual": "texto grande sobre foto (noticiero sin cara)",
+ "mecanismo_humor": "ninguno",
+ "jerga": "España",
+ "que_lo_hace_premium": [
+  "Una sola cifra contraintuitiva repetida como titular",
+  "Encuesta de dos botones al final que invita a comentar"
+ ],
+ "nota_calidad_visual_1_10": 5,
+ "idea_para_ALIGN": "El valor esperado (20 € → 14 €) es un concepto de inversión limpio: «lo que vale de media una apuesta». Para un P1 atemporal: «¿cuánto vale de verdad un boleto?» con la cifra oficial verificada (el 70 % hay que sacarlo de la fuente oficial). Con personaje, no con fotos. Cierre de dos botones = pregunta A/B (RADAR #6).",
+ "url": "https://www.youtube.com/shorts/FS_zNGWQc74"
+}

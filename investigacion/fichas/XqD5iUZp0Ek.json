@@ -1,0 +1,89 @@
+{
+ "id": "XqD5iUZp0Ek",
+ "url": "https://www.youtube.com/shorts/XqD5iUZp0Ek",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "¿Y si tu amigo deja de meterse cosas en la oficina? 🖇️ #shorts",
+ "canal": "Fuera",
+ "vistas": 89741,
+ "ratio": 119.3,
+ "duracion_s": 52,
+ "formato": "motion sin cara",
+ "nicho": "Humor absurdo / Finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Un personaje animado con expresión exagerada y un texto llamativo sobre 'meterse cosas por el culo'.",
+  "tecnica": "Shock value / Humor escatológico",
+  "por_que_engancha": "Rompe el patrón inmediatamente con un tema tabú y una pregunta absurda que genera curiosidad inmediata."
+ },
+ "segundo_gancho": "La promesa de un beneficio económico cuantificable ('ahorra 3.000 euros al mes') en el día 1.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Personaje principal hablando con texto en pantalla.",
+   "tecnica_visual": "Animación 3D estilo low-poly"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 52,
+   "que_se_ve": "Secuencia de días (1 al 7) mostrando la oficina y el impacto de la acción.",
+   "tecnica_visual": "Cortes rápidos con infografías dinámicas"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 3.7,
+  "comentario": "Ritmo constante y rápido, marcado por la estructura de 'Día X' que mantiene la atención."
+ },
+ "momento_wow": {
+  "segundo": 41,
+  "que_pasa": "Los ingresos se duplican y el personaje es ascendido, cerrando el ciclo de la broma con un éxito corporativo absurdo."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción directa",
+  "hace_bucle": true,
+  "cta": "Envía este vídeo a ese amigo del que depende el funcionamiento de la empresa."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, alta legibilidad, colores contrastados (amarillo/negro/blanco).",
+  "animacion": "Aparición con efecto de rebote o zoom in.",
+  "subtitulos": "Presentes en todo momento, centrados y con resaltado de palabras clave."
+ },
+ "color_y_luz": "Iluminación de oficina estándar, colores saturados para resaltar los elementos gráficos.",
+ "camara_y_transiciones": [
+  "Cortes directos entre días",
+  "Zoom in sutil en los elementos clave"
+ ],
+ "efectos": [
+  "Sonidos de interfaz (clics, cajas registradoras)",
+  "Efectos de sonido de 'éxito' (campanillas)"
+ ],
+ "graficos_y_datos": "Uso de gráficos de barras, iconos de dinero y checkmarks para visualizar el progreso financiero.",
+ "sonido": {
+  "voz": "Narración en off con tono irónico y entusiasta.",
+  "musica": "Pista de fondo rítmica y animada tipo 'corporate upbeat'.",
+  "efectos_sonido": [
+   "Sonido de dinero",
+   "Sonido de notificación",
+   "Sonido de éxito"
+  ],
+  "mezcla": "Voz clara sobre música de fondo, efectos de sonido destacados."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta entre audio y elementos visuales",
+  "Humor absurdo aplicado a un formato de 'caso de estudio' financiero",
+  "Claridad en la progresión narrativa"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de días dinámico",
+   "como_hacerlo_en_codigo": "Usar 'interpolate' para cambiar el número del día y activar una animación de entrada (spring) cada vez que el valor cambia."
+  },
+  {
+   "tecnica": "Gráficos animados de barras",
+   "como_hacerlo_en_codigo": "Utilizar 'react-spring' para animar la altura de los divs que representan las barras del gráfico basándose en los datos de cada día."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta estructura de 'Día 1 al 7' para explicar cómo un hábito financiero pequeño cambia tu patrimonio, manteniendo el tono humorístico pero educativo."
+}
