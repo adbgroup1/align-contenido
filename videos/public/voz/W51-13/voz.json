@@ -1,0 +1,432 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "JddqVF50ZSIR7SRbJE6u + tomkxGQGz4b1kE0EM722",
+ "reparto": {
+  "narrador": "narrador",
+  "decimo": "tomkxGQGz4b1kE0EM722"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Este papelito acaba de ganar cuatrocientos mil euros.",
+   "archivo": "hook.mp3",
+   "segundos": 3.239184,
+   "palabras": [
+    {
+     "t": "Este",
+     "inicio": 0.208,
+     "fin": 0.24
+    },
+    {
+     "t": "papelito",
+     "inicio": 0.293,
+     "fin": 0.72
+    },
+    {
+     "t": "acaba",
+     "inicio": 0.853,
+     "fin": 1.28
+    },
+    {
+     "t": "de",
+     "inicio": 1.307,
+     "fin": 1.36
+    },
+    {
+     "t": "ganar",
+     "inicio": 1.4,
+     "fin": 1.6
+    },
+    {
+     "t": "cuatrocientos",
+     "inicio": 1.657,
+     "fin": 2.24
+    },
+    {
+     "t": "mil",
+     "inicio": 2.28,
+     "fin": 2.4
+    },
+    {
+     "t": "euros.",
+     "inicio": 2.48,
+     "fin": 3.2
+    }
+   ]
+  },
+  {
+   "id": "millonario",
+   "personaje": "decimo",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Soy millonario!",
+   "archivo": "millonario.mp3",
+   "segundos": 2.35102,
+   "palabras": [
+    {
+     "t": "¡Soy",
+     "inicio": 0.13,
+     "fin": 0.24
+    },
+    {
+     "t": "millonario!",
+     "inicio": 0.32,
+     "fin": 2.32
+    }
+   ]
+  },
+  {
+   "id": "libres",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Gordo de Navidad, España. Los primeros cuarenta mil, libres.",
+   "archivo": "libres.mp3",
+   "segundos": 4.127347,
+   "palabras": [
+    {
+     "t": "Gordo",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "de",
+     "inicio": 0.347,
+     "fin": 0.4
+    },
+    {
+     "t": "Navidad,",
+     "inicio": 0.44,
+     "fin": 1.04
+    },
+    {
+     "t": "España.",
+     "inicio": 1.109,
+     "fin": 1.92
+    },
+    {
+     "t": "Los",
+     "inicio": 2.02,
+     "fin": 2.32
+    },
+    {
+     "t": "primeros",
+     "inicio": 2.366,
+     "fin": 2.72
+    },
+    {
+     "t": "cuarenta",
+     "inicio": 2.773,
+     "fin": 3.12
+    },
+    {
+     "t": "mil,",
+     "inicio": 3.18,
+     "fin": 3.56
+    },
+    {
+     "t": "libres.",
+     "inicio": 3.61,
+     "fin": 4.08
+    }
+   ]
+  },
+  {
+   "id": "quien",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Pero del resto, alguien más quiere su parte… y no es tu cuñado.",
+   "archivo": "quien.mp3",
+   "segundos": 4.440816,
+   "palabras": [
+    {
+     "t": "Pero",
+     "inicio": 0.142,
+     "fin": 0.16
+    },
+    {
+     "t": "del",
+     "inicio": 0.2,
+     "fin": 0.32
+    },
+    {
+     "t": "resto,",
+     "inicio": 0.4,
+     "fin": 1.12
+    },
+    {
+     "t": "alguien",
+     "inicio": 1.16,
+     "fin": 1.44
+    },
+    {
+     "t": "más",
+     "inicio": 1.52,
+     "fin": 1.76
+    },
+    {
+     "t": "quiere",
+     "inicio": 1.794,
+     "fin": 2
+    },
+    {
+     "t": "su",
+     "inicio": 2.053,
+     "fin": 2.16
+    },
+    {
+     "t": "parte…",
+     "inicio": 2.227,
+     "fin": 3.12
+    },
+    {
+     "t": "y",
+     "inicio": 3.2,
+     "fin": 3.28
+    },
+    {
+     "t": "no",
+     "inicio": 3.36,
+     "fin": 3.52
+    },
+    {
+     "t": "es",
+     "inicio": 3.573,
+     "fin": 3.68
+    },
+    {
+     "t": "tu",
+     "inicio": 3.733,
+     "fin": 3.84
+    },
+    {
+     "t": "cuñado.",
+     "inicio": 3.92,
+     "fin": 4.4
+    }
+   ]
+  },
+  {
+   "id": "hacienda",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Hacienda se lleva un veinte por ciento del resto: setenta y dos mil euros.",
+   "archivo": "hacienda.mp3",
+   "segundos": 4.127347,
+   "palabras": [
+    {
+     "t": "Hacienda",
+     "inicio": 0,
+     "fin": 0.48
+    },
+    {
+     "t": "se",
+     "inicio": 0.533,
+     "fin": 0.64
+    },
+    {
+     "t": "lleva",
+     "inicio": 0.688,
+     "fin": 0.92
+    },
+    {
+     "t": "un",
+     "inicio": 0.933,
+     "fin": 0.96
+    },
+    {
+     "t": "veinte",
+     "inicio": 1.013,
+     "fin": 1.28
+    },
+    {
+     "t": "por",
+     "inicio": 1.32,
+     "fin": 1.44
+    },
+    {
+     "t": "ciento",
+     "inicio": 1.48,
+     "fin": 1.76
+    },
+    {
+     "t": "del",
+     "inicio": 1.8,
+     "fin": 1.92
+    },
+    {
+     "t": "resto:",
+     "inicio": 1.987,
+     "fin": 2.72
+    },
+    {
+     "t": "setenta",
+     "inicio": 2.78,
+     "fin": 3.12
+    },
+    {
+     "t": "y",
+     "inicio": 3.16,
+     "fin": 3.2
+    },
+    {
+     "t": "dos",
+     "inicio": 3.22,
+     "fin": 3.28
+    },
+    {
+     "t": "mil",
+     "inicio": 3.34,
+     "fin": 3.52
+    },
+    {
+     "t": "euros.",
+     "inicio": 3.6,
+     "fin": 4.08
+    }
+   ]
+  },
+  {
+   "id": "setenta",
+   "personaje": "decimo",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Setenta y dos mil?",
+   "archivo": "setenta.mp3",
+   "segundos": 1.802449,
+   "palabras": [
+    {
+     "t": "¿Setenta",
+     "inicio": 0.15,
+     "fin": 0.56
+    },
+    {
+     "t": "y",
+     "inicio": 0.6,
+     "fin": 0.64
+    },
+    {
+     "t": "dos",
+     "inicio": 0.68,
+     "fin": 0.8
+    },
+    {
+     "t": "mil?",
+     "inicio": 0.9,
+     "fin": 1.76
+    }
+   ]
+  },
+  {
+   "id": "sigo",
+   "personaje": "decimo",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Bueno… trescientos veintiocho mil. Sigo siendo rico.",
+   "archivo": "sigo.mp3",
+   "segundos": 4.04898,
+   "palabras": [
+    {
+     "t": "Bueno…",
+     "inicio": 0.4,
+     "fin": 1.2
+    },
+    {
+     "t": "trescientos",
+     "inicio": 1.248,
+     "fin": 1.68
+    },
+    {
+     "t": "veintiocho",
+     "inicio": 1.707,
+     "fin": 2.082
+    },
+    {
+     "t": "mil.",
+     "inicio": 2.182,
+     "fin": 2.962
+    },
+    {
+     "t": "Sigo",
+     "inicio": 3.002,
+     "fin": 3.202
+    },
+    {
+     "t": "siendo",
+     "inicio": 3.248,
+     "fin": 3.522
+    },
+    {
+     "t": "rico.",
+     "inicio": 3.586,
+     "fin": 4.002
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Si te toca. Es uno entre cien mil.",
+   "archivo": "remate.mp3",
+   "segundos": 2.76898,
+   "palabras": [
+    {
+     "t": "Si",
+     "inicio": 0.204,
+     "fin": 0.24
+    },
+    {
+     "t": "te",
+     "inicio": 0.267,
+     "fin": 0.32
+    },
+    {
+     "t": "toca.",
+     "inicio": 0.4,
+     "fin": 1.04
+    },
+    {
+     "t": "Es",
+     "inicio": 1.147,
+     "fin": 1.36
+    },
+    {
+     "t": "uno",
+     "inicio": 1.44,
+     "fin": 1.68
+    },
+    {
+     "t": "entre",
+     "inicio": 1.747,
+     "fin": 2.08
+    },
+    {
+     "t": "cien",
+     "inicio": 2.12,
+     "fin": 2.24
+    },
+    {
+     "t": "mil.",
+     "inicio": 2.32,
+     "fin": 2.72
+    }
+   ]
+  }
+ ]
+}

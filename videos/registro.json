@@ -741,6 +741,18 @@
    "leccion": "si",
    "cta": "no",
    "fecha": "2026-12-17"
+  },
+  {
+   "id": "W51-13",
+   "estilo": "objetos",
+   "formato": "saldo que se vacía",
+   "cierre": "remate",
+   "pista": "sunlight.mp3",
+   "tema": "España contado en neutro",
+   "materia": "finanzas",
+   "leccion": "no",
+   "cta": "no",
+   "fecha": "2026-12-18"
   }
  ]
 }

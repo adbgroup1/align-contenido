@@ -1,0 +1,44 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "decimo": "tomkxGQGz4b1kE0EM722"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[excited] Este papelito acaba de ganar cuatrocientos mil euros."
+  },
+  {
+   "id": "millonario",
+   "personaje": "decimo",
+   "texto": "[excited] ¡Soy millonario!"
+  },
+  {
+   "id": "libres",
+   "texto": "Gordo de Navidad, España. Los primeros cuarenta mil, libres."
+  },
+  {
+   "id": "quien",
+   "texto": "[mischievously] Pero del resto, alguien más quiere su parte… y no es tu cuñado."
+  },
+  {
+   "id": "hacienda",
+   "texto": "Hacienda se lleva un veinte por ciento del resto: setenta y dos mil euros."
+  },
+  {
+   "id": "setenta",
+   "personaje": "decimo",
+   "texto": "[nervous] ¿Setenta y dos mil?"
+  },
+  {
+   "id": "sigo",
+   "personaje": "decimo",
+   "texto": "[sighs] Bueno… trescientos veintiocho mil. Sigo siendo rico."
+  },
+  {
+   "id": "remate",
+   "texto": "[deadpan] Si te toca. Es uno entre cien mil."
+  }
+ ]
+}
