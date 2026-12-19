@@ -1,14 +1,43 @@
-# Parrilla de temas · 18 dic 2026 (Director de temas)
+# Parrilla de temas · 19 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Octava parrilla. Cubre del 18 al 25 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan.
-AHORRO: la parrilla de ayer tenía 7 encargos libres (E-4, E-18, E-7, E-12, E-19, E-17, E-24); hoy solo se actualiza la
-actualidad (vetas A y B) y se rellena el hueco nuevo del **viernes 25**. Notion (18 dic): W52-02, W52-03, W51-07 y
-W51-09 **Programados**; W52-01, W52-04 y W52-05 Aprobados; W52-06 (E-19) sigue Devuelto. Sin filas nuevas.
-WebFetch sigue sin abrir medios desde la nube (hoy tampoco admiralmarkets.com): cifras de los resúmenes del buscador.*
+*Novena parrilla. Cubre del sáb 19 al sáb 26 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan.
+AHORRO: la parrilla de ayer tenía 8 encargos libres; hoy solo se actualiza la actualidad (vetas A y B), se rellena el
+hueco nuevo del **sábado 26** y los encargos libres de días ya pasados se recolocan. Notion (19 dic): W52-01, W52-02,
+W52-03 y W51-13 **Programados**; W51-10, W51-11, W52-04 y W52-05 Aprobados; W51-12 y W52-06 Devueltos (E-4 y E-19
+siguen libres). Sin filas W53 ni W01 todavía. WebFetch no se ha usado: cifras de los resúmenes del buscador, con fuente.*
 
-**Cambios de hoy (18 dic):**
+**Cambios de hoy (19 dic):**
+- **E-27 nuevo (sáb 26):** el jueves 17 dic Wall Street tuvo su **mejor día en semanas**: S&P 500 **+3,19 %** a
+  7.196,60, Nasdaq +4,14 %, Dow +2,21 % (más de 1.000 puntos), y Nvidia **+11,9 %** en un día, dos días después de
+  tocar su mínimo del año (−50 %). El ángulo no es Nvidia ni el S&P: es **por qué salirse «hasta que pase» sale caro**:
+  los mejores días llegan pegados a los peores. Inversión atemporal con ancla de actualidad.
+- **Recolocados:** E-18 (caduca el 21) pasa a **hoy sáb 19**; E-7 al **lun 21** (el hueco de E-22, ya W52-01
+  Programado); E-12 sigue el dom 20. **E-4 pasa a reserva** (no caduca) para no encadenar tres de acciones (E-19, E-24,
+  E-27) con una salida a bolsa.
+- **A Encargados:** E-21 (W52-02), E-15 (W51-08), E-8 (W51-11), E-9 (W52-04), E-6 (W51-10), E-16 (W52-03),
+  E-22 (W52-01) y E-11 (W51-13, Programado). Reserva: E-4, E-5, E-26.
+- **Veta B (17–18 dic):** **Banxico mantuvo su tasa en 6,25 %** el 17 dic, con un voto a favor de subir a 6,50 % y
+  pronósticos de inflación al alza; cierra 2026 con −75 pb desde el 7 %, mientras la Fed subió a 4–4,25 %
+  ([Banxico, comunicado](https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B14AC4FB4-390E-3B0C-BA3D-C035E78959FF%7D.pdf);
+  [El CEO](https://elceo.com/economia/banxico-deja-tasa-en-6-25-ultima-reunion-2026-jonathan-heath-voto-disidente/);
+  [Crónica, 17 dic 2026](https://www.cronica.com.mx/nacional/2026/12/17/banxico-mantiene-la-tasa-de-interes-en-625-en-su-ultima-decision-del-ano/)).
+  Sin sorpresa: **no hay exprés de tasas** (dato suelto = MATAR). Rebote del jueves 17: S&P +3,19 %, Nasdaq +4,14 %,
+  Nvidia +11,9 % tras unas declaraciones del secretario de Comercio de EE. UU. en defensa de su director ([Money Times/Reuters](https://moneytimes.com.br/trump-impulsiona-wall-street-e-dow-jones-fecha-na-maxima-do-dia-davs);
+  [Finviz](https://finviz.com/news/435049/stocks-notch-best-day-in-3-weeks-as-chips-rally);
+  [La Nación/AP](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/)).
+  Las cifras varían entre fuentes: «según…». **Para W52-02 (E-21, sale hoy):** si el guion aún admite un rótulo, el
+  +12 % del jueves es la prueba de la asimetría (de 119 a ≈133 sigue lejos de 239). Cierre del vie 18: sin localizar.
+- **Veta A (18–19 dic):** *Avengers: Doomsday* y *Dune: Parte tres* se estrenaron el mismo viernes 18 («Dunesday»),
+  con previsiones de más de US$1.000 M entre las dos en el fin de semana; *Dune* se quedó las pantallas IMAX
+  ([BoxOfficePro](https://boxofficepro.com/weekend-preview-avengers-doomsday-x-dune-part-three-and-a-record-breaking-weekend/);
+  [TheWrap](https://www.thewrap.com/creative-content/movies/avengers-and-dune-3-are-already-setting-the-foundation-for-a-historic-box-office-dunesday/)).
+  Aún sin taquilla real: es contexto para W52-01 (E-22), no un encargo nuevo (Cine en la ventana). Argentina en recesión
+  técnica y renuncia de un ministro en Chile: locales, sin puente neutro. Vetas C, D, E y F: nada mejor que lo que hay.
+
+<details><summary>Cambios del 18 dic (para contexto)</summary>
+
 - **E-25 nuevo (vie 25, Navidad):** el índice de precios de «Los doce días de Navidad» (PNC, 43.º año) cuesta
   **US$52.983,24** en 2026, +2,7 %; los músicos subieron un 3,3 % y los objetos un 1,6 %. El ángulo: **por qué los
   servicios (la gente) suben más que las cosas** y qué es la inflación de verdad. P2 de actualidad, con fecha.
@@ -27,6 +56,8 @@ WebFetch sigue sin abrir medios desde la nube (hoy tampoco admiralmarkets.com): 
   récord de Marvel de US$16,5 M en 24 h, [Vandal](https://vandal.elespanol.com/random/ya-esta-arrasando-la-nueva-pelicula-de-los-vengadores-suma-ya-40-millones-en-taquilla-y-apunta-a-romper-records/44009.html)): E-22 (W52-01) sigue esperando la cifra del fin de semana.
   Los resúmenes de Google 2026 (Mundial, *Toy Story 5*) ya los cubre E-7. G-20 sin acuerdos (La Jornada, 16 dic): sin
   puente limpio. Vetas C, D y F: nada nuevo mejor que lo que ya hay.
+
+</details>
 
 <details><summary>Cambios del 17 dic (para contexto)</summary>
 
@@ -61,39 +92,13 @@ WebFetch sigue sin abrir medios desde la nube (hoy tampoco admiralmarkets.com): 
 
 </details>
 
-Reparto (`GUIA.md` «v5 · 4»): **9 de 15 de inversión** (E-21, E-4, E-18, E-15, E-9, E-6, E-19, E-17, E-24), 4 de macro
-y noticias del mundo o empresas (E-7, E-12, E-22, E-25) y 2 de vida con dinero (E-8, E-16). De actualidad con caducidad:
-E-21, E-18, E-9, E-12, E-16, E-8, E-22, E-24, E-25. **Libres hoy: E-4, E-18, E-7, E-12, E-19, E-17, E-24, E-25**
-(+ reserva E-5, E-11, E-26). Si sobra un hueco, E-26 (inversión) antes que E-5.
+Reparto (`GUIA.md` «v5 · 4»), los 8 huecos del 19 al 26: **5 de inversión** (E-18, E-19, E-17, E-24, E-27), 2 de macro y
+noticias del mundo (E-12, E-25) y 1 de empresas y famosos (E-7). Vida con dinero: la cubren W51-11 y W52-03, ya
+aprobados o programados para estos días. De actualidad con caducidad: E-18, E-12, E-24, E-25, E-27. **Libres: E-18,
+E-12, E-7, E-19, E-17, E-24, E-25, E-27** (+ reserva E-4, E-5, E-26). Si sobra un hueco, E-26 (inversión) antes que E-5.
 
-**Para Alain (`GUIA.md` «v5 · 5», H65):** E-15 (W51-08) y E-21 (W52-02). Después, **E-24** (Alain como el que
-vende su puesto y no se pone de acuerdo en el precio), E-18 o E-19; E-17 si sale bien.
-
-**Vigilar esta semana (veta B):**
-- **Jueves 17 dic, bancos centrales (resultado sin localizar el 18 dic):** Banxico (se espera pausa en 6,25 %), BCE y Banco de Inglaterra. Tasas
-  sigue saturado: **solo exprés si alguno sorprende**, con personaje. Que Investigación de tarde lo mire.
-- **Veta A del 16 dic sin puente limpio:** choque de dos aviones en tierra en el JFK, la seguridad del metro de Nueva
-  York ([Telemundo, 16 dic 2026](https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-miercoles-16-de-diciembre-de-2026-tmvo13255142)),
-  noticias de seguridad en México (locales). «Lo más buscado en español en Google en EE. UU. en 2026» (CNN, 16 dic)
-  queda para el resumen del año si hace falta: E-7 ya cubre el Mundial.
-- *Del 16 dic:*
-- **Martes 15 dic, tercer día de caídas:** S&P 500 −1,30 % a **6.893,46**; Dow −1,62 % a **47.713,51** (borra lo que
-  ganaba en 2026); Nasdaq −0,87 % a **23.106**. Causa citada: precios al productor de noviembre más altos de lo esperado.
-  Oracle +~10 % tras resultados; Pfizer −4,86 % por previsiones de 2027; IPC de México −0,36 % a 68.113,19
-  ([El Financiero, 15 dic 2026](https://www.elfinanciero.com.mx/mercados/2026/12/15/bmv-wall-street-hoy-15-de-diciembre-de-2026/);
-  [El CEO](https://elceo.com/mercados/bmv-ipc-wall-street-hoy-15-de-diciembre-de-2026-cierre/);
-  [Columna Digital](https://columnadigital.com/wall-street-cierra-baja-s-p-500-pierde-1-30-dow-jones-1-62-nasdaq-0-87/)).
-  La línea del −10 % desde el récord del 6 oct (≈7.819) está en ≈7.037: 6.893 es ≈ −11,8 %. WebFetch no abre esos
-  dominios en la nube: cifras de los resúmenes del buscador (coinciden entre fuentes); que Investigación confirme.
-- **Jueves 17 dic, día de bancos centrales:** Banxico (se espera pausa en 6,25 %), BCE y Banco de Inglaterra
-  ([Maya Comunicación](https://mayacomunicacion.com.mx/banxico-tasa-17-diciembre-2026/)). Tasas está saturado: **solo
-  exprés si alguno sorprende**, y con personaje (MATAR el dato suelto).
-
-**Veta A hoy:** E-22 (*Avengers: Doomsday*). Lo demás del 15 dic sin puente limpio o demasiado local: la derrota de
-los Steelers y el John Cena Classic ([Telemundo, 15 dic](https://www.telemundo.com/noticias/noticias-telemundo/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-martes-15-de-diciembre-de-2026-tmvo13254770)),
-el swap de Argentina con EE. UU. y la inflación argentina de noviembre (1,5 %; local), la inflación británica estable
-en 3,6 %. **Veta C:** E-21 (la asimetría de las pérdidas). **Vetas D/E/F:** E-22 cubre la D; nada nuevo en E y F.
-T-47 (Netflix–Warner) sigue sin verificar: no entra.
+**Para Alain (`GUIA.md` «v5 · 5», H65):** **E-27** (Alain que se sale de la bolsa el día malo y se pierde el bueno),
+E-24, E-18 o E-19.
 
 **Recuerda (tablero, 11–14 dic):** el exprés de **dato suelto sin personaje** está en MATAR. Los encargos de
 actualidad se cuentan con historia, personaje o una cifra que sorprende, no como noticiero. Todo en **español
@@ -103,39 +108,8 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 ## Esta semana
 
-### Mié 16 dic
-- **E-21 · Nvidia perdió la mitad en dos meses: por qué caer un 50 % exige subir un 100 %** · `P1` · inversión: sí · caduca: 23 dic · **exprés** · candidato para Alain · **→ W52-02** (Semana, 16 dic)
-  - **Por qué ahora:** el martes 15 dic 2026 Nvidia cerró en US$119,18, mínimo del año y un −50 % desde su máximo de
-    cierre del 6 oct (US$239,24); se han esfumado unos 2,8–2,9 billones de dólares de valor de mercado. Causas
-    citadas: el informe trimestral (10-Q) retrasado reveló investigaciones de la SEC, el Departamento de Justicia y el
-    de Comercio ([Diario.mx, 15 dic 2026](https://diario.mx/economia/2026/dec/15/pierde-accion-de-nvidia-50-de-valor-desde-maximo-historico-1153287.html);
-    [El Día](http://www.eldia.com/el-mundo/wall-street-volvio-a-caer-y-nvidia-perdio-el-50-desde-octubre-el-mundo_1797376262);
-    [Investing.com](https://es.investing.com/news/stock-market-news/nvidia-pierde-29-billones-en-valor-de-mercado-con-sus-acciones-cayendo-un-50-desde-maximos-3966503);
-    [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-2026-low-190000488.html)).
-    Hace dos meses era la empresa estrella de la IA.
-  - **Puente al dinero:** las pérdidas y las ganancias no son simétricas: 100 dólares que caen un 50 % quedan en 50, y
-    para volver a 100 hay que ganar un 100 %. Por eso pesa tanto no tener todo en una sola acción (diversificar),
-    aunque sea la más famosa del mundo.
-  - **Dato:** US$239,24 (6 oct) → US$119,18 (15 dic), −50 %; ≈ US$2,8–2,9 billones de valor perdido (fuentes de
-    arriba; usar «según…» y el rango, porque varían). La tabla de recuperación es aritmética: −10 % → +11 %,
-    −25 % → +33 %, −50 % → +100 %, −90 % → +900 %.
-  - **Ángulo:** «Bajó 50 %. Sube 50 %. ¿Ya estás igual?» — No: 100 → 50 → 75. El contador que baja rápido y la
-    escalera que hay que volver a subir. Con personaje, no como noticiero.
-  - **Cuidado legal:** no decir que Nvidia «está barata», «va a rebotar» ni «vende»; de las investigaciones, solo lo
-    publicado («según…»), sin juzgar a Jensen Huang ni a nadie. Sin logotipos. No repetir el ángulo de W50-22
-    (concentración del S&P 500): aquí manda la asimetría de las pérdidas. Bolsa de EE. UU. pasa a 3 de 15:
-    **saturado** después de este.
-
-- **E-4 · La empresa de robots que subió 460 % el primer día: qué es una salida a bolsa y qué pasa después** · `P1` · inversión: sí · caduca: no · **→ W51-12 (Devuelto 13 dic: sigue libre)**
-  - **Por qué ahora:** la fiebre de la IA y los robots sigue; Unitree (robots humanoides, China) debutó en Shanghái en
-    agosto de 2026, llegó a +600 % intradía y cerró +460 %, con una demanda de 8.000 veces la oferta y US$904 M
-    recaudados ([Euronews, 19 ago 2026](https://es.euronews.com/2026/08/19/los-robots-bailarines-y-patinadores-de-unitree-debutan-en-bolsa-con-una-subida-del-600); [Forbes Argentina](https://www.forbesargentina.com/money/unitree-recaudo-us-904-millones-su-salida-bolsa-recibio-una-demanda-8000-veces-superior-oferta-n95888)).
-  - **Puente al dinero:** qué es una OPI, quién gana el primer día (los que entraron antes) y el riesgo de comprar
-    en plena euforia (cotizaba ~210 veces sus ventas, según un análisis citado).
-  - **Dato:** +460 % al cierre del debut; 8.000 veces la demanda; ingresos 2025 ≈ US$253 M (fuentes de arriba).
-  - **Ángulo:** «8.000 personas querían el mismo pastel»: la fila para entrar y quién se queda con el último trozo.
-  - **Cuidado legal:** no nombrar la acción como oportunidad; lo pasado con fecha y «no garantiza nada».
-
+### Sáb 19 dic
+*(En Metricool hoy: W52-02 a las 13:30 y W52-01 a las 19:30. E-18 caduca el 21: si no cabe hoy, mañana o el lunes.)*
 - **E-18 · Murió «el hombre de los seis millones de dólares»: ¿cuánto serían hoy esos 6 millones?** · `P1` · inversión: sí · caduca: 21 dic · **confirmado (AP)** · candidato para Alain
   - **Por qué ahora:** AP confirmó el 13 dic 2026 que Lee Majors murió a los 87 años; causa no revelada
     ([ABC7/AP](https://abc7.com/post/lee-majors-star-million-dollar-man-fall-guy-dies-87/20157169/);
@@ -151,77 +125,8 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
     mismo día ni el día siguiente que W51-07 (Buffett)**: Decisiones lo separa. No repetir la montaña rusa de W51-08 (ni publicarlos en días seguidos):
     aquí manda la comparación inflación contra índice, no las crisis.
 
-### Jue 17 dic
-- **E-15 · Tu dinero en una montaña rusa: 100 dólares en un índice amplio durante 30 años** · `P1` · inversión: sí · caduca: no · **para Alain** · **pedido de Andrés (buzón 11 dic)** · **→ W51-08** (Semana, 13 dic)
-  - **Por qué ahora:** lo pidió Andrés (buzón `20261211-210000-andres.md`, punto 2) a partir del reel de la montaña rusa
-    (ficha `ig-DfFi__Pxx1M`, 19 mil compartidos). Y encaja con la semana: la caída del 10 dic (E-13) es una bajada más.
-  - **Puente al dinero:** invertir a largo plazo es subirse a algo que baja de golpe y sube despacio; las bajadas son
-    las crisis reales (2000, 2008, 2020) y los bucles, el interés compuesto.
-  - **Dato:** la cifra final de 100 dólares en 30 años **con fuente y fecha** (una calculadora pública del S&P 500 con
-    dividendos, citada con su nombre; si no se puede verificar, «sin dato» y no se inventa). Las
-    caídas de cada crisis, con su fuente. Pasado: «no garantiza nada»; futuro: «hipotético».
-  - **Ángulo:** el formato que pidió Andrés: circuito 3D low-poly (estilo `3d`, `@remotion/three`) en plano continuo,
-    estaciones numeradas por década (PROGRESO: sí), 8 piezas; al final la maqueta se encoge dentro de un móvil.
-  - **Cuidado legal:** «índice amplio» como concepto; ni un fondo ni un banco con nombre; nada de «si inviertes hoy
-    tendrás…».
-- **E-8 · La cena de fin de año y «dividimos a partes iguales»** · `P4` · inversión: no · caduca: 31 dic · **→ W51-11** (Semana, 13 dic)
-  - **Por qué ahora:** semana de cenas de empresa y de amigos en todo el mundo hispano.
-  - **Puente al dinero:** quien pidió agua paga el vino del otro; la pequeña injusticia que todos han vivido.
-  - **Dato:** sin dato (es comedia; el guion no inventa cifras de encuestas).
-  - **Ángulo:** la calculadora del que pidió una ensalada frente al que pidió tres cócteles. Admite la **serie de
-    Tía Chuy** (ESCALAR) en neutro si Ideas la quiere aquí: es el único P4 de la semana.
-  - **Cuidado legal:** ninguno especial; sin marcas de restaurantes.
-
-### Vie 18 dic
-- **E-9 · El «refugio» que se hundió: el oro marcó récord en enero y en 2026 va camino de su peor año desde 2013** · `P1` · inversión: sí · caduca: 31 dic · **→ W52-04** (Semana, 16 dic)
-  - **Por qué ahora:** según el World Gold Council (perspectivas para 2027, recogidas por CNBC y otros), el oro cayó un
-    **16,4 % en los 11 primeros meses de 2026**, su peor año desde 2013 (−27 %), tras tocar un récord de más de
-    **US$5.500 la onza en enero**; hacia el 10 dic cotizaba cerca de **US$3.789** ([Nation Thailand](https://www.nationthailand.com/business/40074491);
-    [Daba Finance](https://dabafinance.com/en/news/gold-heads-for-worst-year-since-2013-after-16-percent-drop);
-    [BeInCrypto en español](https://es.beincrypto.com/el-oro-peor-ano-desde-2013/)). Causas citadas: dólar fuerte y una
-    Fed que sube tasas.
-  - **Puente al dinero:** «refugio» no quiere decir «no baja». El oro no paga intereses ni dividendos: cuando las tasas
-    suben, guardar algo que no paga nada cuesta más. Y quien compró en el pico de enero lleva un −30 % largo. Es la
-    lección de diversificar contada con el activo que todos creen seguro.
-  - **Dato:** −16,4 % (ene–nov 2026, WGC); récord >US$5.500 en enero; ~US$3.789 hacia el 10 dic (fuentes de arriba, de
-    segunda mano: decir «según el World Gold Council» y confirmar el precio del día con una fuente fechada; si no,
-    solo el %). 2013: −27 %. El 2025 fue su mejor año desde 1979 ([Bloomberg Línea](https://www.bloomberglinea.com/mercados/el-oro-y-la-plata-caen-en-la-ultima-sesion-de-2025-pero-registran-su-mejor-ano-desde-1979/)).
-  - **Ángulo:** «Compró oro para dormir tranquilo… y fue lo que más le hizo perder este año»: el personaje que corre al
-    refugio en enero, con un contador de su onza bajando mes a mes (PROGRESO). Remate: ningún activo es «seguro»,
-    solo más o menos arriesgado.
-  - **Cuidado legal:** no recomendar comprar ni vender oro, ni decir que «ya tocó fondo» o que «va a rebotar»; pasado
-    con fecha y «no garantiza nada». Sin bancos ni tiendas de oro con nombre.
-- **E-7 · La FIFA ingresó 15.000 millones de dólares con el Mundial 2026: ¿quién ganó de verdad?** · `P2` · inversión: no · caduca: no (resumen del año)
-  - **Por qué ahora:** cierre de año y resúmenes 2026: el Mundial fue lo más buscado por los latinos en Google en 2026
-    ([Extra, dic 2026](https://www.extra.ec/noticia/tecnologia/mundial-futbol-therian-latinos-preguntaron-google-2026-170313.html)).
-  - **Puente al dinero:** el negocio detrás del fútbol: entradas, derechos de TV, premios; el campeón se llevó
-    50 millones y la FIFA, 300 veces eso.
-  - **Dato:** ingresos ≈ US$15.000 M frente a 11.000 M previstos; entradas US$5.100 M; premios US$871 M; campeón
-    US$50 M ([Crónica](https://www.cronica.com.ar/depo/mundial2026/la-fifa-confirmo-que-la-recaudacion-por-el-mundial-2026-supero-los-15-mil-millones-de-dolares-8313/); [Ámbito, 29 oct 2026](https://www.ambito.com/fifa-multiplico-cinco-la-recaudacion-entradas-del-mundial-2026-us5100-millones-y-un-negocio-record-us15000-millones-n6339245)). Cifras de prensa, no del informe oficial: «según…».
-  - **Ángulo:** «Ganó una selección… pero el que más ganó no jugó» (el campeón, con su nombre y fuente, solo si el guion lo confirma): el marcador de dinero al lado del de goles.
-  - **Cuidado legal:** sin escudos, imágenes de jugadores ni logotipos de la FIFA; no hablar mal de nadie con nombre.
-
-### Sáb 19 dic
-- **E-6 · Hoy la tecnología pesa más en la bolsa que en la burbuja de las puntocom** · `P1` · inversión: sí · caduca: no · **→ W51-10** (Semana, 13 dic)
-  - **Por qué ahora:** el debate de la «burbuja de la IA» está en todas las portadas tras la caída de Nvidia y las
-    dos jornadas de ventas del 4–7 dic (AP, 8 dic 2026), y la caída del 2,9 % del 10 dic (ver E-13). Además, el 10 dic la revista TIME eligió como Persona del Año 2026 a un directivo de una empresa de IA ([Euronews, 10 dic 2026](https://es.euronews.com/2026/12/10/dario-amodei-ceo-de-anthropic-es-la-persona-del-ano-2026-de-time)): la IA está en todas partes. **No construir el guion sobre esa persona ni su empresa**; basta con «la IA es el tema del año».
-  - **Puente al dinero:** qué es una burbuja contado con tres: tulipanes (1637), puntocom (2000) y la IA hoy;
-    por qué nadie sabe cuándo es burbuja hasta que explota, y qué significa para quien invierte a largo plazo.
-  - **Dato:** tecnología ≈ 39 % del S&P 500 a principios de 2026, frente al máximo del 33 % de la burbuja puntocom
-    ([Yahoo Finance](https://finance.yahoo.com/markets/article/ai-mania-is-fueling-bubble-like-concentration-in-the-sp-500-135754198.html)); CAPE 39,9 en dic 2025 frente a 44,2 en dic 1999 ([CaixaBank Research](https://www.caixabankresearch.com/es/node/14133/printable/print)). Tulipanes: cifras solo de fuente histórica citada.
-  - **Ángulo:** tres épocas, la misma cara de euforia; el remate no dice «es burbuja» sino «nadie lo sabe hasta después».
-  - **Cuidado legal:** no predecir caídas ni decir «vende»; el riesgo como concepto.
-- **E-16 · Los regalos de Navidad con tarjeta: el que paga es tu yo de enero** · `P4` · inversión: no · caduca: 24 dic · **→ W52-03** (Semana, 16 dic)
-  - **Por qué ahora:** la última semana de compras antes de Navidad en todo el mundo hispano.
-  - **Puente al dinero:** pagar a meses o con la tarjeta no hace el regalo más barato: lo traslada a enero, y si
-    solo pagas el mínimo, los intereses lo encarecen.
-  - **Dato:** sin dato nuevo hoy. Si el guion pone la tasa de una tarjeta, que sea de una fuente oficial con fecha
-    (banco central del país) y lo diga; si no, sin cifra.
-  - **Ángulo:** el «yo de diciembre» que regala sin mirar y el «yo de enero» que abre el estado de cuenta: dos
-    personajes, una misma persona. No repetir el ticket del pago mínimo (W51-02) ni el aguinaldo (saturado).
-  - **Cuidado legal:** sin marcas de tiendas ni bancos; no decir «no uses tarjeta», sino lo que cuesta.
-
 ### Dom 20 dic
+*(En Metricool: W51-09 a las 13:30.)*
 - **E-12 · El petróleo cayó un 6 % en un día por una votación en Washington: por qué una guerra lejos mueve tu gasolina** · `P2` · inversión: no · caduca: 27 dic
   - **Por qué ahora:** el viernes 11 dic 2026 el Brent cayó cerca de un 6 %, hasta ~US$84,8 el barril, su mínimo desde
     finales de agosto, y el WTI un 5,8 % hasta US$77,2, tras una resolución del Congreso de EE. UU. para retirar a sus
@@ -241,27 +146,19 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
     recomendar invertir en petroleras ni en materias primas.
 
 ### Lun 21 dic
-- **E-22 · *Avengers: Doomsday* costó unos 700 millones de dólares: ¿cuánto tiene que recaudar para no perder?** · `P3` · inversión: no · caduca: 28 dic · **→ W52-01** (Semana, 16 dic)
-  - **Por qué ahora:** se estrena esta semana (funciones desde el mié 16 en Latinoamérica, vie 18 en EE. UU.) y es de
-    lo más comentado del día ([Telemundo, 15 dic 2026](https://www.telemundo.com/noticias/noticias-telemundo/video/esto-es-lo-mas-buscado-ahora-en-las-plataformas-digitales-martes-15-de-diciembre-de-2026-tmvo13254770)).
-    Llega con la peor crítica de la saga (51 % en Rotten Tomatoes, [El Tiempo MX](https://eltiempomx.com/noticia/2026/avengers-doomsday-se-estrena-en-mexico-con-la-peor-critica-de-la-saga.html)).
-    El lunes 21 ya habrá cifra real del primer fin de semana.
-  - **Puente al dinero:** cómo gana dinero una película: de cada boleto el cine se queda una parte, por eso se dice
-    que necesita recaudar unas 2,5 veces lo que costó. Es el negocio de las apuestas grandes: mucho dinero arriesgado
-    para un solo fin de semana.
-  - **Dato:** coste estimado ≈ US$400 M de producción + ≈ US$300 M de publicidad; necesitaría ≈ US$1.500 M para no
-    perder dinero ([Bloomberg Línea](https://www.bloomberglinea.com/estilo-de-vida/avengers-doomsday-necesitaria-recaudar-al-menos-us1500-millones-para-recuperar-su-inversion/);
-    [Mundiario, 15 dic 2026](https://www.mundiario.com/cineseries/avengers-doomsday-seria-peliculas-mas-caras-historia-hollywood/20261215210533458598.html)).
-    **Estimaciones, no cifras oficiales** (Disney no las publica): «según…». El primer fin de semana, solo la cifra
-    real publicada (Deadline, Box Office Mojo o prensa que la cite); las proyecciones (270–470 M en EE. UU.) no valen
-    como resultado.
-  - **Ángulo:** el marcador de la taquilla subiendo contra la línea de «punto de equilibrio»: «Ya recaudó X… y todavía
-    pierde dinero». Remate: la misma cuenta que hace cualquier negocio (cuánto puse, cuánto me queda de lo que vendo).
-  - **Cuidado legal:** sin imágenes, personajes, logotipos ni música de Marvel o Disney (todo se dibuja con siluetas
-    genéricas); no decir que la película «fracasó» o «es mala»: hechos con fuente. No recomendar la acción de Disney.
+*(En Metricool: W52-03 a las 13:30.)*
+- **E-7 · La FIFA ingresó 15.000 millones de dólares con el Mundial 2026: ¿quién ganó de verdad?** · `P2` · inversión: no · caduca: no (resumen del año)
+  - **Por qué ahora:** cierre de año y resúmenes 2026: el Mundial fue lo más buscado por los latinos en Google en 2026
+    ([Extra, dic 2026](https://www.extra.ec/noticia/tecnologia/mundial-futbol-therian-latinos-preguntaron-google-2026-170313.html)).
+  - **Puente al dinero:** el negocio detrás del fútbol: entradas, derechos de TV, premios; el campeón se llevó
+    50 millones y la FIFA, 300 veces eso.
+  - **Dato:** ingresos ≈ US$15.000 M frente a 11.000 M previstos; entradas US$5.100 M; premios US$871 M; campeón
+    US$50 M ([Crónica](https://www.cronica.com.ar/depo/mundial2026/la-fifa-confirmo-que-la-recaudacion-por-el-mundial-2026-supero-los-15-mil-millones-de-dolares-8313/); [Ámbito, 29 oct 2026](https://www.ambito.com/fifa-multiplico-cinco-la-recaudacion-entradas-del-mundial-2026-us5100-millones-y-un-negocio-record-us15000-millones-n6339245)). Cifras de prensa, no del informe oficial: «según…».
+  - **Ángulo:** «Ganó una selección… pero el que más ganó no jugó» (el campeón, con su nombre y fuente, solo si el guion lo confirma): el marcador de dinero al lado del de goles.
+  - **Cuidado legal:** sin escudos, imágenes de jugadores ni logotipos de la FIFA; no hablar mal de nadie con nombre.
 
 ### Mar 22 dic
-- **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no · **→ W52-06 (Devuelto 16 dic: sigue libre)**
+- **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no
   - **Por qué ahora:** con la bolsa en corrección (E-20) y el debate de la burbuja de la IA (E-6), la pregunta de la
     semana es «¿está cara o barata?». El PER (precio entre beneficio por acción) es la primera vara que usa cualquiera.
     Es el subtema de inversión que el reparto de Alain pide («empresas y cómo analizarlas con PER») y aún no hemos tocado.
@@ -339,7 +236,39 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Saturación:** inflación ya no está en la ventana de los 15, pero que no salga pegado a E-12 (petróleo y
     gasolina) ni a E-9 (oro).
 
+### Sáb 26 dic
+- **E-27 · El peor día y el mejor día de la bolsa llegaron con dos días de diferencia: lo que cuesta salirse «hasta que pase»** · `P1` · inversión: sí · caduca: 31 dic (el ancla; la idea no caduca) · candidato para Alain
+  - **Por qué ahora:** el martes 15 dic 2026 Nvidia tocó su mínimo del año (−50 %) y el S&P 500 cerró en 6.893,46,
+    ≈ −11,8 % desde su récord; el jueves 17, el S&P subió **+3,19 %** (7.196,60), el Nasdaq +4,14 % y Nvidia +11,9 %:
+    el mejor día de los tres índices desde el 23 nov ([Money Times/Reuters](https://moneytimes.com.br/trump-impulsiona-wall-street-e-dow-jones-fecha-na-maxima-do-dia-davs);
+    [Finviz](https://finviz.com/news/435049/stocks-notch-best-day-in-3-weeks-as-chips-rally)). Quien vendió el martes
+    por miedo se perdió el jueves.
+  - **Puente al dinero:** nadie sabe qué día viene el rebote, y los mejores días suelen llegar en plena tormenta, pegados
+    a los peores. Por eso salirse y volver a entrar «cuando se calme» suele costar más que aguantar.
+  - **Dato:** según J.P. Morgan Private Bank (datos al 28 feb 2025), perderse solo los **10 mejores días** del S&P 500
+    en 20 años dejó un resultado un **10,6 %** inferior al de quedarse dentro; según Chase, con el mismo análisis, el
+    rendimiento anual medio de 20 años (≈11,3 %) se reducía a **menos de la mitad**
+    ([J.P. Morgan Private Bank](https://privatebank.jpmorgan.com/latam/es/insights/markets-and-investing/ways-to-strengthen-a-portfolio-especially-for-unpredictable-markets);
+    [Chase](https://www.chase.com/personal/investments/learning-and-insights/article/reasons-to-stay-invested)). Las dos
+    cifras miden cosas distintas: el guion usa **una**, con su fuente y su fecha, y «no garantiza nada». Cuántos de esos
+    días cayeron junto a los peores: sin dato (no inventar).
+  - **Ángulo:** «Vendió el martes para no perder más. El jueves subió como no subía en semanas»: el calendario con dos
+    casillas marcadas (la roja y la verde) y un personaje que sale por la puerta justo antes de la fiesta. Remate: el
+    precio de estar dentro de la bolsa es aguantar los días malos; el premio viene en días que nadie avisa.
+  - **Cuidado legal:** no decir «no vendas nunca» ni «compra ahora»; no predecir que el rebote sigue; Nvidia y el S&P
+    como hechos con fecha, sin recomendar la acción ni un fondo; sin logotipos. Bolsa de EE. UU. pasa a 3 de 15 con
+    este: **no el día siguiente a E-24 (Tesla–SpaceX)** ni pegado a E-19 (PER). Si E-24 se mueve al 26, este va el 27–28.
+
 ## Reserva (3)
+- **E-4 · La empresa de robots que subió 460 % el primer día: qué es una salida a bolsa y qué pasa después** · `P1` · inversión: sí · caduca: no · **a reserva el 19 dic** (no caduca; vuelve cuando haya hueco sin acciones al lado)
+  - **Por qué ahora:** la fiebre de la IA y los robots sigue; Unitree (robots humanoides, China) debutó en Shanghái en
+    agosto de 2026, llegó a +600 % intradía y cerró +460 %, con una demanda de 8.000 veces la oferta y US$904 M
+    recaudados ([Euronews, 19 ago 2026](https://es.euronews.com/2026/08/19/los-robots-bailarines-y-patinadores-de-unitree-debutan-en-bolsa-con-una-subida-del-600); [Forbes Argentina](https://www.forbesargentina.com/money/unitree-recaudo-us-904-millones-su-salida-bolsa-recibio-una-demanda-8000-veces-superior-oferta-n95888)).
+  - **Puente al dinero:** qué es una OPI, quién gana el primer día (los que entraron antes) y el riesgo de comprar
+    en plena euforia (cotizaba ~210 veces sus ventas, según un análisis citado).
+  - **Dato:** +460 % al cierre del debut; 8.000 veces la demanda; ingresos 2025 ≈ US$253 M (fuentes de arriba).
+  - **Ángulo:** «8.000 personas querían el mismo pastel»: la fila para entrar y quién se queda con el último trozo.
+  - **Cuidado legal:** no nombrar la acción como oportunidad; lo pasado con fecha y «no garantiza nada».
 - **E-5 · Bad Bunny, 19.500 millones de reproducciones en 2026: ¿cuánto se paga por cada una?** · `P3` · inversión: no · caduca: 31 dic · además, TIME lo nombró «icono del año» el 10 dic ([Euronews](https://es.euronews.com/2026/12/10/dario-amodei-ceo-de-anthropic-es-la-persona-del-ano-2026-de-time))
   - **Por qué ahora:** Spotify Wrapped del 2 dic 2026: Bad Bunny, el artista más escuchado del mundo por quinta vez,
     con más de 19.500 millones de reproducciones ([Euronews, 2 dic 2026](https://es.euronews.com/2026/12/02/spotify-wrapped-2026-bad-bunny-vuelve-a-ser-el-artista-mas-escuchado-del-mundo); [Music Business Worldwide](https://www.musicbusinessworldwide.com/spotify-wrapped-2026-bad-bunny-is-the-platforms-most-streamed-artist-globally-for-a-record-fifth-time-with-over-19-5bn-streams/)).
@@ -349,8 +278,6 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Ángulo:** «Tu canción favorita, la que pusiste 300 veces este año, le dejó… esto». Cuántas reproducciones
     hacen falta para pagar un café.
   - **Cuidado legal:** sin su música ni su imagen; nada de afirmar cuánto cobra él (no es público).
-- **E-11 · El Gordo de Navidad: de 400.000 € el fisco se queda 72.000** · `P2` · inversión: no · caduca: 22 dic · **exprés → W51-13** (Investigación de tarde, 18 dic; Revisión manager OK).
-  Retención del 20 % por encima de 40.000 € por décimo ([Bankinter](https://www.bankinter.com/blog/finanzas-personales/calculadora-premios-loteria-hacienda)). Dato de España: el guion lo dice y da la equivalencia en dólares. **Sin promover el juego:** el ángulo es la cuenta del premio, no «compra lotería». Ojo: W51-06 (lotería en la oficina) está Devuelto; no repetir su ángulo.
 - **E-26 · Japón pagó casi cero durante décadas y ahora su bono paga lo más alto desde los 90: qué es un bono** · `P1` · inversión: sí · caduca: no (el dato se fecha)
   - **Por qué ahora:** en 2026 el rendimiento del bono japonés a 10 años superó el 2,8 % en julio, su nivel más alto
     desde mayo de 1997 ([Trading Economics](https://tradingeconomics.com/japan/government-bond-yield/news/512286)), y
@@ -363,12 +290,12 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Ángulo:** el balancín: de un lado el bono viejo al 1 %, del otro el nuevo al 3 %; «¿quién te compraría el tuyo?».
   - **Cuidado legal:** ni un bono, fondo ni banco con nombre; no decir «ahora conviene comprar bonos»; concepto.
 
-
 - **E-20 · retirado el 16 dic (absorbido por E-21):** la corrección del S&P 500 ya no es noticia de un día y Bolsa
   de EE. UU. se saturaría. Si vuelve a hacer falta, que cuente «cada cuánto pasa una corrección» (fuente histórica
   con nombre), no el cierre del día.
 
 ## Saturados (no encargar salvo ESCALAR)
+*19 dic, recuento sobre los últimos 15 publicados, programados o aprobados (W51-01, 02, 04, 05, 07, 08, 09, 10, 11, 13 y W52-01 a 05; sin devueltos): **saturados** Deudas y tarjeta · 3 (W51-02, W51-05, W52-03) e Interés compuesto · 3 (W51-07, W51-08, W52-05). Al límite: Aguinaldo · 2 (W51-01, W51-04). Bolsa de EE. UU. · 1 en la ventana (W52-02; W50-23 ya salió) + E-27 encargado. Cine · 1 (W52-01); Lotería · 1 (W51-13). E-17 (comisión) y E-18 (inflación contra índice) rozan el interés compuesto: cada uno con su ángulo, nunca seguidos.*
 *18 dic, recuento sobre los últimos 15 publicados, programados o aprobados (W50-23, W51-01, 02, 04, 05, 07, 08, 09,
 10, 11 y W52-01 a 05; sin devueltos): **saturados** Deudas y tarjeta · 3 (W51-02, W51-05, W52-03) e Interés compuesto ·
 3 (W51-07, W51-08, W52-05). Al límite: Bolsa de EE. UU. · 2 (W50-23, W52-02), Aguinaldo · 2 (W51-01, W51-04).
@@ -390,6 +317,14 @@ saturado hasta enero.*
 - Deudas y tarjeta · 2 (W51-02, W51-05): E-16 va de regalos y del «yo de enero», no del pago mínimo.
 
 ## Encargados
+- E-21 · Nvidia −50 %: caer un 50 % exige subir un 100 % · **W52-02** (Programado 19 dic 13:30) · 16 dic
+- E-22 · *Avengers: Doomsday* y su punto de equilibrio · **W52-01** (Programado 19 dic 19:30) · 16 dic
+- E-16 · Regalos con tarjeta: el yo de enero · **W52-03** (Programado 21 dic) · 16 dic
+- E-9 · El oro, el «refugio» que se hundió · **W52-04** (Aprobado) · 16 dic
+- E-11 · El Gordo: lo que se queda el fisco · **W51-13** (exprés, Programado) · 18 dic
+- E-6 · La tecnología pesa más que en las puntocom · **W51-10** (Aprobado) · 13 dic
+- E-8 · La cena y «dividimos a partes iguales» · **W51-11** (Aprobado) · 13 dic
+- E-15 · Montaña rusa: 100 dólares, 30 años · **W51-08** (pedido de Andrés) · 13 dic
 - E-23 · «¿Qué harías con un millón?» (quiz) · **W52-05** (Aprobado) · 16 dic
 - E-1 · La Fed subió las tasas: efecto dominó hasta tu tarjeta · **W50-21** (exprés, Investigación de tarde) · 11 dic
 - E-2 · Nvidia y la concentración del S&P 500 (100 dólares repartidos) · **W50-22** (para Alain · vídeo de prueba; espera el visto bueno de Andrés) · 11 dic
