@@ -1,0 +1,38 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "cofre": "JddqVF50ZSIR7SRbJE6u"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "Doce cofres. Solo uno tiene dos millones de pesos."
+  },
+  {
+   "id": "promesa",
+   "texto": "Es el reality nuevo de Netflix… y también es la bolsa."
+  },
+  {
+   "id": "azar",
+   "texto": "Si te toca uno al azar, once de cada doce veces: nada."
+  },
+  {
+   "id": "bucle",
+   "texto": "Pero en la bolsa hay un truco que en el reality está prohibido."
+  },
+  {
+   "id": "giro",
+   "texto": "De veintiséis mil acciones de Estados Unidos en noventa años, un cuatro por ciento hizo toda la ganancia."
+  },
+  {
+   "id": "cierre",
+   "texto": "Por eso existe el fondo indexado: no adivinas el cofre… te llevas un pedacito de todos."
+  },
+  {
+   "id": "remate",
+   "personaje": "cofre",
+   "texto": "[laughs] Aquí eso es trampa."
+  }
+ ]
+}

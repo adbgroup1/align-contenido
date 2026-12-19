@@ -753,6 +753,18 @@
    "leccion": "no",
    "cta": "no",
    "fecha": "2026-12-18"
+  },
+  {
+   "id": "W51-14",
+   "estilo": "3d",
+   "formato": "tema caliente + escala fisica",
+   "cierre": "remate",
+   "pista": "tech-synthpop.mp3",
+   "tema": "actualidad",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-19"
   }
  ]
 }

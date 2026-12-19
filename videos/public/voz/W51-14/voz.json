@@ -1,0 +1,510 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "ajOR9IDAaubDK5qtLUqQ + JddqVF50ZSIR7SRbJE6u",
+ "reparto": {
+  "narrador": "narrador",
+  "cofre": "JddqVF50ZSIR7SRbJE6u"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Doce cofres. Solo uno tiene dos millones de pesos.",
+   "archivo": "hook.mp3",
+   "segundos": 4.284082,
+   "palabras": [
+    {
+     "t": "Doce",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "cofres.",
+     "inicio": 0.44,
+     "fin": 1.12
+    },
+    {
+     "t": "Solo",
+     "inicio": 1.296,
+     "fin": 2
+    },
+    {
+     "t": "uno",
+     "inicio": 2.08,
+     "fin": 2.32
+    },
+    {
+     "t": "tiene",
+     "inicio": 2.387,
+     "fin": 2.72
+    },
+    {
+     "t": "dos",
+     "inicio": 2.78,
+     "fin": 2.96
+    },
+    {
+     "t": "millones",
+     "inicio": 3.013,
+     "fin": 3.44
+    },
+    {
+     "t": "de",
+     "inicio": 3.493,
+     "fin": 3.6
+    },
+    {
+     "t": "pesos.",
+     "inicio": 3.68,
+     "fin": 4.24
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Es el reality nuevo de Netflix… y también es la bolsa.",
+   "archivo": "promesa.mp3",
+   "segundos": 3.970612,
+   "palabras": [
+    {
+     "t": "Es",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "el",
+     "inicio": 0.133,
+     "fin": 0.24
+    },
+    {
+     "t": "reality",
+     "inicio": 0.31,
+     "fin": 0.8
+    },
+    {
+     "t": "nuevo",
+     "inicio": 0.853,
+     "fin": 1.12
+    },
+    {
+     "t": "de",
+     "inicio": 1.173,
+     "fin": 1.28
+    },
+    {
+     "t": "Netflix…",
+     "inicio": 1.41,
+     "fin": 2.4
+    },
+    {
+     "t": "y",
+     "inicio": 2.44,
+     "fin": 2.48
+    },
+    {
+     "t": "también",
+     "inicio": 2.54,
+     "fin": 2.96
+    },
+    {
+     "t": "es",
+     "inicio": 3.013,
+     "fin": 3.12
+    },
+    {
+     "t": "la",
+     "inicio": 3.173,
+     "fin": 3.28
+    },
+    {
+     "t": "bolsa.",
+     "inicio": 3.376,
+     "fin": 3.92
+    }
+   ]
+  },
+  {
+   "id": "azar",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Si te toca uno al azar, once de cada doce veces: nada.",
+   "archivo": "azar.mp3",
+   "segundos": 4.127347,
+   "palabras": [
+    {
+     "t": "Si",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "te",
+     "inicio": 0.133,
+     "fin": 0.24
+    },
+    {
+     "t": "toca",
+     "inicio": 0.32,
+     "fin": 0.56
+    },
+    {
+     "t": "uno",
+     "inicio": 0.62,
+     "fin": 0.8
+    },
+    {
+     "t": "al",
+     "inicio": 0.827,
+     "fin": 0.88
+    },
+    {
+     "t": "azar,",
+     "inicio": 1.013,
+     "fin": 1.88
+    },
+    {
+     "t": "once",
+     "inicio": 1.92,
+     "fin": 2.08
+    },
+    {
+     "t": "de",
+     "inicio": 2.107,
+     "fin": 2.16
+    },
+    {
+     "t": "cada",
+     "inicio": 2.224,
+     "fin": 2.48
+    },
+    {
+     "t": "doce",
+     "inicio": 2.533,
+     "fin": 2.8
+    },
+    {
+     "t": "veces:",
+     "inicio": 2.92,
+     "fin": 3.76
+    },
+    {
+     "t": "nada.",
+     "inicio": 3.808,
+     "fin": 4.08
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Pero en la bolsa hay un truco que en el reality está prohibido.",
+   "archivo": "bucle.mp3",
+   "segundos": 3.866122,
+   "palabras": [
+    {
+     "t": "Pero",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "en",
+     "inicio": 0.187,
+     "fin": 0.24
+    },
+    {
+     "t": "la",
+     "inicio": 0.293,
+     "fin": 0.4
+    },
+    {
+     "t": "bolsa",
+     "inicio": 0.464,
+     "fin": 0.8
+    },
+    {
+     "t": "hay",
+     "inicio": 0.86,
+     "fin": 1.04
+    },
+    {
+     "t": "un",
+     "inicio": 1.093,
+     "fin": 1.2
+    },
+    {
+     "t": "truco",
+     "inicio": 1.253,
+     "fin": 1.6
+    },
+    {
+     "t": "que",
+     "inicio": 1.64,
+     "fin": 1.76
+    },
+    {
+     "t": "en",
+     "inicio": 1.787,
+     "fin": 1.84
+    },
+    {
+     "t": "el",
+     "inicio": 1.893,
+     "fin": 2
+    },
+    {
+     "t": "reality",
+     "inicio": 2.08,
+     "fin": 2.64
+    },
+    {
+     "t": "está",
+     "inicio": 2.72,
+     "fin": 3.04
+    },
+    {
+     "t": "prohibido.",
+     "inicio": 3.097,
+     "fin": 3.84
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "De veintiséis mil acciones de Estados Unidos en noventa años, un cuatro por ciento hizo toda la ganancia.",
+   "archivo": "giro.mp3",
+   "segundos": 7.392653,
+   "palabras": [
+    {
+     "t": "De",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "veintiséis",
+     "inicio": 0.133,
+     "fin": 0.72
+    },
+    {
+     "t": "mil",
+     "inicio": 0.76,
+     "fin": 0.88
+    },
+    {
+     "t": "acciones",
+     "inicio": 0.942,
+     "fin": 1.44
+    },
+    {
+     "t": "de",
+     "inicio": 1.467,
+     "fin": 1.52
+    },
+    {
+     "t": "Estados",
+     "inicio": 1.57,
+     "fin": 1.92
+    },
+    {
+     "t": "Unidos",
+     "inicio": 2.011,
+     "fin": 2.56
+    },
+    {
+     "t": "en",
+     "inicio": 2.64,
+     "fin": 2.8
+    },
+    {
+     "t": "noventa",
+     "inicio": 2.853,
+     "fin": 3.36
+    },
+    {
+     "t": "años,",
+     "inicio": 3.456,
+     "fin": 4
+    },
+    {
+     "t": "un",
+     "inicio": 4.16,
+     "fin": 4.48
+    },
+    {
+     "t": "cuatro",
+     "inicio": 4.537,
+     "fin": 4.88
+    },
+    {
+     "t": "por",
+     "inicio": 4.92,
+     "fin": 5.04
+    },
+    {
+     "t": "ciento",
+     "inicio": 5.12,
+     "fin": 5.52
+    },
+    {
+     "t": "hizo",
+     "inicio": 5.6,
+     "fin": 5.92
+    },
+    {
+     "t": "toda",
+     "inicio": 6,
+     "fin": 6.32
+    },
+    {
+     "t": "la",
+     "inicio": 6.373,
+     "fin": 6.48
+    },
+    {
+     "t": "ganancia.",
+     "inicio": 6.54,
+     "fin": 7.36
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Por eso existe el fondo indexado: no adivinas el cofre… te llevas un pedacito de todos.",
+   "archivo": "cierre.mp3",
+   "segundos": 7.079184,
+   "palabras": [
+    {
+     "t": "Por",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "eso",
+     "inicio": 0.22,
+     "fin": 0.4
+    },
+    {
+     "t": "existe",
+     "inicio": 0.457,
+     "fin": 0.8
+    },
+    {
+     "t": "el",
+     "inicio": 0.853,
+     "fin": 0.96
+    },
+    {
+     "t": "fondo",
+     "inicio": 1,
+     "fin": 1.2
+    },
+    {
+     "t": "indexado:",
+     "inicio": 1.28,
+     "fin": 2.44
+    },
+    {
+     "t": "no",
+     "inicio": 2.587,
+     "fin": 2.88
+    },
+    {
+     "t": "adivinas",
+     "inicio": 2.96,
+     "fin": 3.52
+    },
+    {
+     "t": "el",
+     "inicio": 3.573,
+     "fin": 3.68
+    },
+    {
+     "t": "cofre…",
+     "inicio": 3.76,
+     "fin": 4.56
+    },
+    {
+     "t": "te",
+     "inicio": 4.667,
+     "fin": 4.88
+    },
+    {
+     "t": "llevas",
+     "inicio": 4.928,
+     "fin": 5.2
+    },
+    {
+     "t": "un",
+     "inicio": 5.253,
+     "fin": 5.36
+    },
+    {
+     "t": "pedacito",
+     "inicio": 5.42,
+     "fin": 5.92
+    },
+    {
+     "t": "de",
+     "inicio": 5.973,
+     "fin": 6.08
+    },
+    {
+     "t": "todos.",
+     "inicio": 6.16,
+     "fin": 7.04
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "cofre",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Aquí eso es trampa.",
+   "archivo": "remate.mp3",
+   "segundos": 2.76898,
+   "palabras": [
+    {
+     "t": "Aquí",
+     "inicio": 0.96,
+     "fin": 1.52
+    },
+    {
+     "t": "eso",
+     "inicio": 1.6,
+     "fin": 1.84
+    },
+    {
+     "t": "es",
+     "inicio": 1.867,
+     "fin": 1.92
+    },
+    {
+     "t": "trampa.",
+     "inicio": 1.947,
+     "fin": 2.4
+    }
+   ]
+  }
+ ]
+}
