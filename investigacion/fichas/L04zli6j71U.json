@@ -1,0 +1,67 @@
+{
+ "id": "L04zli6j71U",
+ "url": "https://www.youtube.com/shorts/L04zli6j71U",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Aguinaldo: 15 de diciembre vs. 2 de enero 💸😂 #shorts",
+ "canal": "Mente de Palito",
+ "vistas": 930,
+ "ratio": 6.9,
+ "duracion_s": 27,
+ "formato": "2D plano, personaje de gorra con saldo en el móvil, antes/después por fecha",
+ "nicho": "comedia de dinero / aguinaldo y cuesta de enero",
+ "hook": {
+  "texto_y_visual_0_3s": "«15 DE DIC: ¡Ya cayó el aguinaldo! ¡Soy millonario!» con rayos verdes",
+  "tecnica": "antes/después con fecha en una píldora",
+  "por_que_engancha": "Todos han vivido el contraste; el 2 de enero llega con «saldo $47.00» en el móvil"
+ },
+ "segundo_gancho": "Pantalla partida 15 DIC (lluvia de billetes, compras) / 2 DE ENERO (sopa instantánea, mismo sofá) con «¿CUÁNTO TE DURÓ?»",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "2 de enero: «¿Cómo que me quedan cuarenta y siete pesos?» con el móvil «SALDO $47.00»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "15 de dic: «¡Ya cayó el aguinaldo! ¡Soy millonario!» con rayos"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Pantalla partida 15 DIC / 2 DE ENERO con «¿CUÁNTO TE DURÓ?»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Cuánto te duró a ti el aguinaldo?»"
+ },
+ "tipografia": {
+  "estilo": "Bocadillo gris redondeado; píldora de fecha arriba",
+  "animacion": "sin dato",
+  "subtitulos": "Bocadillo de diálogo"
+ },
+ "color_y_luz": "Azul noche frente a verde rayos",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Saldo del móvil como prueba",
+ "sonido": "sin dato",
+ "estilo_visual": "2D plano, personaje simple con gorra, pantalla partida",
+ "mecanismo_humor": "identificación + exageración",
+ "jerga": "México («pesos», tacos)",
+ "que_lo_hace_premium": [
+  "Píldora de fecha: el salto se entiende sin voz",
+  "Saldo del móvil como remate"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Pantalla partida de fechas",
+   "como_hacerlo_en_codigo": "Dos mitades con la misma escena y el mismo personaje; la de abajo desaturada; píldoras de fecha"
+  }
+ ],
+ "idea_para_ALIGN": "RADAR #9 (el saldo que se vacía) + H76 (fechas que avanzan): «Mismo sofá, dos fechas»: 15 dic con el saldo lleno y 2 ene con el saldo vacío en pantalla partida; cierre «¿cuánto te duró?». Neutro («el bono de fin de año»).",
+ "fecha_ficha": "2026-12-19"
+}

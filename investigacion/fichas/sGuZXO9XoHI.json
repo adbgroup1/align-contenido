@@ -1,0 +1,67 @@
+{
+ "id": "sGuZXO9XoHI",
+ "url": "https://www.youtube.com/shorts/sGuZXO9XoHI",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Types of Gift Openers… which one are you?! #christmas #gift #family #relatable",
+ "canal": "The Gilbert Twins",
+ "vistas": 88129,
+ "ratio": 0.6,
+ "duracion_s": 64,
+ "formato": "sketch con cara, «tipos de personas» con cartel por tipo",
+ "nicho": "comedia de Navidad / familia",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel arriba «The Returner» y una chica con un regalo envuelto en forma de cactus: el tipo se nombra antes del chiste",
+  "tecnica": "tipos de personas con cartel de nombre arriba",
+  "por_que_engancha": "Todos se reconocen en uno; el título pregunta «which one are you?» y los comentarios son gente diciendo cuál es (más de 10 de los 12 primeros)"
+ },
+ "segundo_gancho": "Cada tipo nuevo cambia de personaje y cartel: «The Guesser» (adivina el regalo antes de abrirlo), «Too Polite To Be Honest»",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "«The Guesser» con un regalo alargado: «toaster»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "«The Returner» otra vez: «Okay, cool. fork that.»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«Too Polite To Be Honest»: «You know what? You care about my life.»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«which one are you?» en el título"
+ },
+ "tipografia": {
+  "estilo": "Cartel blanco con sombra, sans negrita, arriba en el tercio superior",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulo blanco pequeño a la altura del pecho"
+ },
+ "color_y_luz": "Salón navideño real, luz cálida de día",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "ninguno",
+ "sonido": "sin dato",
+ "estilo_visual": "con cara (sketch doméstico), cartel de tipo fijo arriba",
+ "mecanismo_humor": "personaje tipo + identificación",
+ "jerga": "ninguna (inglés)",
+ "que_lo_hace_premium": [
+  "Cartel con el nombre del tipo siempre en el mismo sitio: se entiende sin sonido",
+  "Un objeto por tipo (el regalo) que cuenta el chiste"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Cartel de tipo arriba",
+   "como_hacerlo_en_codigo": "<Cartel> fijo en y=180 que entra con spring y cambia de texto con un corte seco en cada tipo"
+  }
+ ],
+ "idea_para_ALIGN": "RADAR #5 (Navidad): «Tipos de personas cuando les llega el aguinaldo / con el dinero de Navidad»: el que lo invierte, el que lo gasta el 15, el que lo esconde en el calcetín, el que presta; cartel arriba y cifra del saldo sobre cada uno; cierre «¿cuál eres?» (comentarios). En 2D con nuestros personajes, voz neutra.",
+ "fecha_ficha": "2026-12-19"
+}

@@ -1,0 +1,67 @@
+{
+ "id": "Kgx7SdpC8fE",
+ "url": "https://www.youtube.com/shorts/Kgx7SdpC8fE",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "El bono a 2 años de EE.UU. paga más que el de 5: primera vez en dos años #shorts",
+ "canal": "RISKIA",
+ "vistas": 1254,
+ "ratio": 156.8,
+ "duracion_s": 38,
+ "formato": "noticiero de motion azul marino con presentadora generada",
+ "nicho": "inversión / bonos y curva de tipos",
+ "hook": {
+  "texto_y_visual_0_3s": "«El viernes, prestarle a EE.UU. por 2 años pagó más que por 5. Primera vez en dos años.»",
+  "tecnica": "dato del día contado como préstamo",
+  "por_que_engancha": "Traduce «bono» a «prestarle a EE.UU.» y presenta algo raro (pagar más a corto que a largo) con fecha exacta"
+ },
+ "segundo_gancho": "La cifra −1 pb con su escala (1 pb = 0,01 puntos) y la comparación con 2023 (−76 pb): «esta inversión es mínima»",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "«−1 pb · 1 pb = 0,01 puntos porcentuales» con regla 11/12 −1 pb frente a 4/12 +6 pb"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Rótulo de noticia «El viernes, prestarle a EE.UU. por 2 años pagó más que por 5»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Presentadora con rótulo de marca abajo"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Sans negrita blanca con acento naranja subrayado",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulo con la palabra clave en naranja"
+ },
+ "color_y_luz": "Azul marino, naranja y blanco",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Cifra gigante + regla temporal de dos puntos",
+ "sonido": "sin dato",
+ "estilo_visual": "noticiero motion azul marino",
+ "mecanismo_humor": "ninguno",
+ "jerga": "neutro",
+ "que_lo_hace_premium": [
+  "Unidad explicada en pantalla al lado de la cifra",
+  "Matiz honesto: «es mínimo», con escala histórica"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Regla de dos fechas",
+   "como_hacerlo_en_codigo": "Línea horizontal con dos marcadores (antes/ahora) y sus cifras; el marcador nuevo entra con spring"
+  }
+ ],
+ "idea_para_ALIGN": "E-26: «¿Prestarías a alguien por 2 años o por 10?» y por qué normalmente te pagan más por más tiempo; cuando no pasa, la gente se asusta. Japón como caso. Personaje prestamista y un gobierno con cara; cifras con fecha.",
+ "fecha_ficha": "2026-12-19"
+}

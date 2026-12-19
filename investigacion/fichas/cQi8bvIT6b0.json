@@ -1,0 +1,67 @@
+{
+ "id": "cQi8bvIT6b0",
+ "url": "https://www.youtube.com/shorts/cQi8bvIT6b0",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Why Do Prices End in .99? 🤔 #shorts",
+ "canal": "Viral Funny Moments",
+ "vistas": 1082,
+ "ratio": 360.7,
+ "duracion_s": 47,
+ "formato": "doodle 2D con personaje palito y palabra clave subrayada",
+ "nicho": "psicología del precio",
+ "hook": {
+  "texto_y_visual_0_3s": "«Why ninety-nine cents?» con una etiqueta «.99» que cuelga y un personaje con boina",
+  "tecnica": "pregunta de misterio cotidiano",
+  "por_que_engancha": "Todos lo han visto mil veces y nunca se lo preguntaron; la respuesta es corta"
+ },
+ "segundo_gancho": "«A bargain signal» y «Not a magic spell»: el truco tiene límite",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "«A bargain signal», etiqueta DEAL y caja registradora"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "«Why ninety-nine cents?» sobre fondo turquesa"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«Not a magic spell» con una moneda"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Manuscrita negra con la palabra clave en naranja subrayada",
+  "animacion": "sin dato",
+  "subtitulos": "Rótulo de 2–3 palabras arriba"
+ },
+ "color_y_luz": "Fondos planos pastel (melocotón, turquesa, crema) que cambian por idea",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Etiqueta de precio como objeto",
+ "sonido": "sin dato",
+ "estilo_visual": "doodle / pizarra de colores planos",
+ "mecanismo_humor": "ninguno",
+ "jerga": "ninguna (inglés)",
+ "que_lo_hace_premium": [
+  "Una palabra clave por plano, subrayada en naranja",
+  "Cambio de color de fondo por idea"
+ ],
+ "nota_calidad_visual_1_10": 5,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Palabra subrayada",
+   "como_hacerlo_en_codigo": "Texto manuscrito con la palabra clave en naranja y un <path> de subrayado que se dibuja con strokeDashoffset"
+  }
+ ],
+ "idea_para_ALIGN": "P4/P1 con puente: «¿Por qué todo cuesta 9,99?» (lectura de izquierda a derecha, el primer dígito manda) y el giro: «a ti también te lo hacen en las comisiones de inversión: 0,99 % al año suena poco». Estilo `pizarra`.",
+ "fecha_ficha": "2026-12-19"
+}

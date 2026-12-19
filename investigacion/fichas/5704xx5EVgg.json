@@ -1,0 +1,67 @@
+{
+ "id": "5704xx5EVgg",
+ "url": "https://www.youtube.com/shorts/5704xx5EVgg",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Why airline prices only go up #travelhacks #economy #animation",
+ "canal": "FactFrenzy ",
+ "vistas": 643,
+ "ratio": 128,
+ "duracion_s": 27,
+ "formato": "motion de gráfica de línea neón sobre fondo negro (explicador de canal largo)",
+ "nicho": "economía / precios",
+ "hook": {
+  "texto_y_visual_0_3s": "«Why airline prices only go up»: los precios suben como un cohete y bajan como una pluma (rockets and feathers)",
+  "tecnica": "paradoja de precios cotidiana con nombre de concepto",
+  "por_que_engancha": "Todos lo han notado (el combustible baja y el billete no); dar nombre a esa sospecha es la recompensa"
+ },
+ "segundo_gancho": "«Back to June»: la gráfica del combustible cae y la de las tarifas casi no se mueve",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Gráfica «FARES» frente a «JET FUEL», rótulo «FARES: STILL 20%+ ABOVE A YEAR BEFORE»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "La misma gráfica con «ITS SPRING PEAK AVERAGE»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Cartela final «FULL STORY · The 6-minute video is on the channel»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "CTA a vídeo largo",
+  "hace_bucle": "sin dato",
+  "cta": "«Full story» en el canal"
+ },
+ "tipografia": {
+  "estilo": "Mayúsculas espaciadas, amarillo y blanco",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulo de palabras en amarillo y blanco abajo"
+ },
+ "color_y_luz": "Negro con líneas amarillas fluorescentes",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Dos líneas que divergen tras el pico, con fuente (NPR) en la descripción",
+ "sonido": "sin dato",
+ "estilo_visual": "gráfica neón minimalista",
+ "mecanismo_humor": "ninguno",
+ "jerga": "ninguna (inglés)",
+ "que_lo_hace_premium": [
+  "Dos líneas que se separan: la injusticia se ve",
+  "Fuente citada en la descripción"
+ ],
+ "nota_calidad_visual_1_10": 5,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Cohete y pluma",
+   "como_hacerlo_en_codigo": "Dos <path> con strokeDashoffset: una sube y cae rápida, la otra baja despacio; etiqueta al final de cada línea"
+  }
+ ],
+ "idea_para_ALIGN": "P2 macro: «¿Por qué la gasolina sube rapidísimo y baja despacito?» (cohetes y plumas) con dos personajes, el precio del petróleo que cae en paracaídas y el de la gasolinera que baja en pluma; cifras de una fuente pública con fecha. Puente a inflación de E-25.",
+ "fecha_ficha": "2026-12-19"
+}

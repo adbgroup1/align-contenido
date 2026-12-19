@@ -1,0 +1,67 @@
+{
+ "id": "fP_FMFPjClU",
+ "url": "https://www.youtube.com/shorts/fP_FMFPjClU",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "¿Cuánto gana Apple mientras ves este video? #shorts",
+ "canal": "Todo en Perspectiva",
+ "vistas": 601,
+ "ratio": 200.3,
+ "duracion_s": 22,
+ "formato": "motion de contador en vivo con iconos de equivalencia",
+ "nicho": "empresas / cuánto gana por segundo",
+ "hook": {
+  "texto_y_visual_0_3s": "«¿Cuánto gana APPLE mientras ves este video?» con un contador en $0 que arranca y «+$4.200 CADA SEGUNDO»",
+  "tecnica": "contador en vivo atado al tiempo de visión",
+  "por_que_engancha": "El contador sube mientras miras: quedarse es ver crecer la cifra; cada salto se convierte en algo (1 minuto = una casa de 250.000 $)"
+ },
+ "segundo_gancho": "Equivalencias que escalan: 1 minuto = una casa; cada día 180 M $; total 363 millones",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Contador $59.819 · «1 MINUTO» = casa de $250.000 · «UNA CASA.»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Teléfono verde con «+$4.200 CADA SEGUNDO» y monedas"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Contador $65.423 · «CADA DÍA $180 M» · «363 MILLONES.»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Cuántos años tardarías en ganar eso?» (descripción)"
+ },
+ "tipografia": {
+  "estilo": "Sans negrita blanca con la palabra clave en amarillo",
+  "animacion": "sin dato",
+  "subtitulos": "Frase final grande abajo, palabra clave en amarillo"
+ },
+ "color_y_luz": "Azul marino profundo, verde dinero y amarillo",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Contador en vivo arriba, equivalencias con iconos planos",
+ "sonido": "sin dato",
+ "estilo_visual": "motion plano sobre azul marino, HUD de contador",
+ "mecanismo_humor": "ninguno (asombro)",
+ "jerga": "neutro",
+ "que_lo_hace_premium": [
+  "Fuente en la descripción (resultados anuales ante la SEC) y «es un promedio»",
+  "Paleta azul marino + amarillo (muy cerca de la nuestra)"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador en vivo",
+   "como_hacerlo_en_codigo": "Cifra = beneficio_por_segundo × frame/fps, con separador de miles; equivalencias que aparecen en los hitos (casa, coche)"
+  }
+ ],
+ "idea_para_ALIGN": "Es La Calcu a lo grande (H57): «¿Cuánto gana [empresa] mientras ves este video?» con beneficio anual oficial ÷ segundos (fuente y fecha), y en la mitad el giro de inversión: «y con 1 acción te toca esto» (dividendo por acción real). Cierre con aviso legal.",
+ "fecha_ficha": "2026-12-19"
+}

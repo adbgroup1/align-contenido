@@ -1,0 +1,66 @@
+{
+ "id": "B9QDYsmYp7s",
+ "url": "https://www.youtube.com/shorts/B9QDYsmYp7s",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "México y su burrito sabanero XD#mexico #humor #viral #shorts #contryballs #geography",
+ "canal": "Mr.contryballs ikerespañol",
+ "vistas": 8649,
+ "ratio": 40.2,
+ "duracion_s": 43,
+ "formato": "countryballs sobre mapa de juego de estrategia",
+ "nicho": "comedia / países-bola",
+ "hook": {
+  "texto_y_visual_0_3s": "Mapa de América en colores de juego de estrategia; la bola de México con un burro al lado",
+  "tecnica": "personaje-bola sobre un mapa que se pinta",
+  "por_que_engancha": "Meme de geografía con una canción navideña que todos conocen (los comentarios la recuerdan de niños y discuten de qué país es)"
+ },
+ "segundo_gancho": "La bola y el burro recorren el mapa y los países cambian de color (México se extiende hacia el sur)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "México-bola con el burro junto a Centroamérica"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Primer plano: la bola de México riendo con el burro"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "El mapa de Sudamérica pintado, la bola y el burro en Bolivia/Chile"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "sin texto (solo mapa)",
+  "animacion": "sin dato",
+  "subtitulos": "sin subtítulos visibles"
+ },
+ "color_y_luz": "Colores planos de mapa de estrategia (verde, azul, rojo, amarillo)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Mapa que se pinta por países",
+ "sonido": "sin dato",
+ "estilo_visual": "countryballs + mapa de juego de estrategia",
+ "mecanismo_humor": "lógica absurda + estereotipo (la canción conquista el continente)",
+ "jerga": "México / Latinoamérica",
+ "que_lo_hace_premium": [
+  "El mapa que se colorea es un progreso visible"
+ ],
+ "nota_calidad_visual_1_10": 4,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Mapa que se pinta",
+   "como_hacerlo_en_codigo": "SVG de regiones con fill que cambia por orden con interpolate de color y una bola que se desplaza encima"
+  }
+ ],
+ "idea_para_ALIGN": "Refuerza RADAR #3 (países-bola, 11 cuentas). Variante del mapa que se pinta: «Así se extendió el dólar por el mundo» o «qué moneda usan los países de América» con las monedas-bola recorriendo el mapa (H78). Diseño propio, sin banderas.",
+ "fecha_ficha": "2026-12-19"
+}

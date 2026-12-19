@@ -1,0 +1,67 @@
+{
+ "id": "gb01A2Krepw",
+ "url": "https://www.youtube.com/shorts/gb01A2Krepw",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Hay una empresa que vale más de 5 billones de dólares. Así se ve eso",
+ "canal": "Statlas en Español",
+ "vistas": 1168,
+ "ratio": 106.2,
+ "duracion_s": 21,
+ "formato": "motion en ventana: cabecera fija + viñeta central + pie",
+ "nicho": "empresas / escala de cifras",
+ "hook": {
+  "texto_y_visual_0_3s": "«Una empresa ya vale más de 5 billones. Así se ve eso» en cabecera fija; en la viñeta, la Tierra con torres de billetes que salen al espacio",
+  "tecnica": "cifra imposible convertida en objeto físico",
+  "por_que_engancha": "Una cifra que se lee cada día (billones) y que nadie se imagina; verla como torres hasta el espacio es la recompensa"
+ },
+ "segundo_gancho": "«No es un cero más… es otro planeta»: giro de escala con un planeta distinto",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "La Tierra con «5 torres de billetes hasta el espacio»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "La Tierra girando con las torres"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Planeta lila con anillo: «ES OTRO PLANETA»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "CTA a vídeo largo",
+  "hace_bucle": "sin dato",
+  "cta": "«Video completo en el canal»"
+ },
+ "tipografia": {
+  "estilo": "Sans negrita blanca + amarilla en cabecera; verde menta en la viñeta",
+  "animacion": "sin dato",
+  "subtitulos": "Pie fijo «No es un cero más…»"
+ },
+ "color_y_luz": "Azul casi negro, Tierra azul y verde, amarillo de acento",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Torres de billetes sobre el planeta",
+ "sonido": "sin dato",
+ "estilo_visual": "plantilla de ventana (cabecera, viñeta, pie) en azul marino",
+ "mecanismo_humor": "ninguno (asombro)",
+ "jerga": "neutro",
+ "que_lo_hace_premium": [
+  "Plantilla fija de 3 franjas: se lee el titular sin sonido",
+  "Una sola metáfora física para la cifra"
+ ],
+ "nota_calidad_visual_1_10": 5,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Torres que salen del planeta",
+   "como_hacerlo_en_codigo": "Rectángulos verdes que crecen en scaleY desde la superficie de un círculo que rota"
+  }
+ ],
+ "idea_para_ALIGN": "Para E-24 (valorar una empresa): «Tesla y SpaceX no se pusieron de acuerdo en 3,4 billones: así se ve esa cifra» con la plantilla de ventana (titular fijo arriba) y la escala física; RADAR #4.",
+ "fecha_ficha": "2026-12-19"
+}

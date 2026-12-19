@@ -1,0 +1,66 @@
+{
+ "id": "YUsIY7rVVvM",
+ "url": "https://www.youtube.com/shorts/YUsIY7rVVvM",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "😂¡Doña Alegría arruinando la Navidad desde antes del recalentado!",
+ "canal": "DRAMA DRONE",
+ "vistas": 23822,
+ "ratio": 7.1,
+ "duracion_s": 16,
+ "formato": "personajes realistas generados (vídeo IA) con una tía gritona fija de canal",
+ "nicho": "comedia familiar de Navidad",
+ "hook": {
+  "texto_y_visual_0_3s": "Doña Alegría, con vestido rojo y estola de piel, señala a cámara gritando junto al pavo",
+  "tecnica": "personaje fijo de serie que ya se conoce",
+  "por_que_engancha": "La tía mandona que arruina la cena: personaje recurrente del canal (un comentario la reconoce: «la de la mansión vip»)"
+ },
+ "segundo_gancho": "Toda la mesa mira mientras ella reparte platos con los brazos abiertos",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Doña Alegría gritando a un sobrino con plato"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Ella señalando la mesa con el dedo"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Plano general: la familia sentada y ella de pie con dos platos en alto"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "sin rótulos visibles",
+  "animacion": "sin dato",
+  "subtitulos": "sin subtítulos visibles"
+ },
+ "color_y_luz": "Luz cálida navideña, rojo y verde",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "ninguno",
+ "sonido": "sin dato",
+ "estilo_visual": "vídeo realista generado por IA",
+ "mecanismo_humor": "personaje tipo (la tía mandona) + exageración",
+ "jerga": "México",
+ "que_lo_hace_premium": [
+  "Personaje fijo reconocible con vestuario constante"
+ ],
+ "nota_calidad_visual_1_10": 5,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Personaje fijo de serie",
+   "como_hacerlo_en_codigo": "Mismo diseño, vestuario y muletilla en todos los capítulos; plano general final para el remate"
+  }
+ ],
+ "idea_para_ALIGN": "Confirma que el personaje fijo de tía funciona fuera (24 mil, r 7): la Tía Chuy en Nochebuena, por plantilla (H66) y en 2D: «La Tía Chuy reparte el recalentado… y cobra el tupper». Ojo: tope de serie (máx. 2 de 7).",
+ "fecha_ficha": "2026-12-19"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "jo6ZSVIcZCI",
+ "url": "https://www.youtube.com/shorts/jo6ZSVIcZCI",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Los 5 tipos de personas en una comida de Navidad de empresa",
+ "canal": "Cuéntame y Te Lo Cuento",
+ "vistas": 1334,
+ "ratio": 77.2,
+ "duracion_s": 64,
+ "formato": "2D de personajes cabezones con escenarios en 3D de bajo detalle",
+ "nicho": "comedia de oficina / cena de empresa",
+ "hook": {
+  "texto_y_visual_0_3s": "Un compañero con jersey navideño en la mesa de la cena de empresa: «los 5 tipos de personas»",
+  "tecnica": "tipos de personas (oficina)",
+  "por_que_engancha": "Todos tienen cena de empresa; reconocer al pelota o al comilón; pregunta si falta alguno"
+ },
+ "segundo_gancho": "Cada tipo con su escena; el pelota habla «de los objetivos del próximo» año",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Mesa de la cena: «de los objetivos del próximo»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Primer plano del pelota con boli en el bolsillo"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«¿CUÁL DE LOS 5 ERES TÚ? TE LEEMOS EN LOS COMENTARIOS» con los 5 personajes en fila"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Cuál de los 5 eres tú?»"
+ },
+ "tipografia": {
+  "estilo": "Sans negrita blanca y naranja en caja oscura",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulo con palabra clave en naranja"
+ },
+ "color_y_luz": "Ladrillo rojo cálido, colores planos",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "ninguno",
+ "sonido": "sin dato",
+ "estilo_visual": "2D cabezones sobre escenarios simples (tipo animación de serie web)",
+ "mecanismo_humor": "personaje tipo + identificación",
+ "jerga": "España (comida de empresa)",
+ "que_lo_hace_premium": [
+  "Cierre con los 5 personajes en fila: invita a elegir uno"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Fila final de personajes",
+   "como_hacerlo_en_codigo": "Los N personajes en fila con un número encima, entrando uno a uno con spring"
+  }
+ ],
+ "idea_para_ALIGN": "Para el personaje de oficina del bono (960, 3,8×): «Los 5 tipos en la cena de empresa cuando hablan del bono» y la fila final con «¿cuál eres?». Neutro.",
+ "fecha_ficha": "2026-12-19"
+}

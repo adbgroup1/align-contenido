@@ -1,0 +1,67 @@
+{
+ "id": "JgLMB2D6CY8",
+ "url": "https://www.youtube.com/shorts/JgLMB2D6CY8",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "¿Cuánto te toca de AGUINALDO? (y por qué se acaba en enero) 🎁",
+ "canal": "Capital Claro",
+ "vistas": 1225,
+ "ratio": 61.3,
+ "duracion_s": 68,
+ "formato": "motion plano con objetos con cara sobre crema (mismo canal que iK__eqT6vVk)",
+ "nicho": "finanzas personales / aguinaldo",
+ "hook": {
+  "texto_y_visual_0_3s": "«15 DÍAS DE SUELDO EXTRA ¿Y EN ENERO?» con un sobre con cara y el calendario «DICIEMBRE 20»",
+  "tecnica": "pregunta de bucle en el titular",
+  "por_que_engancha": "Cifra que todos esperan (15 días) + la amenaza conocida (enero) en la primera frase"
+ },
+ "segundo_gancho": "Diciembre se lo come: posadas, regalos, ofertas; el sobre llora",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Sobre con cara y lágrima entre piñata, regalos y «-50 %»: «diciembre: posadas, regalos, ofertas»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Calendario «20» y sobre sonriente"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Ventanilla «ASESORÍA GRATIS» de la PROFEDET"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Igual que iK__eqT6vVk: amarilla con contorno, píldoras",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra a palabra abajo"
+ },
+ "color_y_luz": "Crema, mostaza, coral y verde",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": "sin dato",
+ "estilo_visual": "2D plano de objetos con cara",
+ "mecanismo_humor": "personaje tipo (el sobre que llora)",
+ "jerga": "México (aguinaldo, PROFEDET)",
+ "que_lo_hace_premium": [
+  "Aviso «Ejemplo hipotético. Contenido educativo» al pie",
+  "Mismo sistema visual en todos los vídeos del canal"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Objeto que se emociona",
+   "como_hacerlo_en_codigo": "El sobre cambia de cara (sonríe → llora) con swap de ojos y una lágrima en spring"
+  }
+ ],
+ "idea_para_ALIGN": "P4 (como mucho 1–2 de 7): «El aguinaldo tiene cara y fecha de caducidad» narrado desde el sobre (personaje) que ve cómo se lo gastan en 12 días; cierre con contabilidad mental. Neutro: «el pago extra de diciembre» con México como ejemplo.",
+ "fecha_ficha": "2026-12-19"
+}

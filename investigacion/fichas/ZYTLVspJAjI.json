@@ -1,0 +1,68 @@
+{
+ "id": "ZYTLVspJAjI",
+ "url": "https://www.youtube.com/shorts/ZYTLVspJAjI",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Qué mide el valor de mercado: Tesla, Toyota y Nvidia #shorts #inversiones #marketcap #finanzas",
+ "canal": "Stockerfy",
+ "vistas": 1260,
+ "ratio": 114.5,
+ "duracion_s": 114,
+ "formato": "motion editorial oscuro con gráficos 3D isométricos y balanza",
+ "nicho": "inversión / valoración de empresas",
+ "hook": {
+  "texto_y_visual_0_3s": "Tesla vale casi 7 veces Toyota… aunque Toyota gana 8 veces más (abre con la comparación, según la descripción)",
+  "tecnica": "paradoja de valoración con dos marcas conocidas",
+  "por_que_engancha": "Choca con la intuición (la que más gana vale menos) y lo explica con «años de utilidad para pagar su precio»: Toyota 9,4 años, Tesla 522"
+ },
+ "segundo_gancho": "«Entonces, ¿qué mide el valor de mercado?» y un caso de caída: Nvidia −17 % en un día, −589 mil millones (27 ene 2025)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Bloques: «Años de utilidad para pagar su precio», Toyota 9,4 años frente a una escalera roja hasta 2035"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Balanza con el logo de Tesla: «Entonces, ¿qué mide el valor de mercado?»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«Nvidia, 27 de enero de 2025 · US$142,62 → US$118,42 · −17,0 % · −US$589 mil millones»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Serif editorial crema, cifras en rojo y verde",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulos en serif crema con la palabra en curso resaltada"
+ },
+ "color_y_luz": "Negro cálido con viñeteado, rojo y crema",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Bloques isométricos de años, balanza, losa roja de pérdida",
+ "sonido": "sin dato",
+ "estilo_visual": "editorial oscuro (serif + 3D isométrico)",
+ "mecanismo_humor": "ironía (la que gana menos vale más)",
+ "jerga": "neutro",
+ "que_lo_hace_premium": [
+  "Fechas y fuentes precisas en pantalla y descripción",
+  "Serif editorial: parece medio serio",
+  "Una métrica traducida a «años»"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Años para pagar el precio",
+   "como_hacerlo_en_codigo": "Dos pilas isométricas: altura = valor de mercado ÷ beneficio anual; contador de años bajo cada una"
+  }
+ ],
+ "idea_para_ALIGN": "E-24 y el PER de «v5 · 4»: «¿Cuántos años tardaría esta empresa en pagarse sola?» (el PER como años) con dos marcas reales y cifras de su informe anual con fecha; cierre «esto no es una recomendación de inversión». Narra Alain; pilas de años que crecen. Muy cerca de H73/H77.",
+ "fecha_ficha": "2026-12-19"
+}

@@ -110,6 +110,29 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 19 dic (Investigación, ronda nocturna: 25 fichas, 1 de Gemini y 24 de Claude con fotogramas)
+- **H79 · «Si hubieras invertido» con una regla que te hace perder:** un P1 de «1.000 $ hace N años» en el que el personaje sigue una
+  **regla prudente que todos creen que cumplirían** («vendo si cae a la mitad», «vendo cuando suba un 20 %», «espero a que baje») y un
+  **HUD doble arriba: «tu cuenta» contra «si aguantabas»**, que avanza por fechas hasta revelar que la regla perdió, con cierre «¿tú
+  habrías aguantado?», supera la mediana y saca más comentarios por 1.000 vistas que nuestro «si hubieras invertido» sin regla (W50-22,
+  S&P 500). **Fuera:** 11 cuentas con «1.000 $ hace 10 años» en 30 días; las que solo dan la cifra rinden r 7–19 (MarketStories ×4), la que
+  añade la regla y el dilema, **r 393** (Hold or Fold `QdlfZrE6a6s`, 93 s, fuente y fecha en pantalla), y siguen arriba las que meten
+  conflicto: Dejavu «3 caídas, 10 años» (`LzW7NYVduRo`), YieldReplay anclado a la caída del día (`JCiVHyenK-w`). **Probar:** con un índice
+  (S&P 500 2008–2018 o 2020; cierres públicos con fecha), narra Alain («yo me puse esta regla en 2008…» solo si es verdad; si no, un
+  personaje), 30–40 s, 8 piezas: el bucle es «¿y qué habría pasado si…?». **Legal:** pasado con fecha, «no garantiza nada», sin nombrar
+  qué comprar. RADAR #8.
+- **Refuerzo H57 (La Calcu, contador que cambia de unidad) con su variante a lo grande: «¿cuánto gana X mientras ves este vídeo?»:**
+  6 cuentas en español en 30 días con el contador atado al tiempo que miras (Todo en Perspectiva **r 200** `fP_FMFPjClU`, con la fuente
+  —resultados ante la SEC— en la descripción y equivalencias que escalan: 1 minuto = una casa; Cifras Locas r 65, Finanzas con Mateo r 40,
+  Top Dinero r 31, Explicado en 60 Segundos r 21, KarlTheDogg r 96) y el coste que sube por pieza (choque de F1 **66 mil, r 354**,
+  `NrEC9YCiVoQ`). Siguiente variación de La Calcu tras medir W51-09 y W52-05: **«¿Cuánto gana [empresa] mientras ves este video?» con el
+  giro «y con 1 acción, en este rato te tocaría…»** (dividendo real: unos céntimos, el remate). RADAR #2.
+- **Refuerzo H64 (progreso visible) y H72 (fábula del burlado) con «tipos de personas» (RADAR #5, nuevo):** 9 cuentas en 30 días con el
+  tipo nombrado antes del chiste y número o barra arriba (Gilbert Twins 88 mil; ¿Y si...? r 104 con barra «A · B · VS» y veredicto;
+  Remolom r 96 «comenta el número»; Cuéntame r 77). **Probar** «Tipos de personas cuando cobran el extra de diciembre» con chapas 1→5 y
+  el saldo sobre la cabeza; el 5.º, el que invierte, recibe la burla y gana en el remate. Métrica: comentarios por 1.000 vistas y % que
+  llega al final.
+
 ### Abiertas el 18 dic (Investigación, ronda nocturna: 25 fichas, 10 de Gemini y 15 de Claude con fotogramas)
 - **H78 · Las monedas-bola: personajes fijos con estereotipo que reaccionan a la noticia del día:** un P2/P1 de macro contado con
   **el peso, el dólar, el euro, el oro y el bitcoin como bolas con cara y manía fija** (el dólar presumido, el peso que aguanta, el

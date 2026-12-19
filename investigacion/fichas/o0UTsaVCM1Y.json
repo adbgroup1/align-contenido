@@ -1,0 +1,71 @@
+{
+ "id": "o0UTsaVCM1Y",
+ "url": "https://www.youtube.com/shorts/o0UTsaVCM1Y",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Inflation Explained With Hot Cocoa ☕💸 #shorts",
+ "canal": "Frostburg TV",
+ "vistas": 542,
+ "ratio": 90.3,
+ "duracion_s": 34,
+ "formato": "animación 2D de recortes con personajes infantiles, sátira",
+ "nicho": "economía / inflación con humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Rótulo «COCOA ECONOMICS · Prices may vary. Mostly up.» sobre un pueblo nevado con tres niños y un puesto «COCOA $12»",
+  "tecnica": "precio absurdo en un cartel desde el fotograma 0",
+  "por_que_engancha": "El precio de algo cotidiano se dispara y el cliente reacciona (la taza es un dedal): es la inflación y la reduflación que todos han vivido este año"
+ },
+ "segundo_gancho": "El cartel del precio y el tamaño de la taza cambian; luego aparecen comisiones encadenadas (según la descripción: snow fee, service fee, fee for fees)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Tres niños delante del puesto: «That's not a cup, that's a thimble!»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Dos niños: «Dude, Tommy's selling hot cocoa again!»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Vuelve el plano del puesto con «COCOA $12»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«What got more expensive for you this year? 👇» en la descripción"
+ },
+ "tipografia": {
+  "estilo": "Rótulo de cabecera fijo blanco y amarillo con contorno negro",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulos blancos con contorno, bajo los personajes"
+ },
+ "color_y_luz": "Cielo azul plano, nieve que cae, montañas grises",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Cartel de precio en el puesto",
+ "sonido": "sin dato",
+ "estilo_visual": "2D de recortes, plano fijo con cabecera de serie",
+ "mecanismo_humor": "exageración (taza-dedal, comisión de comisiones) + ironía",
+ "jerga": "ninguna (inglés)",
+ "que_lo_hace_premium": [
+  "Cabecera fija tipo serie con subtítulo irónico",
+  "El precio es un objeto del decorado"
+ ],
+ "nota_calidad_visual_1_10": 5,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Reduflación visible",
+   "como_hacerlo_en_codigo": "La taza escala de 1 a 0,15 con spring mientras el número del cartel sube con interpolate"
+  },
+  {
+   "tecnica": "Comisiones en cadena",
+   "como_hacerlo_en_codigo": "Etiquetas que caen una tras otra sobre el ticket con sonido de caja"
+  }
+ ],
+ "idea_para_ALIGN": "Para E-25 (los doce días de Navidad, +2,7 %): un puesto de ponche o chocolate con el precio que sube y la taza que encoge, y las comisiones que se apilan («cargo por servicio», «cargo por el cargo»): la inflación y la reduflación en 20 s, cierre «¿qué te subió más este año?». Diseño propio (nada de estética de serie de TV ajena).",
+ "fecha_ficha": "2026-12-19"
+}

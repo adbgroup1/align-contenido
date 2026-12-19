@@ -1,0 +1,67 @@
+{
+ "id": "QdlfZrE6a6s",
+ "url": "https://www.youtube.com/shorts/QdlfZrE6a6s",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "What if you bought $1,000 of Amazon 10 years ago? 📈",
+ "canal": "Hold or Fold",
+ "vistas": 1179,
+ "ratio": 393,
+ "duracion_s": 93,
+ "formato": "motion con personaje vóxel y HUD de cartera sobre escenas generadas",
+ "nicho": "inversión / «si hubieras invertido»",
+ "hook": {
+  "texto_y_visual_0_3s": "«What if you bought Amazon 10 years ago?» con un HUD: tiempo invertido, ciudad y fecha, «Your $1,000 → $2,362» y «If you'd held»",
+  "tecnica": "simulación con regla: vende si cae un 50 %",
+  "por_que_engancha": "Juego mental con una regla que todos creen que cumplirían (vender si cae a la mitad) y que les hace perder; la descripción pregunta «would you have held?»"
+ },
+ "segundo_gancho": "El reloj avanza y el personaje cambia de lugar y fecha (su cuarto en NY, dic 2022 → Times Square nov 2026); aparece «$7,283?»",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "HUD «6y 38d · $2,362 · If you'd held $2,098» con el personaje en su cuarto"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Plano aéreo nocturno de una ciudad con «$7,283?» enorme"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«10y 1d · $2,362 · If you'd held $6,329 · Cooling off −13 % from Aug 2026 high», el personaje sentado bajo la lluvia"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«Would you have held?» y «Not financial advice»"
+ },
+ "tipografia": {
+  "estilo": "Sans redondeada blanca con números azules grandes",
+  "animacion": "sin dato",
+  "subtitulos": "Sin subtítulos visibles: el HUD manda"
+ },
+ "color_y_luz": "Escenas nocturnas azules y rojas, neón",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "HUD de cartera con dos cifras: lo que tienes (vendiste) frente a lo que tendrías (si aguantabas)",
+ "sonido": "sin dato",
+ "estilo_visual": "personaje vóxel en escenas 3D generadas + HUD de juego",
+ "mecanismo_humor": "ironía (la regla prudente es la que pierde)",
+ "jerga": "ninguna (inglés)",
+ "que_lo_hace_premium": [
+  "Dos cifras en paralelo: lo que hiciste y lo que habría pasado",
+  "Fuente y fecha en pantalla («simulation using real AMZN prices») y en la descripción"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "HUD de cartera doble",
+   "como_hacerlo_en_codigo": "<Hud> con contador de días y dos cifras que crecen con interpolate sobre una serie de precios real; la de «si aguantabas» en amarillo"
+  }
+ ],
+ "idea_para_ALIGN": "RADAR #8/H72: «Te pusiste una regla sensata: vender si cae a la mitad» con un índice real (S&P 500 2008 o 2020, datos públicos con fecha) y el HUD doble (tu cuenta / si aguantabas). Narrado por Alain; cierre «¿tú habrías aguantado?». Legal: pasado con fecha, «no garantiza nada», sin nombrar qué comprar.",
+ "fecha_ficha": "2026-12-19"
+}

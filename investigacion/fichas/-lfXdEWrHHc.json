@@ -1,0 +1,67 @@
+{
+ "id": "-lfXdEWrHHc",
+ "url": "https://www.youtube.com/shorts/-lfXdEWrHHc",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Tipos de personas en Nochebuena 🎄 ¿Cuál eres tú?",
+ "canal": "Planes Remolom Latam",
+ "vistas": 868,
+ "ratio": 96.4,
+ "duracion_s": 33,
+ "formato": "fotos realistas en marco con número y rótulo («tipos de personas»)",
+ "nicho": "comedia de Navidad / familia (Colombia)",
+ "hook": {
+  "texto_y_visual_0_3s": "«1 El de los buñuelos: 8 novenas perdidas… llega justo a los buñuelos»",
+  "tecnica": "tipos de personas numerados con foto",
+  "por_que_engancha": "Identificación con la familia en Nochebuena; pide comentar el número y etiquetar al tío"
+ },
+ "segundo_gancho": "Cada tipo con su número: «5 El primo: prende la pólvora… y la mamá gritando», «6 Tu tío: la una de la mañana… bailando solo»",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "«5 El primo»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "«1 El de los buñuelos»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«6 Tu tío» con sello «SOLITO»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Cuál eres tú? Comenta el número 👇 Y etiqueta a tu tío»"
+ },
+ "tipografia": {
+  "estilo": "Sans negrita blanca con número en emoji-tecla; pie en píldora verde lima",
+  "animacion": "sin dato",
+  "subtitulos": "Dos líneas: arranque blanco + remate en píldora"
+ },
+ "color_y_luz": "Fotos cálidas sobre fondo desenfocado",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "ninguno",
+ "sonido": "sin dato",
+ "estilo_visual": "marco de foto sobre fondo desenfocado + emojis",
+ "mecanismo_humor": "personaje tipo + identificación",
+ "jerga": "Colombia (novenas, buñuelos, parche)",
+ "que_lo_hace_premium": [
+  "Remate en una píldora de color debajo de la frase",
+  "Número en cada tipo para comentar"
+ ],
+ "nota_calidad_visual_1_10": 5,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Frase + remate en píldora",
+   "como_hacerlo_en_codigo": "Frase blanca y, 0,6 s después, píldora verde con el remate que entra con spring"
+  }
+ ],
+ "idea_para_ALIGN": "CTA «comenta el número» para un «tipos de personas con el dinero en Año Nuevo» (numerados); que el número sea la respuesta en comentarios (H70 alternativa: etiquetar al tío).",
+ "fecha_ficha": "2026-12-19"
+}

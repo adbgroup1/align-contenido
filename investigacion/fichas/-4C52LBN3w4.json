@@ -1,0 +1,67 @@
+{
+ "id": "-4C52LBN3w4",
+ "url": "https://www.youtube.com/shorts/-4C52LBN3w4",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Tipos de personas en la CENA de Navidad 🎄 #navidad  #curiosidades #resumen #nostalgia",
+ "canal": "¿Y si...?",
+ "vistas": 1350,
+ "ratio": 104,
+ "duracion_s": 79,
+ "formato": "debate A contra B con viñetas dibujadas y barra de progreso arriba",
+ "nicho": "comedia de Navidad / familia",
+ "hook": {
+  "texto_y_visual_0_3s": "Barra de progreso arriba (A · B · VS) y «EQUIPO A: LLEGA TARDE»: «dijo “a las nueve” y aparece a las once»",
+  "tecnica": "duelo A contra B con veredicto anunciado",
+  "por_que_engancha": "Plantea un juicio entre dos tipos que todos tienen en la familia y promete un veredicto («¿quién es peor?»): bucle abierto hasta el final"
+ },
+ "segundo_gancho": "Equipo B (el que se duerme) y luego «EL VEREDICTO: B ES PEOR» con un juez y una balanza",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "«EQUIPO A: LLEGA TARDE · LOS SALUDOS»: beso, abrazo"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "«LAS ONCE» con la viñeta «A LAS 9…»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«EL VEREDICTO · B ES PEOR» con juez, mazo y balanza"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Tú eres del que llega tarde o del que se duerme?»"
+ },
+ "tipografia": {
+  "estilo": "Condensada neón (verde, rosa) con rótulo pequeño encima",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulo con palabra clave en amarillo"
+ },
+ "color_y_luz": "Fondo navideño desenfocado oscuro, neón verde y rosa",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Barra de progreso segmentada A/B/VS",
+ "sonido": "sin dato",
+ "estilo_visual": "viñeta dibujada (tarjeta) sobre fondo desenfocado + barra de progreso",
+ "mecanismo_humor": "exageración + juicio (veredicto)",
+ "jerga": "neutro latino",
+ "que_lo_hace_premium": [
+  "Barra de progreso A/B/VS: el espectador sabe que falta el veredicto",
+  "Tarjeta con borde blanco y ligera rotación"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Barra A/B/VS",
+   "como_hacerlo_en_codigo": "Tres segmentos arriba que se llenan por fases con interpolate; el del veredicto cambia de color al final"
+  }
+ ],
+ "idea_para_ALIGN": "Formato de duelo con veredicto para P1: «Equipo A: el que ahorra en el banco · Equipo B: el que mete todo en una sola acción · VEREDICTO» con la barra A/B/VS (H64) y el juez; RADAR #6 (dilema de dos opciones). Legal: concepto, sin recomendar.",
+ "fecha_ficha": "2026-12-19"
+}

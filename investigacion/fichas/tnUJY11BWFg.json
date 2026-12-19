@@ -1,0 +1,66 @@
+{
+ "id": "tnUJY11BWFg",
+ "url": "https://www.youtube.com/shorts/tnUJY11BWFg",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "¿Qué tienen en común los cromos de colección y los bonos?",
+ "canal": "El Club de los Inversores Vivos",
+ "vistas": 928,
+ "ratio": 30.9,
+ "duracion_s": 32,
+ "formato": "vídeo realista generado (dos personajes) con metáfora de cromos",
+ "nicho": "inversión / bonos",
+ "hook": {
+  "texto_y_visual_0_3s": "Dos hombres en una feria de cromos con un cromo en la mano: «¿Cómo funcionan los bonos? Utilizando el símil de los cromos»",
+  "tecnica": "metáfora de objeto coleccionable",
+  "por_que_engancha": "Un concepto aburrido (por qué baja el precio de un bono si suben los tipos) contado con algo que todos han cambiado de niños"
+ },
+ "segundo_gancho": "Cuando salen cromos nuevos mejores, el tuyo vale menos: igual que un bono viejo cuando salen bonos con más interés",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Uno enseña un cromo y el otro escucha en la feria"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Primer plano del cromo explicando"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Cartela «¿CÓMO FUNCIONAN LOS BONOS? UTILIZANDO EL SÍMIL DE LOS CROMOS»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Mayúsculas negras sobre caja blanca",
+  "animacion": "sin dato",
+  "subtitulos": "Rótulo central en bloque"
+ },
+ "color_y_luz": "Luz cálida de pabellón",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": "sin dato",
+ "estilo_visual": "vídeo realista generado (personas)",
+ "mecanismo_humor": "ninguno",
+ "jerga": "neutro (España)",
+ "que_lo_hace_premium": [
+  "La metáfora con un objeto tangible en la mano"
+ ],
+ "nota_calidad_visual_1_10": 5,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Cromo que pierde valor",
+   "como_hacerlo_en_codigo": "Carta 2D con su precio en una etiqueta que baja cuando entra una carta nueva «brillante» con más puntos"
+  }
+ ],
+ "idea_para_ALIGN": "E-26 (bonos con Japón): el bono como cromo/carta: tienes una carta que paga 1 %; sale una nueva que paga 3 %: ¿quién te compra la tuya y a qué precio? Dos personajes 2D en un mercadillo; la etiqueta de precio baja. Sin vídeo generado (no usamos modelos de vídeo).",
+ "fecha_ficha": "2026-12-19"
+}

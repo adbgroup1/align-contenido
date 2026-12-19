@@ -1,0 +1,67 @@
+{
+ "id": "NrEC9YCiVoQ",
+ "url": "https://www.youtube.com/shorts/NrEC9YCiVoQ",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "How Much Does an F1 Crash Cost? 🤯💰",
+ "canal": "F1 Simply Explained",
+ "vistas": 66472,
+ "ratio": 353.6,
+ "duracion_s": 19,
+ "formato": "3D realista de un coche con despiece y contador de daños",
+ "nicho": "deporte / cuánto cuesta",
+ "hook": {
+  "texto_y_visual_0_3s": "«THE COST OF AN F1 CRASH» con el coche chocando contra el muro en 3D",
+  "tecnica": "contador de coste que sube con cada pieza rota",
+  "por_que_engancha": "El choque es espectáculo y el contador convierte cada pieza en dinero: «Estimated damage» sube a 475.000 $ en 19 s"
+ },
+ "segundo_gancho": "Cada pieza se separa con su precio («FRONT SUSPENSION +$4,800») y el total sube",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Plano cerrado: pieza azul destacada, «ESTIMATED DAMAGE $279,800» y «FRONT SUSPENSION +$4,800»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Otra pieza con su precio"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Cenital del coche destrozado: «ESTIMATED DAMAGE $475,000»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«Which part surprised you the most?» en la descripción"
+ },
+ "tipografia": {
+  "estilo": "Condensada itálica: verde lima para el total, blanco y azul para la pieza",
+  "animacion": "sin dato",
+  "subtitulos": "Sin subtítulos: solo rótulos de cifra"
+ },
+ "color_y_luz": "Asfalto gris, piezas en azul eléctrico, cifras verde lima",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Contador total arriba + etiqueta de cada pieza con línea guía",
+ "sonido": "sin dato",
+ "estilo_visual": "3D realista (render) con piezas resaltadas en color",
+ "mecanismo_humor": "comentarios hacen el chiste (el piloto que siempre choca)",
+ "jerga": "ninguna (inglés)",
+ "que_lo_hace_premium": [
+  "Contador total fijo arriba que sube con cada pieza",
+  "Pieza resaltada en color plano sobre el render realista"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de daños por pieza",
+   "como_hacerlo_en_codigo": "Total en interpolate escalonado (+precio por pieza con spring) y etiqueta con línea guía que apunta a la pieza"
+  }
+ ],
+ "idea_para_ALIGN": "RADAR #4 (cifra a escala física) + La Calcu: «¿Cuánto cuesta…?» con contador que sube por pieza: el árbol de Navidad del Rockefeller, una boda, la cena de Nochebuena para 10 (cifras con fuente o rótulo ESTIMACIÓN). 2D con objetos que se desmontan y HUD arriba.",
+ "fecha_ficha": "2026-12-19"
+}

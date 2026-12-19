@@ -1,0 +1,67 @@
+{
+ "id": "NBiqf95Z-e0",
+ "url": "https://www.youtube.com/shorts/NBiqf95Z-e0",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Tipos de personas con la lotería de Navidad 🎟️😂",
+ "canal": "rafa",
+ "vistas": 1064,
+ "ratio": 12.7,
+ "duracion_s": 38,
+ "formato": "2D plano de personajes cabezones con chapas numeradas",
+ "nicho": "comedia de Navidad / lotería",
+ "hook": {
+  "texto_y_visual_0_3s": "«TIPOS DE PERSONAS CON LA LOTERÍA DE NAVIDAD» sobre telón rojo con tres personajes enseñando su décimo",
+  "tecnica": "tipos de personas con número en chapa",
+  "por_que_engancha": "Identificación con una costumbre de diciembre; cada tipo lleva número (progreso visible)"
+ },
+ "segundo_gancho": "Cada tipo con chapa numerada (4 · EL MILLONARIO) y bocadillo de lo que ya se gastó (casa y coche)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Chapa «4 EL MILLONARIO» con bocadillo de casa y coche"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Rótulo de serie con los tres personajes y sus décimos"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Rayos rojos: «LOTERÍA 00000» y los tres saltando"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Cuál eres tú?»"
+ },
+ "tipografia": {
+  "estilo": "Condensada blanca y amarilla con contorno; chapa redonda amarilla con número",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra suelta arriba («chalé»)"
+ },
+ "color_y_luz": "Rojo telón, amarillo, colores primarios",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Bocadillo con lo que se compraría",
+ "sonido": "sin dato",
+ "estilo_visual": "2D plano de personajes cabezones (estilo `collage`/`objetos`)",
+ "mecanismo_humor": "personaje tipo + exageración (se lo gasta antes de que salga)",
+ "jerga": "España",
+ "que_lo_hace_premium": [
+  "Chapa numerada por tipo: progreso visible (H64)",
+  "Bocadillo con iconos en vez de texto"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Chapa numerada",
+   "como_hacerlo_en_codigo": "Círculo amarillo con número + píldora de nombre que entran con spring, fijos arriba-izquierda mientras dura el tipo"
+  }
+ ],
+ "idea_para_ALIGN": "«Tipos de personas cuando les pagan el extra de diciembre» con chapas numeradas 1→5 y el saldo sobre la cabeza; el 5.º, el que lo invierte, recibe la burla y gana en el remate (H72 fábula del burlado). Neutro.",
+ "fecha_ficha": "2026-12-19"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "3u8cdgEf2jE",
+ "url": "https://www.youtube.com/shorts/3u8cdgEf2jE",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Cuando vas a Recursos Humanos por tu aguinaldo y se te acaba la paciencia. 😂🐒💸",
+ "canal": "Monkey Aventuras",
+ "vistas": 1278,
+ "ratio": 30.4,
+ "duracion_s": 10,
+ "formato": "animal realista generado (mono con corbata) en oficina, grito final",
+ "nicho": "comedia de oficina / aguinaldo",
+ "hook": {
+  "texto_y_visual_0_3s": "Un mono capuchino con camisa y gafete en una oficina, mirando a cámara",
+  "tecnica": "animal en papel humano + grito",
+  "por_que_engancha": "Meme de 10 s: la espera calmada que explota en «¡AH, MI AGUINALDOOOO!»; todos lo han sentido"
+ },
+ "segundo_gancho": "Primer plano gritando «AH,» y luego el grito completo",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Primer plano del mono gritando «AH,»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Plano medio sentado en la oficina, quieto"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Primer plano con los colmillos: «AH, ¡MI AGUINALDOOOOOOOO!»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "remate",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Ya te cayó o todavía estás rogando?»"
+ },
+ "tipografia": {
+  "estilo": "Subtítulo blanco centrado pequeño",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulo en mayúsculas al final"
+ },
+ "color_y_luz": "Oficina fluorescente fría",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "ninguno",
+ "sonido": "sin dato",
+ "estilo_visual": "animal realista generado por IA (vídeo)",
+ "mecanismo_humor": "exageración + remate visual",
+ "jerga": "México (aguinaldo, RRHH)",
+ "que_lo_hace_premium": [
+  "Contraste calma → explosión en 10 s"
+ ],
+ "nota_calidad_visual_1_10": 5,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Calma → grito",
+   "como_hacerlo_en_codigo": "Plano fijo 6 s con zoom lento, corte a primer plano con shake y escala 1.3 en el grito"
+  }
+ ],
+ "idea_para_ALIGN": "Patrón de 10 s calma→explosión para un personaje nuestro 2D (no usamos vídeo generado): el godín que espera el aguinaldo con calma… y el grito cuando ve el descuento del impuesto. Cortísimo, bucle al fotograma 0.",
+ "fecha_ficha": "2026-12-19"
+}

@@ -1,0 +1,127 @@
+{
+ "id": "Xo4J_HRkBxY",
+ "url": "https://www.youtube.com/shorts/Xo4J_HRkBxY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Espaguetis y Aguacates #countryballs #humor #shorts #polandball",
+ "canal": "Arerius",
+ "vistas": 903939,
+ "ratio": 20.8,
+ "duracion_s": 65,
+ "formato": "motion sin cara",
+ "nicho": "Entretenimiento / Humor geopolítico y gastronómico",
+ "hook": {
+  "texto_y_visual_0_3s": "México Countryball anuncia un tutorial para hacer espagueti.",
+  "tecnica": "Planteamiento directo de tutorial humorístico.",
+  "por_que_engancha": "Promesa de receta cómica con formato Countryball."
+ },
+ "segundo_gancho": "Italia interrumpe furioso tras romper la pasta en el segundo 16.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "México saluda y presenta el tutorial.",
+   "tecnica_visual": "Plano medio con texto animado."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 12,
+   "que_se_ve": "Pasos 1 y 2: agregar agua e hervir.",
+   "tecnica_visual": "Ilustraciones vectoriales sencillas sobre estufa."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 16,
+   "que_se_ve": "Paso 3: romper el espagueti.",
+   "tecnica_visual": "Animación de rotura con efecto sonoro."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 28,
+   "que_se_ve": "Italia confronta a México por el 'crimen'.",
+   "tecnica_visual": "Cortes rápidos y cambios de expresión."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 38,
+   "que_se_ve": "Italia corta un aguacate como venganza.",
+   "tecnica_visual": "Primer plano del aguacate cortándose."
+  },
+  {
+   "desde_s": 38,
+   "hasta_s": 51,
+   "que_se_ve": "México se enoja e Italia amenaza con la OTAN.",
+   "tecnica_visual": "Zoom in dramático y mapa geopolítico."
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 60,
+   "que_se_ve": "México se transforma en imperio intimidante.",
+   "tecnica_visual": "Cambio de diseño de personaje y sombreado lúgubre."
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 65,
+   "que_se_ve": "Italia se retira confundido.",
+   "tecnica_visual": "Plano estático con remate cómico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 2.3,
+  "comentario": "Cortes veloces adaptados a los diálogos humorísticos."
+ },
+ "momento_wow": {
+  "segundo": 51,
+  "que_pasa": "Transformación dramática de México a versión imperial con aura amenazante."
+ },
+ "cierre": {
+  "tipo": "Remate cómico",
+  "hace_bucle": false,
+  "cta": "Sin CTA"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada estilo cómic.",
+  "animacion": "Aparición emergente (pop-in).",
+  "subtitulos": "Texto flotante integrado para títulos de pasos."
+ },
+ "color_y_luz": "Colores planos y saturados basados en banderas sobre fondos de mapas.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in acelerado",
+  "Temblor de cámara (shake)"
+ ],
+ "efectos": [
+  "Rotura gráfica de objetos",
+  "Sombras dramáticas",
+  "Líneas de tensión"
+ ],
+ "graficos_y_datos": "Vectores 2D estilo Countryballs con expresiones faciales cambiantes.",
+ "sonido": {
+  "voz": "Text-to-speech modulado con acentos caricaturescos.",
+  "musica": "Tema alegre de tutorial que cambia a música de tensión/bélica.",
+  "efectos_sonido": [
+   "Crujido de pasta",
+   "Golpe dramático",
+   "Corte de cuchillo"
+  ],
+  "mezcla": "Efectos y voces al frente sobre la música de fondo."
+ },
+ "que_lo_hace_premium": [
+  "Expresividad de los personajes 2D",
+  "Excelente timing cómico",
+  "Uso efectivo del diseño de sonido"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de expresiones vectoriales",
+   "como_hacerlo_en_codigo": "Interpolar valores de posición y escala de SVG mediante `spring` o `interpolate` según el Frame actual."
+  },
+  {
+   "tecnica": "Temblor de pantalla (Screen Shake)",
+   "como_hacerlo_en_codigo": "Aplicar offset X/Y aleatorio con `Math.sin(frame)` dentro de la propiedad `transform` del contenedor."
+  }
+ ],
+ "idea_para_ALIGN": "Representar conceptos financieros opuestos (ej. ahorro tradicional vs. inversión) con personajes 2D interactuando de forma humorística."
+}

@@ -1,0 +1,67 @@
+{
+ "id": "7tGKr2bNmJU",
+ "url": "https://www.youtube.com/shorts/7tGKr2bNmJU",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Tu AGUINALDO NO es un regalo 💸 #shorts #datazooculto #oculto",
+ "canal": "Datazo Oculto",
+ "vistas": 1023,
+ "ratio": 36.5,
+ "duracion_s": 24,
+ "formato": "motion con mascota (alienígena en traje) y rótulos gigantes",
+ "nicho": "finanzas personales / aguinaldo y sesgos",
+ "hook": {
+  "texto_y_visual_0_3s": "«15 DÍAS DE TU SUELDO NO ES REGALO» sobre un regalo rojo y rayos verdes",
+  "tecnica": "negación de una creencia («no es un regalo»)",
+  "por_que_engancha": "Cambia cómo se ve algo que todos celebran; cita a un Nobel (Thaler, contabilidad mental) para explicar por qué se acaba"
+ },
+ "segundo_gancho": "«SE ACABA EN DÍAS ¿POR QUÉ?» con calendario de diciembre",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "«SE ACABA EN DÍAS ¿POR QUÉ?» con la mascota delante del calendario"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Regalo rojo y «15 DÍAS DE TU SUELDO NO ES REGALO»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«SUSCRÍBETE» con la mascota a contraluz"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "CTA de suscripción",
+  "hace_bucle": "sin dato",
+  "cta": "«¡Suscríbete!»"
+ },
+ "tipografia": {
+  "estilo": "Condensada amarilla y blanca gigante con contorno, sello rojo",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra a palabra amarilla abajo"
+ },
+ "color_y_luz": "Negro, verde y rojo navideño",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Calendario como prueba",
+ "sonido": "sin dato",
+ "estilo_visual": "mascota 2D + rótulos gigantes («datazo»)",
+ "mecanismo_humor": "ninguno",
+ "jerga": "neutro latino (México, Perú, España)",
+ "que_lo_hace_premium": [
+  "Rótulo gigante que ocupa media pantalla",
+  "Cita a un experto con año (Thaler 1985)"
+ ],
+ "nota_calidad_visual_1_10": 5,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Sello «NO ES REGALO»",
+   "como_hacerlo_en_codigo": "Rectángulo rojo rotado −8° que cae con scale 1.6→1 y un golpe de sonido"
+  }
+ ],
+ "idea_para_ALIGN": "Contabilidad mental (Thaler) es un concepto que no hemos contado: «El dinero de diciembre no es más barato que el de marzo» con dos billetes idénticos que el personaje trata distinto (uno con sombrero de fiesta). Neutro, sirve para todos los países.",
+ "fecha_ficha": "2026-12-19"
+}

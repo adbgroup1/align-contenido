@@ -156,6 +156,18 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
 - **La línea grosera citable** (OD1QQ6sOfvI, 156 mil, 3,9 % de likes): los comentarios top repiten el remate
   («Resumen: ALV»). Para nosotros, sin groserías fuertes: una línea final corta y citable.
 
+### Aprendido en la ronda del 19 dic, noche (25 fichas: 1 de Gemini, 24 con hoja de fotogramas)
+- **«Tipos de personas en…» con número y «¿cuál eres?»** (Planes Remolom `-lfXdEWrHHc` r 96, Colombia: «el de los buñuelos: 8 novenas
+  perdidas… llega justo a los buñuelos», «tu tío: la una de la mañana… bailando solo»; ¿Y si...? `-4C52LBN3w4` r 104: duelo «Equipo A:
+  llega tarde / Equipo B: se duerme / veredicto»; rafa `NBiqf95Z-e0`: «el millonario» que ya se gastó el Gordo). Mecanismo: **personaje
+  tipo + identificación**, remate en una píldora debajo de la frase. CTA que funciona: **«comenta el número y etiqueta a tu tío»**.
+- **El aguinaldo con humor:** «15 de diciembre: ¡soy millonario! / 2 de enero: ¿cómo que me quedan cuarenta y siete pesos?» (Mente de
+  Palito `L04zli6j71U`); el mono godín que espera en Recursos Humanos y explota «¡AH, MI AGUINALDOOOO!» en 10 s (`3u8cdgEf2jE`, r 30;
+  descripción: «¿ya te cayó o todavía estás rogando?»). «Ya cayó» es la expresión de la semana; en neutro: «ya llegó».
+- **Countryballs:** México-bola con el burrito sabanero (`B9QDYsmYp7s`, r 40; los comentarios discuten que la canción es venezolana) y
+  «espaguetis y aguacates» (`Xo4J_HRkBxY`, 904 mil, G): el choque de comidas nacionales y la escalada a «imperio» en el s 51.
+- **Personaje fijo de tía:** Doña Alegría (`YUsIY7rVVvM`, 24 mil): la tía mandona que grita en la cena; el público la reconoce entre vídeos.
+
 ### Aprendido en la ronda del 17 dic, noche (25 fichas, **las 25 vistas por Gemini**)
 - **La posada como sketch exprés de 16–19 s con giro irónico** (Historias Cúbicas, 3D tipo bloques, 3 vídeos de 72 a 161 mil:
   `RU_yBrd12Rs` «cobró 500 a todo el edificio… y se le olvidó pagar a ella», `56rFKxKIvkM` la tía que gana las sillas y el premio es

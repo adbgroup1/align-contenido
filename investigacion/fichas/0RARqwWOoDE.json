@@ -1,0 +1,67 @@
+{
+ "id": "0RARqwWOoDE",
+ "url": "https://www.youtube.com/shorts/0RARqwWOoDE",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "They use this math to buy your gold... 🤯 #gold #pawnshop #shorts",
+ "canal": "Rory Receip",
+ "vistas": 818,
+ "ratio": 818,
+ "duracion_s": 30,
+ "formato": "ilustración dibujada con cámara lenta sobre viñetas (explicador de negocio)",
+ "nicho": "negocios / cómo gana dinero X",
+ "hook": {
+  "texto_y_visual_0_3s": "«They use this math to buy your gold…»: la casa de empeño te paga menos que el oro que lleva tu anillo",
+  "tecnica": "paradoja de negocio + «te lo hacen a ti»",
+  "por_que_engancha": "Revela una cuenta escondida en algo que el espectador puede vivir (vender una joya); r 818 con 1 suscriptor"
+ },
+ "segundo_gancho": "El proceso paso a paso: prueba con ácido o probador electrónico, quilates (14 k, 18 k), peso y precio del oro fundido",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Dos viñetas: prueba con ácido y con probador electrónico"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "El prestamista con lupa y un cliente de traje: «14 karat, or 18 karat»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "El dueño en el mostrador «BUY · SELL · TRADE»: «less than the gold inside it.»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Sans blanca negrita centrada, 2 líneas",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulo de frase en el centro-abajo"
+ },
+ "color_y_luz": "Ilustración cálida sepia, fondo desenfocado de la misma viñeta",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": "sin dato",
+ "estilo_visual": "ilustración tipo cómic dibujado a mano (generada) con fondo desenfocado",
+ "mecanismo_humor": "ninguno (revelación)",
+ "jerga": "ninguna (inglés)",
+ "que_lo_hace_premium": [
+  "Viñeta nítida sobre su propio fondo desenfocado: llena el 9:16 sin recortar",
+  "Un único personaje recurrente (el prestamista)"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Viñeta sobre fondo desenfocado",
+   "como_hacerlo_en_codigo": "<Img> centrada al 100 % de ancho y la misma imagen detrás escalada 2× con blur(30px) y brillo 0,7; Ken Burns lento"
+  }
+ ],
+ "idea_para_ALIGN": "RADAR #1 (cómo gana dinero de verdad X): «¿Cuánto te pagan por tu oro y cuánto vale de verdad?» o «la casa de empeño por dentro»: quilates, peso, precio del oro del día (fuente y fecha) y el margen. 2D con un prestamista nuestro; sin decir «vende/compra oro».",
+ "fecha_ficha": "2026-12-19"
+}

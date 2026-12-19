@@ -1,0 +1,66 @@
+{
+ "id": "lH2mUaOdfXc",
+ "url": "https://www.youtube.com/shorts/lH2mUaOdfXc",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Si el bono te paga un 5 %, ¿para qué la bolsa? #Shorts",
+ "canal": "Jordi Capital",
+ "vistas": 1803,
+ "ratio": 48.7,
+ "duracion_s": 49,
+ "formato": "cabeza parlante con tarjetas de dato debajo (pantalla partida)",
+ "nicho": "inversión / bonos contra bolsa",
+ "hook": {
+  "texto_y_visual_0_3s": "«Si el gobierno americano te paga ≈5 % por prestarle tu dinero a 10 años, ¿para qué la bolsa?»",
+  "tecnica": "pregunta incómoda contra lo de siempre",
+  "por_que_engancha": "Cuestiona la idea de que la bolsa siempre gana y lo ata a la noticia (actas de la Fed)"
+ },
+ "segundo_gancho": "«Casi todos quieren subir los tipos» y «las tecnológicas viven de lo que esperan ganar en el futuro»",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Arriba la cara; abajo «Casi todos quieren subir los tipos»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Tarjeta verde «BONO DE EE. UU. A 10 AÑOS ≈5 % por prestarte tu dinero»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«Las tecnológicas viven de lo que esperan ganar en el futuro»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "CTA a vídeo largo",
+  "hace_bucle": "sin dato",
+  "cta": "Vídeo completo en el canal"
+ },
+ "tipografia": {
+  "estilo": "Sans negrita blanca, palabra clave en verde o rojo",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulo en mayúsculas en la línea de corte"
+ },
+ "color_y_luz": "Negro y luz cálida, tarjetas verdes",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Tarjeta de dato bajo la cara",
+ "sonido": "sin dato",
+ "estilo_visual": "pantalla partida: cara arriba, tarjeta de dato abajo",
+ "mecanismo_humor": "ninguno",
+ "jerga": "neutro (España)",
+ "que_lo_hace_premium": [
+  "Tarjeta de dato limpia que se entiende sin la cara"
+ ],
+ "nota_calidad_visual_1_10": 5,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Tarjeta de dato inferior",
+   "como_hacerlo_en_codigo": "Mitad inferior con <Tarjeta> que entra con slide; la mitad superior con Alain hablando"
+  }
+ ],
+ "idea_para_ALIGN": "Para Alain (H65): «Si un gobierno te paga 5 % sin riesgo, ¿para qué la bolsa?» con Alain arriba y la tarjeta abajo; respuesta: por qué suben los tipos y baja lo que vale el futuro (las tecnológicas). Concepto, sin recomendar.",
+ "fecha_ficha": "2026-12-19"
+}

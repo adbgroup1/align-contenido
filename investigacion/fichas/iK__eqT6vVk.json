@@ -1,0 +1,67 @@
+{
+ "id": "iK__eqT6vVk",
+ "url": "https://www.youtube.com/shorts/iK__eqT6vVk",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "¿Qué es un BONO? Le prestas al gobierno y te paga a ti 🏛️",
+ "canal": "Capital Claro",
+ "vistas": 1088,
+ "ratio": 54.4,
+ "duracion_s": 69,
+ "formato": "motion plano con objetos con cara sobre crema",
+ "nicho": "inversión / bonos",
+ "hook": {
+  "texto_y_visual_0_3s": "«PRÉSTALE AL GOBIERNO Y ÉL TE PAGA A TI»: un edificio de gobierno con cara recibe un billete con cara",
+  "tecnica": "inversión de roles (el gobierno te debe a ti)",
+  "por_que_engancha": "Da la vuelta a la relación de siempre con el gobierno (tú pagas impuestos) y lo vuelve personal"
+ },
+ "segundo_gancho": "La cuenta visible: pagas 9,34 $, te dan 10 $, «la diferencia = tu ganancia» +0,66; y un bono holandés de 1648 que aún paga",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Barras «pagas $9.34» / «te dan $10» con etiqueta «+$0.66»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Gobierno con cara y billete de 100"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Pergamino «1648» con monedas cayendo junto a un molino: «bonos que duran siglos»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Sans negrita amarilla con contorno; píldoras blancas con borde negro",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra a palabra, amarilla con contorno, abajo"
+ },
+ "color_y_luz": "Crema cálido, amarillo mostaza, verde y rojo coral",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "Barras comparadas con la diferencia en etiqueta",
+ "sonido": "sin dato",
+ "estilo_visual": "2D plano de objetos con cara (estilo `objetos`)",
+ "mecanismo_humor": "ninguno (curiosidad: el bono de 1648)",
+ "jerga": "neutro con ejemplo mexicano (Cetes)",
+ "que_lo_hace_premium": [
+  "Aviso legal fijo al pie: «Tasa de ejemplo. Contenido educativo»",
+  "Un dato histórico raro como bucle (el bono de 1648)"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "recetas_remotion": [
+  {
+   "tecnica": "Barra con la diferencia",
+   "como_hacerlo_en_codigo": "Dos barras que crecen con spring y un bloque verde que aparece encima de la segunda con su etiqueta"
+  }
+ ],
+ "idea_para_ALIGN": "E-26: el bono como préstamo al gobierno con cara, y el giro del bono holandés que sigue pagando desde 1648 (dato público; verificar fuente) como bucle abierto: «hay un bono que lleva 378 años pagando». Japón como cuerpo 2. Estilo `objetos` (saturado: esperar a medir) o `pizarra`.",
+ "fecha_ficha": "2026-12-19"
+}
