@@ -436,3 +436,5 @@
 | 29 nov | H9 / personaje | ESCALAR (indicio fuerte) | W49-04: 1.409 vistas (7,7× mediana 182,5), 18,5 s, 68,8 % pasa de 3 s; W49-03 293 vistas, 68,1 % |
 
 - **Decisiones 11 dic (hora de México):** W50-21 EXPRÉS (Fed/dólar, H61, caduca 14 dic) hoy 17:30; tomate verde movido de 19:30 a 21:30 (separar ≥4 h; H41/H42: 3 publicaciones hoy); W50-22 (Alain narra, H65, inversión) 12 dic 19:30; W51-05 (frutinovela PARTE 1, H53) 17 dic 13:30; W51-03 (POV contador, H51) 18 dic 13:30. Cola cubierta hasta el 18 dic.
+
+- **Decisiones 19 dic (hora de México):** W51-14 EXPRÉS (Secreto millonario, H43+H48+H61) 20 dic 08:00 (hora nueva, prueba H41; caduca el 21); W51-10 (H71) 22 dic 13:30; W51-08 (H64) 23 dic 13:30. Cola: 19 (13:30, 19:30), 20 (08:00, 13:30), 21, 22, 23 cubiertos. 24 dic: sin programar aún (reserva: W51-11, W52-04, W52-05).
