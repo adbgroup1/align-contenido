@@ -1,0 +1,115 @@
+{
+ "id": "FrMD3vcnkzo",
+ "url": "https://www.youtube.com/shorts/FrMD3vcnkzo",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Fondo indexado explicado en 30 segundos",
+ "canal": "El Sueldo de Nico",
+ "vistas": 753,
+ "ratio": 83.7,
+ "duracion_s": 36,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Con un solo producto puedes tener un trocito de 500 empresas a la vez",
+  "tecnica": "Promesa de alto valor y simplicidad inmediata",
+  "por_que_engancha": "Genera curiosidad sobre cómo invertir en muchas empresas de forma sencilla"
+ },
+ "segundo_gancho": "La tercera casi nadie te la cuenta",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Reloj de pared y texto superior, personaje animado frente al ordenador",
+   "tecnica_visual": "Zoom in rápido con texto destacado en color"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Pantalla con 3 números enumerados y el personaje explicando",
+   "tecnica_visual": "Listado numerado con animación escalonada"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 14,
+   "que_se_ve": "Paso 1: Copia un índice con checks verdes",
+   "tecnica_visual": "Checks animados de confirmación"
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 22,
+   "que_se_ve": "Paso 2: Comparativa de comisiones con bloques rojo y verde",
+   "tecnica_visual": "Gráfico comparativo de barras o tarjetas numéricas"
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 29,
+   "que_se_ve": "Paso 3: Caída en 2008 con porcentaje en rojo gigante",
+   "tecnica_visual": "Tipografía grande con datos de impacto negativo"
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 36,
+   "que_se_ve": "Llamada a la acción para comentar y logo final",
+   "tecnica_visual": "Aparición de check de éxito y tarjeta de cierre"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3,
+  "comentario": "Ritmo muy ágil con cambios visuales constantes y aparición dinámica de texto por palabra"
+ },
+ "momento_wow": {
+  "segundo": 24,
+  "que_pasa": "Aparición repentina del dato de caída del -37% en 2008 con color rojo intenso"
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción por comentario",
+  "hace_bucle": false,
+  "cta": "Comenta PLANTILLA y te paso mi resumen"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa, muy legible",
+  "animacion": "Aparición palabra por palabra con resaltado de color en términos clave",
+  "subtitulos": "Dinámicos centrados en la parte superior y central"
+ },
+ "color_y_luz": "Paleta oscura (negro/gris oscuro) con acentos en amarillo, verde y rojo para resaltar información",
+ "camara_y_transiciones": [
+  "Zooms in y out sutiles",
+  "Cortes directos sin transiciones complejas",
+  "Movimientos de cámara simulados en plano cenital frontal"
+ ],
+ "efectos": [
+  "Aparición de elementos UI estilo pantalla de ordenador",
+  "Sombras paralelas en textos",
+  "Iconos animados"
+ ],
+ "graficos_y_datos": "Comparativas visuales de porcentajes, listas de pasos con check y grandes números destacados",
+ "sonido": {
+  "voz": "Locución masculina dinámica, clara y cercana",
+  "musica": "Fondo instrumental lo-fi / corporativo suave",
+  "efectos_sonido": [
+   "Clics de interfaz",
+   "Bips de confirmación",
+   "Silbidos cortos"
+  ],
+  "mezcla": "Voz alta y clara sobre música y efectos equilibrados"
+ },
+ "que_lo_hace_premium": [
+  "Personaje 2D con branding propio (sudadera con logo)",
+  "Simulación fluida de interfaz web dentro del vídeo",
+  "Sincronización perfecta entre locución y animación de texto"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico resaltado por palabras",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() para calcular el índice activo de un array de palabras y cambiar su color de blanco a amarillo/naranja con interpolación CSS."
+  },
+  {
+   "tecnica": "Comparativa de tarjetas numéricas",
+   "como_hacerlo_en_codigo": "Crear componentes de tarjetas con spring() para la entrada escalonada y animar el cambio de color de fondo según el valor (rojo vs verde)."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en Remotion comparando el crecimiento histórico de un fondo indexado frente a una cuenta de ahorros tradicional usando gráficos de barras animados con React Spring."
+}

@@ -1,0 +1,67 @@
+{
+ "id": "PM5icnjq3kA",
+ "url": "https://www.youtube.com/shorts/PM5icnjq3kA",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "De dónde sale el aguinaldo y por qué se paga en diciembre",
+ "canal": "Nadie Te Lo Explicó",
+ "vistas": 1834,
+ "ratio": 19.5,
+ "duracion_s": 66,
+ "formato": "tarjetas oscuras de datos por país",
+ "nicho": "historia del dinero / aguinaldo",
+ "hook": {
+  "texto_y_visual_0_3s": "«De dónde sale el aguinaldo»: pregunta de origen",
+  "tecnica": "pregunta de origen de algo cotidiano",
+  "por_que_engancha": "Todos lo cobran y nadie sabe por qué existe"
+ },
+ "segundo_gancho": "«Brasil · 1962 · 13.º salario» en tarjeta grande",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "tarjeta verde BRASIL 1962 13.º salario"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "calendario de $ con hoja «EXTRA 13» y sello rojo «LEY»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "hoja DIC con caja, pavo y billete «VIAJE»"
+  }
+ ],
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "blanca gruesa, número dorado",
+  "animacion": "sin dato",
+  "subtitulos": "palabra a palabra arriba"
+ },
+ "color_y_luz": "fondo azul noche con estrellas",
+ "graficos_y_datos": "tarjetas por país, sello",
+ "estilo_visual": "iconos planos sobre fondo oscuro",
+ "mecanismo_humor": "ninguno",
+ "jerga": "neutro",
+ "que_lo_hace_premium": [
+  "Sello rojo «LEY» que golpea el calendario",
+  "Una tarjeta por país"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Sello que golpea",
+   "como_hacerlo_en_codigo": "Texto rojo con borde, rotado −12°, entra con escala 2→1 y un shake de 3 fotogramas"
+  }
+ ],
+ "idea_para_ALIGN": "«De dónde sale…» para P2 neutro: el origen de algo que todos cobran o pagan (la propina, el IVA, el interés) con tarjetas por país; el sello rojo como golpe de giro.",
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-19"
+}

@@ -1,0 +1,114 @@
+{
+ "id": "vcAeyL03Ss4",
+ "url": "https://www.youtube.com/shorts/vcAeyL03Ss4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.7-flash",
+ "titulo": "Te piden prestado en Navidad… ¿y en enero quién paga? 🎄 #Shorts",
+ "canal": "Kobra | Gestión de préstamos",
+ "vistas": 1239,
+ "ratio": 619.5,
+ "duracion_s": 44,
+ "formato": "otro",
+ "nicho": "Finanzas personales y gestión de cobros / préstamos entre particulares y pequeños negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje 3D animado celebrando la Navidad con gorro de Santa, texto flotante 'En diciembre ¿Me prestas?' y gente formándose para pedir dinero prestado.",
+  "tecnica": "Empatía con problema estacional / Situación cómica cotidiana",
+  "por_que_engancha": "Toca una situación universal y frustrante de fin de año en Latinoamérica: todo el mundo pide prestado y luego nadie paga en enero."
+ },
+ "segundo_gancho": "A los 0:04-0:06 cambia el calendario a enero tachado con cruces rojas ('Sin plata'), confrontando de golpe la consecuencia negativa antes de ofrecer soluciones.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "El personaje celebra Navidad y recibe solicitudes de dinero; en enero el escritorio está vacío y el calendario lleno de cruces rojas.",
+   "tecnica_visual": "Animación de personajes 3D estilo low-poly con animación de cruces rojas sobre calendario."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 15,
+   "que_se_ve": "El personaje acuerda la fecha de cobro para el aguinaldo (18 de diciembre), recibe el fajo de billetes, pero luego los deudores lo gastan en regalos.",
+   "tecnica_visual": "Círculo de acento animado sobre fecha del calendario y aparición de regalos 3D apilados."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 24,
+   "que_se_ve": "Muestra un smartphone recibiendo llamada de recordatorio para apartar el pago; luego el deudor excusándose con otra versión.",
+   "tecnica_visual": "Render 3D de smartphone con interfaz UI animada y cambio de estado anímico del personaje."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 32,
+   "que_se_ve": "Contrato firmado en papel 3D que disipa dudas, pero luego se satura de llamadas perdidas de múltiples deudores.",
+   "tecnica_visual": "Documento con trazado de firma vectorial y notificación de llamadas en bucle."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 44,
+   "que_se_ve": "Presentación de la app Kobra en pantalla de smartphone mostrando lista de deudores y estados de pago, finalizando con festejo y confeti.",
+   "tecnica_visual": "Mockup UI dinámico de lista de cobranza con badges de estado y partículas de confeti/nieve volumétrica."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 2.75,
+  "comentario": "Estructura narrativa en bucle problema-solución que se repite cuatro veces ('Tú, que eres inteligente... Pero...'), manteniendo un ritmo ágil y predictivo para enganchar al espectador hasta la solución definitiva."
+ },
+ "momento_wow": {
+  "segundo": 34,
+  "que_pasa": "La interfaz de la app Kobra se integra limpiamente en la mesa 3D mostrando los badges ordenados ('Al día', 'Se atrasó', 'Pagó hoy'), resolviendo visualmente el caos de las deudas."
+ },
+ "cierre": {
+  "tipo": "Resolución festiva con confeti y mensaje de celebración navideña",
+  "hace_bucle": false,
+  "cta": "Mención indirecta de marca 'Kobra' y dominio web kobrace.com en pantalla."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica moderna (similar a Montserrat / Inter) con badges redondeados (pills)",
+  "animacion": "Pop-in elástico con cambio dinámico de color en palabras clave",
+  "subtitulos": "Franjas superiores tipo barra de subtítulo con palabras clave resaltadas en negrita y tarjetas flotantes inferiores con etiquetas"
+ },
+ "color_y_luz": "Paleta festiva cálida-fría: verde pino de fondo, rojo navideño en gorro/acentos, madera cálida en mesa e iluminación difusa con partículas de nieve constante.",
+ "camara_y_transiciones": [
+  "Cortes directos entre planos generales y planos detalle (primeros planos a objetos sobre mesa)",
+  "Ligeros travellings y zooms lentos para dar dinamismo a la cámara fija 3D"
+ ],
+ "efectos": [
+  "Capa superpuesta de partículas de nieve cayendo en bucle",
+  "Partículas de confeti 3D al final",
+  "Glow suave en guirnaldas de luces del fondo"
+ ],
+ "graficos_y_datos": "Calendarios mensuales animados con marcas de verificación y cruces, interfaz de llamada entrante en smartphone y tabla UI de gestión de cobros con etiquetas de estado en verde y rojo.",
+ "sonido": {
+  "voz": "Locución profesional en español neutro/castellano, tono irónico, simpático y didáctico",
+  "musica": "Base acústica navideña ligera con cascabeles y piano suave de fondo",
+  "efectos_sonido": [
+   "Chime/campanilla de llamada",
+   "Ruido sordo al colocar billetes",
+   "Efecto de lápiz o sellado al firmar",
+   "Fanfarria festiva sutil con confeti"
+  ],
+  "mezcla": "Voz nítida y priorizada sobre la música de fondo que mantiene el ambiente festivo sin competir"
+ },
+ "que_lo_hace_premium": [
+  "Coherencia estética en modelado e iluminación 3D con texturas estilizadas limpias",
+  "Partículas de nieve atmosféricas en todo el vídeo que unifican el ambiente",
+  "Estructura retórica repetitiva con ritmo cómico ('Tú, que eres inteligente...') que crea expectativa",
+  "UI mockup perfectamente alineado en perspectiva con el teléfono 3D"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Calendario con tachado secuencial de días",
+   "como_hacerlo_en_codigo": "Crear un grid de 7 columnas mapeando los días del mes. Usar interpolate(frame, [start, end], [0, 1]) para revelar con strokeDasharray/strokeDashoffset un SVG de 'X' roja en cada celda con un desfase de frames stagger(3)."
+  },
+  {
+   "tecnica": "Badges de estado estilo UI (Al día / Se atrasó)",
+   "como_hacerlo_en_codigo": "Componente <Card> con layout flexbox. Para cada fila de cliente, animar translateY con spring({frame, fps, config: {damping: 12}}) y cambiar la propiedad background con interpolateColors según el status booleano."
+  },
+  {
+   "tecnica": "Partículas de nieve / confeti en canvas superpuesto",
+   "como_hacerlo_en_codigo": "Crear un array de partículas con posiciones aleatorias (x, y, speed, size). En cada frame de Remotion, calcular particle.y = (particle.initialY + frame * particle.speed) % height y renderizarlas en un <AbsoluteFill> con opacidad."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato problema-solución navideño a 'Los gastos fantasma de diciembre': mostrar cómo se evapora el sueldo entre regalos, cenas y suscripciones no canceladas, usando una barra de presupuesto que va decreciendo hasta que ALIGN automatiza el ahorro y el fondo de emergencia para no sufrir la 'cuesta de enero'."
+}

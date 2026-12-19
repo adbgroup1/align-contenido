@@ -1,0 +1,62 @@
+{
+ "id": "B080w8S7jlI",
+ "url": "https://www.youtube.com/shorts/B080w8S7jlI",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Lo humillaban por pobre, ¡pero escondía un secreto millonario! 😱 #shorts",
+ "canal": "Profe Manny",
+ "vistas": 3657,
+ "ratio": 62,
+ "duracion_s": 45,
+ "formato": "micronovela con imágenes realistas de IA",
+ "nicho": "drama / riqueza oculta",
+ "hook": {
+  "texto_y_visual_0_3s": "Patio de hacienda de noche, señores de traje señalan a un joven humilde",
+  "tecnica": "humillación de clase con giro prometido en el título",
+  "por_que_engancha": "El «escondía un secreto millonario» abre el bucle de la revancha"
+ },
+ "segundo_gancho": "primer plano del joven mirando a cámara",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "el joven cabizbajo ante la familia"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "el grupo y el señor que le habla"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "primer plano serio del joven"
+  }
+ ],
+ "cierre": {
+  "tipo": "continuará",
+  "hace_bucle": "sin dato",
+  "cta": "los comentarios piden la siguiente parte"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "noche cálida con guirnaldas",
+ "graficos_y_datos": "ninguno",
+ "estilo_visual": "imágenes realistas generadas con IA",
+ "mecanismo_humor": "ninguno (drama)",
+ "jerga": "sin dato",
+ "que_lo_hace_premium": [
+  "Revancha de clase",
+  "Final abierto"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "La revancha del humilde con dinero escondido (RADAR telenovela) en dibujo, no en IA realista; ojo con el «Parte N» (en Saturado salvo la frutinovela). Coincide en estética con el reality de hoy (hacienda).",
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-19"
+}

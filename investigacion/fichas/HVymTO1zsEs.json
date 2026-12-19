@@ -1,0 +1,102 @@
+{
+ "id": "HVymTO1zsEs",
+ "url": "https://www.youtube.com/shorts/HVymTO1zsEs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "MUY PRONTO EN NETFLIX, COMADRES 🤭🥳 | #paolitasuarez #lasperdidas #shorts",
+ "canal": "Paolita Suarez ShortsYT",
+ "vistas": 3706407,
+ "ratio": 106.2,
+ "duracion_s": 13,
+ "formato": "cara + gráficos",
+ "nicho": "Entretenimiento / Farándula",
+ "hook": {
+  "texto_y_visual_0_3s": "Creadora a cámara preguntando sobre su aparición en Netflix y mostrando la TV.",
+  "tecnica": "Pregunta intrigante + validación visual inmediata.",
+  "por_que_engancha": "Genera curiosidad sobre un logro personal inesperado."
+ },
+ "segundo_gancho": "Círculo rojo señalando el detalle en el menú de la TV.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 1,
+   "que_se_ve": "Creadora a cámara en formato selfie.",
+   "tecnica_visual": "Plano corto en mano."
+  },
+  {
+   "desde_s": 1,
+   "hasta_s": 4,
+   "que_se_ve": "Pantalla de TV navegando en Netflix.",
+   "tecnica_visual": "Grabación directa a pantalla."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Reproducción del tráiler con sticker de círculo rojo.",
+   "tecnica_visual": "Overlay gráfico de resaltado."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 10,
+   "que_se_ve": "Insert del tráiler oficial en HD.",
+   "tecnica_visual": "Corte a clip externo de alta calidad."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 13,
+   "que_se_ve": "Reacción final riendo a cámara.",
+   "tecnica_visual": "Cierre en plano medio."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 2.6,
+  "comentario": "Ágil, alterna rápidamente entre reacción casual y evidencia en vídeo."
+ },
+ "momento_wow": {
+  "segundo": 8,
+  "que_pasa": "Aparece la creadora en el clip promocional oficial de Netflix."
+ },
+ "cierre": {
+  "tipo": "Reacción humorística",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Texto blanco en caja roja redondeada superior.",
+  "animacion": "Estática fija.",
+  "subtitulos": "Sin subtítulos dinámicos."
+ },
+ "color_y_luz": "Iluminación natural/casera con contraste fuerte en el insert HD.",
+ "camara_y_transiciones": [
+  "Corte directo",
+  "Grabación en mano",
+  "Inserción de clip digital"
+ ],
+ "efectos": [
+  "Círculo rojo estático para enfocar la atención"
+ ],
+ "graficos_y_datos": "Encabezado promocional estático y señalador gráfico sobre la pantalla.",
+ "sonido": {
+  "voz": "Voz en off/directa de la creadora comentando alegremente.",
+  "musica": "Audio original del tráiler de Netflix.",
+  "efectos_sonido": [],
+  "mezcla": "Audio directo de ambiente combinado con corte limpio al audio del tráiler."
+ },
+ "que_lo_hace_premium": [
+  "Prueba visual directa",
+  "Inserción oportuna de clip HD que aporta credibilidad"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de resaltado circular",
+   "como_hacerlo_en_codigo": "Dibujar un `<svg>` con `<circle>` animando `strokeDashoffset` mediante `interpolate(frame, [0, 15], [max, 0])`."
+  },
+  {
+   "tecnica": "Intercalado de clips externos (B-roll/Prueba)",
+   "como_hacerlo_en_codigo": "Usar la etiqueta `<OffthreadVideo>` dentro de una `<Sequence>` para cambiar de la toma de cámara al clip en HD."
+  }
+ ],
+ "idea_para_ALIGN": "Un creador muestra una captura de pantalla de su app de finanzas, resalta una cifra con un gráfico dinámico y corta a un clip HD del mercado reaccionando."
+}

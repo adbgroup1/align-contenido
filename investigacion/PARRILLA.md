@@ -9,6 +9,9 @@ W52-03 y W51-13 **Programados**; W51-10, W51-11, W52-04 y W52-05 Aprobados; W51-
 siguen libres). Sin filas W53 ni W01 todavía. WebFetch no se ha usado: cifras de los resúmenes del buscador, con fuente.*
 
 **Cambios de hoy (19 dic):**
+- **E-X · exprés (sáb 19, Investigación de tarde) → W51-14:** «Secreto millonario» (Netflix México, estreno el 18 dic; 12 cofres, uno con
+  2 millones de pesos) cruzado con el fondo indexado (≈4 % de las acciones de EE. UU. hicieron toda la ganancia neta, 1926–2016;
+  Bessembinder 2018). P1 con ancla P2. Caduca el 21 dic (sirve hasta el 25). Decisiones: publicar este fin de semana.
 - **E-27 nuevo (sáb 26):** el jueves 17 dic Wall Street tuvo su **mejor día en semanas**: S&P 500 **+3,19 %** a
   7.196,60, Nasdaq +4,14 %, Dow +2,21 % (más de 1.000 puntos), y Nvidia **+11,9 %** en un día, dos días después de
   tocar su mínimo del año (−50 %). El ángulo no es Nvidia ni el S&P: es **por qué salirse «hasta que pase» sale caro**:

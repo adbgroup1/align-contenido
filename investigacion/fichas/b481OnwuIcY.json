@@ -1,0 +1,59 @@
+{
+ "id": "b481OnwuIcY",
+ "url": "https://www.youtube.com/shorts/b481OnwuIcY",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Qué es un fondo indexado explicado fácil 📊 #shorts",
+ "canal": "MenteEnCifras",
+ "vistas": 298,
+ "ratio": 99.3,
+ "duracion_s": 34,
+ "formato": "infografía de pasos numerados",
+ "nicho": "inversión / fondos indexados",
+ "hook": {
+  "texto_y_visual_0_3s": "«Qué es un fondo indexado explicado fácil»",
+  "tecnica": "definición",
+  "por_que_engancha": "Búsqueda de concepto (r alto por canal diminuto)"
+ },
+ "segundo_gancho": "«Cómo funciona» con 3 pasos",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "3 cajas: agrupar capital, comprar un índice completo, replicar la rentabilidad"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "igual, palabra «comportamiento global»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "bombilla «Educación financiera»"
+  }
+ ],
+ "cierre": {
+  "tipo": "marca",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "blanca con subrayado y palabra en amarillo",
+  "animacion": "sin dato",
+  "subtitulos": "debajo, palabra clave en color"
+ },
+ "color_y_luz": "azul noche",
+ "graficos_y_datos": "pasos 1-2-3 con iconos",
+ "estilo_visual": "infografía plana",
+ "mecanismo_humor": "ninguno",
+ "jerga": "neutro",
+ "que_lo_hace_premium": [],
+ "nota_calidad_visual_1_10": 4,
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Contraejemplo: la definición en 3 cajas no engancha (298 vistas). En W51-14 el concepto llega al final, como recompensa de una historia.",
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-19"
+}

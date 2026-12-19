@@ -1,0 +1,67 @@
+{
+ "id": "SOHmOi0g9ng",
+ "url": "https://www.youtube.com/shorts/SOHmOi0g9ng",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Tu paga extra de Navidad: decide antes de cobrarla #shorts",
+ "canal": "Ella hace números",
+ "vistas": 1256,
+ "ratio": 52.3,
+ "duracion_s": 28,
+ "formato": "teatrillo de papel recortado con calendario",
+ "nicho": "finanzas personales / paga extra (España)",
+ "hook": {
+  "texto_y_visual_0_3s": "Facturas y regalos de papel apilados: «y en todo lo que se había ido acumulando»",
+  "tecnica": "montón de gastos visible",
+  "por_que_engancha": "La paga extra que se va en regalos"
+ },
+ "segundo_gancho": "«DÍA 7» con calendario de 12 meses y +1 en junio y diciembre",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "facturas y regalos sobre el escenario, rótulo «PAGA DE DICIEMBRE»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "calendario ENE–DIC con «+1» en JUN y DIC; rótulo «2 PAGAS EXTRA · ART. 31»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«Es la meta, no el punto de partida» + «MIRA EL VÍDEO COMPLETO»"
+  }
+ ],
+ "cierre": {
+  "tipo": "CTA",
+  "hace_bucle": "sin dato",
+  "cta": "«Mira el vídeo completo» (enlace)"
+ },
+ "tipografia": {
+  "estilo": "negra con palabra en amarillo; etiquetas tipo cinta",
+  "animacion": "sin dato",
+  "subtitulos": "arriba, 2 líneas"
+ },
+ "color_y_luz": "pastel con suelo de madera de escenario",
+ "graficos_y_datos": "calendario de 12 casillas con +1",
+ "estilo_visual": "papel recortado sobre escenario",
+ "mecanismo_humor": "ninguno",
+ "jerga": "España",
+ "que_lo_hace_premium": [
+  "Escenario de teatro de papel",
+  "La ley citada en una cinta («ART. 31»)"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Calendario 12 casillas con +1",
+   "como_hacerlo_en_codigo": "Grid 4×3 de chips; los +1 entran con spring en dos casillas"
+  }
+ ],
+ "idea_para_ALIGN": "El calendario de 12 casillas con «+1» es un HUD de progreso (H64) para la cuesta de enero; el escenario de papel, un estilo que no tenemos.",
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-19"
+}
