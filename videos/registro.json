@@ -765,6 +765,18 @@
    "leccion": "si",
    "cta": "no",
    "fecha": "2026-12-19"
+  },
+  {
+   "id": "W52-09",
+   "estilo": "ticket",
+   "formato": "coste-por-pieza",
+   "cierre": "remate",
+   "pista": "tech-synthpop.mp3",
+   "tema": "general",
+   "materia": "finanzas",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-20"
   }
  ]
 }

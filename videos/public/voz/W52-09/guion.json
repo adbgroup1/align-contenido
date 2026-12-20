@@ -1,0 +1,40 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narradora"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[excited] Tu verdadero amor te regaló cincuenta y dos mil novecientos ochenta y tres dólares."
+  },
+  {
+   "id": "cancion",
+   "texto": "Es lo que cuestan los regalos de una canción navideña. Y lo que más subió te va a sorprender."
+  },
+  {
+   "id": "perdiz",
+   "texto": "Una perdiz, dos tórtolas, cinco anillos… [laughs] el tique ya no cabe."
+  },
+  {
+   "id": "pero",
+   "texto": "[mischievously] Pero lo que más subió no fue ningún regalo."
+  },
+  {
+   "id": "cosas",
+   "texto": "Los regalos que son cosas: uno coma seis por ciento más. Los que son personas: tres coma tres."
+  },
+  {
+   "id": "doce",
+   "texto": "Y el ganador del año llega el día doce."
+  },
+  {
+   "id": "tambores",
+   "texto": "Los doce tamborileros: ocho coma cuatro por ciento más caros. Las cosas se abaratan. Una hora de alguien, no."
+  },
+  {
+   "id": "cta",
+   "texto": "[playfully] Envíaselo a tu verdadero amor… antes de que te pase la cuenta."
+  }
+ ]
+}
