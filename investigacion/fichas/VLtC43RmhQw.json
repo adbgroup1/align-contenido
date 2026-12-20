@@ -1,0 +1,121 @@
+{
+ "id": "VLtC43RmhQw",
+ "url": "https://www.youtube.com/shorts/VLtC43RmhQw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Gastó $3.000 en Navidad con tarjeta y lo pagó 31 meses 😱 #finanzas #dinero #shorts",
+ "canal": "Exito y crecimiento",
+ "vistas": 1218,
+ "ratio": 58,
+ "duracion_s": 52,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Diego gastó 3.000 dólares en regalos de Navidad (cartel superior: SU NAVIDAD LE COSTÓ $4.650)",
+  "tecnica": "revelación de deuda inmediata y cifra grande",
+  "por_que_engancha": "Genera curiosidad instantánea sobre cómo un gasto navideño se multiplica en el tiempo."
+ },
+ "segundo_gancho": "La comparación con Sofía que ahorra mes a mes en efectivo y no tiene deudas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Personaje triste con tarjeta y luna de fondo",
+   "tecnica_visual": "Ilustración vectorial plana con texto superior e inferior resaltado"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Personaje llorando un año después con deudas acumuladas",
+   "tecnica_visual": "Cambio de expresión facial, lágrimas animadas y textos de deuda"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 15,
+   "que_se_ve": "Tienda con estantes de regalos y ofertas",
+   "tecnica_visual": "Panorámica lateral de estantería con iconos flotantes"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 23,
+   "que_se_ve": "Detalle de los gastos en móvil, consola y cena",
+   "tecnica_visual": "Iconos dinámicos con signos negativos y montos"
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 35,
+   "que_se_ve": "Cálculo de intereses y pagos mensuales prolongados",
+   "tecnica_visual": "Texto en pantalla con números grandes y cambio rápido de color"
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 44,
+   "que_se_ve": "Aparición de Sofía mostrando su alcancía",
+   "tecnica_visual": "Transición de personaje masculino a femenino con hucha rosa"
+  },
+  {
+   "desde_s": 44,
+   "hasta_s": 52,
+   "que_se_ve": "Pregunta final interactiva de elección entre Diego y Sofía",
+   "tecnica_visual": "Dos personajes juntos en la calle con llamada a la acción"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 3.7,
+  "comentario": "Ritmo muy ágil apoyado por cambios constantes de cifras y elementos flotantes."
+ },
+ "momento_wow": {
+  "segundo": 32,
+  "que_pasa": "Se revela que tras pagar 4.650 dólares, la deuda duró 31 meses debido a los intereses."
+ },
+ "cierre": {
+  "tipo": "pregunta abierta para comentarios",
+  "hace_bucle": false,
+  "cta": "Comenta si eres más como Diego o como Sofía"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa, estilo meme financiero",
+  "animacion": "Pop-in con escala y cambio de color en palabras clave",
+  "subtitulos": "Dinámicos centrados en la parte superior e inferior"
+ },
+ "color_y_luz": "Fondo oscuro con gradientes rojos y morados, elementos contrastados en amarillo y verde.",
+ "camara_y_transiciones": [
+  "Cortes directos sin transiciones complejas",
+  "Zoom in y zoom out en textos clave",
+  "Desplazamiento horizontal de escenarios"
+ ],
+ "efectos": [
+  "Lágrimas animadas",
+  "Signos de dólar flotantes",
+  "Burbujas de texto explicativas"
+ ],
+ "graficos_y_datos": "Uso intensivo de números rojos para deudas y verdes para ahorros.",
+ "sonido": {
+  "voz": "Locución masculina clara, rápida y narrativa",
+  "musica": "Beat lo-fi de fondo con tensión sutil",
+  "efectos_sonido": [
+   "Clicks de caja registradora",
+   "Sonidos de monedas",
+   "Alertas breves"
+  ],
+  "mezcla": "Voz alta y clara por encima de la música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Animación vectorial limpia y coherente",
+  "Sincronización perfecta entre datos numéricos y locución",
+  "Estructura narrativa clara de contraste (Diego vs Sofía)"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contadores numéricos animados con cambio de color",
+   "como_hacerlo_en_codigo": "Usar interpolate y spring de Remotion para animar el valor de la deuda de 0 a 3000 con cambio condicional a color rojo cuando suba."
+  },
+  {
+   "tecnica": "Iconos flotantes con rebote (dinero, tarjeta, regalos)",
+   "como_hacerlo_en_codigo": "Aplicar Math.sin() combinado con useCurrentFrame() para crear un movimiento flotante orgánico en los elementos SVG."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video similar en Remotion comparando el coste real de financiar un viaje de verano frente a ahorrar con meses de antelación."
+}

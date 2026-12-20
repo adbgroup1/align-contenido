@@ -1,0 +1,82 @@
+{
+ "id": "6Cg_9rbDPo8",
+ "url": "https://www.youtube.com/shorts/6Cg_9rbDPo8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Papá Noel aporrea tu puerta: «¡No operes!» 🎅 #shorts",
+ "canal": "FondeoReal · Prop firms con datos",
+ "vistas": 4060,
+ "ratio": 46.7,
+ "duracion_s": 8,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Papá Noel llamando a la puerta desesperado bajo la nieve con luces navideñas en el marco.",
+  "tecnica": "Disrupción visual con personaje icónico y humor en segundos iniciales",
+  "por_que_engancha": "Genera curiosidad inmediata y arranca una sonrisa por la situación absurda."
+ },
+ "segundo_gancho": "La frase 'Vas a meter otra operación, lo sé' conecta directamente con la ludopatía o el trading impulsivo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "Plano medio de Papá Noel tocando fuertemente una puerta con nieve cayendo y efectos de mirilla redonda.",
+   "tecnica_visual": "Mascara circular simulando mirilla, nieve overlay y subtítulos dinámicos de alto contraste."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 1,
+  "segundos_por_plano_medio": 8,
+  "comentario": "Plano secuencia estático pero con mucha acción interna y sonido envolvente."
+ },
+ "momento_wow": {
+  "segundo": 2,
+  "que_pasa": "Los golpes sincronizados con el audio crean urgencia y comedia."
+ },
+ "cierre": {
+  "tipo": "abrupto",
+  "hace_bucle": true,
+  "cta": "ninguna directa"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde negro y resaltado en verde.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Dinámicos, centrados abajo."
+ },
+ "color_y_luz": "Rojo vibrante del traje, contraste frío de la nieve y luces multicolor cálidas en el marco.",
+ "camara_y_transiciones": [
+  "Efecto mirilla (ojo de pez)",
+  "Corte directo al inicio del bucle"
+ ],
+ "efectos": [
+  "Nieve cayendo",
+  "Efecto de golpes en puerta"
+ ],
+ "graficos_y_datos": "Ninguno, puramente narrativo",
+ "sonido": {
+  "voz": "Voz grave, urgente y desesperada de Papá Noel",
+  "musica": "Ambiente invernal y sutil tensión",
+  "efectos_sonido": [
+   "Golpes en madera",
+   "Sonido de ventisca"
+  ],
+  "mezcla": "Efectos y voz en primer plano absoluto sobre ambiente navideño"
+ },
+ "que_lo_hace_premium": [
+  "Calidad de disfraz y caracterización",
+  "Iluminación realista con nieve cayendo",
+  "Sincronización perfecta entre audio y subtítulos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto mirilla circular con viñeta negra",
+   "como_hacerlo_en_codigo": "Usar un div contenedor con border-radius 50% y box-shadow inset para oscurecer los bordes."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Calcular el tiempo actual de Remotion y renderizar únicamente la palabra activa aplicando escala o color verde."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una intro con un bróker animado en Remotion recibiendo llamadas desesperadas de Papá Noel por perder dinero en opciones binarias."
+}

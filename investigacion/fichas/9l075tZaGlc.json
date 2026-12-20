@@ -1,0 +1,103 @@
+{
+ "id": "9l075tZaGlc",
+ "url": "https://www.youtube.com/shorts/9l075tZaGlc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Sebastián se gastó el aguinaldo… ¡antes de cobrarlo! 😂 #Shorts",
+ "canal": "No Seas Sebastián",
+ "vistas": 1464,
+ "ratio": 56.3,
+ "duracion_s": 21,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande '¡YA SE GASTÓ EL AGUINALDO!' sobre un personaje caricaturizado con cara de sorpresa y billetera vacía.",
+  "tecnica": "Contraste emocional y urgencia.",
+  "por_que_engancha": "Utiliza un punto de dolor común (quedarse sin dinero en Navidad) con una representación visual exagerada y cómica que genera empatía inmediata."
+ },
+ "segundo_gancho": "La comparación directa entre el personaje irresponsable y el responsable (Alex) a los 9 segundos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Sebastián con billetera vacía y cara de sorpresa.",
+   "tecnica_visual": "Zoom in dinámico."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 9,
+   "que_se_ve": "Montaje rápido de gastos: compras, regalos, fiesta, TV nueva.",
+   "tecnica_visual": "Cortes rápidos al ritmo de la música."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 14,
+   "que_se_ve": "Alex organizando finanzas, pagando deudas e invirtiendo.",
+   "tecnica_visual": "Transición suave con cambio de paleta de colores a tonos más serios/profesionales."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 21,
+   "que_se_ve": "Comparativa final de ambos personajes y logo de cierre.",
+   "tecnica_visual": "Composición dividida."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 2.6,
+  "comentario": "El ritmo es frenético al principio para captar atención y se vuelve más pausado al introducir la solución financiera."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "El cambio de tono visual y narrativo al pasar de la irresponsabilidad de Sebastián a la calma y orden de Alex."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción directa",
+  "hace_bucle": true,
+  "cta": "Suscríbete y no seas Sebastián"
+ },
+ "tipografia": {
+  "estilo": "Bold, sans-serif, estilo cómic/meme con borde grueso.",
+  "animacion": "Aparición con rebote (bounce) y cambios de color según la emoción.",
+  "subtitulos": "Presentes en todo el video, resaltando palabras clave en amarillo."
+ },
+ "color_y_luz": "Saturado y cálido (temática navideña) con alto contraste para resaltar los personajes.",
+ "camara_y_transiciones": [
+  "Zoom in/out constante",
+  "Cortes directos",
+  "Desplazamiento lateral para comparar personajes"
+ ],
+ "efectos": [
+  "Sonidos de caja registradora",
+  "Efectos de sonido tipo caricatura (pop, ding)",
+  "Brillos en las monedas"
+ ],
+ "graficos_y_datos": "Gráfico de barras ascendente simple para representar la inversión.",
+ "sonido": {
+  "voz": "Locución enérgica, rápida y con tono humorístico.",
+  "musica": "Upbeat, estilo navideño moderno con ritmo marcado.",
+  "efectos_sonido": [
+   "Caja registradora",
+   "Sonido de monedas",
+   "Efectos de transición tipo 'whoosh'"
+  ],
+  "mezcla": "La voz está al frente, música de fondo con ducking automático."
+ },
+ "que_lo_hace_premium": [
+  "Calidad de la ilustración estilo Pixar",
+  "Sincronización perfecta entre audio y cortes visuales",
+  "Narrativa clara de problema-solución"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de texto con rebote",
+   "como_hacerlo_en_codigo": "Usar 'spring' para el valor de 'scale' en el componente de texto."
+  },
+  {
+   "tecnica": "Cambio de estado visual",
+   "como_hacerlo_en_codigo": "Usar 'interpolate' para cambiar la opacidad y los filtros de color entre dos escenas."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de 'No seas [Nombre]' donde cada video ilustre un error financiero común con un personaje arquetípico diferente."
+}

@@ -1,0 +1,121 @@
+{
+ "id": "-ODMp0V_pbg",
+ "url": "https://www.youtube.com/shorts/-ODMp0V_pbg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El hombre nuclear costó $6 MILLONES… ¿cuánto PESAN en billetes? 🤯",
+ "canal": "Números Que Impactan",
+ "vistas": 571,
+ "ratio": 30.1,
+ "duracion_s": 38,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y cultura pop",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta directa sobre cuánto pesan 6 millones en billetes con animación de billetes cayendo y cinta transportadora",
+  "tecnica": "Curiosidad por escala física de una cifra icónica",
+  "por_que_engancha": "Contrasta un concepto abstracto (millones) con algo tangible y pesado (kilos) usando una referencia muy conocida (El hombre nuclear)"
+ },
+ "segundo_gancho": "La inflación y el poder de compra actual vs 1973 (min 0:21)",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Título y cinta con billetes cayendo sobre báscula",
+   "tecnica_visual": "3D motion con cámara cenital y contadores numéricos"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Foto de Lee Majors en blanco y negro con datos de su fallecimiento",
+   "tecnica_visual": "Zoom lento en foto con texto superpuesto"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 16,
+   "que_se_ve": "Cuerpo biónico sobre mesa de operaciones futurista",
+   "tecnica_visual": "Render 3D fotorrealista estilo laboratorio"
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 21,
+   "que_se_ve": "Pila gigante de billetes con medidor de altura",
+   "tecnica_visual": "Gráfico de barras apiladas con animación ascendente"
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 27,
+   "que_se_ve": "Comparativa temporal de billetes y cifras de inflación",
+   "tecnica_visual": "Rodillo estilo máquina tragaperras para los años y columnas comparativas"
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 33,
+   "que_se_ve": "Báscula subiendo rápidamente hasta 440 kilos",
+   "tecnica_visual": "Dial de velocímetro acelerando en sincronía con voz"
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 38,
+   "que_se_ve": "Gráfica de barras final comparando 1973 con hoy",
+   "tecnica_visual": "Gráfica de barras 3D con llamada a la acción"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 4.75,
+  "comentario": "Ritmo constante impulsado por la acumulación visual de datos y la velocidad de la báscula"
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "La aguja de la báscula se dispara de 60 a 440 kilos mientras los billetes se apilan masivamente"
+ },
+ "cierre": {
+  "tipo": "pregunta interactiva para comentarios",
+  "hace_bucle": false,
+  "cta": "Comenta abajo cuántos kilos cargarías"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de alto impacto",
+  "animacion": "Pop-in y resalta palabras clave en amarillo",
+  "subtitulos": "Dinámicos centrados palabra por palabra"
+ },
+ "color_y_luz": "Fondo oscuro texturizado con acentos en amarillo brillante y verde dólar",
+ "camara_y_transiciones": [
+  "Cámara cenital en rotación suave",
+  "Zooms in rápidos hacia elementos clave",
+  "Transiciones por corte directo sincronizado con la locución"
+ ],
+ "efectos": [
+  "Brillos estelares",
+  "Partículas flotantes",
+  "Efecto de conteo numérico rápido"
+ ],
+ "graficos_y_datos": "Báscula analógica animada, gráfico de barras apiladas, rodillos de fecha tipo slot machine",
+ "sonido": {
+  "voz": "Locución masculina profunda, cercana a tráiler cinematográfico",
+  "musica": "Beat electrónico oscuro con tensión creciente",
+  "efectos_sonido": [
+   "Whooshes en transiciones",
+   "Clicks mecánicos de contadores",
+   "Golpes secos de bajo en momentos clave"
+  ],
+  "mezcla": "Voz muy presente sobre música comprimida con sidechain"
+ },
+ "que_lo_hace_premium": [
+  "Renders 3D consistentes de billetes y laboratorio",
+  "Sincronización milimétrica entre la aguja de la báscula y los datos",
+  "Paleta de color muy cuidada con jerarquía clara de amarillo y verde"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador numérico acelerado con agrupa-báscula",
+   "como_hacerlo_en_codigo": "Usa interpolate() en Remotion para mapear el progreso temporal de 0 a 440 y muéstralo en un componente SVG circular animado."
+  },
+  {
+   "tecnica": "Rodillo de fecha tipo slot machine",
+   "como_hacerlo_en_codigo": "Crea una secuencia vertical de números con spring() y translateY para simular el cambio de año de 1973 a 2026."
+  }
+ ],
+ "idea_para_ALIGN": "Hacer un vídeo en Remotion comparando cuánto pesarían los ahorros de una persona promedio actual frente a la fortuna de personajes históricos o ficticios."
+}

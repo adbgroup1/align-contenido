@@ -120,6 +120,7 @@ en inglés, ninguno en español: hueco para E-27). **Baja:** #9 «¿es negocio v
   automático) · «Te quedan 200 para la quincena y tu amigo dice “¿pedimos sushi?”» (enero) con la tarjeta RECHAZADA como wow.
 - **¿Probado?** W51-04 aguinaldo con la familia (sin dato claro); Tía Chuy (2.649, 1.655, 1.843; saturada como continuación). La tía que
   pregunta cuánto ganas, **no**.
+- **Tarde 20 dic (G):** Claves de Dinero [TwBeOdoiSfk](https://www.youtube.com/shorts/TwBeOdoiSfk) «yo pidiéndole a mi mamá ropa pa'l 24» con gatos actuando el meme, **206 mil con 356 suscriptores (r 579)**, 14 s: frase amarilla arriba + situación de dinero de casa en Navidad, sin cifra. Refuerza la variante familia/mamá; para ALIGN, personaje animal con la frase arriba (no avatares IA).
 
 ## 5 · Historias de bolsa, «si hubieras invertido» y «perderse los mejores días»: una regla prudente que te hace perder · SUBE
 
@@ -191,6 +192,7 @@ en inglés, ninguno en español: hueco para E-27). **Baja:** #9 «¿es negocio v
   cierre «mándaselo» (H70) · **«¿Cuánto tendrías hoy si hubieras invertido 100 $ al mes desde el año en que naciste?»** (lámina o reel de 15 s
   con una fila por año, S&P 500 con fuente; se busca su año y comenta) · «Tipos de personas cuando cobran el extra de diciembre».
 - **¿Probado?** No.
+- **Tarde 20 dic (G):** Kuriox [2GzuEydrNPk](https://www.youtube.com/shorts/2GzuEydrNPk) «tipos de personas en el estreno de Avengers: Doomsday» **397 mil (r 616)**: el patrón pegado al estreno de la semana. Para ALIGN: «tipos de personas cuando cae la bolsa» o «…cuando llega el aguinaldo», con etiqueta encima de cada uno.
 
 ## 9 · «¿Es negocio vender…?»: la cuenta de un negocio de calle en una libreta, con el giro del margen · BAJA
 

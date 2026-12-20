@@ -1,0 +1,92 @@
+{
+ "id": "TwBeOdoiSfk",
+ "url": "https://www.youtube.com/shorts/TwBeOdoiSfk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Yo pidiéndole a mi mamá ropa pa'l 24 😭🎄 (meme de gatos) #shorts #gatos",
+ "canal": "Claves de Dinero.",
+ "vistas": 206139,
+ "ratio": 579,
+ "duracion_s": 14,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y ahorro",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto superior amarillo 'Yo pidiéndole a mi mamá ropa pa'l 24' sobre un gato con rulos y bata rosa hablándole a un gato naranja junto al árbol de navidad",
+  "tecnica": "Identificación inmediata con una situación cultural común (ahorrar en ropa navideña)",
+  "por_que_engancha": "Combina animales parlantes graciosos en IA con un dilema financiero universal de época festiva"
+ },
+ "segundo_gancho": "La propuesta humorística de reutilizar la ropa de primera comunión en lugar de comprar nueva",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Gato con rulos hablando con expresión seria y gato naranja pidiendo ropa",
+   "tecnica_visual": "Filtro de IA talking avatar sobre gatos reales en sala navideña"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 11,
+   "que_se_ve": "Gato con rulos responde que se ponga la de primera comunión",
+   "tecnica_visual": "Primer plano de gata hablando con subtítulos automáticos enérgicos"
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 14,
+   "que_se_ve": "Gato naranja de pie vestido con traje blanco de primera comunión y moño",
+   "tecnica_visual": "Cambio brusco de vestuario generado por IA con texto en mayúsculas"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 4.5,
+  "comentario": "Ritmo dinámico guiado por el diálogo cómico y el cambio visual final"
+ },
+ "momento_wow": {
+  "segundo": 11,
+  "que_pasa": "El gato aparece de pie vistiendo un traje formal de primera comunión que le queda ajustado"
+ },
+ "cierre": {
+  "tipo": "Remate humorístico",
+  "hace_bucle": false,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif con bordes negros para máxima legibilidad",
+  "animacion": "Aparición palabra por palabra sincronizada con el audio",
+  "subtitulos": "Dinámicos, resaltando palabras clave en amarillo y blanco"
+ },
+ "color_y_luz": "Ambiente cálido navideño con luces de árbol bokeh de fondo",
+ "camara_y_transiciones": [
+  "Corte directo entre planos estáticos de los gatos",
+  "Zoom in sutil de énfasis"
+ ],
+ "efectos": [
+  "Efecto de boca parlante generada por IA en animales"
+ ],
+ "graficos_y_datos": "Texto superior fijo contextualizador",
+ "sonido": {
+  "voz": "Doblaje exagerado y cómico con acento latinoamericano",
+  "musica": "Música navideña suave de fondo",
+  "efectos_sonido": [
+   "Sonidos sutiles de diálogo"
+  ],
+  "mezcla": "Voces nítidas al frente sobre música ambiental baja"
+ },
+ "que_lo_hace_premium": [
+  "Uso impecable de animación de animales con IA hiperrealista",
+  "Sincronización labial perfecta",
+  "Humor financiero relatable"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado",
+   "como_hacerlo_en_codigo": "Usar un array de timestamps con Remotion y Spring para escalar cada palabra al ser pronunciada con fill text amarillo."
+  },
+  {
+   "tecnica": "Banner superior contextual persistente",
+   "como_hacerlo_en_codigo": "Componente AbsoluteFill con contenedor rounded-full, fondo semitransparente y tipografía Montserrat Bold."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un sketch con avatares IA donde un 'gato experto en finanzas' le prohíbe gastar a su humano en ropa cara usando la misma estructura de humor."
+}

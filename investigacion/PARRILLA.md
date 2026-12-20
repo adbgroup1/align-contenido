@@ -125,7 +125,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 ### Dom 20 dic
 *(En Metricool: W51-09 a las 13:30. E-18 es exprés: hoy o mañana, o se retira.)*
-- **E-18 · Murió «el hombre de los seis millones de dólares»: ¿cuánto serían hoy esos 6 millones?** · `P1` · inversión: sí · caduca: 21 dic · **exprés: hoy o mañana** · **confirmado (AP)** · candidato para Alain
+- **E-18 · Murió «el hombre de los seis millones de dólares»: ¿cuánto serían hoy esos 6 millones?** → **W51-15** (exprés, Investigación de tarde 20 dic; Revisión manager OK) · `P1` · inversión: sí · caduca: 21 dic · **exprés: hoy o mañana** · **confirmado (AP)** · candidato para Alain
   - **Por qué ahora:** AP confirmó el 13 dic 2026 que Lee Majors murió a los 87 años; causa no revelada
     ([ABC7/AP](https://abc7.com/post/lee-majors-star-million-dollar-man-fall-guy-dies-87/20157169/);
     [Fox 5](https://www.fox5ny.com/news/lee-majors-dies); Telemundo habló del «luto en Hollywood» el 14 dic). La serie
