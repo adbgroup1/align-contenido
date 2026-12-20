@@ -1,0 +1,39 @@
+{
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "¿Qué te quita más: un cero coma cinco por ciento al año… o diez mil dólares?"
+  },
+  {
+   "id": "promesa",
+   "texto": "Casi todos dicen diez mil. En treinta años te lo enseño con un pastel."
+  },
+  {
+   "id": "hormiga",
+   "texto": "Esta hormiga es la comisión de tu fondo o plan de retiro. Año uno: se lleva cincuenta dólares."
+  },
+  {
+   "id": "relajaste",
+   "texto": "¿Ya te relajaste? Espera."
+  },
+  {
+   "id": "diez",
+   "texto": "Año diez: novecientos. Año veinte: tres mil cuatrocientos sesenta."
+  },
+  {
+   "id": "muerde",
+   "texto": "Porque no muerde tu dinero una vez: muerde lo que gana… cada año. Y el año treinta… mira la rebanada."
+  },
+  {
+   "id": "wow",
+   "texto": "Nueve mil novecientos setenta y nueve dólares. Casi los diez mil que elegiste. El interés compuesto también trabaja al revés."
+  },
+  {
+   "id": "cierre",
+   "texto": "¿Cuál habías elegido? Sé honesto."
+  }
+ ]
+}

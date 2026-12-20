@@ -1,0 +1,636 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v4",
+ "voz": "2MReRxwHryPADP3eO7Va",
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Qué te quita más: un cero coma cinco por ciento al año… o diez mil dólares?",
+   "archivo": "hook.mp3",
+   "segundos": 5.955918,
+   "palabras": [
+    {
+     "t": "¿Qué",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "te",
+     "inicio": 0.2,
+     "fin": 0.24
+    },
+    {
+     "t": "quita",
+     "inicio": 0.32,
+     "fin": 0.48
+    },
+    {
+     "t": "más:",
+     "inicio": 0.56,
+     "fin": 1.28
+    },
+    {
+     "t": "un",
+     "inicio": 1.36,
+     "fin": 1.6
+    },
+    {
+     "t": "cero",
+     "inicio": 1.76,
+     "fin": 1.92
+    },
+    {
+     "t": "coma",
+     "inicio": 2,
+     "fin": 2.16
+    },
+    {
+     "t": "cinco",
+     "inicio": 2.24,
+     "fin": 2.48
+    },
+    {
+     "t": "por",
+     "inicio": 2.56,
+     "fin": 2.64
+    },
+    {
+     "t": "ciento",
+     "inicio": 2.72,
+     "fin": 2.96
+    },
+    {
+     "t": "al",
+     "inicio": 3.04,
+     "fin": 3.2
+    },
+    {
+     "t": "año…",
+     "inicio": 3.24,
+     "fin": 4.16
+    },
+    {
+     "t": "o",
+     "inicio": 4.32,
+     "fin": 4.48
+    },
+    {
+     "t": "diez",
+     "inicio": 4.8,
+     "fin": 4.96
+    },
+    {
+     "t": "mil",
+     "inicio": 5.04,
+     "fin": 5.12
+    },
+    {
+     "t": "dólares?",
+     "inicio": 5.2,
+     "fin": 6
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Casi todos dicen diez mil. En treinta años te lo enseño con un pastel.",
+   "archivo": "promesa.mp3",
+   "segundos": 4.597551,
+   "palabras": [
+    {
+     "t": "Casi",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "todos",
+     "inicio": 0.32,
+     "fin": 0.64
+    },
+    {
+     "t": "dicen",
+     "inicio": 0.72,
+     "fin": 0.96
+    },
+    {
+     "t": "diez",
+     "inicio": 1.04,
+     "fin": 1.2
+    },
+    {
+     "t": "mil.",
+     "inicio": 1.28,
+     "fin": 1.84
+    },
+    {
+     "t": "En",
+     "inicio": 2.08,
+     "fin": 2.24
+    },
+    {
+     "t": "treinta",
+     "inicio": 2.32,
+     "fin": 2.56
+    },
+    {
+     "t": "años",
+     "inicio": 2.64,
+     "fin": 2.96
+    },
+    {
+     "t": "te",
+     "inicio": 3.04,
+     "fin": 3.12
+    },
+    {
+     "t": "lo",
+     "inicio": 3.16,
+     "fin": 3.2
+    },
+    {
+     "t": "enseño",
+     "inicio": 3.32,
+     "fin": 3.6
+    },
+    {
+     "t": "con",
+     "inicio": 3.68,
+     "fin": 3.76
+    },
+    {
+     "t": "un",
+     "inicio": 3.8,
+     "fin": 3.84
+    },
+    {
+     "t": "pastel.",
+     "inicio": 3.92,
+     "fin": 4.64
+    }
+   ]
+  },
+  {
+   "id": "hormiga",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Esta hormiga es la comisión de tu fondo o plan de retiro. Año uno: se lleva cincuenta dólares.",
+   "archivo": "hormiga.mp3",
+   "segundos": 6.60898,
+   "palabras": [
+    {
+     "t": "Esta",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "hormiga",
+     "inicio": 0.293,
+     "fin": 0.72
+    },
+    {
+     "t": "es",
+     "inicio": 0.8,
+     "fin": 0.88
+    },
+    {
+     "t": "la",
+     "inicio": 0.96,
+     "fin": 1
+    },
+    {
+     "t": "comisión",
+     "inicio": 1.04,
+     "fin": 1.52
+    },
+    {
+     "t": "de",
+     "inicio": 1.56,
+     "fin": 1.6
+    },
+    {
+     "t": "tu",
+     "inicio": 1.68,
+     "fin": 1.76
+    },
+    {
+     "t": "fondo",
+     "inicio": 1.84,
+     "fin": 2.24
+    },
+    {
+     "t": "o",
+     "inicio": 2.28,
+     "fin": 2.32
+    },
+    {
+     "t": "plan",
+     "inicio": 2.4,
+     "fin": 2.64
+    },
+    {
+     "t": "de",
+     "inicio": 2.68,
+     "fin": 2.72
+    },
+    {
+     "t": "retiro.",
+     "inicio": 2.8,
+     "fin": 3.68
+    },
+    {
+     "t": "Año",
+     "inicio": 3.76,
+     "fin": 4
+    },
+    {
+     "t": "uno:",
+     "inicio": 4.08,
+     "fin": 4.72
+    },
+    {
+     "t": "se",
+     "inicio": 4.8,
+     "fin": 4.88
+    },
+    {
+     "t": "lleva",
+     "inicio": 4.933,
+     "fin": 5.12
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 5.28,
+     "fin": 5.76
+    },
+    {
+     "t": "dólares.",
+     "inicio": 5.84,
+     "fin": 6.64
+    }
+   ]
+  },
+  {
+   "id": "relajaste",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Ya te relajaste? Espera.",
+   "archivo": "relajaste.mp3",
+   "segundos": 2.115918,
+   "palabras": [
+    {
+     "t": "¿Ya",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "te",
+     "inicio": 0.24,
+     "fin": 0.32
+    },
+    {
+     "t": "relajaste?",
+     "inicio": 0.4,
+     "fin": 1.2
+    },
+    {
+     "t": "Espera.",
+     "inicio": 1.44,
+     "fin": 2.08
+    }
+   ]
+  },
+  {
+   "id": "diez",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Año diez: novecientos. Año veinte: tres mil cuatrocientos sesenta.",
+   "archivo": "diez.mp3",
+   "segundos": 5.564082,
+   "palabras": [
+    {
+     "t": "Año",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "diez:",
+     "inicio": 0.32,
+     "fin": 1.04
+    },
+    {
+     "t": "novecientos.",
+     "inicio": 1.12,
+     "fin": 2.4
+    },
+    {
+     "t": "Año",
+     "inicio": 2.48,
+     "fin": 2.64
+    },
+    {
+     "t": "veinte:",
+     "inicio": 2.72,
+     "fin": 3.52
+    },
+    {
+     "t": "tres",
+     "inicio": 3.6,
+     "fin": 3.68
+    },
+    {
+     "t": "mil",
+     "inicio": 3.84,
+     "fin": 3.92
+    },
+    {
+     "t": "cuatrocientos",
+     "inicio": 4.08,
+     "fin": 4.72
+    },
+    {
+     "t": "sesenta.",
+     "inicio": 4.84,
+     "fin": 5.6
+    }
+   ]
+  },
+  {
+   "id": "muerde",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Porque no muerde tu dinero una vez: muerde lo que gana… cada año. Y el año treinta… mira la rebanada.",
+   "archivo": "muerde.mp3",
+   "segundos": 7.235918,
+   "palabras": [
+    {
+     "t": "Porque",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "no",
+     "inicio": 0.32,
+     "fin": 0.4
+    },
+    {
+     "t": "muerde",
+     "inicio": 0.453,
+     "fin": 0.64
+    },
+    {
+     "t": "tu",
+     "inicio": 0.72,
+     "fin": 0.8
+    },
+    {
+     "t": "dinero",
+     "inicio": 0.88,
+     "fin": 1.12
+    },
+    {
+     "t": "una",
+     "inicio": 1.2,
+     "fin": 1.28
+    },
+    {
+     "t": "vez:",
+     "inicio": 1.36,
+     "fin": 2.08
+    },
+    {
+     "t": "muerde",
+     "inicio": 2.16,
+     "fin": 2.4
+    },
+    {
+     "t": "lo",
+     "inicio": 2.48,
+     "fin": 2.56
+    },
+    {
+     "t": "que",
+     "inicio": 2.6,
+     "fin": 2.64
+    },
+    {
+     "t": "gana…",
+     "inicio": 2.72,
+     "fin": 3.52
+    },
+    {
+     "t": "cada",
+     "inicio": 3.56,
+     "fin": 3.84
+    },
+    {
+     "t": "año.",
+     "inicio": 3.92,
+     "fin": 4.48
+    },
+    {
+     "t": "Y",
+     "inicio": 4.72,
+     "fin": 4.8
+    },
+    {
+     "t": "el",
+     "inicio": 4.84,
+     "fin": 4.88
+    },
+    {
+     "t": "año",
+     "inicio": 4.96,
+     "fin": 5.04
+    },
+    {
+     "t": "treinta…",
+     "inicio": 5.2,
+     "fin": 6
+    },
+    {
+     "t": "mira",
+     "inicio": 6.08,
+     "fin": 6.24
+    },
+    {
+     "t": "la",
+     "inicio": 6.32,
+     "fin": 6.4
+    },
+    {
+     "t": "rebanada.",
+     "inicio": 6.48,
+     "fin": 7.28
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Nueve mil novecientos setenta y nueve dólares. Casi los diez mil que elegiste. El interés compuesto también trabaja al revés.",
+   "archivo": "wow.mp3",
+   "segundos": 7.392653,
+   "palabras": [
+    {
+     "t": "Nueve",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "mil",
+     "inicio": 0.4,
+     "fin": 0.48
+    },
+    {
+     "t": "novecientos",
+     "inicio": 0.56,
+     "fin": 1.2
+    },
+    {
+     "t": "setenta",
+     "inicio": 1.28,
+     "fin": 1.6
+    },
+    {
+     "t": "y",
+     "inicio": 1.64,
+     "fin": 1.68
+    },
+    {
+     "t": "nueve",
+     "inicio": 1.72,
+     "fin": 1.92
+    },
+    {
+     "t": "dólares.",
+     "inicio": 2,
+     "fin": 2.68
+    },
+    {
+     "t": "Casi",
+     "inicio": 2.88,
+     "fin": 3.12
+    },
+    {
+     "t": "los",
+     "inicio": 3.2,
+     "fin": 3.28
+    },
+    {
+     "t": "diez",
+     "inicio": 3.32,
+     "fin": 3.44
+    },
+    {
+     "t": "mil",
+     "inicio": 3.52,
+     "fin": 3.6
+    },
+    {
+     "t": "que",
+     "inicio": 3.68,
+     "fin": 3.76
+    },
+    {
+     "t": "elegiste.",
+     "inicio": 3.813,
+     "fin": 4.56
+    },
+    {
+     "t": "El",
+     "inicio": 4.8,
+     "fin": 4.96
+    },
+    {
+     "t": "interés",
+     "inicio": 5.08,
+     "fin": 5.28
+    },
+    {
+     "t": "compuesto",
+     "inicio": 5.4,
+     "fin": 5.84
+    },
+    {
+     "t": "también",
+     "inicio": 5.92,
+     "fin": 6.32
+    },
+    {
+     "t": "trabaja",
+     "inicio": 6.36,
+     "fin": 6.64
+    },
+    {
+     "t": "al",
+     "inicio": 6.68,
+     "fin": 6.72
+    },
+    {
+     "t": "revés.",
+     "inicio": 6.8,
+     "fin": 7.44
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Cuál habías elegido? Sé honesto.",
+   "archivo": "cierre.mp3",
+   "segundos": 2.272653,
+   "palabras": [
+    {
+     "t": "¿Cuál",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "habías",
+     "inicio": 0.24,
+     "fin": 0.48
+    },
+    {
+     "t": "elegido?",
+     "inicio": 0.52,
+     "fin": 1.36
+    },
+    {
+     "t": "Sé",
+     "inicio": 1.44,
+     "fin": 1.56
+    },
+    {
+     "t": "honesto.",
+     "inicio": 1.6,
+     "fin": 2.32
+    }
+   ]
+  }
+ ]
+}

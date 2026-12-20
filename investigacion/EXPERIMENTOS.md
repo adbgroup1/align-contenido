@@ -25,6 +25,11 @@
 
 **Lo nuevo:** **W49-19 (Don Chema, 3 dic) NO se publicó en Instagram:** Metricool da ERROR porque la cuenta no cumple el requisito de seguidores de los Trial Reels (en YouTube sí salió, VZ_d1SedDac, sin dato de vistas). H15 sigue sin prueba en IG: reprogramar como reel normal y no usar más Trial Reel. Intercambio $300 (W49-17) a ≈1,5 d: **189 vistas (0,7×), 62,7 %, 10,3 s**; hormigas (W49-15) a ≈3 d: **179 (0,7×), 60,5 %**, estancado. Las dos historias en pesos de 26–30 nov en adelante no repiten el 68 %: lo que retuvo fue personaje + conflicto con cifra comparada (gimnasio, Ana y Pablo), no la moneda. H9 (contador que crece) con 1 vídeo: indicio en contra, pendiente de W49-22 (4 dic). Sigue habiendo 0 compartidos y 1 comentario fijo en todos; guardados solo con CTA de guardar. YouTube por vídeo: sin dato.
 
+### Producción 20 dic: qué pieza prueba qué (Aprobado, a la espera de Decisiones)
+- **W52-09** («Tu verdadero amor te regaló 52.983 $», los doce días de Navidad, índice PNC 2026; estilo ticket + HUD con total y chapas 1→12, el Novio, gaiteros y tamborileros que fichan, voz Valeria, 44,2 s, nota 7,6) → **H61** + H64 + H70. CTA: envíaselo a tu amor. Mide compartidos por 1.000 vistas y % que llega al final. **Publicar del 22 al 27 dic; no pegado a W52-10.**
+- **W52-10** («El barril bajó en elevador. La gasolina, por la escalera», cohetes y plumas, Brent 109 → 84,8; SIN VOZ, dos figuras etiquetadas sobre azul marino, 21,6 s, nota 7,3) → **H80** (primera prueba) + H61. Cierre pregunta «¿En tu país ya bajó?». Compara % que pasa de 3 s con W51-03 (POV mudo, 25 %) y la mediana. **CADUCA el 27 dic.**
+- **W52-08** («¿Qué te quita más: 0,5 % al año o 10.000 $?», pizarrón + pastel + Hormiga Comisión, contador AÑO 0→30, narra Alain, 46,0 s, nota 7,8) → **H75** (variación 1 de 2 tras W52-02) + H62 + H65. CTA comentar. Compara % que pasa de 3 s y comentarios con W52-02. No pegarla a W52-07 (Alain).
+
 ### Decisiones 17 dic (agente 7): programado en Metricool (hora MX)
 - W51-07 Buffett (H67) 17 dic 19:30 (2.ª del día, ≥4 h tras la frutinovela de 13:30; H41/H42) · W52-02 (H75) 19 dic 13:30 · W51-09 GTA/Calcu (H57 var. 1) 20 dic 13:30 · W52-03 (H76) 21 dic 13:30. Metricool ya deja programar (el «account limit» del 12–16 dic no se repite hoy). Tía Chuy parte 3 del 20 dic no está en la cola: W51-11 queda para ≥22 dic.
 

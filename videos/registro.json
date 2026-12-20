@@ -789,6 +789,18 @@
    "leccion": "si",
    "cta": "no",
    "fecha": "2026-12-20"
+  },
+  {
+   "id": "W52-08",
+   "estilo": "libreta",
+   "formato": "pregunta-trampa",
+   "cierre": "bucle",
+   "pista": "piano-strings-light.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-20"
   }
  ]
 }
