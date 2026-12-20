@@ -1,14 +1,38 @@
-# Parrilla de temas · 19 dic 2026 (Director de temas)
+# Parrilla de temas · 20 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Novena parrilla. Cubre del sáb 19 al sáb 26 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan.
-AHORRO: la parrilla de ayer tenía 8 encargos libres; hoy solo se actualiza la actualidad (vetas A y B), se rellena el
-hueco nuevo del **sábado 26** y los encargos libres de días ya pasados se recolocan. Notion (19 dic): W52-01, W52-02,
-W52-03 y W51-13 **Programados**; W51-10, W51-11, W52-04 y W52-05 Aprobados; W51-12 y W52-06 Devueltos (E-4 y E-19
-siguen libres). Sin filas W53 ni W01 todavía. WebFetch no se ha usado: cifras de los resúmenes del buscador, con fuente.*
+*Décima parrilla. Cubre del dom 20 al dom 27 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan.
+AHORRO: la parrilla de ayer tenía 8 encargos libres y ninguno se ha usado (Notion, 20 dic: solo W51-14 nuevo,
+Programado, del exprés E-X). Hoy solo se actualiza la actualidad (vetas A y B), se rellena el hueco nuevo del
+**domingo 27** y se recolocan los libres. Notion: W51-01 a 05, 07 a 10, 13, 14 y W52-01 a 03 **Programados**; W51-11,
+W52-04 y W52-05 Aprobados; W51-06, W51-12 y W52-06 Devueltos. Sin filas W53 ni W01. **WebFetch no llega a los medios
+(dominios fuera de la red permitida): cifras de los resúmenes del buscador, con fuente y «según…».***
 
-**Cambios de hoy (19 dic):**
+**Cambios de hoy (20 dic):**
+- **E-18 pasa a hoy dom 20, exprés** (caduca el 21; no se cogió ayer). Si no hay guion a tiempo para el 20–21, se
+  retira: no vale el 22.
+- **E-12 al lun 21** (caduca el 27). **E-7 (FIFA) a reserva**: no caduca y el reparto ya va lleno de P2.
+- **E-26 sube de la reserva al dom 27** con ancla nueva: el **Banco de Japón subió el 18 dic a 1,5 %**, el nivel más alto
+  desde 1995 (ver el encargo). Es el subtema de inversión (bonos) que aún no hemos tocado.
+- **E-28 nuevo (dom 27, P4):** rituales de Año Nuevo para «atraer dinero» (banco T-45). Era el hueco de vida con dinero
+  que faltaba en la semana.
+- **E-5 (Bad Bunny) vuelve al banco** (`TEMAS.md`, T-48): la reserva queda en E-7 y E-4 (más el aviso de E-5).
+- **Veta B (18–19 dic):** el viernes 18, tercera sesión seguida al alza en Wall Street; S&P y Dow, primera semana
+  positiva de diciembre; VIX en su cierre más bajo desde el 29 oct; cuádruple vencimiento de opciones, según Citigroup
+  el mayor registrado ([Finviz](https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins);
+  [TheStreet](https://pro.thestreet.com/stock-market-today/williams-says-somewhat-higher-rates-needed-as-ai-delivers-the-demand-before-the-supply)).
+  Va como actualización de **E-27**, no como encargo nuevo (Bolsa de EE. UU. al límite). Banco de Japón a 1,5 % → E-26.
+- **Veta A (18–20 dic):** *Avengers: Doomsday* abrió con un récord de preestrenos de jueves en EE. UU. (US$75 M,
+  [Forbes Colombia, 18 dic](https://forbes.co/2026/12/18/forbes-life/avengers-doomsday-rompe-record-de-taquilla-con-us75-millones-en-preestrenos/))
+  y ≈US$319 M en el mundo hasta el viernes por la mañana, con **México tercer mercado (US$18 M)** según LevelUp
+  ([LevelUp](https://www.levelup.com/noticias/avengers-doomsday-sobrevive-a-las-malas-criticas-y-supera-un-impresionante-record-de-spider-man-brand-new-day-y-ya-recaudo-millones-en-mexico/)).
+  Cifra del fin de semana completo: aún sin dato. Es contexto para **W52-01** (E-22, ya programado), no un encargo nuevo.
+  Tendencias de redes (bailes navideños, retos de gatos): sin lado de dinero. Vetas C, D y E: nada mejor que lo que hay;
+  veta F: E-28.
+
+<details><summary>Cambios del 19 dic (para contexto)</summary>
+
 - **E-X · exprés (sáb 19, Investigación de tarde) → W51-14:** «Secreto millonario» (Netflix México, estreno el 18 dic; 12 cofres, uno con
   2 millones de pesos) cruzado con el fondo indexado (≈4 % de las acciones de EE. UU. hicieron toda la ganancia neta, 1926–2016;
   Bessembinder 2018). P1 con ancla P2. Caduca el 21 dic (sirve hasta el 25). Decisiones: publicar este fin de semana.
@@ -38,6 +62,8 @@ siguen libres). Sin filas W53 ni W01 todavía. WebFetch no se ha usado: cifras d
   [TheWrap](https://www.thewrap.com/creative-content/movies/avengers-and-dune-3-are-already-setting-the-foundation-for-a-historic-box-office-dunesday/)).
   Aún sin taquilla real: es contexto para W52-01 (E-22), no un encargo nuevo (Cine en la ventana). Argentina en recesión
   técnica y renuncia de un ministro en Chile: locales, sin puente neutro. Vetas C, D, E y F: nada mejor que lo que hay.
+
+</details>
 
 <details><summary>Cambios del 18 dic (para contexto)</summary>
 
@@ -80,28 +106,14 @@ siguen libres). Sin filas W53 ni W01 todavía. WebFetch no se ha usado: cifras d
 
 </details>
 
-<details><summary>Cambios del 16 dic (para contexto)</summary>
-
-- **E-21 nuevo, exprés (mié 16, el primero):** Nvidia cerró el martes 15 en **US$119,18**, mínimo del año, un **−50 %**
-  desde su máximo de cierre del 6 oct (US$239,24): unos 2,8–2,9 billones de dólares de valor de mercado esfumados.
-  El ángulo no es Nvidia: es la matemática de las pérdidas (para recuperar un −50 % hace falta un +100 %).
-- **E-20 se retira (absorbido por E-21):** la corrección del S&P 500 ya no es noticia de un día (el martes 15 cerró en
-  **6.893,46**, −1,30 %, ≈ −11,8 % desde el récord) y Bolsa de EE. UU. quedaría saturada con los dos. Si hay hueco
-  para uno, E-21.
-- **E-22 nuevo (lun 21):** *Avengers: Doomsday* se estrena esta semana (funciones desde el mié 16 en Latinoamérica,
-  vie 18 en EE. UU.) con un coste estimado de unos US$700 M entre producción y publicidad: ¿cuánto tiene que recaudar
-  para no perder dinero? Va el lunes para usar la cifra real del primer fin de semana.
-- **E-17 pasa al mié 23** (hueco nuevo) para dejar el lunes a E-22.
-
-</details>
-
-Reparto (`GUIA.md` «v5 · 4»), los 8 huecos del 19 al 26: **5 de inversión** (E-18, E-19, E-17, E-24, E-27), 2 de macro y
-noticias del mundo (E-12, E-25) y 1 de empresas y famosos (E-7). Vida con dinero: la cubren W51-11 y W52-03, ya
-aprobados o programados para estos días. De actualidad con caducidad: E-18, E-12, E-24, E-25, E-27. **Libres: E-18,
-E-12, E-7, E-19, E-17, E-24, E-25, E-27** (+ reserva E-4, E-5, E-26). Si sobra un hueco, E-26 (inversión) antes que E-5.
+Reparto (`GUIA.md` «v5 · 4»), los 8 huecos del 20 al 27: **5 de inversión** (E-18, E-19, E-17, E-24, E-27; con E-26, 6),
+2 de macro y noticias del mundo (E-12, E-25) y **1 de vida con dinero** (E-28). Hay 9 encargos para 8 días: el domingo
+27 lleva dos (E-26 y E-28) o Decisiones elige uno. De actualidad con caducidad: E-18, E-12, E-24, E-25, E-27, E-26,
+E-28. **Libres: E-18, E-12, E-19, E-17, E-24, E-25, E-27, E-26, E-28** (+ reserva E-7, E-4). Si sobra un hueco, E-7
+antes que E-4.
 
 **Para Alain (`GUIA.md` «v5 · 5», H65):** **E-27** (Alain que se sale de la bolsa el día malo y se pierde el bueno),
-E-24, E-18 o E-19.
+E-26 (Alain en el balancín), E-24, E-18 o E-19.
 
 **Recuerda (tablero, 11–14 dic):** el exprés de **dato suelto sin personaje** está en MATAR. Los encargos de
 actualidad se cuentan con historia, personaje o una cifra que sorprende, no como noticiero. Todo en **español
@@ -111,9 +123,9 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 ## Esta semana
 
-### Sáb 19 dic
-*(En Metricool hoy: W52-02 a las 13:30 y W52-01 a las 19:30. E-18 caduca el 21: si no cabe hoy, mañana o el lunes.)*
-- **E-18 · Murió «el hombre de los seis millones de dólares»: ¿cuánto serían hoy esos 6 millones?** · `P1` · inversión: sí · caduca: 21 dic · **confirmado (AP)** · candidato para Alain
+### Dom 20 dic
+*(En Metricool: W51-09 a las 13:30. E-18 es exprés: hoy o mañana, o se retira.)*
+- **E-18 · Murió «el hombre de los seis millones de dólares»: ¿cuánto serían hoy esos 6 millones?** · `P1` · inversión: sí · caduca: 21 dic · **exprés: hoy o mañana** · **confirmado (AP)** · candidato para Alain
   - **Por qué ahora:** AP confirmó el 13 dic 2026 que Lee Majors murió a los 87 años; causa no revelada
     ([ABC7/AP](https://abc7.com/post/lee-majors-star-million-dollar-man-fall-guy-dies-87/20157169/);
     [Fox 5](https://www.fox5ny.com/news/lee-majors-dies); Telemundo habló del «luto en Hollywood» el 14 dic). La serie
@@ -128,8 +140,9 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
     mismo día ni el día siguiente que W51-07 (Buffett)**: Decisiones lo separa. No repetir la montaña rusa de W51-08 (ni publicarlos en días seguidos):
     aquí manda la comparación inflación contra índice, no las crisis.
 
-### Dom 20 dic
-*(En Metricool: W51-09 a las 13:30.)*
+
+### Lun 21 dic
+*(En Metricool: W52-03 a las 13:30.)*
 - **E-12 · El petróleo cayó un 6 % en un día por una votación en Washington: por qué una guerra lejos mueve tu gasolina** · `P2` · inversión: no · caduca: 27 dic
   - **Por qué ahora:** el viernes 11 dic 2026 el Brent cayó cerca de un 6 %, hasta ~US$84,8 el barril, su mínimo desde
     finales de agosto, y el WTI un 5,8 % hasta US$77,2, tras una resolución del Congreso de EE. UU. para retirar a sus
@@ -148,17 +161,6 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Cuidado legal:** sin tomar partido en la guerra ni nombrar políticos más allá del hecho publicado; no
     recomendar invertir en petroleras ni en materias primas.
 
-### Lun 21 dic
-*(En Metricool: W52-03 a las 13:30.)*
-- **E-7 · La FIFA ingresó 15.000 millones de dólares con el Mundial 2026: ¿quién ganó de verdad?** · `P2` · inversión: no · caduca: no (resumen del año)
-  - **Por qué ahora:** cierre de año y resúmenes 2026: el Mundial fue lo más buscado por los latinos en Google en 2026
-    ([Extra, dic 2026](https://www.extra.ec/noticia/tecnologia/mundial-futbol-therian-latinos-preguntaron-google-2026-170313.html)).
-  - **Puente al dinero:** el negocio detrás del fútbol: entradas, derechos de TV, premios; el campeón se llevó
-    50 millones y la FIFA, 300 veces eso.
-  - **Dato:** ingresos ≈ US$15.000 M frente a 11.000 M previstos; entradas US$5.100 M; premios US$871 M; campeón
-    US$50 M ([Crónica](https://www.cronica.com.ar/depo/mundial2026/la-fifa-confirmo-que-la-recaudacion-por-el-mundial-2026-supero-los-15-mil-millones-de-dolares-8313/); [Ámbito, 29 oct 2026](https://www.ambito.com/fifa-multiplico-cinco-la-recaudacion-entradas-del-mundial-2026-us5100-millones-y-un-negocio-record-us15000-millones-n6339245)). Cifras de prensa, no del informe oficial: «según…».
-  - **Ángulo:** «Ganó una selección… pero el que más ganó no jugó» (el campeón, con su nombre y fuente, solo si el guion lo confirma): el marcador de dinero al lado del de goles.
-  - **Cuidado legal:** sin escudos, imágenes de jugadores ni logotipos de la FIFA; no hablar mal de nadie con nombre.
 
 ### Mar 22 dic
 - **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no
@@ -177,6 +179,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Cuidado legal:** ninguna acción ni empresa como ejemplo de «cara» o «barata»; el PER como concepto; no decir que
     el mercado «va a caer». No pegarse a E-4 (salida a bolsa) ni a E-6 el mismo día.
 
+
 ### Mié 23 dic
 - **E-17 · Una comisión del 0,5 % parece nada: lo que se come en 30 años de interés compuesto** · `P1` · inversión: sí · caduca: no
   - **Por qué ahora:** la Consar (México) bajará la comisión media de las Afore de 0,538 % a 0,529 % en 2027, tercer
@@ -189,6 +192,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Ángulo:** «la hormiga que se come el pastel una migaja por año»: contador que muestra lo que se va.
   - **Cuidado legal:** no comparar ni nombrar administradoras, fondos ni bancos; no decir «cámbiate»; el porcentaje
     como concepto.
+
 
 ### Jue 24 dic
 - **E-24 · Tesla y SpaceX no se pusieron de acuerdo en cuánto valían… y las dos son de Elon Musk** · `P1` · inversión: sí · caduca: 31 dic · candidato para Alain
@@ -216,6 +220,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
     Alain). No el mismo día que E-19 (PER) ni seguido de E-21 (Nvidia), para no encadenar acciones de EE. UU.
   - **Nochebuena:** si Decisiones ve que el 24 rinde poco, puede ir el 26–28 (caduca el 31).
 
+
 ### Vie 25 dic
 - **E-25 · Los regalos de «Los doce días de Navidad» cuestan 52.983 dólares: por qué los músicos suben más que los regalos** · `P2` · inversión: no · caduca: 27 dic
   - **Por qué ahora:** es Navidad, y el índice de precios de Navidad que publica el banco PNC desde hace 43 años (lo
@@ -239,6 +244,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Saturación:** inflación ya no está en la ventana de los 15, pero que no salga pegado a E-12 (petróleo y
     gasolina) ni a E-9 (oro).
 
+
 ### Sáb 26 dic
 - **E-27 · El peor día y el mejor día de la bolsa llegaron con dos días de diferencia: lo que cuesta salirse «hasta que pase»** · `P1` · inversión: sí · caduca: 31 dic (el ancla; la idea no caduca) · candidato para Alain
   - **Por qué ahora:** el martes 15 dic 2026 Nvidia tocó su mínimo del año (−50 %) y el S&P 500 cerró en 6.893,46,
@@ -258,11 +264,65 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Ángulo:** «Vendió el martes para no perder más. El jueves subió como no subía en semanas»: el calendario con dos
     casillas marcadas (la roja y la verde) y un personaje que sale por la puerta justo antes de la fiesta. Remate: el
     precio de estar dentro de la bolsa es aguantar los días malos; el premio viene en días que nadie avisa.
+  - **Actualización (20 dic):** el rebote siguió: el viernes 18 fue la **tercera sesión seguida al alza**, ≈92 % de las
+    acciones del S&P 500 subieron, el Dow y el S&P cerraron su **primera semana positiva de diciembre** y el VIX («índice
+    del miedo») tuvo su cierre más bajo desde el 29 oct ([Finviz](https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins);
+    [TheStreet](https://pro.thestreet.com/stock-market-today/williams-says-somewhat-higher-rates-needed-as-ai-delivers-the-demand-before-the-supply);
+    [The Star/Xinhua, 19 dic](https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session)).
+    Cierre exacto del viernes: sin dato (no se pudo abrir la tabla). Del martes al jueves, ≈+4,4 % (TheStreet). Sirve
+    para el remate: «en tres días, el miedo pasó de máximo a mínimo… y el que se fue no estaba».
   - **Cuidado legal:** no decir «no vendas nunca» ni «compra ahora»; no predecir que el rebote sigue; Nvidia y el S&P
     como hechos con fecha, sin recomendar la acción ni un fondo; sin logotipos. Bolsa de EE. UU. pasa a 3 de 15 con
     este: **no el día siguiente a E-24 (Tesla–SpaceX)** ni pegado a E-19 (PER). Si E-24 se mueve al 26, este va el 27–28.
 
-## Reserva (3)
+
+### Dom 27 dic
+- **E-26 · Japón subió su tasa al nivel más alto en 31 años: qué es un bono y por qué «seguro» no quiere decir «no baja»** · `P1` · inversión: sí · caduca: no (el ancla, 31 dic) · **sube de la reserva el 20 dic** · candidato para Alain
+  - **Por qué ahora:** el **viernes 18 dic 2026** el Banco de Japón subió su tasa de 1,25 % a **1,5 %**, la más alta
+    desde 1995, con votación 7–2; entra en vigor el lun 21 ([Al Jazeera, 18 dic 2026](https://aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995);
+    [Banco de Japón, comunicado](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf);
+    [Hürriyet Daily News](https://hurriyetdailynews.com/bank-of-japan-hikes-key-interest-rate-to-31-year-high-230707)). Un país que
+    pagó casi cero durante décadas: su bono a 10 años superó el **3 % el 1 sep 2026, por primera vez desde 1996**
+    ([Euronews, 1 sep 2026](https://es.euronews.com/2026/09/01/la-rentabilidad-japonesa-a-10-anos-alcanza-el-3-primera-vez-desde-1996-en-pleno-g20)).
+    La misma semana, Banxico se quedó en 6,25 % y la Fed está en 4–4,25 %: los bancos centrales van en direcciones
+    distintas.
+  - **Puente al dinero:** un bono es prestarle dinero a un país o a una empresa a cambio de un interés fijo. Cuando
+    las tasas nuevas suben, los bonos viejos que pagan menos valen menos: el balancín precio–tasa. Por eso «seguro»
+    no quiere decir «no baja» (como el oro de W52-04, pero con otra causa).
+  - **Dato:** 1,25 % → 1,5 % el 18 dic 2026 (fuentes de arriba); bono a 10 años >3 % el 1 sep 2026 (Euronews); el
+    máximo intradía de ≈3,12 % en octubre es de un análisis de bróker ([Admiral Markets](https://admiralmarkets.com/es/analytics/traders-blog/jgb-yields-record-japan-bond-market)):
+    «según…» o no usarlo. El rendimiento del bono el 18–21 dic: sin dato.
+  - **Ángulo:** el balancín: de un lado el bono viejo al 1 %, del otro el nuevo al 3 %; «¿quién te compraría el tuyo?».
+    Gancho de actualidad: «Japón tardó 31 años en hacer esto».
+  - **Cuidado legal:** ni un bono, fondo ni banco con nombre; no decir «ahora conviene comprar bonos» ni predecir la
+    próxima subida; concepto. Tasas como **concepto de bono**, no como dato suelto (exprés de tasas = MATAR).
+  - **Separación:** no el día siguiente a E-27 si Decisiones solo pone uno el 27: entonces va E-28 el 27 y E-26 el 28.
+- **E-28 · Calzones amarillos, lentejas y la maleta: los rituales de Año Nuevo para «atraer dinero» contra el único que funciona** · `P4` · inversión: no · caduca: 1 ene · sale del banco (T-45)
+  - **Por qué ahora:** la última semana del año; en toda Latinoamérica circulan los rituales de Nochevieja para la
+    prosperidad (ropa interior amarilla, lentejas en el bolsillo, dar la vuelta a la manzana con una maleta, las 12
+    uvas) y cada año se vuelven tema y meme (El Financiero, 31 dic 2025; banco `TEMAS.md`, T-45).
+  - **Puente al dinero:** el ritual que sí mueve tu dinero en 2027 es aburrido: ver a dónde se fue el de 2026 y decidir
+    el de enero antes de que llegue (la cuesta de enero). Cultura y humor, sin burlarse de las creencias.
+  - **Dato:** sin dato (no hay encuesta 2026 localizada de cuánta gente hace cada ritual ni de cuánto cuestan). El
+    guion no inventa porcentajes; si quiere una cifra, el gasto en uvas o en la cena se cuenta como ejemplo propio y
+    redondo, marcado como ejemplo.
+  - **Ángulo:** «Hice los 7 rituales para tener dinero en 2027. Este es el que funcionó»: checklist que se tacha uno a
+    uno, el último es abrir la app del banco. Personaje, no noticiero. Encaja con la serie «Nunca digas» solo si
+    Decisiones no la tiene ya en los dos días previos.
+  - **Cuidado legal:** no prometer que nada «atrae dinero»; sin productos ni bancos; respeto a las tradiciones (se ríe
+    de la situación, no de la gente). Sin localismos: cada ritual, explicado en una línea.
+
+## Reserva (2 + E-5 en el banco)
+- **E-7 · La FIFA ingresó 15.000 millones de dólares con el Mundial 2026: ¿quién ganó de verdad?** · `P2` · inversión: no · caduca: no (resumen del año) · **a reserva el 20 dic**
+  - **Por qué ahora:** cierre de año y resúmenes 2026: el Mundial fue lo más buscado por los latinos en Google en 2026
+    ([Extra, dic 2026](https://www.extra.ec/noticia/tecnologia/mundial-futbol-therian-latinos-preguntaron-google-2026-170313.html)).
+  - **Puente al dinero:** el negocio detrás del fútbol: entradas, derechos de TV, premios; el campeón se llevó
+    50 millones y la FIFA, 300 veces eso.
+  - **Dato:** ingresos ≈ US$15.000 M frente a 11.000 M previstos; entradas US$5.100 M; premios US$871 M; campeón
+    US$50 M ([Crónica](https://www.cronica.com.ar/depo/mundial2026/la-fifa-confirmo-que-la-recaudacion-por-el-mundial-2026-supero-los-15-mil-millones-de-dolares-8313/); [Ámbito, 29 oct 2026](https://www.ambito.com/fifa-multiplico-cinco-la-recaudacion-entradas-del-mundial-2026-us5100-millones-y-un-negocio-record-us15000-millones-n6339245)). Cifras de prensa, no del informe oficial: «según…».
+  - **Ángulo:** «Ganó una selección… pero el que más ganó no jugó» (el campeón, con su nombre y fuente, solo si el guion lo confirma): el marcador de dinero al lado del de goles.
+  - **Cuidado legal:** sin escudos, imágenes de jugadores ni logotipos de la FIFA; no hablar mal de nadie con nombre.
+
 - **E-4 · La empresa de robots que subió 460 % el primer día: qué es una salida a bolsa y qué pasa después** · `P1` · inversión: sí · caduca: no · **a reserva el 19 dic** (no caduca; vuelve cuando haya hueco sin acciones al lado)
   - **Por qué ahora:** la fiebre de la IA y los robots sigue; Unitree (robots humanoides, China) debutó en Shanghái en
     agosto de 2026, llegó a +600 % intradía y cerró +460 %, con una demanda de 8.000 veces la oferta y US$904 M
@@ -272,32 +332,17 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Dato:** +460 % al cierre del debut; 8.000 veces la demanda; ingresos 2025 ≈ US$253 M (fuentes de arriba).
   - **Ángulo:** «8.000 personas querían el mismo pastel»: la fila para entrar y quién se queda con el último trozo.
   - **Cuidado legal:** no nombrar la acción como oportunidad; lo pasado con fecha y «no garantiza nada».
-- **E-5 · Bad Bunny, 19.500 millones de reproducciones en 2026: ¿cuánto se paga por cada una?** · `P3` · inversión: no · caduca: 31 dic · además, TIME lo nombró «icono del año» el 10 dic ([Euronews](https://es.euronews.com/2026/12/10/dario-amodei-ceo-de-anthropic-es-la-persona-del-ano-2026-de-time))
-  - **Por qué ahora:** Spotify Wrapped del 2 dic 2026: Bad Bunny, el artista más escuchado del mundo por quinta vez,
-    con más de 19.500 millones de reproducciones ([Euronews, 2 dic 2026](https://es.euronews.com/2026/12/02/spotify-wrapped-2026-bad-bunny-vuelve-a-ser-el-artista-mas-escuchado-del-mundo); [Music Business Worldwide](https://www.musicbusinessworldwide.com/spotify-wrapped-2026-bad-bunny-is-the-platforms-most-streamed-artist-globally-for-a-record-fifth-time-with-over-19-5bn-streams/)).
-  - **Puente al dinero:** cómo gana dinero un artista: cada reproducción paga una fracción de centavo y ese dinero
-    pasa antes por la discográfica y su equipo.
-  - **Dato:** estimaciones de US$0,003–0,005 por reproducción (no es tarifa oficial; [El Colombiano](https://www.elcolombiano.com/negocios/bad-bunny-genera-ingresos-spotify-por-400-millones-de-dolares-AB33104307)). La cuenta 19.500 M × esa tarifa es «estimación», nunca «lo que gana».
-  - **Ángulo:** «Tu canción favorita, la que pusiste 300 veces este año, le dejó… esto». Cuántas reproducciones
-    hacen falta para pagar un café.
-  - **Cuidado legal:** sin su música ni su imagen; nada de afirmar cuánto cobra él (no es público).
-- **E-26 · Japón pagó casi cero durante décadas y ahora su bono paga lo más alto desde los 90: qué es un bono** · `P1` · inversión: sí · caduca: no (el dato se fecha)
-  - **Por qué ahora:** en 2026 el rendimiento del bono japonés a 10 años superó el 2,8 % en julio, su nivel más alto
-    desde mayo de 1997 ([Trading Economics](https://tradingeconomics.com/japan/government-bond-yield/news/512286)), y
-    según un análisis de bróker tocó ≈3,1 % intradía en octubre (de segunda mano: confirmar o no usar). Los bancos
-    centrales están subiendo tasas (Fed, E-1; el BCE en sept 2026 y, según lo descontado, en dic).
-  - **Puente al dinero:** un bono es prestarle dinero a un país o a una empresa a cambio de un interés fijo. Cuando
-    las tasas nuevas suben, los bonos viejos que pagan menos valen menos: el balancín precio–tasa. Por eso «seguro» no
-    quiere decir «no baja» (como el oro de E-9, pero con otra causa).
-  - **Dato:** las cifras de arriba con «según…» y fecha; la del BCE, solo del comunicado oficial.
-  - **Ángulo:** el balancín: de un lado el bono viejo al 1 %, del otro el nuevo al 3 %; «¿quién te compraría el tuyo?».
-  - **Cuidado legal:** ni un bono, fondo ni banco con nombre; no decir «ahora conviene comprar bonos»; concepto.
+- **E-5 · Bad Bunny y lo que paga una reproducción** · **vuelve al banco el 20 dic** como T-48 (caduca el 31 dic; sin hueco esta semana).
 
 - **E-20 · retirado el 16 dic (absorbido por E-21):** la corrección del S&P 500 ya no es noticia de un día y Bolsa
   de EE. UU. se saturaría. Si vuelve a hacer falta, que cuente «cada cuánto pasa una corrección» (fuente histórica
   con nombre), no el cierre del día.
 
+
 ## Saturados (no encargar salvo ESCALAR)
+*20 dic: sin cambios en la ventana de los 15 (W51-14 entra: asunto «fondo indexado / concentración», 1). Saturados
+Deudas y tarjeta · 3 e Interés compuesto · 3. Al límite: Aguinaldo · 2. Bolsa de EE. UU. · 1 + E-27 (y E-24, E-19 de
+acciones: nunca dos seguidos). Tasas e inflación · 0 en la ventana: E-26 y E-25 pueden ir, separadas por más de un día.*
 *19 dic, recuento sobre los últimos 15 publicados, programados o aprobados (W51-01, 02, 04, 05, 07, 08, 09, 10, 11, 13 y W52-01 a 05; sin devueltos): **saturados** Deudas y tarjeta · 3 (W51-02, W51-05, W52-03) e Interés compuesto · 3 (W51-07, W51-08, W52-05). Al límite: Aguinaldo · 2 (W51-01, W51-04). Bolsa de EE. UU. · 1 en la ventana (W52-02; W50-23 ya salió) + E-27 encargado. Cine · 1 (W52-01); Lotería · 1 (W51-13). E-17 (comisión) y E-18 (inflación contra índice) rozan el interés compuesto: cada uno con su ángulo, nunca seguidos.*
 *18 dic, recuento sobre los últimos 15 publicados, programados o aprobados (W50-23, W51-01, 02, 04, 05, 07, 08, 09,
 10, 11 y W52-01 a 05; sin devueltos): **saturados** Deudas y tarjeta · 3 (W51-02, W51-05, W52-03) e Interés compuesto ·
@@ -320,6 +365,7 @@ saturado hasta enero.*
 - Deudas y tarjeta · 2 (W51-02, W51-05): E-16 va de regalos y del «yo de enero», no del pago mínimo.
 
 ## Encargados
+- E-X · «Secreto millonario» y el fondo indexado (exprés, Investigación de tarde) · **W51-14** (Programado) · 19 dic
 - E-21 · Nvidia −50 %: caer un 50 % exige subir un 100 % · **W52-02** (Programado 19 dic 13:30) · 16 dic
 - E-22 · *Avengers: Doomsday* y su punto de equilibrio · **W52-01** (Programado 19 dic 19:30) · 16 dic
 - E-16 · Regalos con tarjeta: el yo de enero · **W52-03** (Programado 21 dic) · 16 dic
