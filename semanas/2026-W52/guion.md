@@ -159,3 +159,23 @@ calculadas con script (fórmulas en cada guion). El texto completo va también d
 - **REPARTO:** narrador → alain (eleven_v4) · toño → voz masculina de personaje · Lupita sin voz.
 - **Remates alternativos:** (a) «Un PER alto no dice “vende”…» (elegido) · (b) «La limonada es la misma. Lo que pagas es el cartel.» · (c) Lupita: «Yo también tengo un cartel: “cerrado los lunes”.»
 - **Notas de producción:** ninguna empresa con nombre como «cara» o «barata»; el S&P 500 solo como el índice del dato. No decir que la bolsa «va a caer» ni «está barata». Ojo con W52-02 (también pizarra con Alain): Decisiones, no en días seguidos.
+
+---
+
+# Guiones · 2026-W52 · Tanda 2
+
+Agente 4 · domingo 20 dic 2026. **El guion completo de cada uno está dentro de su fila de Notion** («Vídeos», Estado =
+`Guion`). Todo `DIBUJO:` en código, ninguna `IMAGEN:`. Duraciones más cortas que en la tanda 1 (Alain no se acelera:
+≤100 palabras). Cifras comprobadas: J.P. Morgan AM (Guide to Retirement 2025), PNC (índice de Navidad 2026), FTC/Fed de
+St. Louis («cohetes y plumas») con WebSearch hoy; las de actualidad, de las fuentes enlazadas en `PARRILLA.md`; los
+ejemplos hipotéticos, con script (10.000 × 1,07^30 = 76.123 frente a 1,065^30 = 66.144 → 9.979; bono al 1 % a 10 años
+descontado al 3 % = 82,9).
+
+| ID | Título | Encargo | Pieza · formato | Quién | Palabras · s | Hipótesis |
+|---|---|---|---|---|---|---|
+| W52-07 | Vendió el martes. El jueves… | E-27 | Reel · regla que pierde + HUD doble (pizarra) | Alain | 98 · ~35 | H79 + H64 + H65 |
+| W52-08 | ¿Qué te quita más: 0,5 % o 10.000 $? | E-17 | Reel · pregunta trampa + contador de años (pizarra) | Alain | 92 · ~32 | H75 (var. 1 de 2) + H62 + H65 |
+| W52-09 | Tu verdadero amor te regaló 52.983 $ | E-25 | Reel · coste que suma por pieza (ticket) | Daniela/Valeria | 92 · ~32 | H61 + H64 + H70 |
+| W52-10 | El barril bajó en elevador. La gasolina, por la escalera | E-12 | Reel · dos figuras etiquetadas, sin voz | — | 0 · ~20 | H80 + H61 |
+| W52-11 | ¿Quién te compra tu bono viejo? | E-26 | Reel · dilema con el bono como personaje (collage) | Valeria | 88 · ~30 | H81 + H62 + H75 |
+| W52-12 | Ni su jefe sabe cuánto vale | E-24 | Reel · un personaje a los dos lados de la mesa (pizarra) | Alain | 100 · ~34 | H82 + H61 + H62 + H65 |
