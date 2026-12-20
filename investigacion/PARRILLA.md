@@ -143,7 +143,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 ### Lun 21 dic
 *(En Metricool: W52-03 a las 13:30.)*
-- **E-12 · El petróleo cayó un 6 % en un día por una votación en Washington: por qué una guerra lejos mueve tu gasolina** · `P2` · inversión: no · caduca: 27 dic
+- **E-12 · El petróleo cayó un 6 % en un día por una votación en Washington: por qué una guerra lejos mueve tu gasolina** → W52-10 (Semana, tanda 2, guion) · `P2` · inversión: no · caduca: 27 dic
   - **Por qué ahora:** el viernes 11 dic 2026 el Brent cayó cerca de un 6 %, hasta ~US$84,8 el barril, su mínimo desde
     finales de agosto, y el WTI un 5,8 % hasta US$77,2, tras una resolución del Congreso de EE. UU. para retirar a sus
     fuerzas de las hostilidades con Irán y por exceso de oferta ([Cooperativa.cl, 11 dic 2026](https://www.cooperativa.cl/noticias/economia/materias-primas/petroleo/el-brent-cayo-6-entre-las-esperanzas-de-una-desescalada-en-medio-oriente/2026-12-11/203602.html);
@@ -181,7 +181,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 
 ### Mié 23 dic
-- **E-17 · Una comisión del 0,5 % parece nada: lo que se come en 30 años de interés compuesto** · `P1` · inversión: sí · caduca: no
+- **E-17 · Una comisión del 0,5 % parece nada: lo que se come en 30 años de interés compuesto** → W52-08 (Semana, tanda 2, guion) · `P1` · inversión: sí · caduca: no
   - **Por qué ahora:** la Consar (México) bajará la comisión media de las Afore de 0,538 % a 0,529 % en 2027, tercer
     año seguido de baja (Expansión, 30 nov 2026; Crónica, 1 dic 2026; banco T-29). La historia se entiende en cualquier
     país: todo fondo o plan de retiro cobra un porcentaje al año.
@@ -195,7 +195,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 
 ### Jue 24 dic
-- **E-24 · Tesla y SpaceX no se pusieron de acuerdo en cuánto valían… y las dos son de Elon Musk** · `P1` · inversión: sí · caduca: 31 dic · candidato para Alain
+- **E-24 · Tesla y SpaceX no se pusieron de acuerdo en cuánto valían… y las dos son de Elon Musk** → W52-12 (Semana, tanda 2, guion) · `P1` · inversión: sí · caduca: 31 dic · candidato para Alain
   - **Por qué ahora:** el 7 dic 2026 Tesla y SpaceX dieron por terminadas sus conversaciones de fusión (un canje de
     acciones que habría creado una empresa de unos US$3,4–3,5 billones) porque sus comités especiales no se pusieron
     de acuerdo en la valoración; Tesla lo comunicó a la SEC. Tesla cerró ese día ≈ −10,4 % (llegó a −12 %) y SpaceX
@@ -222,7 +222,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 
 ### Vie 25 dic
-- **E-25 · Los regalos de «Los doce días de Navidad» cuestan 52.983 dólares: por qué los músicos suben más que los regalos** · `P2` · inversión: no · caduca: 27 dic
+- **E-25 · Los regalos de «Los doce días de Navidad» cuestan 52.983 dólares: por qué los músicos suben más que los regalos** → W52-09 (Semana, tanda 2, guion) · `P2` · inversión: no · caduca: 27 dic
   - **Por qué ahora:** es Navidad, y el índice de precios de Navidad que publica el banco PNC desde hace 43 años (lo
     que costaría comprar todos los regalos de la canción) salió a principios de diciembre: **US$52.983,24 en 2026,
     +2,7 %** frente a los US$51.569,72 de 2025 (cifra reajustada). Los «artistas» (tamborileros, gaiteros, bailarinas)
@@ -246,7 +246,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 
 ### Sáb 26 dic
-- **E-27 · El peor día y el mejor día de la bolsa llegaron con dos días de diferencia: lo que cuesta salirse «hasta que pase»** · `P1` · inversión: sí · caduca: 31 dic (el ancla; la idea no caduca) · candidato para Alain
+- **E-27 · El peor día y el mejor día de la bolsa llegaron con dos días de diferencia: lo que cuesta salirse «hasta que pase»** → W52-07 (Semana, tanda 2, guion) · `P1` · inversión: sí · caduca: 31 dic (el ancla; la idea no caduca) · candidato para Alain
   - **Por qué ahora:** el martes 15 dic 2026 Nvidia tocó su mínimo del año (−50 %) y el S&P 500 cerró en 6.893,46,
     ≈ −11,8 % desde su récord; el jueves 17, el S&P subió **+3,19 %** (7.196,60), el Nasdaq +4,14 % y Nvidia +11,9 %:
     el mejor día de los tres índices desde el 23 nov ([Money Times/Reuters](https://moneytimes.com.br/trump-impulsiona-wall-street-e-dow-jones-fecha-na-maxima-do-dia-davs);
@@ -277,7 +277,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 
 ### Dom 27 dic
-- **E-26 · Japón subió su tasa al nivel más alto en 31 años: qué es un bono y por qué «seguro» no quiere decir «no baja»** · `P1` · inversión: sí · caduca: no (el ancla, 31 dic) · **sube de la reserva el 20 dic** · candidato para Alain
+- **E-26 · Japón subió su tasa al nivel más alto en 31 años: qué es un bono y por qué «seguro» no quiere decir «no baja»** → W52-11 (Semana, tanda 2, guion) · `P1` · inversión: sí · caduca: no (el ancla, 31 dic) · **sube de la reserva el 20 dic** · candidato para Alain
   - **Por qué ahora:** el **viernes 18 dic 2026** el Banco de Japón subió su tasa de 1,25 % a **1,5 %**, la más alta
     desde 1995, con votación 7–2; entra en vigor el lun 21 ([Al Jazeera, 18 dic 2026](https://aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995);
     [Banco de Japón, comunicado](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf);

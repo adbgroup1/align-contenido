@@ -110,6 +110,15 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 20 dic (Semana, tanda 2)
+- **H81 · El concepto financiero con cara:** un concepto abstracto (el bono) convertido en **personaje con etiqueta** («BONO ABUELO
+  1 %» contra «BONO JOVEN 3 %») en un dilema retiene (% que pasa de 3 s) y saca más comentarios por 1.000 vistas que nuestros P1
+  explicativos (CETES 141). Prueba: **W52-11** (E-26). Fuera: RADAR fuera del top «bonos con cara» (7 cuentas, r 14–157) y RADAR #7.
+- **H82 · El mismo personaje a los dos lados de la mesa:** una noticia de empresa contada como sketch de **un solo personaje que
+  cambia de sombrero y se lleva la contraria** supera la mediana y a la biografía narrada (W51-07, 0,46×). Prueba: **W52-12** (E-24).
+- **Repeticiones pedidas por Resultados:** **H75 (pregunta trampa) variación 1 de 2** en W52-08 (0,5 % contra 10.000 $, Alain);
+  **H79** (la regla que pierde) primera prueba en W52-07; **H80** (dos figuras etiquetadas) primera prueba en W52-10.
+
 ### Abiertas el 20 dic (Investigación, ronda nocturna: 25 fichas, 2 de Gemini y 23 de Claude con fotogramas)
 - **H80 · La parábola de dos destinos con etiqueta («EL QUE GANA MÁS / EL QUE INVIERTE»):** un vídeo de 15–25 s con **dos figuras
   etiquetadas** (el rol escrito sobre el cuerpo, técnica 28), **sin narración**, en el que el que parte con ventaja (el sueldo alto, la
