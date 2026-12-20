@@ -801,6 +801,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-20"
+  },
+  {
+   "id": "W51-15",
+   "estilo": "split",
+   "formato": "dos destinos lado a lado + contador",
+   "cierre": "remate",
+   "pista": "lay-back.mp3",
+   "tema": "actualidad",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-20"
   }
  ]
 }

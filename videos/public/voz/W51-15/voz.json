@@ -1,0 +1,510 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "U9TSK9KHMlMU2qkeXlQP + JddqVF50ZSIR7SRbJE6u",
+ "reparto": {
+  "narrador": "narrador",
+  "etiqueta": "JddqVF50ZSIR7SRbJE6u"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Murió el actor de El hombre nuclear. Su personaje costaba seis millones de dólares.",
+   "archivo": "hook.mp3",
+   "segundos": 4.754286,
+   "palabras": [
+    {
+     "t": "Murió",
+     "inicio": 0,
+     "fin": 0.28
+    },
+    {
+     "t": "el",
+     "inicio": 0.293,
+     "fin": 0.32
+    },
+    {
+     "t": "actor",
+     "inicio": 0.373,
+     "fin": 0.64
+    },
+    {
+     "t": "de",
+     "inicio": 0.693,
+     "fin": 0.8
+    },
+    {
+     "t": "El",
+     "inicio": 0.88,
+     "fin": 1.04
+    },
+    {
+     "t": "hombre",
+     "inicio": 1.074,
+     "fin": 1.28
+    },
+    {
+     "t": "nuclear.",
+     "inicio": 1.35,
+     "fin": 2.16
+    },
+    {
+     "t": "Su",
+     "inicio": 2.187,
+     "fin": 2.24
+    },
+    {
+     "t": "personaje",
+     "inicio": 2.286,
+     "fin": 2.8
+    },
+    {
+     "t": "costaba",
+     "inicio": 2.848,
+     "fin": 3.2
+    },
+    {
+     "t": "seis",
+     "inicio": 3.264,
+     "fin": 3.52
+    },
+    {
+     "t": "millones",
+     "inicio": 3.564,
+     "fin": 3.92
+    },
+    {
+     "t": "de",
+     "inicio": 3.973,
+     "fin": 4.08
+    },
+    {
+     "t": "dólares.",
+     "inicio": 4.16,
+     "fin": 4.72
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Cuánto serían hoy? Hay dos cuentas.",
+   "archivo": "promesa.mp3",
+   "segundos": 3.004082,
+   "palabras": [
+    {
+     "t": "¿Cuánto",
+     "inicio": 0.056,
+     "fin": 0.24
+    },
+    {
+     "t": "serían",
+     "inicio": 0.28,
+     "fin": 0.64
+    },
+    {
+     "t": "hoy?",
+     "inicio": 0.68,
+     "fin": 0.88
+    },
+    {
+     "t": "Hay",
+     "inicio": 1.12,
+     "fin": 1.84
+    },
+    {
+     "t": "dos",
+     "inicio": 1.9,
+     "fin": 2.08
+    },
+    {
+     "t": "cuentas.",
+     "inicio": 2.133,
+     "fin": 2.96
+    }
+   ]
+  },
+  {
+   "id": "guardados",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Guardados, para comprar lo mismo, harían falta más de treinta y ocho millones.",
+   "archivo": "guardados.mp3",
+   "segundos": 4.362449,
+   "palabras": [
+    {
+     "t": "Guardados,",
+     "inicio": 0,
+     "fin": 0.64
+    },
+    {
+     "t": "para",
+     "inicio": 0.672,
+     "fin": 0.8
+    },
+    {
+     "t": "comprar",
+     "inicio": 0.84,
+     "fin": 1.12
+    },
+    {
+     "t": "lo",
+     "inicio": 1.173,
+     "fin": 1.28
+    },
+    {
+     "t": "mismo,",
+     "inicio": 1.347,
+     "fin": 1.76
+    },
+    {
+     "t": "harían",
+     "inicio": 1.8,
+     "fin": 2.16
+    },
+    {
+     "t": "falta",
+     "inicio": 2.213,
+     "fin": 2.48
+    },
+    {
+     "t": "más",
+     "inicio": 2.54,
+     "fin": 2.72
+    },
+    {
+     "t": "de",
+     "inicio": 2.747,
+     "fin": 2.8
+    },
+    {
+     "t": "treinta",
+     "inicio": 2.86,
+     "fin": 3.2
+    },
+    {
+     "t": "y",
+     "inicio": 3.28,
+     "fin": 3.36
+    },
+    {
+     "t": "ocho",
+     "inicio": 3.48,
+     "fin": 3.88
+    },
+    {
+     "t": "millones.",
+     "inicio": 3.911,
+     "fin": 4.32
+    }
+   ]
+  },
+  {
+   "id": "broma",
+   "personaje": "etiqueta",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Yo antes impresionaba.",
+   "archivo": "broma.mp3",
+   "segundos": 2.272653,
+   "palabras": [
+    {
+     "t": "Yo",
+     "inicio": 0.507,
+     "fin": 0.72
+    },
+    {
+     "t": "antes",
+     "inicio": 0.787,
+     "fin": 1.12
+    },
+    {
+     "t": "impresionaba.",
+     "inicio": 1.2,
+     "fin": 2.24
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "La otra empieza mal: ese año la bolsa cayó más de un veinte por ciento.",
+   "archivo": "bucle.mp3",
+   "segundos": 4.519184,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "otra",
+     "inicio": 0.224,
+     "fin": 0.48
+    },
+    {
+     "t": "empieza",
+     "inicio": 0.54,
+     "fin": 0.88
+    },
+    {
+     "t": "mal:",
+     "inicio": 0.96,
+     "fin": 1.68
+    },
+    {
+     "t": "ese",
+     "inicio": 1.74,
+     "fin": 1.92
+    },
+    {
+     "t": "año",
+     "inicio": 1.98,
+     "fin": 2.16
+    },
+    {
+     "t": "la",
+     "inicio": 2.187,
+     "fin": 2.24
+    },
+    {
+     "t": "bolsa",
+     "inicio": 2.288,
+     "fin": 2.56
+    },
+    {
+     "t": "cayó",
+     "inicio": 2.6,
+     "fin": 2.88
+    },
+    {
+     "t": "más",
+     "inicio": 2.94,
+     "fin": 3.12
+    },
+    {
+     "t": "de",
+     "inicio": 3.147,
+     "fin": 3.2
+    },
+    {
+     "t": "un",
+     "inicio": 3.227,
+     "fin": 3.28
+    },
+    {
+     "t": "veinte",
+     "inicio": 3.333,
+     "fin": 3.68
+    },
+    {
+     "t": "por",
+     "inicio": 3.72,
+     "fin": 3.84
+    },
+    {
+     "t": "ciento.",
+     "inicio": 3.92,
+     "fin": 4.48
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Pero en un índice de quinientas empresas, con dividendos reinvertidos, a finales de dos mil veinticuatro serían casi mil quinientos millones.",
+   "archivo": "wow.mp3",
+   "segundos": 7.549388,
+   "palabras": [
+    {
+     "t": "Pero",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "en",
+     "inicio": 0.187,
+     "fin": 0.24
+    },
+    {
+     "t": "un",
+     "inicio": 0.293,
+     "fin": 0.4
+    },
+    {
+     "t": "índice",
+     "inicio": 0.44,
+     "fin": 0.72
+    },
+    {
+     "t": "de",
+     "inicio": 0.773,
+     "fin": 0.88
+    },
+    {
+     "t": "quinientas",
+     "inicio": 0.907,
+     "fin": 1.28
+    },
+    {
+     "t": "empresas,",
+     "inicio": 1.351,
+     "fin": 2
+    },
+    {
+     "t": "con",
+     "inicio": 2.02,
+     "fin": 2.08
+    },
+    {
+     "t": "dividendos",
+     "inicio": 2.124,
+     "fin": 2.56
+    },
+    {
+     "t": "reinvertidos,",
+     "inicio": 2.608,
+     "fin": 3.68
+    },
+    {
+     "t": "a",
+     "inicio": 3.72,
+     "fin": 3.76
+    },
+    {
+     "t": "finales",
+     "inicio": 3.82,
+     "fin": 4.16
+    },
+    {
+     "t": "de",
+     "inicio": 4.187,
+     "fin": 4.24
+    },
+    {
+     "t": "dos",
+     "inicio": 4.28,
+     "fin": 4.4
+    },
+    {
+     "t": "mil",
+     "inicio": 4.44,
+     "fin": 4.56
+    },
+    {
+     "t": "veinticuatro",
+     "inicio": 4.587,
+     "fin": 5.12
+    },
+    {
+     "t": "serían",
+     "inicio": 5.2,
+     "fin": 5.6
+    },
+    {
+     "t": "casi",
+     "inicio": 5.68,
+     "fin": 6
+    },
+    {
+     "t": "mil",
+     "inicio": 6.06,
+     "fin": 6.24
+    },
+    {
+     "t": "quinientos",
+     "inicio": 6.293,
+     "fin": 6.8
+    },
+    {
+     "t": "millones.",
+     "inicio": 6.862,
+     "fin": 7.52
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Lo caro nunca fue el hombre. Fue dejar el dinero quieto.",
+   "archivo": "cierre.mp3",
+   "segundos": 3.395918,
+   "palabras": [
+    {
+     "t": "Lo",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "caro",
+     "inicio": 0.14,
+     "fin": 0.4
+    },
+    {
+     "t": "nunca",
+     "inicio": 0.44,
+     "fin": 0.64
+    },
+    {
+     "t": "fue",
+     "inicio": 0.7,
+     "fin": 0.88
+    },
+    {
+     "t": "el",
+     "inicio": 0.907,
+     "fin": 0.96
+    },
+    {
+     "t": "hombre.",
+     "inicio": 1.006,
+     "fin": 1.36
+    },
+    {
+     "t": "Fue",
+     "inicio": 1.64,
+     "fin": 2
+    },
+    {
+     "t": "dejar",
+     "inicio": 2.067,
+     "fin": 2.4
+    },
+    {
+     "t": "el",
+     "inicio": 2.427,
+     "fin": 2.48
+    },
+    {
+     "t": "dinero",
+     "inicio": 2.537,
+     "fin": 2.88
+    },
+    {
+     "t": "quieto.",
+     "inicio": 2.933,
+     "fin": 3.36
+    }
+   ]
+  }
+ ]
+}

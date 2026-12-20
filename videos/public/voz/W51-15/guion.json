@@ -1,0 +1,16 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "etiqueta": "JddqVF50ZSIR7SRbJE6u"
+ },
+ "escenas": [
+  { "id": "hook", "texto": "Murió el actor de El hombre nuclear. Su personaje costaba seis millones de dólares." },
+  { "id": "promesa", "texto": "[curious] ¿Cuánto serían hoy? Hay dos cuentas." },
+  { "id": "guardados", "texto": "Guardados, para comprar lo mismo, harían falta más de treinta y ocho millones." },
+  { "id": "broma", "personaje": "etiqueta", "texto": "[sighs] Yo antes impresionaba." },
+  { "id": "bucle", "texto": "La otra empieza mal: ese año la bolsa cayó más de un veinte por ciento." },
+  { "id": "wow", "texto": "Pero en un índice de quinientas empresas, con dividendos reinvertidos, a finales de dos mil veinticuatro serían casi mil quinientos millones." },
+  { "id": "cierre", "texto": "Lo caro nunca fue el hombre. Fue dejar el dinero quieto." }
+ ]
+}
