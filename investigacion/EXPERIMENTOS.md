@@ -110,6 +110,34 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 20 dic (Investigación, ronda nocturna: 25 fichas, 2 de Gemini y 23 de Claude con fotogramas)
+- **H80 · La parábola de dos destinos con etiqueta («EL QUE GANA MÁS / EL QUE INVIERTE»):** un vídeo de 15–25 s con **dos figuras
+  etiquetadas** (el rol escrito sobre el cuerpo, técnica 28), **sin narración**, en el que el que parte con ventaja (el sueldo alto, la
+  herencia, la mano que lo sube) la pierde y el que sube escalón a escalón (aportes) llega arriba, con **un giro moral al final** (¿vuelve
+  por el otro?) y la pregunta en pantalla «¿tú volverías por él?», supera la mediana y saca más comentarios y compartidos por 1.000 vistas
+  que nuestros P1 explicativos. **Fuera:** «rico contra pobre» en **19 canales en 30 días** y 6 idiomas: The Small Switch **2,8 M, r 1.260**
+  en 37 s sin voz (`qO9xp6dG7Io`; el comentario fijado «be honest: would you go back for him?» tiene 20 likes), 해피강찌 **5,5 M, r 253**
+  (`YSr5dubeKIg`, comparación de tamaño con título fijo), Torks Media 718 mil (r 118), Ulagai Karpom 642 mil, AEverse 381 mil (r 225,
+  «coche a crédito contra bici vieja: ¿quién gana al año?»), majapa-vangapa 369 mil (r 293), BatExplainO r 1.166 (la gallina que se
+  reinvierte, `JLzUMdQWc9k`). **En contra, en casa:** el POV mudo con contador W51-03 hizo 13 vistas (0,05×): **lo mudo solo vale con
+  dos personajes etiquetados, un conflicto visible en el primer fotograma y un giro**, no con un contador solo. **Probar:** «El que gana
+  más contra el que invierte» (o «el coche a crédito contra la bici: 1 año después», con cifras de ejemplo), 3D minimalista de figuras
+  claras sobre azul marino o 2D, música sin voz, 2 etiquetas y 1 frase final; 18–22 s con bucle. Métrica: % que pasa de 3 s, % que llega
+  al final, comentarios y compartidos por 1.000 vistas, contra W51-03 (13) y la mediana. **Legal:** parábola, sin cifras de rentabilidad.
+  RADAR #3.
+- **Refuerzo H70 (CTA de envío a una persona concreta):** Dato Marciano «Para el amigo que te debe plata» **27 mil, r 72, 725 likes**
+  (2,7 % de likes; `GWhtqb63kfg`) cierra con una tarjeta **«MÁNDASELO» con dos celulares «TÚ / EL QUE TE DEBE»** y en la descripción
+  «Mándaselo al que te debe. No le digas nada»; Fosforito repite «envíaselo a tu tía» (`ZxIccHwy1gg`). Van 4 cuentas con el CTA nombrado.
+- **Refuerzo H79 y E-27 (perderse los mejores días):** **19 canales en inglés en 30 días** con «si te pierdes los 10 mejores días…»
+  (vistas pequeñas, r hasta 233: Fabletrap `FBvCGpQGtDA` con la liebre y **la fuente T. Rowe Price en pantalla**; Invested Instead r 137;
+  OurBabyFund r 181; Mine Street, duelo con HUD por personaje, `QyVqXoXDNDY`). En español, **ninguno**: hueco. Para E-27, la liebre que
+  vende en pánico contra la tortuga, HUD doble (H79) y «¿tú habrías vendido?».
+- **Refuerzo H57 / RADAR #1 (el remate de inflación):** Osadaron «todos pueden imprimir dinero en casa» **2,3 M, r 564** (`fX5hV37wGE4`),
+  Planeta Hipótesis «1 billón y no puede comprarse un bocadillo» **113 mil, r 617** (`IwZAfA68Fw4`, HUD «DÍA 40 · 1 BILLÓN DE €» todo el
+  vídeo) y MichiNovaa 38 mil (el comentario top, 12 likes: «la inflación: ¿qué pasó, master?»). La variante «¿y si todos…?» ya tiene 7
+  cuentas que acaban en inflación: **es la siguiente variación de La Calcu con más evidencia** («¿Y si el gobierno te dejara imprimir
+  dinero en casa?», HUD del precio del taco que sube).
+
 ### Abiertas el 19 dic (Investigación, ronda nocturna: 25 fichas, 1 de Gemini y 24 de Claude con fotogramas)
 - **H79 · «Si hubieras invertido» con una regla que te hace perder:** un P1 de «1.000 $ hace N años» en el que el personaje sigue una
   **regla prudente que todos creen que cumplirían** («vendo si cae a la mitad», «vendo cuando suba un 20 %», «espero a que baje») y un

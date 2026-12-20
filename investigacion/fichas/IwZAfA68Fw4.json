@@ -1,0 +1,64 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "IwZAfA68Fw4",
+ "titulo": "Tiene 1 billón de euros y no puede comprarse un bocadillo",
+ "canal": "Planeta Hipótesis",
+ "vistas": 113613,
+ "suscriptores": 184,
+ "ratio": 617.2,
+ "duracion_s": 57,
+ "publicado": "2026-12-16",
+ "formato": "2D cartoon con personaje fijo (Hipo) y contador de días arriba",
+ "nicho": "Dinero / duplicación y absurdo de la riqueza",
+ "hook": {
+  "texto_y_visual_0_3s": "Hipo solo quiere un bocadillo de 3 €; una máquina le da cada día el doble de monedas: «DÍA 2: 3 €» y espera",
+  "tecnica": "Contador de días que duplica + deseo pequeño",
+  "por_que_engancha": "La meta mínima (un bocadillo) contra una cifra que se dispara: ¿por qué no se lo compra?"
+ },
+ "segundo_gancho": "Día 7: 127 € · Día 15: 32.767 € · Día 20: 1.048.575 € · Día 30: 1.073.741.823 €",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Hipo feliz junto a un camión: «Compró…»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "«DÍA 40 · HIPO TIENE 1 BILLÓN DE €», enterrado en monedas, llorando: «…un bocadillo»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Sentado en la cima de una montaña de monedas: «planeta»"
+  }
+ ],
+ "cierre": {
+  "tipo": "el absurdo: con 1 billón no hay bocadillo (inflación / no hay nada que comprar)",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Cápsula morada arriba «DÍA 40 · HIPO TIENE» + cifra amarilla gigante «1 BILLÓN DE €»",
+  "animacion": "sin dato",
+  "subtitulos": "Una palabra con contorno"
+ },
+ "color_y_luz": "Cielo azul, monedas doradas saturadas",
+ "graficos_y_datos": "HUD arriba: día + cifra gigante",
+ "estilo_visual": "2D cartoon con HUD (La Calcu)",
+ "mecanismo_humor": "exageración + ironía (el rico que no puede comprar)",
+ "jerga": "España («bocadillo»)",
+ "que_lo_hace_premium": [
+  "HUD de día + cifra gigante arriba en todo el vídeo",
+  "1.267 likes con 113 mil vistas"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "idea_para_ALIGN": "113 mil, r 617: es nuestro La Calcu + el centavo que se duplica (RADAR #2 y #7) con personaje fijo. Uno de los comentarios hace la lectura de inflación solo. Para ALIGN: «Si una máquina te duplicara el dinero cada día, ¿cuándo te comprarías unos tacos?» con HUD «DÍA N · TIENES $» y remate: el pueblo entero tiene la máquina → los tacos cuestan un billón (inflación). Interés compuesto + inflación en 50 s.",
+ "url": "https://www.youtube.com/shorts/IwZAfA68Fw4"
+}

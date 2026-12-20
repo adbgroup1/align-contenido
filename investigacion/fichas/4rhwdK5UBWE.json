@@ -1,0 +1,63 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "4rhwdK5UBWE",
+ "titulo": "El reloj borra a quien no cumplió sus propósitos ⏰ #shorts",
+ "canal": "TPlayss00",
+ "vistas": 1446,
+ "suscriptores": 11,
+ "ratio": 131.5,
+ "duracion_s": 68,
+ "publicado": "2026-12-17",
+ "formato": "3D tipo Roblox, «en este pueblo», reloj del juicio final",
+ "nicho": "Comedia de año nuevo / propósitos",
+ "hook": {
+  "texto_y_visual_0_3s": "«ROMPÍ MI ALCANCÍA»: el personaje con suéter navideño y una alcancía rosa sobre una caja",
+  "tecnica": "Regla absurda del pueblo + amenaza con reloj",
+  "por_que_engancha": "La regla «el reloj borra a quien no cumplió sus propósitos» crea tensión con cuenta atrás"
+ },
+ "segundo_gancho": "El reloj de la plaza marca casi medianoche y caen regalos",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Rompe la alcancía (propósito de ahorrar fallido)"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Plaza nevada con reloj a casi las 12; la gente corre"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Luz roja: «MIS PIES EMPEZARON…» con una lista de propósitos tachados detrás"
+  }
+ ],
+ "cierre": {
+  "tipo": "giro: el mejor amigo hace algo que nadie esperaba",
+  "hace_bucle": "no",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Mayúsculas blancas con palabra amarilla («ALCANCÍA»)",
+  "animacion": "sin dato",
+  "subtitulos": "Frase corta en el centro"
+ },
+ "color_y_luz": "Noche con luces de colores; rojo de alarma",
+ "graficos_y_datos": "Lista de propósitos (1. … 5.)",
+ "estilo_visual": "3D bloques tipo Roblox (regla del pueblo)",
+ "mecanismo_humor": "lógica absurda + amenaza",
+ "jerga": "neutra",
+ "que_lo_hace_premium": [
+  "Cuenta atrás física (reloj de plaza) como progreso"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "idea_para_ALIGN": "Para el 28–31 dic: «En este pueblo, a medianoche del 31 desaparece quien no cumplió su propósito financiero» con el reloj y la lista de propósitos tachados; solo se salva el que puso el ahorro en automático. Regla del pueblo (fuera del top) + cuenta atrás + remate de inversión automática.",
+ "url": "https://www.youtube.com/shorts/4rhwdK5UBWE"
+}

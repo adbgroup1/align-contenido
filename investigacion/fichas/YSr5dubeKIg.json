@@ -1,0 +1,64 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "YSr5dubeKIg",
+ "titulo": "세계 1위 부자 vs 세계 1위 거지 크기 차이",
+ "canal": "해피강찌 HAPPY SUN",
+ "vistas": 5582536,
+ "suscriptores": 22100,
+ "ratio": 252.6,
+ "duracion_s": 63,
+ "publicado": "2026-11-26",
+ "formato": "2D cartoon coreano, comparación de tamaño rica/pobre",
+ "nicho": "Comedia / rico contra pobre (tamaño)",
+ "hook": {
+  "texto_y_visual_0_3s": "Título fijo arriba «부자랑 거지 크기 차이 실화?» (¿la diferencia de tamaño entre rica y pobre es real?); la pobre tiene una gominola diminuta, la rica una gigante con forma de planeta",
+  "tecnica": "Comparación de tamaño",
+  "por_que_engancha": "Contraste visual exagerado e inmediato; se entiende sin idioma"
+ },
+ "segundo_gancho": "Cada objeto se compara: comida, cubiertos",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Plato diminuto contra planeta de gominola"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Primer plano: la rica muerde el planeta"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Las dos con tapas de bandeja; la rica con gafas pixeladas «thug life»"
+  }
+ ],
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Título fijo arriba en caja blanca, todo el vídeo",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "Colores pastel muy saturados",
+ "graficos_y_datos": "sin dato",
+ "estilo_visual": "2D cartoon (comparación lado a lado)",
+ "mecanismo_humor": "exageración + contraste",
+ "jerga": "coreano",
+ "que_lo_hace_premium": [
+  "Título fijo arriba como en los carteles de serie (H66)",
+  "Comparación en espejo lado a lado"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "idea_para_ALIGN": "5,5 M, r 253: comparación lado a lado con título fijo. Para ALIGN: «La diferencia entre el que invierte 100 al mes y el que no, en tamaño» (de 1 a 30 años, el montón de uno crece y el del otro no): La Calcu a escala física en pantalla partida.",
+ "url": "https://www.youtube.com/shorts/YSr5dubeKIg"
+}

@@ -1,0 +1,63 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "ewX38gYtnGw",
+ "titulo": "La tía de la posada que te hace AUDITORÍA 😂 ¿Y la novia? ¿Y el trabajo? #comedia",
+ "canal": "Que perro oso ",
+ "vistas": 2967,
+ "suscriptores": 21,
+ "ratio": 141.3,
+ "duracion_s": 78,
+ "publicado": "2026-12-15",
+ "formato": "2D caricatura sobre foto real de patio con papel picado",
+ "nicho": "Comedia navideña / posada (México)",
+ "hook": {
+  "texto_y_visual_0_3s": "La tía con lentes de sol y boca abierta, el retrato del primo exitoso en la mano: «¿Y la novia? ¿Y el trabajo?»",
+  "tecnica": "Personaje tipo reconocible al instante",
+  "por_que_engancha": "Identificación: la auditoría familiar de la posada"
+ },
+ "segundo_gancho": "Se metió con la persona equivocada: la abuelita (descripción)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "La tía grita sosteniendo el retrato del primo"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Tú y la tía cara a cara en el patio con papel picado"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "La tía triunfante con un plato de tamales en la mano"
+  }
+ ],
+ "cierre": {
+  "tipo": "giro: la abuelita la pone en su lugar",
+  "hace_bucle": "no",
+  "cta": "«¿Tú también tienes una tía así?»"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "Noche cálida con foco amarillo y papel picado de colores",
+ "graficos_y_datos": "Retrato del primo como prueba",
+ "estilo_visual": "2D recortable sobre fondo fotográfico (técnica de collage)",
+ "mecanismo_humor": "personaje tipo + giro (la abuelita)",
+ "jerga": "mexicana fuerte («güey», «pinche»)",
+ "que_lo_hace_premium": [
+  "Fondo fotográfico real que sitúa al instante (posada mexicana)"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "idea_para_ALIGN": "La auditoría de la tía como formato P3: «La tía te audita y tú le auditas a ella» (cuánto costó su posada; quién pagó). En neutro y sin groserías. Cruza con RADAR #6.",
+ "url": "https://www.youtube.com/shorts/ewX38gYtnGw"
+}

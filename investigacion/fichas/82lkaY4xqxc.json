@@ -1,0 +1,64 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "82lkaY4xqxc",
+ "titulo": "¿Y si ganaras 100 euros cada vez que parpadeas? 💶👀",
+ "canal": "MichiNovaa",
+ "vistas": 38588,
+ "suscriptores": 255,
+ "ratio": 151.3,
+ "duracion_s": 52,
+ "publicado": "2026-12-16",
+ "formato": "2D cartoon con pantalla partida y contador de dinero",
+ "nicho": "Dinero / superpoder hipotético «¿y si…?»",
+ "hook": {
+  "texto_y_visual_0_3s": "Pantalla en cuatro: ojos gigantes, el niño con ojos cerrados, billetes que caen: «¡…parpadear!» y un contador «…67 €»",
+  "tecnica": "Pregunta «¿y si…?» con superpoder de dinero",
+  "por_que_engancha": "Fantasía instantánea de dinero fácil con una trampa (no poder dejar de parpadear)"
+ },
+ "segundo_gancho": "«SUPERPODER · PARPADEO DE ORO» sobre el mundo",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Pantalla partida: ojos, niño y billetes"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Cartel dorado «SUPERPODER PARPADEO DE ORO», el niño con capa sobre el planeta"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "En la cama entre billetes, contador «619.231 €»: «ganas una fortuna»"
+  }
+ ],
+ "cierre": {
+  "tipo": "la trampa: ¿y si no puedes dejar de parpadear?",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Qué harías con tanto dinero?»"
+ },
+ "tipografia": {
+  "estilo": "Cartel dorado tipo videojuego + contador verde arriba",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra a palabra, blanco con contorno"
+ },
+ "color_y_luz": "Morado nocturno y verde de billetes",
+ "graficos_y_datos": "Contador de euros arriba",
+ "estilo_visual": "2D cartoon + HUD de contador (La Calcu)",
+ "mecanismo_humor": "lógica absurda + trampa",
+ "jerga": "neutra (euros)",
+ "que_lo_hace_premium": [
+  "Contador que sube en la esquina superior",
+  "Cartel de «superpoder» como gancho visual"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "idea_para_ALIGN": "El comentario más votado (12) es «La inflación: ¿qué pasó, master?»: el público ya hace solo el remate económico. Para ALIGN, el mismo «¿y si…?» acabando en inflación (RADAR #2c): «¿Y si ganaras 100 dólares cada vez que parpadeas… y todos también?».",
+ "url": "https://www.youtube.com/shorts/82lkaY4xqxc"
+}

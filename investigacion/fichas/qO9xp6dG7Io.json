@@ -1,0 +1,64 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "qO9xp6dG7Io",
+ "titulo": "Rich Kid vs Poor Kid. Nobody Expected The End 🤝 #shorts",
+ "canal": "The Small Switch",
+ "vistas": 2810264,
+ "suscriptores": 2230,
+ "ratio": 1260.2,
+ "duracion_s": 37,
+ "publicado": "2026-12-17",
+ "formato": "3D minimalista (figuras blancas luminosas), parábola sin voz",
+ "nicho": "Motivación / rico contra pobre",
+ "hook": {
+  "texto_y_visual_0_3s": "Figura blanca con corona «RICH KID» bajo una mano gigante de piedra que lo lleva; abajo «POOR KID» escala solo",
+  "tecnica": "Contraste visual con etiquetas",
+  "por_que_engancha": "Dos destinos con etiqueta: injusticia visible y pregunta de qué pasará"
+ },
+ "segundo_gancho": "La mano desaparece; queda el último muro",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "La mano gigante ayuda al «RICH KID»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "El rico sube sobre la mano mientras el pobre trepa el muro"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«NOBODY HELPED HIM»: el pobre arriba, el rico sentado abajo"
+  }
+ ],
+ "cierre": {
+  "tipo": "giro final: ¿vuelve por él? (nadie lo esperaba)",
+  "hace_bucle": "sin dato",
+  "cta": "«Would you have gone back for him?»"
+ },
+ "tipografia": {
+  "estilo": "Etiquetas pequeñas sobre cada personaje; titular grande condensado blanco",
+  "animacion": "sin dato",
+  "subtitulos": "Sin subtítulos de voz (mudo con texto)"
+ },
+ "color_y_luz": "Azul nocturno con lluvia, luz rosa al final",
+ "graficos_y_datos": "Etiquetas RICH KID / POOR KID",
+ "estilo_visual": "3D minimalista de figuras",
+ "mecanismo_humor": "parábola + giro moral",
+ "jerga": "inglés",
+ "que_lo_hace_premium": [
+  "Figuras luminosas sobre fondo oscuro: lectura inmediata",
+  "Dos etiquetas y una frase bastan: sin voz"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "idea_para_ALIGN": "2,8 M, r 1.260 en 37 s y sin voz. Patrón «rico contra pobre» con etiquetas (13 cuentas en esta tanda de búsqueda, de 3 idiomas). Para ALIGN: parábola muda de 15–20 s «EL QUE GANA MÁS / EL QUE INVIERTE»: la mano del sueldo alto lo sube, pero se va (despido); el otro sube escalón a escalón (aportes) y le tiende la mano al final. Sin voz, con música; cierre «¿tú volverías por él?».",
+ "url": "https://www.youtube.com/shorts/qO9xp6dG7Io"
+}

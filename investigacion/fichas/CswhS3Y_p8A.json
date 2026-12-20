@@ -1,0 +1,63 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "CswhS3Y_p8A",
+ "titulo": "¿Y en qué estás trabajando, mijo?\" 🎄 La tía en Navidad 💀 #shorts",
+ "canal": "Monitos de Podcast",
+ "vistas": 1403,
+ "suscriptores": 9,
+ "ratio": 155.9,
+ "duracion_s": 48,
+ "publicado": "2026-11-25",
+ "formato": "2D caricatura sobre audio de podcast, cartel fijo de serie arriba",
+ "nicho": "Comedia navideña / tía que compara (México)",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel fijo «LA TÍA EN NAVIDAD» y pizarra «CURSO INTERNACIONAL · Cómo manejar la máquina que hace trolles · Instructor: Ing. Lauro»: el primo exitoso presentado por la tía",
+  "tecnica": "Comparación con el primo + cartel de serie",
+  "por_que_engancha": "Todos tienen una tía que infla al primo y te pregunta en qué trabajas"
+ },
+ "segundo_gancho": "Tu respuesta («manejas nueve personas») mientras se ve el «SÚPER AHORRO · PAQUETERO» de una tienda de descuento",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "El primo «Ing. Lauro» con su curso internacional"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Tú, con ojeras, de paquetero en la tienda de descuento"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "El tío que levanta los brazos ante el pavo: «¡En la Bodega, ya!»"
+  }
+ ],
+ "cierre": {
+  "tipo": "remate de la tía con grito",
+  "hace_bucle": "no",
+  "cta": "«¿Qué te pregunta tu tía en Navidad? Cuéntanos»"
+ },
+ "tipografia": {
+  "estilo": "Rótulo con contorno, mayúsculas blancas, palabra clave abajo",
+  "animacion": "sin dato",
+  "subtitulos": "Grandes, blancas, abajo"
+ },
+ "color_y_luz": "Interiores navideños con luces",
+ "graficos_y_datos": "Pizarra con título de curso inflado",
+ "estilo_visual": "2D caricatura de podcast (audio ajeno animado; para nosotros: voz propia)",
+ "mecanismo_humor": "comparación + ironía (el título inflado contra el trabajo real)",
+ "jerga": "mexicana natural (con marcas de tiendas)",
+ "que_lo_hace_premium": [
+  "Cartel fijo de serie arriba en cada plano («LA TÍA EN NAVIDAD»)"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "idea_para_ALIGN": "El primo inflado contra tu sueldo real es una cifra comparada: «La tía dice que el primo gana 80 mil al mes. Hagamos la cuenta» (La Calcu le hace auditoría al primo: renta, deudas, auto a crédito → patrimonio neto negativo). Cartel fijo arriba (H66). No usar audio de podcast ajeno.",
+ "url": "https://www.youtube.com/shorts/CswhS3Y_p8A"
+}

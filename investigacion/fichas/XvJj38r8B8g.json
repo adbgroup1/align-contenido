@@ -1,0 +1,64 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "XvJj38r8B8g",
+ "titulo": "Montó una empresa para que le insultaran (ficción) #Shorts",
+ "canal": "ironia-news",
+ "vistas": 10195,
+ "suscriptores": 99,
+ "ratio": 103,
+ "duracion_s": 24,
+ "publicado": "2026-12-13",
+ "formato": "2D cartoon con rótulos grandes en diagonal y contador de euros",
+ "nicho": "Negocios absurdos / humor",
+ "hook": {
+  "texto_y_visual_0_3s": "«¡INÚTIL! +10 €» en rótulos inclinados sobre una señora que lanza el insulto; monedas que saltan",
+  "tecnica": "Cifra que sube con cada acción",
+  "por_que_engancha": "Un negocio absurdo con cuenta clara: cada insulto = 10 €"
+ },
+ "segundo_gancho": "«10 EMPLEADOS»: crece con cola de clientes",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "«¡INÚTIL! +10 €»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "«10 EMPLEADOS»: la cola en la calle"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«¿TONTO O GENIO?» con la cifra de caja de fondo"
+  }
+ ],
+ "cierre": {
+  "tipo": "pregunta binaria «¿TONTO O GENIO?» con el veredicto «¡TONTO!» al lado",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Crees que Pedro es un genio o alguien que se aburría?»"
+ },
+ "tipografia": {
+  "estilo": "Rótulos grandes en cajas oscuras inclinadas + cifra amarilla",
+  "animacion": "sin dato",
+  "subtitulos": "Mayúsculas blancas con palabra amarilla"
+ },
+ "color_y_luz": "Interiores claros, azul y crema",
+ "graficos_y_datos": "Contador de caja «+10 €»",
+ "estilo_visual": "2D cartoon con rótulos inclinados",
+ "mecanismo_humor": "lógica absurda + dilema final",
+ "jerga": "España («inútil»)",
+ "que_lo_hace_premium": [
+  "Cada acción suma una cifra en pantalla",
+  "Cierre binario «¿TONTO O GENIO?» (comentarios)"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "idea_para_ALIGN": "r 103 en 24 s. La pregunta final binaria («¿tonto o genio?») es el cierre de RADAR #7 aplicado a negocios (#1). Para ALIGN: «¿Tonto o genio?» como cierre fijo de la serie «cómo gana dinero X» con un negocio real raro (fuente).",
+ "url": "https://www.youtube.com/shorts/XvJj38r8B8g"
+}

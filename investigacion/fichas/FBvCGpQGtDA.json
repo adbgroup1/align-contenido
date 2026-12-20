@@ -1,0 +1,64 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "FBvCGpQGtDA",
+ "titulo": "He Missed 10 Days. $44,700 Left on the Table. #shorts",
+ "canal": "Fabletrap",
+ "vistas": 466,
+ "suscriptores": 2,
+ "ratio": 233,
+ "duracion_s": 27,
+ "publicado": "2026-12-05",
+ "formato": "2D cartoon con mascota (conejo, «The Hare») y cifra gigante",
+ "nicho": "Inversión / perderse los mejores días",
+ "hook": {
+  "texto_y_visual_0_3s": "Fondo amarillo con rayos: «10 DAYS?!» y el conejo con los brazos arriba",
+  "tecnica": "Cifra corta sorprendente en el gancho",
+  "por_que_engancha": "Que diez días de veinte años valgan la mitad del resultado es contraintuitivo"
+ },
+ "segundo_gancho": "«MISSED 10 BEST DAYS · −$44,700 · ENDING VALUE · OUT OF 20 YEARS» con la fuente T. Rowe Price en pantalla",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "«10 DAYS?!» con el conejo"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Panel oscuro con −$44,700 y la fuente en letra pequeña"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«WOULD YOU SELL?»: el conejo con el móvil en rojo"
+  }
+ ],
+ "cierre": {
+  "tipo": "pregunta «So… would YOU have sold?»",
+  "hace_bucle": "sin dato",
+  "cta": "pregunta"
+ },
+ "tipografia": {
+  "estilo": "Cifra roja gigante con contorno sobre fondo oscuro; titulares blancos",
+  "animacion": "sin dato",
+  "subtitulos": "Frase abajo"
+ },
+ "color_y_luz": "Amarillo de alarma contra azul oscuro",
+ "graficos_y_datos": "Cifra de pérdida + fuente y «past performance» en pantalla",
+ "estilo_visual": "2D mascota + HUD de cifra (La Calcu)",
+ "mecanismo_humor": "ninguno (sorpresa)",
+ "jerga": "inglés",
+ "que_lo_hace_premium": [
+  "Fuente y aviso legal en pantalla (resuelve el límite legal)",
+  "Mascota fija con la fábula (liebre)"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "idea_para_ALIGN": "Es E-27 (los mejores días llegan pegados a los peores). r 233 con 2 subs, y la fuente T. Rowe Price en pantalla. Para ALIGN: la liebre que vende en pánico contra la tortuga que se queda, HUD doble «TÚ / SI AGUANTABAS» (H79) y la pregunta «¿tú habrías vendido?».",
+ "url": "https://www.youtube.com/shorts/FBvCGpQGtDA"
+}

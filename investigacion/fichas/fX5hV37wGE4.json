@@ -1,0 +1,64 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "fX5hV37wGE4",
+ "titulo": "Everyone in Bangladesh Can Print Money… Then THIS Happened 😱💸#Shorts #Osadaron #BengaliComedy",
+ "canal": "Osadaron",
+ "vistas": 2346050,
+ "suscriptores": 4160,
+ "ratio": 563.9,
+ "duracion_s": 60,
+ "publicado": "2026-12-17",
+ "formato": "3D cartoon (Bangladés), personaje fijo (Rafi)",
+ "nicho": "Comedia de dinero / imprimir dinero e inflación",
+ "hook": {
+  "texto_y_visual_0_3s": "Rafi con ojos enormes ante la noticia: todos pueden imprimir dinero en casa",
+  "tecnica": "«¿Y si…?» con regla nueva del gobierno",
+  "por_que_engancha": "Fantasía de riqueza seguida del castigo de la inflación (todos lo imprimen)"
+ },
+ "segundo_gancho": "Compra coche, casa y centro comercial; la impresora desborda billetes",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Rafi atónito"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "La impresora en casa desbordada de fajos"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Rafi conduce un rickshaw: todo el país es «rico» y nadie trabaja"
+  }
+ ],
+ "cierre": {
+  "tipo": "un huevo cuesta 1 crore; vuelve el trueque",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Rótulo bengalí amarillo con contorno rojo",
+  "animacion": "sin dato",
+  "subtitulos": "Grande, centro"
+ },
+ "color_y_luz": "Colores cálidos, 3D suave",
+ "graficos_y_datos": "sin dato",
+ "estilo_visual": "3D cartoon con personaje fijo",
+ "mecanismo_humor": "«¿y si todos…?» + inflación (remate)",
+ "jerga": "bengalí",
+ "que_lo_hace_premium": [
+  "Personaje fijo de canal",
+  "Escalada de compras antes del castigo"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "idea_para_ALIGN": "2,3 M, r 564: la 5.ª cuenta de «¿y si todos imprimen dinero?» que acaba en inflación (RADAR #2c). Ya es el patrón con más evidencia de la variante. Para ALIGN: «¿Y si el gobierno te dejara imprimir dinero en casa?» con La Calcu: el precio del taco sube con cada billete impreso (HUD «TACO: $25 → $250 → $25.000»); Hungría 1946 como dato real al final.",
+ "url": "https://www.youtube.com/shorts/fX5hV37wGE4"
+}

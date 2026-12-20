@@ -1,0 +1,63 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "QyVqXoXDNDY",
+ "titulo": "He Tried To Time The Market. She Didn't.",
+ "canal": "Mine Street",
+ "vistas": 1194,
+ "suscriptores": 13,
+ "ratio": 91.8,
+ "duracion_s": 33,
+ "publicado": "2026-12-18",
+ "formato": "3D vóxel tipo Minecraft, dos personajes con HUD de dinero",
+ "nicho": "Inversión / timing vs DCA",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje de chistera con HUD «■ 340 · DEX'S STASH» arriba, cara de sorpresa",
+  "tecnica": "HUD de saldo por personaje",
+  "por_que_engancha": "Dos estrategias con nombre y saldo visibles: quieres ver quién gana"
+ },
+ "segundo_gancho": "Juno espera la caída perfecta; Dex compra un poco cada semana: «WHAT'S SMARTER, WAITING…»",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Dex con su HUD 340"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Juno: «what's smarter, waiting…»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Juno sobre un montón de lingotes de oro"
+  }
+ ],
+ "cierre": {
+  "tipo": "veredicto",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Subtítulo blanco grande con contorno negro, 2 líneas",
+  "animacion": "sin dato",
+  "subtitulos": "Abajo-centro"
+ },
+ "color_y_luz": "Verde de hierba, azul de cielo, estética Minecraft",
+ "graficos_y_datos": "HUD de saldo por personaje («DEX'S STASH»)",
+ "estilo_visual": "3D vóxel",
+ "mecanismo_humor": "duelo A/B",
+ "jerga": "inglés",
+ "que_lo_hace_premium": [
+  "HUD de saldo nombrado por personaje"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "idea_para_ALIGN": "Segunda cuenta (con Fabletrap) que cuenta timing contra aportes constantes como duelo de dos personajes con HUD propio. Para ALIGN, el duelo de RADAR #7 con dos HUD nombrados («LA PRUDENTE / EL CONSTANTE»), sin estética de Minecraft.",
+ "url": "https://www.youtube.com/shorts/QyVqXoXDNDY"
+}

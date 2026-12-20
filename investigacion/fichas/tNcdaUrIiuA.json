@@ -1,0 +1,63 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "tNcdaUrIiuA",
+ "titulo": "¿Qué carácter tienes según tú año de nacimiento? 🐐Horóscopo Chino #shorts #horóscopochino #horóscopo",
+ "canal": "Luna en Acuario",
+ "vistas": 262818,
+ "suscriptores": 315,
+ "ratio": 834.3,
+ "duracion_s": 16,
+ "publicado": "2026-11-30",
+ "formato": "Imagen fija: lista de los 12 animales sobre paisaje",
+ "nicho": "Tipos de personas / horóscopo chino (año nuevo)",
+ "hook": {
+  "texto_y_visual_0_3s": "«¿QUÉ CARÁCTER TIENES SEGÚN TU AÑO DE NACIMIENTO?» con la lista completa de los 12 años",
+  "tecnica": "Búscate en la lista",
+  "por_que_engancha": "Todos buscan su año: identificación personal y guardado; 16 s y se relee (bucle)"
+ },
+ "segundo_gancho": "sin dato (es una imagen fija)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "La misma lámina (vídeo estático)"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Igual"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Igual"
+  }
+ ],
+ "cierre": {
+  "tipo": "nada: la lámina entera",
+  "hace_bucle": "sí (lámina estática, se relee)",
+  "cta": "Comentar el propio signo"
+ },
+ "tipografia": {
+  "estilo": "Tabla densa con iconos por fila",
+  "animacion": "sin dato",
+  "subtitulos": "No hay"
+ },
+ "color_y_luz": "Paisaje de lago de fondo, tarjeta degradada turquesa-salmón",
+ "graficos_y_datos": "Tabla de 12 filas con años",
+ "estilo_visual": "Carrusel en vídeo (lámina fija)",
+ "mecanismo_humor": "identificación",
+ "jerga": "neutra",
+ "que_lo_hace_premium": [
+  "El espectador se busca: comentarios con su año"
+ ],
+ "nota_calidad_visual_1_10": 4,
+ "idea_para_ALIGN": "262 mil, r 834 con una sola lámina: «búscate en la lista» funciona sin animación. Para ALIGN (carrusel o reel de 15 s): «¿Qué tipo de ahorrador eres según el mes en que naciste?» es pseudociencia; mejor «¿Cuánto tendrías hoy si hubieras invertido 100 $ al mes desde el año en que naciste?» con una fila por año (1985–2005, S&P 500 con fuente). Se busca su año y comenta.",
+ "url": "https://www.youtube.com/shorts/tNcdaUrIiuA"
+}

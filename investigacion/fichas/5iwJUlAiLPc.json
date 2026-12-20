@@ -1,0 +1,63 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "5iwJUlAiLPc",
+ "titulo": "El \"tonto\" que compró todo el mercado #Historia #Curiosidades #Dinero #Negocios #Shorts #viral",
+ "canal": "CuriosoZaw",
+ "vistas": 1939,
+ "suscriptores": 48,
+ "ratio": 40.4,
+ "duracion_s": 59,
+ "publicado": "2026-12-19",
+ "formato": "2D cartoon de historia con personaje excéntrico",
+ "nicho": "Historia de negocios / monopolio",
+ "hook": {
+  "texto_y_visual_0_3s": "Primer plano del «millonario más tonto de América» con sombrero morado y sonrisa pícara: «raro:»",
+  "tecnica": "Personaje del que todos se burlan",
+  "por_que_engancha": "La burla inicial promete revancha (fábula del burlado)"
+ },
+ "segundo_gancho": "Vendía calentadores de cama en el Caribe y compraba barbas de ballena",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Primer plano del excéntrico"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "En la playa, vende un calentador de cama a un isleño"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "«SALEM»: un detective con lupa ante el puesto: «barbas de…»"
+  }
+ ],
+ "cierre": {
+  "tipo": "giro: juntó 340 toneladas y tenía el mercado",
+  "hace_bucle": "no",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Rótulo de lugar en caja («SALEM») + subtítulo blanco",
+  "animacion": "sin dato",
+  "subtitulos": "Una palabra"
+ },
+ "color_y_luz": "Colores saturados, morado protagonista",
+ "graficos_y_datos": "sin dato",
+ "estilo_visual": "2D cartoon de historia",
+ "mecanismo_humor": "fábula del burlado + ironía",
+ "jerga": "neutra",
+ "que_lo_hace_premium": [
+  "Rótulos de lugar como capítulos"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "idea_para_ALIGN": "Fábula del burlado (H72) contada con un caso histórico (Timothy Dexter, siglo XVIII; verificar fuente). Encaja con W51-14 (comprar todo el mercado = fondo indexado): «Le llamaban el tonto porque compraba de todo… como un fondo indexado».",
+ "url": "https://www.youtube.com/shorts/5iwJUlAiLPc"
+}

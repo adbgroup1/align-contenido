@@ -156,6 +156,11 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
 - **La línea grosera citable** (OD1QQ6sOfvI, 156 mil, 3,9 % de likes): los comentarios top repiten el remate
   («Resumen: ALV»). Para nosotros, sin groserías fuertes: una línea final corta y citable.
 
+### Aprendido en la ronda del 20 dic, noche (25 fichas: 2 de Gemini, 23 con hoja de fotogramas)
+- **La tía de la cena es el personaje de diciembre:** 15 canales en español en 30 días con «la tía en Navidad» (r 15–216): «¿y la novia?», «¿y cuánto ganas?», la auditoría de la posada, el regalo con demasiada cinta (Gemini: escalada de herramientas hasta un láser de la NASA, 2,75 s por plano). El mecanismo es **pregunta incómoda + escalada** (`VHNB1e6I3DI`, `ZxIccHwy1gg`, `YZw3UZVkigc`, `ewX38gYtnGw`). Para ALIGN, la pregunta que tiene cifra: **«¿y cuánto ganas?»**, y la tía que infla al primo (`CswhS3Y_p8A`): La Calcu le hace la cuenta al primo. Sin groserías («pinche», «güey» suenan bien en el original, pero vamos en neutro).
+- **«El viernes te pago»** (Dato Marciano `GWhtqb63kfg`, 27 mil, 725 likes): frase de deudor que todo Latinoamérica reconoce; los comentarios juegan con «hoy es viernes». Etiquetas de tipo arriba («SE OFENDIÓ», «EL MORIBUNDO») y cierre «MÁNDASELO» con dos celulares «TÚ / EL QUE TE DEBE» (H70).
+- **Jerga que suena natural en el dinero:** «quincena», «ni modo», «modo ahorro», «maruchan», «a meses sin intereses» (Trazo Toxico `c8xZA2YGczg`, r 2.220, visto por Gemini: tarjeta RECHAZADA en el s 19 como wow).
+
 ### Aprendido en la ronda del 19 dic, noche (25 fichas: 1 de Gemini, 24 con hoja de fotogramas)
 - **«Tipos de personas en…» con número y «¿cuál eres?»** (Planes Remolom `-lfXdEWrHHc` r 96, Colombia: «el de los buñuelos: 8 novenas
   perdidas… llega justo a los buñuelos», «tu tío: la una de la mañana… bailando solo»; ¿Y si...? `-4C52LBN3w4` r 104: duelo «Equipo A:

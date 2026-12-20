@@ -1,0 +1,63 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "wcD4Blu2-HM",
+ "titulo": "Saving Money Is Expensive! 😂🛍️ 50% Off Sale #shorts  #animation #storyblock",
+ "canal": "Billion Bird",
+ "vistas": 1417,
+ "suscriptores": 4,
+ "ratio": 354.3,
+ "duracion_s": 29,
+ "publicado": "2026-12-17",
+ "formato": "3D bloques (estilo Roblox realista), pareja fija",
+ "nicho": "Comedia de pareja / ahorro y rebajas",
+ "hook": {
+  "texto_y_visual_0_3s": "Zia con cara de dolor ante las bolsas: «So… how much did we save?»",
+  "tecnica": "Pregunta con ironía + resultado a la vista",
+  "por_que_engancha": "La lógica de «ahorré un 50 %» que todos usan"
+ },
+ "segundo_gancho": "Mia aparece con muchas bolsas y orgullosa; él con su alcancía",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Zia: «¿cuánto ahorramos?» entre bolsas"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Zia contento con la alcancía (el plan)"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Mia rodeada de bolsas, encogiéndose de hombros"
+  }
+ ],
+ "cierre": {
+  "tipo": "la cuenta: gastar para «ahorrar»",
+  "hace_bucle": "sí (la pregunta abre y cierra)",
+  "cta": "«Watch till the end»"
+ },
+ "tipografia": {
+  "estilo": "Nombre pequeño del personaje sobre el subtítulo blanco con palabra amarilla",
+  "animacion": "sin dato",
+  "subtitulos": "Línea de diálogo con nombre"
+ },
+ "color_y_luz": "Interior cálido, colores pastel",
+ "graficos_y_datos": "sin dato",
+ "estilo_visual": "3D bloques (`3d`)",
+ "mecanismo_humor": "ironía + identificación",
+ "jerga": "inglés",
+ "que_lo_hace_premium": [
+  "Nombre del hablante sobre cada subtítulo (claro en mudo)"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "idea_para_ALIGN": "r 354 con 4 subs: «ahorré 50 %» como gasto. Para ALIGN, en enero (rebajas): «Ahorré 3.000 en las rebajas» y La Calcu suma: gastó 6.000. Pareja fija con nombres sobre el subtítulo.",
+ "url": "https://www.youtube.com/shorts/wcD4Blu2-HM"
+}

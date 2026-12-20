@@ -1,0 +1,63 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "JLzUMdQWc9k",
+ "titulo": "Why Do the Rich Keep Getting Richer ? #bts # #animation #viralshorts #2danimation",
+ "canal": "BatExplainO",
+ "vistas": 26815,
+ "suscriptores": 23,
+ "ratio": 1165.9,
+ "duracion_s": 72,
+ "publicado": "2026-12-15",
+ "formato": "2D cartoon simple (personajes en barriles) con gallinas",
+ "nicho": "Finanzas / por qué los ricos se hacen más ricos",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje en un barril con una gallina en el hombro: «…eggs.»",
+  "tecnica": "Fábula de dos personas con el mismo recurso",
+  "por_que_engancha": "Mismo punto de partida, distinto final: ¿por qué?"
+ },
+ "segundo_gancho": "La mano de Dios reparte monedas a todo el pueblo",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Uno con su gallina (la cuida y la reproduce)"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "La mano que reparte a todos («everyone's…»)"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Tres en barriles sin nada («nothing») y huesos de pollo en el suelo: se la comieron"
+  }
+ ],
+ "cierre": {
+  "tipo": "contraste: el que reinvirtió frente a los que se comieron la gallina",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Subtítulo blanco con barra de progreso verde debajo",
+  "animacion": "sin dato",
+  "subtitulos": "Una palabra"
+ },
+ "color_y_luz": "Cielo azul, tonos sepia",
+ "graficos_y_datos": "Barra de progreso verde bajo el subtítulo",
+ "estilo_visual": "2D cartoon simple",
+ "mecanismo_humor": "fábula",
+ "jerga": "inglés",
+ "que_lo_hace_premium": [
+  "Barra de progreso bajo la palabra"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "idea_para_ALIGN": "r 1.166 con 23 subs: la gallina como activo (ya visto en KathaMotion, RADAR #2, r 288). Son 2 cuentas con la misma metáfora: la gallina que da huevos = activo; comérsela = consumo. Para ALIGN: «Tu aguinaldo es una gallina» (P1 activos contra consumo), 2D, 30 s.",
+ "url": "https://www.youtube.com/shorts/JLzUMdQWc9k"
+}

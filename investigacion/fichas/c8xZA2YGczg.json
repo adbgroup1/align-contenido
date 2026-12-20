@@ -1,0 +1,113 @@
+{
+ "id": "c8xZA2YGczg",
+ "url": "https://www.youtube.com/shorts/c8xZA2YGczg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Cuando te quedan $200 para la quincena y tu amigo dice \"pedimos sushi\" 💀 #shorts",
+ "canal": "Trazo Toxico",
+ "vistas": 2220,
+ "ratio": 2220,
+ "duracion_s": 28,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Modo ahorro extremo con saldo de $200 MXN en la app del banco.",
+  "tecnica": "Empatía con problema financiero cotidiano.",
+  "por_que_engancha": "Identificación rápida con el presupuesto ajustado."
+ },
+ "segundo_gancho": "Propuesta absurda de pedir sushi costoso a meses sin intereses.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Stick figures con $200 en la app bancaria y sopa instantánea.",
+   "tecnica_visual": "UI flotante y personajes vectoriales 2D."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 10,
+   "que_se_ve": "Personaje llega con bandeja de sushi VIP de delivery.",
+   "tecnica_visual": "Entrada lateral con banner superior de app."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 14,
+   "que_se_ve": "Pánico del personaje azul calculando el menú de la semana.",
+   "tecnica_visual": "Fondo rojo con líneas de velocidad de anime."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 18,
+   "que_se_ve": "Explicación del pago a meses sin intereses.",
+   "tecnica_visual": "Texto flotante con viñetas de beneficios ficticios."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 23,
+   "que_se_ve": "Pantalla gigante de tarjeta rechazada por fondos insuficientes.",
+   "tecnica_visual": "Corte a pantalla roja con aviso de error."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 28,
+   "que_se_ve": "Plan B: Sopa servida a la luz de las velas como gourmet.",
+   "tecnica_visual": "Iluminación cálida con personaje desmayado al fondo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 4.6,
+  "comentario": "Rápido y enfocado en los remates cómicos."
+ },
+ "momento_wow": {
+  "segundo": 19,
+  "que_pasa": "Aparición dramática del aviso 'TARJETA RECHAZADA'."
+ },
+ "cierre": {
+  "tipo": "Remate cómico",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold en amarillo y blanco.",
+  "animacion": "Aparición pop sincronizada con el habla.",
+  "subtitulos": "Centrados abajo en mayúsculas."
+ },
+ "color_y_luz": "Fondo oscuro con acentos amarillos y rojos para tensión.",
+ "camara_y_transiciones": [
+  "Cortes directos de escena",
+  "Fondo dinámico para momentos de pánico"
+ ],
+ "efectos": [
+  "Líneas de velocidad",
+  "Partículas de sudor",
+  "Iluminación puntual de vela"
+ ],
+ "graficos_y_datos": "UI simulada de banco y apps de delivery.",
+ "sonido": {
+  "voz": "Voz en off cómica con distintos tonos.",
+  "musica": "Fondo instrumental sutil.",
+  "efectos_sonido": [
+   "Pop de elementos",
+   "Alerta de error bancario"
+  ],
+  "mezcla": "Voz destacada sobre efectos puntuales."
+ },
+ "que_lo_hace_premium": [
+  "Expresividad en animación minimalista",
+  "Diseño de UI claro",
+  "Excelente sincronización de voz y subtítulos"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Pop-in de cartel UI",
+   "como_hacerlo_en_codigo": "Usar spring() para escalar el componente de 0 a 1 con rebote."
+  },
+  {
+   "tecnica": "Subtítulos animados",
+   "como_hacerlo_en_codigo": "Sincronizar palabras según el frame actual con interpolate() o Sequences."
+  }
+ ],
+ "idea_para_ALIGN": "Animación corta usando monigotes 2D para ejemplificar errores comunes en finanzas personales."
+}

@@ -1,0 +1,63 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "ez_YDkhutSE",
+ "titulo": "Encargó DINERO DE VERDAD a la imprenta oficial 😳 #shorts",
+ "canal": "ArruinadosPorLaHistoria",
+ "vistas": 1360,
+ "suscriptores": 6,
+ "ratio": 226.7,
+ "duracion_s": 77,
+ "publicado": "2026-12-17",
+ "formato": "2D cartoon de historia (personajes-bola con chistera)",
+ "nicho": "Historia del dinero / fraude",
+ "hook": {
+  "texto_y_visual_0_3s": "Dos personajes ante un edificio oficial, un fajo de «500» en el aire: «En 1925 falsificó UN contrato…»",
+  "tecnica": "Paradoja: el dinero era real",
+  "por_que_engancha": "El fraude al revés: no imprimió billetes falsos, hizo que la imprenta oficial le imprimiera auténticos"
+ },
+ "segundo_gancho": "200.000 billetes portugueses auténticos, casi el 1 % de la economía",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Los dos personajes y el fajo de 500"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Lluvia de billetes de 500 en la escalinata, el estafador salta"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Un cajero sorprendido: «idénticos»"
+  }
+ ],
+ "cierre": {
+  "tipo": "«el dinero era real. Ese era el problema»",
+  "hace_bucle": "no",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Subtítulo blanco con contorno",
+  "animacion": "sin dato",
+  "subtitulos": "Una palabra"
+ },
+ "color_y_luz": "Morado y naranja, luz dramática de tarde",
+ "graficos_y_datos": "sin dato",
+ "estilo_visual": "2D cartoon de historia",
+ "mecanismo_humor": "ironía + giro",
+ "jerga": "neutra",
+ "que_lo_hace_premium": [
+  "Paradoja en una frase de la descripción"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "idea_para_ALIGN": "Es RADAR #10 (la estafa por dentro) con una historia real y fecha (caso Alves Reis, 1925, dato público). Para ALIGN: «El hombre que hizo que el banco le imprimiera billetes de verdad», 40 s, con el contador «% de la economía» que sube y el remate de por qué la inflación hundió al país. Fuente obligatoria.",
+ "url": "https://www.youtube.com/shorts/ez_YDkhutSE"
+}

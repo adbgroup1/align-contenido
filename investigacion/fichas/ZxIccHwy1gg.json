@@ -1,0 +1,64 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "ZxIccHwy1gg",
+ "titulo": "La tía en Navidad: «¿Y cuánto ganas?» 💸 y llama a la NASA 🚀 #shorts",
+ "canal": "Fosforito Curioso",
+ "vistas": 12174,
+ "suscriptores": 634,
+ "ratio": 19.2,
+ "duracion_s": 15,
+ "publicado": "2026-12-12",
+ "formato": "3D de juguete (estilo plastilina), tía fija de canal",
+ "nicho": "Comedia navideña / «¿y cuánto ganas?»",
+ "hook": {
+  "texto_y_visual_0_3s": "Rótulo «¿Y CUÁNTO GANAS?» en rosa arriba sobre la tía de pelo rojo en la cena",
+  "tecnica": "Pregunta incómoda universal + escalada",
+  "por_que_engancha": "La pregunta que todos temen en la cena; la tía escala la verificación"
+ },
+ "segundo_gancho": "Saca la calculadora, el ábaco, «LLAMA AL BANCO» (con un banco en miniatura en la mesa), la NASA",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "«LLAMA AL BANCO»: la tía con un banco de juguete en la mano"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "La pregunta en primer plano"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "De nuevo el banco (escalada)"
+  }
+ ],
+ "cierre": {
+  "tipo": "remate: «con razón no tienes novio»",
+  "hace_bucle": "no",
+  "cta": "«Envíaselo a tu tía»"
+ },
+ "tipografia": {
+  "estilo": "Rótulo superior en mayúsculas rosa/amarillo con contorno, subtítulo blanco abajo",
+  "animacion": "sin dato",
+  "subtitulos": "1–2 palabras abajo"
+ },
+ "color_y_luz": "Rojo y verde navideño, luz cálida",
+ "graficos_y_datos": "sin dato",
+ "estilo_visual": "3D de juguete (`3d`)",
+ "mecanismo_humor": "escalada + remate de personaje",
+ "jerga": "neutra",
+ "que_lo_hace_premium": [
+  "Objetos miniatura como gag visual (el banco en la mesa)",
+  "15 s: un solo chiste escalado"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "idea_para_ALIGN": "Fosforito (ya en el radar) repite la tía + dinero en 15 s con CTA «envíaselo a tu tía» (H70). Para ALIGN: «La tía pregunta cuánto ganas… y La Calcu le contesta cuánto gana ella por hora en la cena (cero)». Cierre «envíaselo a tu tía».",
+ "url": "https://www.youtube.com/shorts/ZxIccHwy1gg"
+}

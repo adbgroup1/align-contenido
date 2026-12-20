@@ -1,0 +1,63 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "dOVuauiCqoE",
+ "titulo": "¿Aceptarías este trato? El caracol inmortal 🐌💰 #animación #dinero #historia",
+ "canal": "Don Billete",
+ "vistas": 6110,
+ "suscriptores": 6,
+ "ratio": 1018.3,
+ "duracion_s": 50,
+ "publicado": "2026-12-13",
+ "formato": "2D cartoon, dilema absurdo «¿aceptarías?»",
+ "nicho": "Dinero / dilema hipotético",
+ "hook": {
+  "texto_y_visual_0_3s": "Un personaje con gafas de sol y un café, relajado en la playa: «Te ofrecen mil millones y la vida eterna…»",
+  "tecnica": "Dilema con trampa en el gancho",
+  "por_que_engancha": "El trato parece regalado; la trampa (el caracol inmortal) obliga a pensar y comentar"
+ },
+ "segundo_gancho": "El caracol inmortal con ojos enfadados sale de un maletín",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "El rico en la playa con su café"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Frente a un banco rosa con una antena gigante (gasta)"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "El caracol en el maletín: la amenaza"
+  }
+ ],
+ "cierre": {
+  "tipo": "pregunta directa",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Aceptarías el trato? Déjamelo en los comentarios»"
+ },
+ "tipografia": {
+  "estilo": "Subtítulo blanco con contorno, centrado",
+  "animacion": "sin dato",
+  "subtitulos": "Palabra a palabra"
+ },
+ "color_y_luz": "Colores pastel brillantes",
+ "graficos_y_datos": "sin dato",
+ "estilo_visual": "2D cartoon simple (cercano a `documental` 2D)",
+ "mecanismo_humor": "lógica absurda + dilema",
+ "jerga": "neutra",
+ "que_lo_hace_premium": [
+  "Un meme conocido (caracol inmortal) aplicado a dinero"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "idea_para_ALIGN": "r 1.018 con 6 subs: dilema A/B (RADAR #7). Para ALIGN: «Te doy 1 millón hoy, pero cada año que no lo inviertes se te lleva un 7 % un caracol (la inflación)» → la inflación como caracol inmortal que te persigue. Personaje fijo nuevo con estereotipo, como las monedas-bola.",
+ "url": "https://www.youtube.com/shorts/dOVuauiCqoE"
+}

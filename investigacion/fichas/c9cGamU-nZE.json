@@ -1,0 +1,64 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "c9cGamU-nZE",
+ "titulo": "Compraron Alaska y TODOS pensaron que era una locura… 💀",
+ "canal": "Imagina2D",
+ "vistas": 2970,
+ "suscriptores": 5,
+ "ratio": 594,
+ "duracion_s": 50,
+ "publicado": "2026-12-17",
+ "formato": "2D cartoon de historia con personajes-bola y contador",
+ "nicho": "Historia del dinero / la compra que parecía locura",
+ "hook": {
+  "texto_y_visual_0_3s": "«Compraron Alaska y todos pensaron que era una locura»: un personaje con chistera y camiseta de rayas en la nieve, contador «…A: 0» a la izquierda",
+  "tecnica": "Burla inicial + giro de valor",
+  "por_que_engancha": "La compra ridiculizada que resultó la mejor inversión: el espectador ya intuye el giro y quiere confirmarlo"
+ },
+ "segundo_gancho": "En 1867, 7,2 millones de dólares; «era mil…» (la cifra por km²)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Alaska: «carreteras: 0» (contador de lo que no había)"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "La firma: dos personajes con las banderas y la bolsa de dinero"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "1968: «PETRÓLEO», la torre y confeti"
+  }
+ ],
+ "cierre": {
+  "tipo": "fecha y recurso que demuestran el valor",
+  "hace_bucle": "no",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Subtítulo blanco con contorno abajo; rótulos negros de recurso («PETRÓLEO»)",
+  "animacion": "sin dato",
+  "subtitulos": "Una palabra a la vez"
+ },
+ "color_y_luz": "Blanco de nieve con acentos rojos y azules",
+ "graficos_y_datos": "Contador de recursos + calendario «1968»",
+ "estilo_visual": "2D cartoon de historia (`documental` 2D)",
+ "mecanismo_humor": "ironía (todos se burlaron)",
+ "jerga": "neutra",
+ "que_lo_hace_premium": [
+  "Calendario con el año que cambia como progreso",
+  "Rótulo negro grande para cada recurso que aparece"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "idea_para_ALIGN": "r 594 con 5 subs. Es «la inversión de la que todos se burlaron» (RADAR #8, historias de bolsa): para ALIGN, Alain narra «La peor compra de 1867 que hoy vale…» con el contador de valor que sube por fecha (1867 → 1896 oro → 1968 petróleo). Cifras con fuente (compra de 7,2 M $ es dato público). Serie «se burlaron de él» sin «parte N».",
+ "url": "https://www.youtube.com/shorts/c9cGamU-nZE"
+}

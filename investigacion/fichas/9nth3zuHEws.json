@@ -1,0 +1,63 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "9nth3zuHEws",
+ "titulo": "Enterró el DINERO robado en casa del COMISARIO y pasó ESTO 💰 #shorts #curiosidades",
+ "canal": "Mattox History",
+ "vistas": 68008,
+ "suscriptores": 484,
+ "ratio": 140.5,
+ "duracion_s": 56,
+ "publicado": "2026-12-14",
+ "formato": "2D cartoon de historia con 3D de exteriores",
+ "nicho": "Historia / ingenio criminal",
+ "hook": {
+  "texto_y_visual_0_3s": "Dos policías ríen junto a una bolsa roja: «le…»",
+  "tecnica": "Golpe de ingenio",
+  "por_que_engancha": "¿Cómo se esconde el dinero robado donde nadie mira?"
+ },
+ "segundo_gancho": "Lo enterró en el jardín del comisario",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Policías riendo"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "El ladrón cava en el jardín de noche"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Patrullas frente a la casa del comisario"
+  }
+ ],
+ "cierre": {
+  "tipo": "abrió tranquilo con una taza de té",
+  "hace_bucle": "no",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Subtítulo blanco",
+  "animacion": "sin dato",
+  "subtitulos": "Una palabra"
+ },
+ "color_y_luz": "Interiores beige, exteriores verdes saturados",
+ "graficos_y_datos": "sin dato",
+ "estilo_visual": "2D cartoon + fondos 3D",
+ "mecanismo_humor": "ingenio + ironía",
+ "jerga": "neutra",
+ "que_lo_hace_premium": [
+  "Mezcla de personajes 2D con escenarios 3D"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "idea_para_ALIGN": "Comentario más votado (10): «estoy harto de vídeos con IA»: el público detecta y castiga la animación genérica. Avisa: el acabado propio y la cifra verificada son ventaja. Historia de ingenio con dinero: útil solo si hay dato real.",
+ "url": "https://www.youtube.com/shorts/9nth3zuHEws"
+}

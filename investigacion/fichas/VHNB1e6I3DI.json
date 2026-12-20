@@ -1,0 +1,64 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "VHNB1e6I3DI",
+ "titulo": "Si tu tía te pregunta «¿y la novia?» 🎄",
+ "canal": "ingeniería innecesaria",
+ "vistas": 29087,
+ "suscriptores": 452,
+ "ratio": 64.4,
+ "duracion_s": 28,
+ "publicado": "2026-12-12",
+ "formato": "3D estilizado (caras realistas tipo videojuego), pasos numerados",
+ "nicho": "Comedia navideña / tía",
+ "hook": {
+  "texto_y_visual_0_3s": "«PASO 1: UNA ACTRIZ» en un rótulo dorado arriba sobre una mujer en suéter navideño",
+  "tecnica": "Lista de pasos con escalada (ingeniería innecesaria)",
+  "por_que_engancha": "La solución absurdamente cara a un problema pequeño («¿y la novia?»)"
+ },
+ "segundo_gancho": "Paso 2: su familia de actores; diez años después, 40 desconocidos, tres perros y un notario",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "Paso 1: la actriz"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "Primer plano de un actor sonriendo"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "Otra actriz (de la «familia») con lentes"
+  }
+ ],
+ "cierre": {
+  "tipo": "salto de diez años con el resultado absurdo",
+  "hace_bucle": "no",
+  "cta": "«¿Qué te pregunta a ti tu tía en Navidad?»"
+ },
+ "tipografia": {
+  "estilo": "Rótulo pequeño dorado subrayado arriba («PASO 1: …»), karaoke de 1 palabra abajo",
+  "animacion": "sin dato",
+  "subtitulos": "Una palabra a la vez, abajo"
+ },
+ "color_y_luz": "Noche con nieve, luz suave",
+ "graficos_y_datos": "Pasos numerados arriba",
+ "estilo_visual": "3D de personajes (cercano a `3d`)",
+ "mecanismo_humor": "escalada + lógica absurda",
+ "jerga": "neutra",
+ "que_lo_hace_premium": [
+  "Pasos numerados como progreso (H64)",
+  "Caras en primer plano muy expresivas"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "idea_para_ALIGN": "r 64 y 29 mil: pasos numerados con escalada absurda. Para dinero: «Cómo evitar que tu tía te pregunte cuánto ganas, en 3 pasos» con el costo de cada paso sumando arriba (actriz, contador falso, auditoría) hasta superar tu aguinaldo. El contador de costo es el remate.",
+ "url": "https://www.youtube.com/shorts/VHNB1e6I3DI"
+}

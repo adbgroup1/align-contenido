@@ -1,0 +1,64 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "1PLqXR9I-ug",
+ "titulo": "Tu madre quiere aprender a usar Bizum 📱 #shorts",
+ "canal": "NetoReal",
+ "vistas": 1318,
+ "suscriptores": 7,
+ "ratio": 188.3,
+ "duracion_s": 41,
+ "publicado": "2026-12-17",
+ "formato": "3D low-poly, madre e hijo",
+ "nicho": "Comedia + estafa (Bizum, «Hola, mamá»)",
+ "hook": {
+  "texto_y_visual_0_3s": "El hijo con gorra roja y nota «BIZUM PARA MAMÁ: 1. Abre la app del banco 2. Pulsa BIZUM 3. ¡SOLO a gente que conozcas!»",
+  "tecnica": "Identificación + aviso",
+  "por_que_engancha": "Todos le han explicado a su madre algo del móvil"
+ },
+ "segundo_gancho": "«Esa noche le escribe»: «Hola, mamá, he cambiado de móvil»",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "La madre seria: «ESA NOCHE LE ESCRIBE»"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "El hijo explica «con dibujitos»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "La madre de nuevo"
+  }
+ ],
+ "cierre": {
+  "tipo": "el hijo, con «#%&@!» sobre la cabeza: 500 € en 10 segundos",
+  "hace_bucle": "no",
+  "cta": "«¿A tu madre le ha llegado el “Hola, mamá”?» + truco: llama al número de siempre"
+ },
+ "tipografia": {
+  "estilo": "Etiqueta amarilla de tiempo («ESA NOCHE») + subtítulo blanco con palabra en caja roja",
+  "animacion": "sin dato",
+  "subtitulos": "Palabras clave en caja roja"
+ },
+ "color_y_luz": "Low-poly cálido, interiores",
+ "graficos_y_datos": "Nota de instrucciones como objeto en pantalla",
+ "estilo_visual": "3D low-poly",
+ "mecanismo_humor": "identificación + giro",
+ "jerga": "España («Bizum», «móvil»)",
+ "que_lo_hace_premium": [
+  "Etiqueta de tiempo («ESA NOCHE») como salto",
+  "Consejo útil en la descripción"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "idea_para_ALIGN": "RADAR #10 con comedia: la estafa «Hola, mamá / cambié de número» en 41 s, con el aviso útil al final. Para ALIGN (neutro): «Le enseñaste a tu mamá a hacer transferencias. Esa noche…» con el saldo que baja y el cierre «llama al número de siempre». Cruza con H69 y H70 («envíaselo a tu mamá»).",
+ "url": "https://www.youtube.com/shorts/1PLqXR9I-ug"
+}

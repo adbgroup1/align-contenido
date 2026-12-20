@@ -1,0 +1,103 @@
+{
+ "id": "YZw3UZVkigc",
+ "url": "https://www.youtube.com/shorts/YZw3UZVkigc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Mi tía envolvió el regalo con DEMASIADA cinta 🎁😂",
+ "canal": "Mundo Curioso Animdo",
+ "vistas": 28918,
+ "ratio": 215.8,
+ "duracion_s": 33,
+ "formato": "motion sin cara",
+ "nicho": "entretenimiento y humor familiar",
+ "hook": {
+  "texto_y_visual_0_3s": "Una tía envuelve un regalo pequeño con una cantidad exagerada de cinta adhesiva.",
+  "tecnica": "Curiosidad extrema y exageración visual absurda",
+  "por_que_engancha": "Genera intriga inmediata sobre el desenlace del regalo y la reacción del primo."
+ },
+ "segundo_gancho": "La imposibilidad de abrir el regalo usando herramientas cada vez más extremas (tijeras, cuchillo, sierra eléctrica, tanque, láser espacial).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Una mujer envuelve una caja con muchísima cinta adhesiva transparente.",
+   "tecnica_visual": "Personaje animado 2D tipo monigote con expresiones claras y animación fluida."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 13,
+   "que_se_ve": "El primo intenta abrir la caja con las manos, luego tijeras que se rompen y un cuchillo que se dobla.",
+   "tecnica_visual": "Escalada cómica rápida de frustración con efectos de sonido."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 24,
+   "que_se_ve": "Intervienen bomberos con sierra eléctrica, el ejército con un tanque y finalmente un láser desde un satélite de la NASA.",
+   "tecnica_visual": "Cambios de escenario rápidos y escala absurda de soluciones."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 33,
+   "que_se_ve": "La caja se abre y contiene únicamente otro rollo de cinta adhesiva.",
+   "tecnica_visual": "Remate humorístico y plano final con la tía y el primo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.75,
+  "comentario": "Ritmo muy ágil, cada plano introduce una nueva capa de escalada cómica sin tiempos muertos."
+ },
+ "momento_wow": {
+  "segundo": 22,
+  "que_pasa": "La NASA dispara un rayo láser desde el espacio exterior para cortar un paquete de Navidad."
+ },
+ "cierre": {
+  "tipo": "Remate humorístico con giro final",
+  "hace_bucle": false,
+  "cta": "Ninguna (enfoque total en retención y entretenimiento)"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde negro y fondo amarillo o blanco para destacar palabras clave",
+  "animacion": "Aparición dinámica sincronizada palabra por palabra al ritmo de la voz",
+  "subtitulos": "Dinámicos, centrados, estilo kinético vertical"
+ },
+ "color_y_luz": "Paleta de colores vivos y planos, iluminación uniforme estilo cartoon 2D",
+ "camara_y_transiciones": [
+  "Corte directo rápido",
+  "Zoom in y zoom out sutiles para enfatizar expresiones"
+ ],
+ "efectos": [
+  "Sonidos de impacto y rotura",
+  "Efecto de láser espacial",
+  "Zumbidos de sierra"
+ ],
+ "graficos_y_datos": "Banners superiores indicando los personajes o entidades ('MI TÍA', 'BOMBEROS', 'EL EJÉRCITO', 'NASA')",
+ "sonido": {
+  "voz": "Locución masculina expresiva, dinámica y con tono narrativo humorístico",
+  "musica": "Pista instrumental alegre, juguetona y de ritmo constante",
+  "efectos_sonido": [
+   "Croc de tijeras",
+   "Disparo de tanque",
+   "Láser",
+   "Efectos de sorpresa"
+  ],
+  "mezcla": "Voces y efectos de sonido muy destacados por encima de la música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Guion con una progresión cómica impecable y exagerada",
+  "Sincronización perfecta entre los efectos de sonido y la animación",
+  "Animaciones limpias y expresivas con personajes carismáticos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Banners flotantes dinámicos superiores",
+   "como_hacerlo_en_codigo": "Usar componentes absolutos en React con interpolación de opacidad y posición mediante `useCurrentFrame` para que entren rebotando desde arriba."
+  },
+  {
+   "tecnica": "Subtítulos kinéticos palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo (timestamps) y aplicar estilos condicionales cuando `currentTime >= word.start && currentTime <= word.end`."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta misma estructura de escalada absurda para explicar cómo los pequeños gastos diarios (café, suscripciones) destruyen las finanzas personales de forma exagerada."
+}

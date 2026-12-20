@@ -1,0 +1,65 @@
+{
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas)",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "recetas_remotion": [],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "nota_calidad_fuente": "por la miniatura y los fotogramas",
+ "fecha_ficha": "2026-12-20",
+ "id": "GWhtqb63kfg",
+ "titulo": "Para el amigo que te debe plata 💀 #shorts #humor #viral #fyp",
+ "canal": "Dato Marciano",
+ "vistas": 27020,
+ "suscriptores": 375,
+ "ratio": 72,
+ "duracion_s": 77,
+ "publicado": "2026-12-17",
+ "formato": "2D cartoon con dos amigos fijos, carteles de capítulo y CTA de envío",
+ "nicho": "Comedia de dinero / el que te debe (Perú, humor latino)",
+ "hook": {
+  "texto_y_visual_0_3s": "«El viernes te pago»: el que te debe (gorra azul) con cara de sorpresa ante el que cobra; etiqueta verde de capítulo arriba",
+  "tecnica": "Personaje tipo + frase que todos han oído",
+  "por_que_engancha": "Identificación pura: todos tienen un amigo que te debe; la frase «el viernes te pago» es universal"
+ },
+ "segundo_gancho": "Lista de excusas con etiqueta: «SE OFENDIÓ», «EL MORIBUNDO»…",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "que_se_ve": "«SE OFENDIÓ»: el deudor se indigna cuando le cobras"
+  },
+  {
+   "desde_s": "~50 %",
+   "que_se_ve": "«EL MORIBUNDO»: en el hospital con monitor «AY», y aun así «te la pide»"
+  },
+  {
+   "desde_s": "~75 %",
+   "que_se_ve": "De vuelta a «SE OFENDE» (la etiqueta se repite como estribillo)"
+  }
+ ],
+ "cierre": {
+  "tipo": "tarjeta «MÁNDASELO»: dos celulares con cara, «TÚ» y «EL QUE TE DEBE», con un billete con alas",
+  "hace_bucle": "no",
+  "cta": "«Mándaselo al que te debe. No le digas nada 🤫 ¿Cuánto te deben y hace cuánto?»"
+ },
+ "tipografia": {
+  "estilo": "Etiqueta pequeña en cápsula arriba (verde/roja) + palabra amarilla con contorno abajo",
+  "animacion": "sin dato",
+  "subtitulos": "2 palabras grandes abajo"
+ },
+ "color_y_luz": "Fondos de rayos radiales de un color por capítulo (morado, verde)",
+ "graficos_y_datos": "Etiquetas de capítulo arriba",
+ "estilo_visual": "2D cartoon cabezón (estilo `documental` 2D con etiquetas)",
+ "mecanismo_humor": "identificación + personaje tipo + lista de excusas",
+ "jerga": "latina neutra («plata»; descripción peruana)",
+ "que_lo_hace_premium": [
+  "Etiqueta de capítulo arriba en cada tipo (progreso)",
+  "Tarjeta final de envío con los dos celulares «TÚ / EL QUE TE DEBE»",
+  "725 likes con 27 mil vistas (2,7 %): muy alto"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "idea_para_ALIGN": "Prueba casi exacta de H70 (CTA de envío a una persona concreta) fuera: 27 mil, r 72, 725 likes. Para ALIGN: «Los 5 tipos de deudor» con etiquetas arriba (el ofendido, el moribundo, el que te invita a comer con tu dinero…) + HUD «TE DEBE: $1.500 · HACE 238 DÍAS» que sube, y cierre con los dos celulares TÚ / EL QUE TE DEBE: «mándaselo». Lleva H70 y RADAR #5.",
+ "url": "https://www.youtube.com/shorts/GWhtqb63kfg"
+}
