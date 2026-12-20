@@ -10,3 +10,5 @@
 | notificacion.mp3 | Chime Notification | Jofae | CC0 | https://freesound.org/people/Jofae/sounds/380482 | W51-03 (notificación de la app) |
 | domino-clac.mp3 | Domino 1 (recorte 0,21–0,63 s) | Openverse/freesound 522586 | CC0 | https://freesound.org/s/522586/ | W50-21 (ficha de dominó que cae) |
 | domino-cascada.mp3 | Dominos OWI.wav (recorte 0,5–1,45 s) | Openverse/freesound 326470 | CC0 | https://freesound.org/s/326470/ | W50-21 (fila de fichas en cascada) |
+| paso.wav | Paso (ruido marrón filtrado, 0,12 s) | ALIGN (generado con ffmpeg) | Propio | — | W52-10 (gasolina baja la escalera) |
+| zumbido.wav | Zumbido de elevador (seno 70 Hz con trémolo) | ALIGN (generado con ffmpeg) | Propio | — | W52-10 (el elevador baja) |

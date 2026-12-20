@@ -777,6 +777,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-20"
+  },
+  {
+   "id": "W52-10",
+   "estilo": "figuras-etiquetadas",
+   "formato": "parabola-dos-destinos",
+   "cierre": "pregunta",
+   "pista": "minimal-ambient-tech.mp3",
+   "tema": "general",
+   "materia": "vida",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-20"
   }
  ]
 }
