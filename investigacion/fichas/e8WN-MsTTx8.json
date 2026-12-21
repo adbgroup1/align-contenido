@@ -1,0 +1,62 @@
+{
+ "id": "e8WN-MsTTx8",
+ "url": "https://www.youtube.com/shorts/e8WN-MsTTx8",
+ "fuente": "claude+fotogramas",
+ "titulo": "¿Y si hubieras invertido 100 $ con cada nuevo GTA?",
+ "canal": "A Toro Pasado",
+ "vistas": 2762,
+ "suscriptores": 2,
+ "ratio": 1381,
+ "likes": 14,
+ "publicado": "2026-12-17",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 32,
+ "formato": "motion 3D sin cara",
+ "nicho": "inversión: «si hubieras invertido» con cultura pop",
+ "hook": {
+  "texto_y_visual_0_3s": "Un coche de carreras rojo sobre un billete de 100 $ en una mesa con ciudad de noche",
+  "tecnica": "Inversión atada a un evento que el público sigue (cada nuevo GTA)",
+  "por_que_engancha": "La regla «compro 100 $ con cada GTA» y el dedo sobre «Vender» cuando cae"
+ },
+ "segundo_gancho": "«Diez meses después de GTA IV… solo ves 155. ¿Seguirías con el plan?»: la regla puesta a prueba",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "El coche sobre el billete: «a invertir»"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Pantalla «Take-Two · Comprar 100 $» con el coche en la mesa"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "«TOTAL 7.088 $» arriba con el coche brillando: «Y todo empezó»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Sans blanca fina para el total, subtítulo cursiva amarilla",
+  "animacion": "sin dato",
+  "subtitulos": "Sans blanca fina para el total, subtítulo cursiva amarilla"
+ },
+ "color_y_luz": "Ciudad nocturna púrpura y naranja",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "3D de juguete sobre mesa (escala, objeto), total grande arriba",
+ "mecanismo_humor": "ninguno",
+ "jerga": "neutro (España: «acciones de Take-Two»)",
+ "por_que_engancha": "2 suscriptores y 2,8 mil vistas (r 1.381): «si hubieras invertido» con la regla que hace dudar (H79) + cultura pop del momento (GTA VI). Sin comentarios.",
+ "que_lo_hace_premium": [
+  "Objeto de cultura pop como protagonista (coche de juguete)",
+  "Total grande arriba al final"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "«¿Y si hubieras comprado 100 $ de la empresa cada vez que salía una película de Marvel?» (Disney; cifras con fuente y fecha, «no garantiza») con el momento de duda a la mitad («llevas 400 y ves 260: ¿vendes?»). HUD doble TÚ / SI AGUANTABAS (H79). Une RADAR #1 y #5."
+}

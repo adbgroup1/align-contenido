@@ -1,0 +1,61 @@
+{
+ "id": "rg2D-mKKqeY",
+ "url": "https://www.youtube.com/shorts/rg2D-mKKqeY",
+ "fuente": "claude+fotogramas",
+ "titulo": "This is how Gyms actually make money",
+ "canal": "Finclips",
+ "vistas": 1215,
+ "suscriptores": 1,
+ "ratio": 1215,
+ "likes": 13,
+ "publicado": "2026-12-05",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 56,
+ "formato": "motion 2D sin cara",
+ "nicho": "cómo gana dinero un gimnasio",
+ "hook": {
+  "texto_y_visual_0_3s": "Dale con «TAKE A NUMBER — PLEASE» y calendario «MARCH»",
+  "tecnica": "El gimnasio apuesta a que no vuelvas",
+  "por_que_engancha": "Paradoja de negocio + propósitos de Año Nuevo"
+ },
+ "segundo_gancho": "«A real study found monthly members paid about $1…» (estudio de 2006)",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Cola en marzo con sudor"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Dale sonriendo «AND FOR»"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "«IRONPEAK GYM» con la hoja «REAL STUDY (2006)»: «FOUND MONTHLY»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Sans gruesa blanca contorno negro",
+  "animacion": "sin dato",
+  "subtitulos": "Sans gruesa blanca contorno negro"
+ },
+ "color_y_luz": "Rojos y amarillos",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "2D personajes + rótulos gruesos con contorno",
+ "mecanismo_humor": "ironía (el cliente ideal es el que no va)",
+ "jerga": "inglés",
+ "por_que_engancha": "1 suscriptor, 1,2 mil (r 1.215). Cita el estudio real en pantalla (DellaVigna y Malmendier, 2006).",
+ "que_lo_hace_premium": [
+  "Hoja «REAL STUDY» en pantalla (fuente visible)"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "Refuerza RADAR #2/H73 para 1–3 ene: «¿Por qué el gimnasio gana cuando no vas?» con la fuente en pantalla (el estudio de 2006: pagaban ~17 $ por visita con la cuota mensual)."
+}

@@ -1,0 +1,62 @@
+{
+ "id": "nZpsi9pjyo0",
+ "url": "https://www.youtube.com/shorts/nZpsi9pjyo0",
+ "fuente": "claude+fotogramas",
+ "titulo": "Smart Stickman Turns Rain Into Money 💰🌧️😂 #shorts",
+ "canal": "Stickman Hubs",
+ "vistas": 38483,
+ "suscriptores": 48,
+ "ratio": 801.7,
+ "likes": 120,
+ "publicado": "2026-11-25",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 18,
+ "formato": "motion 2D stickman sin voz",
+ "nicho": "ingenio / negocio",
+ "hook": {
+  "texto_y_visual_0_3s": "Dos stickmen bajo la lluvia, uno con el paraguas al revés",
+  "tecnica": "Dos personajes, una decisión distinta",
+  "por_que_engancha": "¿Por qué está recogiendo lluvia?"
+ },
+ "segundo_gancho": "Lo lleva al desierto",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Puesto de agua en el desierto con cola de clientes y el rojo asombrado"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Lluvia: los dos con paraguas"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "El azul con el paraguas lleno en el desierto; luego el puesto y el bocadillo «$»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Sin texto (icono de gota en el cartel)",
+  "animacion": "sin dato",
+  "subtitulos": "Sin texto (icono de gota en el cartel)"
+ },
+ "color_y_luz": "Naranjas desierto / gris lluvia",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "2D stickman plano, sol con gafas",
+ "mecanismo_humor": "giro de ingenio",
+ "jerga": "ninguna",
+ "por_que_engancha": "48 subs, 38 mil (r 802), 18 s mudo. Arbitraje (comprar donde sobra, vender donde falta) contado sin palabras.",
+ "que_lo_hace_premium": [
+  "Contraste de dos escenarios (lluvia/desierto)",
+  "Bocadillo de pensamiento con $"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "«Arbitraje en 15 s»: uno compra paraguas cuando hace sol (baratos) y los vende el día que llueve. Mudo, dos personajes etiquetados (H80). Puente a «comprar barato cuando nadie quiere» (bolsa)."
+}

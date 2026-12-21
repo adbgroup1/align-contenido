@@ -1,0 +1,117 @@
+{
+ "id": "h44n_6M-slA",
+ "url": "https://www.youtube.com/shorts/h44n_6M-slA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Abriste tu regalo antes de Navidad y tu mamá ya viene 🎁",
+ "canal": "Tu Mamá Ya Sabe",
+ "vistas": 332515,
+ "ratio": 75.4,
+ "duracion_s": 77,
+ "formato": "motion sin cara",
+ "nicho": "animaciones de humor y anécdotas de familia sobre finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Madre advirtiendo a un niño triste junto al árbol de Navidad para que no abra su regalo.",
+  "tecnica": "Conflicto inmediato con advertencia prohibitiva y carita de frustración del protagonista.",
+  "por_que_engancha": "Genera curiosidad instantánea sobre el contenido prohibido y activa la empatía por la travesura infantil."
+ },
+ "segundo_gancho": "A los 14 segundos, la madre envía un audio de WhatsApp avisando que olvidó la cartera y regresa pronto, reavivando el peligro.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Beto abre una esquina del regalo a escondidas y descubre sus tenis rojos deseados.",
+   "tecnica_visual": "Zoom rápido a la caja y revelación parcial con flash."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 18,
+   "que_se_ve": "Calendario de diciembre, recordatorio de la fecha y mensaje de voz de la mamá olvidando la cartera.",
+   "tecnica_visual": "Gráfico de calendario con cuenta atrás y mockup de smartphone."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 32,
+   "que_se_ve": "Beto repara el regalo con cinta y negociación con su hermana Sofía a cambio de dinero.",
+   "tecnica_visual": "Transiciones dinámicas y aparición de billetes de soborno."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 45,
+   "que_se_ve": "El papá confiesa que él también abrió regalos de niño y le enseña a arreglarlos con un moño grande.",
+   "tecnica_visual": "Plano medio con reacción humorística y revelación de la complicidad familiar."
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 60,
+   "que_se_ve": "Voltean los regalos hacia la pared para disimular, pero la madre regresa inesperadamente.",
+   "tecnica_visual": "Contteo rápido de cajas volteadas y entrada sorpresa por la puerta."
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 77,
+   "que_se_ve": "La madre descubre que todos los regalos están volteados y Beto disimula de forma graciosa.",
+   "tecnica_visual": "Giro de cámara final y cierre cómico con la revelación del color de los tenis."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Ritmo muy ágil apoyado en gags cortos, giros de guion frecuentes y efectos de sonido en cada acción para mantener la atención alta."
+ },
+ "momento_wow": {
+  "segundo": 41,
+  "que_pasa": "El papá destruye accidentalmente parte del árbol de navidad con un regalo al intentar dar un consejo."
+ },
+ "cierre": {
+  "tipo": "comico con remate sorpresa",
+  "hace_bucle": false,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "fuente sans-serif gruesa con bordes oscuros estilo cartoon",
+  "animacion": "aparición palabra por palabra con escala de rebote y ligero temblor en momentos de tensión",
+  "subtitulos": "sí, subtítulos grandes centrados abajo con resaltado de palabras clave"
+ },
+ "color_y_luz": "paleta navideña brillante de tonos rojos, verdes, morados y dorados con iluminación plana y limpia estilo animación 2D moderna",
+ "camara_y_transiciones": [
+  "cortes directos rápidos",
+  "zooms in y out enfáticos",
+  "desplazamientos laterales tipo slider"
+ ],
+ "efectos": [
+  "destellos de brillo dorados",
+  "gotas de sudor animadas",
+  "vibración de pantalla en golpes",
+  "partículas de luz"
+ ],
+ "graficos_y_datos": "mockups simples de smartphone, billetes con montos claros y calendario animado",
+ "sonido": {
+  "voz": "actuación de voz dinámica con tonos exagerados y expresivos para cada personaje",
+  "musica": "pista instrumental navideña ligera, juguetona y de suspense cómico",
+  "efectos_sonido": [
+   "bips de notificaciones",
+   "crujidos de papel",
+   "golpes secos",
+   "efectos de caja registradora o dinero"
+  ],
+  "mezcla": "voces altas y claras con efectos de sonido muy marcados en primer plano"
+ },
+ "que_lo_hace_premium": [
+  "animación de personajes fluida y expresiva con microgestos constantes",
+  "sincronización perfecta entre gags visuales y efectos de sonido",
+  "narrativa escalonada que escala el conflicto con cada miembro de la familia"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición de billetes o elementos flotantes con rebote elástico",
+   "como_hacerlo_en_codigo": "Usar interpolate con spring() de Remotion para animar la propiedad scale de 0 a 1 con un ligero rebase."
+  },
+  {
+   "tecnica": "Efecto de cuenta atrás o calendario animado con cambio de hojas",
+   "como_hacerlo_en_codigo": "Crear un componente React condicionado por frame para actualizar el número del día y simular el paso de páginas con rotación 3D."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar esta estructura narrativa de 'intento ocultar un gasto/deuda familiar' usando animaciones de estilo plano para explicar cómo ocultar compras impulsivas a la pareja."
+}

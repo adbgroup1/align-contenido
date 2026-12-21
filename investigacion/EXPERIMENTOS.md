@@ -115,6 +115,23 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 21 dic (Investigación, ronda nocturna: 25 fichas, 3 de Gemini y 22 de Claude con fotogramas)
+- **H83 · La lámina guardable «ritual = resultado» con su gemelo que sí funciona:** una sola lámina fija (15–16 s de reel o carrusel de 1–3
+  láminas) en azul marino y dorado con **14 rituales de Año Nuevo para atraer dinero** y, al lado de cada uno, **lo que de verdad lo atrae**
+  («billete en el zapato → 10 % a otra cuenta el día que cobras»), con «guárdala para el 31» dentro de la lámina, consigue **más guardados y
+  compartidos por 1.000 vistas** que nuestra mediana y que cualquier reel animado de la misma semana. Fuera: BienestarIntegral `wrdSxsMmWpg`
+  **317 mil, 3,2 mil likes, lámina fija de 16 s**; Luna en Acuario `tNcdaUrIiuA` 263 mil (r 834) con otra lámina fija «búscate en la lista»;
+  el resto del ritual con regla en 5 cuentas (`LnRpkSs6Q-E` r 294, `vlNDVskFR8w` r 114, `HglQv3enFcY` r 114). Coste casi cero (una lámina).
+  **Probar:** E-28, publicar del 28 al 31 dic (no después: caduca). Métrica: guardados y compartidos por 1.000 vistas y vistas a 48 h frente a la
+  mediana 255. Si gana con >2×, la lámina-lista pasa a formato fijo para fechas (Reyes, San Valentín, la quincena). RADAR #5 y #9.
+- **Refuerzo de H80 (dos destinos mudos con etiqueta):** 5 cuentas más esta noche, todas mudas o casi, de 13 a 18 s: `qx5K3q2eTeA` **104 mil,
+  r 1.122** (el ladrón que deja dinero), `nZpsi9pjyo0` r 802 (el paraguas al revés: arbitraje sin palabras), `Bpi6BxEfE6M` r 402 (**pantalla
+  partida «SAME ALARM. SAME TIME.»**), `lILZEcxE_AE` r 191 y `QdBDLy4Qavk` 458 mil. Ya son 24 canales en 30 días. Variante a probar si W52-10
+  (cohetes y plumas, mudo) no alcanza: **«Mismo sueldo. Mismo día de cobro.»** en split con un saldo arriba de cada uno. RADAR #2.
+- **Refuerzo de H79 (la regla que te hace dudar):** `e8WN-MsTTx8` «100 $ con cada nuevo GTA» r 1.381 («llevas 400 y ves 155: ¿vendes?») y
+  `dJgW9aLhfQs` 100 $/mes en Nvidia con «¿tú habrías aguantado en 2022?» (fuente Yahoo Finance). La pregunta de aguantar en la caída aparece ya
+  en 2 canales en español; con cultura pop (cada GTA, cada película) rinde más. RADAR #6.
+
 ### Abiertas el 20 dic (Semana, tanda 2)
 - **H81 · El concepto financiero con cara:** un concepto abstracto (el bono) convertido en **personaje con etiqueta** («BONO ABUELO
   1 %» contra «BONO JOVEN 3 %») en un dilema retiene (% que pasa de 3 s) y saca más comentarios por 1.000 vistas que nuestros P1

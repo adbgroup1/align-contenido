@@ -1,0 +1,62 @@
+{
+ "id": "dJgW9aLhfQs",
+ "url": "https://www.youtube.com/shorts/dJgW9aLhfQs",
+ "fuente": "claude+fotogramas",
+ "titulo": "¿Qué habría pasado si hubieras invertido 100 $ al mes en Nvidia durante 10 años? 📈",
+ "canal": "Dinero con Reno",
+ "vistas": 1410,
+ "suscriptores": 21,
+ "ratio": 67.1,
+ "likes": 23,
+ "publicado": "2026-12-08",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 84,
+ "formato": "motion 2D sin cara (personaje animal)",
+ "nicho": "inversión: aportes mensuales en Nvidia",
+ "hook": {
+  "texto_y_visual_0_3s": "«DINERO CON RENO»: reno junto a una hucha gigante que revienta de monedas, «En 2021… ¡35.000!»",
+  "tecnica": "Aportes de 100 $/mes con la cifra que crece por fecha",
+  "por_que_engancha": "La pregunta de aguantar: «¿Tú habrías aguantado en 2022?»"
+ },
+ "segundo_gancho": "«¿Tú habrías aguantado en 2022?»: la caída como bucle",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "HUD abajo «NOV 2021 · METIDO 6.000 $ · TENDRÍAS 34.962 $» con la hucha llena"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Igual"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "El reno con una hucha pequeña: «¿TÚ HABRÍAS AGUANTADO EN 2022?»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Sans blanca + cifras verde para el valor",
+  "animacion": "sin dato",
+  "subtitulos": "Sans blanca + cifras verde para el valor"
+ },
+ "color_y_luz": "Fondo negro con viñeta central",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "2D personaje animal fijo + HUD de fecha/metido/tendrías",
+ "mecanismo_humor": "ninguno",
+ "jerga": "neutro",
+ "por_que_engancha": "21 subs, 1,4 mil (r 67). Fuente Yahoo Finance y aviso legal en la descripción: el formato serio de H79 con la pregunta de aguantar.",
+ "que_lo_hace_premium": [
+  "HUD triple METIDO / TENDRÍAS / fecha",
+  "Pregunta de aguantar en la caída"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "Refuerza H79: «100 $ al mes en el S&P 500 desde 2007… ¿habrías aguantado en 2008?» con HUD METIDO/TENDRÍAS y la mascota fija. Neutro, con fuente."
+}

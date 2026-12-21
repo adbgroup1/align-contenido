@@ -1,0 +1,61 @@
+{
+ "id": "2gBitcG7Bdw",
+ "url": "https://www.youtube.com/shorts/2gBitcG7Bdw",
+ "fuente": "claude+fotogramas",
+ "titulo": "He Accidentally Started a Parking Business | Stickman Animation",
+ "canal": "Ztikzel",
+ "vistas": 27493,
+ "suscriptores": 77,
+ "ratio": 357.1,
+ "likes": 139,
+ "publicado": "2026-12-04",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 62,
+ "formato": "motion 2D/3D stickman con voz",
+ "nicho": "historia de negocio accidental",
+ "hook": {
+  "texto_y_visual_0_3s": "Stickman sorprendido ante cartel «PARKING $5/HR»",
+  "tecnica": "Negocio accidental: encuentra dinero bajo el limpiaparabrisas",
+  "por_que_engancha": "¿Cómo se gana dinero con una plaza de parking?"
+ },
+ "segundo_gancho": "«Then the real owner showed up…»",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "«and finds» junto al cartel"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "«morning»: coche rojo en la plaza «LOT A-1»"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "El stickman sonriente: «stranger»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Subtítulo blanco palabra a palabra",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulo blanco palabra a palabra"
+ },
+ "color_y_luz": "Ciudad soleada",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "2D personaje sobre escenario 3D low-poly",
+ "mecanismo_humor": "giro (el dueño real aparece)",
+ "jerga": "inglés",
+ "por_que_engancha": "77 subs, 27 mil (r 357). Historia de negocio con giro final.",
+ "que_lo_hace_premium": [
+  "Cartel de precio como dato en pantalla"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "«Compró una plaza de parking y se volvió negocio»: rendimiento de un activo (renta/precio) explicado con una plaza. P1/P3, cifras de ejemplo."
+}

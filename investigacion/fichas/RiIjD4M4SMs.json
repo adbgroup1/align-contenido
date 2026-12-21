@@ -1,0 +1,61 @@
+{
+ "id": "RiIjD4M4SMs",
+ "url": "https://www.youtube.com/shorts/RiIjD4M4SMs",
+ "fuente": "claude+fotogramas",
+ "titulo": "America, India, Japan are all in debt. So who's lending? #shorts",
+ "canal": "Danny Bhatra ",
+ "vistas": 23383,
+ "suscriptores": 323,
+ "ratio": 72.4,
+ "likes": 472,
+ "publicado": "2026-12-05",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 86,
+ "formato": "cara a cámara + pizarra",
+ "nicho": "deuda pública (India/EE. UU./Japón)",
+ "hook": {
+  "texto_y_visual_0_3s": "«WHO LENDS TO THE GOVERNMENT?» arriba, monigote frente a un edificio de gobierno",
+  "tecnica": "Pregunta de sentido común que nadie se ha hecho",
+  "por_que_engancha": "«Todos los países deben: ¿quién les presta?»"
+ },
+ "segundo_gancho": "«You'll never see money the same way»",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Pizarra: persona → gobierno"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Presentador «YOU'LL NEVER SEE MONEY THE SAME WAY»"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "«WHY DOES THE GOVT BORROW?» con interrogación"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "Serie, parte 1"
+ },
+ "tipografia": {
+  "estilo": "Sans gruesa con palabra amarilla",
+  "animacion": "sin dato",
+  "subtitulos": "Sans gruesa con palabra amarilla"
+ },
+ "color_y_luz": "Pizarra verde oscura",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "cara a cámara + pizarra verde",
+ "mecanismo_humor": "ninguno",
+ "jerga": "inglés (India)",
+ "por_que_engancha": "323 subs, 23 mil (r 72), 472 likes: la pregunta «¿quién le presta al gobierno?» funciona. Serie «The Debt System» parte 1.",
+ "que_lo_hace_premium": [
+  "Pregunta-título fija arriba"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "Para E-26 (bonos): «Todos los países deben dinero. ¿Quién les presta? (Spoiler: tú)». Monigote con su ahorro/pensión → bono → gobierno; Japón sube al 1,5 % (fuente) y qué pasa con el precio de los bonos viejos. `pizarra`, neutro."
+}

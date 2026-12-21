@@ -1,0 +1,61 @@
+{
+ "id": "zpAJhUVNdzI",
+ "url": "https://www.youtube.com/shorts/zpAJhUVNdzI",
+ "fuente": "claude+fotogramas",
+ "titulo": "Why Everything Is Half Off After Christmas #shorts",
+ "canal": "The Wolf of My Street",
+ "vistas": 1911,
+ "suscriptores": 31,
+ "ratio": 61.6,
+ "likes": 35,
+ "publicado": "2026-12-17",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 67,
+ "formato": "motion 2D sin cara",
+ "nicho": "cómo gana dinero una tienda (rebajas del 26 dic)",
+ "hook": {
+  "texto_y_visual_0_3s": "A las 12:01 del 26 dic, el suéter de 60 $ pasa a 30 $",
+  "tecnica": "Pregunta de calendario: «¿por qué todo está a mitad después de Navidad?»",
+  "por_que_engancha": "Lo ves cada año y nunca te preguntaste el porqué"
+ },
+ "segundo_gancho": "«Guardarlo un año cuesta un cuarto de su valor»",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Personaje en tienda «the reindeer»"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Caja «XMAS · KEEP» con etiqueta «$30»"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "Ticket «GIFT CARD −$50 · TOTAL $74»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Ticket con tipografía de recibo",
+  "animacion": "sin dato",
+  "subtitulos": "Ticket con tipografía de recibo"
+ },
+ "color_y_luz": "Morados y verdes",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "2D personaje + objetos con etiqueta de precio + ticket",
+ "mecanismo_humor": "ninguno",
+ "jerga": "inglés",
+ "por_que_engancha": "31 subs, 1,9 mil (r 62). Paradoja de negocio de la semana (RADAR #2) anclada a una fecha (26 dic).",
+ "que_lo_hace_premium": [
+  "Ticket con total como remate"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "«¿Por qué todo está a mitad de precio el 26?» (publicar 25–26 dic): costo de guardar inventario + tarjetas regalo no usadas (dinero que la tienda ya cobró). Estilo `ticket`. RADAR #2."
+}

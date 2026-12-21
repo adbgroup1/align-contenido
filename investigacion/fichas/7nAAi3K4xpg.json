@@ -1,0 +1,61 @@
+{
+ "id": "7nAAi3K4xpg",
+ "url": "https://www.youtube.com/shorts/7nAAi3K4xpg",
+ "fuente": "claude+fotogramas",
+ "titulo": "¿La cuesta de enero empieza en Navidad? Evítala con 100 €",
+ "canal": "El dinero con Beto",
+ "vistas": 1187,
+ "suscriptores": 4,
+ "ratio": 296.8,
+ "likes": 7,
+ "publicado": "2026-12-18",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 29,
+ "formato": "motion 2D sin cara (personaje vóxel)",
+ "nicho": "cuesta de enero (España)",
+ "hook": {
+  "texto_y_visual_0_3s": "Barra «NAVIDAD · TOPE DE GASTO (EJEMPLO 500 €): 400 € / 100 €» arriba con el personaje",
+  "tecnica": "Pregunta «¿la cuesta de enero empieza en Navidad?»",
+  "por_que_engancha": "Barra visible que divide el dinero"
+ },
+ "segundo_gancho": "sin dato",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Barra de tope arriba: «MIRA YA LOS RECIBOS DE ENERO»"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "«REGALOS, COMIDAS Y PLANES:»"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "«¿CUÁNTO VAS A GASTAR? COMENTA» + botón suscríbete"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Cuánto vas a gastar? Comenta» + suscríbete"
+ },
+ "tipografia": {
+  "estilo": "Sans gruesa blanca con palabra amarilla",
+  "animacion": "sin dato",
+  "subtitulos": "Sans gruesa blanca con palabra amarilla"
+ },
+ "color_y_luz": "Oficina clara",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "personaje vóxel + barra HUD arriba",
+ "mecanismo_humor": "ninguno",
+ "jerga": "España (€)",
+ "por_que_engancha": "4 subs, 1,2 mil vistas (r 297), pero 7 likes: alcance sin enganche. Explicativo con CTA de comentar.",
+ "que_lo_hace_premium": [
+  "Barra de reparto arriba todo el vídeo"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "Prueba en contra: el explicativo de la cuesta de enero sin historia rinde poco en likes. En ALIGN, la barra de reparto sirve como HUD dentro de un sketch, no sola."
+}

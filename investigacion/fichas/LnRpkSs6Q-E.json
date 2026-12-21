@@ -1,0 +1,62 @@
+{
+ "id": "LnRpkSs6Q-E",
+ "url": "https://www.youtube.com/shorts/LnRpkSs6Q-E",
+ "fuente": "claude+fotogramas",
+ "titulo": "Un hombre fue condenado a comerse 12 anuales para siempre #animación #añonuevo  #humor",
+ "canal": "Reimaginemos",
+ "vistas": 2056,
+ "suscriptores": 7,
+ "ratio": 293.7,
+ "likes": 35,
+ "publicado": "2026-12-14",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 81,
+ "formato": "motion sin cara (2D)",
+ "nicho": "comedia absurda de Año Nuevo",
+ "hook": {
+  "texto_y_visual_0_3s": "Reloj «0:31» y círculo «3 s» arriba, el hombre con la boca llena de uvas",
+  "tecnica": "Castigo absurdo: condenado a comerse las 12 uvas para siempre",
+  "por_que_engancha": "Exageración de una frustración común (no llegar a tiempo con las uvas)"
+ },
+ "segundo_gancho": "El juez con peluca: «martillo»: el juicio como capítulo",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "HUD «0:31» (tiempo) y «3 s» (por uva) con el hombre atragantado"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "«SR. JUEZ» con peluca dicta sentencia"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "Año siguiente: la familia en la mesa con el plato de uvas, «y uno,»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Subtítulo amarillo con contorno",
+  "animacion": "sin dato",
+  "subtitulos": "Subtítulo amarillo con contorno"
+ },
+ "color_y_luz": "Tonos cálidos navideños",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "2D de personajes-caricatura con HUD de temporizador arriba (estilo rpg suave)",
+ "mecanismo_humor": "lógica absurda + exageración",
+ "jerga": "neutro",
+ "por_que_engancha": "7 suscriptores y 2 mil vistas (r 294): el temporizador arriba convierte un ritual en reto contra reloj.",
+ "que_lo_hace_premium": [
+  "Doble HUD de tiempo (total y por uva)",
+  "Juicio como giro de guion"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "«Condenado a pagar sus 12 meses sin intereses… cada mes, para siempre»: el juez dicta sentencia y el HUD «MES 1/12 · QUEDAN 11» sigue arriba; cada vez que acaba, compra otra cosa a 12 meses y el contador vuelve a 12. Comedia sobre la deuda en bucle (bucle literal al final). P4 enero."
+}

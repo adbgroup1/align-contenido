@@ -1,0 +1,62 @@
+{
+ "id": "L-snUWzhP_M",
+ "url": "https://www.youtube.com/shorts/L-snUWzhP_M",
+ "fuente": "claude+fotogramas",
+ "titulo": "Llegó la Tarjeta Su Deuda: ahora al 29,27 % 🎄💳 #Shorts",
+ "canal": "Medios de Masa",
+ "vistas": 1149,
+ "suscriptores": 29,
+ "ratio": 39.6,
+ "likes": 37,
+ "publicado": "2026-12-02",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 31,
+ "formato": "motion 2D sin cara (anuncio paródico)",
+ "nicho": "sátira de tarjetas de crédito (Colombia)",
+ "hook": {
+  "texto_y_visual_0_3s": "«ANUNCIO» + tarjeta dorada «TARJETA SU DEUDA · VÁLIDA HASTA: SIEMPRE» + «AHORA AL 29,27 %»",
+  "tecnica": "Comercial falso de un producto financiero que dice la verdad",
+  "por_que_engancha": "La parodia del anuncio navideño con el dato real (la tasa de usura de diciembre)"
+ },
+ "segundo_gancho": "«¿Le faltó plata para los regalos? ¡No se preocupe!» → «Porque la Navidad pasa… pero la cuota no»",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "«¡SUBIÓ! para que sienta la Navidad» con el banco disfrazado de Santa"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "«¿Le faltó plata…? ¡No se preocupe!»"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "«Porque la Navidad pasa… …pero la cuota no»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Rótulos con caja roja/verde y letras blancas mayúsculas",
+  "animacion": "sin dato",
+  "subtitulos": "Rótulos con caja roja/verde y letras blancas mayúsculas"
+ },
+ "color_y_luz": "Rojo y verde navideño, tarjeta dorada",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "anuncio paródico 2D (falso comercial) con rótulo «ANUNCIO» y personaje «EL BANCO · ACTUACIÓN»",
+ "mecanismo_humor": "ironía + parodia de anuncio",
+ "jerga": "«plata» (colombiano; en ALIGN, «dinero»)",
+ "por_que_engancha": "29 subs, 1,1 mil vistas (r 40). El dato real (29,27 %, Superfinanciera) y el cálculo de la bici en la descripción: sátira con fuente.",
+ "que_lo_hace_premium": [
+  "Rótulo «ANUNCIO» que enmarca la parodia",
+  "Remate en dos tiempos («la Navidad pasa… / …pero la cuota no»)"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "«Anuncio de la Tarjeta Enero»: comercial navideño falso de un producto inventado («Válida hasta: siempre») que dice la letra pequeña en voz alta, con la tasa media real de tarjetas en México o el CAT con fuente. 20 s, estilo `noticiero`/anuncio. Sin marcas reales."
+}

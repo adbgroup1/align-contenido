@@ -1,0 +1,62 @@
+{
+ "id": "Bpi6BxEfE6M",
+ "url": "https://www.youtube.com/shorts/Bpi6BxEfE6M",
+ "fuente": "claude+fotogramas",
+ "titulo": "The Story You Needed To Hear | Stickman Motivation",
+ "canal": "reelix05",
+ "vistas": 24536,
+ "suscriptores": 61,
+ "ratio": 402.2,
+ "likes": 182,
+ "publicado": "2026-11-23",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 13,
+ "formato": "motion 2D stickman minimalista",
+ "nicho": "hábitos / dos destinos",
+ "hook": {
+  "texto_y_visual_0_3s": "Reloj «06:18» y pantalla partida: dos stickmen con la misma alarma",
+  "tecnica": "«SAME ALARM. SAME TIME.»: mismo punto de partida",
+  "por_que_engancha": "Dos destinos en espejo"
+ },
+ "segundo_gancho": "Uno se levanta, el otro se queda en la cama",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "«5 MIN GET READY» arriba, el de abajo ya va tarde"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "06:01: uno sentado, el otro tumbado"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "«ORGANIZATION MAKES THE DIFFERENCE»: uno sucio y cansado, el otro con maletín"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "Monoespaciada pequeña blanca",
+  "animacion": "sin dato",
+  "subtitulos": "Monoespaciada pequeña blanca"
+ },
+ "color_y_luz": "Negro con luz cálida",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "split horizontal, stickmen blancos sobre fondo oscuro, reloj arriba",
+ "mecanismo_humor": "ninguno",
+ "jerga": "ninguna",
+ "por_que_engancha": "61 subs, 25 mil (r 402), 13 s. Pantalla partida de dos destinos con reloj común: RADAR #3 en clave de hábitos.",
+ "que_lo_hace_premium": [
+  "Split con el mismo reloj arriba",
+  "Moraleja en 4 palabras"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "«Mismo sueldo. Mismo día de cobro.» Split: uno transfiere el 10 % a las 9:01, el otro no; reloj y saldo arriba de cada uno; 13–18 s, mudo. H80."
+}

@@ -253,6 +253,13 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
   dinero: las monedas-bola (H78). POV mudo de temporada: «cuando los vecinos ya sacaron los cohetitos» (v2iepNneta4, r 22). Jerga
   natural: «güey» (en boca del personaje mexicano), «cohetitos», «el burrito sabanero», «la abuela», «a ojo de buen cubero»
   (Moneda de Barrio, iHQ4jp_eFZM). En neutro: «los fuegos artificiales», «a ojo».
+- **La regla de mamá que rompe la abuela (21 dic):** la madre pone la regla de gasto («en el súper no me pides NADA, solo lo de la
+  cena») y quien la rompe es **la abuela**, metiendo cosas en el carrito hasta que la torre se cae y el subtotal sube (Vila Cubo
+  DuXhhsv-zZA, 507 mil, G). Misma familia de chistes: «abriste tu regalo y tu mamá ya viene», con la hermana que **cobra 50 pesos por
+  guardar el secreto** (h44n_6M-slA, 333 mil, G), cuidar al primito «dormido» (uvf4rmArRBQ, 161 mil, G) y la gallina de loza que lleva
+  25 años de regalo en regalo (tjpzrcT8WLQ, r 130). Remate de dinero natural: el ticket que sube y el soborno entre hermanos. Jerga:
+  «ahorita regreso», «nuevecita», «tianguis» (90O1P63vRww); en neutro, «ya vuelvo», «el mercado». **Año Nuevo:** la uva 13
+  (vlNDVskFR8w) y «condenado a comerse las 12 uvas» con el reloj arriba (LnRpkSs6Q-E): regla absurda del ritual, RADAR #5.
 
 ## C. Personajes tipo mexicanos reutilizables
 

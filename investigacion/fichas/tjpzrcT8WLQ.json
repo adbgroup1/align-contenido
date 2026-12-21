@@ -1,0 +1,63 @@
+{
+ "id": "tjpzrcT8WLQ",
+ "url": "https://www.youtube.com/shorts/tjpzrcT8WLQ",
+ "fuente": "claude+fotogramas",
+ "titulo": "Intercambio de Regalos en Familia… La Abuela Regaló Lo MISMO 🎁",
+ "canal": "Ya Casi Vuelvo",
+ "vistas": 32499,
+ "suscriptores": 250,
+ "ratio": 130,
+ "likes": 236,
+ "publicado": "2026-12-19",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 42,
+ "formato": "motion sin cara (2D plano)",
+ "nicho": "comedia familiar navideña",
+ "hook": {
+  "texto_y_visual_0_3s": "Título: «La abuela regaló lo MISMO»; portada «25 AÑOS» con la gallina de loza en el centro de un círculo de caras de la familia",
+  "tecnica": "Objeto que circula: un regalo que lleva décadas dando vueltas",
+  "por_que_engancha": "Todos tienen un regalo así en casa: identificación inmediata y curiosidad por qué hay dentro"
+ },
+ "segundo_gancho": "«Y adentro había algo que nadie había visto» (descripción): bucle abierto sobre el contenido de la caja",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Flashback «2007 · FELIZ ANIVERSARIO»: la gallina pasa de mano en mano con la etiqueta «PARA: ~~RAFA~~ BEATRIZ» tachada"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Vuelve el círculo «25 AÑOS … y nadie la» (usó): diagrama de recorrido del regalo"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "La gallina abierta en la mesa con un papel dentro; cuadro «6 MESES → 2 AÑOS» tachado en la pared"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "Comentario fijado con pregunta de confesión"
+ },
+ "tipografia": {
+  "estilo": "Sans redonda gruesa amarilla/blanca con contorno; subtítulos centrados abajo",
+  "animacion": "sin dato",
+  "subtitulos": "Sans redonda gruesa amarilla/blanca con contorno; subtítulos centrados abajo"
+ },
+ "color_y_luz": "Morados y rojos navideños saturados, fondos planos",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "2D plano tipo cartel, fechas grandes arriba (técnica de saltos de fecha), etiquetas tachadas",
+ "mecanismo_humor": "identificación + giro (la caja vuelve a quien la regaló, con algo dentro)",
+ "jerga": "ninguna regional; «nuevecita», «gallina de loza» (neutro)",
+ "por_que_engancha": "El regalo reciclado es universal; el comentario fijado del canal pide confesiones («¿qué regalo les dieron y lo regalaron a otro?») y convierte el vídeo en conversación. 250 suscriptores y 32 mil vistas en 2 días (r 130).",
+ "que_lo_hace_premium": [
+  "Fechas gigantes como capítulos",
+  "Etiqueta de destinatario tachada como gag visual repetido",
+  "Diagrama circular de quién tuvo el regalo"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "«El regalo que lleva 25 años dando vueltas»… pero es dinero: un billete de 100 $ de 2001 que la familia se regala sin gastarlo nunca, con un HUD que muestra lo que vale hoy por la inflación (pierde ~45 %) y lo que valdría invertido (cifra con fuente y «no garantiza»). Saltos de fecha (H76) + giro final. Cierre: «¿qué regalo reciclaste tú?»."
+}

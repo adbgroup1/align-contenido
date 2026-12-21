@@ -1,0 +1,99 @@
+{
+ "id": "DuXhhsv-zZA",
+ "url": "https://www.youtube.com/shorts/DuXhhsv-zZA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "No MERCADO, não me pede NADA",
+ "canal": "Vila Cubo",
+ "vistas": 506571,
+ "ratio": 101.9,
+ "duracion_s": 58,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Ahorro inteligente",
+ "hook": {
+  "texto_y_visual_0_3s": "En el mercado no me pides nada, solo vamos a comprar el panetone.",
+  "tecnica": "Establecer regla estricta que sabemos que se va a romper",
+  "por_que_engancha": "Genera curiosidad inmediata sobre cómo la madre va a perder el control de su propio presupuesto ante los caprichos."
+ },
+ "segundo_gancho": "La abuela pidiendo cosas cada vez más caras y absurdas en los segundos 7 y 15.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "La madre con carrito y su hijo negociando en la entrada del supermercado.",
+   "tecnica_visual": "Plano medio animado 3D estilo voxel/Minecraft."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 24,
+   "que_se_ve": "La abuela añade pasas, jamón y diadema navideña a escondidas.",
+   "tecnica_visual": "Cámara fija siguiendo el carrito con zoom progresivo."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 42,
+   "que_se_ve": "El carrito lleno colapsa y tumba la pirámide de panetones.",
+   "tecnica_visual": "Plano cenital descendente simulando descontrol."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 58,
+   "que_se_ve": "Llegada a caja con cuenta desorbitada y la abuela pidiendo un chocolate más.",
+   "tecnica_visual": "Plano frontal en caja registradora con marcador de precio subiendo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4.8,
+  "comentario": "Ritmo ágil impulsado por la comedia de situación y la acumulación de gastos ocultos."
+ },
+ "momento_wow": {
+  "segundo": 35,
+  "que_pasa": "La avalancha masiva de cajas de panetone al tocar la estantería."
+ },
+ "cierre": {
+  "tipo": "Remate humorístico irónico",
+  "hace_bucle": false,
+  "cta": "Ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa estilo meme 3D con borde negro",
+  "animacion": "Aparición palabra por palabra con escala y rebote",
+  "subtitulos": "Centrales, dinámicos, resaltando palabras clave en amarillo"
+ },
+ "color_y_luz": "Iluminación brillante de supermercado con tonos navideños rojos y dorados",
+ "camara_y_transiciones": [
+  "Corte directo rápido",
+  "Zoom in gradual en expresiones de sorpresa",
+  "Plano cenital para caos"
+ ],
+ "efectos": [
+  "Sonidos de madera cayendo",
+  "Efecto de caja registradora",
+  "Bocinas cómicas"
+ ],
+ "graficos_y_datos": "Pantalla de subtotal en caja con números rojos escalando rápidamente",
+ "sonido": {
+  "voz": "Doblaje cómico express con múltiples personajes y tonos exagerados",
+  "musica": "Música navideña en loop con tono de comedia slapstick",
+  "efectos_sonido": [
+   "Pasos",
+   "Caída de cajas",
+   "Bip de caja registradora"
+  ],
+  "mezcla": "Voces y efectos muy destacados sobre la música instrumental"
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D estilo voxel personalizada y expresiva",
+  "Narrativa visual clara de principio a fin",
+  "Efectos de sonido sincronizados perfectamente con cada acción"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de dinero ascendente sincronizado con animación de carrito",
+   "comentario": "Usar interpolate en React para incrementar el valor numérico del ticket de compra a medida que pasan los segundos."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un Reel animado en 3D que muestre cómo pequeños gastos hormiga (tipo uva pasa, jamón navideño) destruyen el presupuesto mensual de ahorro sin que te des cuenta."
+}

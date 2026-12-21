@@ -1,0 +1,62 @@
+{
+ "id": "YM8E948v0oA",
+ "url": "https://www.youtube.com/shorts/YM8E948v0oA",
+ "fuente": "claude+fotogramas",
+ "titulo": "Money Pills Part 2 💊 Most People Pick Wrong #money #shorts",
+ "canal": "Paycheck Owl",
+ "vistas": 1231,
+ "suscriptores": 3,
+ "ratio": 410.3,
+ "likes": 22,
+ "publicado": "2026-12-19",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 37,
+ "formato": "motion 2D sin cara (quiz)",
+ "nicho": "dilema de dinero «¿qué pastilla eliges?»",
+ "hook": {
+  "texto_y_visual_0_3s": "«PART 2 · MOST PICK WRONG»: tres pastillas «$1M RIGHT NOW / $1,000 EVERY DAY / $1 EVERY MINUTE»",
+  "tecnica": "Elección de tres con la respuesta contraintuitiva",
+  "por_que_engancha": "Todos eligen el millón"
+ },
+ "segundo_gancho": "Barras que crecen «TOTAL AFTER 10 YEARS»",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "«YOUR ADVISOR RN 😭»: barras $1M y $3,65M"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Las tres pastillas, contador «2»"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "Gana la pequeña: $5,26M, «THE TINY PILL»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "«Which one did you take?»"
+ },
+ "tipografia": {
+  "estilo": "Sans gruesa con color por opción",
+  "animacion": "sin dato",
+  "subtitulos": "Sans gruesa con color por opción"
+ },
+ "color_y_luz": "Fondos de rayos (azul, rojo, verde) por fase",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "quiz 2D con barras que crecen y mascota (búho)",
+ "mecanismo_humor": "meme («your advisor rn 😭»)",
+ "jerga": "inglés",
+ "por_que_engancha": "3 subs, 1,2 mil (r 410). Variante del RADAR #6 con tres opciones y barras.",
+ "que_lo_hace_premium": [
+  "Barras comparativas",
+  "Cuenta atrás para elegir"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "Refuerza H75: «¿1 millón hoy, 1.000 al día o 1 por minuto durante 10 años?» y luego el giro ALIGN: «y si el millón lo inviertes al 7 %…» (hipotético) gana el millón: dos vueltas de tuerca."
+}

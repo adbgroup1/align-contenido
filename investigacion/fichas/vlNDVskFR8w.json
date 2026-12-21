@@ -1,0 +1,62 @@
+{
+ "id": "vlNDVskFR8w",
+ "url": "https://www.youtube.com/shorts/vlNDVskFR8w",
+ "fuente": "claude+fotogramas",
+ "titulo": "Si en Año Nuevo te toca una uva de más… NO TE LA COMAS 🍇😱",
+ "canal": "DarkMotion",
+ "vistas": 3774,
+ "suscriptores": 33,
+ "ratio": 114.3,
+ "likes": 55,
+ "publicado": "2026-12-18",
+ "fecha_ficha": "2026-12-21",
+ "duracion_s": 64,
+ "formato": "motion sin cara (2D)",
+ "nicho": "terror-comedia de tradición de Año Nuevo",
+ "hook": {
+  "texto_y_visual_0_3s": "«12 CAMPANADAS» arriba, la niña sonriendo «Doce.» con el plato vacío",
+  "tecnica": "Regla de tradición + amenaza: «si te toca una uva de más, NO TE LA COMAS»",
+  "por_que_engancha": "Toma un ritual que todos hacen y le pone una regla prohibida: el clásico «regla del pueblo»"
+ },
+ "segundo_gancho": "El reloj da la campanada número trece (descripción)",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Contador «12 UVAS» arriba; plato con 12 uvas «cada quién»"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Vuelve «12 CAMPANADAS» con la niña"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "La familia mirando de frente, rostros preocupados: «Todos volvieron»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Tú te la habrías comido? Dímelo en los comentarios · Mándaselo a alguien»"
+ },
+ "tipografia": {
+  "estilo": "Numeral amarillo enorme arriba con rótulo pequeño; subtítulo palabra a palabra amarillo",
+  "animacion": "sin dato",
+  "subtitulos": "Numeral amarillo enorme arriba con rótulo pequeño; subtítulo palabra a palabra amarillo"
+ },
+ "color_y_luz": "Cálidos y oscuros, luz de lámpara",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "2D tipo cartoon, contador fijo arriba («12 CAMPANADAS / 12 UVAS»)",
+ "mecanismo_humor": "regla absurda / mini-terror con giro",
+ "jerga": "neutro",
+ "por_que_engancha": "33 suscriptores y 3,8 mil vistas (r 114). CTA doble «¿te la habrías comido?» + «mándaselo a alguien»; sin comentarios visibles aún.",
+ "que_lo_hace_premium": [
+  "Contador fijo arriba como progreso (12)",
+  "Plano frontal de la familia como remate"
+ ],
+ "nota_calidad_visual_1_10": null,
+ "idea_para_ALIGN": "«En esta familia, la uva 13 es la deuda de diciembre»: cada uva es un gasto de las fiestas, y cuando sobra una (el pago de enero de la tarjeta) nadie se la quiere comer. Contador «UVA 13/12» arriba. P4 para 28–31 dic, cifra de ejemplo."
+}
