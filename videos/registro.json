@@ -825,6 +825,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-21"
+  },
+  {
+   "id": "W52-11",
+   "estilo": "collage",
+   "formato": "dilema con el concepto como personaje",
+   "cierre": "pregunta",
+   "pista": "sunlight.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-21"
   }
  ]
 }

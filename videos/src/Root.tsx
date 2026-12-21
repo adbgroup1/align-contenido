@@ -71,6 +71,7 @@ import { EXTRA_W5113, W5113 } from "./videos/W51-13";
 import { EXTRA_W5209, W5209 } from "./videos/W52-09";
 import { EXTRA_W5208, W5208 } from "./videos/W52-08";
 import { EXTRA_W5207, W5207 } from "./videos/W52-07";
+import { EXTRA_W5211, W5211 } from "./videos/W52-11";
 import { DURACION_W5210, W5210 } from "./videos/W52-10";
 import { EXTRA_W5021, W5021 } from "./videos/W50-21";
 import { EXTRA_W5022, W5022 } from "./videos/W50-22";
@@ -831,6 +832,16 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         defaultProps={{ videoId: "W52-09", voz: null }}
         calculateMetadata={metadataConVoz(EXTRA_W5209)}
+      />
+      <Composition
+        id="W52-11"
+        component={W5211}
+        durationInFrames={900}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ videoId: "W52-11", voz: null }}
+        calculateMetadata={metadataConVoz(EXTRA_W5211)}
       />
       <Composition
         id="W52-07"

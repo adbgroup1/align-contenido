@@ -1,0 +1,604 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "JddqVF50ZSIR7SRbJE6u",
+ "reparto": null,
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Japón tardó treinta y un años en hacer esto.",
+   "archivo": "hook.mp3",
+   "segundos": 3.082449,
+   "palabras": [
+    {
+     "t": "Japón",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "tardó",
+     "inicio": 0.512,
+     "fin": 1.04
+    },
+    {
+     "t": "treinta",
+     "inicio": 1.1,
+     "fin": 1.52
+    },
+    {
+     "t": "y",
+     "inicio": 1.56,
+     "fin": 1.6
+    },
+    {
+     "t": "un",
+     "inicio": 1.653,
+     "fin": 1.76
+    },
+    {
+     "t": "años",
+     "inicio": 1.84,
+     "fin": 2.16
+    },
+    {
+     "t": "en",
+     "inicio": 2.213,
+     "fin": 2.32
+    },
+    {
+     "t": "hacer",
+     "inicio": 2.373,
+     "fin": 2.64
+    },
+    {
+     "t": "esto.",
+     "inicio": 2.688,
+     "fin": 3.04
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y con eso bajó el precio de un papel «seguro»: el bono.",
+   "archivo": "promesa.mp3",
+   "segundos": 3.63102,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "con",
+     "inicio": 0.12,
+     "fin": 0.24
+    },
+    {
+     "t": "eso",
+     "inicio": 0.3,
+     "fin": 0.48
+    },
+    {
+     "t": "bajó",
+     "inicio": 0.56,
+     "fin": 0.88
+    },
+    {
+     "t": "el",
+     "inicio": 0.907,
+     "fin": 0.96
+    },
+    {
+     "t": "precio",
+     "inicio": 1.006,
+     "fin": 1.28
+    },
+    {
+     "t": "de",
+     "inicio": 1.307,
+     "fin": 1.36
+    },
+    {
+     "t": "un",
+     "inicio": 1.387,
+     "fin": 1.44
+    },
+    {
+     "t": "papel",
+     "inicio": 1.507,
+     "fin": 1.84
+    },
+    {
+     "t": "«seguro»:",
+     "inicio": 1.96,
+     "fin": 3.04
+    },
+    {
+     "t": "el",
+     "inicio": 3.093,
+     "fin": 3.2
+    },
+    {
+     "t": "bono.",
+     "inicio": 3.26,
+     "fin": 3.6
+    }
+   ]
+  },
+  {
+   "id": "abuelo",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Un bono es prestarle a un país a cambio de un interés fijo. El abuelo paga uno por ciento.",
+   "archivo": "abuelo.mp3",
+   "segundos": 5.564082,
+   "palabras": [
+    {
+     "t": "Un",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "bono",
+     "inicio": 0.14,
+     "fin": 0.4
+    },
+    {
+     "t": "es",
+     "inicio": 0.48,
+     "fin": 0.64
+    },
+    {
+     "t": "prestarle",
+     "inicio": 0.68,
+     "fin": 1.12
+    },
+    {
+     "t": "a",
+     "inicio": 1.16,
+     "fin": 1.2
+    },
+    {
+     "t": "un",
+     "inicio": 1.227,
+     "fin": 1.28
+    },
+    {
+     "t": "país",
+     "inicio": 1.36,
+     "fin": 1.68
+    },
+    {
+     "t": "a",
+     "inicio": 1.72,
+     "fin": 1.76
+    },
+    {
+     "t": "cambio",
+     "inicio": 1.817,
+     "fin": 2.16
+    },
+    {
+     "t": "de",
+     "inicio": 2.213,
+     "fin": 2.32
+    },
+    {
+     "t": "un",
+     "inicio": 2.347,
+     "fin": 2.4
+    },
+    {
+     "t": "interés",
+     "inicio": 2.453,
+     "fin": 2.88
+    },
+    {
+     "t": "fijo.",
+     "inicio": 2.92,
+     "fin": 3.28
+    },
+    {
+     "t": "El",
+     "inicio": 3.467,
+     "fin": 3.84
+    },
+    {
+     "t": "abuelo",
+     "inicio": 3.893,
+     "fin": 4.24
+    },
+    {
+     "t": "paga",
+     "inicio": 4.28,
+     "fin": 4.56
+    },
+    {
+     "t": "uno",
+     "inicio": 4.64,
+     "fin": 4.88
+    },
+    {
+     "t": "por",
+     "inicio": 4.94,
+     "fin": 5.12
+    },
+    {
+     "t": "ciento.",
+     "inicio": 5.16,
+     "fin": 5.52
+    }
+   ]
+  },
+  {
+   "id": "joven",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Ahora sale uno nuevo que paga tres. ¿A quién le prestas tus cien?",
+   "archivo": "joven.mp3",
+   "segundos": 3.63102,
+   "palabras": [
+    {
+     "t": "Ahora",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "sale",
+     "inicio": 0.288,
+     "fin": 0.48
+    },
+    {
+     "t": "uno",
+     "inicio": 0.52,
+     "fin": 0.64
+    },
+    {
+     "t": "nuevo",
+     "inicio": 0.68,
+     "fin": 0.88
+    },
+    {
+     "t": "que",
+     "inicio": 0.92,
+     "fin": 1.04
+    },
+    {
+     "t": "paga",
+     "inicio": 1.08,
+     "fin": 1.36
+    },
+    {
+     "t": "tres.",
+     "inicio": 1.424,
+     "fin": 2
+    },
+    {
+     "t": "¿A",
+     "inicio": 2.16,
+     "fin": 2.4
+    },
+    {
+     "t": "quién",
+     "inicio": 2.42,
+     "fin": 2.56
+    },
+    {
+     "t": "le",
+     "inicio": 2.587,
+     "fin": 2.64
+    },
+    {
+     "t": "prestas",
+     "inicio": 2.693,
+     "fin": 3.04
+    },
+    {
+     "t": "tus",
+     "inicio": 3.1,
+     "fin": 3.28
+    },
+    {
+     "t": "cien?",
+     "inicio": 3.32,
+     "fin": 3.6
+    }
+   ]
+  },
+  {
+   "id": "barato",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Nadie quiere al abuelo… a menos que se venda más barato.",
+   "archivo": "barato.mp3",
+   "segundos": 3.474286,
+   "palabras": [
+    {
+     "t": "Nadie",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "quiere",
+     "inicio": 0.354,
+     "fin": 0.56
+    },
+    {
+     "t": "al",
+     "inicio": 0.587,
+     "fin": 0.64
+    },
+    {
+     "t": "abuelo…",
+     "inicio": 0.693,
+     "fin": 1.76
+    },
+    {
+     "t": "a",
+     "inicio": 1.84,
+     "fin": 1.92
+    },
+    {
+     "t": "menos",
+     "inicio": 1.973,
+     "fin": 2.24
+    },
+    {
+     "t": "que",
+     "inicio": 2.26,
+     "fin": 2.32
+    },
+    {
+     "t": "se",
+     "inicio": 2.373,
+     "fin": 2.48
+    },
+    {
+     "t": "venda",
+     "inicio": 2.52,
+     "fin": 2.72
+    },
+    {
+     "t": "más",
+     "inicio": 2.76,
+     "fin": 2.88
+    },
+    {
+     "t": "barato.",
+     "inicio": 2.92,
+     "fin": 3.44
+    }
+   ]
+  },
+  {
+   "id": "secreto",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y aquí está lo que casi nadie sabe.",
+   "archivo": "secreto.mp3",
+   "segundos": 2.194286,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "aquí",
+     "inicio": 0.128,
+     "fin": 0.32
+    },
+    {
+     "t": "está",
+     "inicio": 0.384,
+     "fin": 0.64
+    },
+    {
+     "t": "lo",
+     "inicio": 0.72,
+     "fin": 0.88
+    },
+    {
+     "t": "que",
+     "inicio": 0.92,
+     "fin": 1.04
+    },
+    {
+     "t": "casi",
+     "inicio": 1.104,
+     "fin": 1.36
+    },
+    {
+     "t": "nadie",
+     "inicio": 1.42,
+     "fin": 1.68
+    },
+    {
+     "t": "sabe.",
+     "inicio": 1.744,
+     "fin": 2.16
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "El abuelo no perdió por no pagar: perdió por pagar poco. Cuando las tasas suben, los bonos viejos bajan.",
+   "archivo": "wow.mp3",
+   "segundos": 7.314286,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "abuelo",
+     "inicio": 0.133,
+     "fin": 0.48
+    },
+    {
+     "t": "no",
+     "inicio": 0.587,
+     "fin": 0.8
+    },
+    {
+     "t": "perdió",
+     "inicio": 0.84,
+     "fin": 1.2
+    },
+    {
+     "t": "por",
+     "inicio": 1.24,
+     "fin": 1.36
+    },
+    {
+     "t": "no",
+     "inicio": 1.413,
+     "fin": 1.52
+    },
+    {
+     "t": "pagar:",
+     "inicio": 1.587,
+     "fin": 2.32
+    },
+    {
+     "t": "perdió",
+     "inicio": 2.34,
+     "fin": 2.72
+    },
+    {
+     "t": "por",
+     "inicio": 2.78,
+     "fin": 2.96
+    },
+    {
+     "t": "pagar",
+     "inicio": 3.013,
+     "fin": 3.28
+    },
+    {
+     "t": "poco.",
+     "inicio": 3.36,
+     "fin": 3.76
+    },
+    {
+     "t": "Cuando",
+     "inicio": 3.897,
+     "fin": 4.72
+    },
+    {
+     "t": "las",
+     "inicio": 4.76,
+     "fin": 4.88
+    },
+    {
+     "t": "tasas",
+     "inicio": 4.94,
+     "fin": 5.2
+    },
+    {
+     "t": "suben,",
+     "inicio": 5.26,
+     "fin": 5.76
+    },
+    {
+     "t": "los",
+     "inicio": 5.8,
+     "fin": 5.92
+    },
+    {
+     "t": "bonos",
+     "inicio": 5.96,
+     "fin": 6.24
+    },
+    {
+     "t": "viejos",
+     "inicio": 6.28,
+     "fin": 6.64
+    },
+    {
+     "t": "bajan.",
+     "inicio": 6.72,
+     "fin": 7.28
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Cuánto pagarías tú por el abuelo? Pon una cifra.",
+   "archivo": "cierre.mp3",
+   "segundos": 3.004082,
+   "palabras": [
+    {
+     "t": "¿Cuánto",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "pagarías",
+     "inicio": 0.427,
+     "fin": 0.72
+    },
+    {
+     "t": "tú",
+     "inicio": 0.773,
+     "fin": 0.88
+    },
+    {
+     "t": "por",
+     "inicio": 0.92,
+     "fin": 1.04
+    },
+    {
+     "t": "el",
+     "inicio": 1.067,
+     "fin": 1.12
+    },
+    {
+     "t": "abuelo?",
+     "inicio": 1.173,
+     "fin": 1.92
+    },
+    {
+     "t": "Pon",
+     "inicio": 2.02,
+     "fin": 2.32
+    },
+    {
+     "t": "una",
+     "inicio": 2.36,
+     "fin": 2.48
+    },
+    {
+     "t": "cifra.",
+     "inicio": 2.54,
+     "fin": 2.96
+    }
+   ]
+  }
+ ]
+}

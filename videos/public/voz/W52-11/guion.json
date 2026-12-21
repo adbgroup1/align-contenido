@@ -1,0 +1,38 @@
+{
+ "modelo": "eleven_v3",
+ "voz": "JddqVF50ZSIR7SRbJE6u",
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "Japón tardó treinta y un años en hacer esto."
+  },
+  {
+   "id": "promesa",
+   "texto": "Y con eso bajó el precio de un papel «seguro»: el bono."
+  },
+  {
+   "id": "abuelo",
+   "texto": "Un bono es prestarle a un país a cambio de un interés fijo. El abuelo paga uno por ciento."
+  },
+  {
+   "id": "joven",
+   "texto": "Ahora sale uno nuevo que paga tres. ¿A quién le prestas tus cien?"
+  },
+  {
+   "id": "barato",
+   "texto": "Nadie quiere al abuelo… a menos que se venda más barato."
+  },
+  {
+   "id": "secreto",
+   "texto": "Y aquí está lo que casi nadie sabe."
+  },
+  {
+   "id": "wow",
+   "texto": "El abuelo no perdió por no pagar: perdió por pagar poco. Cuando las tasas suben, los bonos viejos bajan."
+  },
+  {
+   "id": "cierre",
+   "texto": "¿Cuánto pagarías tú por el abuelo? Pon una cifra."
+  }
+ ]
+}
