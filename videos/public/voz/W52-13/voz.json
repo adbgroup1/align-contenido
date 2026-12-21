@@ -1,0 +1,510 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "tomkxGQGz4b1kE0EM722 + U9TSK9KHMlMU2qkeXlQP",
+ "reparto": {
+  "narrador": "narrador",
+  "vendedor": "U9TSK9KHMlMU2qkeXlQP"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "En dos mil nueve, alguien pagó cuatro mil millones de dólares… por un montón de cómics.",
+   "archivo": "hook.mp3",
+   "segundos": 4.989388,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "dos",
+     "inicio": 0.12,
+     "fin": 0.24
+    },
+    {
+     "t": "mil",
+     "inicio": 0.28,
+     "fin": 0.4
+    },
+    {
+     "t": "nueve,",
+     "inicio": 0.46,
+     "fin": 0.92
+    },
+    {
+     "t": "alguien",
+     "inicio": 0.945,
+     "fin": 1.12
+    },
+    {
+     "t": "pagó",
+     "inicio": 1.18,
+     "fin": 1.52
+    },
+    {
+     "t": "cuatro",
+     "inicio": 1.543,
+     "fin": 1.68
+    },
+    {
+     "t": "mil",
+     "inicio": 1.74,
+     "fin": 1.92
+    },
+    {
+     "t": "millones",
+     "inicio": 1.973,
+     "fin": 2.4
+    },
+    {
+     "t": "de",
+     "inicio": 2.427,
+     "fin": 2.48
+    },
+    {
+     "t": "dólares…",
+     "inicio": 2.533,
+     "fin": 3.04
+    },
+    {
+     "t": "por",
+     "inicio": 3.22,
+     "fin": 3.76
+    },
+    {
+     "t": "un",
+     "inicio": 3.787,
+     "fin": 3.84
+    },
+    {
+     "t": "montón",
+     "inicio": 3.904,
+     "fin": 4.24
+    },
+    {
+     "t": "de",
+     "inicio": 4.293,
+     "fin": 4.4
+    },
+    {
+     "t": "cómics.",
+     "inicio": 4.453,
+     "fin": 4.96
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Este fin de semana supimos si fue una locura.",
+   "archivo": "promesa.mp3",
+   "segundos": 2.429388,
+   "palabras": [
+    {
+     "t": "Este",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "fin",
+     "inicio": 0.2,
+     "fin": 0.32
+    },
+    {
+     "t": "de",
+     "inicio": 0.373,
+     "fin": 0.48
+    },
+    {
+     "t": "semana",
+     "inicio": 0.537,
+     "fin": 0.88
+    },
+    {
+     "t": "supimos",
+     "inicio": 0.94,
+     "fin": 1.36
+    },
+    {
+     "t": "si",
+     "inicio": 1.387,
+     "fin": 1.44
+    },
+    {
+     "t": "fue",
+     "inicio": 1.5,
+     "fin": 1.68
+    },
+    {
+     "t": "una",
+     "inicio": 1.72,
+     "fin": 1.84
+    },
+    {
+     "t": "locura.",
+     "inicio": 1.9,
+     "fin": 2.4
+    }
+   ]
+  },
+  {
+   "id": "vendido",
+   "personaje": "vendedor",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Cuatro mil millones por mis dibujitos? ¡Vendido, joven!",
+   "archivo": "vendido.mp3",
+   "segundos": 4.362449,
+   "palabras": [
+    {
+     "t": "¿Cuatro",
+     "inicio": 0.68,
+     "fin": 1.04
+    },
+    {
+     "t": "mil",
+     "inicio": 1.08,
+     "fin": 1.2
+    },
+    {
+     "t": "millones",
+     "inicio": 1.236,
+     "fin": 1.52
+    },
+    {
+     "t": "por",
+     "inicio": 1.56,
+     "fin": 1.68
+    },
+    {
+     "t": "mis",
+     "inicio": 1.72,
+     "fin": 1.84
+    },
+    {
+     "t": "dibujitos?",
+     "inicio": 1.88,
+     "fin": 2.8
+    },
+    {
+     "t": "¡Vendido,",
+     "inicio": 2.82,
+     "fin": 3.44
+    },
+    {
+     "t": "joven!",
+     "inicio": 3.507,
+     "fin": 4.32
+    }
+   ]
+  },
+  {
+   "id": "marvel",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Esos cómics eran Marvel. Y el comprador, Disney.",
+   "archivo": "marvel.mp3",
+   "segundos": 3.239184,
+   "palabras": [
+    {
+     "t": "Esos",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "cómics",
+     "inicio": 0.293,
+     "fin": 0.64
+    },
+    {
+     "t": "eran",
+     "inicio": 0.667,
+     "fin": 0.88
+    },
+    {
+     "t": "Marvel.",
+     "inicio": 0.937,
+     "fin": 1.36
+    },
+    {
+     "t": "Y",
+     "inicio": 1.6,
+     "fin": 1.84
+    },
+    {
+     "t": "el",
+     "inicio": 1.867,
+     "fin": 1.92
+    },
+    {
+     "t": "comprador,",
+     "inicio": 1.96,
+     "fin": 2.8
+    },
+    {
+     "t": "Disney.",
+     "inicio": 2.846,
+     "fin": 3.2
+    }
+   ]
+  },
+  {
+   "id": "tres",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Ahora mira cuánto hizo una sola película en tres días.",
+   "archivo": "tres.mp3",
+   "segundos": 2.690612,
+   "palabras": [
+    {
+     "t": "Ahora",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "mira",
+     "inicio": 0.2,
+     "fin": 0.4
+    },
+    {
+     "t": "cuánto",
+     "inicio": 0.453,
+     "fin": 0.72
+    },
+    {
+     "t": "hizo",
+     "inicio": 0.768,
+     "fin": 0.96
+    },
+    {
+     "t": "una",
+     "inicio": 1,
+     "fin": 1.12
+    },
+    {
+     "t": "sola",
+     "inicio": 1.168,
+     "fin": 1.36
+    },
+    {
+     "t": "película",
+     "inicio": 1.413,
+     "fin": 1.84
+    },
+    {
+     "t": "en",
+     "inicio": 1.867,
+     "fin": 1.92
+    },
+    {
+     "t": "tres",
+     "inicio": 1.968,
+     "fin": 2.16
+    },
+    {
+     "t": "días.",
+     "inicio": 2.24,
+     "fin": 2.64
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Avengers: Doomsday: novecientos setenta y cinco millones en todo el mundo. Casi un cuarto de lo que costó todo Marvel… en un fin de semana.",
+   "archivo": "wow.mp3",
+   "segundos": 8.907755,
+   "palabras": [
+    {
+     "t": "Avengers:",
+     "inicio": 0,
+     "fin": 0.56
+    },
+    {
+     "t": "Doomsday:",
+     "inicio": 0.587,
+     "fin": 1.04
+    },
+    {
+     "t": "novecientos",
+     "inicio": 1.227,
+     "fin": 2.08
+    },
+    {
+     "t": "setenta",
+     "inicio": 2.1,
+     "fin": 2.4
+    },
+    {
+     "t": "y",
+     "inicio": 2.48,
+     "fin": 2.56
+    },
+    {
+     "t": "cinco",
+     "inicio": 2.6,
+     "fin": 2.8
+    },
+    {
+     "t": "millones",
+     "inicio": 2.853,
+     "fin": 3.28
+    },
+    {
+     "t": "en",
+     "inicio": 3.36,
+     "fin": 3.52
+    },
+    {
+     "t": "todo",
+     "inicio": 3.568,
+     "fin": 3.76
+    },
+    {
+     "t": "el",
+     "inicio": 3.787,
+     "fin": 3.84
+    },
+    {
+     "t": "mundo.",
+     "inicio": 3.907,
+     "fin": 4.32
+    },
+    {
+     "t": "Casi",
+     "inicio": 4.56,
+     "fin": 5.04
+    },
+    {
+     "t": "un",
+     "inicio": 5.067,
+     "fin": 5.12
+    },
+    {
+     "t": "cuarto",
+     "inicio": 5.2,
+     "fin": 5.6
+    },
+    {
+     "t": "de",
+     "inicio": 5.627,
+     "fin": 5.68
+    },
+    {
+     "t": "lo",
+     "inicio": 5.707,
+     "fin": 5.76
+    },
+    {
+     "t": "que",
+     "inicio": 5.8,
+     "fin": 5.92
+    },
+    {
+     "t": "costó",
+     "inicio": 5.968,
+     "fin": 6.24
+    },
+    {
+     "t": "todo",
+     "inicio": 6.32,
+     "fin": 6.64
+    },
+    {
+     "t": "Marvel…",
+     "inicio": 6.709,
+     "fin": 7.52
+    },
+    {
+     "t": "en",
+     "inicio": 7.6,
+     "fin": 7.76
+    },
+    {
+     "t": "un",
+     "inicio": 7.787,
+     "fin": 7.84
+    },
+    {
+     "t": "fin",
+     "inicio": 7.92,
+     "fin": 8.16
+    },
+    {
+     "t": "de",
+     "inicio": 8.187,
+     "fin": 8.24
+    },
+    {
+     "t": "semana.",
+     "inicio": 8.309,
+     "fin": 8.88
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "vendedor",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y yo que les regalé el póster.",
+   "archivo": "remate.mp3",
+   "segundos": 2.35102,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.52,
+     "fin": 0.56
+    },
+    {
+     "t": "yo",
+     "inicio": 0.613,
+     "fin": 0.72
+    },
+    {
+     "t": "que",
+     "inicio": 0.74,
+     "fin": 0.8
+    },
+    {
+     "t": "les",
+     "inicio": 0.84,
+     "fin": 0.96
+    },
+    {
+     "t": "regalé",
+     "inicio": 1,
+     "fin": 1.28
+    },
+    {
+     "t": "el",
+     "inicio": 1.307,
+     "fin": 1.36
+    },
+    {
+     "t": "póster.",
+     "inicio": 1.4,
+     "fin": 2.32
+    }
+   ]
+  }
+ ]
+}

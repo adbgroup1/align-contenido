@@ -1,0 +1,16 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "narrador",
+  "vendedor": "U9TSK9KHMlMU2qkeXlQP"
+ },
+ "escenas": [
+  { "id": "hook", "texto": "En dos mil nueve, alguien pagó cuatro mil millones de dólares… por un montón de cómics." },
+  { "id": "promesa", "texto": "Este fin de semana supimos si fue una locura." },
+  { "id": "vendido", "personaje": "vendedor", "texto": "[laughs] ¿Cuatro mil millones por mis dibujitos? ¡Vendido, joven!" },
+  { "id": "marvel", "texto": "Esos cómics eran Marvel. Y el comprador, Disney." },
+  { "id": "tres", "texto": "Ahora mira cuánto hizo una sola película en tres días." },
+  { "id": "wow", "texto": "Avengers: Doomsday: novecientos setenta y cinco millones en todo el mundo. Casi un cuarto de lo que costó todo Marvel… en un fin de semana." },
+  { "id": "remate", "personaje": "vendedor", "texto": "[sighs] Y yo que les regalé el póster." }
+ ]
+}

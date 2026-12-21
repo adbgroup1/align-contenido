@@ -837,6 +837,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-21"
+  },
+  {
+   "id": "W52-13",
+   "estilo": "documental",
+   "formato": "reel",
+   "cierre": "remate",
+   "pista": "long-day.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "no",
+   "cta": "no",
+   "fecha": "2026-12-21"
   }
  ]
 }
