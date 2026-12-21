@@ -1,0 +1,576 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v4",
+ "voz": "2MReRxwHryPADP3eO7Va",
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "La bolsa cae doce por ciento. ¿Vendes?",
+   "archivo": "hook.mp3",
+   "segundos": 2.925714,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "bolsa",
+     "inicio": 0.2,
+     "fin": 0.48
+    },
+    {
+     "t": "cae",
+     "inicio": 0.56,
+     "fin": 0.8
+    },
+    {
+     "t": "doce",
+     "inicio": 0.96,
+     "fin": 1.2
+    },
+    {
+     "t": "por",
+     "inicio": 1.28,
+     "fin": 1.36
+    },
+    {
+     "t": "ciento.",
+     "inicio": 1.44,
+     "fin": 2.04
+    },
+    {
+     "t": "¿Vendes?",
+     "inicio": 2.24,
+     "fin": 2.96
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Te enseño qué pasó dos días después… y en veinte años de datos.",
+   "archivo": "promesa.mp3",
+   "segundos": 4.754286,
+   "palabras": [
+    {
+     "t": "Te",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "enseño",
+     "inicio": 0.2,
+     "fin": 0.48
+    },
+    {
+     "t": "qué",
+     "inicio": 0.56,
+     "fin": 0.64
+    },
+    {
+     "t": "pasó",
+     "inicio": 0.76,
+     "fin": 1.04
+    },
+    {
+     "t": "dos",
+     "inicio": 1.12,
+     "fin": 1.28
+    },
+    {
+     "t": "días",
+     "inicio": 1.36,
+     "fin": 1.52
+    },
+    {
+     "t": "después…",
+     "inicio": 1.6,
+     "fin": 2.56
+    },
+    {
+     "t": "y",
+     "inicio": 2.64,
+     "fin": 2.8
+    },
+    {
+     "t": "en",
+     "inicio": 3.04,
+     "fin": 3.2
+    },
+    {
+     "t": "veinte",
+     "inicio": 3.28,
+     "fin": 3.6
+    },
+    {
+     "t": "años",
+     "inicio": 3.68,
+     "fin": 3.92
+    },
+    {
+     "t": "de",
+     "inicio": 3.96,
+     "fin": 4
+    },
+    {
+     "t": "datos.",
+     "inicio": 4.08,
+     "fin": 4.8
+    }
+   ]
+  },
+  {
+   "id": "martes",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Vendió el martes, para no perder más.",
+   "archivo": "martes.mp3",
+   "segundos": 2.429388,
+   "palabras": [
+    {
+     "t": "Vendió",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "el",
+     "inicio": 0.36,
+     "fin": 0.4
+    },
+    {
+     "t": "martes,",
+     "inicio": 0.48,
+     "fin": 1.12
+    },
+    {
+     "t": "para",
+     "inicio": 1.28,
+     "fin": 1.44
+    },
+    {
+     "t": "no",
+     "inicio": 1.48,
+     "fin": 1.52
+    },
+    {
+     "t": "perder",
+     "inicio": 1.6,
+     "fin": 1.84
+    },
+    {
+     "t": "más.",
+     "inicio": 1.92,
+     "fin": 2.48
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "El jueves pasó algo que la liebre no vio.",
+   "archivo": "bucle.mp3",
+   "segundos": 3.552653,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0.16,
+     "fin": 0.32
+    },
+    {
+     "t": "jueves",
+     "inicio": 0.4,
+     "fin": 0.88
+    },
+    {
+     "t": "pasó",
+     "inicio": 1.04,
+     "fin": 1.36
+    },
+    {
+     "t": "algo",
+     "inicio": 1.44,
+     "fin": 1.76
+    },
+    {
+     "t": "que",
+     "inicio": 1.92,
+     "fin": 2
+    },
+    {
+     "t": "la",
+     "inicio": 2.08,
+     "fin": 2.16
+    },
+    {
+     "t": "liebre",
+     "inicio": 2.24,
+     "fin": 2.72
+    },
+    {
+     "t": "no",
+     "inicio": 2.8,
+     "fin": 2.96
+    },
+    {
+     "t": "vio.",
+     "inicio": 3.16,
+     "fin": 3.6
+    }
+   ]
+  },
+  {
+   "id": "jueves",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "El mejor día en semanas. La tortuga lo vivió. La liebre lo vio… en el celular.",
+   "archivo": "jueves.mp3",
+   "segundos": 6.530612,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "mejor",
+     "inicio": 0.28,
+     "fin": 0.56
+    },
+    {
+     "t": "día",
+     "inicio": 0.64,
+     "fin": 0.88
+    },
+    {
+     "t": "en",
+     "inicio": 0.96,
+     "fin": 1.04
+    },
+    {
+     "t": "semanas.",
+     "inicio": 1.12,
+     "fin": 1.96
+    },
+    {
+     "t": "La",
+     "inicio": 2.16,
+     "fin": 2.24
+    },
+    {
+     "t": "tortuga",
+     "inicio": 2.32,
+     "fin": 2.64
+    },
+    {
+     "t": "lo",
+     "inicio": 2.72,
+     "fin": 2.8
+    },
+    {
+     "t": "vivió.",
+     "inicio": 2.84,
+     "fin": 3.48
+    },
+    {
+     "t": "La",
+     "inicio": 3.76,
+     "fin": 3.84
+    },
+    {
+     "t": "liebre",
+     "inicio": 3.92,
+     "fin": 4.32
+    },
+    {
+     "t": "lo",
+     "inicio": 4.48,
+     "fin": 4.56
+    },
+    {
+     "t": "vio…",
+     "inicio": 4.64,
+     "fin": 5.12
+    },
+    {
+     "t": "en",
+     "inicio": 5.52,
+     "fin": 5.68
+    },
+    {
+     "t": "el",
+     "inicio": 5.72,
+     "fin": 5.76
+    },
+    {
+     "t": "celular.",
+     "inicio": 5.84,
+     "fin": 6.56
+    }
+   ]
+  },
+  {
+   "id": "veinte",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Lo raro es cuántas veces pasa.",
+   "archivo": "veinte.mp3",
+   "segundos": 2.586122,
+   "palabras": [
+    {
+     "t": "Lo",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "raro",
+     "inicio": 0.24,
+     "fin": 0.56
+    },
+    {
+     "t": "es",
+     "inicio": 0.64,
+     "fin": 0.88
+    },
+    {
+     "t": "cuántas",
+     "inicio": 1.12,
+     "fin": 1.52
+    },
+    {
+     "t": "veces",
+     "inicio": 1.6,
+     "fin": 1.92
+    },
+    {
+     "t": "pasa.",
+     "inicio": 2,
+     "fin": 2.64
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Siete de los diez mejores días de veinte años llegaron pegados a los peores. Y quien se perdió esos diez… se quedó con casi la mitad de la ganancia.",
+   "archivo": "wow.mp3",
+   "segundos": 9.325714,
+   "palabras": [
+    {
+     "t": "Siete",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "de",
+     "inicio": 0.48,
+     "fin": 0.52
+    },
+    {
+     "t": "los",
+     "inicio": 0.56,
+     "fin": 0.72
+    },
+    {
+     "t": "diez",
+     "inicio": 0.8,
+     "fin": 1
+    },
+    {
+     "t": "mejores",
+     "inicio": 1.04,
+     "fin": 1.44
+    },
+    {
+     "t": "días",
+     "inicio": 1.52,
+     "fin": 1.76
+    },
+    {
+     "t": "de",
+     "inicio": 1.84,
+     "fin": 1.92
+    },
+    {
+     "t": "veinte",
+     "inicio": 1.96,
+     "fin": 2.24
+    },
+    {
+     "t": "años",
+     "inicio": 2.32,
+     "fin": 2.72
+    },
+    {
+     "t": "llegaron",
+     "inicio": 2.96,
+     "fin": 3.36
+    },
+    {
+     "t": "pegados",
+     "inicio": 3.44,
+     "fin": 3.76
+    },
+    {
+     "t": "a",
+     "inicio": 3.8,
+     "fin": 3.84
+    },
+    {
+     "t": "los",
+     "inicio": 3.92,
+     "fin": 4
+    },
+    {
+     "t": "peores.",
+     "inicio": 4.08,
+     "fin": 4.64
+    },
+    {
+     "t": "Y",
+     "inicio": 5.12,
+     "fin": 5.2
+    },
+    {
+     "t": "quien",
+     "inicio": 5.28,
+     "fin": 5.44
+    },
+    {
+     "t": "se",
+     "inicio": 5.52,
+     "fin": 5.6
+    },
+    {
+     "t": "perdió",
+     "inicio": 5.64,
+     "fin": 5.893
+    },
+    {
+     "t": "esos",
+     "inicio": 5.947,
+     "fin": 6.08
+    },
+    {
+     "t": "diez…",
+     "inicio": 6.16,
+     "fin": 6.96
+    },
+    {
+     "t": "se",
+     "inicio": 7.04,
+     "fin": 7.12
+    },
+    {
+     "t": "quedó",
+     "inicio": 7.16,
+     "fin": 7.36
+    },
+    {
+     "t": "con",
+     "inicio": 7.44,
+     "fin": 7.6
+    },
+    {
+     "t": "casi",
+     "inicio": 7.68,
+     "fin": 7.92
+    },
+    {
+     "t": "la",
+     "inicio": 7.96,
+     "fin": 8
+    },
+    {
+     "t": "mitad",
+     "inicio": 8.08,
+     "fin": 8.32
+    },
+    {
+     "t": "de",
+     "inicio": 8.4,
+     "fin": 8.48
+    },
+    {
+     "t": "la",
+     "inicio": 8.52,
+     "fin": 8.56
+    },
+    {
+     "t": "ganancia.",
+     "inicio": 8.64,
+     "fin": 9.36
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Tú habrías vendido el martes? Sé honesto.",
+   "archivo": "cierre.mp3",
+   "segundos": 2.847347,
+   "palabras": [
+    {
+     "t": "¿Tú",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "habrías",
+     "inicio": 0.24,
+     "fin": 0.56
+    },
+    {
+     "t": "vendido",
+     "inicio": 0.613,
+     "fin": 0.88
+    },
+    {
+     "t": "el",
+     "inicio": 0.92,
+     "fin": 0.96
+    },
+    {
+     "t": "martes?",
+     "inicio": 1.04,
+     "fin": 1.92
+    },
+    {
+     "t": "Sé",
+     "inicio": 2,
+     "fin": 2.12
+    },
+    {
+     "t": "honesto.",
+     "inicio": 2.16,
+     "fin": 2.88
+    }
+   ]
+  }
+ ]
+}

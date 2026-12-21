@@ -1,0 +1,39 @@
+{
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "La bolsa cae doce por ciento. ¿Vendes?"
+  },
+  {
+   "id": "promesa",
+   "texto": "Te enseño qué pasó dos días después… y en veinte años de datos."
+  },
+  {
+   "id": "martes",
+   "texto": "Vendió el martes, para no perder más."
+  },
+  {
+   "id": "bucle",
+   "texto": "[mischievously] El jueves pasó algo que la liebre no vio."
+  },
+  {
+   "id": "jueves",
+   "texto": "El mejor día en semanas. La tortuga lo vivió. La liebre lo vio… en el celular."
+  },
+  {
+   "id": "veinte",
+   "texto": "Lo raro es cuántas veces pasa."
+  },
+  {
+   "id": "wow",
+   "texto": "Siete de los diez mejores días de veinte años llegaron pegados a los peores. Y quien se perdió esos diez… se quedó con casi la mitad de la ganancia."
+  },
+  {
+   "id": "cierre",
+   "texto": "¿Tú habrías vendido el martes? Sé honesto."
+  }
+ ]
+}
