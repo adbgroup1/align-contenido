@@ -1,0 +1,33 @@
+{
+ "id": "2Nc1HXGtu5c",
+ "url": "https://www.youtube.com/shorts/2Nc1HXGtu5c",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (403 «caller does not have permission»; plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "Los 3 destinos de tu aguinaldo: cuál rinde más 💰 #Shorts",
+ "canal": "De Cero A Financiero",
+ "vistas": 983,
+ "suscriptores": 2,
+ "ratio": 492,
+ "duracion": "PT21S",
+ "fecha_ficha": "2026-12-21",
+ "ronda": "tarde",
+ "formato": "ilustración plana 2D con mascota naranja y cómoda de 3 cajones; serie numerada «T1 · E004»",
+ "nicho": "finanzas personales / aguinaldo",
+ "hook": {
+  "texto_y_visual_0_3s": "«TU AGUINALDO TIENE 3 DESTINOS» y la mascota con un sobre de monedas",
+  "tecnica": "lista numerada con promesa («solo uno te hace rico»)",
+  "por_que_engancha": "Llega justo el día del pago y promete una respuesta concreta"
+ },
+ "segundo_gancho": "«1 · DEUDA CON INTERESES = EL QUE MÁS RINDE»: un cajón se abre con monedas bajo un paraguas",
+ "momento_wow": "La mascota con gorro de fiesta: «porque deja de cobrarte»",
+ "cierre": {
+  "tipo": "lista",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "ritmo": "21 s: muy corto, 3 ideas",
+ "tecnicas": "cajón de color por destino; etiqueta verde arriba; subtítulo palabra a palabra; número de episodio para serializar",
+ "receta_remotion": "`objetos` con cajones que se abren (saturado en casa) o `libreta`",
+ "idea_para_ALIGN": "Duración 21 s para un consejo; la etiqueta «T1 · E004» de serie. Aguinaldo saturado: no repetir ahora.",
+ "nota": "Canal muy pequeño: el ratio vistas/suscriptores exagera; viral por regla (≥5×), evidencia débil."
+}

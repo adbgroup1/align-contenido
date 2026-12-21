@@ -1,0 +1,33 @@
+{
+ "id": "WnguRpXalxU",
+ "url": "https://www.youtube.com/shorts/WnguRpXalxU",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (403 «caller does not have permission»; plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "How Marvel Spent $500M on Avengers: Doomsday Without a Finished Script 😱",
+ "canal": "KtdShorts",
+ "vistas": 58327,
+ "suscriptores": 59,
+ "ratio": 989,
+ "duracion": "PT45S",
+ "fecha_ficha": "2026-12-21",
+ "ronda": "tarde",
+ "formato": "stickman 3D low-poly con carteles rojos (estilo noticiero de tira), voz en hindi y subtítulos",
+ "nicho": "cine / dinero de Hollywood (India)",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel «RUNTIME CUT · 2.5 HOURS ONLY!» sobre dos stickmen que gritan, con rollo de película y tijeras",
+  "tecnica": "cifra escandalosa de presupuesto (500 M$) + caos de rodaje",
+  "por_que_engancha": "La película del momento y una cifra absurda: 500 M$ sin guion terminado"
+ },
+ "segundo_gancho": "«SET CHAOS: NO FINISHED SCRIPT!» con hojas volando y fajos de billetes apilados",
+ "momento_wow": "Cierre en alfombra roja: «INDIA DAY 1 BOX OFFICE ₹131.5 CRORE!»",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«NEXT BIG QUESTION: SECRET WARS DELAY?»"
+ },
+ "ritmo": "45 s, un cartel por idea, ~4–5 s por escena",
+ "tecnicas": "cartel rojo de titular que cambia en cada escena; personajes stickman con dinero físico (fajos); subtítulo con palabra clave en naranja",
+ "receta_remotion": "estilo `noticiero` + stickman de `banco.tsx`; cartel rojo arriba con spring; fajos que se apilan",
+ "idea_para_ALIGN": "La película del fin de semana como negocio: cifra de presupuesto contra taquilla con carteles de titular. Exprés de hoy: Disney pagó 4.000 M$ por Marvel (2009) y Doomsday hace casi 1.000 M$ en 3 días.",
+ "nota": "58 mil vistas en un canal de 59 suscriptores: viral claro por ratio."
+}

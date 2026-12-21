@@ -1,0 +1,33 @@
+{
+ "id": "wdGBmOJEKVM",
+ "url": "https://www.youtube.com/shorts/wdGBmOJEKVM",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (403 «caller does not have permission»; plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "¿$5 al día pueden ser $26.000? El interés compuesto explicado #shorts",
+ "canal": "Las Cuentas de Nico",
+ "vistas": 1253,
+ "suscriptores": 1,
+ "ratio": 1253,
+ "duracion": "PT1M",
+ "fecha_ficha": "2026-12-21",
+ "ronda": "tarde",
+ "formato": "2D con niño-mascota y barras que crecen; aviso «Ejemplo ilustrativo · no es asesoría» fijo",
+ "nicho": "inversión / interés compuesto",
+ "hook": {
+  "texto_y_visual_0_3s": "«¿$5 al día pueden ser $26.000?» y un frasco con monedas «0 % no crece»",
+  "tecnica": "pregunta con cifra pequeña → cifra grande",
+  "por_que_engancha": "Cifra cotidiana (5 $) contra una cifra que suena imposible"
+ },
+ "segundo_gancho": "Tres barras: Frasco $18.250 · Cuenta 4 % $22.394 · Hipotético 7 % $26.323 con sello «HIPOTÉTICO no garantizado»",
+ "momento_wow": "«+$8.073» flotando sobre la diferencia",
+ "cierre": {
+  "tipo": "CTA",
+  "hace_bucle": "sin dato",
+  "cta": "Guárdalo · Compártelo (dos botones)"
+ },
+ "ritmo": "60 s",
+ "tecnicas": "sello rojo «HIPOTÉTICO» sobre la barra (solución legal visible); diferencia en chapa verde",
+ "receta_remotion": "`grafica` con 3 barras + sello que cae con spring",
+ "idea_para_ALIGN": "El sello «HIPOTÉTICO · no garantizado» como objeto visual dentro de la escena: cumple GUIA sin romper el ritmo. Interés compuesto saturado (3): solo como recurso legal.",
+ "nota": "Canal muy pequeño: el ratio vistas/suscriptores exagera; viral por regla (≥5×), evidencia débil."
+}

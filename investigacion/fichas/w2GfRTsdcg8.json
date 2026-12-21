@@ -1,0 +1,33 @@
+{
+ "id": "w2GfRTsdcg8",
+ "url": "https://www.youtube.com/shorts/w2GfRTsdcg8",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (403 «caller does not have permission»; plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "¿Cuánto gana Mbappé por minuto? 💸 Mira el contador",
+ "canal": "Garabato Explica Fútbol",
+ "vistas": 1351,
+ "suscriptores": 2,
+ "ratio": 676,
+ "duracion": "PT1M",
+ "fecha_ficha": "2026-12-21",
+ "ronda": "tarde",
+ "formato": "2D plano con HUD «Mbappé lleva X €» que corre todo el vídeo (España)",
+ "nicho": "fútbol / cuánto gana por minuto",
+ "hook": {
+  "texto_y_visual_0_3s": "«MIENTRAS ves este» + móvil con «TÚ» y el HUD de Mbappé arrancando en 7,74 €",
+  "tecnica": "contador en vivo «mientras ves este vídeo» (RADAR #1 variante d)",
+  "por_que_engancha": "Te mete a ti en la cuenta: el reloj corre mientras miras"
+ },
+ "segundo_gancho": "El aficionado en el sofá viendo un 0-0 en el minuto 90 mientras Mbappé suma «+15.868 €»",
+ "momento_wow": "«mientras DUERME»: el HUD sigue subiendo con él en la cama y una hucha",
+ "cierre": {
+  "tipo": "comparación con salario mínimo",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "ritmo": "60 s, HUD fijo abajo, escenas de 5–8 s",
+ "tecnicas": "HUD fijo con avatar y cifra verde; palabra clave en caja amarilla/roja; fuente Forbes en la descripción",
+ "receta_remotion": "HUD de La Calcu (kit) con `interpolate` por segundo; escenas 2D detrás",
+ "idea_para_ALIGN": "Confirma el HUD «mientras ves este vídeo» (H57) con personaje famoso; ya estamos en el tope de variaciones de H57 hasta medir W52-05.",
+ "nota": "Canal muy pequeño: el ratio vistas/suscriptores exagera; viral por regla (≥5×), evidencia débil."
+}

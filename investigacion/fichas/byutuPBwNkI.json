@@ -1,0 +1,33 @@
+{
+ "id": "byutuPBwNkI",
+ "url": "https://www.youtube.com/shorts/byutuPBwNkI",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (403 «caller does not have permission»; plan B: datos + hoja de 4 fotogramas)",
+ "titulo": "La prima: ¿dónde estará tu plata en enero? 💸 #shorts",
+ "canal": "Sebastián Rodríguez",
+ "vistas": 1055,
+ "suscriptores": 1,
+ "ratio": 1055,
+ "duracion": "PT1M5S",
+ "fecha_ficha": "2026-12-21",
+ "ronda": "tarde",
+ "formato": "tipografía cinética con barra que se vacía y lluvia de billetes (Colombia)",
+ "nicho": "finanzas personales / prima de diciembre",
+ "hook": {
+  "texto_y_visual_0_3s": "«LA PRIMA $1.000.000» con billetes cayendo sobre amarillo",
+  "tecnica": "la cifra que acabas de cobrar, en grande",
+  "por_que_engancha": "Habla del dinero que el espectador tiene en la mano esta semana"
+ },
+ "segundo_gancho": "«DICIEMBRE = TRAMPA» con chapas REGALOS −$ · NOVENAS −$ · CENA DEL 24 −$ · Y LA DEL 31 −$ y una barra que baja a $100.000 el «31!»",
+ "momento_wow": "La barra vacía el 31 y «NO ES UN REGALO» con un regalo tachado",
+ "cierre": {
+  "tipo": "lista de 3 pasos",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "ritmo": "65 s, cortes rápidos de chapa en chapa",
+ "tecnicas": "HUD de saldo que baja con chapas de gasto; fondo de rayas rojas; contraste rojo/amarillo/azul",
+ "receta_remotion": "`cinetica` + barra de progreso inversa + chapas con spring y sonido de caja registradora",
+ "idea_para_ALIGN": "El aguinaldo como barra que se vacía del 20 al 31 dic con chapas de gasto (en neutro: «el bono de diciembre»). Ojo: aguinaldo saturado en la parrilla (0 hoy, pero ya hubo 2); para la cuesta de enero (E- de enero).",
+ "nota": "Canal muy pequeño: el ratio vistas/suscriptores exagera; viral por regla (≥5×), evidencia débil."
+}
