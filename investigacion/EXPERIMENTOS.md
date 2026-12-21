@@ -120,7 +120,7 @@
   otra vez solo el HUD. RADAR #2.
 
 ### Abiertas el 21 dic (Investigación, ronda de tarde)
-- **H84 · La compra «carísima» puesta a escala con lo que hace hoy en un fin de semana:** un precio histórico que sonó a locura (Disney–Marvel, 4.000 M$ en 2009) contra la cifra caliente de hoy (975 M$ en 3 días), con HUD que corre, barra 975/4.000 y un personaje que vendió barato (remate de comedia). Prueba: **W52-13** (exprés). Métrica: vistas a 24 h frente a la mediana fija 255 y % que pasa de 3 s frente a W52-01 (cine explicativo, 368 vistas, 74,1 %). Fichas WnguRpXalxU (Marvel 500 M$, 58 mil, r 988) y w2GfRTsdcg8 (HUD «mientras ves este vídeo»). RADAR #1. **Legal:** nominal, taquilla bruta, «lo pasado no garantiza nada»; sin personajes ni logos ajenos.
+- **H84 · La compra «carísima» puesta a escala con lo que hace hoy en un fin de semana:** un precio histórico que sonó a locura (Disney–Marvel, 4.000 M$ en 2009) contra la cifra caliente de hoy (975 M$ en 3 días), con HUD que corre, barra 975/4.000 y un personaje que vendió barato (remate de comedia). Prueba: **W52-13** (exprés). Métrica: vistas a 24 h frente a la mediana fija 255 y % que pasa de 3 s frente a W52-01 (cine explicativo, 368 vistas, 74,1 %). Fichas WnguRpXalxU (Marvel 500 M$, 58 mil, r 988) y w2GfRTsdcg8 (HUD «mientras ves este vídeo»). RADAR #1. **Legal:** nominal, taquilla bruta, «lo pasado no garantiza nada»; sin personajes ni logos ajenos. **Programado: 21 dic 20:00 México (2.ª del día, tras la de 13:30; EXPRÉS).**
 
 ### Abiertas el 21 dic (Investigación, ronda nocturna: 25 fichas, 3 de Gemini y 22 de Claude con fotogramas)
 - **H83 · La lámina guardable «ritual = resultado» con su gemelo que sí funciona:** una sola lámina fija (15–16 s de reel o carrusel de 1–3
