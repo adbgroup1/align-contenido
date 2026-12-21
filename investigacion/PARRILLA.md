@@ -1,15 +1,41 @@
-# Parrilla de temas · 20 dic 2026 (Director de temas)
+# Parrilla de temas · 21 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Décima parrilla. Cubre del dom 20 al dom 27 dic. Los huecos ya ocupados por vídeos programados en Metricool no se tocan.
-AHORRO: la parrilla de ayer tenía 8 encargos libres y ninguno se ha usado (Notion, 20 dic: solo W51-14 nuevo,
-Programado, del exprés E-X). Hoy solo se actualiza la actualidad (vetas A y B), se rellena el hueco nuevo del
-**domingo 27** y se recolocan los libres. Notion: W51-01 a 05, 07 a 10, 13, 14 y W52-01 a 03 **Programados**; W51-11,
-W52-04 y W52-05 Aprobados; W51-06, W51-12 y W52-06 Devueltos. Sin filas W53 ni W01. **WebFetch no llega a los medios
-(dominios fuera de la red permitida): cifras de los resúmenes del buscador, con fuente y «según…».***
+*Undécima parrilla. Cubre del lun 21 al lun 28 dic (y deja la reserva lista para la Semana del sáb 26, que produce
+W53). Los huecos ya ocupados por vídeos programados en Metricool no se tocan. Notion (21 dic): W51-13, 14, 15 y
+W52-01, 02, 03, 08, 09 **Programados**; W51-11, W52-04, 05 y 10 **Aprobados**; W52-07 y W52-11 **Revisión manager OK**;
+W51-12, W52-06 y **W52-12 Devueltos**. Sin filas W53 ni W01. Solo quedaban 3 encargos libres (E-19, E-24, E-28):
+parrilla rehecha. **WebFetch no llega a los medios** (bloomberglinea.com y otros fuera de la red permitida): cifras de
+los resúmenes del buscador, con fuente y «según…».*
 
-**Cambios de hoy (20 dic):**
+**Cambios de hoy (21 dic):**
+- **E-24 (Tesla–SpaceX) vuelve a libre:** W52-12 devuelto por el manager. Sigue el jue 24 (caduca el 31); si el
+  guion nuevo no llega, puede ir del 28 al 31.
+- **A Encargados:** E-18 (W51-15, Programado), E-12 (W52-10, Aprobado), E-17 (W52-08), E-25 (W52-09), E-27 (W52-07) y
+  E-26 (W52-11).
+- **E-29 nuevo (lun 28, Día de los Inocentes):** la inocentada más cara del año no es una broma, es una «inversión»
+  que paga 10 % al mes. Estafas de inversión: **US$7.900 M** de los US$15.900 M de fraudes denunciados en EE. UU. en
+  2025 (FTC). Inversión (cómo reconocer una rentabilidad imposible) + vida con dinero. Caduca el 29.
+- **E-30 nuevo, primero de la reserva (veta B):** el bitcoin cierra 2026 en torno a **US$44.000**, ≈ −65 % desde su
+  máximo de ≈US$126.000 del 6 oct 2025 y ≈ −50 % en el año. **Cripto solo como riesgo:** el ángulo es el que entró en el
+  máximo «porque todos hablaban de él». Para el 29–31 dic (balance del año) o la primera semana de enero.
+- **Saturados, recuento nuevo:** Deudas y tarjeta baja a 1 (W51-02 y W51-05 salen de la ventana); Aguinaldo, 0.
+  Interés compuesto sigue en 3 (W51-15, W52-05, W52-08).
+- **Veta A (19–21 dic):** *Avengers: Doomsday*: récord de preestrenos (US$75 M) y previsiones de US$360–400 M en EE. UU.
+  el primer fin de semana ([Laughing Place/Deadline](https://www.laughingplace.com/disney-entertainment/avengers-doomsday-box-office/);
+  [Boxoffice Pro](https://www.boxofficepro.com/avengers-doomsday-stays-on-pace-for-historic-opening-weekend-after-setting-domestic-preview-record/));
+  la cifra real del domingo: **sin dato** a las 08:30 UTC. Es contexto para W52-01 (ya programado), no un encargo
+  nuevo. Lo demás (comparecencia de Maduro en Nueva York, recesión técnica en Argentina, renuncia en Chile, sismos):
+  político o local, sin puente neutro al dinero.
+- **Veta B (18–21 dic):** el viernes 18 el S&P 500 subió **+1,5 %** a 7.301,33, el Dow +1,2 % a 49.574,63 y el
+  Nasdaq +1,9 % a 24.888,18 ([La Nación/AP](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/)).
+  Sirve para **E-27 / W52-07** (cierre exacto que faltaba ayer). La Fed está en 4–4,25 % tras subir 25 pb en diciembre.
+  Bitcoin → E-30. Vetas C y D: nada mejor que lo que ya hay; veta E: Día de los Inocentes (28 dic, Latinoamérica y
+  España) → E-29; veta F: E-28.
+
+<details><summary>Cambios del 20 dic (para contexto)</summary>
+
 - **E-18 pasa a hoy dom 20, exprés** (caduca el 21; no se cogió ayer). Si no hay guion a tiempo para el 20–21, se
   retira: no vale el 22.
 - **E-12 al lun 21** (caduca el 27). **E-7 (FIFA) a reserva**: no caduca y el reparto ya va lleno de P2.
@@ -30,6 +56,8 @@ W52-04 y W52-05 Aprobados; W51-06, W51-12 y W52-06 Devueltos. Sin filas W53 ni W
   Cifra del fin de semana completo: aún sin dato. Es contexto para **W52-01** (E-22, ya programado), no un encargo nuevo.
   Tendencias de redes (bailes navideños, retos de gatos): sin lado de dinero. Vetas C, D y E: nada mejor que lo que hay;
   veta F: E-28.
+
+</details>
 
 <details><summary>Cambios del 19 dic (para contexto)</summary>
 
@@ -88,58 +116,20 @@ W52-04 y W52-05 Aprobados; W51-06, W51-12 y W52-06 Devueltos. Sin filas W53 ni W
 
 </details>
 
-<details><summary>Cambios del 17 dic (para contexto)</summary>
+Reparto (`GUIA.md` «v5 · 4»), los 8 huecos del 21 al 28: **6 de inversión** (E-19, E-17, E-24, E-27, E-26, E-29),
+2 de macro y noticias del mundo (E-12, E-25) y **1 de vida con dinero** (E-28; E-29 también lo toca). El domingo 27
+lleva dos (E-26 y E-28) o Decisiones elige uno. De actualidad con caducidad: E-12, E-24, E-25, E-27, E-28, E-29.
+**Libres: E-19, E-24, E-28, E-29** (+ reserva E-30, E-7, E-4). Si sobra un hueco, E-30 antes que E-7 y E-4.
 
-- **E-24 nuevo (jue 24):** Tesla y SpaceX rompieron el 7 dic su fusión de unos US$3,4–3,5 billones porque no se
-  pusieron de acuerdo en cuánto valía cada una, con Elon Musk a los dos lados de la mesa. Tesla cayó ≈10 % ese día.
-  El ángulo no es Musk: es **qué es valorar una empresa** y por qué ni su dueño sabe cuánto vale.
-- **E-19 vuelve a libre** (W52-06 devuelto el 16 dic). Sigue en el mar 22.
-- **Cierre del mié 16 (veta B):** rebote. S&P 500 +1,17 % a **6.974,08**, Nasdaq +1,48 %, Dow +0,43 % a 47.916,42
-  ([Portfolio Terminal](https://portfolio-terminal.com/markets/stock-market-close/december-16-2026);
-  [Bloomberg Línea](https://bloomberglinea.com/mercados/sp-500-repunta-con-las-tecnologicas-y-micron-avanza-tras-su-acuerdo-con-apple)).
-  Los chips sumaron ≈US$530.000 M en un día (Micron +≈8 % por un acuerdo de US$8.500 M con Apple; mensaje de más
-  exportaciones de chips a China) y aun así el índice de semiconductores sigue ≈36 % bajo su récord de junio
-  ([Benzinga](https://www.benzinga.com/markets/equities/26/12/64233275/chip-stocks-530-billion-micron-apple-deal-trump-hoover);
-  [Seoul Economic Daily, 17 dic](https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq)).
-  Bolsa de EE. UU. está **saturada** (W50-22, W50-23, W52-02): no se encarga; si W52-02 (E-21) sale después del
-  rebote, el guion puede usarlo como prueba de la asimetría (subir un día no recupera un −50 %).
-
-</details>
-
-Reparto (`GUIA.md` «v5 · 4»), los 8 huecos del 20 al 27: **5 de inversión** (E-18, E-19, E-17, E-24, E-27; con E-26, 6),
-2 de macro y noticias del mundo (E-12, E-25) y **1 de vida con dinero** (E-28). Hay 9 encargos para 8 días: el domingo
-27 lleva dos (E-26 y E-28) o Decisiones elige uno. De actualidad con caducidad: E-18, E-12, E-24, E-25, E-27, E-26,
-E-28. **Libres: E-18, E-12, E-19, E-17, E-24, E-25, E-27, E-26, E-28** (+ reserva E-7, E-4). Si sobra un hueco, E-7
-antes que E-4.
-
-**Para Alain (`GUIA.md` «v5 · 5», H65):** **E-27** (Alain que se sale de la bolsa el día malo y se pierde el bueno),
-E-26 (Alain en el balancín), E-24, E-18 o E-19.
+**Para Alain (`GUIA.md` «v5 · 5», H65):** **E-29** (Alain ante el amigo que le ofrece «10 % al mes»), E-24 o E-19.
 
 **Recuerda (tablero, 11–14 dic):** el exprés de **dato suelto sin personaje** está en MATAR. Los encargos de
 actualidad se cuentan con historia, personaje o una cifra que sorprende, no como noticiero. Todo en **español
 neutro**: «tasas de interés», dólares (US$) y la moneda del país con su equivalencia. Estructura de 8 piezas
-(`GUIA.md` «v5 · 3»). ESCALAR: La Calcu + HUD de contador (H57, máx. 2 variaciones; GTA VI ya es la 1) y la plantilla
-Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
+(`GUIA.md` «v5 · 3»). ESCALAR: La Calcu + HUD de contador (H57, máx. 2 variaciones; ya van GTA VI y W52-05: **cerrada
+hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 ## Esta semana
-
-### Dom 20 dic
-*(En Metricool: W51-09 a las 13:30. E-18 es exprés: hoy o mañana, o se retira.)*
-- **E-18 · Murió «el hombre de los seis millones de dólares»: ¿cuánto serían hoy esos 6 millones?** → **W51-15** (exprés, Investigación de tarde 20 dic; Revisión manager OK) · `P1` · inversión: sí · caduca: 21 dic · **exprés: hoy o mañana** · **confirmado (AP)** · candidato para Alain
-  - **Por qué ahora:** AP confirmó el 13 dic 2026 que Lee Majors murió a los 87 años; causa no revelada
-    ([ABC7/AP](https://abc7.com/post/lee-majors-star-million-dollar-man-fall-guy-dies-87/20157169/);
-    [Fox 5](https://www.fox5ny.com/news/lee-majors-dies); Telemundo habló del «luto en Hollywood» el 14 dic). La serie
-    (1973–78) se emitió en toda Latinoamérica.
-  - **Puente al dinero:** el título era una cifra «imposible» en 1973. Dos cuentas con la misma cifra de partida: lo
-    que valen hoy 6 millones de entonces (inflación) y lo que serían invertidos en un índice amplio (interés compuesto).
-  - **Dato:** sin dato todavía: la inflación, con la calculadora oficial del IPC de EE. UU. (BLS) y la fecha; el índice,
-    con una calculadora pública del S&P 500 con su nombre, «hipotético» y «no garantiza nada». Si no se verifica, el
-    guion no pone cifra.
-  - **Ángulo:** «Le pusieron precio a un hombre… y el precio se quedó viejo»: el contador de 1973 a 2026.
-  - **Cuidado legal:** respeto (nada de bromas sobre su muerte); sin su imagen ni la de la serie (se dibuja). **No el
-    mismo día ni el día siguiente que W51-07 (Buffett)**: Decisiones lo separa. No repetir la montaña rusa de W51-08 (ni publicarlos en días seguidos):
-    aquí manda la comparación inflación contra índice, no las crisis.
-
 
 ### Lun 21 dic
 *(En Metricool: W52-03 a las 13:30.)*
@@ -163,7 +153,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 
 ### Mar 22 dic
-- **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no
+- **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no · libre (W52-06 devuelto el 16 dic)
   - **Por qué ahora:** con la bolsa en corrección (E-20) y el debate de la burbuja de la IA (E-6), la pregunta de la
     semana es «¿está cara o barata?». El PER (precio entre beneficio por acción) es la primera vara que usa cualquiera.
     Es el subtema de inversión que el reparto de Alain pide («empresas y cómo analizarlas con PER») y aún no hemos tocado.
@@ -195,7 +185,7 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 
 ### Jue 24 dic
-- **E-24 · Tesla y SpaceX no se pusieron de acuerdo en cuánto valían… y las dos son de Elon Musk** → W52-12 (Semana, tanda 2, guion) · `P1` · inversión: sí · caduca: 31 dic · candidato para Alain
+- **E-24 · Tesla y SpaceX no se pusieron de acuerdo en cuánto valían… y las dos son de Elon Musk** · `P1` · inversión: sí · caduca: 31 dic · candidato para Alain · **libre otra vez el 21 dic** (W52-12 devuelto: el guion nuevo, con otro gancho)
   - **Por qué ahora:** el 7 dic 2026 Tesla y SpaceX dieron por terminadas sus conversaciones de fusión (un canje de
     acciones que habría creado una empresa de unos US$3,4–3,5 billones) porque sus comités especiales no se pusieron
     de acuerdo en la valoración; Tesla lo comunicó a la SEC. Tesla cerró ese día ≈ −10,4 % (llegó a −12 %) y SpaceX
@@ -264,6 +254,9 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Ángulo:** «Vendió el martes para no perder más. El jueves subió como no subía en semanas»: el calendario con dos
     casillas marcadas (la roja y la verde) y un personaje que sale por la puerta justo antes de la fiesta. Remate: el
     precio de estar dentro de la bolsa es aguantar los días malos; el premio viene en días que nadie avisa.
+  - **Actualización (21 dic):** cierre del viernes 18: S&P 500 **7.301,33 (+1,5 %)**, Dow 49.574,63, Nasdaq 24.888,18
+    ([La Nación/AP](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/)).
+    Del mínimo del martes 15 (6.893,46) al viernes, ≈ +5,9 % en tres sesiones.
   - **Actualización (20 dic):** el rebote siguió: el viernes 18 fue la **tercera sesión seguida al alza**, ≈92 % de las
     acciones del S&P 500 subieron, el Dow y el S&P cerraron su **primera semana positiva de diciembre** y el VIX («índice
     del miedo») tuvo su cierre más bajo desde el 29 oct ([Finviz](https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins);
@@ -312,7 +305,44 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
   - **Cuidado legal:** no prometer que nada «atrae dinero»; sin productos ni bancos; respeto a las tradiciones (se ríe
     de la situación, no de la gente). Sin localismos: cada ritual, explicado en una línea.
 
-## Reserva (2 + E-5 en el banco)
+### Lun 28 dic
+- **E-29 · Día de los Inocentes: la inocentada más cara no es una broma, es una «inversión» que paga 10 % al mes** · `P1` · inversión: sí · caduca: 29 dic · candidato para Alain · **nuevo el 21 dic**
+  - **Por qué ahora:** el 28 de diciembre es el Día de los Santos Inocentes en Latinoamérica y España: el día de las
+    bromas («¡inocente!»). El ancla de dinero: según la Comisión Federal de Comercio de EE. UU. (FTC), los fraudes
+    denunciados sumaron un récord de **US$15.900 M en 2025** (US$12.500 M en 2024), y las **estafas de inversión
+    fueron casi la mitad: US$7.900 M** ([USA Today vía AOL](https://www.aol.com/articles/americans-lost-record-15-9-135921819.html);
+    2024: [FTC, 10 mar 2025](https://www.ftc.gov/news-events/news/press-releases/2025/03/new-ftc-data-show-big-jump-reported-losses-fraud-125-billion-2024)).
+  - **Puente al dinero:** cómo se reconoce una rentabilidad imposible: «10 % al mes» es más del 200 % al año con
+    interés compuesto; los rendimientos «garantizados» y altos no existen; si para cobrar tienes que traer a otros, el
+    dinero que te pagan es el de los nuevos (esquema piramidal o Ponzi, como concepto).
+  - **Dato:** los de la FTC de arriba (EE. UU., solo lo **denunciado**: la FTC dice que lo real es mucho mayor). 10 %
+    mensual compuesto = ×3,14 en un año (1,1^12; la fórmula en pantalla). De Latinoamérica: sin dato verificado (no
+    inventar).
+  - **Ángulo:** «La mejor inocentada del año: te pagaron 10 % al mes… hasta el mes 4»: el grupo de WhatsApp que
+    celebra los primeros pagos y la pantalla que se queda en blanco. Remate: si te lo ofrecen el 28 o cualquier otro
+    día, la respuesta es la misma.
+  - **Cuidado legal:** ninguna empresa, plataforma, persona ni cripto con nombre como estafa; el esquema como concepto
+    y con personajes inventados. Nada de «invierte en X en vez de eso». No burlarse de las víctimas. No pegarlo a E-30
+    (bitcoin) el mismo día ni el siguiente.
+
+
+## Reserva (3 + E-5 en el banco)
+- **E-30 · El bitcoin cierra 2026 un 65 % por debajo de su récord: lo que le pasó al que entró «porque todos hablaban de él»** · `P1` · inversión: sí (solo como riesgo) · caduca: 3 ene (balance del año) · **nuevo el 21 dic, primero de la reserva**
+  - **Por qué ahora:** el bitcoin tocó ≈US$126.000 el 6 oct 2025 (máximo histórico, según la prensa) y en diciembre de
+    2026 cotiza en torno a US$44.000: el 15 dic tocó US$43.675 en Binance antes de rebotar por encima de 45.000
+    ([Cointribune](https://www.cointribune.com/es/bitcoin-cae-por-debajo-de-los-44-000-y-desencadena-una-ola-de-liquidaciones/);
+    [Diario Bitcoin](https://www.diariobitcoin.com/estados-unidos/bitcoin-cae-por-debajo-de-usd-44-000-mientras-el-dolar-y-los-bancos-centrales-presionan-al-mercado/));
+    empezó 2026 en ≈US$87.600, ≈ −50 % en el año ([Finanzas Digital](https://finanzasdigital.com/bitcoin-pierde-la-mitad-de-su-valor-en-2026/)).
+    Va camino de su cuarto año en pérdidas de su historia (Bloomberg Línea).
+  - **Puente al dinero:** la volatilidad no es un detalle: un activo que puede perder dos tercios en 14 meses solo es
+    para dinero que puedes perder entero. La euforia de «todos hablan de él» suele llegar cerca del máximo.
+  - **Dato:** máximo ≈US$126.000 (6 oct 2025) y ≈US$44.000 (dic 2026), con su fuente y «según…»; el precio del día
+    del vídeo: el guion lo dice con fecha o va sin cifra. Las cifras varían entre plataformas: redondear y citar.
+  - **Ángulo:** «Compró en octubre de 2025 porque en la cena de Navidad todos hablaban de bitcoin. Esta Navidad nadie
+    lo menciona»: dos cenas, la misma familia, el silencio. Remate: el riesgo se nota cuando ya nadie habla.
+  - **Cuidado legal:** **cripto solo como riesgo** (GUIA): ni «es momento de comprar» ni «está barato», ni predicción
+    de precio, ni plataformas o monedas con nombre más allá del bitcoin como hecho. Lo pasado con fecha y «no garantiza
+    nada». **No repetir la asimetría −50/+50** de W52-02 y W52-07: aquí manda la euforia contra el silencio.
 - **E-7 · La FIFA ingresó 15.000 millones de dólares con el Mundial 2026: ¿quién ganó de verdad?** · `P2` · inversión: no · caduca: no (resumen del año) · **a reserva el 20 dic**
   - **Por qué ahora:** cierre de año y resúmenes 2026: el Mundial fue lo más buscado por los latinos en Google en 2026
     ([Extra, dic 2026](https://www.extra.ec/noticia/tecnologia/mundial-futbol-therian-latinos-preguntaron-google-2026-170313.html)).
@@ -340,6 +370,12 @@ Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 
 ## Saturados (no encargar salvo ESCALAR)
+*21 dic, recuento sobre los últimos 15 publicados, programados, aprobados o en Revisión manager OK (W51-10, 11, 13,
+14, 15 y W52-01, 02, 03, 04, 05, 07, 08, 09, 10, 11; sin devueltos): **saturado** Interés compuesto · 3 (W51-15,
+W52-05, W52-08). Al límite: Bolsa de EE. UU. y acciones · 2 (W52-02, W52-07) + E-24 y E-19 encargados: nunca dos
+seguidos. Deudas y tarjeta · 1 (W52-03), Aguinaldo · 0: ya se pueden encargar en enero (cuesta de enero). Tasas y
+bonos · 1 (W52-11), petróleo · 1 (W52-10), inflación · 1 (W52-09), cine · 1 (W52-01), lotería · 1 (W51-13), cripto · 0
+(E-30), estafas · 0 (E-29).*
 *20 dic: sin cambios en la ventana de los 15 (W51-14 entra: asunto «fondo indexado / concentración», 1). Saturados
 Deudas y tarjeta · 3 e Interés compuesto · 3. Al límite: Aguinaldo · 2. Bolsa de EE. UU. · 1 + E-27 (y E-24, E-19 de
 acciones: nunca dos seguidos). Tasas e inflación · 0 en la ventana: E-26 y E-25 pueden ir, separadas por más de un día.*
@@ -365,6 +401,12 @@ saturado hasta enero.*
 - Deudas y tarjeta · 2 (W51-02, W51-05): E-16 va de regalos y del «yo de enero», no del pago mínimo.
 
 ## Encargados
+- E-18 · Lee Majors: los 6 millones de dólares, hoy · **W51-15** (exprés, Programado) · 20 dic
+- E-12 · El petróleo en elevador, la gasolina por la escalera · **W52-10** (Aprobado; caduca el 27) · 20 dic
+- E-17 · La comisión del 0,5 % en 30 años · **W52-08** (Programado) · 20 dic
+- E-25 · Los doce días de Navidad: 52.983 $ · **W52-09** (Programado) · 20 dic
+- E-27 · El peor día y el mejor día de la bolsa · **W52-07** (Revisión manager OK) · 20 dic
+- E-26 · Japón y el balancín de los bonos · **W52-11** (Revisión manager OK) · 20 dic
 - E-X · «Secreto millonario» y el fondo indexado (exprés, Investigación de tarde) · **W51-14** (Programado) · 19 dic
 - E-21 · Nvidia −50 %: caer un 50 % exige subir un 100 % · **W52-02** (Programado 19 dic 13:30) · 16 dic
 - E-22 · *Avengers: Doomsday* y su punto de equilibrio · **W52-01** (Programado 19 dic 19:30) · 16 dic
