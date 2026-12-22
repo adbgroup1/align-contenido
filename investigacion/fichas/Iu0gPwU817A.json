@@ -1,0 +1,151 @@
+{
+ "id": "Iu0gPwU817A",
+ "url": "https://www.youtube.com/shorts/Iu0gPwU817A",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Rich vs Middle vs Poor: The Ending Hits Hard#shorts #richvspoor #mindset #life #money #reality",
+ "canal": "Chuckle Bros",
+ "vistas": 512858,
+ "ratio": 43.5,
+ "duracion_s": 60,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / desigualdad social",
+ "hook": {
+  "texto_y_visual_0_3s": "Tres bebés nacen simultáneamente en diferentes clases sociales (Rico, Clase Media, Pobre).",
+  "tecnica": "Contraste extremo simultáneo en pantalla dividida (split-screen vertical en 3 niveles).",
+  "por_que_engancha": "Genera curiosidad inmediata sobre cómo la clase social afecta el destino de cada personaje mediante una narrativa visual comparativa."
+ },
+ "segundo_gancho": "La evolución paralela de los tres personajes mostrando su acceso a la educación, empleo y riqueza a lo largo del tiempo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Nacimiento de los tres bebés en hospitales de distinta categoría (rico con globos y flores, clase media estándar, pobre con cajas de cartón).",
+   "tecnica_visual": "Pantalla dividida en tres niveles verticales con etiquetas claras (RICH, MIDDLE CLASS, POOR)."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 9,
+   "que_se_ve": "Infancia: El rico recibe un coche de juguete lujoso frente a una mansión, el de clase media una bicicleta con sus padres, el pobre monta en bici frente a una proyección.",
+   "tecnica_visual": "Animación 2D fluida, movimiento sincronizado de personajes en los tres niveles."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 14,
+   "que_se_ve": "Universidad: El rico entra con coche y bienvenida, clase media paga con hucha de cerdo, pobre ve una tasa de matrícula inaccesible ($12,000).",
+   "tecnica_visual": "Uso de elementos gráficos flotantes (etiquetas de precios, hucha, carta de admisión)."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 19,
+   "que_se_ve": "Empleo: El rico asciende a CEO con aplausos, clase media consigue empleo formal tras entrevista, pobre trabaja en obra de construcción.",
+   "tecnica_visual": "Cambio de iluminación nocturna en las oficinas vs obra, indicadores de horario."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 24,
+   "que_se_ve": "Ganancias nocturnas: Rico en la playa gana +$10,000, clase media gana +$3,000 con portátil, pobre gana +$30 en obra.",
+   "tecnica_visual": "Contadores numéricos animados con signo '+' flotando en verde para mostrar disparidad de ingresos."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 29,
+   "que_se_ve": "Vivienda: Rico compra un edificio completo con llaves, clase media firma hipoteca a 30 años, pobre paga alquiler en zona precaria.",
+   "tecnica_visual": "Flujo visual de dinero o llaves conectando las acciones de compra y alquiler."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 34,
+   "que_se_ve": "Estilo de vida adulto: Rico viaja en avión privado con su familia, clase media hace picnic con coche familiar, pobre celebra cumpleaños solitario en cama.",
+   "tecnica_visual": "Panorámicas laterales de los fondos para dar sensación de movimiento y estatus."
+  },
+  {
+   "desde_s": 34,
+   "hasta_s": 43,
+   "que_se_ve": "Crisis / Esfuerzo: Los tres escalan un edificio de cajas de cartón (metáfora de la vida). El rico usa helicóptero, clase media trepa con esfuerzo, el pobre cae.",
+   "tecnica_visual": "Efectos de profundidad, escala de grises/iluminación tenue para el nivel bajo."
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 48,
+   "que_se_ve": "Madurez: Rico pesca relajado, clase media termina de pagar su casa, pobre sigue cargando materiales en la obra.",
+   "tecnica_visual": "Transición de gráficos de 'PAID OFF' sobre la casa del de clase media."
+  },
+  {
+   "desde_s": 48,
+   "hasta_s": 52,
+   "que_se_ve": "Vejez y final de vida: Rico en cama de hospital rodeado de familiares y enfermeras, clase media con su pareja, pobre solo con medicamentos.",
+   "tecnica_visual": "Monitor de constantes vitales en el nivel medio y rico, ausencia en el pobre."
+  },
+  {
+   "desde_s": 52,
+   "hasta_s": 60,
+   "que_se_ve": "Tumbas (R.I.P.): Gran mausoleo lleno de gente para el rico, tumba estándar con familia para clase media, cruz de madera solitaria con hojas secas para el pobre.",
+   "tecnica_visual": "Fundido a negro general con caída de hojas secas y pétalos de flores."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 11,
+  "segundos_por_plano_medio": 5.4,
+  "comentario": "Ritmo constante impulsado por la narrativa visual en paralelo, manteniendo la atención dividida en tres historias simultáneas."
+ },
+ "momento_wow": {
+  "segundo": 20,
+  "que_pasa": "La aparición simultánea de los contadores de ingresos (+$10,000 vs +$3,000 vs +$30) que cuantifica visualmente la desigualdad."
+ },
+ "cierre": {
+  "tipo": "reflexivo / emocional",
+  "hace_bucle": false,
+  "cta": "Sin llamada a la acción explícita, centrado en el impacto emocional y la reflexión financiera."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica, moderna y limpia (tipo Montserrat o Inter).",
+  "animacion": "Aparición estática con etiquetas de texto ancladas a los personajes o escenarios.",
+  "subtitulos": "No usa subtítulos de voz, la historia es 100% visual con rótulos contextuales."
+ },
+ "color_y_luz": "Paleta de colores cálidos y saturados para los ricos, tonos neutros y azules fríos para la clase media, y tonos oscuros/desaturados para el nivel de pobreza.",
+ "camara_y_transiciones": [
+  "Pantalla dividida vertical fija en 3 niveles",
+  "Desplazamiento horizontal de escenarios (parallax)",
+  "Fundidos suaves entre etapas de la vida"
+ ],
+ "efectos": [
+  "Contadores numéricos animados",
+  "Efectos de partículas (hojas secas, pétalos)",
+  "Iluminación dinámica (día/noche)"
+ ],
+ "graficos_y_datos": "Etiquetas de clase social (RICH, MIDDLE CLASS, POOR), precios de matrículas ($12,000) y ganancias salariales (+$10,000).",
+ "sonido": {
+  "voz": "Sin locución de voz en off, narrativa puramente instrumental y de efectos.",
+  "musica": "Melodía de piano emotiva, repetitiva y melancólica que evoluciona con el ritmo del video.",
+  "efectos_sonido": [
+   "Campanas",
+   "Sonidos de monedas",
+   "Llaves",
+   "Ambientes de ciudad y hospital"
+  ],
+  "mezcla": "Música e インパクト sound effects perfectamente sincronizados con las acciones visuales."
+ },
+ "que_lo_hace_premium": [
+  "Animación de personajes vectorial altamente expresiva y consistente",
+  "Sincronización perfecta de las acciones en los tres niveles de pantalla",
+  "Diseño conceptual potente que simplifica conceptos macroeconómicos complejos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Pantalla dividida en 3 niveles verticales con sincronización temporal",
+   "como_hacerlo_en_codigo": "Usar un contenedor flex column en React con 3 divs de altura igual (33.33%), controlando las animaciones de los personajes mediante useCurrentFrame() y interpolaciones de translateX."
+  },
+  {
+   "tecnica": "Contadores numéricos animados de ingresos",
+   "como_hacerlo_en_codigo": "Calcular el valor interpolado usando interpolate(frame, [start, end], [0, targetValue]) y formatearlo como moneda con Intl.NumberFormat dentro de un componente de Remotion."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video similar en Remotion comparando el patrimonio neto a los 30 años de alguien que ahorra e invierte el 20% de su sueldo frente a alguien que no lo hace, usando la misma estética de 3 niveles de éxito financiero.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "ninguno (drama con ironía visual: la renta sube al rico)",
+ "estilo_visual": "2D de figuras con etiquetas en franjas (cercano a `pizarra`/figuras etiquetadas)",
+ "jerga": "inglés",
+ "idea_para_ALIGN_investigacion": "Muy adaptable y con nuestro kit: tres franjas etiquetadas + línea de edades + el tubo que lleva la renta del inquilino al dueño. Para ALIGN: «La misma renta, tres vidas»: el que paga renta, el que tiene hipoteca y el dueño, de 23 a 65, con la cifra acumulada de cada uno; cierre «¿en qué franja estás?». H80 + H64."
+}

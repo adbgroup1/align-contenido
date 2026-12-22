@@ -1,0 +1,111 @@
+{
+ "id": "TKop50u4bhw",
+ "url": "https://www.youtube.com/shorts/TKop50u4bhw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "He Paid Everyone 50% in 45 Days. Then It All Vanished. 💸 #shorts",
+ "canal": "Crash Out Countdown",
+ "vistas": 1201,
+ "ratio": 1201,
+ "duracion_s": 136,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Educación financiera",
+ "hook": {
+  "texto_y_visual_0_3s": "Un personaje animado sobre una mesa con dinero, texto '50% en 45 días'.",
+  "tecnica": "Promesa de alto rendimiento financiero.",
+  "por_que_engancha": "Ataca directamente el deseo de dinero fácil y rápido, generando curiosidad inmediata."
+ },
+ "segundo_gancho": "Explicación del mecanismo interno del fraude (el 'secreto' detrás de la estafa).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 11,
+   "que_se_ve": "Introducción al concepto de Ponzi.",
+   "tecnica_visual": "Animación 2D estilo 'stickman' con elementos de oficina."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 58,
+   "que_se_ve": "Explicación histórica y mecánica de Charles Ponzi.",
+   "tecnica_visual": "Uso de mapas, gráficos de barras y líneas de tiempo."
+  },
+  {
+   "desde_s": 58,
+   "hasta_s": 116,
+   "que_se_ve": "El colapso del esquema.",
+   "tecnica_visual": "Visualización de datos comparativos (cupones necesarios vs existentes)."
+  },
+  {
+   "desde_s": 116,
+   "hasta_s": 136,
+   "que_se_ve": "Conclusión y lección aprendida.",
+   "tecnica_visual": "Resumen de señales de alerta."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 6.18,
+  "comentario": "Ritmo dinámico, acelerado en la explicación de los datos para mantener la atención."
+ },
+ "momento_wow": {
+  "segundo": 106,
+  "que_pasa": "La comparación visual de la torre de cupones necesarios vs los que realmente existen, mostrando la magnitud del fraude."
+ },
+ "cierre": {
+  "tipo": "Educativo con CTA",
+  "hace_bucle": false,
+  "cta": "Seguir para evitar estafas."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, alta legibilidad.",
+  "animacion": "Aparición tipo 'pop' o 'slide' sincronizada con la voz.",
+  "subtitulos": "Dinámicos, cambian de color según la importancia de la palabra."
+ },
+ "color_y_luz": "Paleta de colores cálidos (madera, tonos tierra) con acentos de color para datos (verde para dinero, rojo para alerta).",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in/out para enfatizar puntos clave",
+  "Movimientos de cámara tipo 'pan' en escenas de línea de espera"
+ ],
+ "efectos": [
+  "Sonidos de caja registradora",
+  "Sonidos de papel",
+  "Efectos de 'ding' para datos positivos",
+  "Sonidos de error para el colapso"
+ ],
+ "graficos_y_datos": "Uso de gráficos de barras animados, contadores de dinero y líneas de tiempo que se actualizan en tiempo real.",
+ "sonido": {
+  "voz": "Narración en off clara, tono informativo y ligeramente sarcástico.",
+  "musica": "Música de fondo estilo 'misterio/investigación' que aumenta en tensión.",
+  "efectos_sonido": [
+   "Dinero",
+   "Sellos",
+   "Campanas",
+   "Ruido de multitud"
+  ],
+  "mezcla": "Equilibrada, priorizando la voz sobre la música."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta entre audio y visuales",
+  "Simplificación de conceptos financieros complejos",
+  "Estilo artístico consistente",
+  "Uso inteligente de la escala para mostrar datos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráficos de barras dinámicos",
+   "como_hacerlo_en_codigo": "Usar `interpolate()` para animar la altura de los contenedores `div` basándose en el tiempo."
+  },
+  {
+   "tecnica": "Contadores de dinero",
+   "como_hacerlo_en_codigo": "Usar un hook `useFrame` para incrementar un valor numérico con `Math.floor()`."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de 'Anatomía de una estafa' donde se desglosen diferentes tipos de fraudes financieros usando la misma estética de 'escuela de estafas'.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "ninguno (historia con misterio)",
+ "estilo_visual": "2D/3D de figuras de cabeza redonda",
+ "jerga": "inglés",
+ "idea_para_ALIGN_investigacion": "Canal de 1 suscriptor con 1.201 vistas: la estafa contada como «pagaba de verdad… hasta que no». Para E-29: abrir con la paradoja «Te pagaba 10 % al mes. De verdad. Hasta el mes 7.» y una sola pregunta para detectarlo («¿de dónde sale el dinero?»). Pocas vistas: evidencia débil; el ángulo vale."
+}

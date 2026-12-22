@@ -1,0 +1,94 @@
+{
+ "id": "fbnxNVOalmg",
+ "url": "https://www.youtube.com/shorts/fbnxNVOalmg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Rich Girl Laughs at Poor Granny… Wait Till the End! 😱 #shorts #papercraft #moralstory",
+ "canal": "Ok Art Grow",
+ "vistas": 506876,
+ "ratio": 44.9,
+ "duracion_s": 14,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Una mano pintando y recortando ilustraciones detalladas de una mujer joven elegante y una anciana humilde.",
+  "tecnica": "Visual ASMR y revelación progresiva de personajes contrastantes",
+  "por_que_engancha": "Genera curiosidad inmediata sobre la historia y el contraste social entre los personajes."
+ },
+ "segundo_gancho": "Aparecen burbujas de pensamiento con diferentes versiones y expresiones emocionales de la protagonista.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Mano delineando y recortando la cabeza y cabello de la ilustración principal.",
+   "tecnica_visual": "Plano cenital, manualidad paso a paso con efecto ASMR visual."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Se colocan burbujas de pensamiento recortadas sobre la cabeza de la anciana.",
+   "tecnica_visual": "Stop-motion o animación de recortes físicos."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 14,
+   "que_se_ve": "Más burbujas con cambios de vestuario y expresiones dramáticas completan la escena.",
+   "tecnica_visual": "Composición de múltiples elementos recortados en papel sobre fondo blanco."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Ritmo rápido guiado por la aparición constante de nuevos elementos gráficos recortados."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "La aparición simultánea de múltiples burbujas de pensamiento con diferentes escenarios emocionales."
+ },
+ "cierre": {
+  "tipo": "abrupto",
+  "hace_bucle": false,
+  "cta": "ninguna"
+ },
+ "tipografia": {
+  "estilo": "ninguna",
+  "animacion": "ninguna",
+  "subtitulos": "sin texto en pantalla"
+ },
+ "color_y_luz": "Iluminación cenital brillante y uniforme sobre mesa de trabajo blanca con ilustraciones muy coloridas.",
+ "camara_y_transiciones": [
+  "Plano cenital fijo",
+  "Movimientos de pinzas colocando elementos físicos"
+ ],
+ "efectos": [
+  "Sonidos de corte y papel",
+  "Movimiento fluido de recortes"
+ ],
+ "graficos_y_datos": "Ilustraciones vectoriales estilo dibujo animado de alta calidad.",
+ "sonido": {
+  "voz": "sin voz hablada",
+  "musica": "melodía suave y nostálgica con piano",
+  "efectos_sonido": [
+   "sonido de tijeras y papel"
+  ],
+  "mezcla": "música instrumental suave combinada con sonidos orgánicos de manualidad"
+ },
+ "que_lo_hace_premium": [
+  "Ilustraciones detalladas y expresivas",
+  "Producción artesanal impecable",
+  "Narrativa visual emocional sin palabras"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición escalonada de elementos flotantes estilo burbuja de cómic",
+   "como_hacerlo_en_codigo": "Usar interpolate y spring de Remotion para animar la opacidad y escala (scale) de múltiples componentes tipo 'bubble' apareciendo desde el personaje."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo donde un personaje financiero tome decisiones y aparezcan burbujas animadas con el costo de oportunidad o el ahorro acumulado a lo largo del tiempo.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "giro + karma",
+ "estilo_visual": "papercraft con mano real (nuevo: no está en ESTILOS)",
+ "jerga": "sin idioma",
+ "idea_para_ALIGN_investigacion": "Formato nuevo: papercraft con mano real. Para ALIGN no lo podemos hacer (no grabamos), pero sí el principio: el cambio de pieza como giro (la etiqueta de precio que se despega y debajo hay otra). Moraleja muda en 14 s; sirve de evidencia para H80."
+}

@@ -1,0 +1,112 @@
+{
+ "id": "-rYemjthiDM",
+ "url": "https://www.youtube.com/shorts/-rYemjthiDM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Mi mamá escondió al Niño Jesús... y no se acuerda dónde 😱🎄 | Abuela Nidia",
+ "canal": "Las aventuras de Nidia",
+ "vistas": 1502452,
+ "ratio": 349.4,
+ "duracion_s": 76,
+ "formato": "otro",
+ "nicho": "comedia y entretenimiento familiar navideño",
+ "hook": {
+  "texto_y_visual_0_3s": "Una madre y su hija discuten sobre la colocación de una oveja en un pesebre de Navidad.",
+  "tecnica": "planteamiento de un conflicto absurdo y cotidiano de forma inmediata",
+  "por_que_engancha": "genera curiosidad instantánea sobre el desarrollo de la discusión familiar"
+ },
+ "segundo_gancho": "La revelación de que el niño Jesús está escondido en un lugar hiperseguro y nadie lo encuentra.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 18,
+   "que_se_ve": "Discusión sobre la oveja y el pesebre sin el niño Jesús.",
+   "tecnica_visual": "plano medio con iluminación navideña cálida y subtítulos dinámicos"
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 30,
+   "que_se_ve": "Pánico de la madre porque no recuerda dónde guardó al niño Jesús.",
+   "tecnica_visual": "primer plano de expresiones faciales y subtítulos destacados"
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 45,
+   "que_se_ve": "Búsqueda desesperada en la nevera, zapatos y carteras.",
+   "tecnica_visual": "cortes rápidos de búsqueda en diferentes espacios de la casa"
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 52,
+   "que_se_ve": "Angustia final a dos minutos de la medianoche.",
+   "tecnica_visual": "primer plano emotivo con música dramática"
+  },
+  {
+   "desde_s": 52,
+   "hasta_s": 76,
+   "que_se_ve": "Llamada de vídeo de un familiar diciendo que el niño Jesús estaba en las hallacas.",
+   "tecnica_visual": "superposición de pantalla de móvil y cierre cómico"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 4.2,
+  "comentario": "ritmo ágil adaptado a la comedia de enredo con cambios de plano estratégicos para remarcar las reacciones"
+ },
+ "momento_wow": {
+  "segundo": 54,
+  "que_pasa": "Descubren que el niño Jesús fue enviado por error dentro del táper de hallacas a otro familiar."
+ },
+ "cierre": {
+  "tipo": "remate humorístico",
+  "hace_bucle": false,
+  "cta": "sin llamada a la acción explícita"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa en mayúsculas con trazo negro y resaltados en amarillo",
+  "animacion": "aparición palabra por palabra sincronizada con el audio",
+  "subtitulos": "quemados en pantalla de alta legibilidad"
+ },
+ "color_y_luz": "iluminación cálida de hogar con luces de árbol de navidad y tonos dorados y rojos",
+ "camara_y_transiciones": [
+  "plano fijo trípode",
+  "cortes directos sin transiciones complejas",
+  "mockup de llamada de vídeo en pantalla"
+ ],
+ "efectos": [
+  "efectos de sonido de tensión",
+  "reacciones de audio cómicas"
+ ],
+ "graficos_y_datos": "ninguno aplicable a finanzas",
+ "sonido": {
+  "voz": "actuación vocal expresiva y natural con acento latino",
+  "musica": "música navideña ambiental que cambia a tono cómico y dramático según la escena",
+  "efectos_sonido": [
+   "timbre de llamada",
+   "golpes de tensión"
+  ],
+  "mezcla": "voces claras sobre música equilibrada"
+ },
+ "que_lo_hace_premium": [
+  "excelente actuación cómica y química entre las actrices",
+  "diseño de producción navideño detallado y estético",
+  "sincronización perfecta de subtítulos y ritmo humorístico"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado de color",
+   "como_hacerlo_en_codigo": "Usar un componente de React que reciba un array de palabras con tiempos de inicio y fin, aplicando una clase CSS activa con color amarillo y escala superior al 1.1 cuando currentTime esté en el rango."
+  },
+  {
+   "tecnica": "Simulación de interfaz de videollamada entrante",
+   "como_hacerlo_en_codigo": "Crear un contenedor absoluto en Remotion con bordes redondeados, imagen de perfil redonda, iconos de colgar/contestar animados y texto dinámico simulando la interfaz de iOS."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar la estructura de 'búsqueda desesperada de algo importante' para un vídeo de finanzas personales donde se busca el dinero ahorrado que se olvidó dónde se invirtió.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "exageración + personaje tipo (la mamá desmemoriada) + cuenta atrás",
+ "estilo_visual": "imagen realista de IA (personas sintéticas) · no es nuestro estilo",
+ "jerga": "venezolana («vale», «tú sí eres»); suena natural",
+ "idea_para_ALIGN_investigacion": "Mecanismo para nosotros: el dinero «guardado en un sitio seguro» que nadie encuentra el 24 a las 23:50 (el aguinaldo que la mamá escondió). 2D con personaje fijo, reloj que corre en HUD y remate: lo encuentra… gastado. Comedia sin lección; neutro."
+}

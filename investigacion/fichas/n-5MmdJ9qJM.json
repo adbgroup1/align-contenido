@@ -1,0 +1,125 @@
+{
+ "id": "n-5MmdJ9qJM",
+ "url": "https://www.youtube.com/shorts/n-5MmdJ9qJM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Las 12 uvas empezaron como una BURLA a los ricos 🍇 #shorts #uva #champagne",
+ "canal": "Don Ramon",
+ "vistas": 18771,
+ "ratio": 84.2,
+ "duracion_s": 117,
+ "formato": "motion sin cara",
+ "nicho": "Curiosidades históricas / Entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "¿Por qué nos comemos doce uvas en Nochevieja?",
+  "tecnica": "Pregunta retórica directa al espectador",
+  "por_que_engancha": "Apela a una tradición cultural compartida que todos conocen pero pocos saben el origen real"
+ },
+ "segundo_gancho": "El narrador rompe la cuarta pared diciendo 'Es broma, siéntate, que esta te va a encantar'",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Personaje animado (Don Ramón) en una taberna hablando a cámara",
+   "tecnica_visual": "Personaje con rigging básico y expresiones faciales"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 19,
+   "que_se_ve": "Ilustración de época de campesinos con uvas",
+   "tecnica_visual": "Estilo cómic/ilustración estática con movimiento de cámara"
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 32,
+   "que_se_ve": "Salón elegante con gente rica comiendo uvas",
+   "tecnica_visual": "Transición de zoom out"
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 46,
+   "que_se_ve": "La Puerta del Sol con gente común comiendo uvas",
+   "tecnica_visual": "Animación de personajes en masa"
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 51,
+   "que_se_ve": "Tren recorriendo un pueblo con fuegos artificiales",
+   "tecnica_visual": "Parallax"
+  },
+  {
+   "desde_s": 52,
+   "hasta_s": 104,
+   "que_se_ve": "Viñedos con uvas en bolsas de papel",
+   "tecnica_visual": "Zoom in a detalles"
+  },
+  {
+   "desde_s": 105,
+   "hasta_s": 117,
+   "que_se_ve": "Don Ramón brindando en la taberna",
+   "tecnica_visual": "Cierre con personaje"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 9.75,
+  "comentario": "El ritmo es pausado pero constante, marcado por la narración del personaje"
+ },
+ "momento_wow": {
+  "segundo": 40,
+  "que_pasa": "Se revela que la tradición nació como una burla de la clase obrera hacia los ricos"
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta",
+  "hace_bucle": false,
+  "cta": "¿Qué te pongo?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, color blanco con borde negro",
+  "animacion": "Aparecen palabra por palabra sincronizadas con la voz",
+  "subtitulos": "Presentes durante todo el vídeo"
+ },
+ "color_y_luz": "Paleta cálida, tonos tierra y dorados, estilo ilustración clásica",
+ "camara_y_transiciones": [
+  "Zoom suave",
+  "Panorámicas",
+  "Cortes directos"
+ ],
+ "efectos": [
+  "Partículas de confeti al final",
+  "Brillo en las copas"
+ ],
+ "graficos_y_datos": "Ilustraciones narrativas en lugar de gráficos de datos",
+ "sonido": {
+  "voz": "Narración masculina con tono cercano y castizo",
+  "musica": "Música acústica de taberna, estilo folk español",
+  "efectos_sonido": [
+   "Sonido de campanadas",
+   "Cristal chocando",
+   "Sonido de tren"
+  ],
+  "mezcla": "Voz clara sobre música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Calidad de la ilustración",
+  "Personalidad del narrador",
+  "Storytelling coherente"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Sincronización de texto con audio",
+   "como_hacerlo_en_codigo": "Usar el hook useAudioData para mapear timestamps de subtítulos con el componente Sequence"
+  },
+  {
+   "tecnica": "Parallax en ilustraciones",
+   "como_hacerlo_en_codigo": "Dividir la ilustración en capas (PNGs) y aplicar transformaciones CSS de escala y traslación basadas en interpolate()"
+  }
+ ],
+ "idea_para_ALIGN": "Usar un personaje animado que actúe como 'guía' financiero para explicar conceptos complejos de forma sencilla, manteniendo la estética de ilustración de alta calidad",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "ironía (burla a los ricos)",
+ "estilo_visual": "2D ilustrado con personaje narrador (cercano a `documental`)",
+ "jerga": "España",
+ "idea_para_ALIGN_investigacion": "Para E-28 (Año Nuevo): el origen con giro de dinero: las uvas de la suerte nacieron de un excedente de cosecha y de una burla a los ricos; «el ritual para atraer dinero lo inventó… un vendedor de uvas». Personaje narrador fijo, cierre con la regla que sí funciona (H83). Cifras solo con fuente."
+}

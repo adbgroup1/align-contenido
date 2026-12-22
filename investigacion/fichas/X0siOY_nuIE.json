@@ -1,0 +1,90 @@
+{
+ "id": "X0siOY_nuIE",
+ "url": "https://www.youtube.com/shorts/X0siOY_nuIE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Cuándo es Navidad? 🎄",
+ "canal": "¿A Poco?",
+ "vistas": 7985,
+ "ratio": 242,
+ "duracion_s": 7,
+ "formato": "motion sin cara",
+ "nicho": "entretenimiento / humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta de trivia en parte superior y personaje animado hablando",
+  "tecnica": "Pregunta directa al espectador",
+  "por_que_engancha": "Activa la curiosidad inmediata sobre un tema cotidiano"
+ },
+ "segundo_gancho": "Giro humorístico inesperado al asociar la Navidad con la comida (recalentado)",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Personaje animado de pie con subtítulos y pregunta superior",
+   "tecnica_visual": "Plano medio estático con subtítulos dinámicos"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 7,
+   "que_se_ve": "Cambio de plano a un sillón con calendario de fondo y un gato que aparece",
+   "tecnica_visual": "Corte de plano amplio con aparición de elementos sorpresa (gato)"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 1,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Ritmo rápido acorde al humor del formato vertical"
+ },
+ "momento_wow": {
+  "segundo": 3,
+  "que_pasa": "Aparece un gato repentinamente sobre el calendario"
+ },
+ "cierre": {
+  "tipo": "humorístico / abrupto",
+  "hace_bucle": false,
+  "cta": ""
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif con bordes negros",
+  "animacion": "Pop-in por palabras sincronizadas con la voz",
+  "subtitulos": "Palabra clave resaltada en color"
+ },
+ "color_y_luz": "Paleta cálida y brillante estilo cartoon retro",
+ "camara_y_transiciones": [
+  "Corte directo sin transiciones complejas"
+ ],
+ "efectos": [
+  "Aparición de objetos estilo cartoon"
+ ],
+ "graficos_y_datos": "Calendario de pared decorativo",
+ "sonido": {
+  "voz": "Locución cómica masculina con acento latino",
+  "musica": "Fondo instrumental alegre y ligero",
+  "efectos_sonido": [
+   "Efectos de sonido tipo cartoon (bloop/pop)"
+  ],
+  "mezcla": "Voces claras sobre música baja"
+ },
+ "que_lo_hace_premium": [
+  "Personajes vectoriales propios bien animados",
+  "Sincronización perfecta de subtítulos",
+  "Diseño de fondo detallado"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() con un array de timestamps de palabras para cambiar la escala y opacidad con spring()"
+  },
+  {
+   "tecnica": "Animación de personajes por partes",
+   "como_hacerlo_en_codigo": "Componer SVGs separados (boca, cejas, cuerpo) y rotar con interpolate según el volumen de audio analizado"
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta misma animación de personaje estilo cartoon para explicar conceptos de ahorro o finanzas personales con humor absurdo",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "personaje tipo + remate de una palabra",
+ "estilo_visual": "2D plano con personaje (cercano a `pizarra`/2D)",
+ "jerga": "mexicana («recalentado», Don Chuy); natural",
+ "idea_para_ALIGN_investigacion": "8 segundos y un remate: para ALIGN, «¿Cuándo empieza el año?» — Don X: «cuando llega la quincena del 15 de enero». Piezas ultracortas de una pregunta fija y un remate para días sin pieza grande. Ojo: 1 comentario «No entendí»; la gracia depende de una palabra."
+}

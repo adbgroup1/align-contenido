@@ -1,0 +1,74 @@
+{
+ "id": "5INkzQB_8fU",
+ "url": "https://www.youtube.com/shorts/5INkzQB_8fU",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Quería ser grande y casi me quedo sin regalos 😂🎅🏻 #shorts #humor #diversionsinlimites",
+ "canal": "Matechulis",
+ "vistas": 1641118,
+ "ratio": 796.7,
+ "duracion_s": 16,
+ "formato": "cara + gráficos",
+ "nicho": "Entretenimiento familiar / Comedia",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto en pantalla: QUERÍA CRECER, PERO NO EN DICIEMBRE. Madre e hijo interactuando.",
+  "tecnica": "Contraste entre expectativa y realidad",
+  "por_que_engancha": "El texto genera una duda inmediata sobre la relación entre crecer y la fecha, atrayendo a padres que se identifican con la situación."
+ },
+ "segundo_gancho": "El niño declara que ya no es un niño pequeño, rompiendo la expectativa de la madre.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 16,
+   "que_se_ve": "Plano medio de madre e hijo en una sala de estar, con texto estático superior.",
+   "tecnica_visual": "Plano secuencia sin cortes"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 16,
+  "comentario": "Ritmo basado totalmente en la actuación y el diálogo, sin necesidad de cortes rápidos."
+ },
+ "momento_wow": {
+  "segundo": 11,
+  "que_pasa": "El niño se da cuenta de la implicación económica de 'crecer' (no recibir regalos de Santa) y cambia de opinión instantáneamente."
+ },
+ "cierre": {
+  "tipo": "Humorístico",
+  "hace_bucle": false,
+  "cta": "Ninguna"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, color blanco con borde negro",
+  "animacion": "Estática",
+  "subtitulos": "No tiene"
+ },
+ "color_y_luz": "Luz natural cálida, ambiente hogareño",
+ "camara_y_transiciones": [
+  "Cámara fija en trípode"
+ ],
+ "efectos": [
+  "Emoji de risa integrado en el texto"
+ ],
+ "graficos_y_datos": "Solo texto superpuesto",
+ "sonido": {
+  "voz": "Diálogo directo captado por micrófono de cámara",
+  "musica": "Ninguna",
+  "efectos_sonido": [],
+  "mezcla": "Diálogo claro y natural"
+ },
+ "que_lo_hace_premium": [
+  "Autenticidad en la actuación",
+  "Guion con giro irónico",
+  "Relatabilidad universal"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto superpuesto con estilo de red social",
+   "como_hacerlo_en_codigo": "Usar Absolute Positioning con un contenedor que aplique un 'text-shadow' para el borde negro y una fuente 'Montserrat' o 'Roboto' en negrita."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar este formato de 'diálogo con giro' para explicar conceptos financieros complejos (ej. inflación o impuestos) usando a dos personajes que discuten desde perspectivas opuestas.",
+ "fecha_ficha": "2026-12-22"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "acvQzCdQprQ",
+ "url": "https://www.youtube.com/shorts/acvQzCdQprQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "The Dubai Salary Cycle: Week 1 vs Week 2 😂💸 #Shorts",
+ "canal": "Mswahil",
+ "vistas": 115083,
+ "ratio": 4.3,
+ "duracion_s": 14,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas personales / Humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto sobreimpreso 'First week after receiving my salary in Dubai' con dos personas riendo en un restaurante de lujo.",
+  "tecnica": "Contraste visual inmediato",
+  "por_que_engancha": "Establece una narrativa de estatus y aspiración que genera curiosidad sobre el desenlace."
+ },
+ "segundo_gancho": "El cambio brusco de escenario y actitud en el segundo 3.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Dos hombres en un restaurante lujoso con vistas a la ciudad.",
+   "tecnica_visual": "Plano medio, iluminación cálida y sofisticada."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 14,
+   "que_se_ve": "El mismo hombre comiendo un sándwich barato en un entorno sencillo.",
+   "tecnica_visual": "Plano medio, luz natural, ambiente cotidiano."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 1,
+  "segundos_por_plano_medio": 7,
+  "comentario": "Ritmo pausado que permite que el contraste cómico se asiente."
+ },
+ "momento_wow": {
+  "segundo": 3,
+  "que_pasa": "El corte abrupto entre la opulencia y la austeridad."
+ },
+ "cierre": {
+  "tipo": "Humorístico",
+  "hace_bucle": true,
+  "cta": "Ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, color blanco con sombra negra.",
+  "animacion": "Estática sobre el vídeo.",
+  "subtitulos": "No tiene."
+ },
+ "color_y_luz": "Contraste marcado: tonos dorados/nocturnos vs. luz diurna natural.",
+ "camara_y_transiciones": [
+  "Corte directo (jump cut)"
+ ],
+ "efectos": [
+  "Música de fondo que cambia drásticamente con la escena"
+ ],
+ "graficos_y_datos": "Ninguno, solo texto superpuesto.",
+ "sonido": {
+  "voz": "Risas grabadas en la primera parte, música árabe en la segunda.",
+  "musica": "Cambio de pista musical para enfatizar el cambio de humor.",
+  "efectos_sonido": [
+   "Risas"
+  ],
+  "mezcla": "Nivelada para priorizar la música y el ambiente."
+ },
+ "que_lo_hace_premium": [
+  "Narrativa visual clara",
+  "Uso inteligente del contraste",
+  "Relatabilidad del contenido"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Transición de estado",
+   "como_hacerlo_en_codigo": "Usar 'interpolate' para cambiar el fondo y el estilo de los elementos de texto basándose en el tiempo actual."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una comparativa animada donde el presupuesto de 'semana 1' se desglosa en barras de gasto que se desploman drásticamente en la 'semana 2'.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "identificación + contraste",
+ "estilo_visual": "con cara (descartado como formato)",
+ "jerga": "inglés",
+ "idea_para_ALIGN_investigacion": "El ciclo del sueldo (semana 1 contra semana 2) viaja en cualquier país: 115 mil. Para ALIGN: «Tu quincena: día 1 contra día 13» en 2D con La Calcu o con el personaje en split, saldo arriba de cada lado. Cruza RADAR #2 (split «mismo sueldo»)."
+}

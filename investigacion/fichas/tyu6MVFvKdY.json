@@ -1,0 +1,140 @@
+{
+ "id": "tyu6MVFvKdY",
+ "url": "https://www.youtube.com/shorts/tyu6MVFvKdY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Spend $1 Trillion in 24 Hours or Lose It All 💸 #shorts #facts",
+ "canal": "Tycoonie",
+ "vistas": 254671,
+ "ratio": 124.2,
+ "duracion_s": 210,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y retos de gasto",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje animado sorprendido bajo un rascacielos con '1 TRILLET' flotando",
+  "tecnica": "Reto extremo con cuenta atrás y cifras astronómicas",
+  "por_que_engancha": "Plantea un desafío imposible de gastar una cantidad inimaginable en poco tiempo"
+ },
+ "segundo_gancho": "A los 38 segundos salta la alarma de que vas demasiado lento, creando urgencia",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Presentación del reto de 1 trillón en 24 horas",
+   "tecnica_visual": "Texto gigante con contadores en tiempo real arriba"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 17,
+   "que_se_ve": "Cálculo de 11.5M por segundo y compra de concesionarios",
+   "tecnica_visual": "Animación de coches deportivos cayendo y carteles de 'SOLD'"
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 35,
+   "que_se_ve": "Compra de yate de lujo y avión Boeing de oro",
+   "tecnica_visual": "Gráficos de grandes activos con reducción de saldo en vivo"
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 47,
+   "que_se_ve": "Alarma en el móvil por ir lento y reloj acelerado",
+   "tecnica_visual": "Pantalla de móvil gigante con UI de app de ritmo"
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 70,
+   "que_se_ve": "Compra del Palacio de Buckingham y los 32 equipos de la NFL",
+   "tecnica_visual": "Cascos de fútbol americano y edificios icónicos con animación de compra"
+  },
+  {
+   "desde_s": 70,
+   "hasta_s": 110,
+   "que_se_ve": "Pila de billetes de 100 dólares superando la Estación Espacial",
+   "tecnica_visual": "Zoom out extremo visualizando la altura del dinero"
+  },
+  {
+   "desde_s": 110,
+   "hasta_s": 140,
+   "que_se_ve": "Compra de atención global (anuncios) y Netflix",
+   "tecnica_visual": "Múltiples pantallas flotantes de publicidad y logos animados"
+  },
+  {
+   "desde_s": 140,
+   "hasta_s": 175,
+   "que_se_ve": "Pago de la deuda médica de EE.UU. y programa a Marte de la NASA",
+   "tecnica_visual": "Papeles de facturas médicas con sello 'PAID' y cohete espacial despegando"
+  },
+  {
+   "desde_s": 175,
+   "hasta_s": 210,
+   "que_se_ve": "Fin del tiempo, reflexión sobre la civilización y llamada a la acción",
+   "tecnica_visual": "Giro del planeta Tierra y bucle hacia el inicio"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 35,
+  "segundos_por_plano_medio": 6,
+  "comentario": "Ritmo extremadamente frenético con cambios constantes de escala y activos"
+ },
+ "momento_wow": {
+  "segundo": 105,
+  "que_pasa": "La pila de billetes de 100 dólares supera la altura de la Estación Espacial Internacional"
+ },
+ "cierre": {
+  "tipo": "bucle perfecto filosófico",
+  "hace_bucle": true,
+  "cta": "Pregunta interactiva final 'What would you do?'"
+ },
+ "tipografia": {
+  "estilo": "Impact gruesa con bordes negros y colores vivos (amarillo y blanco)",
+  "animacion": "Pop-in elástico con rebote en cada palabra clave",
+  "subtitulos": "Dinámicos centrados abajo con palabras resaltadas en color"
+ },
+ "color_y_luz": "Paleta vibrante de estilo cartoon 2D con cielos azules y transiciones a atardecer/noche",
+ "camara_y_transiciones": [
+  "Zooms rápidos in/out",
+  "Panorámicas verticales para mostrar altura de pilas de dinero",
+  "Cortes secos sincronizados con efectos de sonido"
+ ],
+ "efectos": [
+  "Billetes cayendo en bucle (particle system)",
+  "Ui de contadores superiores fijos",
+  "Sellos de 'SOLD' y 'PAID' animados"
+ ],
+ "graficos_y_datos": "UI superior constante con 'LEFT TO SPEND' y 'TIME LEFT' simulando app de móvil",
+ "sonido": {
+  "voz": "Narración masculina enérgica, clara y rápida estilo storytelling de MrBeast",
+  "musica": "Beats electrónicos de tensión ascendente con percusión marcada",
+  "efectos_sonido": [
+   "Whooshes en cada transición",
+   "Ding de caja registradora",
+   "Alarmas de reloj",
+   "Rugido de cohete"
+  ],
+  "mezcla": "Efectos y música muy presentes, voz perfectamente inteligible"
+ },
+ "que_lo_hace_premium": [
+  "Escala visual exagerada pero precisa de los datos",
+  "UI superior persistente que genera gamificación",
+  "Diseño de personajes 2D expresivos y dinámicos",
+  "Sincronización milimétrica entre audio, datos y animación"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contadores reactivos en tiempo real con barras de progreso",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion combinado con useCurrentFrame() para actualizar texto de saldo y tiempo decreciente de forma fluida."
+  },
+  {
+   "tecnica": "Sistema de partículas de billetes cayendo",
+   "como_hacerlo_en_codigo": "Crear un componente con un array de elementos con posiciones aleatorias en X y animación en Y usando spring() para simular gravedad."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video corto interactivo donde el usuario deba decidir en 10 segundos en qué gastar 1.000 millones de euros mediante votación en pantalla.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "escalada + lógica absurda",
+ "estilo_visual": "2D de figuras + HUD (como La Calcu)",
+ "jerga": "inglés",
+ "idea_para_ALIGN_investigacion": "Refuerza RADAR #1 y H57: 255 mil y r 124 con 2:11 de duración. Doble HUD que baja = tensión. Para ALIGN: «Tienes tu aguinaldo y 24 horas para gastarlo… o va a tu cuenta de inversión» (al revés: el reto es NO gastarlo) o «Gasta el salario mínimo de un año en 60 segundos» con La Calcu y doble HUD SALDO/TIEMPO. El cielo que cambia de color como reloj."
+}

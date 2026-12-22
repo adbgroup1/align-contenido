@@ -1,0 +1,103 @@
+{
+ "id": "c1IGgDIhHgg",
+ "url": "https://www.youtube.com/shorts/c1IGgDIhHgg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "«Préstame cien» y ahora TÚ le debes #shorts",
+ "canal": "Palito",
+ "vistas": 49687,
+ "ratio": 9.1,
+ "duracion_s": 15,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / matemáticas básicas",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande en parte superior 'TU HERMANA TE PIDE PRESTADO' con un diseño estilo parche sobre fondo textil y dos personajes animados estilo costura hablando.",
+  "tecnica": "Presentar un conflicto cotidiano familiar reconocible al instante mediante título impactante y visuales artesanales llamativos.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre una situación incómoda y común de dinero entre hermanos."
+ },
+ "segundo_gancho": "Aparece una libreta con la operación matemática y la confusión del personaje sobre cuánto debe realmente.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Dos personajes de zarigüeya/ratón de estilo bordado discuten sobre un préstamo de 100 pesos.",
+   "tecnica_visual": "Plano medio con personajes animados vectoriales texturizados imitando tela y bordados."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 9,
+   "que_se_ve": "Se muestra una libreta donde se anota 'PEDÍ 100' y 'DISTE 50', mientras discuten la resta.",
+   "tecnica_visual": "Incrustación de elemento gráfico de libreta de papel con animación de escritura a mano."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 15,
+   "que_se_ve": "El personaje se confunde con la resta, hace corto circuito mental y la pantalla gira.",
+   "tecnica_visual": "Transición de giro de cámara/pantalla, gráficos flotantes de números y símbolos matemáticos."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo muy dinámico con cambios rápidos de plano y aparición constante de elementos en pantalla para mantener la atención."
+ },
+ "momento_wow": {
+  "segundo": 13,
+  "que_pasa": "El personaje explota mentalmente con efectos de sonido de error y la pantalla da la vuelta por la confusión matemática."
+ },
+ "cierre": {
+  "tipo": "comedia / confusión sin resolución formal",
+  "hace_bucle": false,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Bold, estilo cartoon redondeado con bordes marcados",
+  "animacion": "Pop-in palabra por palabra sincronizada con la voz",
+  "subtitulos": "Siempre visibles, centrados, con colores contrastantes para destacar palabras clave"
+ },
+ "color_y_luz": "Paleta cálida y texturizada que simula manualidades de tela, hilos y fieltro, con fondo verde oscuro tipo parche.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Zoom in repentino en expresiones clave",
+  "Rotación de escena de 180 grados en el momento de confusión"
+ ],
+ "efectos": [
+  "Sonidos de monedas y billetes",
+  "Efecto de escritura a lápiz",
+  "Zumbido de error o glitch al final",
+  "Sonido de resorte o卡通 pop"
+ ],
+ "graficos_y_datos": "Libreta animada tipo cuaderno escolar con anotaciones de sumas y restas en formato de números grandes y claros.",
+ "sonido": {
+  "voz": "Doblaje expresivo con voces caricaturescas de hermanos (actuación de voz dinámica)",
+  "musica": "Fondo instrumental alegre, estilo comedia animada de televisión",
+  "efectos_sonido": [
+   "bip de error",
+   "escribir con lápiz",
+   "efectos de cartoon"
+  ],
+  "mezcla": "Voces claras y al frente, efectos de sonido muy presentes y música a volumen medio"
+ },
+ "que_lo_hace_premium": [
+  "Estilo visual único imitando bordados y texturas de tela con gran nivel de detalle",
+  "Sincronización perfecta entre los gráficos flotantes (libreta, números) y la locución",
+  "Expresiones faciales muy cuidadas y caricaturescas en cada cambio de diálogo"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de libreta desplegable con texto escrito a mano",
+   "como_hacerlo_en_codigo": "Usar componentes de React con AbsoluteFill, animando la propiedad clipPath o translateY para simular que la libreta aparece desde abajo, y usar una fuente tipo handwritten con efecto de tipeo o path stroke animation para el texto."
+  },
+  {
+   "tecnica": "Rotación de pantalla completa por confusión",
+   "como_hacerlo_en_codigo": "Aplicar interpolación con `interpolate()` en la propiedad `transform: rotate()` de la secuencia principal según el frame para lograr el giro brusco de 180 grados."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de animación estilo 'parche/textil' o 'motion graphics didáctico' para explicar conceptos financieros complejos de forma muy sencilla y humorística entre familiares.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "lógica absurda (cuenta trampa) + identificación (el hermano gorrón)",
+ "estilo_visual": "2D de fieltro (textura de tela) + `pizarra` de números",
+ "jerga": "mexicana (pesos, «préstame cien»); natural",
+ "idea_para_ALIGN_investigacion": "Es nuestra H75 (pregunta trampa) con personaje y en 15 s: «Te pide 100, le das 50… ¿cuánto te debe?» y la cuenta va girando hasta que debes tú. Para ALIGN: la cuenta trampa del préstamo en familia, pizarra de 3 líneas, cierre «envíaselo a tu hermano» (H70). 15–20 s."
+}

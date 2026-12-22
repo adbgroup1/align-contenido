@@ -1,0 +1,85 @@
+{
+ "id": "_QCi0zdp_XM",
+ "url": "https://www.youtube.com/shorts/_QCi0zdp_XM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "El aguinaldo ya se acabó 😂 #aguinaldo #diciembre #shorts",
+ "canal": "Ricardo Alberto Jaime Lopez",
+ "vistas": 1073,
+ "ratio": 38.3,
+ "duracion_s": 20,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "El protagonista habla directamente a cámara sobre un problema financiero común: gastar el aguinaldo rápido.",
+  "tecnica": "Identificación inmediata con el problema",
+  "por_que_engancha": "El espectador se siente identificado con la frustración de quedarse sin dinero rápidamente durante las fiestas."
+ },
+ "segundo_gancho": "La mención de que la IA le hizo una tabla de ahorro pero no funcionó.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Primer plano del protagonista hablando a cámara.",
+   "tecnica_visual": "Corte directo con zoom sutil"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 20,
+   "que_se_ve": "El protagonista continúa hablando, con cambios de plano para mantener el ritmo.",
+   "tecnica_visual": "Jump cuts"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 5,
+  "comentario": "Ritmo conversacional fluido, apoyado por cambios de encuadre para mantener la atención."
+ },
+ "momento_wow": {
+  "segundo": 13,
+  "que_pasa": "La revelación de que la IA le hizo una tabla de ahorro pero no pudo seguirla."
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta",
+  "hace_bucle": true,
+  "cta": "¿A ti también se te acabó en dos días?"
+ },
+ "tipografia": {
+  "estilo": "Minimalista",
+  "animacion": "Ninguna",
+  "subtitulos": "No tiene"
+ },
+ "color_y_luz": "Cálida, navideña, con luces bokeh de fondo.",
+ "camara_y_transiciones": [
+  "Plano medio",
+  "Jump cuts"
+ ],
+ "efectos": [
+  "Ninguno"
+ ],
+ "graficos_y_datos": "Ninguno",
+ "sonido": {
+  "voz": "Voz en off natural y cercana",
+  "musica": "Ambiente navideño suave de fondo",
+  "efectos_sonido": [],
+  "mezcla": "Equilibrada"
+ },
+ "que_lo_hace_premium": [
+  "Iluminación profesional",
+  "Autenticidad del creador",
+  "Storytelling emocional"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Visualización de datos",
+   "como_hacerlo_en_codigo": "Usar <AbsoluteFill> para renderizar una tabla de datos animada con react-spring que aparezca cuando se menciona la 'tabla de la IA'."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de vídeos donde un personaje animado intenta seguir un presupuesto estricto y falla cómicamente, usando gráficos de barras que se desploman.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "identificación",
+ "estilo_visual": "con cara (descartado como formato)",
+ "jerga": "mexicana (aguinaldo)",
+ "idea_para_ALIGN_investigacion": "Tema caliente pero pequeño (1 mil vistas): la frase «¿a ti cuánto te duró el aguinaldo?» es buen CTA de comentarios con número. Para ALIGN: un HUD del aguinaldo que baja por día (viernes → sábado) con personaje 2D y esa pregunta al final."
+}

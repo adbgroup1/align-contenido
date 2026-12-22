@@ -1,0 +1,137 @@
+{
+ "id": "Fwa3-8gJ29k",
+ "url": "https://www.youtube.com/shorts/Fwa3-8gJ29k",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Esto gana Cristiano MIENTRAS ves este vídeo 😳💸 #shorts",
+ "canal": "Alto Patrimonio",
+ "vistas": 2003,
+ "ratio": 80.1,
+ "duracion_s": 37,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y curiosidades de ricos",
+ "hook": {
+  "texto_y_visual_0_3s": "Contador en directo subiendo con el texto de lo que gana Cristiano mientras ves el vídeo",
+  "tecnica": "Contador numérico en tiempo real + curiosidad sobre el dinero del espectador",
+  "por_que_engancha": "Genera curiosidad inmediata y establece una métrica viva que obliga a mirar el vídeo hasta el final"
+ },
+ "segundo_gancho": "A los 15 segundos se desglosa el dinero por segundo y se compara con marcas como Nike",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Estadio de fútbol nocturno con contador de dinero en la parte superior",
+   "tecnica_visual": "Drone shot nocturno + UI contador animado"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Manos contando billetes de dólares con círculo rojo",
+   "tecnica_visual": "B-roll con marcado de formas geométricas"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 12,
+   "que_se_ve": "Rascacielos iluminado de noche con flecha roja",
+   "tecnica_visual": "Timelapse urbano y overlays gráficos"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 16,
+   "que_se_ve": "Reloj analógico de lujo con desglose por hora y segundo",
+   "tecnica_visual": "Macro shot de reloj + contador superior fijo"
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 20,
+   "que_se_ve": "Estadio lleno y afición celebrando",
+   "tecnica_visual": "Movimiento de cámara rápido y subtítulos dinámicos"
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 24,
+   "que_se_ve": "Zapatillas deportivas de marca con círculo rojo",
+   "tecnica_visual": "Close-up con anotación gráfica"
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 27,
+   "que_se_ve": "Persona durmiendo en cama de lujo",
+   "tecnica_visual": "B-roll cálido nocturno"
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 30,
+   "que_se_ve": "Oficina con dinero volando",
+   "tecnica_visual": "Efecto de dinero cayendo y gráficos"
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 37,
+   "que_se_ve": "Avión privado y pantalla final de suscripción",
+   "tecnica_visual": "Cierre con CTA animado de suscripción"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.1,
+  "comentario": "Ritmo muy ágil, cortes cada 2-3 segundos apoyados por el contador numérico que nunca se detiene."
+ },
+ "momento_wow": {
+  "segundo": 15,
+  "que_pasa": "El contador alcanza los 145 dólares y coincide con la revelación de lo que gana cada segundo."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción con pregunta retórica",
+  "hace_bucle": true,
+  "cta": "Suscríbete y pregunta 'cuánto has ganado tú hoy'"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de alta legibilidad (Montserrat o similar)",
+  "animacion": "Texto grande centrado que aparece palabra por palabra con resaltes de color amarillo/verde",
+  "subtitulos": "Dinámicos, centrados, cambio de color por palabra clave"
+ },
+ "color_y_luz": "Contraste alto, tonos nocturnos en exteriores y detalles dorados/verdes en la interfaz de dinero",
+ "camara_y_transiciones": [
+  "Zooms digitales constantes",
+  "Cortes secos sincronizados con la voz",
+  "Movimientos de cámara en B-rolls"
+ ],
+ "efectos": [
+  "Contador numérico animado",
+  "Círculos y flechas rojas animadas tipo marcador",
+  "Efectos de sonido de caja registradora y transiciones"
+ ],
+ "graficos_y_datos": "UI superior fija tipo HUD con contador en verde y ganancia por segundo",
+ "sonido": {
+  "voz": "Locución masculina enérgica, tono comercial y rápido en español latino",
+  "musica": "Beat de fondo urbano/financiero con bajo marcado",
+  "efectos_sonido": [
+   "Whooshes en cada cambio de plano",
+   "Clicks y sonidos de monedas"
+  ],
+  "mezcla": "Voz alta y clara por encima de la música, efectos integrados en cada corte visual"
+ },
+ "que_lo_hace_premium": [
+  "El contador flotante permanente que crea un bucle de atención ininterrumpido",
+  "Sincronización milimétrica entre la voz, los cortes y los gráficos",
+  "Diseño de interfaz limpia que imita una app de finanzas"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador numérico flotante en tiempo real",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() junto con interpolate() para incrementar un valor monetario de forma fluida desde 0 hasta el total deseado a lo largo de los fotogramas del video."
+  },
+  {
+   "tecnica": "Anotaciones geométricas animadas (círculos y flechas)",
+   "como_hacerlo_en_codigo": "Crear un componente SVG animado con strokeDashoffset para dibujar círculos y flechas rojas sobre los vídeos de fondo usando Spring physics."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un short automatizado en Remotion donde un contador simule el dinero que gana un usuario promedio de ALIGN mientras consume contenido educativo.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "comparación personal (ninguno de humor)",
+ "estilo_visual": "foto de archivo + HUD (no es nuestro estilo; el HUD sí)",
+ "jerga": "neutra/España",
+ "idea_para_ALIGN_investigacion": "AVISO para H57: «lo que gana Cristiano mientras ves este vídeo» lo hacen ya ≥7 canales pequeños en español en 30 días y todos se quedan en 1,3–2 mil vistas. La plantilla «mientras ves» con famoso está quemada en español: si La Calcu va a escala, que sea con un giro propio (lo que gana tu sueldo mínimo contra X en el mismo rato, o lo que pierdes tú con la inflación mientras miras)."
+}

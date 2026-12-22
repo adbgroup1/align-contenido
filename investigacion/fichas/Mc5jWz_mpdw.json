@@ -1,0 +1,96 @@
+{
+ "id": "Mc5jWz_mpdw",
+ "url": "https://www.youtube.com/shorts/Mc5jWz_mpdw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Mi mamá tiene novio, #humor  #familia  #shorts  #comedia  #nintendo  #mexico  #viral",
+ "canal": "ROSINANTETV",
+ "vistas": 86427,
+ "ratio": 251.2,
+ "duracion_s": 40,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales humor / comedia de animación",
+ "hook": {
+  "texto_y_visual_0_3s": "Papá, tengo una mala noticia... Mi mamá tiene novio...",
+  "tecnica": "Conflicto inmediato e interpersonal con un chisme aparente.",
+  "por_que_engancha": "Genera curiosidad instantánea y tensión cómica por el engaño familiar."
+ },
+ "segundo_gancho": "El hijo cobra 20 pesos por información de la madre, creando un giro de negocio en bucle.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "El padre sentado en un sillón y el hijo de pie hablando de la madre.",
+   "tecnica_visual": "Plano medio fijo con animación 3D estilo Pixar y subtítulos dinámicos de colores."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 27,
+   "que_se_ve": "Intercambio de dinero por información sobre los besos del novio.",
+   "tecnica_visual": "Primer plano corto al billete y acercamientos de cámara rítmicos."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 40,
+   "que_se_ve": "El padre descubre que el novio es él mismo y entra la madre.",
+   "tecnica_visual": "Zoom out revelador y entrada de personaje por la izquierda con remate cómico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 8,
+  "comentario": "Ritmo conversacional pausado pero dinámico gracias a los cambios de escala y la animación fluida."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "El hijo revela que el novio de la mamá es su propio padre, cobrándole por el dato."
+ },
+ "cierre": {
+  "tipo": "Remate cómico",
+  "hace_bucle": false,
+  "cta": "Sin llamada a la acción explícita, enfocado 100% en viralidad por entretenimiento."
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif redondeada con borde oscuro.",
+  "animacion": "Palabra por palabra tipo karaoke con cambio de color en palabras clave.",
+  "subtitulos": "Centrados abajo con alta legibilidad."
+ },
+ "color_y_luz": "Cálida de hogar americano clásico con tonos madera y luz de ventana lateral.",
+ "camara_y_transiciones": [
+  "Plano medio fijo",
+  "Zoom in sutil de énfasis",
+  "Corte directo limpio"
+ ],
+ "efectos": [
+  "Risas enlatadas de fondo",
+  "Efectos de billetes"
+ ],
+ "graficos_y_datos": "Billete de 20 pesos como elemento narrativo visual interactivo.",
+ "sonido": {
+  "voz": "Doblaje profesional de comedia con voces caricaturizadas muy expresivas.",
+  "musica": "Comedia instrumental ligera tipo sitcom de fondo.",
+  "efectos_sonido": [
+   "Risas al final",
+   "Sonido de dinero"
+  ],
+  "mezcla": "Voces claras por encima de la música de fondo."
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D de alta calidad estilo estudio de animación.",
+  "Sincronización labial perfecta.",
+  "Guion con estructura de chiste clásico muy bien ejecutado."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos tipo karaoke con React",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con sus timestamps (`start` y `end`), renderizar con `AbsoluteFill` y aplicar clases de Tailwind o CSS para cambiar el color de la palabra activa usando `useCurrentFrame()`."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en Remotion donde un personaje le cobre a otro por tips financieros básicos de forma irónica.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "giro + personaje tipo (el niño negociante)",
+ "estilo_visual": "3D de juguete (`3d`)",
+ "jerga": "mexicana (pesos); natural",
+ "idea_para_ALIGN_investigacion": "Mecanismo: el niño que vende información (la economía del chisme). Para ALIGN: «El niño que cobra por todo» (cobra al papá por la noticia, a la tía por el secreto) y al final el giro con una lección de negocio real (vendió lo que solo él sabía = valor de la información). Rótulo fijo arriba + bucle abierto."
+}

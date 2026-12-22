@@ -1,0 +1,114 @@
+{
+ "id": "9AMR5dBrjyI",
+ "url": "https://www.youtube.com/shorts/9AMR5dBrjyI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "World's Richest Man Sheru Bhai |😱 #facts #shorts",
+ "canal": "Chikku Facts Lab",
+ "vistas": 2832244,
+ "ratio": 86.6,
+ "duracion_s": 22,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas y humor/Curiosidades extremas",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta de quién es el más rico del mundo con animación 3D de globo terráqueo y un avatar pensativo.",
+  "tecnica": "Pregunta retórica directa y misterio visual",
+  "por_que_engancha": "Genera curiosidad inmediata sobre un dato mundialmente conocido pero con giro inesperado."
+ },
+ "segundo_gancho": "Aparece un león mafioso con gafas de sol diciendo que el más rico es 'Sheru Bhai'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Globo terráqueo y avatar con interrogantes",
+   "tecnica_visual": "Zoom rápido y texto gigante centrado"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Elon Musk, Bill Gates y Mark Zuckerberg con billetes",
+   "tecnica_visual": "Colage dinámico tipo meme"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 10,
+   "que_se_ve": "Reacciones exageradas y aparición del león con traje",
+   "tecnica_visual": "Cortes rápidos de humor absurdo"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 15,
+   "que_se_ve": "Personajes de series indias riendo y sorprendidos",
+   "tecnica_visual": "Zoom in y flash en pantalla"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 22,
+   "que_se_ve": "El león caminando con guardaespaldas y risas finales",
+   "tecnica_visual": "Imágenes generadas por IA de alta calidad con movimiento de cámara"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 1.5,
+  "comentario": "Ritmo hiperactivo típico de shitposting financiero, muy dinámico."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "El león 'Sheru Bhai' aparece con gafas de sol y traje elegante rompiendo todas las expectativas lógicas."
+ },
+ "cierre": {
+  "tipo": "Corte abrupto con risa de meme",
+  "hace_bucle": false,
+  "cta": "Ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Impact, letras gruesas con borde negro",
+  "animacion": "Pop-in con ligera escala y vibración",
+  "subtitulos": "Dinámicos palabra por palabra con resaltado en amarillo"
+ },
+ "color_y_luz": "Saturado y brillante, contrastes altos para retener la atención en móvil",
+ "camara_y_transiciones": [
+  "Zoom in agresivos",
+  "Cortes directos al ritmo de la música",
+  "Panorámicas digitales sobre imágenes estáticas"
+ ],
+ "efectos": [
+  "Flash blanco en impactos",
+  "Pantallas verdes de memes",
+  "Efecto temblor de pantalla (shake)"
+ ],
+ "graficos_y_datos": "Gráficos de bolsa verdes animados y textos flotantes de Billionaire",
+ "sonido": {
+  "voz": "Locución masculina en hindi muy enérgica y dramática",
+  "musica": "Beat de trap pesado con bajos distorsionados",
+  "efectos_sonido": [
+   "Whoosh en cada transición",
+   "Risas de meme",
+   "Impactos de bajo (bass drop)"
+  ],
+  "mezcla": "Música alta y efectos muy presentes sobre la voz"
+ },
+ "que_lo_hace_premium": [
+  "Edición de memes perfectamente sincronizada al beat",
+  "Uso de IA generativa de alta gama para el león mafioso",
+  "Transiciones fluidas entre video real y 3D"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico con vibración al beat",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame combinado con Math.sin para modular la escala y la posición Y en cada frame según el tiempo del audio."
+  },
+  {
+   "tecnica": "Aparición de imágenes con zoom in y flash",
+   "como_hacerlo_en_codigo": "Aplicar una interpolación de opacidad de 0 a 1 con un AbsoluteFill blanco que decaiga rápidamente en los primeros 3 frames del clip."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo comparando la riqueza real de Elon Musk frente a 'millonarios de meme' usando gráficos 3D interactivos hechos en Remotion.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "exageración (aura del personaje)",
+ "estilo_visual": "imagen de IA fotorrealista (no es nuestro estilo)",
+ "jerga": "hindi",
+ "idea_para_ALIGN_investigacion": "2,8 M: lo que funciona es el personaje-mascota con «aura» de rico. Para ALIGN: confirma que un personaje fijo de dinero (La Calcu) es lo que la gente sigue. No copiar la estética de IA (comentario 26 likes: «Sheru bhai ❌ AI ✅»: rechazo a la IA)."
+}

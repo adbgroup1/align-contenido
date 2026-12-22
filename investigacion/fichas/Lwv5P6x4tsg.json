@@ -1,0 +1,85 @@
+{
+ "id": "Lwv5P6x4tsg",
+ "url": "https://www.youtube.com/shorts/Lwv5P6x4tsg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "2026 Recap 📆 #memes #fyp",
+ "canal": "RetroNoot",
+ "vistas": 257826,
+ "ratio": 5.9,
+ "duracion_s": 20,
+ "formato": "otro",
+ "nicho": "Entretenimiento / Cultura Pop",
+ "hook": {
+  "texto_y_visual_0_3s": "Un hombre gritando con el texto '2026>>>' en el centro.",
+  "tecnica": "Contraste de energía alta y curiosidad.",
+  "por_que_engancha": "La expresión facial exagerada y el texto críptico generan una curiosidad inmediata sobre qué pasará en 2026."
+ },
+ "segundo_gancho": "El cambio constante de personajes famosos y situaciones absurdas mantiene al espectador esperando la siguiente sorpresa.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 20,
+   "que_se_ve": "Secuencia rápida de clips de personas famosas, memes y escenas de películas.",
+   "tecnica_visual": "Cortes rápidos sincronizados con el beat de la música."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 20,
+  "segundos_por_plano_medio": 1,
+  "comentario": "Extremadamente rápido, diseñado para evitar que el usuario deslice."
+ },
+ "momento_wow": {
+  "segundo": 6,
+  "que_pasa": "Aparece el logo oficial de la Copa Mundial de la FIFA 2026, dando contexto a la serie de clips."
+ },
+ "cierre": {
+  "tipo": "Abrupto",
+  "hace_bucle": true,
+  "cta": "Ninguna"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, color blanco con sombra.",
+  "animacion": "Estática en el centro de la pantalla.",
+  "subtitulos": "No tiene."
+ },
+ "color_y_luz": "Variado, depende del clip original, pero con una capa de saturación alta.",
+ "camara_y_transiciones": [
+  "Cortes directos (jump cuts) sin transiciones suaves."
+ ],
+ "efectos": [
+  "Sincronización rítmica (beat matching)",
+  "Filtros de color consistentes sobre clips dispares"
+ ],
+ "graficos_y_datos": "Mínimos, solo el texto central que actúa como ancla.",
+ "sonido": {
+  "voz": "Ninguna",
+  "musica": "Remix de alta energía con ritmo marcado.",
+  "efectos_sonido": [
+   "Ninguno"
+  ],
+  "mezcla": "Música dominante."
+ },
+ "que_lo_hace_premium": [
+  "Edición rítmica precisa",
+  "Selección de clips virales",
+  "Coherencia temática a pesar de la variedad visual"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Sincronización de clips con audio",
+   "como_hacerlo_en_codigo": "Usar el hook 'useAudioData' para detectar los beats y disparar el cambio de componente 'Video' en el 'Sequence'."
+  },
+  {
+   "tecnica": "Overlay de texto persistente",
+   "como_hacerlo_en_codigo": "Colocar un componente 'AbsoluteFill' con el texto encima de todos los clips para mantener la consistencia visual."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta técnica de 'corte rápido por beat' a conceptos de finanzas personales, mostrando 20 clips de 0.5s sobre 'errores financieros' que terminan en una solución clara.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "nostalgia",
+ "estilo_visual": "montaje de clips ajenos (no adaptable)",
+ "jerga": "inglés",
+ "idea_para_ALIGN_investigacion": "La ola de «repaso de 2026» empieza (558 comentarios). Para ALIGN, en neutro: «2026 en 20 segundos… en dinero» (lo que costaba un taco, el dólar, el bitcoin a 126.000 y a 44.000, el oro) con un HUD de año y una cifra por plano, todo con fuente. Para el 29–31 dic."
+}

@@ -1,0 +1,122 @@
+{
+ "id": "nu0J4YLr_Us",
+ "url": "https://www.youtube.com/shorts/nu0J4YLr_Us",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Que prefieres 1.000 € por ESTORNUDO o 100.000 € de golpe? 🤧#dinero #moco #aura",
+ "canal": "El Cronista Cotilla",
+ "vistas": 32159,
+ "ratio": 56.3,
+ "duracion_s": 61,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / dilemas de dinero",
+ "hook": {
+  "texto_y_visual_0_3s": "El rey ofrece 1.000 euros por estornudar cada vez o 100.000 una sola vez.",
+  "tecnica": "dilema binario de alto contraste financiero",
+  "por_que_engancha": "plantea una pregunta absurda pero con consecuencias económicas exponenciales desde el segundo uno."
+ },
+ "segundo_gancho": "Aparece el rey con el pastel de cumpleaños y el chico estornuda justo encima de las velas, eligiendo los mil.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "El rey en su trono explicando las dos opciones de dinero al chico.",
+   "tecnica_visual": "personajes stick figure animados en 2.5D con entorno de castillo"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 16,
+   "que_se_ve": "Fiesta de cumpleaños y el estornudo sobre el pastel.",
+   "tecnica_visual": "zoom in rápido sobre la tarta y partículas de saliva animadas"
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 27,
+   "que_se_ve": "Evolución de estornudos diarios (de 4 a 100) acumulando billetes.",
+   "tecnica_visual": "contador de dinero ascendente y billetes cayendo del techo"
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 40,
+   "que_se_ve": "El protagonista agobiado porque estornuda cada 2 minutos sin parar.",
+   "tecnica_visual": "reloj acelerado y efectos de estornudo constante rompiendo cristales"
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 50,
+   "que_se_ve": "El tesorero llorando por el gasto y el rey comprando la cura.",
+   "tecnica_visual": "cámara fija en el castillo con contadores diarios gigantes de gasto"
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 61,
+   "que_se_ve": "El chico se cura, va a cobrar pero el rey le aplica la trampa de los 100k.",
+   "tecnica_visual": "plot twist final con loop narrativo"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 2.7,
+  "comentario": "Ritmo extremadamente ágil, con cambios de plano constantes y gráficos flotantes que actualizan la información financiera en tiempo real."
+ },
+ "momento_wow": {
+  "segundo": 43,
+  "que_pasa": "Se revela que el rey paga 720.000 € al día al protagonista por sus estornudos."
+ },
+ "cierre": {
+  "tipo": "plot twist con moraleja",
+  "hace_bucle": true,
+  "cta": "ninguna explícita, se apoya en el bucle perfecto"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo comic/meme con borde negro",
+  "animacion": "aparición por salto de palabra en sincronía con la voz",
+  "subtitulos": "automáticos centrados, destacados en amarillo para cifras clave"
+ },
+ "color_y_luz": "paleta vibrante y saturada tipo cartoon con tonos dorados y rojos dominantes",
+ "camara_y_transiciones": [
+  "zooms rápidos al rostro de los personajes",
+  "panorámicas laterales de habitación en habitación",
+  "cortes directos sin transiciones suaves"
+ ],
+ "efectos": [
+  "billetes volando",
+  "partículas de estornudo",
+  "relojes girando rápido",
+  "contadores de dinero animados"
+ ],
+ "graficos_y_datos": "textos con cifras en euros flotando constantemente sobre la escena con iconos de moneda",
+ "sonido": {
+  "voz": "locución en español neutro, rápida y expresiva",
+  "musica": "banda sonora de misterio y comedia estilo caricatura que acelera progresivamente",
+  "efectos_sonido": [
+   "estornudos",
+   "monedas cayendo",
+   "reloj tic-tac",
+   "cristales rotos"
+  ],
+  "mezcla": "efectos de sonido muy presentes y sincronizados milimétricamente con la animación"
+ },
+ "que_lo_hace_premium": [
+  "animación 2D fluida y expresiva de personajes",
+  "sincronización perfecta entre datos financieros y narrativa visual",
+  "giro de guion final perfectamente cerrado"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de dinero ascendente sincronizado",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion ligado a la duración de la escena para mostrar cómo aumenta exponencialmente una cifra en pantalla con formato de moneda."
+  },
+  {
+   "tecnica": "Lluvia de billetes procedural",
+   "como_hacerlo_en_codigo": "Crear un componente con random() de Remotion que genere múltiples elementos de billetes cayendo con diferentes velocidades y rotaciones en el eje Y."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo similar con Remotion donde el dilema sea elegir entre un sueldo fijo toda la vida o doblar un céntimo cada día durante un mes, usando gráficos exponenciales animados.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "lógica absurda + escalada",
+ "estilo_visual": "2D de figuras con cabeza grande",
+ "jerga": "España (euros)",
+ "idea_para_ALIGN_investigacion": "Refuerza RADAR #7 (dilema) + #1 (cifra a escala) en español, r 56. Para ALIGN: «¿1 $ por cada vez que miras el móvil o 10.000 $ hoy?» y la cifra corre (≈100 veces al día = 36.500 $ al año); remate con interés compuesto. Pregunta en el gancho, HUD que corre, cierre «¿tú cuál?»."
+}

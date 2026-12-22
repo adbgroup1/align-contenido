@@ -1,0 +1,103 @@
+{
+ "id": "X374q8sIduY",
+ "url": "https://www.youtube.com/shorts/X374q8sIduY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Grug Promised to Double Everyone's Rocks (Zero Risk) | Ponzi Schemes Explained by Caveman",
+ "canal": "Caveman Capital",
+ "vistas": 1384,
+ "ratio": 276.8,
+ "duracion_s": 42,
+ "formato": "motion sin cara",
+ "nicho": "Educación financiera / Finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Grug sostiene dos rocas brillantes con un texto grande y llamativo: 'PONZI SCHEMES'",
+  "tecnica": "Contraste visual inmediato y promesa de beneficio",
+  "por_que_engancha": "Utiliza un personaje simpático para introducir un concepto financiero complejo y peligroso de forma accesible y curiosa"
+ },
+ "segundo_gancho": "La promesa de 'cero riesgo' al duplicar las rocas en el minuto 0:04",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 12,
+   "que_se_ve": "Grug explica el esquema a otros cavernícolas",
+   "tecnica_visual": "Animación 3D estilo low-poly"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 32,
+   "que_se_ve": "El flujo de rocas y el contador de deuda aumentando",
+   "tecnica_visual": "Visualización de datos dinámica con contadores"
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 42,
+   "que_se_ve": "Grug huyendo de la multitud enfadada",
+   "tecnica_visual": "Animación de persecución con texto final de advertencia"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 15,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Ritmo rápido que coincide con los cambios en la narrativa y los contadores de deuda"
+ },
+ "momento_wow": {
+  "segundo": 24,
+  "que_pasa": "El contador de deuda se dispara exponencialmente mientras la reserva de rocas llega a cero"
+ },
+ "cierre": {
+  "tipo": "Advertencia moral",
+  "hace_bucle": true,
+  "cta": "No perseguir rocas brillantes garantizadas"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, tipo bloque, con contorno",
+  "animacion": "Aparición con ligero rebote (pop-in)",
+  "subtitulos": "Dinámicos, centrados, cambian de color según la importancia"
+ },
+ "color_y_luz": "Paleta de colores cálidos (naranja, amarillo, marrón) con iluminación suave tipo atardecer",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in sutil para enfatizar puntos clave",
+  "Panorámicas rápidas"
+ ],
+ "efectos": [
+  "Sonidos de monedas/rocas",
+  "Efectos de 'pop' al aparecer texto",
+  "Sonido de 'whoosh' en transiciones"
+ ],
+ "graficos_y_datos": "Contadores de 'IN CAVE' y 'OWED' que se actualizan en tiempo real sobre la escena",
+ "sonido": {
+  "voz": "Narración en off clara, tono entusiasta y luego irónico",
+  "musica": "Pista de fondo tipo 'ukelele alegre' que se vuelve tensa al final",
+  "efectos_sonido": [
+   "Sonido de rocas chocando",
+   "Sonido de multitud enfadada",
+   "Sonido de caja registradora"
+  ],
+  "mezcla": "Equilibrada, voz sobre música"
+ },
+ "que_lo_hace_premium": [
+  "Narrativa visual clara",
+  "Uso de contadores en tiempo real",
+  "Estilo artístico consistente",
+  "Humor integrado en la lección"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contadores dinámicos",
+   "como_hacerlo_en_codigo": "Usar el hook 'useCurrentFrame' junto con 'interpolate' para animar el valor numérico de la deuda"
+  },
+  {
+   "tecnica": "Texto emergente sincronizado",
+   "como_hacerlo_en_codigo": "Mapear un array de objetos con 'start' y 'end' frames para renderizar componentes de texto con 'spring' animation"
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de 'Finanzas para cavernícolas' donde cada concepto complejo (inflación, interés compuesto) se explique con una mecánica de juego visual simple",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "lógica absurda (la inversión en la prehistoria)",
+ "estilo_visual": "3D estilizado (`3d`) con personaje fijo",
+ "jerga": "inglés",
+ "idea_para_ALIGN_investigacion": "Canal nuevo con 5 suscriptores y r 277: la serie «finanzas explicadas por cavernícolas». Para E-29 (Inocentes, estafa que paga 10 % al mes): «El fondo de piedras de Grug» en versión propia: un personaje prehistórico o un niño en el recreo que promete doblar las canicas cada semana; la cola de nuevos se acaba; sello «NADIE DA 10 % AL MES». Cruza H69."
+}

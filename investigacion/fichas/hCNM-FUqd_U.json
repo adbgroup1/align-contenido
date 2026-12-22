@@ -1,0 +1,123 @@
+{
+ "id": "hCNM-FUqd_U",
+ "url": "https://www.youtube.com/shorts/hCNM-FUqd_U",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Por qué se desplomó bitcoin?",
+ "canal": "Empty M",
+ "vistas": 400536,
+ "ratio": 3,
+ "duracion_s": 231,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y criptomonedas",
+ "hook": {
+  "texto_y_visual_0_3s": "Moneda de bitcoin cayendo con gráficos rojos de fondo y el texto 'SE DESPLOMÓ'",
+  "tecnica": "contraste de color y gancho de pérdida financiera",
+  "por_que_engancha": "Genera urgencia e intriga inmediata al asociar una caída abrupta con una causa desconocida (computadora del futuro)."
+ },
+ "segundo_gancho": "Explicar que la causa es una computadora cuántica que aún no existe, conectando tecnología avanzada con miedo financiero.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Bitcoin cayendo frente a rascacielos y gráfica roja de caída.",
+   "tecnica_visual": "Modelado 3D low-poly con iluminación nocturna y animación de cámara orbital."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 35,
+   "que_se_ve": "Bóveda gigante, candado numérico y representación de computadora cuántica.",
+   "tecnica_visual": "Transiciones de zoom hacia adentro en escenarios 3D abstractos."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 70,
+   "que_se_ve": "Edificio de agencia de espionaje, candados digitales y multitud nerviosa con smartphones.",
+   "tecnica_visual": "Paneo vertical rápido y repetición de elementos gráficos en rejilla."
+  },
+  {
+   "desde_s": 70,
+   "hasta_s": 120,
+   "que_se_ve": "Cajas de 2009 con bitcoins antiguos saliendo, efecto dominó de billetes.",
+   "tecnica_visual": "Simulación física de fichas de dominó cayendo y explosión de partículas."
+  },
+  {
+   "desde_s": 120,
+   "hasta_s": 180,
+   "que_se_ve": "Torres de dinero, gráfico comparativo de alturas de precios.",
+   "tecnica_visual": "Escalado dinámico de barras 3D según datos numéricos."
+  },
+  {
+   "desde_s": 180,
+   "hasta_s": 231,
+   "que_se_ve": "Bóveda bloqueada, reloj con cuenta atrás y cierre con moneda brillante.",
+   "tecnica_visual": "Rotación de cámara 360 grados y fade to black."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 38,
+  "segundos_por_plano_medio": 6.1,
+  "comentario": "Ritmo constante impulsado por cambios de plano métricos que coinciden con los golpes de la música y la narración."
+ },
+ "momento_wow": {
+  "segundo": 107,
+  "que_pasa": "Las 4 billeteras de 2009 inactivas despiertan simultáneamente y expulsan 50 BTC cada una."
+ },
+ "cierre": {
+  "tipo": "reflexivo con moraleja",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, se centra en la retención por curiosidad"
+ },
+ "tipografia": {
+  "estilo": "palo seco gruesa y bold tipo Montserrat",
+  "animacion": "pop-in con escalado elástico y resaltado de palabras clave en colores de contraste (rojo/verde)",
+  "subtitulos": "automáticos dinámicos sincronizados palabra por palabra"
+ },
+ "color_y_luz": "Paleta nocturna con predominio de azules oscuros, grises metálicos, acentos en rojo para caídas y verde para ganancias.",
+ "camara_y_transiciones": [
+  "zoom in rápido",
+  "paneo orbital 360",
+  "corte seco al ritmo del beat",
+  "transición cenital"
+ ],
+ "efectos": [
+  "partículas doradas",
+  "efecto glitch",
+  "destellos de luz volumétrica",
+  "simulación de físicas de dominó"
+ ],
+ "graficos_y_datos": "Uso de gráficos de barras 3D, candados digitales vectoriales, pantallas de terminal y números masivos animados.",
+ "sonido": {
+  "voz": "narrador masculino con tono dinámico, profesional y enérgico",
+  "musica": "beats electrónicos de tensión con progresión ascendente",
+  "efectos_sonido": [
+   "whoosh en cada corte",
+   "clic mecánico de caja fuerte",
+   "campana de alerta",
+   "impacto de dominó"
+  ],
+  "mezcla": "voces altas y claras, efectos de sonido con pegada y música comprimida en segundo plano"
+ },
+ "que_lo_hace_premium": [
+  "animación 3D cohesiva y estilizada sin assets genéricos",
+  "sincronización milimétrica entre voz, efectos de sonido y gráficos",
+  "storytelling visual complejo simplificado en conceptos fáciles de entender"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto dominó 3D parametrizable",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame y interpolate en Remotion para secuenciar la rotación de un array de componentes 3D con un retraso lineal por índice."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos resaltados por palabra",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo y aplicar una clase CSS condicional basada en el frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video explicativo similar en Remotion usando gráficos 3D low-poly para comparar el impacto de la inteligencia artificial en los empleos tradicionales.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "ninguno (explicativo con misterio)",
+ "estilo_visual": "3D low-poly de figuras (`3d`), muy cercano a nuestra paleta",
+ "jerga": "neutra",
+ "idea_para_ALIGN_investigacion": "Para E-30 (bitcoin −65 %): explicativo con un villano inesperado y una metáfora física. 400 mil y r 3 en un canal grande; los comentarios discuten la causa (312 likes: «si alguien vende es por desconfianza…»): el debate llena comentarios. Para ALIGN: «Bitcoin perdió 2 de cada 3 dólares desde su máximo: así se ve por dentro» con candados/bóveda en 3D low-poly; solo como riesgo (cripto solo como riesgo)."
+}

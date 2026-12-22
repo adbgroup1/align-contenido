@@ -1,0 +1,106 @@
+{
+ "id": "8j_uzcpvdXg",
+ "url": "https://www.youtube.com/shorts/8j_uzcpvdXg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Born Rich vs Born Poor: Is Life Fair? 💔 #animatedshorts",
+ "canal": "MotionStories",
+ "vistas": 1284598,
+ "ratio": 19.5,
+ "duracion_s": 34,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Desigualdad social",
+ "hook": {
+  "texto_y_visual_0_3s": "Pantalla dividida en dos: a la izquierda, zapato roto en charco de agua; a la derecha, zapato de lujo pisando tarima elegante. Texto: 'Born rich vs Born Poor: is life fair?'",
+  "tecnica": "Contraste visual extremo (Split Screen) y dilema ético/emocional inmediato.",
+  "por_que_engancha": "Genera curiosidad instantánea y empatía mediante la yuxtaposición de dos realidades opuestas desde el fotograma cero."
+ },
+ "segundo_gancho": "La evolución paralela de ambos personajes desde la infancia hasta la vejez manteniendo la pantalla dividida.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Comparativa de calzado pobre vs rico y texto inicial.",
+   "tecnica_visual": "Pantalla partida 50/50 vertical, estilo animación clásica 2D."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 10,
+   "que_se_ve": "Estudio a la luz de una vela (pobre) vs Tablet de última generación en biblioteca lujosa (rico).",
+   "tecnica_visual": "Split screen con sincronización temática de acciones (estudiar, trabajar)."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 25,
+   "que_se_ve": "Diferentes etapas: transporte, éxito profesional, comida, ocio y riqueza acumulada.",
+   "tecnica_visual": "Transiciones fluidas manteniendo la simetría izquierda-derecha."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 34,
+   "que_se_ve": "Vejez en hospital humilde vs mansión medicalizada, terminando en dos tumbas bajo el atardecer.",
+   "tecnica_visual": "Fundido a negro final y unión de pantallas para el plano de las tumbas."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 2.1,
+  "comentario": "Ritmo constante marcado por la música y el cambio de escenas simétricas que mantiene alta la retención."
+ },
+ "momento_wow": {
+  "segundo": 27,
+  "que_pasa": "La transición final donde la pantalla dividida se une en un único plano abierto de dos tumbas idénticas al atardecer."
+ },
+ "cierre": {
+  "tipo": "Reflexivo / Mensaje final",
+  "hace_bucle": false,
+  "cta": "Ninguna explícita, formato puramente viral reflexivo."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica, limpia y moderna.",
+  "animacion": "Fija en la parte superior al inicio.",
+  "subtitulos": "No tiene subtítulos de voz, la historia es puramente visual con música."
+ },
+ "color_y_luz": "Tonos fríos y oscuros/lúgubres para la parte pobre; tonos cálidos, dorados y luminosos para la parte rica.",
+ "camara_y_transiciones": [
+  "Split screen vertical fijo",
+  "Cortes directos al ritmo de la música",
+  "Fusión de pantallas al final"
+ ],
+ "efectos": [
+  "Iluminación de velas",
+  "Reflejos en agua",
+  "Brillos dorados"
+ ],
+ "graficos_y_datos": "Ninguno, es narrativa puramente ilustrativa en motion design.",
+ "sonido": {
+  "voz": "Sin voz en off, solo canción emotiva de fondo.",
+  "musica": "Tema melancólico y emotivo con voz cantada y melodía de piano.",
+  "efectos_sonido": [
+   "Ambientes sutiles"
+  ],
+  "mezcla": "Música alta y clara que guía toda la narrativa emocional."
+ },
+ "que_lo_hace_premium": [
+  "Estilo de ilustración 2D coherente y de alta calidad estética tipo anime clásico.",
+  "Sincronización impecable de las acciones entre la pantalla izquierda y derecha.",
+  "Mensaje filosófico potente que genera debate en comentarios."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Split Screen Simétrico",
+   "como_hacerlo_en_codigo": "Usar un contenedor flexbox o grid en React con width 50% para cada lado, sincronizando el tiempo de reproducción de dos vídeos o secuencias de imágenes con <AbsoluteFill>."
+  },
+  {
+   "tecnica": "Transición de pantalla partida a pantalla completa",
+   "como_hacerlo_en_codigo": "Interpolar la propiedad CSS 'width' o 'clip-path' de los contenedores usando interpolate() de Remotion para unificar ambas pantallas al final del video."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo en Remotion aplicando esta misma técnica de 'Split Screen' comparando dos estrategias financieras desde cero (ej: gastar en lujos vs invertir en índices) con gráficos generados por código.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "ninguno (drama moral)",
+ "estilo_visual": "2D ilustrado cinematográfico en split",
+ "jerga": "inglés",
+ "idea_para_ALIGN_investigacion": "Refuerza RADAR #2: 1,28 M y 858 comentarios en 1 día de vida; comentarios largos y emotivos (1.081 likes). Para ALIGN: split «Mismo sueldo, distinta decisión» por edades (20, 30, 40, 60) con azul/dorado como código y la cifra de cada lado; cierre con pregunta moral. H80."
+}

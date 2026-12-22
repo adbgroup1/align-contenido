@@ -119,6 +119,30 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 22 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini)
+- **H85 · El propósito que se arrastra (Año Nuevo con deuda):** un reel de 12–20 s con **un personaje fijo y una sola pregunta arriba**
+  («¿Cuál es tu propósito para 2027?») cuya respuesta es **recursiva** («terminar de pagar la Navidad de 2026») y un **remate visual sin sonido**:
+  la pila de tarjetas de años (2027 → 2026 → 2025) con **el saldo de la tarjeta que crece con su interés** en cada una, supera la mediana en
+  vistas y comentarios por 1.000 vistas. Fuera, esta semana: Urcoco-18 **358 mil, r 106** con un solo plano de 15 s (`ibz3hhuMRXQ`), Nada Sin
+  Contar r 128 con post-its de años en cascada (`mSiDUt1adaY`), Cabezotas r 111 «los propósitos se cumplen a la fuerza» (`tGv4ylzEGwk`), y en
+  el radar de ayer TPlayss00 r 131. Todo G. **Probar del 27 al 31 dic** (caduca el 1 ene), estilo 2D o `pizarra` sobre azul marino, cifras de
+  ejemplo («hipotético», tasa de tarjeta con fuente si se cita). Cierre «¿cuál arrastras tú?». Métrica: vistas a 24 h frente a la mediana fija 255
+  y comentarios por 1.000 vistas. RADAR #4. Cruza con H83 (E-28) y H66 (plantilla).
+- **Refuerzo H80 (dos destinos con etiqueta):** 3 cuentas grandes nuevas, todo G: MotionStories **1,28 M en 1 día** (`8j_uzcpvdXg`, split por
+  edades, sin voz, el split se une en el s 27), Chuckle Bros **514 mil** (`Iu0gPwU817A`, **tres franjas etiquetadas + línea de edades 0→80 +
+  contadores de ingreso por franja** en el s 20) y Ok Art Grow 507 mil (`fbnxNVOalmg`, mudo). Ya son 27 canales en 30 días. Variante nueva para
+  probar: **«La misma renta, tres vidas»** (inquilino / hipoteca / dueño, HUD por franja y línea de edades; H64). W52-10 (cohetes y plumas, mudo) es
+  la primera prueba en casa.
+- **Matiz a H57 (La Calcu a escala), en contra de una variante:** «lo que gana [famoso] mientras ves este vídeo» lo hacen ≥7 canales pequeños en
+  español en 30 días y **todos se quedan en 1,3–2 mil** (`Fwa3-8gJ29k` G, más 6 sin ficha). A favor de otra: el **reto con regla y doble HUD que
+  baja** (saldo y reloj; Tycoonie **255 mil, r 124**, `tyu6MVFvKdY`, G calidad 10) y el dilema con contador (`nu0J4YLr_Us`, r 56). Tras W52-05, la
+  escala de La Calcu va por el reto («24 horas para gastarte el aguinaldo… o se invierte»), no por el famoso por segundo.
+- **Refuerzo H75 (pregunta trampa) con personaje:** Palito «“préstame cien” y ahora TÚ le debes» **50 mil** (`c1IGgDIhHgg`, G): la cuenta trampa
+  dentro de una escena de familia en 15 s, libreta PEDÍ 100 · DISTE −50 · FALTA 50. Para la 2.ª variación tras W52-08: el préstamo en familia, con
+  cierre «envíaselo a tu hermano» (H70).
+- **Refuerzo H69 (la estafa por dentro) para E-29:** Caveman Capital r 277 (`X374q8sIduY`, doble contador reserva/deuda y sello «NO FREE ROCKS.»)
+  y Crash Out Countdown r 1.201 (`TKop50u4bhw`, «pagaba de verdad… hasta que no»); en español sobre Ponzi, solo canales de <100 vistas: sin dueño.
+
 ### Abiertas el 21 dic (Investigación, ronda de tarde)
 - **H84 · La compra «carísima» puesta a escala con lo que hace hoy en un fin de semana:** un precio histórico que sonó a locura (Disney–Marvel, 4.000 M$ en 2009) contra la cifra caliente de hoy (975 M$ en 3 días), con HUD que corre, barra 975/4.000 y un personaje que vendió barato (remate de comedia). Prueba: **W52-13** (exprés). Métrica: vistas a 24 h frente a la mediana fija 255 y % que pasa de 3 s frente a W52-01 (cine explicativo, 368 vistas, 74,1 %). Fichas WnguRpXalxU (Marvel 500 M$, 58 mil, r 988) y w2GfRTsdcg8 (HUD «mientras ves este vídeo»). RADAR #1. **Legal:** nominal, taquilla bruta, «lo pasado no garantiza nada»; sin personajes ni logos ajenos. **Programado: 21 dic 20:00 México (2.ª del día, tras la de 13:30; EXPRÉS).**
 

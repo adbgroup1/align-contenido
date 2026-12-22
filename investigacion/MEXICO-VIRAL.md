@@ -156,6 +156,19 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
 - **La línea grosera citable** (OD1QQ6sOfvI, 156 mil, 3,9 % de likes): los comentarios top repiten el remate
   («Resumen: ALV»). Para nosotros, sin groserías fuertes: una línea final corta y citable.
 
+### Aprendido en la ronda del 22 dic, noche (25 fichas, **las 25 vistas por Gemini**)
+- **La familia que cobra:** el niño que **le cobra 20 pesos al papá por el chisme** (ROSINANTETV `Mc5jWz_mpdw`, r 251) y la hermana que pide
+  cien y al final **le debes tú** (Palito `c1IGgDIhHgg`, 50 mil): el dinero entre familiares como transacción absurda hace reír sin explicar nada.
+  Personaje tipo nuevo para C: **el niño negociante** (cobra por todo; el giro es que vende lo que solo él sabe).
+- **La frase de mamá que acabas diciendo tú** («ya me entenderás cuando tengas hijos», «aunque sea amarrado en la cintura»; EL CHISTE DE VIVIR
+  `wv8eyrZCxhE`, r 245): identificación generacional; para dinero, «¿crees que el dinero crece en los árboles?».
+- **El chiste de 8 segundos con pregunta fija arriba** (¿A Poco? `X0siOY_nuIE`, r 242: «¿Cuándo es Navidad?» — Don Chuy: «el 25… cuando hay
+  recalentado»). Jerga natural: «recalentado», «Don Chuy». Riesgo: un comentario «no entendí»; la gracia cuelga de una palabra.
+- **Año Nuevo:** el propósito recursivo (`mSiDUt1adaY`, `ibz3hhuMRXQ`) y el pueblo donde los propósitos se cumplen a la fuerza (`tGv4ylzEGwk`,
+  papel picado y tortillería como decorado neutro-mexicano). H85.
+- **Aguinaldo:** «¿a ti cuánto te duró?» (`_QCi0zdp_XM`) es la pregunta de la semana en los comentarios; vídeos con cara y pocas vistas: el tema está
+  libre para animación.
+
 ### Aprendido en la ronda del 20 dic, noche (25 fichas: 2 de Gemini, 23 con hoja de fotogramas)
 - **La tía de la cena es el personaje de diciembre:** 15 canales en español en 30 días con «la tía en Navidad» (r 15–216): «¿y la novia?», «¿y cuánto ganas?», la auditoría de la posada, el regalo con demasiada cinta (Gemini: escalada de herramientas hasta un láser de la NASA, 2,75 s por plano). El mecanismo es **pregunta incómoda + escalada** (`VHNB1e6I3DI`, `ZxIccHwy1gg`, `YZw3UZVkigc`, `ewX38gYtnGw`). Para ALIGN, la pregunta que tiene cifra: **«¿y cuánto ganas?»**, y la tía que infla al primo (`CswhS3Y_p8A`): La Calcu le hace la cuenta al primo. Sin groserías («pinche», «güey» suenan bien en el original, pero vamos en neutro).
 - **«El viernes te pago»** (Dato Marciano `GWhtqb63kfg`, 27 mil, 725 likes): frase de deudor que todo Latinoamérica reconoce; los comentarios juegan con «hoy es viernes». Etiquetas de tipo arriba («SE OFENDIÓ», «EL MORIBUNDO») y cierre «MÁNDASELO» con dos celulares «TÚ / EL QUE TE DEBE» (H70).

@@ -1,0 +1,85 @@
+{
+ "id": "ibz3hhuMRXQ",
+ "url": "https://www.youtube.com/shorts/ibz3hhuMRXQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "My Goal for 2027 Is to Finally Finish My 2022 Goals 😂☃️ #Shorts",
+ "canal": "Urcoco-18",
+ "vistas": 358269,
+ "ratio": 106,
+ "duracion_s": 14,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y desarrollo personal",
+ "hook": {
+  "texto_y_visual_0_3s": "Monigote animado hablando con texto grande flotando arriba: 'My goal for 2027 is to'",
+  "tecnica": "Bucle temporal cómico basado en procrastinación en cadena",
+  "por_que_engancha": "Crea curiosidad inmediata al revelar una meta a largo plazo que depende de retrasar metas pasadas indefinidamente."
+ },
+ "segundo_gancho": "La revelación de que las metas de 2027 se posponen desde 2026, 2025, 2024...",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Muñeco de nieve animado con bufanda roja sobre fondo azul claro con texto 'My goal for 2027 is to'",
+   "tecnica_visual": "Personaje 2D con boca sincronizada y subtítulos dinámicos blancos centrados"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 14,
+   "que_se_ve": "El personaje va cambiando sutilmente de expresión y retrocediendo en años: 2026, 2025, 2024, 2023, 2022",
+   "tecnica_visual": "Cambio de número por año sincronizado con la voz en off, manteniendo el fondo minimalista"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 1,
+  "segundos_por_plano_medio": 14,
+  "comentario": "Plano continuo estático con cambios de texto y microexpresiones del personaje"
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "La lista de años hacia atrás se acumula llegando hasta 2022, acentuando la broma de la procrastinación eterna"
+ },
+ "cierre": {
+  "tipo": "humorístico / reflexivo",
+  "hace_bucle": false,
+  "cta": "ninguno explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con borde oscuro para legibilidad",
+  "animacion": "Texto palabra por palabra sincronizado con la voz",
+  "subtitulos": "Centrados en la parte superior"
+ },
+ "color_y_luz": "Fondo azul pastel muy limpio con personaje blanco, naranja y rojo",
+ "camara_y_transiciones": [
+  "Plano fijo sin movimiento de cámara",
+  "Sin transiciones complejas entre años, solo reemplazo de texto"
+ ],
+ "efectos": [
+  "Sincronización labial del personaje con la voz"
+ ],
+ "graficos_y_datos": "Uso de años secuenciales decrecientes como infografía cómica",
+ "sonido": {
+  "voz": "Voz en off masculina con tono cómico y expresivo",
+  "musica": "Ausente o muy sutil",
+  "efectos_sonido": [],
+  "mezcla": "Voz limpia y protagonista en primer plano"
+ },
+ "que_lo_hace_premium": [
+  "Personaje 2D expresivo y bien vectorizado",
+  "Sincronización perfecta entre voz, texto y cambios numéricos",
+  "Guion humorístico con alto potencial de identificación y retención"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Cambio dinámico de años sincronizado con audio",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() y interpolate para cambiar el texto del año según marcas de tiempo definidas en un array de subtítulos."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo en Remotion donde un gráfico financiero o presupuesto personal se vaya retrasando año tras año con la misma estructura cómica de procrastinación.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "identificación + recursividad (los propósitos que se arrastran)",
+ "estilo_visual": "2D mínimo, un personaje sobre fondo liso",
+ "jerga": "inglés",
+ "idea_para_ALIGN_investigacion": "358 mil y r 106 con un muñeco y una frase: lo que viaja es la identificación recursiva. Para ALIGN: «Mi meta de 2027: terminar de pagar lo de diciembre de 2025» con un personaje fijo (La Calcu o el Ahorro) sobre fondo azul marino y la cifra de la tarjeta que se arrastra (interés). 12–15 s. Cruza con mSiDUt1adaY."
+}

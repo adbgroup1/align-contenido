@@ -1,0 +1,115 @@
+{
+ "id": "9XJ_zvBappI",
+ "url": "https://www.youtube.com/shorts/9XJ_zvBappI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Así es la NAVIDAD en cada país 🎄😂 #countryballs",
+ "canal": " MapaVerso",
+ "vistas": 313578,
+ "ratio": 1.6,
+ "duracion_s": 52,
+ "formato": "motion sin cara",
+ "nicho": "Humor y animación cultural (Countryballs)",
+ "hook": {
+  "texto_y_visual_0_3s": "Título 'ASÍ ES LA NAVIDAD EN ARGENTINA' con personaje countryball y termómetro subiendo.",
+  "tecnica": "Planteamiento inmediato de choque cultural / dilema humorístico.",
+  "por_que_engancha": "Genera curiosidad e identificación regional inmediata mediante comedia sobre tradiciones navideñas."
+ },
+ "segundo_gancho": "Cambios dinámicos de país cada 10-12 segundos manteniendo el hilo conductor.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 16,
+   "que_se_ve": "Sección Argentina: calor de 35°C, impaciencia por regalos y comer el Mantecol antes de tiempo.",
+   "tecnica_visual": "Animación 2D de personajes circulares (countryballs) con bocas expresivas y texto flotante."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 29,
+   "que_se_ve": "Sección México: Piñata navideña, romperla con palo y recolección de dulces.",
+   "tecnica_visual": "Uso de utilería animada (piñata, palo), efectos de partículas de confetti y caramelos."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 40,
+   "que_se_ve": "Sección Perú: Tomar chocolatada caliente a 30°C por tradición junto con panetón.",
+   "tecnica_visual": "Iconografía temática (taza de chocolate, panetón, indicador de temperatura 30°C)."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 48,
+   "que_se_ve": "Sección Chile: Llegada del 'Viejito Pascuero' desenmascarado como el Tío Lucho.",
+   "tecnica_visual": "Transformación visual rápida con disfraz de barba y gorro navideño."
+  },
+  {
+   "desde_s": 48,
+   "hasta_s": 52,
+   "que_se_ve": "Pantalla final de cierre con los 4 personajes y llamada a la acción para comentar.",
+   "tecnica_visual": "Composición de personajes alineados con fondo estelar y subtítulo activo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 10.4,
+  "comentario": "Ritmo constante estructurado en bloques por país de ~10 segundos, ideal para mantener la retención."
+ },
+ "momento_wow": {
+  "segundo": 24,
+  "que_pasa": "La piñata se rompe en México soltando una cascada visual de dulces con efectos de sonido dinámicos."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción directo con pregunta comunitaria.",
+  "hace_bucle": false,
+  "cta": "¿Y en tu casa cómo es? ¡Coméntalo!"
+ },
+ "tipografia": {
+  "estilo": "Bold Sans-serif redondeada estilo cómic con borde negro y sombra.",
+  "animacion": "Pop-in / escala rápida con resalte de palabras clave en amarillo/verde.",
+  "subtitulos": "Subtítulos sincronizados palabra por palabra en la parte inferior."
+ },
+ "color_y_luz": "Paleta saturada y caricaturesca con colores primarios intensos y fondos planos contrastados.",
+ "camara_y_transiciones": [
+  "Corte limpio entre bloques de países",
+  "Movimiento de entrada lateral para diálogos de personajes"
+ ],
+ "efectos": [
+  "Confeti volando",
+  "Gotas de sudor animadas",
+  "Indicador digital de termómetro subiendo",
+  "Burbujas de texto flotante"
+ ],
+ "graficos_y_datos": "Uso de carteles explicativos flotantes con nombres de países, temperaturas en °C y palabras clave de diálogo.",
+ "sonido": {
+  "voz": "Doblaje locutado con actuación cómica y acentos regionales característicos.",
+  "musica": "Fondo instrumental festivo/alegre de volumen bajo a medio.",
+  "efectos_sonido": [
+   "Golpe de piñata",
+   "Sonido de fiesta/reventón de confeti",
+   "Pop de texto",
+   "Efecto de calor/sudor"
+  ],
+  "mezcla": "Voz sobresaliente en primer plano con SFX marcando remates humorísticos."
+ },
+ "que_lo_hace_premium": [
+  "Doblaje con acentos bien caracterizados por región.",
+  "Diseño de personajes 2D limpio y altamente reconocible.",
+  "Sincronización perfecta entre voz, subtítulos y expresiones faciales."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición Pop-In de Carteles y Texto",
+   "como_hacerlo_en_codigo": "Usar `spring()` de Remotion controlando la escala de 0 a 1 con dampening bajo para efecto elástico."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos por palabra",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con timestamps y cambiar la propiedad `color` o `scale` cuando `frame >= word.startFrame`."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato de comparación por países/estilos a finanzas personales: 'Así gastan su aguinaldo en... (El ahorrador, El endeudado, El inversionista)', usando avatares tipo countryball o iconos animados comparativos.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "identificación + estereotipo de país",
+ "estilo_visual": "countryballs (`paises-bola`, RADAR #8)",
+ "jerga": "neutra con rasgos de cada país (panetón, Mantecol, Viejito Pascuero)",
+ "idea_para_ALIGN_investigacion": "Refuerza RADAR #8 (países-bola): 314 mil y 196 comentarios por el CTA de país. Para ALIGN: «Así es la cuesta de enero en cada país» (cuántos días de sueldo cuesta la cena de Navidad en México, Argentina, Perú, Chile, España, con fuente) y cierre «¿y en tu país?». Neutro, compartible."
+}

@@ -1,0 +1,110 @@
+{
+ "id": "mSiDUt1adaY",
+ "url": "https://www.youtube.com/shorts/mSiDUt1adaY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Cuál es tu propósito para el 2027? 🎆😂",
+ "canal": "Nada Sin Contar",
+ "vistas": 33775,
+ "ratio": 127.9,
+ "duracion_s": 14,
+ "formato": "cara + gráficos",
+ "nicho": "humor financiero y procrastinación",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta con texto grande '¿Cuál es tu propósito para el 2027?' y personaje sorprendido levantando el dedo.",
+  "tecnica": "Pregunta intrigante combinada con expresión facial exagerada y texto animado palabra por palabra arriba.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre una meta a futuro y usa una pregunta absurda pero cercana."
+ },
+ "segundo_gancho": "La respuesta inesperada del hombre de cumplir los del 2026, generando un bucle de aplazamiento infinito.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Mujer pregunta por el propósito de 2027.",
+   "tecnica_visual": "Texto superior resaltado palabra por palabra con colores de fiesta."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 5,
+   "que_se_ve": "Hombre responde con desparpajo que cumplirá los de 2026.",
+   "tecnica_visual": "Corte rápido de plano, animación de boca y ojos expresivos."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 10,
+   "que_se_ve": "Secuencia de diálogo continuo retrocediendo hasta 2025.",
+   "tecnica_visual": "Cambio de plano alternando personajes con gestos cómicos."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 12,
+   "que_se_ve": "Infografía tipo post-its apilados mostrando la cadena de propósitos atrasados.",
+   "tecnica_visual": "Gráfico vertical estilo tarjeta adhesiva con animación de caída."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 14,
+   "que_se_ve": "Mujer con cara de enojo ante el absurdo.",
+   "tecnica_visual": "Plano cerrado de enfado con cejas fruncidas."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 2.3,
+  "comentario": "Dinámico, al ritmo de las réplicas del chiste corto."
+ },
+ "momento_wow": {
+  "segundo": 10,
+  "que_pasa": "Aparición de los post-its apilados resumiendo visualmente el chiste en forma de cascada."
+ },
+ "cierre": {
+  "tipo": "reacción cómica de frustración",
+  "hace_bucle": false,
+  "cta": ""
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold redondeada estilo cartoon",
+  "animacion": "Pop-in palabra por palabra con cambio de color",
+  "subtitulos": "Dinámicos arriba en la zona del título"
+ },
+ "color_y_luz": "Fondo azul noche con banderines de colores festivos, estilo animación 2D plana muy limpia.",
+ "camara_y_transiciones": [
+  "cortes directos sin transiciones complejas",
+  "cambio de escala en los post-its"
+ ],
+ "efectos": [
+  "confeti estático y guirnaldas",
+  "efecto de sonido de golpe o bofetada al final"
+ ],
+ "graficos_y_datos": "Post-its apilados con años (2027, 2026, 2025) y texto descriptivo de arrastre.",
+ "sonido": {
+  "voz": "Doblaje expresivo y cómico con acento latino, tonos agudos y pausados.",
+  "musica": "Fondo instrumental festivo suave y alegre.",
+  "efectos_sonido": [
+   "bofetada o golpe seco final"
+  ],
+  "mezcla": "Voces muy nítidas al frente, efectos de sonido sincronizados con las reacciones."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes vectoriales muy expresivos y limpios",
+  "Sincronización perfecta de la tipografía con la locución",
+  "Estructura de chiste visual con remate gráfico claro"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de texto palabra por palabra con colores alternos",
+   "como_hacerlo_en_codigo": "Usar interpolate y useCurrentFrame para calcular el índice activo de las palabras en un array, aplicando scale spring en cada cambio."
+  },
+  {
+   "tecnica": "Despliegue escalonado de tarjetas o post-its",
+   "como_hacerlo_en_codigo": "Mapear un array de elementos aplicando spring con retraso basado en el índice para crear el efecto cascada vertical."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un Short animado en Remotion donde un personaje intente ahorrar para 2030 usando la misma técnica de postergar metas financieras con post-its.",
+ "fecha_ficha": "2026-12-22",
+ "mecanismo_humor": "identificación + remate visual recursivo",
+ "estilo_visual": "2D de figuras + tarjetas tipo nota",
+ "jerga": "neutra",
+ "idea_para_ALIGN_investigacion": "Mismo remate que Urcoco-18 (ibz3hhuMRXQ, 358 mil): el propósito recursivo. Para ALIGN: «Mi propósito de 2027: pagar la tarjeta de las compras de diciembre de 2026», con tarjetas de años apiladas y el saldo que se arrastra (interés). Cierre «¿cuál arrastras tú?»."
+}
