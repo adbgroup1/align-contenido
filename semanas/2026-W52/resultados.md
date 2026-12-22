@@ -1,0 +1,19 @@
+# Resultados 2026-W52 (Instagram Reels, Metricool; hora de publicación en México)
+
+## Medida 22 dic 2026 (10:00 Madrid)
+| Pieza | Publicado (MX) | Edad | Vistas | Alcance | Likes | Com. | Guard. | Compart. | Tiempo medio s | % pasa 3 s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| W51-09 GTA/Calcu (H57 var. 1) | 20 dic 13:30 | ≈1,6 d | 1.306 | 1.061 | 13 | 1 | 1 | 0 | 13,2 | 68,0 |
+| W52-02 «Bajó 50 %» (H75) | 19 dic 13:30 | ≈2,6 d | 658 | 565 | 9 | 1 | 0 | 2 | 14,4 | 59,5 |
+| W52-01 cine (H73) | 19 dic 19:30 | ≈2,3 d | 375 | 321 | 3 | 1 | 1 | 0 | 16,2 | 74,0 |
+| cofres Netflix/fondo indexado | 20 dic 08:00 | ≈1,8 d | 150 | 128 | 1 | 1 | 0 | 0 | 7,4 | 55,4 |
+| Lee Majors 6 M$ de 1974 | 20 dic 20:00 | ≈1,5 d | 141 | 118 | 0 | 1 | 0 | 0 | 12,9 | 69,5 |
+| W52-03 «regalo a 12 meses» (H76) | 21 dic 13:30 | ≈0,8 d | 136 | 109 | 1 | 1 | 0 | 0 | 11,6 | 52,3 |
+| W51-13 lotería | 18 dic 19:00 | ≈3,3 d | 149 | 117 | 0 | 1 | 0 | 0 | 10,1 | 51,3 |
+| W51-07 Buffett | 17 dic 19:30 | ≈4,3 d | 39 (alcance 119) | 119 | 2 | 1 | 0 | 0 | 19,0 | 39,1 |
+| W51-05 frutinovela P1 | 17 dic 13:30 | ≈4,6 d | 207 | 170 | 1 | 1 | 0 | 0 | 9,7 | 69,6 |
+| W51-03 POV mudo | 18 dic 13:30 | ≈3,6 d | 19 | 12 | 0 | 1 | 0 | 0 | 5,2 | 23,1 |
+| W52-13 Marvel exprés | 21 dic 20:00 MX | — | sin datos aún (no sale fila; se mira mañana) | | | | | | | |
+
+- Mediana fija 255 a 48 h. **GTA 5,12× → DESPEGA (umbral 1.275).** W52-02 2,58×; cine 1,47×; Lee Majors 0,55×; cofres 0,59×; W52-03 0,53× (a menor edad).
+- YouTube por vídeo y seguidores ganados: sin dato.
