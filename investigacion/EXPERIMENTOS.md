@@ -533,3 +533,6 @@
 - **Decisiones 19 dic (hora de México):** W51-14 EXPRÉS (Secreto millonario, H43+H48+H61) 20 dic 08:00 (hora nueva, prueba H41; caduca el 21); W51-10 (H71) 22 dic 13:30; W51-08 (H64) 23 dic 13:30. Cola: 19 (13:30, 19:30), 20 (08:00, 13:30), 21, 22, 23 cubiertos. 24 dic: sin programar aún (reserva: W51-11, W52-04, W52-05).
 
 - Decisiones 20 dic: W51-15 (EXPRÉS) 20 dic 20:00 MX (3.ª pieza del día, hora nueva); W52-09 24 dic 13:30 MX; W52-08 25 dic 13:30 MX.
+
+### Decisiones 22 dic (agente 7): programado en Metricool (hora MX)
+- W52-05 (H57 var. 2 de 2, La Calcu tras el despegue de GTA) 22 dic 19:30 (2.ª del día, ≥4 h tras W51-10; H41/H42) · W52-10 (H80) 26 dic 13:30 (caduca 27) · W52-07 (H79) 27 dic 13:30 (no pegada a W52-08) · W52-11 (H81) 29 dic 13:30 (no pegada a W52-07). Cola 22–29 dic sin huecos; quedan Aprobados sin programar: W52-04 (H62), W51-11 (Tía Chuy, tope de serie).
