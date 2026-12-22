@@ -1,0 +1,109 @@
+{
+ "id": "WSdA6HIi7hA",
+ "url": "https://www.youtube.com/shorts/WSdA6HIi7hA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "¿Cuánto dinero se gana engordando 5 vacas? 🐄💰",
+ "canal": "Mundo Ganadero MVZ🐄",
+ "vistas": 7724,
+ "ratio": 44.9,
+ "duracion_s": 65,
+ "formato": "motion sin cara",
+ "nicho": "Ganadería y finanzas de inversión",
+ "hook": {
+  "texto_y_visual_0_3s": "Overlay '¿CUÁNTO SE GANA CON 5 VACAS?' sobre toma de vacas en corral.",
+  "tecnica": "Pregunta de curiosidad financiera con cifra concreta.",
+  "por_que_engancha": "Promete revelar rentabilidad numérica exacta de un negocio tradicional."
+ },
+ "segundo_gancho": "Aclaración de usar dólares como divisa neutra para adaptar las cifras.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 9,
+   "que_se_ve": "Grupo de vacas en corral bajo techo.",
+   "tecnica_visual": "Plano frontal fijo con subtítulos de introducción."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 20,
+   "que_se_ve": "Vaca flaca sobre báscula de pesaje.",
+   "tecnica_visual": "Etiqueta superior verde con costo de compra ($5,000)."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 34,
+   "que_se_ve": "Ganadero alimentando a la vaca en comedero.",
+   "tecnica_visual": "Texto instructivo superior sobre salud y adaptación."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 42,
+   "que_se_ve": "Vacas engordadas comiendo juntas.",
+   "tecnica_visual": "Banner superior con cifra de venta ($7,500)."
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 53,
+   "que_se_ve": "Vacas embarcando en camión de ganado.",
+   "tecnica_visual": "Banner verde con resultado neto de ganancia ($1,000)."
+  },
+  {
+   "desde_s": 54,
+   "hasta_s": 65,
+   "que_se_ve": "Ganadero en el campo haciendo gesto de aprobación.",
+   "tecnica_visual": "Cierre con banner de resumen de estrategia."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 10.8,
+  "comentario": "Ritmo secuencial dividido por fases lógicas de negocio."
+ },
+ "momento_wow": {
+  "segundo": 43,
+  "que_pasa": "Transición visual al camión con el desglose de gastos y ganancia neta final."
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta para engagement",
+  "hace_bucle": false,
+  "cta": "Cuéntanos en los comentarios."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa y limpia.",
+  "animacion": "Banners superiores estáticos con cambio por sección y subtítulos sincronizados.",
+  "subtitulos": "Texto inferior en blanco sobre sombra."
+ },
+ "color_y_luz": "Tonos cálidos de campo con banners de encabezado en verde oscuro e iluminación natural.",
+ "camara_y_transiciones": [
+  "Cortes directos entre fases de la explicación",
+  "Movimiento sutil de cámara en renders/tomas"
+ ],
+ "efectos": [
+  "Banners de encabezado flotantes",
+  "Subtítulos automáticos alineados al audio"
+ ],
+ "graficos_y_datos": "Indicadores superiores de costos, ingresos y beneficios netos en dólares.",
+ "sonido": {
+  "voz": "Voz en español latino, clara y didáctica.",
+  "musica": "Fondo sutil e instrumental.",
+  "efectos_sonido": [],
+  "mezcla": "Voz sobresaliente con fondo suave."
+ },
+ "que_lo_hace_premium": [
+  "Estructura narrativa en 5 pasos claros",
+  "Banners superiores de estado financiero constantes",
+  "Imágenes de apoyo descriptivas por paso"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Header dinámico según timestamp",
+   "como_hacerlo_en_codigo": "Renderizar una tarjeta en la parte superior cambiando datos según el frame actual con AbsoluteFill e interpolación."
+  },
+  {
+   "tecnica": "Subtítulos sincronizados",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con marcas de tiempo (SRT/JSON) usando useCurrentFrame()."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato de desglose financiero en 5 fases a una inversión digital o de activos en el sector finanzas."
+}

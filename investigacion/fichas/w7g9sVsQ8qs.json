@@ -1,0 +1,95 @@
+{
+ "id": "w7g9sVsQ8qs",
+ "url": "https://www.youtube.com/shorts/w7g9sVsQ8qs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "¿Cuánto cobró cada uno en La Mansión VIP 2? 💸 Karely dijo 3 millones #shorts",
+ "canal": "Cosas de Pasillas",
+ "vistas": 64451,
+ "ratio": 98.1,
+ "duracion_s": 66,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas personales / Entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Karely Ruiz: «ME PAGARON $3 MILLONES»",
+  "tecnica": "Uso de una cifra alta y una figura pública polémica",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el dinero y el estatus de una celebridad"
+ },
+ "segundo_gancho": "Esto es lo que se dice que ganó cada participante de la Mansión VIP 2",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Imagen de Karely Ruiz con texto grande de 3 millones",
+   "tecnica_visual": "Zoom lento (Ken Burns)"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Clip de Dani Flow con texto sobre la tabla de pagos",
+   "tecnica_visual": "Corte directo"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 66,
+   "que_se_ve": "Gráficos dinámicos con nombres y rangos salariales",
+   "tecnica_visual": "Animación de entrada de elementos (slide/fade)"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 5.5,
+  "comentario": "Ritmo constante, marcado por la aparición de nuevos datos en pantalla"
+ },
+ "momento_wow": {
+  "segundo": 44,
+  "que_pasa": "Se revela que Karely Ruiz puede ganar hasta 2.5 millones, superando a todos"
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta",
+  "hace_bucle": true,
+  "cta": "Te leo"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, alto contraste (blanco/negro/amarillo)",
+  "animacion": "Aparición tipo pop-up con ligero rebote",
+  "subtitulos": "Dinámicos, resaltando palabras clave en color"
+ },
+ "color_y_luz": "Colores neón vibrantes (morado, rosa, amarillo) sobre fondo oscuro",
+ "camara_y_transiciones": [
+  "Cortes secos",
+  "Zoom in digital"
+ ],
+ "efectos": [
+  "Sonidos de interfaz (clics, pops)",
+  "Brillo en los textos"
+ ],
+ "graficos_y_datos": "Tablas comparativas jerárquicas con iconos de dinero y trofeos",
+ "sonido": {
+  "voz": "Locución rápida y entusiasta",
+  "musica": "Beat de fondo tipo lo-fi/trap rítmico",
+  "efectos_sonido": [
+   "Whoosh",
+   "Pop",
+   "Ding"
+  ],
+  "mezcla": "Voz clara sobre música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta entre audio y texto",
+  "Jerarquía visual clara",
+  "Uso de elementos gráficos que mantienen la atención"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de listas con stagger",
+   "como_hacerlo_en_codigo": "Usar Sequence y spring para animar la entrada de cada fila de la tabla"
+  },
+  {
+   "tecnica": "Resaltado de texto dinámico",
+   "como_hacerlo_en_codigo": "Usar interpolate para cambiar el color de fondo de las palabras según el tiempo"
+  }
+ ],
+ "idea_para_ALIGN": "Mostrar una comparativa visual de 'Lo que ganan vs. Lo que gastan' usando barras de progreso animadas"
+}

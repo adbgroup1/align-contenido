@@ -1,0 +1,103 @@
+{
+ "id": "0O-UerfLu5w",
+ "url": "https://www.youtube.com/shorts/0O-UerfLu5w",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "¿Cuánto gana REALMENTE un taxista al mes? 🚕💸",
+ "canal": "El dinero detrás de las cosas",
+ "vistas": 19685,
+ "ratio": 65.2,
+ "duracion_s": 57,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y economía",
+ "hook": {
+  "texto_y_visual_0_3s": "Un taxista pagando 135.000€ por un papelito.",
+  "tecnica": "Contraste extremo y curiosidad",
+  "por_que_engancha": "Presenta una situación absurda y costosa que desafía la lógica del espectador, obligándolo a quedarse para entender el porqué."
+ },
+ "segundo_gancho": "La comparación entre la inversión en la licencia de taxi frente a la inversión en bolsa.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Taxista entregando una montaña de dinero por un papel.",
+   "tecnica_visual": "Animación 2D plana"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 12,
+   "que_se_ve": "Explicación de la escasez de licencias en Barcelona.",
+   "tecnica_visual": "Transiciones de zoom y paneo"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 29,
+   "que_se_ve": "El cuñado invirtiendo en bolsa vs. el taxista con gastos fijos.",
+   "tecnica_visual": "Pantalla dividida y gráficos dinámicos"
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 57,
+   "que_se_ve": "Explicación del modelo de escasez y revalorización de la licencia.",
+   "tecnica_visual": "Gráficos de barras animados"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo rápido con cortes constantes que mantienen la atención alta."
+ },
+ "momento_wow": {
+  "segundo": 45,
+  "que_pasa": "Se revela que la licencia se revalorizó 6 veces más que la inversión en bolsa."
+ },
+ "cierre": {
+  "tipo": "Conclusión lógica",
+  "hace_bucle": true,
+  "cta": "Ninguna explícita, pero invita a la reflexión sobre el valor de los activos."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, legible y con alto contraste",
+  "animacion": "Aparición tipo máquina de escribir o pop-in",
+  "subtitulos": "Dinámicos, cambian de color según la palabra clave"
+ },
+ "color_y_luz": "Paleta de colores saturados y brillantes, estilo cartoon.",
+ "camara_y_transiciones": [
+  "Zoom in/out",
+  "Cortes directos",
+  "Paneos laterales"
+ ],
+ "efectos": [
+  "Sonidos de caja registradora",
+  "Efectos de dinero cayendo",
+  "Sonidos de motor"
+ ],
+ "graficos_y_datos": "Gráficos de barras simples y claros que comparan rentabilidades.",
+ "sonido": {
+  "voz": "Narración en off clara y con entonación irónica",
+  "musica": "Upbeat, estilo jazz-funk instrumental",
+  "efectos_sonido": [
+   "Dinero",
+   "Coche",
+   "Transiciones"
+  ],
+  "mezcla": "Equilibrada, priorizando la voz"
+ },
+ "que_lo_hace_premium": [
+  "Narrativa coherente",
+  "Animación fluida",
+  "Sincronización perfecta entre audio y visual"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráficos de barras animados",
+   "como_hacerlo_en_codigo": "Usar `spring` para animar la propiedad `height` de los contenedores de las barras."
+  },
+  {
+   "tecnica": "Transiciones de cámara",
+   "como_hacerlo_en_codigo": "Aplicar `interpolate` a las propiedades `scale` y `translateX` en un `AbsoluteFill`."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar este estilo de 'explicación de activos absurdos' a otros sectores como los derechos de emisión de CO2 o licencias de pesca."
+}

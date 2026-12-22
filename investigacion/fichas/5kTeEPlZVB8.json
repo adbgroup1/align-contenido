@@ -1,0 +1,87 @@
+{
+ "id": "5kTeEPlZVB8",
+ "url": "https://www.youtube.com/shorts/5kTeEPlZVB8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "¿Cuánto DINERO ganó cada GTA? 💰 Para el GTA V dijo 9.000 MILLONES #shorts #viral #davoxeneize #gta",
+ "canal": "Clipeathor",
+ "vistas": 67376,
+ "ratio": 18.5,
+ "duracion_s": 29,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas y Gaming",
+ "hook": {
+  "texto_y_visual_0_3s": "El presentador pregunta: '¿Te puedo decir cuánto recaudó un GTA?'",
+  "tecnica": "Pregunta de curiosidad directa",
+  "por_que_engancha": "Establece un desafío inmediato y una promesa de valor sobre un tema popular."
+ },
+ "segundo_gancho": "La competencia rápida de adivinanzas entre los dos presentadores.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Pantalla dividida: dos presentadores arriba, gameplay de GTA abajo.",
+   "tecnica_visual": "Split-screen dinámico"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 29,
+   "que_se_ve": "Presentador a la derecha lista los juegos con sus ingresos, gameplay abajo.",
+   "tecnica_visual": "Lista animada superpuesta"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.4,
+  "comentario": "Ritmo extremadamente rápido, diseñado para mantener la atención constante."
+ },
+ "momento_wow": {
+  "segundo": 27,
+  "que_pasa": "La revelación de la cifra astronómica de 9.000 millones de dólares del GTA 5."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción",
+  "hace_bucle": true,
+  "cta": "Like y sub"
+ },
+ "tipografia": {
+  "estilo": "Bold, sans-serif, alto contraste",
+  "animacion": "Aparición tipo pop-up con rebote",
+  "subtitulos": "Dinámicos, cambian de color según el énfasis"
+ },
+ "color_y_luz": "Colores saturados, iluminación de estudio estándar",
+ "camara_y_transiciones": [
+  "Cortes directos sin transiciones suaves"
+ ],
+ "efectos": [
+  "Sonidos de interfaz (clics, pops)",
+  "Zoom digital en los rostros"
+ ],
+ "graficos_y_datos": "Imágenes de portadas de juegos y montones de dinero integradas en el flujo",
+ "sonido": {
+  "voz": "Narración rápida y entusiasta",
+  "musica": "Beat de fondo rítmico y energético",
+  "efectos_sonido": [
+   "Sonidos de dinero",
+   "Efectos de interfaz"
+  ],
+  "mezcla": "Voces claras sobre música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Edición de ritmo frenético",
+  "Sincronización perfecta entre audio y visuales",
+  "Uso de elementos visuales para mantener la retención"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Lista de datos con animación de entrada",
+   "como_hacerlo_en_codigo": "Usar 'Sequence' de Remotion para disparar la aparición de cada elemento de la lista con 'spring' para el efecto de rebote."
+  },
+  {
+   "tecnica": "Split-screen dinámico",
+   "como_hacerlo_en_codigo": "Utilizar 'AbsoluteFill' con 'flexbox' para dividir el contenedor en tres secciones: dos superiores y una inferior para el gameplay."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un formato de 'Duelo Financiero' donde dos personajes animados debaten sobre el valor de mercado de diferentes activos, con gráficos que se actualizan en tiempo real."
+}
