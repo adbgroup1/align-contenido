@@ -1,15 +1,38 @@
-# Parrilla de temas · 21 dic 2026 (Director de temas)
+# Parrilla de temas · 22 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Undécima parrilla. Cubre del lun 21 al lun 28 dic (y deja la reserva lista para la Semana del sáb 26, que produce
-W53). Los huecos ya ocupados por vídeos programados en Metricool no se tocan. Notion (21 dic): W51-13, 14, 15 y
-W52-01, 02, 03, 08, 09 **Programados**; W51-11, W52-04, 05 y 10 **Aprobados**; W52-07 y W52-11 **Revisión manager OK**;
-W51-12, W52-06 y **W52-12 Devueltos**. Sin filas W53 ni W01. Solo quedaban 3 encargos libres (E-19, E-24, E-28):
-parrilla rehecha. **WebFetch no llega a los medios** (bloomberglinea.com y otros fuera de la red permitida): cifras de
-los resúmenes del buscador, con fuente y «según…».*
+*Duodécima parrilla. Cubre del mar 22 al mar 29 dic (y deja la reserva lista para la Semana del sáb 26, que produce
+W53). Los huecos ya ocupados por vídeos programados en Metricool no se tocan. Notion (22 dic): W51-13, W52-01 y W52-02
+**Publicados**; W51-10, 14, 15 y W52-03, 08, 09 y **W52-13 Programados**; W51-11, W52-04, 05, 07, 10 y 11
+**Aprobados**; W51-12, W52-06 y W52-12 **Devueltos**. Sin filas W53 ni W01. Quedaban 4 encargos libres (E-19, E-24,
+E-28, E-29): se alarga la parrilla al mar 29. **WebFetch no llega a los medios**: cifras de los resúmenes del
+buscador, con fuente y «según…».*
 
-**Cambios de hoy (21 dic):**
+**Cambios de hoy (22 dic):**
+- **E-31 nuevo (mar 29, P4 de actualidad):** «compra ahora, paga después» en Navidad. Adobe prevé un récord de
+  **US$21.300 M** en compras a plazos en línea en EE. UU. del 1 nov al 31 dic (+6,6 %), y en una encuesta de NerdWallet y
+  Harris Poll el **38 %** de quienes pensaban usarlo cree que **no pagará todas las cuotas completas y a tiempo**. Es el
+  puente de la Navidad a la cuesta de enero. Deudas y tarjeta está en 1 de 15: se puede.
+- **A Encargados:** W52-13 (exprés de Investigación del 21 dic, Marvel/*Avengers: Doomsday*, H84; Programado).
+- **E-30 (bitcoin) sigue en reserva**, para el 30–31 dic: no puede ir el 29, pegado a E-29 (estafas). Dato nuevo: el
+  20 dic cotizaba **≈US$46.400** (Investing, citado por euribor.com.es) con salidas netas de los ETF al contado de
+  ≈US$7.550 M en 2026 (estimación de la misma nota).
+- **Veta A (21–22 dic):** *Avengers: Doomsday* cerró su estreno con ≈US$975 M en el mundo (2.º de la historia) y
+  ≈US$365 M en EE. UU. y Canadá, récord por muy poco y pendiente de la cifra definitiva
+  ([Variety](https://au.variety.com/2026/film/news/avengers-doomsday-global-box-office-opening-second-biggest-43880/);
+  [N+](https://www.nmas.com.mx/entretenimiento/cuanto-recaudo-avengers-doomsday-primer-fin-semana-esta-es-cifra-debut-taquilla-mundial/)):
+  ya lo usa **W52-13** (Programado); no hay encargo nuevo (cine, 2 de 15). La temporada navideña de EE. UU. pasaría por
+  primera vez del **billón de dólares** (NRF: US$1,013 billones, +4,2 %, previsión del 15 oct;
+  [NRF](https://nrf.com/media-center/press-releases/nrf-forecasts-2026-holiday-sales-growth-as-consumers-remain-resilient)):
+  contexto para E-31. Resúmenes de búsquedas del año (Mundial, *therians*, «farmear aura»): sin lado de dinero nuevo
+  (el Mundial ya es E-7). Argentina en recesión técnica, renuncia en Chile: locales.
+- **Veta B (21–22 dic):** cierre de Wall Street del lunes 21: **sin dato** en fuentes públicas a las 08:30 UTC; el
+  último cierre localizado sigue siendo el del vie 18 (S&P 500 7.301,33). Bitcoin → E-30. Sin decisiones de bancos
+  centrales esta semana. Vetas C y D: nada mejor que lo que ya hay. Veta E: Inocentes (E-29) y Año Nuevo (E-28).
+  Veta F: E-31.
+
+<details><summary>Cambios del 21 dic (para contexto)</summary>
 - **E-24 (Tesla–SpaceX) vuelve a libre:** W52-12 devuelto por el manager. Sigue el jue 24 (caduca el 31); si el
   guion nuevo no llega, puede ir del 28 al 31.
 - **A Encargados:** E-18 (W51-15, Programado), E-12 (W52-10, Aprobado), E-17 (W52-08), E-25 (W52-09), E-27 (W52-07) y
@@ -33,6 +56,8 @@ los resúmenes del buscador, con fuente y «según…».*
   Sirve para **E-27 / W52-07** (cierre exacto que faltaba ayer). La Fed está en 4–4,25 % tras subir 25 pb en diciembre.
   Bitcoin → E-30. Vetas C y D: nada mejor que lo que ya hay; veta E: Día de los Inocentes (28 dic, Latinoamérica y
   España) → E-29; veta F: E-28.
+
+</details>
 
 <details><summary>Cambios del 20 dic (para contexto)</summary>
 
@@ -116,12 +141,13 @@ los resúmenes del buscador, con fuente y «según…».*
 
 </details>
 
-Reparto (`GUIA.md` «v5 · 4»), los 8 huecos del 21 al 28: **6 de inversión** (E-19, E-17, E-24, E-27, E-26, E-29),
-2 de macro y noticias del mundo (E-12, E-25) y **1 de vida con dinero** (E-28; E-29 también lo toca). El domingo 27
-lleva dos (E-26 y E-28) o Decisiones elige uno. De actualidad con caducidad: E-12, E-24, E-25, E-27, E-28, E-29.
-**Libres: E-19, E-24, E-28, E-29** (+ reserva E-30, E-7, E-4). Si sobra un hueco, E-30 antes que E-7 y E-4.
+Reparto (`GUIA.md` «v5 · 4»), los 9 encargos del 22 al 29 (el dom 27 lleva dos): **6 de inversión** (E-19, E-17,
+E-24, E-27, E-26, E-29), 1 de macro y noticias del mundo (E-25; E-12/W52-10 también puede salir hasta el 27) y **2 de
+vida con dinero** (E-28, E-31; E-29 también lo toca). El domingo 27 lleva dos (E-26 y E-28) o Decisiones elige uno. De
+actualidad con caducidad: E-24, E-25, E-27, E-28, E-29, E-31.
+**Libres: E-19, E-24, E-28, E-29, E-31** (+ reserva E-30, E-7, E-4). Si sobra un hueco, E-30 (30–31 dic) antes que E-7 y E-4.
 
-**Para Alain (`GUIA.md` «v5 · 5», H65):** **E-29** (Alain ante el amigo que le ofrece «10 % al mes»), E-24 o E-19.
+**Para Alain (`GUIA.md` «v5 · 5», H65):** **E-29** (Alain ante el amigo que le ofrece «10 % al mes»), E-24 o E-19. E-31 también admite a Alain (el que paga en cuotas los regalos).
 
 **Recuerda (tablero, 11–14 dic):** el exprés de **dato suelto sin personaje** está en MATAR. Los encargos de
 actualidad se cuentan con historia, personaje o una cifra que sorprende, no como noticiero. Todo en **español
@@ -130,27 +156,6 @@ neutro**: «tasas de interés», dólares (US$) y la moneda del país con su equ
 hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 ## Esta semana
-
-### Lun 21 dic
-*(En Metricool: W52-03 a las 13:30.)*
-- **E-12 · El petróleo cayó un 6 % en un día por una votación en Washington: por qué una guerra lejos mueve tu gasolina** → W52-10 (Semana, tanda 2, guion) · `P2` · inversión: no · caduca: 27 dic
-  - **Por qué ahora:** el viernes 11 dic 2026 el Brent cayó cerca de un 6 %, hasta ~US$84,8 el barril, su mínimo desde
-    finales de agosto, y el WTI un 5,8 % hasta US$77,2, tras una resolución del Congreso de EE. UU. para retirar a sus
-    fuerzas de las hostilidades con Irán y por exceso de oferta ([Cooperativa.cl, 11 dic 2026](https://www.cooperativa.cl/noticias/economia/materias-primas/petroleo/el-brent-cayo-6-entre-las-esperanzas-de-una-desescalada-en-medio-oriente/2026-12-11/203602.html);
-    [El Norte](https://www.elnorte.com/cae-6-crudo-tras-votacion-en-eu-para-frenar-guerra-con-iran/ar3331435);
-    [Diario de Yucatán](https://www.yucatan.com.mx/economia-2/2026/12/11/el-precio-del-petroleo-cae-el-brent-baja-de-los-85-dolares-y-el-wti-pierde-5-8.html)).
-    En marzo había pasado de US$100 con el estrecho de Ormuz restringido ([RTVC, 9 mar 2026](https://rtvc.es/precio-brent-sube-guerra-iran-9-marzo-2026/)).
-  - **Puente al dinero:** el viaje del barril a tu tanque y a tu súper: el petróleo sube rápido y la gasolina tarda en
-    bajar; y por qué el precio del petróleo pesa en la inflación y en las tasas de interés.
-  - **Dato:** Brent ~US$84,8 y WTI US$77,2 el 11 dic (fuentes de arriba); Brent US$109 el 9 mar. Una quinta parte del
-    petróleo del mundo pasa por Ormuz: **verificar** la cifra y la anchura del estrecho en una fuente geográfica o
-    de la Agencia Internacional de Energía antes de usarlas. Que en cada país la gasolina baje o no depende de su
-    gobierno: no prometer «va a bajar».
-  - **Ángulo:** «La subida va en elevador; la bajada, por la escalera»: el mismo barril visto por un conductor en
-    marzo y en diciembre. Con personaje, no como noticiero.
-  - **Cuidado legal:** sin tomar partido en la guerra ni nombrar políticos más allá del hecho publicado; no
-    recomendar invertir en petroleras ni en materias primas.
-
 
 ### Mar 22 dic
 - **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no · libre (W52-06 devuelto el 16 dic)
@@ -326,8 +331,31 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
     (bitcoin) el mismo día ni el siguiente.
 
 
+### Mar 29 dic
+- **E-31 · La Navidad a plazos: 21.300 millones en «compra ahora, paga después»… y 4 de cada 10 creen que no pagarán a tiempo** · `P4` · inversión: no · caduca: 15 ene (la cuesta de enero) · candidato para Alain · **nuevo el 22 dic**
+  - **Por qué ahora:** pasan las fiestas y llegan las cuotas. Adobe prevé que en EE. UU. se paguen con «compra ahora,
+    paga después» **US$21.300 M** de las compras navideñas en línea (1 nov–31 dic), un récord (+6,6 %), dentro de un
+    gasto en línea de US$275.100 M ([GCN](https://gcn.com/buy-now-pay-later-holiday-record/24016/);
+    [Adobe, Cyber Monday 2026](https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record)). Según una encuesta de
+    NerdWallet y Harris Poll citada en la misma cobertura, el **38 %** de quienes pensaban usarlo espera **no pagar
+    todas las cuotas completas y a tiempo**. La temporada completa pasaría por primera vez del billón de dólares
+    (NRF, previsión: US$1,013 billones; [NRF](https://nrf.com/media-center/press-releases/nrf-forecasts-2026-holiday-sales-growth-as-consumers-remain-resilient)).
+  - **Puente al dinero:** las cuotas «sin interés» no cuestan en intereses, cuestan en el **ingreso de enero que ya
+    está gastado**: cuatro pagos pequeños de cinco tiendas distintas son veinte pagos que no ves juntos. Y si se te pasa
+    uno, llegan los cargos por retraso.
+  - **Dato:** US$21.300 M (previsión de Adobe, no cifra final: «Adobe prevé…»), 38 % (encuesta NerdWallet/Harris,
+    EE. UU.), US$1,013 billones (previsión NRF). De Latinoamérica: sin dato verificado (no inventar). El ejemplo de las
+    cuotas, propio y redondo, marcado como ejemplo.
+  - **Ángulo:** «En diciembre fueron 5 regalos. En enero son 20 pagos»: el calendario de enero que se llena de
+    chapitas de cuotas, contador del ingreso que queda libre. Remate: la pregunta no es «¿lo puedo pagar en cuotas?»,
+    es «¿cuánto de mi enero ya está vendido?».
+  - **Cuidado legal:** ninguna plataforma, tienda ni banco con nombre; no decir que las compras a plazos «son malas» ni
+    recomendar otra forma de pago; Adobe y NerdWallet solo como fuentes. No pegarlo a W52-03 (cuotas a 12 meses) si
+    Decisiones lo tiene aún sin publicar cerca. Sin localismos: «a meses», «en cuotas» y «a plazos» explicados una vez.
+
+
 ## Reserva (3 + E-5 en el banco)
-- **E-30 · El bitcoin cierra 2026 un 65 % por debajo de su récord: lo que le pasó al que entró «porque todos hablaban de él»** · `P1` · inversión: sí (solo como riesgo) · caduca: 3 ene (balance del año) · **nuevo el 21 dic, primero de la reserva**
+- **E-30 · El bitcoin cierra 2026 un 65 % por debajo de su récord: lo que le pasó al que entró «porque todos hablaban de él»** · `P1` · inversión: sí (solo como riesgo) · caduca: 3 ene (balance del año) · **nuevo el 21 dic, primero de la reserva** · para el 30–31 dic (no el 29: va pegado a E-29)
   - **Por qué ahora:** el bitcoin tocó ≈US$126.000 el 6 oct 2025 (máximo histórico, según la prensa) y en diciembre de
     2026 cotiza en torno a US$44.000: el 15 dic tocó US$43.675 en Binance antes de rebotar por encima de 45.000
     ([Cointribune](https://www.cointribune.com/es/bitcoin-cae-por-debajo-de-los-44-000-y-desencadena-una-ola-de-liquidaciones/);
@@ -336,7 +364,11 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
     Va camino de su cuarto año en pérdidas de su historia (Bloomberg Línea).
   - **Puente al dinero:** la volatilidad no es un detalle: un activo que puede perder dos tercios en 14 meses solo es
     para dinero que puedes perder entero. La euforia de «todos hablan de él» suele llegar cerca del máximo.
-  - **Dato:** máximo ≈US$126.000 (6 oct 2025) y ≈US$44.000 (dic 2026), con su fuente y «según…»; el precio del día
+  - **Actualización (22 dic):** el dom 20 dic cotizaba ≈US$46.400 (Investing, citado por
+    [euribor.com.es, 20 dic 2026](https://www.euribor.com.es/2026/12/20/bitcoin-se-aferra-a-46-416-dolares-con-los-etf-en-fuga/)),
+    con el índice de sentimiento en «miedo extremo» desde el 18 dic y salidas netas estimadas de los ETF al contado de
+    EE. UU. de ≈US$7.550 M en 2026 (misma nota). ≈ −63 % desde el máximo.
+  - **Dato:** máximo ≈US$126.000 (6 oct 2025) y ≈US$44.000–46.000 (dic 2026), con su fuente y «según…»; el precio del día
     del vídeo: el guion lo dice con fecha o va sin cifra. Las cifras varían entre plataformas: redondear y citar.
   - **Ángulo:** «Compró en octubre de 2025 porque en la cena de Navidad todos hablaban de bitcoin. Esta Navidad nadie
     lo menciona»: dos cenas, la misma familia, el silencio. Remate: el riesgo se nota cuando ya nadie habla.
@@ -370,6 +402,11 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
 
 
 ## Saturados (no encargar salvo ESCALAR)
+*22 dic, recuento sobre los últimos 15 publicados, programados o aprobados (W51-11, 13, 14, 15 y W52-01, 02, 03, 04,
+05, 07, 08, 09, 10, 11, 13; sin devueltos; W51-10 sale): **saturado** Interés compuesto · 3 (W51-15, W52-05, W52-08).
+Al límite: Bolsa de EE. UU. y acciones · 2 (W52-02, W52-07) + E-24 y E-19: nunca dos seguidos; Cine · 2 (W52-01,
+W52-13): nada más de cine hasta enero. Deudas y tarjeta · 1 (W52-03) + E-31. Tasas y bonos · 1, petróleo · 1,
+inflación · 1, lotería · 1, cripto · 0 (E-30), estafas · 0 (E-29).*
 *21 dic, recuento sobre los últimos 15 publicados, programados, aprobados o en Revisión manager OK (W51-10, 11, 13,
 14, 15 y W52-01, 02, 03, 04, 05, 07, 08, 09, 10, 11; sin devueltos): **saturado** Interés compuesto · 3 (W51-15,
 W52-05, W52-08). Al límite: Bolsa de EE. UU. y acciones · 2 (W52-02, W52-07) + E-24 y E-19 encargados: nunca dos
@@ -401,6 +438,7 @@ saturado hasta enero.*
 - Deudas y tarjeta · 2 (W51-02, W51-05): E-16 va de regalos y del «yo de enero», no del pago mínimo.
 
 ## Encargados
+- E-X · Marvel por 4.000 M$ contra un fin de semana de *Avengers: Doomsday* (H84) · **W52-13** (exprés de Investigación, Programado) · 21 dic
 - E-18 · Lee Majors: los 6 millones de dólares, hoy · **W51-15** (exprés, Programado) · 20 dic
 - E-12 · El petróleo en elevador, la gasolina por la escalera · **W52-10** (Aprobado; caduca el 27) · 20 dic
 - E-17 · La comisión del 0,5 % en 30 años · **W52-08** (Programado) · 20 dic
