@@ -1,0 +1,609 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "U9TSK9KHMlMU2qkeXlQP",
+ "reparto": null,
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "En dos mil diez, alguien pagó dos pizzas con diez mil bitcoins.",
+   "archivo": "hook.mp3",
+   "segundos": 3.474286,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "dos",
+     "inicio": 0.1,
+     "fin": 0.16
+    },
+    {
+     "t": "mil",
+     "inicio": 0.2,
+     "fin": 0.32
+    },
+    {
+     "t": "diez,",
+     "inicio": 0.38,
+     "fin": 0.72
+    },
+    {
+     "t": "alguien",
+     "inicio": 0.77,
+     "fin": 1.12
+    },
+    {
+     "t": "pagó",
+     "inicio": 1.16,
+     "fin": 1.44
+    },
+    {
+     "t": "dos",
+     "inicio": 1.48,
+     "fin": 1.6
+    },
+    {
+     "t": "pizzas",
+     "inicio": 1.669,
+     "fin": 2.08
+    },
+    {
+     "t": "con",
+     "inicio": 2.12,
+     "fin": 2.24
+    },
+    {
+     "t": "diez",
+     "inicio": 2.28,
+     "fin": 2.52
+    },
+    {
+     "t": "mil",
+     "inicio": 2.55,
+     "fin": 2.64
+    },
+    {
+     "t": "bitcoins.",
+     "inicio": 2.711,
+     "fin": 3.44
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Te enseño cuánto valen hoy esas pizzas. Y cuánto valían hace un año.",
+   "archivo": "promesa.mp3",
+   "segundos": 3.866122,
+   "palabras": [
+    {
+     "t": "Te",
+     "inicio": 0,
+     "fin": 0.12
+    },
+    {
+     "t": "enseño",
+     "inicio": 0.144,
+     "fin": 0.4
+    },
+    {
+     "t": "cuánto",
+     "inicio": 0.48,
+     "fin": 0.92
+    },
+    {
+     "t": "valen",
+     "inicio": 0.95,
+     "fin": 1.12
+    },
+    {
+     "t": "hoy",
+     "inicio": 1.16,
+     "fin": 1.28
+    },
+    {
+     "t": "esas",
+     "inicio": 1.328,
+     "fin": 1.52
+    },
+    {
+     "t": "pizzas.",
+     "inicio": 1.589,
+     "fin": 2.08
+    },
+    {
+     "t": "Y",
+     "inicio": 2.2,
+     "fin": 2.32
+    },
+    {
+     "t": "cuánto",
+     "inicio": 2.4,
+     "fin": 2.8
+    },
+    {
+     "t": "valían",
+     "inicio": 2.84,
+     "fin": 3.2
+    },
+    {
+     "t": "hace",
+     "inicio": 3.264,
+     "fin": 3.52
+    },
+    {
+     "t": "un",
+     "inicio": 3.547,
+     "fin": 3.6
+    },
+    {
+     "t": "año.",
+     "inicio": 3.68,
+     "fin": 4
+    }
+   ]
+  },
+  {
+   "id": "cena",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "En ese momento eran unos cuarenta y un dólares. Una cena normal.",
+   "archivo": "cena.mp3",
+   "segundos": 4.205714,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0.533,
+     "fin": 0.8
+    },
+    {
+     "t": "ese",
+     "inicio": 0.86,
+     "fin": 1.04
+    },
+    {
+     "t": "momento",
+     "inicio": 1.09,
+     "fin": 1.44
+    },
+    {
+     "t": "eran",
+     "inicio": 1.467,
+     "fin": 1.6
+    },
+    {
+     "t": "unos",
+     "inicio": 1.664,
+     "fin": 1.92
+    },
+    {
+     "t": "cuarenta",
+     "inicio": 1.947,
+     "fin": 2.32
+    },
+    {
+     "t": "y",
+     "inicio": 2.36,
+     "fin": 2.4
+    },
+    {
+     "t": "un",
+     "inicio": 2.427,
+     "fin": 2.48
+    },
+    {
+     "t": "dólares.",
+     "inicio": 2.56,
+     "fin": 3.04
+    },
+    {
+     "t": "Una",
+     "inicio": 3.14,
+     "fin": 3.44
+    },
+    {
+     "t": "cena",
+     "inicio": 3.488,
+     "fin": 3.68
+    },
+    {
+     "t": "normal.",
+     "inicio": 3.737,
+     "fin": 4.16
+    }
+   ]
+  },
+  {
+   "id": "monedas",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Pero las monedas que pagó no se las comió nadie.",
+   "archivo": "monedas.mp3",
+   "segundos": 2.690612,
+   "palabras": [
+    {
+     "t": "Pero",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "las",
+     "inicio": 0.2,
+     "fin": 0.32
+    },
+    {
+     "t": "monedas",
+     "inicio": 0.36,
+     "fin": 0.64
+    },
+    {
+     "t": "que",
+     "inicio": 0.66,
+     "fin": 0.72
+    },
+    {
+     "t": "pagó",
+     "inicio": 0.78,
+     "fin": 1.12
+    },
+    {
+     "t": "no",
+     "inicio": 1.227,
+     "fin": 1.44
+    },
+    {
+     "t": "se",
+     "inicio": 1.493,
+     "fin": 1.6
+    },
+    {
+     "t": "las",
+     "inicio": 1.64,
+     "fin": 1.76
+    },
+    {
+     "t": "comió",
+     "inicio": 1.8,
+     "fin": 2.08
+    },
+    {
+     "t": "nadie.",
+     "inicio": 2.18,
+     "fin": 2.64
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "En octubre de dos mil veinticinco, en su récord, esas monedas valían mil doscientos sesenta millones de dólares.",
+   "archivo": "wow.mp3",
+   "segundos": 6.530612,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "octubre",
+     "inicio": 0.14,
+     "fin": 0.56
+    },
+    {
+     "t": "de",
+     "inicio": 0.587,
+     "fin": 0.64
+    },
+    {
+     "t": "dos",
+     "inicio": 0.68,
+     "fin": 0.8
+    },
+    {
+     "t": "mil",
+     "inicio": 0.84,
+     "fin": 0.96
+    },
+    {
+     "t": "veinticinco,",
+     "inicio": 0.987,
+     "fin": 1.601
+    },
+    {
+     "t": "en",
+     "inicio": 1.707,
+     "fin": 1.92
+    },
+    {
+     "t": "su",
+     "inicio": 1.973,
+     "fin": 2.08
+    },
+    {
+     "t": "récord,",
+     "inicio": 2.133,
+     "fin": 2.8
+    },
+    {
+     "t": "esas",
+     "inicio": 2.864,
+     "fin": 3.12
+    },
+    {
+     "t": "monedas",
+     "inicio": 3.18,
+     "fin": 3.52
+    },
+    {
+     "t": "valían",
+     "inicio": 3.56,
+     "fin": 4
+    },
+    {
+     "t": "mil",
+     "inicio": 4.06,
+     "fin": 4.24
+    },
+    {
+     "t": "doscientos",
+     "inicio": 4.32,
+     "fin": 4.8
+    },
+    {
+     "t": "sesenta",
+     "inicio": 4.86,
+     "fin": 5.28
+    },
+    {
+     "t": "millones",
+     "inicio": 5.333,
+     "fin": 5.76
+    },
+    {
+     "t": "de",
+     "inicio": 5.813,
+     "fin": 5.92
+    },
+    {
+     "t": "dólares.",
+     "inicio": 5.947,
+     "fin": 6.48
+    }
+   ]
+  },
+  {
+   "id": "raro",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y aquí viene lo raro: nadie las ha tocado.",
+   "archivo": "raro.mp3",
+   "segundos": 3.082449,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "aquí",
+     "inicio": 0.128,
+     "fin": 0.32
+    },
+    {
+     "t": "viene",
+     "inicio": 0.36,
+     "fin": 0.56
+    },
+    {
+     "t": "lo",
+     "inicio": 0.613,
+     "fin": 0.72
+    },
+    {
+     "t": "raro:",
+     "inicio": 0.76,
+     "fin": 1.68
+    },
+    {
+     "t": "nadie",
+     "inicio": 1.76,
+     "fin": 2.08
+    },
+    {
+     "t": "las",
+     "inicio": 2.14,
+     "fin": 2.32
+    },
+    {
+     "t": "ha",
+     "inicio": 2.373,
+     "fin": 2.48
+    },
+    {
+     "t": "tocado.",
+     "inicio": 2.52,
+     "fin": 3.04
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Hoy valen unos cuatrocientos cincuenta y nueve millones. Las pizzas perdieron ochocientos millones en catorce meses. Lo que sube así, baja así.",
+   "archivo": "giro.mp3",
+   "segundos": 9.247347,
+   "palabras": [
+    {
+     "t": "Hoy",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "valen",
+     "inicio": 0.2,
+     "fin": 0.48
+    },
+    {
+     "t": "unos",
+     "inicio": 0.528,
+     "fin": 0.72
+    },
+    {
+     "t": "cuatrocientos",
+     "inicio": 0.777,
+     "fin": 1.44
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 1.48,
+     "fin": 1.84
+    },
+    {
+     "t": "y",
+     "inicio": 1.88,
+     "fin": 1.92
+    },
+    {
+     "t": "nueve",
+     "inicio": 1.96,
+     "fin": 2.16
+    },
+    {
+     "t": "millones.",
+     "inicio": 2.231,
+     "fin": 3.44
+    },
+    {
+     "t": "Las",
+     "inicio": 3.48,
+     "fin": 3.6
+    },
+    {
+     "t": "pizzas",
+     "inicio": 3.657,
+     "fin": 4
+    },
+    {
+     "t": "perdieron",
+     "inicio": 4.032,
+     "fin": 4.4
+    },
+    {
+     "t": "ochocientos",
+     "inicio": 4.44,
+     "fin": 5.04
+    },
+    {
+     "t": "millones",
+     "inicio": 5.084,
+     "fin": 5.44
+    },
+    {
+     "t": "en",
+     "inicio": 5.52,
+     "fin": 5.68
+    },
+    {
+     "t": "catorce",
+     "inicio": 5.72,
+     "fin": 6.16
+    },
+    {
+     "t": "meses.",
+     "inicio": 6.24,
+     "fin": 6.72
+    },
+    {
+     "t": "Lo",
+     "inicio": 6.907,
+     "fin": 7.28
+    },
+    {
+     "t": "que",
+     "inicio": 7.3,
+     "fin": 7.36
+    },
+    {
+     "t": "sube",
+     "inicio": 7.42,
+     "fin": 7.76
+    },
+    {
+     "t": "así,",
+     "inicio": 7.8,
+     "fin": 8
+    },
+    {
+     "t": "baja",
+     "inicio": 8.176,
+     "fin": 8.88
+    },
+    {
+     "t": "así.",
+     "inicio": 8.94,
+     "fin": 9.2
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Tú te las habrías comido?",
+   "archivo": "cta.mp3",
+   "segundos": 1.227755,
+   "palabras": [
+    {
+     "t": "¿Tú",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "te",
+     "inicio": 0.187,
+     "fin": 0.24
+    },
+    {
+     "t": "las",
+     "inicio": 0.28,
+     "fin": 0.4
+    },
+    {
+     "t": "habrías",
+     "inicio": 0.44,
+     "fin": 0.8
+    },
+    {
+     "t": "comido?",
+     "inicio": 0.84,
+     "fin": 1.2
+    }
+   ]
+  }
+ ]
+}

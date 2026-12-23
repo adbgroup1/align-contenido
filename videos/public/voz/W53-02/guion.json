@@ -1,0 +1,46 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "tomkxGQGz4b1kE0EM722",
+  "vendedor": "U9TSK9KHMlMU2qkeXlQP"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "Pagaron mil seiscientos cincuenta millones de dólares… y hoy los factura en diez días."
+  },
+  {
+   "id": "promesa",
+   "texto": "Ahora vas a ver por qué el precio de una empresa es una apuesta."
+  },
+  {
+   "id": "compra",
+   "texto": "Dos mil seis. Una página de vídeos caseros. Google la compra."
+  },
+  {
+   "id": "vendedor",
+   "personaje": "vendedor",
+   "texto": "[excited] ¿Y si pedimos mil setecientos?"
+  },
+  {
+   "id": "demasiado",
+   "texto": "Mucha gente pensó que era demasiado. Mira el calendario."
+  },
+  {
+   "id": "wow",
+   "texto": "En dos mil veinticinco, YouTube pasó de sesenta mil millones de dólares. Unos ciento sesenta y cuatro millones al día."
+  },
+  {
+   "id": "loco",
+   "texto": "Y lo más loco no es la cifra."
+  },
+  {
+   "id": "giro",
+   "texto": "El precio era una apuesta sobre lo que ganaría después. Esta salió bien. Muchas otras, no. Y puede que lo estés viendo ahí mismo."
+  },
+  {
+   "id": "cta",
+   "texto": "Mándaselo al que dice que todo lo caro es una estafa."
+  }
+ ]
+}

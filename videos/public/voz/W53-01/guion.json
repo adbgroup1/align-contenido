@@ -1,0 +1,38 @@
+{
+ "modelo": "eleven_v3",
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "En dos mil diez, alguien pagó dos pizzas con diez mil bitcoins."
+  },
+  {
+   "id": "promesa",
+   "texto": "Te enseño cuánto valen hoy esas pizzas. Y cuánto valían hace un año."
+  },
+  {
+   "id": "cena",
+   "texto": "[laughs] En ese momento eran unos cuarenta y un dólares. Una cena normal."
+  },
+  {
+   "id": "monedas",
+   "texto": "Pero las monedas que pagó no se las comió nadie."
+  },
+  {
+   "id": "wow",
+   "texto": "En octubre de dos mil veinticinco, en su récord, esas monedas valían mil doscientos sesenta millones de dólares."
+  },
+  {
+   "id": "raro",
+   "texto": "Y aquí viene lo raro: nadie las ha tocado."
+  },
+  {
+   "id": "giro",
+   "texto": "Hoy valen unos cuatrocientos cincuenta y nueve millones. Las pizzas perdieron ochocientos millones en catorce meses. Lo que sube así, baja así."
+  },
+  {
+   "id": "cta",
+   "texto": "¿Tú te las habrías comido?"
+  }
+ ],
+ "voz": "U9TSK9KHMlMU2qkeXlQP"
+}

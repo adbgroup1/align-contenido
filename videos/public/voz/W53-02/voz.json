@@ -1,0 +1,699 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "tomkxGQGz4b1kE0EM722 + U9TSK9KHMlMU2qkeXlQP",
+ "reparto": {
+  "narrador": "tomkxGQGz4b1kE0EM722",
+  "vendedor": "U9TSK9KHMlMU2qkeXlQP"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Pagaron mil seiscientos cincuenta millones de dólares… y hoy los factura en diez días.",
+   "archivo": "hook.mp3",
+   "segundos": 4.989388,
+   "palabras": [
+    {
+     "t": "Pagaron",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "mil",
+     "inicio": 0.38,
+     "fin": 0.56
+    },
+    {
+     "t": "seiscientos",
+     "inicio": 0.613,
+     "fin": 1.2
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 1.24,
+     "fin": 1.6
+    },
+    {
+     "t": "millones",
+     "inicio": 1.644,
+     "fin": 2
+    },
+    {
+     "t": "de",
+     "inicio": 2.027,
+     "fin": 2.08
+    },
+    {
+     "t": "dólares…",
+     "inicio": 2.16,
+     "fin": 3.2
+    },
+    {
+     "t": "y",
+     "inicio": 3.24,
+     "fin": 3.28
+    },
+    {
+     "t": "hoy",
+     "inicio": 3.32,
+     "fin": 3.44
+    },
+    {
+     "t": "los",
+     "inicio": 3.48,
+     "fin": 3.6
+    },
+    {
+     "t": "factura",
+     "inicio": 3.65,
+     "fin": 4
+    },
+    {
+     "t": "en",
+     "inicio": 4.053,
+     "fin": 4.16
+    },
+    {
+     "t": "diez",
+     "inicio": 4.2,
+     "fin": 4.4
+    },
+    {
+     "t": "días.",
+     "inicio": 4.496,
+     "fin": 4.96
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Ahora vas a ver por qué el precio de una empresa es una apuesta.",
+   "archivo": "promesa.mp3",
+   "segundos": 3.239184,
+   "palabras": [
+    {
+     "t": "Ahora",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "vas",
+     "inicio": 0.28,
+     "fin": 0.4
+    },
+    {
+     "t": "a",
+     "inicio": 0.44,
+     "fin": 0.48
+    },
+    {
+     "t": "ver",
+     "inicio": 0.52,
+     "fin": 0.64
+    },
+    {
+     "t": "por",
+     "inicio": 0.68,
+     "fin": 0.8
+    },
+    {
+     "t": "qué",
+     "inicio": 0.86,
+     "fin": 1.04
+    },
+    {
+     "t": "el",
+     "inicio": 1.067,
+     "fin": 1.12
+    },
+    {
+     "t": "precio",
+     "inicio": 1.177,
+     "fin": 1.52
+    },
+    {
+     "t": "de",
+     "inicio": 1.547,
+     "fin": 1.6
+    },
+    {
+     "t": "una",
+     "inicio": 1.62,
+     "fin": 1.68
+    },
+    {
+     "t": "empresa",
+     "inicio": 1.74,
+     "fin": 2.16
+    },
+    {
+     "t": "es",
+     "inicio": 2.213,
+     "fin": 2.32
+    },
+    {
+     "t": "una",
+     "inicio": 2.38,
+     "fin": 2.56
+    },
+    {
+     "t": "apuesta.",
+     "inicio": 2.613,
+     "fin": 3.2
+    }
+   ]
+  },
+  {
+   "id": "compra",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Dos mil seis. Una página de vídeos caseros. Google la compra.",
+   "archivo": "compra.mp3",
+   "segundos": 4.04898,
+   "palabras": [
+    {
+     "t": "Dos",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "mil",
+     "inicio": 0.2,
+     "fin": 0.32
+    },
+    {
+     "t": "seis.",
+     "inicio": 0.384,
+     "fin": 0.88
+    },
+    {
+     "t": "Una",
+     "inicio": 1.02,
+     "fin": 1.44
+    },
+    {
+     "t": "página",
+     "inicio": 1.497,
+     "fin": 1.84
+    },
+    {
+     "t": "de",
+     "inicio": 1.867,
+     "fin": 1.92
+    },
+    {
+     "t": "vídeos",
+     "inicio": 1.977,
+     "fin": 2.32
+    },
+    {
+     "t": "caseros.",
+     "inicio": 2.36,
+     "fin": 2.88
+    },
+    {
+     "t": "Google",
+     "inicio": 2.949,
+     "fin": 3.36
+    },
+    {
+     "t": "la",
+     "inicio": 3.413,
+     "fin": 3.52
+    },
+    {
+     "t": "compra.",
+     "inicio": 3.577,
+     "fin": 4
+    }
+   ]
+  },
+  {
+   "id": "vendedor",
+   "personaje": "vendedor",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Y si pedimos mil setecientos?",
+   "archivo": "vendedor.mp3",
+   "segundos": 1.959184,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0.103,
+     "fin": 0.137
+    },
+    {
+     "t": "si",
+     "inicio": 0.145,
+     "fin": 0.16
+    },
+    {
+     "t": "pedimos",
+     "inicio": 0.2,
+     "fin": 0.8
+    },
+    {
+     "t": "mil",
+     "inicio": 0.86,
+     "fin": 1.04
+    },
+    {
+     "t": "setecientos?",
+     "inicio": 1.08,
+     "fin": 1.92
+    }
+   ]
+  },
+  {
+   "id": "demasiado",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Mucha gente pensó que era demasiado. Mira el calendario.",
+   "archivo": "demasiado.mp3",
+   "segundos": 3.082449,
+   "palabras": [
+    {
+     "t": "Mucha",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "gente",
+     "inicio": 0.293,
+     "fin": 0.56
+    },
+    {
+     "t": "pensó",
+     "inicio": 0.608,
+     "fin": 0.88
+    },
+    {
+     "t": "que",
+     "inicio": 0.9,
+     "fin": 0.96
+    },
+    {
+     "t": "era",
+     "inicio": 1,
+     "fin": 1.12
+    },
+    {
+     "t": "demasiado.",
+     "inicio": 1.177,
+     "fin": 1.76
+    },
+    {
+     "t": "Mira",
+     "inicio": 2,
+     "fin": 2.32
+    },
+    {
+     "t": "el",
+     "inicio": 2.347,
+     "fin": 2.4
+    },
+    {
+     "t": "calendario.",
+     "inicio": 2.446,
+     "fin": 3.04
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "En dos mil veinticinco, YouTube pasó de sesenta mil millones de dólares. Unos ciento sesenta y cuatro millones al día.",
+   "archivo": "wow.mp3",
+   "segundos": 6.426122,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "dos",
+     "inicio": 0.18,
+     "fin": 0.24
+    },
+    {
+     "t": "mil",
+     "inicio": 0.28,
+     "fin": 0.4
+    },
+    {
+     "t": "veinticinco,",
+     "inicio": 0.453,
+     "fin": 1.2
+    },
+    {
+     "t": "YouTube",
+     "inicio": 1.25,
+     "fin": 1.6
+    },
+    {
+     "t": "pasó",
+     "inicio": 1.64,
+     "fin": 1.84
+    },
+    {
+     "t": "de",
+     "inicio": 1.893,
+     "fin": 2
+    },
+    {
+     "t": "sesenta",
+     "inicio": 2.04,
+     "fin": 2.4
+    },
+    {
+     "t": "mil",
+     "inicio": 2.44,
+     "fin": 2.56
+    },
+    {
+     "t": "millones",
+     "inicio": 2.613,
+     "fin": 3.04
+    },
+    {
+     "t": "de",
+     "inicio": 3.093,
+     "fin": 3.2
+    },
+    {
+     "t": "dólares.",
+     "inicio": 3.253,
+     "fin": 3.76
+    },
+    {
+     "t": "Unos",
+     "inicio": 3.92,
+     "fin": 4.4
+    },
+    {
+     "t": "ciento",
+     "inicio": 4.44,
+     "fin": 4.72
+    },
+    {
+     "t": "sesenta",
+     "inicio": 4.76,
+     "fin": 5.12
+    },
+    {
+     "t": "y",
+     "inicio": 5.16,
+     "fin": 5.2
+    },
+    {
+     "t": "cuatro",
+     "inicio": 5.234,
+     "fin": 5.44
+    },
+    {
+     "t": "millones",
+     "inicio": 5.493,
+     "fin": 5.92
+    },
+    {
+     "t": "al",
+     "inicio": 5.973,
+     "fin": 6.08
+    },
+    {
+     "t": "día.",
+     "inicio": 6.16,
+     "fin": 6.4
+    }
+   ]
+  },
+  {
+   "id": "loco",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y lo más loco no es la cifra.",
+   "archivo": "loco.mp3",
+   "segundos": 1.880816,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "lo",
+     "inicio": 0.107,
+     "fin": 0.16
+    },
+    {
+     "t": "más",
+     "inicio": 0.22,
+     "fin": 0.4
+    },
+    {
+     "t": "loco",
+     "inicio": 0.48,
+     "fin": 0.8
+    },
+    {
+     "t": "no",
+     "inicio": 0.88,
+     "fin": 1.04
+    },
+    {
+     "t": "es",
+     "inicio": 1.093,
+     "fin": 1.2
+    },
+    {
+     "t": "la",
+     "inicio": 1.253,
+     "fin": 1.36
+    },
+    {
+     "t": "cifra.",
+     "inicio": 1.44,
+     "fin": 1.84
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "El precio era una apuesta sobre lo que ganaría después. Esta salió bien. Muchas otras, no. Y puede que lo estés viendo ahí mismo.",
+   "archivo": "giro.mp3",
+   "segundos": 7.47102,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "precio",
+     "inicio": 0.126,
+     "fin": 0.4
+    },
+    {
+     "t": "era",
+     "inicio": 0.42,
+     "fin": 0.48
+    },
+    {
+     "t": "una",
+     "inicio": 0.52,
+     "fin": 0.64
+    },
+    {
+     "t": "apuesta",
+     "inicio": 0.693,
+     "fin": 1.12
+    },
+    {
+     "t": "sobre",
+     "inicio": 1.16,
+     "fin": 1.36
+    },
+    {
+     "t": "lo",
+     "inicio": 1.387,
+     "fin": 1.44
+    },
+    {
+     "t": "que",
+     "inicio": 1.48,
+     "fin": 1.6
+    },
+    {
+     "t": "ganaría",
+     "inicio": 1.64,
+     "fin": 2
+    },
+    {
+     "t": "después.",
+     "inicio": 2.06,
+     "fin": 2.64
+    },
+    {
+     "t": "Esta",
+     "inicio": 2.784,
+     "fin": 3.36
+    },
+    {
+     "t": "salió",
+     "inicio": 3.4,
+     "fin": 3.68
+    },
+    {
+     "t": "bien.",
+     "inicio": 3.744,
+     "fin": 4.2
+    },
+    {
+     "t": "Muchas",
+     "inicio": 4.24,
+     "fin": 4.48
+    },
+    {
+     "t": "otras,",
+     "inicio": 4.547,
+     "fin": 4.881
+    },
+    {
+     "t": "no.",
+     "inicio": 4.96,
+     "fin": 5.44
+    },
+    {
+     "t": "Y",
+     "inicio": 5.6,
+     "fin": 5.76
+    },
+    {
+     "t": "puede",
+     "inicio": 5.8,
+     "fin": 6
+    },
+    {
+     "t": "que",
+     "inicio": 6.04,
+     "fin": 6.16
+    },
+    {
+     "t": "lo",
+     "inicio": 6.187,
+     "fin": 6.24
+    },
+    {
+     "t": "estés",
+     "inicio": 6.28,
+     "fin": 6.48
+    },
+    {
+     "t": "viendo",
+     "inicio": 6.533,
+     "fin": 6.8
+    },
+    {
+     "t": "ahí",
+     "inicio": 6.827,
+     "fin": 6.96
+    },
+    {
+     "t": "mismo.",
+     "inicio": 7.013,
+     "fin": 7.44
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Mándaselo al que dice que todo lo caro es una estafa.",
+   "archivo": "cta.mp3",
+   "segundos": 2.586122,
+   "palabras": [
+    {
+     "t": "Mándaselo",
+     "inicio": 0,
+     "fin": 0.48
+    },
+    {
+     "t": "al",
+     "inicio": 0.507,
+     "fin": 0.56
+    },
+    {
+     "t": "que",
+     "inicio": 0.6,
+     "fin": 0.72
+    },
+    {
+     "t": "dice",
+     "inicio": 0.768,
+     "fin": 0.96
+    },
+    {
+     "t": "que",
+     "inicio": 1,
+     "fin": 1.12
+    },
+    {
+     "t": "todo",
+     "inicio": 1.168,
+     "fin": 1.36
+    },
+    {
+     "t": "lo",
+     "inicio": 1.413,
+     "fin": 1.52
+    },
+    {
+     "t": "caro",
+     "inicio": 1.56,
+     "fin": 1.76
+    },
+    {
+     "t": "es",
+     "inicio": 1.813,
+     "fin": 1.92
+    },
+    {
+     "t": "una",
+     "inicio": 1.94,
+     "fin": 2
+    },
+    {
+     "t": "estafa.",
+     "inicio": 2.06,
+     "fin": 2.56
+    }
+   ]
+  }
+ ]
+}
