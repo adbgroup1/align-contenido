@@ -861,6 +861,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-23"
+  },
+  {
+   "id": "W53-01",
+   "estilo": "documental",
+   "formato": "compra historica contra cifra de hoy",
+   "cierre": "pregunta",
+   "pista": "long-day.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-23"
   }
  ]
 }
