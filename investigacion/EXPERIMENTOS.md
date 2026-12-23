@@ -586,3 +586,5 @@
 
 ### Decisiones 22 dic (agente 7): programado en Metricool (hora MX)
 - W52-05 (H57 var. 2 de 2, La Calcu tras el despegue de GTA) 22 dic 19:30 (2.ª del día, ≥4 h tras W51-10; H41/H42) · W52-10 (H80) 26 dic 13:30 (caduca 27) · W52-07 (H79) 27 dic 13:30 (no pegada a W52-08) · W52-11 (H81) 29 dic 13:30 (no pegada a W52-07). Cola 22–29 dic sin huecos; quedan Aprobados sin programar: W52-04 (H62), W51-11 (Tía Chuy, tope de serie).
+
+- **Decisiones 23 dic (H84, H41/H42):** W52-14 (EXPRÉS Mariah Carey / activo que cobra, variación de W52-13) programado hoy 23 dic 19:30 MX (2.ª del día, 6 h tras la montaña rusa de 13:30). W52-04 (oro, H62) programado 28 dic 13:30 MX (hueco libre). Cola: 24, 25, 26, 27, 28, 29 y 30 dic cubiertos; W53-01/02 pendientes para 31 dic–1 ene.
