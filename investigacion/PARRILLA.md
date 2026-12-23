@@ -1,15 +1,38 @@
-# Parrilla de temas · 22 dic 2026 (Director de temas)
+# Parrilla de temas · 23 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Duodécima parrilla. Cubre del mar 22 al mar 29 dic (y deja la reserva lista para la Semana del sáb 26, que produce
-W53). Los huecos ya ocupados por vídeos programados en Metricool no se tocan. Notion (22 dic): W51-13, W52-01 y W52-02
-**Publicados**; W51-10, 14, 15 y W52-03, 08, 09 y **W52-13 Programados**; W51-11, W52-04, 05, 07, 10 y 11
-**Aprobados**; W51-12, W52-06 y W52-12 **Devueltos**. Sin filas W53 ni W01. Quedaban 4 encargos libres (E-19, E-24,
-E-28, E-29): se alarga la parrilla al mar 29. **WebFetch no llega a los medios**: cifras de los resúmenes del
-buscador, con fuente y «según…».*
+*Decimotercera parrilla. Cubre del mié 23 al jue 31 dic (y deja la reserva lista para la Semana del sáb 26, que
+produce W53). Los huecos ya ocupados por vídeos programados en Metricool no se tocan. Notion (23 dic): W51-13, W52-01 y
+W52-02 **Publicados**; W51-10, 14, 15 y W52-03, 05, 07, 08, 09, 10, 11 y 13 **Programados**; W51-11 y W52-04
+**Aprobados**; W51-12, W52-06 y W52-12 **Devueltos**. Sin filas W53 ni W01. Había 5 encargos libres (E-19, E-24, E-28,
+E-29, E-31) + E-30 en reserva: **AHORRO** (solo actualidad y huecos). **WebFetch no llega a los medios** (df.cl, fuera
+de la red permitida): cifras de los resúmenes del buscador, con fuente y «según…».*
 
-**Cambios de hoy (22 dic):**
+**Cambios de hoy (23 dic):**
+- **E-32 nuevo, exprés (jue 24, Nochebuena):** la canción de Navidad de 1994 que sigue pagando cada diciembre, contada
+  como **un activo que trabaja solo** (lo que es un ingreso recurrente y por qué casi nada se parece a eso). Lo recoge la
+  **Investigación de tarde** hoy; caduca el 26. Música y regalías: 0 de 15.
+- **E-24 (Tesla–SpaceX) pasa al mié 30** (caduca el 31): el 24 se lo queda el exprés navideño, y el 30 no va pegado a
+  E-27 (sáb 26) ni a E-19.
+- **E-30 (bitcoin) sube de la reserva al jue 31** (balance del año; caduca el 3 ene). Lejos de E-29 (estafas, lun 28).
+- **E-19 (PER) pasa a reserva:** no caduca, y la semana ya lleva E-24 de acciones.
+- **Veta B (21–22 dic):** el lun 21 el S&P 500 subió **+0,7 % a ≈7.349**, su mejor cierre desde el 3 dic, con 10 de 11
+  sectores al alza: **borra las pérdidas de diciembre** (cuarta subida seguida), ≈ +7,4 % en el año y ≈6 % por debajo
+  del máximo ([TheStreet](https://pro.thestreet.com/market-commentary/a-fourth-straight-gain-erases-the-sp-500s-december-loss-as-megacaps-take-the-lead)).
+  Sirve de remate a **W52-07 / E-27** (ya Programado): del mínimo del mar 15 (6.893,46) a ≈7.349, ≈ +6,6 % en cuatro
+  sesiones. Cierre del mar 22: **sin dato** a las 08:30 UTC. **Oro:** cierra 2026 con su peor año desde 2013, ≈ −13 %
+  (BeInCrypto) a −16,4 % en 11 meses (Diario Bitcoin), desde más de US$5.500 la onza en enero a ≈US$3.780 el 10 dic
+  ([Euronews, 11 dic 2026](https://es.euronews.com/2026/12/11/el-oro-sufre-su-peor-ejercicio-en-mas-de-una-decada-tras-desplomarse-desde-sus-maximos-his);
+  [iProUP](https://www.iproup.com/finanzas/73897-por-que-cae-el-precio-del-oro-4-factores-detras-de-su-peor-ano-desde-2013.amp)):
+  dato para **W52-04** (Aprobado, sin hueco aún), no un encargo nuevo. EE. UU.: PCE de octubre 3,8 % interanual (BEA,
+  25 nov), sin dato nuevo esta semana. Sin decisiones de bancos centrales.
+- **Veta A (22–23 dic):** sin una noticia mundial con lado de dinero neutro más fuerte que la Navidad: la superluna del
+  23 dic (sin dinero), gasto navideño de México (cifra de 2025, no de 2026). La canción navideña → E-32. Vetas C y D:
+  E-32 (activo que paga). Veta E: Nochebuena (E-32), Inocentes (E-29), Año Nuevo (E-28, E-30). Veta F: E-31.
+
+<details><summary>Cambios del 22 dic (para contexto)</summary>
+
 - **E-31 nuevo (mar 29, P4 de actualidad):** «compra ahora, paga después» en Navidad. Adobe prevé un récord de
   **US$21.300 M** en compras a plazos en línea en EE. UU. del 1 nov al 31 dic (+6,6 %), y en una encuesta de NerdWallet y
   Harris Poll el **38 %** de quienes pensaban usarlo cree que **no pagará todas las cuotas completas y a tiempo**. Es el
@@ -31,6 +54,8 @@ buscador, con fuente y «según…».*
   último cierre localizado sigue siendo el del vie 18 (S&P 500 7.301,33). Bitcoin → E-30. Sin decisiones de bancos
   centrales esta semana. Vetas C y D: nada mejor que lo que ya hay. Veta E: Inocentes (E-29) y Año Nuevo (E-28).
   Veta F: E-31.
+
+</details>
 
 <details><summary>Cambios del 21 dic (para contexto)</summary>
 - **E-24 (Tesla–SpaceX) vuelve a libre:** W52-12 devuelto por el manager. Sigue el jue 24 (caduca el 31); si el
@@ -118,36 +143,13 @@ buscador, con fuente y «según…».*
 
 </details>
 
-<details><summary>Cambios del 18 dic (para contexto)</summary>
+Reparto (`GUIA.md` «v5 · 4»), los 10 encargos del 23 al 31 (el dom 27 lleva dos): **7 de inversión** (E-17, E-32,
+E-27, E-26, E-29, E-24, E-30), 1 de macro y noticias del mundo (E-25) y **2 de vida con dinero** (E-28, E-31; E-29
+también lo toca). De actualidad con caducidad: E-32 (exprés), E-25, E-27, E-28, E-29, E-31, E-24, E-30.
+**Libres: E-32 (exprés), E-28, E-29, E-31, E-24, E-30** (+ reserva E-19, E-7, E-4).
 
-- **E-25 nuevo (vie 25, Navidad):** el índice de precios de «Los doce días de Navidad» (PNC, 43.º año) cuesta
-  **US$52.983,24** en 2026, +2,7 %; los músicos subieron un 3,3 % y los objetos un 1,6 %. El ángulo: **por qué los
-  servicios (la gente) suben más que las cosas** y qué es la inflación de verdad. P2 de actualidad, con fecha.
-- **E-26 nuevo, a reserva:** qué es un bono contado con Japón, que pagó casi cero durante décadas y en 2026 tocó su
-  rendimiento a 10 años más alto desde los noventa. Subtema de inversión que aún no hemos tocado (bonos).
-- **E-23 sale de la reserva** (ya es W52-05, Aprobado): pasa a Encargados. La reserva queda E-5, E-11, E-26.
-- **Recuento de saturados** sobre los últimos 15 (W50-23 a W52-05, sin los devueltos): los W50 de tasas e inflación ya
-  salieron de la ventana. Ver «Saturados».
-- **Veta B (17 dic):** sin cierre de Wall Street ni decisiones de Banxico, BCE y Banco de Inglaterra localizados en
-  fuentes públicas a las 08:30 UTC. Contexto: según Ámbito (16 dic), el S&P 500 iba −4,9 % en las 10 primeras ruedas
-  de diciembre y puede cerrar 4 meses seguidos en rojo ([Ámbito, 16 dic 2026](https://www.ambito.com/alerta-wall-street-el-sp-500-se-encamina-cerrar-el-peor-ultimo-cuatrimestre-1941-n6356497)).
-  Bolsa de EE. UU. sigue al límite (W50-23, W52-02): **no se encarga**. El BCE llegaba con una subida al 2,75 %
-  descontada ([CaixaBank Research](https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales-122)):
-  si se confirma, es dato de contexto para E-26, no un exprés de tasas (dato suelto = MATAR).
-- **Veta A (17–18 dic):** *Avengers: Doomsday* se estrena hoy en EE. UU.; aún no hay taquilla real (solo preventa:
-  récord de Marvel de US$16,5 M en 24 h, [Vandal](https://vandal.elespanol.com/random/ya-esta-arrasando-la-nueva-pelicula-de-los-vengadores-suma-ya-40-millones-en-taquilla-y-apunta-a-romper-records/44009.html)): E-22 (W52-01) sigue esperando la cifra del fin de semana.
-  Los resúmenes de Google 2026 (Mundial, *Toy Story 5*) ya los cubre E-7. G-20 sin acuerdos (La Jornada, 16 dic): sin
-  puente limpio. Vetas C, D y F: nada nuevo mejor que lo que ya hay.
-
-</details>
-
-Reparto (`GUIA.md` «v5 · 4»), los 9 encargos del 22 al 29 (el dom 27 lleva dos): **6 de inversión** (E-19, E-17,
-E-24, E-27, E-26, E-29), 1 de macro y noticias del mundo (E-25; E-12/W52-10 también puede salir hasta el 27) y **2 de
-vida con dinero** (E-28, E-31; E-29 también lo toca). El domingo 27 lleva dos (E-26 y E-28) o Decisiones elige uno. De
-actualidad con caducidad: E-24, E-25, E-27, E-28, E-29, E-31.
-**Libres: E-19, E-24, E-28, E-29, E-31** (+ reserva E-30, E-7, E-4). Si sobra un hueco, E-30 (30–31 dic) antes que E-7 y E-4.
-
-**Para Alain (`GUIA.md` «v5 · 5», H65):** **E-29** (Alain ante el amigo que le ofrece «10 % al mes»), E-24 o E-19. E-31 también admite a Alain (el que paga en cuotas los regalos).
+**Para Alain (`GUIA.md` «v5 · 5», H65):** **E-29** (Alain ante el amigo que le ofrece «10 % al mes»), E-32 (Alain y
+la canción que cobra sola), E-24 o E-30. E-31 también admite a Alain (el que paga en cuotas los regalos).
 
 **Recuerda (tablero, 11–14 dic):** el exprés de **dato suelto sin personaje** está en MATAR. Los encargos de
 actualidad se cuentan con historia, personaje o una cifra que sorprende, no como noticiero. Todo en **español
@@ -156,24 +158,6 @@ neutro**: «tasas de interés», dólares (US$) y la moneda del país con su equ
 hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 ## Esta semana
-
-### Mar 22 dic
-- **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no · libre (W52-06 devuelto el 16 dic)
-  - **Por qué ahora:** con la bolsa en corrección (E-20) y el debate de la burbuja de la IA (E-6), la pregunta de la
-    semana es «¿está cara o barata?». El PER (precio entre beneficio por acción) es la primera vara que usa cualquiera.
-    Es el subtema de inversión que el reparto de Alain pide («empresas y cómo analizarlas con PER») y aún no hemos tocado.
-  - **Puente al dinero:** si compras un puesto que gana 100 al año y pagas 2.000, tardas 20 años en recuperar lo que
-    pusiste con sus ganancias: eso es un PER de 20. Pagar más años por lo mismo solo tiene sentido si crees que va a
-    ganar mucho más.
-  - **Dato:** el PER medio histórico del S&P 500 y el actual, **solo de una fuente pública con fecha** (p. ej. la
-    serie de Shiller o S&P Dow Jones Indices); el CAPE de E-6 (39,9 en dic 2025 frente a 44,2 en dic 1999,
-    [CaixaBank Research](https://www.caixabankresearch.com/es/node/14133/printable/print)) vale si se dice que es otra
-    medida. Si no se verifica, el ejemplo del puesto va sin cifras reales.
-  - **Ángulo:** dos puestos de limonada iguales con precios distintos: «¿por cuál pagarías 50 años de ganancias?».
-    Remate: un PER alto no dice «vende», dice «el precio ya cuenta con mucho futuro».
-  - **Cuidado legal:** ninguna acción ni empresa como ejemplo de «cara» o «barata»; el PER como concepto; no decir que
-    el mercado «va a caer». No pegarse a E-4 (salida a bolsa) ni a E-6 el mismo día.
-
 
 ### Mié 23 dic
 - **E-17 · Una comisión del 0,5 % parece nada: lo que se come en 30 años de interés compuesto** → W52-08 (Semana, tanda 2, guion) · `P1` · inversión: sí · caduca: no
@@ -189,31 +173,28 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
     como concepto.
 
 
-### Jue 24 dic
-- **E-24 · Tesla y SpaceX no se pusieron de acuerdo en cuánto valían… y las dos son de Elon Musk** · `P1` · inversión: sí · caduca: 31 dic · candidato para Alain · **libre otra vez el 21 dic** (W52-12 devuelto: el guion nuevo, con otro gancho)
-  - **Por qué ahora:** el 7 dic 2026 Tesla y SpaceX dieron por terminadas sus conversaciones de fusión (un canje de
-    acciones que habría creado una empresa de unos US$3,4–3,5 billones) porque sus comités especiales no se pusieron
-    de acuerdo en la valoración; Tesla lo comunicó a la SEC. Tesla cerró ese día ≈ −10,4 % (llegó a −12 %) y SpaceX
-    ≈ −2,9 % (antes de la apertura subía); se discutía si eran ≈2,5 o ≈3 acciones de SpaceX por cada una de Tesla
-    ([Bloomberg Línea](https://www.bloomberglinea.com/negocios/tesla-y-spacex-ponen-fin-a-las-conversaciones-sobre-una-fusion-tras-no-lograr-un-acuerdo/?outputType=amp);
-    [FXStreet, 7 dic 2026](https://www.fxstreet.es/news/las-acciones-de-tesla-se-desploman-un-12-tras-fracasar-las-conversaciones-sobre-la-fusion-con-spacex-202612071513);
-    [El Periódico de la Energía](https://elperiodicodelaenergia.com/tesla-y-spacex-rompen-las-negociaciones-para-fusionarse-y-las-acciones-de-tesla-se-desploman-mas-de-un-9/);
-    [Híbridos y Eléctricos](https://www.hibridosyelectricos.com/coches/tesla-y-spacex-rompen-las-negociaciones-fracasa-el-plan-de-elon-musk-para-crear-un-gigante-de-34-billones-de-dolares_91180_102.html)).
-    El hombre más famoso de los negocios, a los dos lados de la mesa.
-  - **Puente al dinero:** cuánto vale una empresa no está escrito en ningún sitio: es lo que alguien está dispuesto a
-    pagar hoy por lo que cree que ganará mañana. Por eso dos empresas del mismo dueño no se ponen de acuerdo, y por
-    eso una acción puede caer un 10 % en un día sin que la empresa cambie nada. Qué es un canje de acciones y por qué
-    los accionistas votan.
-  - **Dato:** 7 dic 2026; ≈US$3,4–3,5 billones de valor combinado; Tesla −10,4 % al cierre (Reuters, citado) o −8,7 %
-    antes de la apertura (Bloomberg): usar «según…» y el momento; canje ≈2,5–3 acciones de SpaceX por una de Tesla
-    (versiones de prensa, «se discutía»). Lo que no se publicó (los términos exactos del desacuerdo): sin dato.
-  - **Ángulo:** «Ni el dueño sabe cuánto vale»: dos puestos del mismo vendedor que quieren juntarse, y la balanza que
-    nunca se queda quieta (contador de cuántas acciones de una por cada una de la otra). Remate: si ni con toda la
-    información se ponen de acuerdo, el precio de una acción es una opinión, no una verdad.
-  - **Cuidado legal:** no decir que Tesla o SpaceX «están caras/baratas», ni «compra/vende»; solo hechos publicados
-    («según…»), sin juzgar a Musk ni a los comités. Sin logotipos, cohetes de marca ni su cara (silueta genérica o
-    Alain). No el mismo día que E-19 (PER) ni seguido de E-21 (Nvidia), para no encadenar acciones de EE. UU.
-  - **Nochebuena:** si Decisiones ve que el 24 rinde poco, puede ir el 26–28 (caduca el 31).
+### Jue 24 dic (Nochebuena)
+- **E-32 · Una canción de 1994 que sigue pagando cada diciembre: el activo que trabaja mientras su dueña duerme** · `P1` · inversión: sí · caduca: 26 dic · **exprés (Investigación de tarde, 23 dic)** · candidato para Alain · **nuevo el 23 dic**
+  - **Por qué ahora:** es Nochebuena y vuelve a sonar en todas partes *All I Want for Christmas Is You* (Mariah Carey,
+    1994). Según estimaciones de Forbes y The Economist citadas por la prensa, deja **≈US$2,5–3 M al año**; según The
+    New York Times, en 2022 la grabación generó **US$5,3 M** y los derechos de autor (edición) **US$3,2 M**; y unos
+    **US$100 M** acumulados desde su lanzamiento (estimación de prensa, finales de 2025). Es la única canción navideña
+    con certificado Diamante de la RIAA (2021)
+    ([El Imparcial, 17 dic 2025](https://www.elimparcial.com/espectaculos/2025/12/17/cuanto-dinero-gana-mariah-carey-cada-ano-gracias-a-su-hit-navideno-all-i-want-for-christmas-is-you-lanzado-en-1994/);
+    [CNN Chile](https://www.cnnchile.com/tendencias/mariah-carey-dinero-navidad-all-i-want-for-christmas-is-you/);
+    [Essence](https://www.essence.com/celebrity/mariah-carey-all-i-want-royalties)).
+  - **Puente al dinero:** casi todo lo que ganas exige que estés ahí (tu sueldo se para si tú te paras). Un **activo**
+    es lo contrario: algo que se hace una vez y paga solo, año tras año (una canción, un local que se renta, una acción
+    que reparte dividendos). La pregunta de inversión: ¿cuántas cosas tienes que te paguen sin que estés?
+  - **Dato:** solo las estimaciones de arriba, **siempre como «se estima» o «según…»**, nunca «lo que gana»; 2026:
+    **sin dato** (no hay cifra oficial). Nada de su fortuna total.
+  - **Ángulo:** «Esta canción tiene 32 años y esta semana volvió a cobrar»: contador de cobros que sube cada diciembre
+    sobre un calendario de 1994 a 2026, frente a un sueldo que se pone a cero el día que no vas. Remate: «no necesitas un
+    éxito mundial; necesitas que algo tuyo trabaje sin ti».
+  - **Cuidado legal:** **ni un segundo de la canción ni su melodía**, ni su imagen, voz o portada (silueta genérica o
+    Alain; música propia o de Openverse); el título se puede citar. No hablar de su vida privada; sin juzgar. No prometer
+    «ingresos pasivos» ni que cualquiera puede tenerlos; no recomendar comprar derechos musicales, plataformas ni fondos
+    de regalías. No pegarlo a T-48 (Bad Bunny, del banco) en la misma semana.
 
 
 ### Vie 25 dic
@@ -354,8 +335,35 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
     Decisiones lo tiene aún sin publicar cerca. Sin localismos: «a meses», «en cuotas» y «a plazos» explicados una vez.
 
 
-## Reserva (3 + E-5 en el banco)
-- **E-30 · El bitcoin cierra 2026 un 65 % por debajo de su récord: lo que le pasó al que entró «porque todos hablaban de él»** · `P1` · inversión: sí (solo como riesgo) · caduca: 3 ene (balance del año) · **nuevo el 21 dic, primero de la reserva** · para el 30–31 dic (no el 29: va pegado a E-29)
+### Mié 30 dic
+- **E-24 · Tesla y SpaceX no se pusieron de acuerdo en cuánto valían… y las dos son de Elon Musk** · `P1` · inversión: sí · caduca: 31 dic · candidato para Alain · **al mié 30 el 23 dic** (libre desde el 21 dic ; W52-12 devuelto: el guion nuevo, con otro gancho)
+  - **Por qué ahora:** el 7 dic 2026 Tesla y SpaceX dieron por terminadas sus conversaciones de fusión (un canje de
+    acciones que habría creado una empresa de unos US$3,4–3,5 billones) porque sus comités especiales no se pusieron
+    de acuerdo en la valoración; Tesla lo comunicó a la SEC. Tesla cerró ese día ≈ −10,4 % (llegó a −12 %) y SpaceX
+    ≈ −2,9 % (antes de la apertura subía); se discutía si eran ≈2,5 o ≈3 acciones de SpaceX por cada una de Tesla
+    ([Bloomberg Línea](https://www.bloomberglinea.com/negocios/tesla-y-spacex-ponen-fin-a-las-conversaciones-sobre-una-fusion-tras-no-lograr-un-acuerdo/?outputType=amp);
+    [FXStreet, 7 dic 2026](https://www.fxstreet.es/news/las-acciones-de-tesla-se-desploman-un-12-tras-fracasar-las-conversaciones-sobre-la-fusion-con-spacex-202612071513);
+    [El Periódico de la Energía](https://elperiodicodelaenergia.com/tesla-y-spacex-rompen-las-negociaciones-para-fusionarse-y-las-acciones-de-tesla-se-desploman-mas-de-un-9/);
+    [Híbridos y Eléctricos](https://www.hibridosyelectricos.com/coches/tesla-y-spacex-rompen-las-negociaciones-fracasa-el-plan-de-elon-musk-para-crear-un-gigante-de-34-billones-de-dolares_91180_102.html)).
+    El hombre más famoso de los negocios, a los dos lados de la mesa.
+  - **Puente al dinero:** cuánto vale una empresa no está escrito en ningún sitio: es lo que alguien está dispuesto a
+    pagar hoy por lo que cree que ganará mañana. Por eso dos empresas del mismo dueño no se ponen de acuerdo, y por
+    eso una acción puede caer un 10 % en un día sin que la empresa cambie nada. Qué es un canje de acciones y por qué
+    los accionistas votan.
+  - **Dato:** 7 dic 2026; ≈US$3,4–3,5 billones de valor combinado; Tesla −10,4 % al cierre (Reuters, citado) o −8,7 %
+    antes de la apertura (Bloomberg): usar «según…» y el momento; canje ≈2,5–3 acciones de SpaceX por una de Tesla
+    (versiones de prensa, «se discutía»). Lo que no se publicó (los términos exactos del desacuerdo): sin dato.
+  - **Ángulo:** «Ni el dueño sabe cuánto vale»: dos puestos del mismo vendedor que quieren juntarse, y la balanza que
+    nunca se queda quieta (contador de cuántas acciones de una por cada una de la otra). Remate: si ni con toda la
+    información se ponen de acuerdo, el precio de una acción es una opinión, no una verdad.
+  - **Cuidado legal:** no decir que Tesla o SpaceX «están caras/baratas», ni «compra/vende»; solo hechos publicados
+    («según…»), sin juzgar a Musk ni a los comités. Sin logotipos, cohetes de marca ni su cara (silueta genérica o
+    Alain). No el mismo día que E-19 (PER) ni seguido de E-21 (Nvidia), para no encadenar acciones de EE. UU.
+  - **Fecha:** mié 30; si no llega, el 31 por la mañana como tarde (caduca el 31). Nunca el mismo día que E-30.
+
+
+### Jue 31 dic
+- **E-30 · El bitcoin cierra 2026 un 65 % por debajo de su récord: lo que le pasó al que entró «porque todos hablaban de él»** · `P1` · inversión: sí (solo como riesgo) · caduca: 3 ene (balance del año) · **sube de la reserva el 23 dic** (no el 29: va pegado a E-29; no el mismo día que E-24)
   - **Por qué ahora:** el bitcoin tocó ≈US$126.000 el 6 oct 2025 (máximo histórico, según la prensa) y en diciembre de
     2026 cotiza en torno a US$44.000: el 15 dic tocó US$43.675 en Binance antes de rebotar por encima de 45.000
     ([Cointribune](https://www.cointribune.com/es/bitcoin-cae-por-debajo-de-los-44-000-y-desencadena-una-ola-de-liquidaciones/);
@@ -375,6 +383,25 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
   - **Cuidado legal:** **cripto solo como riesgo** (GUIA): ni «es momento de comprar» ni «está barato», ni predicción
     de precio, ni plataformas o monedas con nombre más allá del bitcoin como hecho. Lo pasado con fecha y «no garantiza
     nada». **No repetir la asimetría −50/+50** de W52-02 y W52-07: aquí manda la euforia contra el silencio.
+
+
+## Reserva (3 + E-5 en el banco)
+- **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no · **a reserva el 23 dic** (W52-06 devuelto el 16 dic; vuelve cuando no haya acciones al lado)
+  - **Por qué ahora:** con la bolsa en corrección (E-20) y el debate de la burbuja de la IA (E-6), la pregunta de la
+    semana es «¿está cara o barata?». El PER (precio entre beneficio por acción) es la primera vara que usa cualquiera.
+    Es el subtema de inversión que el reparto de Alain pide («empresas y cómo analizarlas con PER») y aún no hemos tocado.
+  - **Puente al dinero:** si compras un puesto que gana 100 al año y pagas 2.000, tardas 20 años en recuperar lo que
+    pusiste con sus ganancias: eso es un PER de 20. Pagar más años por lo mismo solo tiene sentido si crees que va a
+    ganar mucho más.
+  - **Dato:** el PER medio histórico del S&P 500 y el actual, **solo de una fuente pública con fecha** (p. ej. la
+    serie de Shiller o S&P Dow Jones Indices); el CAPE de E-6 (39,9 en dic 2025 frente a 44,2 en dic 1999,
+    [CaixaBank Research](https://www.caixabankresearch.com/es/node/14133/printable/print)) vale si se dice que es otra
+    medida. Si no se verifica, el ejemplo del puesto va sin cifras reales.
+  - **Ángulo:** dos puestos de limonada iguales con precios distintos: «¿por cuál pagarías 50 años de ganancias?».
+    Remate: un PER alto no dice «vende», dice «el precio ya cuenta con mucho futuro».
+  - **Cuidado legal:** ninguna acción ni empresa como ejemplo de «cara» o «barata»; el PER como concepto; no decir que
+    el mercado «va a caer». No pegarse a E-4 (salida a bolsa) ni a E-6 el mismo día.
+
 - **E-7 · La FIFA ingresó 15.000 millones de dólares con el Mundial 2026: ¿quién ganó de verdad?** · `P2` · inversión: no · caduca: no (resumen del año) · **a reserva el 20 dic**
   - **Por qué ahora:** cierre de año y resúmenes 2026: el Mundial fue lo más buscado por los latinos en Google en 2026
     ([Extra, dic 2026](https://www.extra.ec/noticia/tecnologia/mundial-futbol-therian-latinos-preguntaron-google-2026-170313.html)).
@@ -400,8 +427,10 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
   de EE. UU. se saturaría. Si vuelve a hacer falta, que cuente «cada cuánto pasa una corrección» (fuente histórica
   con nombre), no el cierre del día.
 
-
 ## Saturados (no encargar salvo ESCALAR)
+*23 dic: sin filas nuevas en Notion; la ventana de los 15 no cambia (Interés compuesto · 3, **saturado**; Bolsa de
+EE. UU. y acciones · 2 + E-24; Cine · 2: nada de cine hasta enero). Música y regalías · 0 (E-32). Oro · 1 (W52-04,
+sin publicar).*
 *22 dic, recuento sobre los últimos 15 publicados, programados o aprobados (W51-11, 13, 14, 15 y W52-01, 02, 03, 04,
 05, 07, 08, 09, 10, 11, 13; sin devueltos; W51-10 sale): **saturado** Interés compuesto · 3 (W51-15, W52-05, W52-08).
 Al límite: Bolsa de EE. UU. y acciones · 2 (W52-02, W52-07) + E-24 y E-19: nunca dos seguidos; Cine · 2 (W52-01,
@@ -440,21 +469,21 @@ saturado hasta enero.*
 ## Encargados
 - E-X · Marvel por 4.000 M$ contra un fin de semana de *Avengers: Doomsday* (H84) · **W52-13** (exprés de Investigación, Programado) · 21 dic
 - E-18 · Lee Majors: los 6 millones de dólares, hoy · **W51-15** (exprés, Programado) · 20 dic
-- E-12 · El petróleo en elevador, la gasolina por la escalera · **W52-10** (Aprobado; caduca el 27) · 20 dic
+- E-12 · El petróleo en elevador, la gasolina por la escalera · **W52-10** (Programado; caduca el 27) · 20 dic
 - E-17 · La comisión del 0,5 % en 30 años · **W52-08** (Programado) · 20 dic
 - E-25 · Los doce días de Navidad: 52.983 $ · **W52-09** (Programado) · 20 dic
-- E-27 · El peor día y el mejor día de la bolsa · **W52-07** (Revisión manager OK) · 20 dic
-- E-26 · Japón y el balancín de los bonos · **W52-11** (Revisión manager OK) · 20 dic
+- E-27 · El peor día y el mejor día de la bolsa · **W52-07** (Programado) · 20 dic
+- E-26 · Japón y el balancín de los bonos · **W52-11** (Programado) · 20 dic
 - E-X · «Secreto millonario» y el fondo indexado (exprés, Investigación de tarde) · **W51-14** (Programado) · 19 dic
 - E-21 · Nvidia −50 %: caer un 50 % exige subir un 100 % · **W52-02** (Programado 19 dic 13:30) · 16 dic
 - E-22 · *Avengers: Doomsday* y su punto de equilibrio · **W52-01** (Programado 19 dic 19:30) · 16 dic
 - E-16 · Regalos con tarjeta: el yo de enero · **W52-03** (Programado 21 dic) · 16 dic
 - E-9 · El oro, el «refugio» que se hundió · **W52-04** (Aprobado) · 16 dic
 - E-11 · El Gordo: lo que se queda el fisco · **W51-13** (exprés, Programado) · 18 dic
-- E-6 · La tecnología pesa más que en las puntocom · **W51-10** (Aprobado) · 13 dic
+- E-6 · La tecnología pesa más que en las puntocom · **W51-10** (Programado) · 13 dic
 - E-8 · La cena y «dividimos a partes iguales» · **W51-11** (Aprobado) · 13 dic
 - E-15 · Montaña rusa: 100 dólares, 30 años · **W51-08** (pedido de Andrés) · 13 dic
-- E-23 · «¿Qué harías con un millón?» (quiz) · **W52-05** (Aprobado) · 16 dic
+- E-23 · «¿Qué harías con un millón?» (quiz) · **W52-05** (Programado) · 16 dic
 - E-1 · La Fed subió las tasas: efecto dominó hasta tu tarjeta · **W50-21** (exprés, Investigación de tarde) · 11 dic
 - E-2 · Nvidia y la concentración del S&P 500 (100 dólares repartidos) · **W50-22** (para Alain · vídeo de prueba; espera el visto bueno de Andrés) · 11 dic
 - E-13 · La bolsa a un pasito de la «corrección» y cada cuánto pasa · **W50-23** (E-X · exprés, Investigación de tarde; Leo, alcancía; regla con línea roja; Aprobado) · 12 dic. Cierre de semana: S&P 500 −3,16 % hasta 7.066,17, a un 9,63 % del máximo del 6 oct ([CEO Economy, 11 dic 2026](https://ceoeconomy.com/article/nyse-market-close-2026-12-11)).
