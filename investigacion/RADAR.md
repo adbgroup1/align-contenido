@@ -360,7 +360,7 @@ animación genérica.
 
 - **Chat «Nunca, NUNCA» / Tía Chuy como continuación:** W49-25, W50-13, W50-14, W50-15, W50-16, W50-18 y W50-07 (7 `chat` desde el 5 dic). La
   parte 3 (W51-11) va como pieza suelta y por plantilla (H66), nunca dos días seguidos de la serie.
-- **POV mudo con solo un contador** (W51-03: 13 vistas, 0,05×): MATAR. Lo mudo solo con dos personajes etiquetados y un giro (#3, H80).
+- **POV mudo con solo un contador** (W51-03: 13 vistas, 0,05×): MATAR. Lo mudo solo con dos personajes etiquetados y un giro (#2, H80).
 - **Biografía narrada de un inversor sin conflicto visible en el s 0** (W51-07 Buffett: 39 vistas, 39,1 % pasa de 3 s): MATAR (Resultados, 21 dic).
 - **`objetos`** (W50-20, W50-21, W51-04, W51-09, W51-11: 5 en pocos días): lo siguiente de escala, en 2D con personaje, `pizarra`, figuras
   etiquetadas (#2) o las monedas-bola (#8).
