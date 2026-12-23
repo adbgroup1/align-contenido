@@ -26,6 +26,14 @@
 
 **Lo nuevo:** **W49-19 (Don Chema, 3 dic) NO se publicó en Instagram:** Metricool da ERROR porque la cuenta no cumple el requisito de seguidores de los Trial Reels (en YouTube sí salió, VZ_d1SedDac, sin dato de vistas). H15 sigue sin prueba en IG: reprogramar como reel normal y no usar más Trial Reel. Intercambio $300 (W49-17) a ≈1,5 d: **189 vistas (0,7×), 62,7 %, 10,3 s**; hormigas (W49-15) a ≈3 d: **179 (0,7×), 60,5 %**, estancado. Las dos historias en pesos de 26–30 nov en adelante no repiten el 68 %: lo que retuvo fue personaje + conflicto con cifra comparada (gimnasio, Ana y Pablo), no la moneda. H9 (contador que crece) con 1 vídeo: indicio en contra, pendiente de W49-22 (4 dic). Sigue habiendo 0 compartidos y 1 comentario fijo en todos; guardados solo con CTA de guardar. YouTube por vídeo: sin dato.
 
+### Semana 23 dic (W53, tanda 1): qué guion prueba qué (Revisión manager OK, a la espera de Producción)
+- **W53-02** (YouTube: 1.650 M$ en 2006 contra 10 días de facturación en 2025, HUD + calendario, 8,1) → **H84** variación 1 de 2 + H61. Publicar cuanto antes (26–29 dic).
+- **W53-01** (dos pizzas por 10.000 BTC: 41 $ → 1.260 M → 459 M, HUD que corre y cae, 8,2) → **H84** variación 2 de 2 (con un activo) + H64. 31 dic–1 ene; separada de W53-02.
+- **W53-03** (Inocentes: «10 % al mes» con bañera sin tapón y doble contador, Alain, 8,3) → **H69** + **H87** (primera prueba) + H65. Lun 28.
+- **W53-05** (propósito recursivo: «terminar de pagar la Navidad de 2026», Alain, 8,1) → **H85** (primera prueba) + H65. Mar 29 (o 2 ene).
+- **W53-04** (Tesla–SpaceX: «una acción no tiene precio, tiene una discusión», balanza 2,5 ↔ 3, Alain, 8,0) → **H86** (primera prueba) + H65. Mié 30.
+- Devuelto: W53-06 (12 uvas, H83, 7,9). Con estas dos de H84 se cierra el cupo de variaciones de Marvel: la siguiente, después de medir.
+
 ### Producción 21 dic: qué pieza prueba qué (Aprobado, a la espera de Decisiones)
 - **W52-07** («La bolsa cae 12 %. ¿Vendes?», pizarrón con calendario de pared, la Liebre que vende el martes y la Tortuga que se queda con su café, HUD doble LIEBRE/TORTUGA, chapas 1·MARTES → 2·JUEVES → 3·20 AÑOS, cuadrícula de 20 años y barras «todos los días contra sin los 10 mejores ≈ ½», narra Alain, 39,9 s, nota 7,9) → **H79** (primera prueba) + H64 + H65. CTA: comentar SÍ/NO. Mide % que pasa de 3 s, comentarios por 1.000 vistas y tiempo visto; compara con W52-02. **Publicar ≥26 dic; no al día siguiente de W52-08 (también Alain).**
 - **W52-11** («Japón tardó 31 años en hacer esto», collage, el Bono Abuelo 1 % y el Bono Joven 3 % sobre un balancín TASA/PRECIO, HUD de precio 100 → 90 → 83 como ejemplo hipotético, voz Valeria, 36,8 s, nota 7,6) → **H81** (primera prueba) + H62 + H75. CTA: comentar una cifra. Mide % que pasa de 3 s y comentarios con cifra por 1.000 vistas. **Publicar 27–28 dic; no al día siguiente de W52-07.**
