@@ -873,6 +873,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-23"
+  },
+  {
+   "id": "W53-03",
+   "estilo": "libreta",
+   "formato": "la estafa por dentro",
+   "cierre": "remate",
+   "pista": "lofi-polaroids.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-23"
   }
  ]
 }

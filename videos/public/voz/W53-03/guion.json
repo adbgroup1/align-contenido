@@ -1,0 +1,16 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "alain", "don_promesas": "tomkxGQGz4b1kE0EM722" },
+ "escenas": [
+  { "id": "hook", "texto": "…y en el mes cuatro, el grupo se quedó en silencio." },
+  { "id": "promesa", "texto": "Hoy es Día de los Inocentes. Te enseño a reconocer esta broma en diez segundos." },
+  { "id": "promete", "personaje": "don_promesas", "texto": "[excited] ¡Diez por ciento al mes, garantizado!" },
+  { "id": "paga", "texto": "Pones mil y cada mes te pagan cien. Y al principio, de verdad paga." },
+  { "id": "donde", "texto": "Pero… ¿de dónde sale ese dinero?" },
+  { "id": "grifo", "texto": "Del grifo: el dinero de los que entran después. Lo que te pagan sale por el desagüe. Y el mes que ya no entra nadie…" },
+  { "id": "linea", "texto": "Y la cuenta que lo delata cabe en una línea." },
+  { "id": "wow", "texto": "Diez por ciento al mes es triplicar tu dinero en un año. Eso no lo promete ningún negocio honesto." },
+  { "id": "inocente", "personaje": "don_promesas", "texto": "[laughs] ¡Inocente!" },
+  { "id": "cierre", "texto": "Si te lo ofrecen el veintiocho, o cualquier otro día, la respuesta es la misma." }
+ ]
+}

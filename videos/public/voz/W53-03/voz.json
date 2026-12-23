@@ -1,0 +1,741 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v4 + eleven_v3",
+ "voz": "2MReRxwHryPADP3eO7Va + tomkxGQGz4b1kE0EM722",
+ "reparto": {
+  "narrador": "alain",
+  "don_promesas": "tomkxGQGz4b1kE0EM722"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "…y en el mes cuatro, el grupo se quedó en silencio.",
+   "archivo": "hook.mp3",
+   "segundos": 3.239184,
+   "palabras": [
+    {
+     "t": "…y",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "en",
+     "inicio": 0.2,
+     "fin": 0.24
+    },
+    {
+     "t": "el",
+     "inicio": 0.32,
+     "fin": 0.36
+    },
+    {
+     "t": "mes",
+     "inicio": 0.4,
+     "fin": 0.56
+    },
+    {
+     "t": "cuatro,",
+     "inicio": 0.64,
+     "fin": 1.28
+    },
+    {
+     "t": "el",
+     "inicio": 1.36,
+     "fin": 1.44
+    },
+    {
+     "t": "grupo",
+     "inicio": 1.52,
+     "fin": 1.84
+    },
+    {
+     "t": "se",
+     "inicio": 1.92,
+     "fin": 2.08
+    },
+    {
+     "t": "quedó",
+     "inicio": 2.133,
+     "fin": 2.28
+    },
+    {
+     "t": "en",
+     "inicio": 2.32,
+     "fin": 2.4
+    },
+    {
+     "t": "silencio.",
+     "inicio": 2.48,
+     "fin": 3.28
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Hoy es Día de los Inocentes. Te enseño a reconocer esta broma en diez segundos.",
+   "archivo": "promesa.mp3",
+   "segundos": 4.91102,
+   "palabras": [
+    {
+     "t": "Hoy",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "es",
+     "inicio": 0.4,
+     "fin": 0.48
+    },
+    {
+     "t": "Día",
+     "inicio": 0.56,
+     "fin": 0.72
+    },
+    {
+     "t": "de",
+     "inicio": 0.76,
+     "fin": 0.8
+    },
+    {
+     "t": "los",
+     "inicio": 0.88,
+     "fin": 0.96
+    },
+    {
+     "t": "Inocentes.",
+     "inicio": 1,
+     "fin": 1.88
+    },
+    {
+     "t": "Te",
+     "inicio": 2.08,
+     "fin": 2.12
+    },
+    {
+     "t": "enseño",
+     "inicio": 2.16,
+     "fin": 2.48
+    },
+    {
+     "t": "a",
+     "inicio": 2.507,
+     "fin": 2.533
+    },
+    {
+     "t": "reconocer",
+     "inicio": 2.56,
+     "fin": 2.96
+    },
+    {
+     "t": "esta",
+     "inicio": 3.08,
+     "fin": 3.2
+    },
+    {
+     "t": "broma",
+     "inicio": 3.24,
+     "fin": 3.6
+    },
+    {
+     "t": "en",
+     "inicio": 3.68,
+     "fin": 3.84
+    },
+    {
+     "t": "diez",
+     "inicio": 3.92,
+     "fin": 4.04
+    },
+    {
+     "t": "segundos.",
+     "inicio": 4.08,
+     "fin": 4.96
+    }
+   ]
+  },
+  {
+   "id": "promete",
+   "personaje": "don_promesas",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Diez por ciento al mes, garantizado!",
+   "archivo": "promete.mp3",
+   "segundos": 2.76898,
+   "palabras": [
+    {
+     "t": "¡Diez",
+     "inicio": 0.192,
+     "fin": 0.32
+    },
+    {
+     "t": "por",
+     "inicio": 0.38,
+     "fin": 0.56
+    },
+    {
+     "t": "ciento",
+     "inicio": 0.64,
+     "fin": 0.96
+    },
+    {
+     "t": "al",
+     "inicio": 0.987,
+     "fin": 1.04
+    },
+    {
+     "t": "mes,",
+     "inicio": 1.14,
+     "fin": 1.6
+    },
+    {
+     "t": "garantizado!",
+     "inicio": 1.657,
+     "fin": 2.72
+    }
+   ]
+  },
+  {
+   "id": "paga",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Pones mil y cada mes te pagan cien. Y al principio, de verdad paga.",
+   "archivo": "paga.mp3",
+   "segundos": 4.91102,
+   "palabras": [
+    {
+     "t": "Pones",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "mil",
+     "inicio": 0.4,
+     "fin": 0.64
+    },
+    {
+     "t": "y",
+     "inicio": 0.88,
+     "fin": 0.96
+    },
+    {
+     "t": "cada",
+     "inicio": 1.04,
+     "fin": 1.2
+    },
+    {
+     "t": "mes",
+     "inicio": 1.28,
+     "fin": 1.44
+    },
+    {
+     "t": "te",
+     "inicio": 1.52,
+     "fin": 1.6
+    },
+    {
+     "t": "pagan",
+     "inicio": 1.68,
+     "fin": 1.92
+    },
+    {
+     "t": "cien.",
+     "inicio": 2,
+     "fin": 2.72
+    },
+    {
+     "t": "Y",
+     "inicio": 2.76,
+     "fin": 2.8
+    },
+    {
+     "t": "al",
+     "inicio": 2.84,
+     "fin": 2.88
+    },
+    {
+     "t": "principio,",
+     "inicio": 2.96,
+     "fin": 3.68
+    },
+    {
+     "t": "de",
+     "inicio": 3.76,
+     "fin": 3.84
+    },
+    {
+     "t": "verdad",
+     "inicio": 3.92,
+     "fin": 4.24
+    },
+    {
+     "t": "paga.",
+     "inicio": 4.32,
+     "fin": 4.96
+    }
+   ]
+  },
+  {
+   "id": "donde",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Pero… ¿de dónde sale ese dinero?",
+   "archivo": "donde.mp3",
+   "segundos": 2.507755,
+   "palabras": [
+    {
+     "t": "Pero…",
+     "inicio": 0,
+     "fin": 0.8
+    },
+    {
+     "t": "¿de",
+     "inicio": 0.96,
+     "fin": 1.04
+    },
+    {
+     "t": "dónde",
+     "inicio": 1.12,
+     "fin": 1.36
+    },
+    {
+     "t": "sale",
+     "inicio": 1.44,
+     "fin": 1.6
+    },
+    {
+     "t": "ese",
+     "inicio": 1.72,
+     "fin": 1.84
+    },
+    {
+     "t": "dinero?",
+     "inicio": 1.92,
+     "fin": 2.56
+    }
+   ]
+  },
+  {
+   "id": "grifo",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Del grifo: el dinero de los que entran después. Lo que te pagan sale por el desagüe. Y el mes que ya no entra nadie…",
+   "archivo": "grifo.mp3",
+   "segundos": 7.88898,
+   "palabras": [
+    {
+     "t": "Del",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "grifo:",
+     "inicio": 0.24,
+     "fin": 1.04
+    },
+    {
+     "t": "el",
+     "inicio": 1.12,
+     "fin": 1.2
+    },
+    {
+     "t": "dinero",
+     "inicio": 1.28,
+     "fin": 1.6
+    },
+    {
+     "t": "de",
+     "inicio": 1.64,
+     "fin": 1.68
+    },
+    {
+     "t": "los",
+     "inicio": 1.76,
+     "fin": 1.84
+    },
+    {
+     "t": "que",
+     "inicio": 1.88,
+     "fin": 1.92
+    },
+    {
+     "t": "entran",
+     "inicio": 2,
+     "fin": 2.24
+    },
+    {
+     "t": "después.",
+     "inicio": 2.32,
+     "fin": 3.12
+    },
+    {
+     "t": "Lo",
+     "inicio": 3.36,
+     "fin": 3.44
+    },
+    {
+     "t": "que",
+     "inicio": 3.52,
+     "fin": 3.56
+    },
+    {
+     "t": "te",
+     "inicio": 3.6,
+     "fin": 3.68
+    },
+    {
+     "t": "pagan",
+     "inicio": 3.76,
+     "fin": 4.08
+    },
+    {
+     "t": "sale",
+     "inicio": 4.32,
+     "fin": 4.56
+    },
+    {
+     "t": "por",
+     "inicio": 4.64,
+     "fin": 4.72
+    },
+    {
+     "t": "el",
+     "inicio": 4.76,
+     "fin": 4.8
+    },
+    {
+     "t": "desagüe.",
+     "inicio": 4.92,
+     "fin": 5.64
+    },
+    {
+     "t": "Y",
+     "inicio": 5.92,
+     "fin": 6
+    },
+    {
+     "t": "el",
+     "inicio": 6.04,
+     "fin": 6.08
+    },
+    {
+     "t": "mes",
+     "inicio": 6.24,
+     "fin": 6.48
+    },
+    {
+     "t": "que",
+     "inicio": 6.56,
+     "fin": 6.64
+    },
+    {
+     "t": "ya",
+     "inicio": 6.72,
+     "fin": 6.8
+    },
+    {
+     "t": "no",
+     "inicio": 6.88,
+     "fin": 6.96
+    },
+    {
+     "t": "entra",
+     "inicio": 7.04,
+     "fin": 7.2
+    },
+    {
+     "t": "nadie…",
+     "inicio": 7.28,
+     "fin": 7.84
+    }
+   ]
+  },
+  {
+   "id": "linea",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Y la cuenta que lo delata cabe en una línea.",
+   "archivo": "linea.mp3",
+   "segundos": 2.925714,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "la",
+     "inicio": 0.2,
+     "fin": 0.24
+    },
+    {
+     "t": "cuenta",
+     "inicio": 0.32,
+     "fin": 0.56
+    },
+    {
+     "t": "que",
+     "inicio": 0.6,
+     "fin": 0.64
+    },
+    {
+     "t": "lo",
+     "inicio": 0.72,
+     "fin": 0.76
+    },
+    {
+     "t": "delata",
+     "inicio": 0.8,
+     "fin": 1.28
+    },
+    {
+     "t": "cabe",
+     "inicio": 1.44,
+     "fin": 1.76
+    },
+    {
+     "t": "en",
+     "inicio": 1.84,
+     "fin": 2
+    },
+    {
+     "t": "una",
+     "inicio": 2.08,
+     "fin": 2.24
+    },
+    {
+     "t": "línea.",
+     "inicio": 2.32,
+     "fin": 2.96
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Diez por ciento al mes es triplicar tu dinero en un año. Eso no lo promete ningún negocio honesto.",
+   "archivo": "wow.mp3",
+   "segundos": 6.347755,
+   "palabras": [
+    {
+     "t": "Diez",
+     "inicio": 0,
+     "fin": 0.2
+    },
+    {
+     "t": "por",
+     "inicio": 0.24,
+     "fin": 0.4
+    },
+    {
+     "t": "ciento",
+     "inicio": 0.48,
+     "fin": 0.64
+    },
+    {
+     "t": "al",
+     "inicio": 0.72,
+     "fin": 0.8
+    },
+    {
+     "t": "mes",
+     "inicio": 0.96,
+     "fin": 1.12
+    },
+    {
+     "t": "es",
+     "inicio": 1.28,
+     "fin": 1.44
+    },
+    {
+     "t": "triplicar",
+     "inicio": 1.56,
+     "fin": 2
+    },
+    {
+     "t": "tu",
+     "inicio": 2.08,
+     "fin": 2.24
+    },
+    {
+     "t": "dinero",
+     "inicio": 2.32,
+     "fin": 2.56
+    },
+    {
+     "t": "en",
+     "inicio": 2.6,
+     "fin": 2.64
+    },
+    {
+     "t": "un",
+     "inicio": 2.72,
+     "fin": 2.8
+    },
+    {
+     "t": "año.",
+     "inicio": 2.88,
+     "fin": 3.6
+    },
+    {
+     "t": "Eso",
+     "inicio": 3.64,
+     "fin": 3.92
+    },
+    {
+     "t": "no",
+     "inicio": 4.16,
+     "fin": 4.24
+    },
+    {
+     "t": "lo",
+     "inicio": 4.28,
+     "fin": 4.32
+    },
+    {
+     "t": "promete",
+     "inicio": 4.4,
+     "fin": 4.8
+    },
+    {
+     "t": "ningún",
+     "inicio": 4.96,
+     "fin": 5.28
+    },
+    {
+     "t": "negocio",
+     "inicio": 5.4,
+     "fin": 5.68
+    },
+    {
+     "t": "honesto.",
+     "inicio": 5.787,
+     "fin": 6.4
+    }
+   ]
+  },
+  {
+   "id": "inocente",
+   "personaje": "don_promesas",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Inocente!",
+   "archivo": "inocente.mp3",
+   "segundos": 2.690612,
+   "palabras": [
+    {
+     "t": "¡Inocente!",
+     "inicio": 1.08,
+     "fin": 2.08
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Si te lo ofrecen el veintiocho, o cualquier otro día, la respuesta es la misma.",
+   "archivo": "cierre.mp3",
+   "segundos": 4.832653,
+   "palabras": [
+    {
+     "t": "Si",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "te",
+     "inicio": 0.2,
+     "fin": 0.24
+    },
+    {
+     "t": "lo",
+     "inicio": 0.28,
+     "fin": 0.32
+    },
+    {
+     "t": "ofrecen",
+     "inicio": 0.4,
+     "fin": 0.72
+    },
+    {
+     "t": "el",
+     "inicio": 0.76,
+     "fin": 0.8
+    },
+    {
+     "t": "veintiocho,",
+     "inicio": 0.84,
+     "fin": 1.76
+    },
+    {
+     "t": "o",
+     "inicio": 1.84,
+     "fin": 1.92
+    },
+    {
+     "t": "cualquier",
+     "inicio": 2.08,
+     "fin": 2.4
+    },
+    {
+     "t": "otro",
+     "inicio": 2.44,
+     "fin": 2.64
+    },
+    {
+     "t": "día,",
+     "inicio": 2.76,
+     "fin": 3.2
+    },
+    {
+     "t": "la",
+     "inicio": 3.28,
+     "fin": 3.36
+    },
+    {
+     "t": "respuesta",
+     "inicio": 3.64,
+     "fin": 3.92
+    },
+    {
+     "t": "es",
+     "inicio": 4,
+     "fin": 4.08
+    },
+    {
+     "t": "la",
+     "inicio": 4.16,
+     "fin": 4.24
+    },
+    {
+     "t": "misma.",
+     "inicio": 4.32,
+     "fin": 4.88
+    }
+   ]
+  }
+ ]
+}
