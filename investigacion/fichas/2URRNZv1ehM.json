@@ -1,0 +1,130 @@
+{
+ "id": "2URRNZv1ehM",
+ "url": "https://www.youtube.com/shorts/2URRNZv1ehM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Adiós a las deudas de enero: regalos de Navidad sin endeudarte 🎄",
+ "canal": "Monetoon",
+ "vistas": 3113,
+ "ratio": 91.6,
+ "duracion_s": 56,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Educación financiera",
+ "hook": {
+  "texto_y_visual_0_3s": "Una tarjeta de crédito congelándose en un vaso de agua dentro del refrigerador mientras se habla del aguinaldo.",
+  "tecnica": "Metáfora visual chocante e inusual",
+  "por_que_engancha": "Despierta curiosidad sobre el método de ahorro extremo y la psicología del gasto navideño."
+ },
+ "segundo_gancho": "Explicación del concepto: 'La cuesta de enero se decide en diciembre' con una pendiente de nieve.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Tarjeta congelada en el refrigerador y personaje presentando la escena.",
+   "tecnica_visual": "Zoom out ligero con animación de humo de hielo."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 10,
+   "que_se_ve": "Transición a trineo de nieve y método de sobres de dinero por familiar.",
+   "tecnica_visual": "Desplazamiento de fondo y aparición de sobres animados."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 16,
+   "que_se_ve": "Entra el cuñado presumiendo meses sin intereses con tarjeta dorada.",
+   "tecnica_visual": "Entrada de personaje con destellos y efectos de brillo."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 25,
+   "que_se_ve": "Compras masivas en la tienda: TV 8K, consolas y perfume costoso.",
+   "tecnica_visual": "Panorámica rápida de tienda con lluvia de billetes."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 32,
+   "que_se_ve": "Cena navideña donde el cuñado regala lujo y el otro solo calcetines.",
+   "tecnica_visual": "Comparación de reacciones de personajes."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 41,
+   "que_se_ve": "Experimento del MIT comparando pagos en efectivo vs tarjeta.",
+   "tecnica_visual": "Gráfica de barras animada en un salón de clases."
+  },
+  {
+   "desde_s": 41,
+   "hasta_s": 50,
+   "que_se_ve": "Explicación del 'dolor de pagar' con efectivo vs tarjeta y menú sin precios.",
+   "tecnica_visual": "Animación de billetera flaca y recibo gigante."
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 56,
+   "que_se_ve": "Llegada del estado de cuenta en enero y el cuñado pidiendo prestado.",
+   "tecnica_visual": "Bucle narrativo volviendo a la tarjeta en el hielo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Dinámico y continuo, apoyado por cambios de escenario rápidos alineados a la locución."
+ },
+ "momento_wow": {
+  "segundo": 35,
+  "que_pasa": "Demostración gráfica del estudio del MIT donde los usuarios de tarjeta gastaron más del doble."
+ },
+ "cierre": {
+  "tipo": "Giro irónico / Bucle",
+  "hace_bucle": true,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif moderna, negrita, color blanco con sombra o borde negro.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Texto inferior centrado de lectura rápida."
+ },
+ "color_y_luz": "Paleta saturada y festiva (rojo, verde, dorado) con contrastes altos estilo dibujos animados.",
+ "camara_y_transiciones": [
+  "Zooms in/out rápidos para acentuar chistes",
+  "Panorámicas laterales entre habitaciones",
+  "Cortes directos al ritmo de la narración"
+ ],
+ "efectos": [
+  "Partículas de brillo en compras",
+  "Efecto de congelamiento/humo",
+  "Lluvia de billetes",
+  "Billetera encogiéndose"
+ ],
+ "graficos_y_datos": "Gráfica de barras interactiva representando $29 en efectivo vs $61 en tarjeta.",
+ "sonido": {
+  "voz": "Locución masculina expresiva, dinámica y con tono humorístico-didáctico.",
+  "musica": "Fondo instrumental alegre y rítmico a volumen moderado.",
+  "efectos_sonido": [
+   "Sonido de congelamiento",
+   "Caja registradora",
+   "Risa de personaje",
+   "Martillazo de subasta",
+   "Deslizamiento de recibo"
+  ],
+  "mezcla": "Voz principal en primer plano, efectos puntuales fuertes, música de fondo equilibrada."
+ },
+ "que_lo_hace_premium": [
+  "Animación fluida de personajes estilo stickman con expresividad alta",
+  "Diseño de sonido rico y sincronizado al milisegundo",
+  "Uso efectivo de metáforas visuales para simplificar finanzas"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos sincrónicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar 'useCurrentFrame' e 'interpolate' mapeando los timestamps de audio para renderizar cada palabra dinámicamente con Opacity/Scale."
+  },
+  {
+   "tecnica": "Crecimiento de gráfica de barras animada",
+   "como_hacerlo_en_codigo": "Interpolar la propiedad 'height' de un componente div de 0 a X px usando spring() de Remotion al llegar al frame indicado."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el impacto de las compras a meses sin intereses usando personajes animados y metáforas de peso o deudas acumuldadas."
+}

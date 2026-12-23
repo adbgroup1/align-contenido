@@ -174,7 +174,7 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
 
 
 ### Jue 24 dic (Nochebuena)
-- **E-32 · Una canción de 1994 que sigue pagando cada diciembre: el activo que trabaja mientras su dueña duerme** · `P1` · inversión: sí · caduca: 26 dic · **exprés (Investigación de tarde, 23 dic)** · candidato para Alain · **nuevo el 23 dic**
+- **E-32 · Una canción de 1994 que sigue pagando cada diciembre: el activo que trabaja mientras su dueña duerme** · `P1` · inversión: sí · caduca: 26 dic · **exprés (Investigación de tarde, 23 dic)** · candidato para Alain · **nuevo el 23 dic** · **→ W52-14** (exprés, Revisión manager OK, 23 dic tarde; narrador de rotación, no Alain)
   - **Por qué ahora:** es Nochebuena y vuelve a sonar en todas partes *All I Want for Christmas Is You* (Mariah Carey,
     1994). Según estimaciones de Forbes y The Economist citadas por la prensa, deja **≈US$2,5–3 M al año**; según The
     New York Times, en 2022 la grabación generó **US$5,3 M** y los derechos de autor (edición) **US$3,2 M**; y unos

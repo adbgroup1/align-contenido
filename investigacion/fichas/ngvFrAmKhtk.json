@@ -1,0 +1,108 @@
+{
+ "id": "ngvFrAmKhtk",
+ "url": "https://www.youtube.com/shorts/ngvFrAmKhtk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Aguinaldo 2026: tu patrón tiene hasta el sábado 💸 ¿Lo gastas o lo guardas?",
+ "canal": "La Neta con Juan",
+ "vistas": 1579,
+ "ratio": 83.1,
+ "duracion_s": 52,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Ley Laboral",
+ "hook": {
+  "texto_y_visual_0_3s": "Calendario pasando hojas rápidamente y sobre de aguinaldo.",
+  "tecnica": "Urgencia por fecha límite y cobro de dinero.",
+  "por_que_engancha": "Conecta directo con el interés monetario inmediato del usuario."
+ },
+ "segundo_gancho": "Impacto visual con sello de MULTA de más de $500 mil pesos a los 5s.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "Fechas límite de pago de aguinaldo y multa laboral.",
+   "tecnica_visual": "Hojas de calendario cayendo y estampado de sello de multa."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 18,
+   "que_se_ve": "Ley laboral y cálculo de días mínimos correspondientes.",
+   "tecnica_visual": "Apertura de libro de ley y abanico animado de billetes."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 30,
+   "que_se_ve": "Pregunta interactiva: ¿Gastar (A) o Guardar (B)?",
+   "tecnica_visual": "Tarjetas interactivas de decisión con regalos y alcancía."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 41,
+   "que_se_ve": "Justificación de la opción A (Premios) vs la Opción B (Cuesta de enero).",
+   "tecnica_visual": "Alcancía subiendo una cuesta empinada cargando facturas."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 52,
+   "que_se_ve": "Regla del 50/50 y mensaje para compartir por chat.",
+   "tecnica_visual": "División de porcentajes y simulación de interfaz de celular."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 10,
+  "segundos_por_plano_medio": 5.2,
+  "comentario": "Ágil y sincronizado palabra por palabra con efectos de sonido."
+ },
+ "momento_wow": {
+  "segundo": 15,
+  "que_pasa": "Despliegue radial perfecto de billetes saliendo del sobre."
+ },
+ "cierre": {
+  "tipo": "CTA de compartir",
+  "hace_bucle": false,
+  "cta": "Mándaselo a ese compa que ya se gastó el aguinaldo."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold blanca y limpia.",
+  "animacion": "Aparición progresiva por palabras.",
+  "subtitulos": "Texto dinámico en la parte superior/centro con palabras clave destacadas."
+ },
+ "color_y_luz": "Fondo textura madera oscura con contraste en tonos rojos, verdes y amarillos.",
+ "camara_y_transiciones": [
+  "Transiciones rápidas por corte",
+  "Desplazamiento vertical de elementos",
+  "Zoom in sutil en elementos clave"
+ ],
+ "efectos": [
+  "Sombras paralelas en elementos 2D",
+  "Efecto visual de estampado de sello"
+ ],
+ "graficos_y_datos": "Billetes vectoriales, alcancía 2D, calendario con efecto de capa y gráficos 50/50.",
+ "sonido": {
+  "voz": "Voz en off masculina fluida, clara y enérgica.",
+  "musica": "Pista de fondo tenue de ritmo constante.",
+  "efectos_sonido": [
+   "Whoosh de aire",
+   "Golpe de sello",
+   "Conteo de billetes",
+   "Pop de texto"
+  ],
+  "mezcla": "Voz destacada en primer plano con SFX marcando cada cambio visual."
+ },
+ "que_lo_hace_premium": [
+  "Diseño vectorial uniforme y elegante",
+  "Sincronización impecable entre audio, texto y gráficos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Abanico de billetes",
+   "como_hacerlo_en_codigo": "Map de un array de elementos rotados con `interpolate` y un `delay` progresivo en `frame`."
+  },
+  {
+   "tecnica": "Alcancía subiendo la cuesta",
+   "como_hacerlo_en_codigo": "Animar `translateX` y `translateY` en un contenedor con rotación fija usando `spring()`."
+  }
+ ],
+ "idea_para_ALIGN": "Vídeo animado explicando cómo administrar las utilidades laborales usando la regla 50/50."
+}

@@ -1,0 +1,110 @@
+{
+ "id": "hU83qgGylmk",
+ "url": "https://www.youtube.com/shorts/hU83qgGylmk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "¿Cuánto gana Mariah Carey cada Navidad? 🎄💰 #shorts",
+ "canal": "Te Lo Explico en 60",
+ "vistas": 1605,
+ "ratio": 76.4,
+ "duracion_s": 41,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas de celebridades y curiosidades",
+ "hook": {
+  "texto_y_visual_0_3s": "Banner superior con '¿CUÁNTO GANA MARIAH CAREY EN NAVIDAD?' y subtítulos amarillos gigantes.",
+  "tecnica": "Pregunta de alta curiosidad financiera con figura pop universal.",
+  "por_que_engancha": "Combina misterio sobre ingresos reales con un hito cultural navideño masivo."
+ },
+ "segundo_gancho": "Cambio rápido de plano visual al icónico vídeo de Santa Claus a los 4 segundos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Mariah Carey cantando en directo con vestuario navideño blanco.",
+   "tecnica_visual": "Banner estático superior y subtítulos dinámicos resaltados en amarillo."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Fragmento del vídeo oficial 'All I Want for Christmas Is You'.",
+   "tecnica_visual": "Corte de archivo B-roll nostálgico."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 17,
+   "que_se_ve": "Presentación en directo, explicando la historia del tema.",
+   "tecnica_visual": "Plano medio con animación de texto sincronizado palabra a palabra."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 21,
+   "que_se_ve": "Pantalla gráfica morada con anillo de progreso animado y el número 25.",
+   "tecnica_visual": "Motion graphics Full Screen con contador dinámico y microiconos."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 36,
+   "que_se_ve": "Mariah Carey en escenario explicando la cifra de 2.5 millones de dólares.",
+   "tecnica_visual": "Overlay de subtítulos enfocados en palabras clave monetarias."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 41,
+   "que_se_ve": "Plano general del show con patinadores y cierre del vídeo.",
+   "tecnica_visual": "Llamado a la acción en pantalla con texto de interacción."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 6.8,
+  "comentario": "Ritmo constante sostenido por la velocidad de la voz en off y la animación del texto."
+ },
+ "momento_wow": {
+  "segundo": 18,
+  "que_pasa": "Transición limpia hacia una tarjeta de datos morada a pantalla completa con anillo dinámico."
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta a la comunidad",
+  "hace_bucle": false,
+  "cta": "¿Qué quieres que te explique mañana? Déjalo en los comentarios."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif extra bold en mayúsculas, color blanco y amarillo con sombra negra.",
+  "animacion": "Pop-in palabra por palabra en sincronía con la voz en off.",
+  "subtitulos": "Ubicación central inferior, amarillo para enfatizar términos clave."
+ },
+ "color_y_luz": "Tonos cálidos navideños en vídeos originales; contraste alto en gráficos morados con amarillo neón.",
+ "camara_y_transiciones": [
+  "Cortes directos entre vídeo real e infografía",
+  "Banner dinámico fijo superior estilo noticias"
+ ],
+ "efectos": [
+  "Resaltado de texto por palabra",
+  "Anillo de progreso circular con stroke SVG animado"
+ ],
+ "graficos_y_datos": "Infografía central con contador de semanas (25) y mención de la cifra de 2.5 M$ calculada por The Economist.",
+ "sonido": {
+  "voz": "Locución en español clara, entusiasta y con buen ritmo.",
+  "musica": "Villancico instrumental suave de fondo en bajo volumen.",
+  "efectos_sonido": [
+   "No destacan efectos sonoros complejos, prioriza voz"
+  ],
+  "mezcla": "Voz prominente sobre la música de fondo."
+ },
+ "que_lo_hace_premium": [
+  "Uso impecable de jerarquía visual entre el banner de la pregunta y subtítulos",
+  "Gráficos vectoriales limpios integrados a pantalla completa"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Anillo de progreso circular animado",
+   "como_hacerlo_en_codigo": "Usar un SVG `<circle>` manipulando `strokeDashoffset` con `interpolate(frame, [start, end], [maxOffset, 0], { extrapolateLeft: 'clamp' })`."
+  },
+  {
+   "tecnica": "Subtítulos sincronizados por palabra",
+   "como_hacerlo_en_codigo": "Map de palabras con timestamps en un array; renderizar la palabra activa aplicando escala o cambio de color según `frame >= wordStart && frame < wordEnd`."
+  }
+ ],
+ "idea_para_ALIGN": "Analizar las regalías anuales pasivas de una canción o patente famosa usando una gráfica de anillo animada para ilustrar ingresos recurrentes."
+}
