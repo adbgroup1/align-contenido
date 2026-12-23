@@ -1,0 +1,605 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "tomkxGQGz4b1kE0EM722 + U9TSK9KHMlMU2qkeXlQP",
+ "reparto": {
+  "narrador": "tomkxGQGz4b1kE0EM722",
+  "oficinista": "U9TSK9KHMlMU2qkeXlQP"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Esta canción se grabó en mil novecientos noventa y cuatro… y esta semana volvió a cobrar.",
+   "archivo": "hook.mp3",
+   "segundos": 4.754286,
+   "palabras": [
+    {
+     "t": "Esta",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "canción",
+     "inicio": 0.208,
+     "fin": 0.48
+    },
+    {
+     "t": "se",
+     "inicio": 0.533,
+     "fin": 0.64
+    },
+    {
+     "t": "grabó",
+     "inicio": 0.688,
+     "fin": 0.96
+    },
+    {
+     "t": "en",
+     "inicio": 0.987,
+     "fin": 1.04
+    },
+    {
+     "t": "mil",
+     "inicio": 1.08,
+     "fin": 1.2
+    },
+    {
+     "t": "novecientos",
+     "inicio": 1.253,
+     "fin": 1.76
+    },
+    {
+     "t": "noventa",
+     "inicio": 1.813,
+     "fin": 2.16
+    },
+    {
+     "t": "y",
+     "inicio": 2.2,
+     "fin": 2.24
+    },
+    {
+     "t": "cuatro…",
+     "inicio": 2.286,
+     "fin": 2.96
+    },
+    {
+     "t": "y",
+     "inicio": 3,
+     "fin": 3.04
+    },
+    {
+     "t": "esta",
+     "inicio": 3.088,
+     "fin": 3.28
+    },
+    {
+     "t": "semana",
+     "inicio": 3.337,
+     "fin": 3.68
+    },
+    {
+     "t": "volvió",
+     "inicio": 3.74,
+     "fin": 4.08
+    },
+    {
+     "t": "a",
+     "inicio": 4.12,
+     "fin": 4.16
+    },
+    {
+     "t": "cobrar.",
+     "inicio": 4.22,
+     "fin": 4.72
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y no cobra por trabajar. Cobra por existir.",
+   "archivo": "promesa.mp3",
+   "segundos": 2.925714,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "no",
+     "inicio": 0.133,
+     "fin": 0.24
+    },
+    {
+     "t": "cobra",
+     "inicio": 0.32,
+     "fin": 0.56
+    },
+    {
+     "t": "por",
+     "inicio": 0.62,
+     "fin": 0.8
+    },
+    {
+     "t": "trabajar.",
+     "inicio": 0.853,
+     "fin": 1.36
+    },
+    {
+     "t": "Cobra",
+     "inicio": 1.48,
+     "fin": 2.08
+    },
+    {
+     "t": "por",
+     "inicio": 2.12,
+     "fin": 2.24
+    },
+    {
+     "t": "existir.",
+     "inicio": 2.307,
+     "fin": 2.88
+    }
+   ]
+  },
+  {
+   "id": "sueldo",
+   "personaje": "oficinista",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Yo, si falto un día, cobro cero.",
+   "archivo": "sueldo.mp3",
+   "segundos": 2.925714,
+   "palabras": [
+    {
+     "t": "Yo,",
+     "inicio": 0.427,
+     "fin": 0.72
+    },
+    {
+     "t": "si",
+     "inicio": 0.747,
+     "fin": 0.8
+    },
+    {
+     "t": "falto",
+     "inicio": 0.84,
+     "fin": 1.12
+    },
+    {
+     "t": "un",
+     "inicio": 1.147,
+     "fin": 1.2
+    },
+    {
+     "t": "día,",
+     "inicio": 1.28,
+     "fin": 1.6
+    },
+    {
+     "t": "cobro",
+     "inicio": 1.72,
+     "fin": 2.24
+    },
+    {
+     "t": "cero.",
+     "inicio": 2.4,
+     "fin": 2.88
+    }
+   ]
+  },
+  {
+   "id": "cantante",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Es All I Want for Christmas Is You, de Mariah Carey. Y mira lo que hace cada diciembre… sin moverse.",
+   "archivo": "cantante.mp3",
+   "segundos": 6.765714,
+   "palabras": [
+    {
+     "t": "Es",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "All",
+     "inicio": 0.32,
+     "fin": 0.56
+    },
+    {
+     "t": "I",
+     "inicio": 0.6,
+     "fin": 0.64
+    },
+    {
+     "t": "Want",
+     "inicio": 0.688,
+     "fin": 0.88
+    },
+    {
+     "t": "for",
+     "inicio": 0.92,
+     "fin": 1.04
+    },
+    {
+     "t": "Christmas",
+     "inicio": 1.088,
+     "fin": 1.52
+    },
+    {
+     "t": "Is",
+     "inicio": 1.573,
+     "fin": 1.68
+    },
+    {
+     "t": "You,",
+     "inicio": 1.74,
+     "fin": 2.08
+    },
+    {
+     "t": "de",
+     "inicio": 2.133,
+     "fin": 2.24
+    },
+    {
+     "t": "Mariah",
+     "inicio": 2.3,
+     "fin": 2.64
+    },
+    {
+     "t": "Carey.",
+     "inicio": 2.707,
+     "fin": 3.12
+    },
+    {
+     "t": "Y",
+     "inicio": 3.48,
+     "fin": 3.84
+    },
+    {
+     "t": "mira",
+     "inicio": 3.88,
+     "fin": 4.08
+    },
+    {
+     "t": "lo",
+     "inicio": 4.107,
+     "fin": 4.16
+    },
+    {
+     "t": "que",
+     "inicio": 4.2,
+     "fin": 4.32
+    },
+    {
+     "t": "hace",
+     "inicio": 4.368,
+     "fin": 4.56
+    },
+    {
+     "t": "cada",
+     "inicio": 4.608,
+     "fin": 4.8
+    },
+    {
+     "t": "diciembre…",
+     "inicio": 4.864,
+     "fin": 5.84
+    },
+    {
+     "t": "sin",
+     "inicio": 5.9,
+     "fin": 6.08
+    },
+    {
+     "t": "moverse.",
+     "inicio": 6.133,
+     "fin": 6.72
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Se estima que deja entre dos millones y medio y tres millones de dólares al año. Y unos cien millones desde que salió. Por algo que se grabó una sola vez.",
+   "archivo": "wow.mp3",
+   "segundos": 9.090612,
+   "palabras": [
+    {
+     "t": "Se",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "estima",
+     "inicio": 0.12,
+     "fin": 0.48
+    },
+    {
+     "t": "que",
+     "inicio": 0.52,
+     "fin": 0.64
+    },
+    {
+     "t": "deja",
+     "inicio": 0.688,
+     "fin": 0.88
+    },
+    {
+     "t": "entre",
+     "inicio": 0.92,
+     "fin": 1.12
+    },
+    {
+     "t": "dos",
+     "inicio": 1.18,
+     "fin": 1.36
+    },
+    {
+     "t": "millones",
+     "inicio": 1.404,
+     "fin": 1.76
+    },
+    {
+     "t": "y",
+     "inicio": 1.84,
+     "fin": 1.92
+    },
+    {
+     "t": "medio",
+     "inicio": 1.96,
+     "fin": 2.16
+    },
+    {
+     "t": "y",
+     "inicio": 2.24,
+     "fin": 2.32
+    },
+    {
+     "t": "tres",
+     "inicio": 2.368,
+     "fin": 2.56
+    },
+    {
+     "t": "millones",
+     "inicio": 2.604,
+     "fin": 2.96
+    },
+    {
+     "t": "de",
+     "inicio": 3.013,
+     "fin": 3.12
+    },
+    {
+     "t": "dólares",
+     "inicio": 3.173,
+     "fin": 3.52
+    },
+    {
+     "t": "al",
+     "inicio": 3.573,
+     "fin": 3.68
+    },
+    {
+     "t": "año.",
+     "inicio": 3.76,
+     "fin": 4.08
+    },
+    {
+     "t": "Y",
+     "inicio": 4.28,
+     "fin": 4.48
+    },
+    {
+     "t": "unos",
+     "inicio": 4.544,
+     "fin": 4.8
+    },
+    {
+     "t": "cien",
+     "inicio": 4.84,
+     "fin": 5.04
+    },
+    {
+     "t": "millones",
+     "inicio": 5.093,
+     "fin": 5.52
+    },
+    {
+     "t": "desde",
+     "inicio": 5.56,
+     "fin": 5.76
+    },
+    {
+     "t": "que",
+     "inicio": 5.8,
+     "fin": 5.92
+    },
+    {
+     "t": "salió.",
+     "inicio": 5.98,
+     "fin": 6.4
+    },
+    {
+     "t": "Por",
+     "inicio": 6.56,
+     "fin": 7.04
+    },
+    {
+     "t": "algo",
+     "inicio": 7.088,
+     "fin": 7.28
+    },
+    {
+     "t": "que",
+     "inicio": 7.32,
+     "fin": 7.44
+    },
+    {
+     "t": "se",
+     "inicio": 7.467,
+     "fin": 7.52
+    },
+    {
+     "t": "grabó",
+     "inicio": 7.584,
+     "fin": 8.04
+    },
+    {
+     "t": "una",
+     "inicio": 8.09,
+     "fin": 8.24
+    },
+    {
+     "t": "sola",
+     "inicio": 8.304,
+     "fin": 8.56
+    },
+    {
+     "t": "vez.",
+     "inicio": 8.64,
+     "fin": 9.04
+    }
+   ]
+  },
+  {
+   "id": "leccion",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Eso es un activo: se hace una vez y paga sin que estés.",
+   "archivo": "leccion.mp3",
+   "segundos": 3.160816,
+   "palabras": [
+    {
+     "t": "Eso",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "es",
+     "inicio": 0.187,
+     "fin": 0.24
+    },
+    {
+     "t": "un",
+     "inicio": 0.293,
+     "fin": 0.4
+    },
+    {
+     "t": "activo:",
+     "inicio": 0.467,
+     "fin": 0.96
+    },
+    {
+     "t": "se",
+     "inicio": 1.013,
+     "fin": 1.12
+    },
+    {
+     "t": "hace",
+     "inicio": 1.168,
+     "fin": 1.36
+    },
+    {
+     "t": "una",
+     "inicio": 1.4,
+     "fin": 1.52
+    },
+    {
+     "t": "vez",
+     "inicio": 1.58,
+     "fin": 1.76
+    },
+    {
+     "t": "y",
+     "inicio": 1.8,
+     "fin": 1.84
+    },
+    {
+     "t": "paga",
+     "inicio": 1.92,
+     "fin": 2.16
+    },
+    {
+     "t": "sin",
+     "inicio": 2.22,
+     "fin": 2.4
+    },
+    {
+     "t": "que",
+     "inicio": 2.44,
+     "fin": 2.56
+    },
+    {
+     "t": "estés.",
+     "inicio": 2.62,
+     "fin": 3.12
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "oficinista",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Y si le canto a mi jefe?",
+   "archivo": "remate.mp3",
+   "segundos": 2.507755,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0.36,
+     "fin": 0.56
+    },
+    {
+     "t": "si",
+     "inicio": 0.64,
+     "fin": 0.8
+    },
+    {
+     "t": "le",
+     "inicio": 0.827,
+     "fin": 0.88
+    },
+    {
+     "t": "canto",
+     "inicio": 0.96,
+     "fin": 1.28
+    },
+    {
+     "t": "a",
+     "inicio": 1.32,
+     "fin": 1.36
+    },
+    {
+     "t": "mi",
+     "inicio": 1.387,
+     "fin": 1.44
+    },
+    {
+     "t": "jefe?",
+     "inicio": 1.48,
+     "fin": 2.48
+    }
+   ]
+  }
+ ]
+}

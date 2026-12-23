@@ -1,0 +1,16 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "tomkxGQGz4b1kE0EM722",
+  "oficinista": "U9TSK9KHMlMU2qkeXlQP"
+ },
+ "escenas": [
+  { "id": "hook", "texto": "Esta canción se grabó en mil novecientos noventa y cuatro… y esta semana volvió a cobrar." },
+  { "id": "promesa", "texto": "Y no cobra por trabajar. Cobra por existir." },
+  { "id": "sueldo", "personaje": "oficinista", "texto": "[sighs] Yo, si falto un día, cobro cero." },
+  { "id": "cantante", "texto": "Es All I Want for Christmas Is You, de Mariah Carey. Y mira lo que hace cada diciembre… sin moverse." },
+  { "id": "wow", "texto": "Se estima que deja entre dos millones y medio y tres millones de dólares al año. Y unos cien millones desde que salió. Por algo que se grabó una sola vez." },
+  { "id": "leccion", "texto": "Eso es un activo: se hace una vez y paga sin que estés." },
+  { "id": "remate", "personaje": "oficinista", "texto": "[nervous] ¿Y si le canto a mi jefe?" }
+ ]
+}
