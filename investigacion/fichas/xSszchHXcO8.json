@@ -1,0 +1,116 @@
+{
+ "id": "xSszchHXcO8",
+ "url": "https://www.youtube.com/shorts/xSszchHXcO8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El plan más tonto para hacerse rico: pagar con el dinero del siguiente 💸🔁 #historia #datos #shorts",
+ "canal": "Archivo Sterling",
+ "vistas": 18772,
+ "ratio": 97.3,
+ "duracion_s": 63,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / historia económica",
+ "hook": {
+  "texto_y_visual_0_3s": "En 1920, un hombre prometió devolverte tu dinero con un 50% de más en solo 45 días.",
+  "tecnica": "Promesa extrema de dinero fácil con fecha límite exacta y personaje carismático",
+  "por_que_engancha": "Genera curiosidad instantánea combinando cifras imposibles de ignorar ('50% en 45 días') con un formato visual limpio y dinámico."
+ },
+ "segundo_gancho": "En el segundo 21 los banqueros sospechan y la gente hace cola, introduciendo el conflicto principal: ¿es demasiado bueno para ser verdad?",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Oficina bancaria antigua con billetes verdes sobre el mostrador y calendario marcando 45 días",
+   "tecnica_visual": "Zoom in continuo con rotación de cámara y aparición rápida de billetes apilados"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 20,
+   "que_se_ve": "Charles Ponzi bailando, explicación de cupones postales y pizarra escolar con la regla de comprar barato y vender caro",
+   "tecnica_visual": "Gráficos explicativos animados tipo pizarra blanca y transiciones de plano dinámicas"
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 32,
+   "que_se_ve": "Banqueros con chistera enfadados y cola gigante de ciudadanos en la calle invirtiendo sus ahorros",
+   "tecnica_visual": "Paneo lateral simulando profundidad y crecimiento exponencial de la fila"
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 45,
+   "que_se_ve": "Periodista haciendo cuentas en una pizarra y descubrimiento de la estafa con cupones insuficientes",
+   "tecnica_visual": "Ecuaciones matemáticas animadas con bloques y zoom brusco a los datos reales"
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 63,
+   "que_se_ve": "Revelación del mecanismo, cierre de la oficina por la policía, juicio y conclusión final",
+   "tecnica_visual": "Cartel de 'Cerrado' con sello rojo y bucle final conectando con el inicio"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Ritmo extremadamente ágil con cambios de plano constantes y micro-animaciones en cada segundo para evitar el aburrimiento."
+ },
+ "momento_wow": {
+  "segundo": 34,
+  "que_pasa": "La revelación matemática del periodista donde se demuestra que hacían falta 15 millones de cupones que no existían."
+ },
+ "cierre": {
+  "tipo": "reflexión circular / moraleja",
+  "hace_bucle": true,
+  "cta": "ninguna explícita, busca retención pura y repetición"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo cartoon/comic con bordes negros marcados",
+  "animacion": "aparición palabra por palabra con escala y rebote elástico",
+  "subtitulos": "centrados, resaltando en amarillo las palabras clave de dinero y tiempo"
+ },
+ "color_y_luz": "Paleta de colores retro (tonos pastel verdes y marrones tierra) con iluminación cenital suave tipo historieta animada.",
+ "camara_y_transiciones": [
+  "zoom in continuo",
+  "paneo lateral rápido",
+  "cortes secos sincronizados con la voz",
+  "efecto de cámara en movimiento constante"
+ ],
+ "efectos": [
+  "aparición de dinero con rebote",
+  "sellos animados",
+  "tachones rojos en calendarios",
+  "humo y partículas sutiles"
+ ],
+ "graficos_y_datos": "Pizarras escolares animadas con diagramas de flujo simples (Italia -> Boston), ecuaciones matemáticas y gráficos de barras de dinero.",
+ "sonido": {
+  "voz": "narrador dinámico, dicción perfecta y tono intrigante",
+  "musica": "jazz clásico de los años 20 con ritmo de misterio y picaresca",
+  "efectos_sonido": [
+   "whooshes en cada transición",
+   "campanillas de caja registradora",
+   "golpes secos de mazo",
+   "pasos"
+  ],
+  "mezcla": "voces muy altas y claras, efectos de sonido perfectamente sincronizados con las animaciones visuales"
+ },
+ "que_lo_hace_premium": [
+  "personajes personalizados con expresiones muy cuidadas",
+  "transiciones fluidas que simulan un plano secuencia virtual",
+  "sincronización milimétrica entre la voz, los subtítulos y los gráficos flotantes"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado de color",
+   "como_hacerlo_en_codigo": "Usar `useCurrentFrame()` junto con un array de palabras con marcas de tiempo (`fps * timestamp`) para aplicar un `scale` con muelle (`spring`) y cambiar el color de texto a amarillo en la palabra activa."
+  },
+  {
+   "tecnica": "Animación de gráficos y billetes acumulándose en bucle",
+   "como_hacerlo_en_codigo": "Utilizar componentes `<AbsoluteFill>` con transformaciones `translateY` y `spring()` para que los fajos de billetes aparezcan desde abajo con efecto rebote al ritmo de la narración."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de vídeos cortos en Remotion sobre estafas históricas famosas utilizando el mismo estilo de animación 2.5D con personajes carismáticos y pizarras explicativas interactivas.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "ironía («el plan más tonto») + revelación matemática",
+ "estilo_visual": "2.5D con pizarra y personaje carismático (pizarra)",
+ "jerga": "neutro"
+}

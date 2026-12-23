@@ -1,0 +1,115 @@
+{
+ "id": "OwW8R3wwp0A",
+ "url": "https://www.youtube.com/shorts/OwW8R3wwp0A",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Pagaron TODAS sus deudas con un billete FALSO 💸😱 #shorts",
+ "canal": "GutiClips300",
+ "vistas": 15930,
+ "ratio": 23.4,
+ "duracion_s": 60,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / acertijos lógicos",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano general de un pueblo triste con título 'VILLAPEOR' y personajes con deudas",
+  "tecnica": "Presentación de problema universal y tensión inmediata mediante texto grande en pantalla y locución misteriosa",
+  "por_que_engancha": "Introduce una situación relatable de crisis financiera en un formato visual tipo cómic muy dinámico que capta la curiosidad"
+ },
+ "segundo_gancho": "Un forastero misterioso llega con un billete de 100€ al único hotel, cambiando el rumbo de todo el pueblo en cadena",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Plano de Villapeor y habitantes llorando por falta de dinero y deudas cruzadas",
+   "tecnica_visual": "Ilustración estilo cómic con zoom dinámico y rótulos explicativos flotantes"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 15,
+   "que_se_ve": "Llegada del forastero al hotel y depósito del billete de 100 euros",
+   "tecnica_visual": "Primer plano del forastero con sonrisa astuta y billete resaltado con efecto de brillo"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 35,
+   "que_se_ve": "Cadena de pagos: hotel a carnicería, carnicería a granja, granja a taller, taller a bar",
+   "tecnica_visual": "Transiciones rápidas con flechas indicando dirección del flujo de dinero y personajes corriendo"
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 45,
+   "que_se_ve": "El dinero vuelve al hotel, el forastero baja, examina las habitaciones y se marcha con su billete",
+   "tecnica_visual": "Movimientos de cámara verticales siguiendo al forastero por las escaleras"
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 60,
+   "que_se_ve": "Pliegue final del acertijo revelando que el billete era falso y pregunta interactiva a la audiencia",
+   "tecnica_visual": "Texto emergente de '¿FALSO?', animación de billete falso y llamada a la acción en comentarios"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 2.1,
+  "comentario": "Ritmo extremadamente ágil impulsado por la cadena de causa y efecto financiera"
+ },
+ "momento_wow": {
+  "segundo": 52,
+  "que_pasa": "Se revela que el billete de 100€ que circuló por todo el pueblo y saldó todas las deudas era falso"
+ },
+ "cierre": {
+  "tipo": "pregunta abierta con loop narrativo",
+  "hace_bucle": true,
+  "cta": "Dímelo en los comentarios"
+ },
+ "tipografia": {
+  "estilo": "Font estilo cómic negrita, alta legibilidad",
+  "animacion": "Pop-in dinámico palabra por palabra con sincronización exacta al audio",
+  "subtitulos": "Karaoke dinámico con resaltado de color en palabras clave"
+ },
+ "color_y_luz": "Paleta de colores cálidos y terrosos con tonos de cómic vintage, alto contraste en elementos monetarios",
+ "camara_y_transiciones": [
+  "Zooms in y out constantes",
+  "Pans rápidos horizontales siguiendo personajes",
+  "Cortes secos sincronizados con efectos de sonido"
+ ],
+ "efectos": [
+  "Partículas de billetes volando",
+  "Brillos estelares en el dinero",
+  "Sombras de viñeta",
+  "Líneas de velocidad en movimiento"
+ ],
+ "graficos_y_datos": "Billetes flotantes, flechas de dirección de pago, letreros de 'PAGADO' y 'DEBE'",
+ "sonido": {
+  "voz": "Locución masculina enérgica, narrativa, con cambios de tono teatrales",
+  "musica": "Pista instrumental de misterio y comedia rítmica ascendente",
+  "efectos_sonido": [
+   "Whooshes en cada corte",
+   "Sonido de caja registradora",
+   "Pasos corriendo",
+   "Ding de acierto"
+  ],
+  "mezcla": "Voces claras al frente, efectos de sonido punchy sincronizados perfectamente con cada acción visual"
+ },
+ "que_lo_hace_premium": [
+  "Ilustraciones consistentes de alta calidad con expresiones faciales exageradas",
+  "Sincronización milimétrica entre subtítulos, efectos de sonido y animación",
+  "Estructura narrativa perfecta de acertijo financiero que retiene hasta el último segundo"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Flujo de dinero dinámico entre personajes con flechas",
+   "como_hacerlo_en_codigo": "Usar Interpolate y Spring de Remotion para animar coordenadas SVG de líneas curvas con puntos de dinero desplazándose a lo largo del path"
+  },
+  {
+   "tecnica": "Subtitulos tipo karaoke con pop-in por palabra",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con timestamps exactos, aplicando transform scale con useSpring para el efecto de rebote al activarse cada palabra"
+  }
+ ],
+ "idea_para_ALIGN": "Explicar conceptos de liquidez y velocidad del dinero usando esta misma técnica de animación estilo cómic con personajes en bucle",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "cadena de causa y efecto + giro (el billete era falso)",
+ "estilo_visual": "2D cómic con carteles PAGADO/DEBE (pizarra/collage)",
+ "jerga": "neutro-España (€)"
+}

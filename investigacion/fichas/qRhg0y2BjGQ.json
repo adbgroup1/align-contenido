@@ -1,0 +1,77 @@
+{
+ "id": "qRhg0y2BjGQ",
+ "url": "https://www.youtube.com/shorts/qRhg0y2BjGQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Can You Answer This Money Question? 😳💸",
+ "canal": "braebro2",
+ "vistas": 26674,
+ "ratio": 3334.3,
+ "duracion_s": 5,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Imagen de Elon Musk sosteniendo un cartel con 'Do you need money?' y texto superior 'How do you answer this one...!'",
+  "tecnica": "Curiosidad por autoridad + desafío directo",
+  "por_que_engancha": "Combina una figura altamente influyente (Elon Musk) con un reto aparentemente simple pero restrictivo que incita a pensar."
+ },
+ "segundo_gancho": "La reacción de la creadora en la parte inferior con expresión de desconcierto.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Pantalla dividida con imagen fija superior de Elon Musk y video inferior de la creadora reaccionando.",
+   "tecnica_visual": "Split-screen vertical con meme interactivo arriba y reacción abajo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 5,
+  "comentario": "Plano estático continuo con enfoque en el meme y la reacción."
+ },
+ "momento_wow": {
+  "segundo": 0,
+  "que_pasa": "La aparición de la pregunta capciosa de Elon Musk."
+ },
+ "cierre": {
+  "tipo": "pregunta abierta",
+  "hace_bucle": true,
+  "cta": "Well, do you know?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa y legible, combinando texto negro y rojo",
+  "animacion": "Estática en cartel, subtítulos dinámicos abajo",
+  "subtitulos": "No aplica subtitulado de voz, solo texto del post"
+ },
+ "color_y_luz": "Colores vivos en el cartel y tono natural en la reacción",
+ "camara_y_transiciones": [
+  "Sin transiciones por ser plano único"
+ ],
+ "efectos": [
+  "Música ambiental misteriosa y de suspenso"
+ ],
+ "graficos_y_datos": "Imagen meme editada con texto sobrepuesto",
+ "sonido": {
+  "voz": "Música de fondo sin voz en off, solo subtítulos o texto",
+  "musica": "Tono misterioso y enigmático tipo concurso o reto",
+  "efectos_sonido": [],
+  "mezcla": "Música de fondo constante que genera tensión"
+ },
+ "que_lo_hace_premium": [
+  "Uso de un meme de alta calidad con una figura viral",
+  "Estructura clara de desafío que genera comentarios",
+  "Formato split-screen efectivo"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Split-screen con meme superior y componente interactivo abajo",
+   "como_hacerlo_en_codigo": "Usar un contenedor flex column en React con un componente de imagen animada arriba y video o avatar abajo."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video corto en Remotion donde Elon Musk (en gráfico animado) pregunte 'How to grow your first $1000?' con restricciones similares y que el espectador deba adivinar la fórmula financiera en los comentarios.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "pregunta trampa directa a la cámara",
+ "estilo_visual": "meme fijo + reacción (con cara)",
+ "jerga": "inglés"
+}

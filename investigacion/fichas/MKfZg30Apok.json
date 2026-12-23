@@ -1,0 +1,120 @@
+{
+ "id": "MKfZg30Apok",
+ "url": "https://www.youtube.com/shorts/MKfZg30Apok",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El millonario que no podía comprar ni un pan 🍞 ¿Dinero o suerte?",
+ "canal": "Cometa Clips",
+ "vistas": 24099,
+ "ratio": 730.3,
+ "duracion_s": 65,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y mentalidad",
+ "hook": {
+  "texto_y_visual_0_3s": "Una feria de noche, dos amigos frente a una carpa con sacos de oro y frascos de suerte brillante.",
+  "tecnica": "Dilema clásico de cuento fantástico y elección binaria extrema (dinero vs suerte).",
+  "por_que_engancha": "Plantea una fábula visual inmediata que activa la curiosidad sobre qué camino es mejor."
+ },
+ "segundo_gancho": "Aparece una lluvia masiva de monedas doradas volando por el pueblo y acumulándose en una sola casa.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Feria nocturna y dos amigos eligiendo entre saco de oro y frasco de suerte.",
+   "tecnica_visual": "Entorno 3D cartoon, iluminación cálida de feria, personajes estilo monigote expresivos."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 17,
+   "que_se_ve": "Lluvia masiva de monedas de oro cayendo sobre la ciudad y acumulándose en la casa del rico.",
+   "tecnica_visual": "Simulación física masiva de partículas de oro, planos aéreos de la ciudad."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 27,
+   "que_se_ve": "El amigo desafortunado solo encuentra un calcetín; el rico encierra su oro con candados y cuenta sin parar.",
+   "tecnica_visual": "Cámara cenital sobre la habitación del pobre y plano contrapicado con 7 candados."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 40,
+   "que_se_ve": "Manzanas que caen solas al amigo de la suerte; el rico hambriento sale a comprar pan con oro y es rechazado.",
+   "tecnica_visual": "Split visual implícito entre abundancia natural y aislamiento material."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 51,
+   "que_se_ve": "El pueblo comercia por trueque; el rico intenta comprar con sacos de oro pero nadie los acepta.",
+   "tecnica_visual": "Panorámicas de puestos de mercado tradicionales con transacciones simples."
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 65,
+   "que_se_ve": "El rico hambriento en un banco recibe pan de su amigo afortunado; cierre con moraleja.",
+   "tecnica_visual": "Plano medio en banco público al atardecer, reencuentro cálido."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 20,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "Ritmo dinámico propio de cuento narrado con cambios constantes de plano y escala."
+ },
+ "momento_wow": {
+  "segundo": 10,
+  "que_pasa": "Todas las monedas del mundo salen volando simultáneamente de hucha, bolsillos y bancos hacia la casa del rico."
+ },
+ "cierre": {
+  "tipo": "moraleja filosófica",
+  "hace_bucle": true,
+  "cta": "ninguna explícita, se apoya en la reflexión sobre la suerte vs el dinero"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa con bordes oscuros estilo cómic",
+  "animacion": "aparición palabra por palabra con rebote elástico",
+  "subtitulos": "centrados, cortos, resaltando palabras clave en amarillo"
+ },
+ "color_y_luz": "Contraste nocturno de feria con tonos dorados intensos y ambiente medieval cálido.",
+ "camara_y_transiciones": [
+  "Cámara cenital",
+  "Zoom in rápido en decisiones",
+  "Paneos laterales simulando travelling de cine"
+ ],
+ "efectos": [
+  "Partículas de oro dorado volando",
+  "Lluvia realista",
+  "Efectos de brillo en los frascos y monedas"
+ ],
+ "graficos_y_datos": "Ninguno numérico; uso metafórico de sacos y monedas.",
+ "sonido": {
+  "voz": "narrador profesional masculino con tono de cuentacuentos y expresión cuidada",
+  "musica": "orquestal estilo película de animación con misterio y ternura",
+  "efectos_sonido": [
+   "Monedas tintineando",
+   "Truenos suaves",
+   "Rugido de tripa",
+   "Cierre de candados metálicos"
+  ],
+  "mezcla": "voces altas y claras, efectos dinámicos sincronizados con la acción"
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D de alta calidad estilo Pixar/Cartoon network",
+  "Simulaciones físicas complejas de monedas y sacos",
+  "Narrativa impecable con moraleja financiera profunda"
+ ],
+ "nota_calidad_visual_1_10": 9.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Simulación de lluvia de monedas cayendo",
+   "como_hacerlo_en_codigo": "Usar un bucle en Remotion con `useCurrentFrame()` para instanciar 100+ componentes de monedas con posiciones x, y interpoladas mediante físicas de gravedad simuladas con senos y cosenos."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con rebote",
+   "como_hacerlo_en_codigo": "Mapear un array de timestamps de audio para cambiar la escala `spring()` de cada palabra individual en el momento exacto en que se pronuncia."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una fábula animada en 3D sobre 'el coste de oportunidad del ahorro extremo' comparando a alguien que acumula cash bajo el colchón frente a quien invierte en relaciones y experiencias.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "fábula con regla mágica (dinero o suerte) + giro moral",
+ "estilo_visual": "2D cuento con lluvia de monedas (documental)",
+ "jerga": "neutro"
+}

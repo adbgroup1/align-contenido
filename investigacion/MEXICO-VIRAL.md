@@ -156,6 +156,19 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
 - **La línea grosera citable** (OD1QQ6sOfvI, 156 mil, 3,9 % de likes): los comentarios top repiten el remate
   («Resumen: ALV»). Para nosotros, sin groserías fuertes: una línea final corta y citable.
 
+### Aprendido en la ronda del 23 dic, noche (25 fichas, **las 25 vistas por Gemini**)
+- **Las 12 uvas son el tema cómico de la semana** (4 cuentas en 30 días, todas G): el deseo que se repite 12 veces (Nena Glow `9-9z62zRbHA`,
+  **300 mil**: «que mi amiga me preste su suéter»), el pueblo donde quien no se come las uvas **pierde un mes del calendario** (`daTlYC5UVpQ`, r 40),
+  los deseos que se cumplen al pie de la letra (`BDa9l7mjlKg`, r 26) y el pollo mudo de 8 s que no puede con las 12 (`XZSklJIfMBg`, **r 219**).
+  Para ALIGN (28–31 dic): «mis 12 deseos de dinero eran el mismo: que me alcance la quincena», o un contador 1→12 donde cada uva es un cargo.
+- **Contraste regional dentro de México** («cuando visitas a tu amigo de Veracruz en Año Nuevo» y el muñeco del «viejo» en la mesa, Yazyaz
+  `OY3NYIzAe5E`, **191 mil**; «cuetes en México vs EE. UU.», `B6ltenIcFFk`): la tradición rara del otro se ríe sola. En neutro: «así se recibe el
+  año en cada país» con las monedas-bola (RADAR #8). Jerga natural: «cuetes», «truenan», «el viejo».
+- **El familiar interesado** (Tavilos Toons `nyyiEDOY5CE`, 396 mil: solo quiere a la hermana por su dinero): personaje tipo para C, **«el primo que
+  solo llama en diciembre»** (cuando sabe que cobraste el aguinaldo).
+- **La paradoja de cuenta como chiste** (Ezequiel Speak `5Ho3TippWcY`, **442 mil, r 97**: «pagó 1,2 millones por un boleto premiado de 1 millón»
+  → lavado). La gracia está en que la cuenta no cuadra y el espectador se queda para que cuadre. H86.
+
 ### Aprendido en la ronda del 22 dic, noche (25 fichas, **las 25 vistas por Gemini**)
 - **La familia que cobra:** el niño que **le cobra 20 pesos al papá por el chisme** (ROSINANTETV `Mc5jWz_mpdw`, r 251) y la hermana que pide
   cien y al final **le debes tú** (Palito `c1IGgDIhHgg`, 50 mil): el dinero entre familiares como transacción absurda hace reír sin explicar nada.

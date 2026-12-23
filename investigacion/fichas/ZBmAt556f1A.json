@@ -1,0 +1,142 @@
+{
+ "id": "ZBmAt556f1A",
+ "url": "https://www.youtube.com/shorts/ZBmAt556f1A",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Charles Ponzi prometió 50% en 45 días y nunca compró un solo cupón #historia #shorts",
+ "canal": "Antigua Memoria",
+ "vistas": 26655,
+ "ratio": 34.2,
+ "duracion_s": 121,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Titular rojo arriba: PAGABA A LOS VIEJOS CON EL DINERO DE LOS NUEVOS, sobre foto antigua en blanco y negro.",
+  "tecnica": "Curiosidad e impacto financiero con promesa de estafa legendaria",
+  "por_que_engancha": "Genera intriga inmediata al revelar un mecanismo de estafa conocido pero explicado de forma cruda."
+ },
+ "segundo_gancho": "En 1920 un inmigrante italiano robó 20 millones de dólares en solo 8 meses.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "Foto de Charles Ponzi en traje con sombrero, subtítulos dinámicos palabra por palabra.",
+   "tecnica_visual": "Zoom lento en la foto (Ken Burns effect) con subtítulos centrados en color blanco y resaltes en verde."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Primer plano de Ponzi escribiendo, subtítulos centrados.",
+   "tecnica_visual": "Corte dinámico a otra foto de época con zoom in."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 20,
+   "que_se_ve": "Foto policial antigua con número de preso.",
+   "tecnica_visual": "Foto en blanco y negro con efecto de grano y subtítulos."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 30,
+   "que_se_ve": "Portada de libro biográfico sobre Ponzi.",
+   "tecnica_visual": "Movimiento panorámico vertical sobre la portada."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 36,
+   "que_se_ve": "Pantalla negra con texto grande sobre el 50% de retorno.",
+   "tecnica_visual": "Texto minimalista blanco sobre fondo negro puro."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 47,
+   "que_se_ve": "Ponzi sonriendo con abrigo largo.",
+   "tecnica_visual": "Zoom in continuo con transiciones de corte rápido."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 59,
+   "que_se_ve": "Ponzi con puro y traje elegante.",
+   "tecnica_visual": "Foto fija con subtítulos resaltados."
+  },
+  {
+   "desde_s": 59,
+   "hasta_s": 110,
+   "que_se_ve": "Gráfico de pirámide invertida explicativo con monigotes.",
+   "tecnica_visual": "Animación esquemática de pirámide tipo esquema Ponzi con flechas de dinero."
+  },
+  {
+   "desde_s": 110,
+   "hasta_s": 140,
+   "que_se_ve": "Foto del periodista Clarence Barron y recortes de periódico antiguo.",
+   "tecnica_visual": "Recorte de periódico con zoom y marcas de resaltado rojo."
+  },
+  {
+   "desde_s": 140,
+   "hasta_s": 181,
+   "que_se_ve": "Foto de Bernard Madoff al final.",
+   "tecnica_visual": "Transición a la actualidad con foto de Madoff y banner rojo inferior."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 35,
+  "segundos_por_plano_medio": 3.4,
+  "comentario": "Ritmo muy ágil, cortes cada 2-4 segundos con subtítulos dinámicos constantes para mantener la atención."
+ },
+ "momento_wow": {
+  "segundo": 121,
+  "que_pasa": "Revelación de que solo existían 27.000 cupones en todo el mundo cuando necesitaba 160 millones."
+ },
+ "cierre": {
+  "tipo": "reflexión histórica",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito, cierre conectando el pasado con Bernie Madoff en Wall Street."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de alta legibilidad (estilo Montserrat o Arial Black)",
+  "animacion": "Aparición palabra por palabra con escala y cambio de color dinámico",
+  "subtitulos": "Centrados, de 2 a 4 palabras visibles simultáneamente"
+ },
+ "color_y_luz": "Predominio de blanco y negro en archivos históricos con acentos en rojo brillante para llamadas de atención.",
+ "camara_y_transiciones": [
+  "Zoom in / Zoom out digital (Ken Burns)",
+  "Cortes directos al ritmo de la voz",
+  "Paneos verticales suaves"
+ ],
+ "efectos": [
+  "Grano de película antigua",
+  "Efecto de vibración en momentos clave",
+  "Resaltado tipográfico"
+ ],
+ "graficos_y_datos": "Esquema piramidal animado en blanco sobre fondo negro para explicar la estafa piramidal.",
+ "sonido": {
+  "voz": "Locución masculina profunda, tono narrativo documental, dicción perfecta y ritmo acelerado",
+  "musica": "Música de suspense y misterio con pulso constante de baja frecuencia",
+  "efectos_sonido": [
+   "Whooshes en cada cambio de plano",
+   "Golpes secos (hits) en datos clave"
+  ],
+  "mezcla": "Voz alta y clara por encima de la música de fondo, efectos de sonido integrados en los cortes"
+ },
+ "que_lo_hace_premium": [
+  "Uso impecable de material de archivo histórico restaurado",
+  "Sincronización perfecta entre subtítulos y locución",
+  "Estructura narrativa de true-crime financiero"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con zoom",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() sincronizado con un array de timestamps de palabras, aplicando transform: scale() interpolado con spring() al aparecer cada palabra."
+  },
+  {
+   "tecnica": "Efecto Ken Burns en fotos estáticas",
+   "como_hacerlo_en_codigo": "Aplicar interpolate() en las propiedades scale (de 1 a 1.15) y translate para simular cámara en movimiento sobre imágenes planas."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo explicativo en Remotion usando una pirámide interactiva animada con SVG y partículas de dinero fluyendo entre los niveles para ilustrar visualmente el flujo de caja de un esquema Ponzi.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "ninguno (historia real con la cifra imposible)",
+ "estilo_visual": "fotos antiguas + titular rojo arriba (documental/noticiero)",
+ "jerga": "neutro"
+}

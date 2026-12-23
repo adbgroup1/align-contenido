@@ -1,0 +1,104 @@
+{
+ "id": "OY3NYIzAe5E",
+ "url": "https://www.youtube.com/shorts/OY3NYIzAe5E",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "VERACRUZ EN AÑO NUEVO #shorts #shortsviral #mexico #comedia #humor",
+ "canal": "Yazyaz",
+ "vistas": 191039,
+ "ratio": 5.2,
+ "duracion_s": 58,
+ "formato": "otro",
+ "nicho": "Finanzas personales / Humor de tradiciones",
+ "hook": {
+  "texto_y_visual_0_3s": "Una chica repartiendo uvas con alegría y texto en pantalla: 'Cuando visitas a tu amigo de Veracruz para Año Nuevo'",
+  "tecnica": "Curiosidad por contraste cultural y contraste gestual",
+  "por_que_engancha": "Genera intriga sobre qué pasará al celebrar en Veracruz de forma diferente a lo habitual."
+ },
+ "segundo_gancho": "Aparición repentina de un muñeco viejo de tamaño real sentado en la mesa que asusta a la protagonista.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Chica repartiendo uvas en vasos de cristal.",
+   "tecnica_visual": "Plano medio con texto superior estático"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 24,
+   "que_se_ve": "Interacción cómica descubriendo al muñeco viejo sentado.",
+   "tecnica_visual": "Cortes rápidos de reacción"
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 42,
+   "que_se_ve": "Disfraces y baile tradicional con máscaras.",
+   "tecnica_visual": "Cambios de vestuario rápidos en salto de corte"
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 58,
+   "que_se_ve": "Imágenes de archivo de la tradición en Veracruz y mensaje final.",
+   "tecnica_visual": "Collage de fotos con texto explicativo"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "Dinámico con cambios de plano rápidos para mantener la atención en el sketch cómico."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "La protagonista descubre con susto al muñeco antropomórfico sentado como un invitado más."
+ },
+ "cierre": {
+  "tipo": "Pregunta interactiva para la audiencia",
+  "hace_bucle": false,
+  "cta": "¿Ya conocía esta tradición?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold blanca con borde negro",
+  "animacion": "Aparición instantánea sincronizada con el habla",
+  "subtitulos": "Quemados en el vídeo en la parte superior"
+ },
+ "color_y_luz": "Luz natural de interiores, colores vivos en la ropa y contraste alto.",
+ "camara_y_transiciones": [
+  "Cortes secos (Jump cuts)",
+  "Plano fijo en trípode"
+ ],
+ "efectos": [
+  "Efectos de sonido de impacto cómico",
+  "Música regional alegre de fondo"
+ ],
+ "graficos_y_datos": "Texto superior fijo explicativo al inicio y fotos de archivo al final.",
+ "sonido": {
+  "voz": "Diálogo actuado dinámico y expresivo",
+  "musica": "Música instrumental regional alegre",
+  "efectos_sonido": [
+   "Golpes secos",
+   "Gritos cómicos"
+  ],
+  "mezcla": "Voces claras por encima de la música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Interpretación actoral divertida y natural",
+  "Edición de ritmo rápido adaptada a Reels/TikTok",
+  "Uso inteligente de material de archivo para explicar contexto"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto superior dinámico con borde",
+   "como_hacerlo_en_codigo": "Usar un componente AbsoluteFill de Remotion con estilo de fuente bold, textShadow o stroke simulado con CSS y animación de opacidad inicial."
+  },
+  {
+   "tecnica": "Collage dinámico de fotos de archivo",
+   "como_hacerlo_en_codigo": "Componer múltiples elementos de imagen con rotación ligera usando transform: rotate() y animando su aparición escalonada con spring()."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en Remotion simulando 'presupuestos de Año Nuevo' con elementos financieros que aparecen y desaparecen al ritmo de un sketch similar.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "contraste cultural regional (la tradición rara del amigo de Veracruz) + susto",
+ "estilo_visual": "sketch con muñecos/actores, texto arriba (otro)",
+ "jerga": "mexicana natural («cuetes», Veracruz, el «viejo» de Año Nuevo)"
+}

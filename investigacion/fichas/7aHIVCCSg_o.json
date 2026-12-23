@@ -1,0 +1,121 @@
+{
+ "id": "7aHIVCCSg_o",
+ "url": "https://www.youtube.com/shorts/7aHIVCCSg_o",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El PONZI del 10 % al mes: el CASO de Doña Branca",
+ "canal": "Siguiendo el Dinero",
+ "vistas": 4870,
+ "ratio": 78.5,
+ "duracion_s": 57,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / historia económica",
+ "hook": {
+  "texto_y_visual_0_3s": "Una abuela de Lisboa pagaba un 10% al mes sin ganarlo en ningún negocio",
+  "tecnica": "promesa de beneficio imposible + dato contraintuitivo rápido",
+  "por_que_engancha": "Genera curiosidad inmediata al plantear un esquema que contradice las leyes financieras normales."
+ },
+ "segundo_gancho": "Pero espera, ¿de dónde sale ese 10%?",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Abuela con banda amarilla en su despacho con libro de contabilidad abierto.",
+   "tecnica_visual": "Personaje en 2D animado estilo vectorial, zoom lento de acercamiento."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 14,
+   "que_se_ve": "Cola de personas con fajos de billetes frente a la tienda D. Branca.",
+   "tecnica_visual": "Plano general dinámico, transición de paneo rápido hacia la derecha."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 22,
+   "que_se_ve": "Hombre de negocios contento reinvirtiendo fajos de billetes apilados.",
+   "tecnica_visual": "Cambios de plano dinámicos, efectos de brillo de dinero en los ojos."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 30,
+   "que_se_ve": "La abuela abre más oficinas y sacos de billetes rebosando en armarios.",
+   "tecnica_visual": "Animación de elementos cayendo y armarios abriéndose de golpe."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 44,
+   "que_se_ve": "Metáfora visual de la bañera sin tapón explicando el esquema Ponzi.",
+   "tecnica_visual": "Animación 3D/2D isométrica de una bañera llenándose con grifo y desagüe."
+  },
+  {
+   "desde_s": 44,
+   "hasta_s": 57,
+   "que_se_ve": "Aviso oficial en televisión, cierre del grifo, la bañera se vacía y el inversor llora.",
+   "tecnica_visual": "Corte dramático a pantalla roja de aviso, cambio tonal a colores fríos y tristes."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.1,
+  "comentario": "Ritmo extremadamente ágil, sin tiempos muertos, cada frase introduce un elemento visual nuevo."
+ },
+ "momento_wow": {
+  "segundo": 40,
+  "que_pasa": "La metáfora visual de la bañera sin tapón para explicar de forma clarísima el funcionamiento del esquema Ponzi."
+ },
+ "cierre": {
+  "tipo": "moraleja final con caída dramática de inversión",
+  "hace_bucle": false,
+  "cta": "ninguna explícita al final, se centra en la conclusión de la historia"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo meme/reels con borde negro",
+  "animacion": "aparición palabra por palabra sincronizada con la voz",
+  "subtitulos": "dinámicos, centrados, con palabras clave resaltadas en amarillo"
+ },
+ "color_y_luz": "Paleta cálida y saturada al inicio (tonos amarillos y rosas) que vira a azules fríos y oscuros en el desenlace.",
+ "camara_y_transiciones": [
+  "zooms in continuos",
+  "paneos rápidos laterales",
+  "cortes secos al ritmo de la voz"
+ ],
+ "efectos": [
+  "brillos de dinero",
+  "signos de interrogación flotantes",
+  "lágrimas animadas",
+  "partículas de billetes volando"
+ ],
+ "graficos_y_datos": "Uso de gráficos de barras simples y calculadoras flotantes para ilustrar rendimientos.",
+ "sonido": {
+  "voz": "narrador masculino con tono enérgico, cercano y narrativo",
+  "musica": "beat de misterio y estafa con ritmo constante y juguetón",
+  "efectos_sonido": [
+   "quiebres de monedas",
+   "zumbidos de caja registradora",
+   "efectos de agua",
+   "disonancias dramáticas"
+  ],
+  "mezcla": "voces muy altas y claras, efectos de sonido muy presentes en los puntos de énfasis"
+ },
+ "que_lo_hace_premium": [
+  "guion narrativo impecable con estructura de suspense",
+  "metáforas visuales físicas muy potentes (la bañera)",
+  "consistencia total en el estilo de dibujo vectorial"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Metáfora visual de la bañera animada",
+   "como_hacerlo_en_codigo": "Usar componentes SVG anidados con interpolaciones de `interpolate()` para simular el nivel del agua según una variable de entrada del esquema Ponzi."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo y aplicar `useCurrentFrame()` para cambiar el color y escala de la palabra activa."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un Short animado explicando cómo identificar estafas piramidales utilizando la misma metáfora de la bañera pero aplicada a las criptomonedas actuales.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "ninguno; pregunta «¿de dónde sale ese 10 %?» como segundo gancho",
+ "estilo_visual": "2D con metáfora física (la bañera sin tapón) (pizarra)",
+ "jerga": "neutro-España"
+}

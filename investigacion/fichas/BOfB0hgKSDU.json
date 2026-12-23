@@ -1,0 +1,120 @@
+{
+ "id": "BOfB0hgKSDU",
+ "url": "https://www.youtube.com/shorts/BOfB0hgKSDU",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "He Ate Cold Beans for 3 Years. Then He Bought the Rig #shorts",
+ "canal": "Small Change",
+ "vistas": 48561,
+ "ratio": 1033.2,
+ "duracion_s": 216,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y ahorro",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje comiendo frijoles fríos de una lata y subtítulo resaltado sobre el apodo.",
+  "tecnica": "Curiosidad por personaje excéntrico y contraste social inicial",
+  "por_que_engancha": "Genera intriga inmediata sobre por qué alguien con buen sueldo vive de manera tan austera frente a sus compañeros ostentosos."
+ },
+ "segundo_gancho": "La caída del precio del petróleo que arruina a los fanfarrones y premia al ahorrador.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "Presentación del protagonista comiendo frijoles y la burla de sus compañeros en la plataforma petrolera.",
+   "tecnica_visual": "Personajes 3D minimalistas con expresiones exageradas y zooms rápidos."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 37,
+   "que_se_ve": "Contexto de West Texas en 2012, salarios altos, gasto desmedido en camionetas y yates, y contraste con el protagonista.",
+   "tecnica_visual": "Panorámicas cenitales 3D, gráficos de precios verdes flotantes y comparativa de estilo de vida."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 65,
+   "que_se_ve": "Apodo 'Beans', burlas recurrentes, depósito sistemático de sueldos y acumulación de ahorros mientras los demás se endeudan.",
+   "tecnica_visual": "Primeros planos de carteles de ahorros y préstamos bancarios exagerados."
+  },
+  {
+   "desde_s": 65,
+   "hasta_s": 135,
+   "que_se_ve": "Caída del precio del petróleo por exceso de oferta, reuniones en Viena, pánico financiero y quiebras masivas.",
+   "tecnica_visual": "Gráficos de precios que cambian de color verde a rojo, barras de producción comparativas y subastas."
+  },
+  {
+   "desde_s": 135,
+   "hasta_s": 180,
+   "que_se_ve": "Despidos masivos, embargo de camiones, subasta de plataformas y Beans comprando su propia plataforma con efectivo.",
+   "tecnica_visual": "Transiciones fluidas entre subasta y compra, carteles de liquidación y planos contrapicados de poder."
+  },
+  {
+   "desde_s": 180,
+   "hasta_s": 216,
+   "que_se_ve": "El rebote del petróleo, la desesperación del antiguo jefe Duke pidiendo trabajo y el remate final.",
+   "tecnica_visual": "Plano final cerrando el círculo narrativo con la lata de frijoles."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 48,
+  "segundos_por_plano_medio": 4.5,
+  "comentario": "Ritmo dinámico adaptado a narrativa tipo storytelling con aceleraciones en momentos de crisis financiera."
+ },
+ "momento_wow": {
+  "segundo": 145,
+  "que_pasa": "Beans aparece sentado en la primera fila de la subasta con fajos de billetes en efectivo mientras todos pierden todo."
+ },
+ "cierre": {
+  "tipo": "moraleja circular",
+  "hace_bucle": true,
+  "cta": "Sin llamada a la acción explícita, cierre basado en la lección moral."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con bordes negros marcados estilo meme financiero",
+  "animacion": "Pop-in dinámico palabra por palabra con resaltado en amarillo",
+  "subtitulos": "Inferiores centrados, máximo 4 palabras por línea"
+ },
+ "color_y_luz": "Paleta cálida desértica (tonos ocres, naranjas y marrones) con contraste en carteles financieros (verde/rojo).",
+ "camara_y_transiciones": [
+  "Zooms in/out continuos para enfatizar emociones",
+  "Paneos laterales rápidos entre personajes",
+  "Cortes directos al ritmo de la música"
+ ],
+ "efectos": [
+  "Partículas de polvo en el desierto",
+  "Fuegos artificiales estilizados",
+  "Burbujas de texto emergentes"
+ ],
+ "graficos_y_datos": "Carteles de precios de petróleo en estilo luminoso LED y gráficos de barras tridimensionales comparativos.",
+ "sonido": {
+  "voz": "Narrador masculino enérgico, tono documental dramático y entretenido",
+  "musica": "Beat de fondo tipo lo-fi/hip-hop instrumental con tensión ascendente",
+  "efectos_sonido": [
+   "Ding de caja registradora",
+   "Golpes de mazo de subasta",
+   "Sonido de monedas y billetes",
+   "Efectos de transición woosh"
+  ],
+  "mezcla": "Voces claras al 100%, efectos sutiles integrados y música en segundo plano equilibrada"
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D consistente de personajes con estilo cartoon reconocible",
+  "Metáforas visuales claras para conceptos macroeconómicos complejos",
+  "Estructura narrativa de 'arco de redención y venganza financiera'"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico de barras 3D animado con datos económicos",
+   "como_hacerlo_en_codigo": "Usar componentes HTML/SVG tridimensionales con interpolación `interpolate()` de Remotion para escalar la altura de las barras según el año y añadir etiquetas con resplandor."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos con palabra resaltada en amarillo",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo usando `useCurrentFrame()`, aplicando estilo condicional `color: word.highlight ? 'yellow' : 'white'` y animación de escala `spring()`."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en código sobre cómo el estilo de vida inflado destruye patrimonios durante las recesiones, usando el caso de estudio de la burbuja petrolera de Texas con gráficos interactivos generados en tiempo real.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "el burlado que gana (fábula del austero)",
+ "estilo_visual": "2D storytelling con apodo en subtítulo (documental)",
+ "jerga": "inglés"
+}

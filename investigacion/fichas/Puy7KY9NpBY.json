@@ -1,0 +1,107 @@
+{
+ "id": "Puy7KY9NpBY",
+ "url": "https://www.youtube.com/shorts/Puy7KY9NpBY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Un mendigo pagó en efectivo la casa más cara del pueblo… con 40 sacos 💰",
+ "canal": "ToonData",
+ "vistas": 24614,
+ "ratio": 74.8,
+ "duracion_s": 63,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Un mendigo pagó en efectivo la casa más cara del pueblo con 40 sacos.",
+  "tecnica": "contraste social extremo + misterio numérico",
+  "por_que_engancha": "Genera curiosidad inmediata sobre cómo un mendigo consigue tantísimo dinero físico."
+ },
+ "segundo_gancho": "Y lo más raro no era eso: rechazaba los billetes y solo quería monedas de cobre pequeñas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Mendigo comprando una mansión al notario con sacos.",
+   "tecnica_visual": "animación 2D plana con profundidad 3D ligera"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 23,
+   "que_se_ve": "Mendigo rechazando billetes en la puerta de la iglesia y aceptando solo monedas de cobre.",
+   "tecnica_visual": "zoom in rápido y expresiones exageradas de los personajes"
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 39,
+   "que_se_ve": "Mendigo fundiendo monedas en un horno por la noche y titular del periódico local.",
+   "tecnica_visual": "iluminación cálida de fuego y plano cenital de monedas"
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 63,
+   "que_se_ve": "Explicación del valor del cobre, revelación de los 40 sacos de lingotes y aparición de otro mendigo.",
+   "tecnica_visual": "pizarra explicativa con iconos y gráfico simple"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Ritmo ágil impulsado por la voz en off y constantes cambios de plano narrativos."
+ },
+ "momento_wow": {
+  "segundo": 51,
+  "que_pasa": "Se revela que los 40 sacos no eran de monedas, sino de lingotes de cobre puro tras la subida de precio."
+ },
+ "cierre": {
+  "tipo": "cliffhanger / moraleja circular",
+  "hace_bucle": true,
+  "cta": "ninguna explícita, abre paso a la repetición del vídeo"
+ },
+ "tipografia": {
+  "estilo": "fuente gruesa tipo comic con borde negro y sombra",
+  "animacion": "aparición palabra por palabra con resaltado en color amarillo",
+  "subtitulos": "centrados, cortos y dinámicos"
+ },
+ "color_y_luz": "paleta cálida y saturada, contrastes marcados entre escenas de día y de noche con fuego",
+ "camara_y_transiciones": [
+  "zoom in constante",
+  "panorámicas verticales rápidas",
+  "cortes directos sin transiciones complejas"
+ ],
+ "efectos": [
+  "fuego parpadeante",
+  "sombras dinámicas",
+  "partículas de calor"
+ ],
+ "graficos_y_datos": "pizarras sencillas con equivalencias de moneda y titulares de periódico animados",
+ "sonido": {
+  "voz": "narrador dinámico, tono misterioso y narrativo",
+  "musica": "música de intriga y misterio con ritmo constante",
+  "efectos_sonido": [
+   "clinking de monedas",
+   "fuego rugiendo",
+   "puertas abriéndose"
+  ],
+  "mezcla": "voces muy altas, efectos presentes y música de fondo equilibrada"
+ },
+ "que_lo_hace_premium": [
+  "personajes animados con personalidad y expresiones faciales claras",
+  "diseño de escenarios detallados en 3D estilizado",
+  "sincronización perfecta entre subtítulos y locución"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con color de énfasis",
+   "como_hacerlo_en_codigo": "Usar un componente de React que lea un array de palabras con timestamps y aplique scale/color al elemento activo usando spring()"
+  },
+  {
+   "tecnica": "Pizarra matemática animada",
+   "como_hacerlo_en_codigo": "Crear un contenedor SVG con texto y líneas animadas mediante strokeDashoffset y transiciones CSS/Remotion interpolate"
+  }
+ ],
+ "idea_para_ALIGN": "Crear una historia animada sobre cómo una pequeña decisión de ahorro o inversión diaria supera a un golpe de suerte a largo plazo.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "misterio con revelación (no eran monedas: era cobre)",
+ "estilo_visual": "2D cuento de pueblo (documental)",
+ "jerga": "neutro"
+}

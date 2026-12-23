@@ -1,0 +1,114 @@
+{
+ "id": "fDlV0DmrDv8",
+ "url": "https://www.youtube.com/shorts/fDlV0DmrDv8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Un millón al día, pero cada día olvidas a alguien",
+ "canal": "Así Fue Todo",
+ "vistas": 20239,
+ "ratio": 578.3,
+ "duracion_s": 58,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / dilemas morales",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje animado sobre una pila de billetes con texto 'Te dan un millón de dólares cada día'",
+  "tecnica": "Dinero cayendo y gancho numérico extremo inmediato",
+  "por_que_engancha": "Plantea un dilema hipotético irresistible combinando riqueza masiva y pérdida progresiva"
+ },
+ "segundo_gancho": "El incremento exponencial del dinero ('$7 millones', '$30 millones', etc.) que fuerza al espectador a seguir viendo para saber el límite",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Dinero cayendo y personaje recibiendo $1 millón diario",
+   "tecnica_visual": "Zoom in rápido, partículas cayendo"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 10,
+   "que_se_ve": "Se borran fotos de personas y un vecino desaparece",
+   "tecnica_visual": "Efecto de polvo y desaparición translúcida"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 25,
+   "que_se_ve": "Casa con piscina, aumento de dinero y reencuentro con amigo de la infancia que ya no recuerda",
+   "tecnica_visual": "Transiciones laterales y aparición de fotos polaroid"
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 42,
+   "que_se_ve": "Isla privada, fiesta enorme y llegada de una señora mayor en la noche",
+   "tecnica_visual": "Iluminación nocturna, lluvia animada"
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 58,
+   "que_se_ve": "El protagonista mira la foto de su madre de infancia, no siente nada y se queda sin nadie",
+   "tecnica_visual": "Desvanecimiento del personaje en la foto, pantalla final de cierre"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "Ritmo muy ágil pero con pausas dramáticas efectivas en los giros argumentales"
+ },
+ "momento_wow": {
+  "segundo": 49,
+  "que_pasa": "La foto de su propia madre de infancia se desvanece porque ya ha olvidado por completo quién era"
+ },
+ "cierre": {
+  "tipo": "pregunta abierta reflexiva",
+  "hace_bucle": false,
+  "cta": "¿En qué día habrías parado?"
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif estilo cartoon con bordes oscuros",
+  "animacion": "Pop-in palabra por palabra con resaltado en amarillo",
+  "subtitulos": "Dinámicos, centrados, de alto contraste"
+ },
+ "color_y_luz": "Paleta vibrante al inicio que se vuelve fría y sobria hacia el final dramático",
+ "camara_y_transiciones": [
+  "Zooms in/out dinámicos",
+  "Panned horizontales rápidos",
+  "Cortes directos sincronizados con la voz"
+ ],
+ "efectos": [
+  "Billetes flotantes animados",
+  "Efecto de desintegración en polvo",
+  "Lluvia animada"
+ ],
+ "graficos_y_datos": "Contador de días y dinero acumulado superior siempre visible estilo HUD de videojuego",
+ "sonido": {
+  "voz": "Narración en off masculina profunda, seria y narrativa",
+  "musica": "Loop de misterio y tensión estilo lo-fi dramático con crescendo",
+  "efectos_sonido": [
+   "Whooshes de transición",
+   "Sonido de caja registradora / dinero",
+   "Efectos de polvo / desaparición",
+   "Lluvia"
+  ],
+  "mezcla": "Voces y efectos de sonido muy frontales, música en segundo plano equilibrada"
+ },
+ "que_lo_hace_premium": [
+  "Animaciones 2D vectoriales consistentes y expresivas",
+  "Evolución visual clara del personaje y su entorno según el día",
+  "Diseño sonoro detallado para cada micro-acción"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de dinero animado y sincronizado con días",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame combinado con interpolaciones lineales para escalar la cifra de dinero dinámicamente cada segundo."
+  },
+  {
+   "tecnica": "Efecto de desintegración de personajes",
+   "como_hacerlo_en_codigo": "Aplicar filtros SVG o máscaras de opacidad progresiva con partículas CSS/Canvas flotando al desaparecer un elemento."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo donde un inversor gane dinero infinito pero cada dólar signifique perder un año de vida o un recuerdo clave.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "trato con letra pequeña: contador de dinero que sube contra algo que se pierde",
+ "estilo_visual": "2D personaje sobre billetes, contador que sube (documental)",
+ "jerga": "neutro"
+}

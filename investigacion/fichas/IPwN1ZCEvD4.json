@@ -1,0 +1,122 @@
+{
+ "0": {
+  "duracion_s": 165,
+  "formato": "motion sin cara",
+  "nicho": "Educación financiera / Finanzas personales",
+  "hook": {
+   "texto_y_visual_0_3s": "El gobierno entrega $10,000 a tres familias pobres sobre un edificio gubernamental animado.",
+   "tecnica": "Experimento social hipotético con premisa de alto impacto.",
+   "por_que_engancha": "Genera curiosidad inmediata al plantear un mismo punto de partida con resultados opuestos."
+  },
+  "segundo_gancho": "Presenta el resultado a 5 años: un pobre, un clase media y un millonario, formulando la duda de cómo ocurrió.",
+  "escenas": [
+   {
+    "desde_s": 0,
+    "hasta_s": 18,
+    "que_se_ve": "Premisa inicial y comparación de los 3 destinos tras 5 años.",
+    "tecnica_visual": "Split de 3 columnas con tarjetas de estado social."
+   },
+   {
+    "desde_s": 18,
+    "hasta_s": 44,
+    "que_se_ve": "Caso 1 (Michael): Gasta los $10,000 en pasivos, teléfono y lujos hasta quedar sin nada.",
+    "tecnica_visual": "Contador decreciente de dinero y aparición de ítems de consumo."
+   },
+   {
+    "desde_s": 44,
+    "hasta_s": 111,
+    "que_se_ve": "Caso 2 (David): Invierte en un puesto ambulante de comida y logra estabilidad.",
+    "tecnica_visual": "Mecanismo de progreso tipo juego (Level up / Reinvest)."
+   },
+   {
+    "desde_s": 111,
+    "hasta_s": 204,
+    "que_se_ve": "Caso 3 (James): Diversifica en granja y autolavado, escala a 100+ empleados y se hace millonario.",
+    "tecnica_visual": "Multiplicación de elementos visuales (granjas, empleados, ingresos)."
+   },
+   {
+    "desde_s": 204,
+    "hasta_s": 225,
+    "que_se_ve": "Plot Twist: Michael pide trabajo en la empresa de James.",
+    "tecnica_visual": "Banner promocional de giro dramático y reunión de personajes."
+   },
+   {
+    "desde_s": 225,
+    "hasta_s": 165,
+    "que_se_ve": "Gráfico de líneas 'Wealth Over Time' y conclusión reflexiva.",
+    "tecnica_visual": "Gráfico de ejes X/Y animado con iconos de personajes."
+   }
+  ],
+  "ritmo": {
+   "cortes_totales": 42,
+   "segundos_por_plano_medio": 3.9,
+   "comentario": "Narración fluida en 3 actos bien delimitados con ritmo constante de revelación visual."
+  },
+  "momento_wow": {
+   "segundo": 125,
+   "que_pasa": "Cartel de 'PLOT TWIST!' revelando que el primer sujeto termina pidiendo empleo al tercero."
+  },
+  "cierre": {
+   "tipo": "Moraleja educativa con reflexión sobre el futuro.",
+   "hace_bucle": false,
+   "cta": "Sin CTA explícito."
+  },
+  "tipografía": {
+   "estilo": "Sans-serif bold redondeada tipo videojuego/casual.",
+   "animacion": "Pop-in palabra por palabra con resaltado amarillo/blanco.",
+   "subtitulos": "Subtítulos centrados en zona inferior con fondo o trazo oscuro."
+  },
+  "color_y_luz": "Paleta vectorial saturada, luminosa y limpia con fondos pastel para maximizar legibilidad.",
+  "camara_y_transiciones": [
+   "Desplazamiento lateral (pan left/right)",
+   "Cortes directos por escena",
+   "Transiciones de subida/bajada de tarjetas"
+  ],
+  "efectos": [
+   "Partículas de brillo/estrellas",
+   "Lluvia animada sobre personajes",
+   "Contadores numéricos en tiempo real"
+  ],
+  "graficos_y_datos": "Indicadores UI de dinero, tarjetas de estatus social, barras de progreso y gráfico final de líneas.",
+  "sonido": {
+   "voz": "Voz en inglés masculina enérgica, clara y con tono de storytelling.",
+   "musica": "Background instrumental alegre tipo juego de simulación/construcción.",
+   "efectos_sonido": [
+    "Swoosh de transición",
+    "Chime/Coin de dinero",
+    "Pop de aparición",
+    "Trueno/Lluvia"
+   ],
+   "mezcla": "Voz prominente al frente con música ligera y SFX puntuales marcando eventos visuales."
+  },
+  "que_lo_hace_premium": [
+   "Diseño de personajes e iconografía coherente tipo juego de estrategia.",
+   "Uso efectivo de interfaces gráficas (UI) para resumir conceptos financieros.",
+   "Estructura narrativa sólida con curva de contraste y giro dramático."
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+   {
+    "tecnica": "Contador decreciente/creciente de dinero",
+    "como_hacerlo_en_codigo": "Utilizar `interpolate` de Remotion mapeando `frame` a un rango numérico y formateando con `Intl.NumberFormat`."
+   },
+   {
+    "tecnica": "Gráfico de líneas animado ('Wealth over time')",
+    "como_hacerlo_en_codigo": "Animar la propiedad `strokeDashoffset` de un elemento `<path>` en SVG usando `spring` de Remotion."
+   }
+  ],
+  "idea_para_ALIGN": "Explicar cómo 3 personas gastan un aumento de sueldo de $1,000: consumo pasivo, ahorro tradicional e inversión en activos digitalizables."
+ },
+ "id": "IPwN1ZCEvD4",
+ "url": "https://www.youtube.com/shorts/IPwN1ZCEvD4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Same $10,000, Three Different Lives: What Made the Difference? #shorts",
+ "canal": "Sonju Sir",
+ "vistas": 367600,
+ "ratio": 436.1,
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "tres destinos con el mismo punto de partida + plot twist",
+ "estilo_visual": "2D vectorial saturado, split de 3 columnas + gráfica final (split/grafica)",
+ "jerga": "inglés"
+}

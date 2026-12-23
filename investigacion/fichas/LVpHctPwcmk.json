@@ -1,0 +1,143 @@
+{
+ "id": "LVpHctPwcmk",
+ "url": "https://www.youtube.com/shorts/LVpHctPwcmk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "How Much Does Dairy Milk Chocolate Cost in Different Countries? 🤔 || #shorts #facts",
+ "canal": "Factbaar",
+ "vistas": 3213671,
+ "ratio": 34.2,
+ "duracion_s": 57,
+ "formato": "grabación de pantalla",
+ "nicho": "curiosidades y precios mundiales",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta directa sobre el precio de Dairy Milk en distintos países con imágenes dinámicas.",
+  "tecnica": "Curiosidad inmediata y contraste de precios globales",
+  "por_que_engancha": "Atrae la atención al comparar un producto cotidiano de consumo masivo a nivel internacional."
+ },
+ "segundo_gancho": "Aparece un conteo rápido numerado para mantener el interés de descubrir el precio más alto.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Introducción temática y primer plano de la barra de chocolate.",
+   "tecnica_visual": "Corte rápido y zoom in inicial"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Japón: Bandera y precio de 140 rupias.",
+   "tecnica_visual": "Bandera flameando y texto gigante superpuesto"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 15,
+   "que_se_ve": "América: Precio de 125 rupias.",
+   "tecnica_visual": "Overlays de texto animados"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 20,
+   "que_se_ve": "UK: Precio de 15 rupias.",
+   "tecnica_visual": "Apertura de caja y zoom a precio"
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 24,
+   "que_se_ve": "Australia: Precio de 110 rupias.",
+   "tecnica_visual": "Desempaquetado rápido"
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 28,
+   "que_se_ve": "Dubai: Precio de 140 rupias.",
+   "tecnica_visual": "Plano exterior con vegetación"
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 35,
+   "que_se_ve": "Suiza: Precio de 240 rupias.",
+   "tecnica_visual": "Detalle de corazón rosa en la barra"
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 41,
+   "que_se_ve": "Noruega: Precio de 250 rupias.",
+   "tecnica_visual": "Plano en tienda con reacción"
+  },
+  {
+   "desde_s": 41,
+   "hasta_s": 45,
+   "que_se_ve": "Pakistán: Precio de 45 rupias.",
+   "tecnica_visual": "Plano interior alegre"
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 49,
+   "que_se_ve": "Nepal: Precio de 62 rupias.",
+   "tecnica_visual": "Muestra de múltiples barras"
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 57,
+   "que_se_ve": "India y llamada a la acción final.",
+   "tecnica_visual": "Bandera de India y botones flotantes de Like y Suscribirse"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 15,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Ritmo muy ágil, cortes constantes cada pocos segundos para evitar la fatiga visual."
+ },
+ "momento_wow": {
+  "segundo": 38,
+  "que_pasa": "Se revela el precio récord de Noruega (250 rupias) generando sorpresa."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción interactiva preguntando por el precio en el país local.",
+  "hace_bucle": false,
+  "cta": "Dar like, suscribirse y comentar el precio local."
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif con contornos marcados en colores vivos.",
+  "animacion": "Aparición tipo pop-up con ligera escala.",
+  "subtitulos": "Dinámicos y resaltados en colores llamativos para los precios."
+ },
+ "color_y_luz": "Tonos morados predominantes acordes a la marca, iluminación brillante y saturada.",
+ "camara_y_transiciones": [
+  "Zooms dinámicos",
+  "Transiciones de conteo con destellos",
+  "Cortes directos"
+ ],
+ "efectos": [
+  "Estallidos de luz en cada número",
+  "Sonidos de transición y conteo"
+ ],
+ "graficos_y_datos": "Precios destacados en grandes números rojos con formato de etiqueta flotante.",
+ "sonido": {
+  "voz": "Locución masculina rápida, enérgica y entusiasta.",
+  "musica": "Beat de fondo motivacional y constante.",
+  "efectos_sonido": [
+   "Whooshes",
+   "Sonidos de explosión numérica",
+   "Campanillas"
+  ],
+  "mezcla": "Voz alta y clara por encima de la música y efectos."
+ },
+ "que_lo_hace_premium": [
+  "Edición muy rápida y sincronizada con efectos de partículas y destellos.",
+  "Estructura clara de cuenta regresiva que retiene la atención hasta el final."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador animado con destellos de luz",
+   "comentario": "Usar componentes de React con `spring` para la escala de los números y `AbsoluteFill` para efectos de partículas en cada cambio de escena."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta misma estructura de ranking y conteo rápido para comparar el coste de la canasta básica o el café en diferentes capitales del mundo utilizando gráficos animados en Remotion.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "ninguno: ranking de precios por país",
+ "estilo_visual": "grabación de pantalla con banderas y conteo (ranking)",
+ "jerga": "inglés"
+}

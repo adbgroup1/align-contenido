@@ -1,0 +1,103 @@
+{
+ "id": "B6ltenIcFFk",
+ "url": "https://www.youtube.com/shorts/B6ltenIcFFk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Cuando truenan los cuetes en México vs Estados Unidos #usa #humor #añonuevo",
+ "canal": "jimarinn",
+ "vistas": 37702,
+ "ratio": 8.2,
+ "duracion_s": 13,
+ "formato": "cara + gráficos",
+ "nicho": "Humor / Finanzas personales (parodia comparativa cultural)",
+ "hook": {
+  "texto_y_visual_0_3s": "Una mujer con cara de sorpresa y subtítulos llamativos hablando de año nuevo y cuetes en EE.UU.",
+  "tecnica": "Conflicto cultural inmediato con expresión exagerada",
+  "por_que_engancha": "Genera curiosidad instantánea sobre una situación relatable de forma cómica."
+ },
+ "segundo_gancho": "Cambio drástico de contexto a los 06s mostrando la bandera de México y una reacción totalmente opuesta.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Mujer hablando frente a cámara con bandera de EE.UU. arriba",
+   "tecnica_visual": "Plano medio con texto animado grande"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Hombre saliendo de casa riendo de forma educada",
+   "tecnica_visual": "Corte rápido de reacción"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 9,
+   "que_se_ve": "Mujer emocionada con bandera de México",
+   "tecnica_visual": "Cambio de plano exterior con texto"
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 13,
+   "que_se_ve": "Hombre advirtiendo con miedo sobre los cuetes en México",
+   "tecnica_visual": "Cámara en mano con zoom dinámico"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 3.25,
+  "comentario": "Ritmo muy ágil con cortes exactos para cada cambio de chiste."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "El cambio de actitud radical del hombre al pasar de EE.UU. a México."
+ },
+ "cierre": {
+  "tipo": "Remate cómico",
+  "hace_bucle": false,
+  "cta": "Ninguna"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con borde negro",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz",
+  "subtitulos": "Automáticos y dinámicos centrados"
+ },
+ "color_y_luz": "Luz natural de exterior, colores vivos en ropa y banderas",
+ "camara_y_transiciones": [
+  "Cortes directos sin transiciones complejas",
+  "Uso de cámara en mano para dar dinamismo"
+ ],
+ "efectos": [
+  "Emojis flotantes (banderas)",
+  "Zoom in y zoom out en momentos clave"
+ ],
+ "graficos_y_datos": "Banderas estáticas superior como indicadores de contexto",
+ "sonido": {
+  "voz": "Actuación de voz muy expresiva y dinámica",
+  "musica": "Música de fondo sutil que acompaña el humor",
+  "efectos_sonido": [
+   "Ninguno destacado"
+  ],
+  "mezcla": "Voz alta y clara por encima de todo"
+ },
+ "que_lo_hace_premium": [
+  "Interpretación actoral impecable",
+  "Edición de texto limpia y legible",
+  "Transiciones de contexto muy claras"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Indicador de contexto dinámico (banderas)",
+   "como_hacerlo_en_codigo": "Usar <AbsoluteFill> con animaciones de entrada usando 'spring' para las banderas flotantes superior."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos de alto impacto",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con tiempos y aplicar <spring> en scale para destacar la palabra activa."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta estructura de contraste rápido (EE.UU. vs. México / Ahorrar vs. Gastar) con gráficos animados en Remotion para explicar conceptos financieros.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "contraste México vs EE. UU. con reacción opuesta",
+ "estilo_visual": "con cara + texto (fuera de nuestro formato)",
+ "jerga": "mexicana natural («truenan los cuetes»)"
+}

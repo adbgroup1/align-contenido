@@ -1,0 +1,113 @@
+{
+ "id": "9-9z62zRbHA",
+ "url": "https://www.youtube.com/shorts/9-9z62zRbHA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "💗 Cómo comerte las 12 UVAS a tiempo (Nati tardó un año en aprender) #añonuevo #shorts",
+ "canal": "Nena Glow",
+ "vistas": 299505,
+ "ratio": 5.5,
+ "duracion_s": 40,
+ "formato": "motion sin cara",
+ "nicho": "narrativa humorística / anécdotas",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande arriba 'Doce campanadas...' y animación de chicas celebrando el año nuevo.",
+  "tecnica": "Conflicto inmediato y números gancho",
+  "por_que_engancha": "Introduce rápidamente una regla conocida (las 12 uvas) y muestra un problema en la primera escena."
+ },
+ "segundo_gancho": "La comparación con el año pasado ('Con semilla y deseando cosas en voz alta') mantiene la curiosidad antes del giro principal.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Introducción de la tradición de las 12 campanadas y la dificultad de Nati.",
+   "tecnica_visual": "Texto dinámico superior, personajes animados expresivos."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 12,
+   "que_se_ve": "Flashback al año pasado: uvas grandes con semilla y deseos gritados.",
+   "tecnica_visual": "Efecto de rebobinado con etiqueta 'EL AÑO PASADO', zoom al racimo."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 22,
+   "que_se_ve": "Preparación del nuevo método: uvas chiquitas, sin semilla, lavadas, sin palito y cortadas a la mitad.",
+   "tecnica_visual": "Iconografía de checklist con ticks verdes, animación de corte con cuchillo."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 31,
+   "que_se_ve": "Escritura de deseos en papelitos y éxito absoluto al comer las 12 uvas.",
+   "tecnica_visual": "Primer plano de lista de deseos escribiéndose, reloj y campana de cuenta atrás."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 40,
+   "que_se_ve": "Revelación del papelito con los 12 deseos repetidos pidiendo el suéter prestado.",
+   "tecnica_visual": "Zoom al papel con lista repetida, cambio de ropa de Nati y remate cómico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Ritmo muy ágil con cambios frecuentes de plano y recursos visuales que evitan la monotonía."
+ },
+ "momento_wow": {
+  "segundo": 32,
+  "que_pasa": "Se revela que los 12 deseos de Nati eran exactamente el mismo: 'Que mi amiga me preste su suéter'."
+ },
+ "cierre": {
+  "tipo": "Remate humorístico / punchline",
+  "hace_bucle": false,
+  "cta": "No hay CTA explícito, se centra en el entretenimiento."
+ },
+ "tipografia": {
+  "estilo": "Rounded bold sans-serif de estilo cartoon con bordes oscuros.",
+  "animacion": "Aparición palabra por palabra con efecto pop/escala.",
+  "subtitulos": "Dinámicos, centrados arriba, resaltando palabras clave con color."
+ },
+ "color_y_luz": "Paleta cálida y festiva con tonos pasteles, iluminación interior nocturna con luces de navidad.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Efecto rebobinado VHS",
+  "Zooms rápidos a elementos clave (uvas, lista, reloj)"
+ ],
+ "efectos": [
+  "Confeti flotando",
+  "Iconos flotantes (campanas, teléfonos, ratones)",
+  "Efectos de escritura a mano"
+ ],
+ "graficos_y_datos": "Checklists animados, listas numeradas con viñetas y dibujos vectoriales de alimentos.",
+ "sonido": {
+  "voz": "Voz en off femenina expresiva, natural y dinámica.",
+  "musica": "Fondo musical instrumental alegre, estilo comedia animada.",
+  "efectos_sonido": [
+   "Campanillas",
+   "Sonidos de escritura",
+   "Efectos pop de interfaz"
+  ],
+  "mezcla": "Voces y efectos muy destacados sobre una música alegre a volumen medio."
+ },
+ "que_lo_hace_premium": [
+  "Animaciones 2D fluidas y expresivas de los personajes",
+  "Sincronización milimétrica entre la voz, los efectos de sonido y los gráficos",
+  "Estructura narrativa clara con planteamiento, nudo, giro y remate"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Lista de elementos que se autocompleta con viñetas animadas",
+   "como_hacerlo_en_codigo": "Usar un componente `<Sequence>` por cada elemento de la lista animando su propiedad `opacity` y `transform: translateY` con `spring()`."
+  },
+  {
+   "tecnica": "Efecto de rebobinado con etiqueta superpuesta",
+   "como_hacerlo_en_codigo": "Aplicar un filtro de distorsión o inversión de color temporal combinando una transición de video con un badge animado mediante `useCurrentFrame()`."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar esta estructura narrativa de anécdota humorística con giros inesperados para explicar errores comunes al ahorrar o invertir dinero.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "identificación + giro final (los 12 deseos eran el mismo)",
+ "estilo_visual": "2D de personajes con texto arriba (documental/collage)",
+ "jerga": "neutro-España («Nochevieja»); sin jerga mexicana"
+}

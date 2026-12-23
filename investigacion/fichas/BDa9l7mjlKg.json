@@ -1,0 +1,125 @@
+{
+ "id": "BDa9l7mjlKg",
+ "url": "https://www.youtube.com/shorts/BDa9l7mjlKg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Mis 12 UVAS cumplieron TODO lo que pedí",
+ "canal": "Imagina Ya",
+ "vistas": 37346,
+ "ratio": 25.9,
+ "duracion_s": 32,
+ "formato": "motion sin cara",
+ "nicho": "comedia y tradiciones",
+ "hook": {
+  "texto_y_visual_0_3s": "Cuenta regresiva y personaje comiendo una uva con la boca abierta en pantalla.",
+  "tecnica": "Acción inmediata sincronizada con un número en pantalla.",
+  "por_que_engancha": "Genera curiosidad visual y un ritmo acelerado desde el primer segundo."
+ },
+ "segundo_gancho": "Aparece un personaje de perro hablando y cambiando la temática con humor a los 3 segundos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Uva 1, personaje comiendo.",
+   "tecnica_visual": "Zoom in rápido y bocadillo con texto."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 5,
+   "que_se_ve": "Uva 2, perro hablando.",
+   "tecnica_visual": "Corte de plano a personaje secundario."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 10,
+   "que_se_ve": "Uvas 3 a 5, transiciones rápidas de expresiones.",
+   "tecnica_visual": "Cambios de expresión facial y zoom en ojos."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 15,
+   "que_se_ve": "Uvas 6 y 7, cambio de personaje a abuela.",
+   "tecnica_visual": "Reemplazo de sprite de personaje."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 22,
+   "que_se_ve": "Uvas 8 y 9, lluvia de dinero.",
+   "tecnica_visual": "Partículas cayendo desde arriba."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 27,
+   "que_se_ve": "Uva 10, madre enojada.",
+   "tecnica_visual": "Cambio de ropa y expresión."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 32,
+   "que_se_ve": "Uvas 11 y 12, celebración de año nuevo.",
+   "tecnica_visual": "Fuegos artificiales de fondo y sonrisa grupal."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo hiperactivo con un corte exacto por cada uva contada."
+ },
+ "momento_wow": {
+  "segundo": 23,
+  "que_pasa": "Caen billetes del cielo de forma repentina sobre el personaje."
+ },
+ "cierre": {
+  "tipo": "Felicitación de Año Nuevo",
+  "hace_bucle": true,
+  "cta": "Ninguna explícita, felicita el año."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa estilo cartoon.",
+  "animacion": "Texto flotante con rebote y cambio de color por palabra.",
+  "subtitulos": "Dinámicos, palabra por palabra sincronizados con la voz."
+ },
+ "color_y_luz": "Paleta cálida navideña con tonos morados, marrones y dorados.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Zoom in y zoom out en momentos clave",
+  "Panorámicas verticales sutiles"
+ ],
+ "efectos": [
+  "Partículas de dinero cayendo",
+  "Efectos de estrellas en los ojos",
+  "Lágrimas de sudor animadas"
+ ],
+ "graficos_y_datos": "Contador superior de uvas (1/12 a 12/12) con puntos rellenables.",
+ "sonido": {
+  "voz": "Voz en off femenina expresiva y dinámica con tono humorístico.",
+  "musica": "Fondo instrumental alegre de celebración.",
+  "efectos_sonido": [
+   "Sonidos de masticar",
+   "Efectos de transición pop",
+   "Sonido de dinero"
+  ],
+  "mezcla": "Voces claras y efectos de sonido muy presentes."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta entre número de uva y acción visual.",
+  "Diseño de personajes estilo voxel/Roblox muy expresivo.",
+  "Animaciones de UI limpias y constantes."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de progreso superior sincronizado",
+   "como_hacerlo_en_codigo": "Usa un array de 12 elementos con interpolate para cambiar el estado de color de los puntos según el frame actual."
+  },
+  {
+   "tecnica": "Lluvia de partículas (dinero)",
+   "como_hacerlo_en_codigo": "Utiliza spring physics o random().seed() para generar elementos cayendo desde la parte superior con rotación aleatoria."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video corto estilo cuenta regresiva de fin de año pero aplicando la técnica a metas financieras cumplidas mes a mes.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "cuenta atrás + exageración (cada uva se cumple literal)",
+ "estilo_visual": "2D de personajes, un corte por uva",
+ "jerga": "neutro"
+}

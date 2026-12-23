@@ -119,6 +119,40 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 23 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini)
+- **H86 · La paradoja de cuenta en el segundo 0:** un gancho que es **una cuenta que no cuadra** («pagó 1,2 millones por un boleto que
+  daba 1 millón», «un billete falso pagó las deudas de todo el pueblo», «pediste 100, te dio 50… y le debes tú») retiene (% que pasa de 3 s) y se
+  comenta más que un gancho de dato suelto, porque el espectador se queda para que la cuenta cuadre. Fuera, esta noche (G): Ezequiel Speak
+  **442 mil, r 97** (`5Ho3TippWcY`, la lavadora «LAVADO: $200,000» como wow en el s 59), GutiClips300 r 23, calidad 10 (`OwW8R3wwp0A`, cadena
+  PAGADO/DEBE), y ayer Palito 50 mil (`c1IGgDIhHgg`). En casa ya funcionó una vez: W52-02 «Bajó 50 %, subió 50 %» 658 (2,58×). **Probar:** la
+  siguiente pieza de P1 abre con una paradoja aritmética de una línea (p. ej. «Ganó la lotería y pagó más de lo que ganó» → impuestos y
+  comisiones con fuente; o «el billete de 100 que pagó 5 deudas» → el dinero que circula), `pizarra` con balanza o flechas, cierre «¿quién ganó?».
+  Métrica: % que pasa de 3 s y comentarios por 1.000 vistas frente a la mediana y a W52-02. Es la forma de escalar H75 sin repetir el pizarrón SÍ/NO.
+  RADAR #7.
+- **H87 · El trato con letra pequeña y doble contador (lo que ganas / lo que pierdes):** un «¿aceptarías?» con **dos contadores que se mueven
+  a la vez** (dinero que sube arriba, tiempo, salud o recuerdos que bajan abajo) y el cierre «¿en qué día habrías parado?» supera la mediana en
+  tiempo visto y comentarios. Fuera (4 cuentas, G): Así Fue Todo **r 578** (`fDlV0DmrDv8`, un millón al día pero olvidas a alguien), WeirdMoneyShorts
+  r 178 (`OiarCE7TnMA`, reloj contra saldo), Tycoonie 255 mil (`tyu6MVFvKdY`, doble HUD que baja) y Don Billete r 1.018 (`dOVuauiCqoE`, el caracol).
+  **Probar:** «Te pagan el doble… pero cada mes trabajas un domingo más» o «Te doy tu aguinaldo cada día… pero la inflación se come una cosa de tu
+  casa» con La Calcu llevando los dos HUD (es la escala de H57 que no es «el famoso por segundo»). Métrica: tiempo visto y comentarios por 1.000
+  vistas frente a W51-09 (GTA VI, 1.306). RADAR #1 y #7.
+- **H88 · El desglose de una cifra famosa hasta lo que queda, con «¿y en tu país?»:** un `ticket` que arranca en una cifra que todos conocen
+  (el premio del Mundial, el Gordo, el sueldo de un jugador) y **resta línea a línea** hasta lo que queda, o el mismo producto con su precio en
+  cada país de Latinoamérica en horas de salario mínimo, cerrando «¿y en tu país?», da más comentarios por 1.000 vistas que la mediana (el público
+  multipaís se convierte en comentarios). Fuera (G): Factbaar **3,2 M** (`LVpHctPwcmk`, el chocolate en cada país, cierre «comenta el precio en tu
+  país»), Makeshift Golf **774 mil** (`BUboP7-HEnY`, lo que se queda un golfista de 1 millón), MapaVerso 314 mil (`9XJ_zvBappI`, «¿y en tu casa cómo
+  es?»). **Probar** en enero: «¿Cuántas horas de salario mínimo cuesta la rosca de Reyes en cada país?» (cifras oficiales con fuente). RADAR #8.
+- **Refuerzo H69 (estafa por dentro, E-29 del 28 dic):** 3 cuentas en español esta noche, todas G: Antigua Memoria 26 mil (`ZBmAt556f1A`,
+  «27.000 cupones existían; necesitaba 160 millones»), Archivo Sterling r 97 y calidad 10 (`xSszchHXcO8`, la cuenta del periodista en el s 34) y
+  **Siguiendo el Dinero «el Ponzi del 10 % al mes» (`7aHIVCCSg_o`, r 78)**, que es nuestro encargo exacto, con la pregunta «¿de dónde sale ese
+  10 %?» y la **bañera sin tapón**. Ya no está «sin dueño» en español: para diferenciarnos, personaje propio + el doble contador + la cuenta
+  imposible (técnica 29). RADAR #10.
+- **Refuerzo H80 (destinos con etiqueta):** Sonju Sir **367 mil, r 436** (`IPwN1ZCEvD4`, **el final primero en 3 columnas** y después cómo) y
+  zalozheno **452 mil** (`aSx3Wm2s9tI`, split DISCIPLINE vs MONEY con salto a DÍA 90 en el s 8, 15 s). Técnica 30. Para enero: «SUELDO ALTO vs
+  HÁBITO, año 10» en 15 s, cierre «comenta 1 o 2».
+- **Refuerzo H85 (Año Nuevo):** las 12 uvas en 4 cuentas (300 mil, 37 mil, 30 mil, r 219), con el deseo repetido y la regla del pueblo como
+  remates. Variante para el 30–31 dic: «mis 12 deseos de dinero eran el mismo».
+
 ### Abiertas el 22 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini)
 - **H85 · El propósito que se arrastra (Año Nuevo con deuda):** un reel de 12–20 s con **un personaje fijo y una sola pregunta arriba**
   («¿Cuál es tu propósito para 2027?») cuya respuesta es **recursiva** («terminar de pagar la Navidad de 2026») y un **remate visual sin sonido**:

@@ -1,0 +1,119 @@
+{
+ "id": "z8IYc29guCA",
+ "url": "https://www.youtube.com/shorts/z8IYc29guCA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Mi abuelo nos dejó 5 millones HOY o 5 mil DIARIOS… uno terminó en la ruina 💸 #shorts",
+ "canal": "El globo ASMR ",
+ "vistas": 9158,
+ "ratio": 66.4,
+ "duracion_s": 75,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Fábulas y moralejas",
+ "hook": {
+  "texto_y_visual_0_3s": "Dos hermanos en una oficina frente a un testamento con dos opciones de herencia.",
+  "tecnica": "Curiosidad por dilema de dinero y elección rápida",
+  "por_que_engancha": "Plantea una disyuntiva financiera extrema nada más empezar (5 millones de golpe vs 5 mil diarios) y genera curiosidad inmediata por saber quién ganó."
+ },
+ "segundo_gancho": "La revelación a los 2 años y 9 meses donde el personaje paciente supera al hermano que gastó todo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Dos hermanos sentados en la notaría frente al abuelo",
+   "tecnica_visual": "Plano general animado con zoom in rápido"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 9,
+   "que_se_ve": "Papel del testamento con las dos opciones de herencia",
+   "tecnica_visual": "Primer plano del documento con tipografía destacada"
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 22,
+   "que_se_ve": "Los hermanos discutiendo la elección y riendo",
+   "tecnica_visual": "Cortes rápidos entre caras de personajes"
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 42,
+   "que_se_ve": "Comparativa entre los gastos del hermano y el crecimiento de la cuenta bancaria",
+   "tecnica_visual": "Pantalla dividida o alternancia de app de banco y fiestas"
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 60,
+   "que_se_ve": "El saldo supera los 5 millones y el hermano rico se arruina",
+   "tecnica_visual": "Zoom dramático a notificaciones de cuenta verde"
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 75,
+   "que_se_ve": "Moralina final del testamento y pregunta al espectador",
+   "tecnica_visual": "Papel de testamento con frase final resaltada y escena en dormitorio"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo muy dinámico con cortes frecuentes cada 2-3 segundos para mantener la retención alta."
+ },
+ "momento_wow": {
+  "segundo": 45,
+  "que_pasa": "La cuenta bancaria del hermano paciente alcanza exactamente los 5,000,000 y el dinero sigue llegando todos los días."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción",
+  "hace_bucle": false,
+  "cta": "Comenta: ¿Tú cuál habrías escogido?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con bordes marcados tipo meme/shorts",
+  "animacion": "Texto flotante sincronizado palabra por palabra con resaltado en colores (azul/verde)",
+  "subtitulos": "Dinámicos, grandes y centrados"
+ },
+ "color_y_luz": "Paleta vibrante de dibujos animados con fondos oscuros para pantallas de banco y tonos cálidos para escenas cotidianas.",
+ "camara_y_transiciones": [
+  "Zoom ins continuos",
+  "Cortes directos sin transiciones complejas",
+  "Cambios de plano subjetivo"
+ ],
+ "efectos": [
+  "Notificación de depósito bancario",
+  "Sonidos de monedas o caja registradora",
+  "Efectos de zoom dramático"
+ ],
+ "graficos_y_datos": "Capturas simuladas de una app bancaria oscura con números verdes sumando depósitos diarios.",
+ "sonido": {
+  "voz": "Locución masculina enérgica, clara y cercana",
+  "musica": "Beat de fondo instrumental suave de misterio que sube de tensión",
+  "efectos_sonido": [
+   "Notificación de dinero",
+   "Clics",
+   "Campanitas"
+  ],
+  "mezcla": "Voz alta y nítida sobre música y efectos bien balanceados"
+ },
+ "que_lo_hace_premium": [
+  "Animaciones fluidas estilo 2D vectorial",
+  "Sincronización perfecta de subtítulos con la locución",
+  "Evolución visual clara de los saldos bancarios"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador incremental de saldo bancario",
+   "como_hacerlo_en_codigo": "Usar interpolate en Remotion con spring para animar la subida de números en la interfaz de la cuenta verde con formato de moneda."
+  },
+  {
+   "tecnica": "Subtitulado dinámico palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con timestamps y aplicar un scale up con useCurrentFrame() al alcanzar el tiempo de cada palabra."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un short en Remotion donde un usuario de ALIGN compare el interés compuesto diario vs retirar todo de golpe en una inversión de criptomonedas o staking.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "dilema de dos hermanos + giro (el paciente gana)",
+ "estilo_visual": "2D con app bancaria simulada (banco + documental)",
+ "jerga": "neutro"
+}

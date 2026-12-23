@@ -1,0 +1,125 @@
+{
+ "id": "OiarCE7TnMA",
+ "url": "https://www.youtube.com/shorts/OiarCE7TnMA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Spend $1 trillion in 24 hours or lose everything 💀",
+ "canal": "WeirdMoneyShorts",
+ "vistas": 25274,
+ "ratio": 178,
+ "duracion_s": 61,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y retos hipotéticos",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta existencial sobre un billón de dólares con cuenta atrás en teléfono",
+  "tecnica": "Curiosidad extrema y urgencia temporal con stakes altos",
+  "por_que_engancha": "Plantea un dilema con reglas extremas que obliga al espectador a quedarse hasta el final para ver si pierde todo"
+ },
+ "segundo_gancho": "La velocidad con la que gasta los primeros millones en tonterías absurdas a la hora 1",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Personaje principal y reglas del reto",
+   "tecnica_visual": "Zoom in rápido con contador de tiempo"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 15,
+   "que_se_ve": "Compra de banana con cinta y recuperación de intereses",
+   "tecnica_visual": "Aparición de billetes flotantes y gráfico de móvil"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 24,
+   "que_se_ve": "Pizza para todo el mundo y reembolsos masivos",
+   "tecnica_visual": "Duplicación masiva de elementos en pantalla"
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 30,
+   "que_se_ve": "Compra de aerolínea y hallazgo de efectivo",
+   "tecnica_visual": "Texto gigante 'SOLD' y lluvia de dinero"
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 43,
+   "que_se_ve": "Pago parcial a la deuda de EE.UU. hasta llegar a cero",
+   "tecnica_visual": "Contador gigante descendente de deuda pública"
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 53,
+   "que_se_ve": "Carrera a la máquina expendedora con el último dólar",
+   "tecnica_visual": "Cámara rápida, suspense y frustración"
+  },
+  {
+   "desde_s": 53,
+   "hasta_s": 61,
+   "que_se_ve": "Fin del tiempo, pérdida de todo excepto calzoncillos y CTA",
+   "tecnica_visual": "Transición brusca a medianoche y bucle final"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 1.9,
+  "comentario": "Ritmo hipercinético constante con cambios de plano cada menos de 2 segundos para evitar fatiga de atención"
+ },
+ "momento_wow": {
+  "segundo": 31,
+  "que_pasa": "Tira medio billón de dólares a la deuda de Estados Unidos de golpe"
+ },
+ "cierre": {
+  "tipo": "ironía final con llamada a la acción",
+  "hace_bucle": true,
+  "cta": "Suscribirse preguntando cómo lo gastarías"
+ },
+ "tipografia": {
+  "estilo": "pixel art en 3D con bordes negros marcados estilo videojuego retro",
+  "animacion": "Pop-in dinámico palabra por palabra con rebote",
+  "subtitulos": "Centrales, mayúsculas, resaltando palabras clave en verde"
+ },
+ "color_y_luz": "Paleta saturada con predominio de tonos fríos urbanos y verde dólar brillante",
+ "camara_y_transiciones": [
+  "Zooms agresivos in/out",
+  "Paneos laterales rápidos",
+  "Cortes directos sin fundidos"
+ ],
+ "efectos": [
+  "Lluvia de billetes 3D",
+  "Partículas de pizza cayendo",
+  "Pantallas de móvil superpuestas con UI animada"
+ ],
+ "graficos_y_datos": "Contadores de dinero en tiempo real, pantallas de saldo bancario y paneles de deuda nacional gigantescos",
+ "sonido": {
+  "voz": "Narración enérgica y rápida con acento americano y ritmo de locutor de TikTok",
+  "musica": "Beat de hip-hop instrumental con tensión ascendente",
+  "efectos_sonido": [
+   "Whooshes en cada corte",
+   "Sonido de caja registradora",
+   "Alarmas de reloj"
+  ],
+  "mezcla": "Efectos y voz muy por encima de la música para máxima inteligibilidad"
+ },
+ "que_lo_hace_premium": [
+  "Estética 3D low-poly coherente tipo GTA clásico",
+  "Sincronización perfecta entre datos financieros y acciones absurdas",
+  "Uso inteligente de bucles narrativos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador numérico animado con interpolación de saldo",
+   "como_hacerlo_en_codigo": "Usar useSpring de Remotion para animar el valor numérico de la deuda o saldo con formato de moneda en tiempo real."
+  },
+  {
+   "tecnica": "Generación procedural de lluvia de objetos (dinero/pizzas)",
+   "como_hacerlo_en_codigo": "Mapear un array de elementos con posiciones aleatorias usando random() de Remotion y animar su translateY."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo donde un avatar 3D gaste el presupuesto anual de una startup en cafés de especialidad y software innecesario en 24 horas.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "reto con regla y reloj + absurdo del gasto",
+ "estilo_visual": "2D con contador y reloj en el móvil (rpg/banco)",
+ "jerga": "inglés"
+}

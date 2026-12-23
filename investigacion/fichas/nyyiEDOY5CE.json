@@ -1,0 +1,129 @@
+{
+ "id": "nyyiEDOY5CE",
+ "url": "https://www.youtube.com/shorts/nyyiEDOY5CE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "He Only Loves His Sister for Her Money 😭 #shorts",
+ "canal": "Tavilos Toons",
+ "vistas": 396393,
+ "ratio": 132.1,
+ "duracion_s": 151,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Un chico desaliñado y sucio entrando a la sala y una madre gritando sobre un 'hombre sin hogar'.",
+  "tecnica": "Shock visual y conflicto cómico inmediato con diálogo exagerado.",
+  "por_que_engancha": "Genera curiosidad instantánea sobre la identidad del personaje y el motivo de su aspecto."
+ },
+ "segundo_gancho": "La repentina transformación del hijo al enterarse de que su hermana adinerada regresa a casa.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Padres sorprendidos por el aspecto del hijo.",
+   "tecnica_visual": "Zoom in dramático y expresiones faciales exageradas."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 15,
+   "que_se_ve": "El hijo se entera de la llegada de su hermana y se asea a velocidad récord.",
+   "tecnica_visual": "Cortes rápidos y animación de velocidad."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 33,
+   "que_se_ve": "Llegada de la hermana mayor y el hijo intentando ganarse su favor.",
+   "tecnica_visual": "Silueta inicial de la hermana con contra luz y revelación."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 48,
+   "que_se_ve": "El hermano regatea aparatos electrónicos viejos y guarda silencio absoluto.",
+   "tecnica_visual": "Split-screen y transiciones rápidas de objetos."
+  },
+  {
+   "desde_s": 48,
+   "hasta_s": 70,
+   "que_se_ve": "Cena familiar y la regla de no comer hasta que la hermana despierte.",
+   "tecnica_visual": "Efectos de hambre extrema (fantasmas morados)."
+  },
+  {
+   "desde_s": 70,
+   "hasta_s": 115,
+   "que_se_ve": "La hermana despierta, invita a cenar y van de compras y parque de atracciones.",
+   "tecnica_visual": "Panorámicas de comida abundante y secuencias de diversión."
+  },
+  {
+   "desde_s": 115,
+   "hasta_s": 151,
+   "que_se_ve": "Despedida de la hermana y el hermano llorando dentro del equipaje.",
+   "tecnica_visual": "Zoom dramático en lágrimas y fundido a negro."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 52,
+  "segundos_por_plano_medio": 2.9,
+  "comentario": "Ritmo muy dinámico impulsado por gags visuales y cambios rápidos de situación."
+ },
+ "momento_wow": {
+  "segundo": 108,
+  "que_pasa": "La aparición de un banquete descomunal de comida pagado por la hermana adinerada."
+ },
+ "cierre": {
+  "tipo": "emocional cómico",
+  "hace_bucle": false,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Comic sans / fuente gruesa estilo cartoon",
+  "animacion": "Pop-in con bordes negros marcados",
+  "subtitulos": "Dinámicos, centrados, resaltando palabras clave en amarillo"
+ },
+ "color_y_luz": "Paleta de colores saturados y brillantes típica de animación 2D comercial.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zooms rápidos",
+  "Panorámicas horizontales",
+  "Efecto de puerta abriéndose"
+ ],
+ "efectos": [
+  "Líneas de velocidad",
+  "Gotas de sudor gigantes",
+  "Fantasmas de hambre",
+  "Destellos de brillo"
+ ],
+ "graficos_y_datos": "Ninguno cuantitativo; todo basado en narrativa visual.",
+ "sonido": {
+  "voz": "Doblaje profesional de comedia con voces muy caracterizadas.",
+  "musica": "Pista instrumental de comedia alegre y acelerada.",
+  "efectos_sonido": [
+   "Whooshes",
+   "Gritos caricaturescos",
+   "Estómagos sonando",
+   "Ding de brillo"
+  ],
+  "mezcla": "Efectos de sonido muy altos y presentes para potenciar el gag visual."
+ },
+ "que_lo_hace_premium": [
+  "Animación fluida de personajes",
+  "Timing cómico perfecto",
+  "Expresiones faciales altamente variadas",
+  "Diseño de sonido detallado"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Pop-in de texto con borde",
+   "como_hacerlo_en_codigo": "Usar spring() de Remotion para escalar el texto de 0 a 1 con una ligera sobreelongación (damping bajo) y aplicar text-stroke negro."
+  },
+  {
+   "tecnica": "Efecto de velocidad/blur en movimiento",
+   "como_hacerlo_en_codigo": "Aplicar un filtro CSS blur combinado con interpolación lineal en translateX() para simular desplazamiento rápido."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado corto donde un joven gaste todo su sueldo en caprichos hasta que 'su hermana inversionista' le enseña el poder del interés compuesto, usando el mismo estilo de humor exagerado.",
+ "fecha_ficha": "2026-12-23",
+ "mecanismo_humor": "personaje tipo interesado + exageración",
+ "estilo_visual": "2D cartoon familiar (documental)",
+ "jerga": "inglés"
+}
