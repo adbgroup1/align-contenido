@@ -1,5 +1,24 @@
 # Resultados 2026-W52 (Instagram Reels, Metricool; hora de publicación en México)
 
+## Medida 23 dic 2026 (10:00 Madrid)
+| Pieza | Publicado (MX) | Edad | Vistas | Alcance | Likes | Com. | Guard. | Compart. | Tiempo medio s | % pasa 3 s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **W52-13 Marvel exprés (H84)** | 21 dic 20:00 | ≈1,35 d | **1.626** | 1.177 | 18 | 1 | 3 | 0 | 15,6 | 64,1 |
+| W51-09 GTA/Calcu (H57 var. 1) | 20 dic 13:30 | ≈2,6 d | 1.310 | 1.068 | 13 | 1 | 1 | 0 | 13,2 | 68,1 |
+| W52-02 «Bajó 50 %» (H75) | 19 dic 13:30 | ≈3,6 d | 658 | 565 | 9 | 1 | 0 | 2 | 14,4 | 59,5 |
+| W52-01 cine (H73) | 19 dic 19:30 | ≈3,3 d | 376 | 321 | 2 | 1 | 1 | 0 | 16,1 | 74,1 |
+| W51-05 frutinovela P1 | 17 dic 13:30 | ≈5,6 d | 207 | 170 | 1 | 1 | 0 | 0 | 9,7 | 69,6 |
+| cofres Netflix/fondo indexado | 20 dic 08:00 | ≈2,8 d | 150 | 128 | 1 | 1 | 0 | 0 | 7,4 | 55,4 |
+| W51-13 lotería | 18 dic 19:00 | ≈4,3 d | 149 | 117 | 0 | 1 | 0 | 0 | 10,1 | 51,3 |
+| Lee Majors 6 M$ de 1974 | 20 dic 20:00 | ≈2,5 d | 142 | 119 | 0 | 1 | 0 | 0 | 12,7 | 69,7 |
+| W52-03 «regalo a 12 meses» (H76) | 21 dic 13:30 | ≈1,8 d | 136 | 109 | 1 | 1 | 0 | 0 | 11,5 | 52,3 |
+| W51-10 «Esta vez es diferente» (H71) | 22 dic 13:30 | ≈0,6 d | 110 | 105 | 0 | 1 | 0 | 0 | 9,8 | 74,0 |
+| W51-07 Buffett | 17 dic 19:30 | ≈5,3 d | 39 (alcance 119) | 119 | 2 | 1 | 0 | 0 | 19,0 | 39,1 |
+| W51-03 POV mudo | 18 dic 13:30 | ≈4,6 d | 19 | 12 | 0 | 1 | 0 | 0 | 5,2 | 23,1 |
+
+- Mediana fija 255 a 48 h. **Marvel 6,38× → DESPEGA (umbral 1.275)**, a solo 1,35 d. GTA 5,14×; W52-02 2,58×; cine 1,47×; Lee Majors 0,56×; W52-03 0,53× (a 1,8 d: ya casi plano, no sube); W51-10 0,43× a 0,6 d (a menor edad; retención 74,0 %).
+- W52-05 (La Calcu, var. 2) aún no sale en Metricool (programado 22 dic 19:30 MX): sin datos aún, se mira mañana. YouTube por vídeo y seguidores ganados: sin dato.
+
 ## Medida 22 dic 2026 (10:00 Madrid)
 | Pieza | Publicado (MX) | Edad | Vistas | Alcance | Likes | Com. | Guard. | Compart. | Tiempo medio s | % pasa 3 s |
 |---|---|---|---|---|---|---|---|---|---|---|
