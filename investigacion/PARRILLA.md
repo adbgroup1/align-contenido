@@ -276,7 +276,7 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
   - **Cuidado legal:** ni un bono, fondo ni banco con nombre; no decir «ahora conviene comprar bonos» ni predecir la
     próxima subida; concepto. Tasas como **concepto de bono**, no como dato suelto (exprés de tasas = MATAR).
   - **Separación:** no el día siguiente a E-27 si Decisiones solo pone uno el 27: entonces va E-28 el 27 y E-26 el 28.
-- **E-28 · Calzones amarillos, lentejas y la maleta: los rituales de Año Nuevo para «atraer dinero» contra el único que funciona** · `P4` · inversión: no · caduca: 1 ene · sale del banco (T-45)
+- **E-28 · Calzones amarillos, lentejas y la maleta: los rituales de Año Nuevo para «atraer dinero» contra el único que funciona** → W53 (Semana, tanda 1, idea 6) · `P4` · inversión: no · caduca: 1 ene · sale del banco (T-45)
   - **Por qué ahora:** la última semana del año; en toda Latinoamérica circulan los rituales de Nochevieja para la
     prosperidad (ropa interior amarilla, lentejas en el bolsillo, dar la vuelta a la manzana con una maleta, las 12
     uvas) y cada año se vuelven tema y meme (El Financiero, 31 dic 2025; banco `TEMAS.md`, T-45).
@@ -292,7 +292,7 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
     de la situación, no de la gente). Sin localismos: cada ritual, explicado en una línea.
 
 ### Lun 28 dic
-- **E-29 · Día de los Inocentes: la inocentada más cara no es una broma, es una «inversión» que paga 10 % al mes** · `P1` · inversión: sí · caduca: 29 dic · candidato para Alain · **nuevo el 21 dic**
+- **E-29 · Día de los Inocentes: la inocentada más cara no es una broma, es una «inversión» que paga 10 % al mes** → W53 (Semana, tanda 1, idea 1) · `P1` · inversión: sí · caduca: 29 dic · candidato para Alain · **nuevo el 21 dic**
   - **Por qué ahora:** el 28 de diciembre es el Día de los Santos Inocentes en Latinoamérica y España: el día de las
     bromas («¡inocente!»). El ancla de dinero: según la Comisión Federal de Comercio de EE. UU. (FTC), los fraudes
     denunciados sumaron un récord de **US$15.900 M en 2025** (US$12.500 M en 2024), y las **estafas de inversión
@@ -313,7 +313,7 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
 
 
 ### Mar 29 dic
-- **E-31 · La Navidad a plazos: 21.300 millones en «compra ahora, paga después»… y 4 de cada 10 creen que no pagarán a tiempo** · `P4` · inversión: no · caduca: 15 ene (la cuesta de enero) · candidato para Alain · **nuevo el 22 dic**
+- **E-31 · La Navidad a plazos: 21.300 millones en «compra ahora, paga después»… y 4 de cada 10 creen que no pagarán a tiempo** → W53 (Semana, tanda 1, idea 4) · `P4` · inversión: no · caduca: 15 ene (la cuesta de enero) · candidato para Alain · **nuevo el 22 dic**
   - **Por qué ahora:** pasan las fiestas y llegan las cuotas. Adobe prevé que en EE. UU. se paguen con «compra ahora,
     paga después» **US$21.300 M** de las compras navideñas en línea (1 nov–31 dic), un récord (+6,6 %), dentro de un
     gasto en línea de US$275.100 M ([GCN](https://gcn.com/buy-now-pay-later-holiday-record/24016/);
@@ -336,7 +336,7 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
 
 
 ### Mié 30 dic
-- **E-24 · Tesla y SpaceX no se pusieron de acuerdo en cuánto valían… y las dos son de Elon Musk** · `P1` · inversión: sí · caduca: 31 dic · candidato para Alain · **al mié 30 el 23 dic** (libre desde el 21 dic ; W52-12 devuelto: el guion nuevo, con otro gancho)
+- **E-24 · Tesla y SpaceX no se pusieron de acuerdo en cuánto valían… y las dos son de Elon Musk** → W53 (Semana, tanda 1, idea 5) · `P1` · inversión: sí · caduca: 31 dic · candidato para Alain · **al mié 30 el 23 dic** (libre desde el 21 dic ; W52-12 devuelto: el guion nuevo, con otro gancho)
   - **Por qué ahora:** el 7 dic 2026 Tesla y SpaceX dieron por terminadas sus conversaciones de fusión (un canje de
     acciones que habría creado una empresa de unos US$3,4–3,5 billones) porque sus comités especiales no se pusieron
     de acuerdo en la valoración; Tesla lo comunicó a la SEC. Tesla cerró ese día ≈ −10,4 % (llegó a −12 %) y SpaceX
@@ -363,7 +363,7 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
 
 
 ### Jue 31 dic
-- **E-30 · El bitcoin cierra 2026 un 65 % por debajo de su récord: lo que le pasó al que entró «porque todos hablaban de él»** · `P1` · inversión: sí (solo como riesgo) · caduca: 3 ene (balance del año) · **sube de la reserva el 23 dic** (no el 29: va pegado a E-29; no el mismo día que E-24)
+- **E-30 · El bitcoin cierra 2026 un 65 % por debajo de su récord: lo que le pasó al que entró «porque todos hablaban de él»** → W53 (Semana, tanda 1, idea 2: la pizza de 10.000 BTC, H84) · `P1` · inversión: sí (solo como riesgo) · caduca: 3 ene (balance del año) · **sube de la reserva el 23 dic** (no el 29: va pegado a E-29; no el mismo día que E-24)
   - **Por qué ahora:** el bitcoin tocó ≈US$126.000 el 6 oct 2025 (máximo histórico, según la prensa) y en diciembre de
     2026 cotiza en torno a US$44.000: el 15 dic tocó US$43.675 en Binance antes de rebotar por encima de 45.000
     ([Cointribune](https://www.cointribune.com/es/bitcoin-cae-por-debajo-de-los-44-000-y-desencadena-una-ola-de-liquidaciones/);
@@ -467,6 +467,7 @@ saturado hasta enero.*
 - Deudas y tarjeta · 2 (W51-02, W51-05): E-16 va de regalos y del «yo de enero», no del pago mínimo.
 
 ## Encargados
+- E-X · YouTube por 1.650 M$ (2006) contra lo que factura hoy en 10 días (variación 1 de 2 de H84, buzón de Resultados 23 dic) · **W53** (Semana, tanda 1, idea 3) · 23 dic
 - E-X · Marvel por 4.000 M$ contra un fin de semana de *Avengers: Doomsday* (H84) · **W52-13** (exprés de Investigación, Programado) · 21 dic
 - E-18 · Lee Majors: los 6 millones de dólares, hoy · **W51-15** (exprés, Programado) · 20 dic
 - E-12 · El petróleo en elevador, la gasolina por la escalera · **W52-10** (Programado; caduca el 27) · 20 dic
