@@ -1,0 +1,686 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v4",
+ "voz": "2MReRxwHryPADP3eO7Va",
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Cuánto vale una empresa? Ni su jefe lo sabe.",
+   "archivo": "hook.mp3",
+   "segundos": 3.082449,
+   "palabras": [
+    {
+     "t": "¿Cuánto",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "vale",
+     "inicio": 0.44,
+     "fin": 0.56
+    },
+    {
+     "t": "una",
+     "inicio": 0.6,
+     "fin": 0.64
+    },
+    {
+     "t": "empresa?",
+     "inicio": 0.72,
+     "fin": 1.68
+    },
+    {
+     "t": "Ni",
+     "inicio": 1.76,
+     "fin": 1.84
+    },
+    {
+     "t": "su",
+     "inicio": 1.92,
+     "fin": 2
+    },
+    {
+     "t": "jefe",
+     "inicio": 2.08,
+     "fin": 2.32
+    },
+    {
+     "t": "lo",
+     "inicio": 2.4,
+     "fin": 2.48
+    },
+    {
+     "t": "sabe.",
+     "inicio": 2.56,
+     "fin": 3.12
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Te explico por qué una acción puede caer un diez por ciento sin que la empresa cambie.",
+   "archivo": "promesa.mp3",
+   "segundos": 4.597551,
+   "palabras": [
+    {
+     "t": "Te",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "explico",
+     "inicio": 0.16,
+     "fin": 0.48
+    },
+    {
+     "t": "por",
+     "inicio": 0.56,
+     "fin": 0.64
+    },
+    {
+     "t": "qué",
+     "inicio": 0.72,
+     "fin": 0.8
+    },
+    {
+     "t": "una",
+     "inicio": 0.88,
+     "fin": 0.96
+    },
+    {
+     "t": "acción",
+     "inicio": 1.2,
+     "fin": 1.44
+    },
+    {
+     "t": "puede",
+     "inicio": 1.52,
+     "fin": 1.76
+    },
+    {
+     "t": "caer",
+     "inicio": 1.84,
+     "fin": 2
+    },
+    {
+     "t": "un",
+     "inicio": 2.08,
+     "fin": 2.16
+    },
+    {
+     "t": "diez",
+     "inicio": 2.24,
+     "fin": 2.4
+    },
+    {
+     "t": "por",
+     "inicio": 2.48,
+     "fin": 2.64
+    },
+    {
+     "t": "ciento",
+     "inicio": 2.68,
+     "fin": 3.04
+    },
+    {
+     "t": "sin",
+     "inicio": 3.2,
+     "fin": 3.36
+    },
+    {
+     "t": "que",
+     "inicio": 3.4,
+     "fin": 3.44
+    },
+    {
+     "t": "la",
+     "inicio": 3.52,
+     "fin": 3.56
+    },
+    {
+     "t": "empresa",
+     "inicio": 3.6,
+     "fin": 3.92
+    },
+    {
+     "t": "cambie.",
+     "inicio": 4,
+     "fin": 4.64
+    }
+   ]
+  },
+  {
+   "id": "duenos",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Dos empresas del mismo dueño: una hace coches; la otra, cohetes. Querían juntarse.",
+   "archivo": "duenos.mp3",
+   "segundos": 6.034286,
+   "palabras": [
+    {
+     "t": "Dos",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "empresas",
+     "inicio": 0.32,
+     "fin": 0.72
+    },
+    {
+     "t": "del",
+     "inicio": 0.8,
+     "fin": 0.88
+    },
+    {
+     "t": "mismo",
+     "inicio": 0.96,
+     "fin": 1.12
+    },
+    {
+     "t": "dueño:",
+     "inicio": 1.24,
+     "fin": 1.92
+    },
+    {
+     "t": "una",
+     "inicio": 2,
+     "fin": 2.24
+    },
+    {
+     "t": "hace",
+     "inicio": 2.32,
+     "fin": 2.56
+    },
+    {
+     "t": "coches;",
+     "inicio": 2.64,
+     "fin": 3.36
+    },
+    {
+     "t": "la",
+     "inicio": 3.44,
+     "fin": 3.52
+    },
+    {
+     "t": "otra,",
+     "inicio": 3.6,
+     "fin": 4
+    },
+    {
+     "t": "cohetes.",
+     "inicio": 4.08,
+     "fin": 4.96
+    },
+    {
+     "t": "Querían",
+     "inicio": 5,
+     "fin": 5.28
+    },
+    {
+     "t": "juntarse.",
+     "inicio": 5.32,
+     "fin": 6.08
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Solo faltaba ponerse de acuerdo en una cosa: el precio.",
+   "archivo": "precio.mp3",
+   "segundos": 3.63102,
+   "palabras": [
+    {
+     "t": "Solo",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "faltaba",
+     "inicio": 0.32,
+     "fin": 0.72
+    },
+    {
+     "t": "ponerse",
+     "inicio": 0.8,
+     "fin": 1.12
+    },
+    {
+     "t": "de",
+     "inicio": 1.16,
+     "fin": 1.2
+    },
+    {
+     "t": "acuerdo",
+     "inicio": 1.28,
+     "fin": 1.6
+    },
+    {
+     "t": "en",
+     "inicio": 1.68,
+     "fin": 1.76
+    },
+    {
+     "t": "una",
+     "inicio": 1.84,
+     "fin": 1.92
+    },
+    {
+     "t": "cosa:",
+     "inicio": 2,
+     "fin": 2.72
+    },
+    {
+     "t": "el",
+     "inicio": 2.8,
+     "fin": 2.88
+    },
+    {
+     "t": "precio.",
+     "inicio": 2.96,
+     "fin": 3.68
+    }
+   ]
+  },
+  {
+   "id": "comites",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Por cada acción de coches, ¿dos y media de cohetes, o tres? Ningún comité cedió.",
+   "archivo": "comites.mp3",
+   "segundos": 5.720816,
+   "palabras": [
+    {
+     "t": "Por",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "cada",
+     "inicio": 0.24,
+     "fin": 0.4
+    },
+    {
+     "t": "acción",
+     "inicio": 0.56,
+     "fin": 0.72
+    },
+    {
+     "t": "de",
+     "inicio": 0.76,
+     "fin": 0.8
+    },
+    {
+     "t": "coches,",
+     "inicio": 0.88,
+     "fin": 1.68
+    },
+    {
+     "t": "¿dos",
+     "inicio": 1.76,
+     "fin": 1.92
+    },
+    {
+     "t": "y",
+     "inicio": 2,
+     "fin": 2.04
+    },
+    {
+     "t": "media",
+     "inicio": 2.08,
+     "fin": 2.24
+    },
+    {
+     "t": "de",
+     "inicio": 2.32,
+     "fin": 2.4
+    },
+    {
+     "t": "cohetes,",
+     "inicio": 2.44,
+     "fin": 3.2
+    },
+    {
+     "t": "o",
+     "inicio": 3.24,
+     "fin": 3.28
+    },
+    {
+     "t": "tres?",
+     "inicio": 3.36,
+     "fin": 4.16
+    },
+    {
+     "t": "Ningún",
+     "inicio": 4.32,
+     "fin": 4.72
+    },
+    {
+     "t": "comité",
+     "inicio": 4.8,
+     "fin": 5.12
+    },
+    {
+     "t": "cedió.",
+     "inicio": 5.2,
+     "fin": 5.76
+    }
+   ]
+  },
+  {
+   "id": "rompe",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "El siete de diciembre, el trato se rompió. Mira qué pasó ese día.",
+   "archivo": "rompe.mp3",
+   "segundos": 4.284082,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "siete",
+     "inicio": 0.24,
+     "fin": 0.4
+    },
+    {
+     "t": "de",
+     "inicio": 0.48,
+     "fin": 0.56
+    },
+    {
+     "t": "diciembre,",
+     "inicio": 0.64,
+     "fin": 1.36
+    },
+    {
+     "t": "el",
+     "inicio": 1.44,
+     "fin": 1.52
+    },
+    {
+     "t": "trato",
+     "inicio": 1.6,
+     "fin": 1.84
+    },
+    {
+     "t": "se",
+     "inicio": 1.92,
+     "fin": 2
+    },
+    {
+     "t": "rompió.",
+     "inicio": 2.08,
+     "fin": 2.88
+    },
+    {
+     "t": "Mira",
+     "inicio": 2.96,
+     "fin": 3.12
+    },
+    {
+     "t": "qué",
+     "inicio": 3.2,
+     "fin": 3.28
+    },
+    {
+     "t": "pasó",
+     "inicio": 3.36,
+     "fin": 3.52
+    },
+    {
+     "t": "ese",
+     "inicio": 3.64,
+     "fin": 3.76
+    },
+    {
+     "t": "día.",
+     "inicio": 3.88,
+     "fin": 4.32
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "La de coches cayó cerca de un diez por ciento. Misma empresa que el día anterior. Solo cambió la opinión de quien compra.",
+   "archivo": "wow.mp3",
+   "segundos": 6.687347,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "de",
+     "inicio": 0.2,
+     "fin": 0.24
+    },
+    {
+     "t": "coches",
+     "inicio": 0.32,
+     "fin": 0.72
+    },
+    {
+     "t": "cayó",
+     "inicio": 0.76,
+     "fin": 1.04
+    },
+    {
+     "t": "cerca",
+     "inicio": 1.12,
+     "fin": 1.36
+    },
+    {
+     "t": "de",
+     "inicio": 1.44,
+     "fin": 1.52
+    },
+    {
+     "t": "un",
+     "inicio": 1.56,
+     "fin": 1.6
+    },
+    {
+     "t": "diez",
+     "inicio": 1.68,
+     "fin": 1.84
+    },
+    {
+     "t": "por",
+     "inicio": 1.92,
+     "fin": 2.08
+    },
+    {
+     "t": "ciento.",
+     "inicio": 2.213,
+     "fin": 2.88
+    },
+    {
+     "t": "Misma",
+     "inicio": 2.96,
+     "fin": 3.2
+    },
+    {
+     "t": "empresa",
+     "inicio": 3.4,
+     "fin": 3.6
+    },
+    {
+     "t": "que",
+     "inicio": 3.64,
+     "fin": 3.68
+    },
+    {
+     "t": "el",
+     "inicio": 3.72,
+     "fin": 3.76
+    },
+    {
+     "t": "día",
+     "inicio": 3.84,
+     "fin": 3.92
+    },
+    {
+     "t": "anterior.",
+     "inicio": 3.96,
+     "fin": 4.8
+    },
+    {
+     "t": "Solo",
+     "inicio": 4.88,
+     "fin": 4.96
+    },
+    {
+     "t": "cambió",
+     "inicio": 5.04,
+     "fin": 5.28
+    },
+    {
+     "t": "la",
+     "inicio": 5.36,
+     "fin": 5.4
+    },
+    {
+     "t": "opinión",
+     "inicio": 5.44,
+     "fin": 5.76
+    },
+    {
+     "t": "de",
+     "inicio": 5.8,
+     "fin": 5.84
+    },
+    {
+     "t": "quien",
+     "inicio": 5.88,
+     "fin": 6
+    },
+    {
+     "t": "compra.",
+     "inicio": 6.08,
+     "fin": 6.72
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Una acción no tiene precio: tiene una discusión. ¿Tú qué dices: dos y media o tres?",
+   "archivo": "cierre.mp3",
+   "segundos": 5.877551,
+   "palabras": [
+    {
+     "t": "Una",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "acción",
+     "inicio": 0.36,
+     "fin": 0.56
+    },
+    {
+     "t": "no",
+     "inicio": 0.64,
+     "fin": 0.72
+    },
+    {
+     "t": "tiene",
+     "inicio": 0.76,
+     "fin": 0.96
+    },
+    {
+     "t": "precio:",
+     "inicio": 1.16,
+     "fin": 1.76
+    },
+    {
+     "t": "tiene",
+     "inicio": 1.8,
+     "fin": 2
+    },
+    {
+     "t": "una",
+     "inicio": 2.08,
+     "fin": 2.16
+    },
+    {
+     "t": "discusión.",
+     "inicio": 2.28,
+     "fin": 3.28
+    },
+    {
+     "t": "¿Tú",
+     "inicio": 3.307,
+     "fin": 3.4
+    },
+    {
+     "t": "qué",
+     "inicio": 3.44,
+     "fin": 3.52
+    },
+    {
+     "t": "dices:",
+     "inicio": 3.6,
+     "fin": 4.32
+    },
+    {
+     "t": "dos",
+     "inicio": 4.4,
+     "fin": 4.48
+    },
+    {
+     "t": "y",
+     "inicio": 4.56,
+     "fin": 4.6
+    },
+    {
+     "t": "media",
+     "inicio": 4.64,
+     "fin": 4.96
+    },
+    {
+     "t": "o",
+     "inicio": 5.12,
+     "fin": 5.2
+    },
+    {
+     "t": "tres?",
+     "inicio": 5.28,
+     "fin": 5.92
+    }
+   ]
+  }
+ ]
+}

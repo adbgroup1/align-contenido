@@ -1,0 +1,39 @@
+{
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "¿Cuánto vale una empresa? Ni su jefe lo sabe."
+  },
+  {
+   "id": "promesa",
+   "texto": "Te explico por qué una acción puede caer un diez por ciento sin que la empresa cambie."
+  },
+  {
+   "id": "duenos",
+   "texto": "Dos empresas del mismo dueño: una hace coches; la otra, cohetes. Querían juntarse."
+  },
+  {
+   "id": "precio",
+   "texto": "Solo faltaba ponerse de acuerdo en una cosa: el precio."
+  },
+  {
+   "id": "comites",
+   "texto": "Por cada acción de coches, ¿dos y media de cohetes, o tres? Ningún comité cedió."
+  },
+  {
+   "id": "rompe",
+   "texto": "El siete de diciembre, el trato se rompió. Mira qué pasó ese día."
+  },
+  {
+   "id": "wow",
+   "texto": "La de coches cayó cerca de un diez por ciento. Misma empresa que el día anterior. Solo cambió la opinión de quien compra."
+  },
+  {
+   "id": "cierre",
+   "texto": "Una acción no tiene precio: tiene una discusión. ¿Tú qué dices: dos y media o tres?"
+  }
+ ]
+}

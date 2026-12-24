@@ -897,6 +897,18 @@
    "leccion": "si",
    "cta": "no",
    "fecha": "2026-12-23"
+  },
+  {
+   "id": "W53-04",
+   "estilo": "libreta",
+   "formato": "paradoja de cuenta con balanza",
+   "cierre": "pregunta",
+   "pista": "quiet-courtyard.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-24"
   }
  ]
 }
