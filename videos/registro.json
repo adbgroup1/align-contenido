@@ -909,6 +909,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-24"
+  },
+  {
+   "id": "W53-05",
+   "estilo": "notas",
+   "formato": "proposito recursivo",
+   "cierre": "pregunta",
+   "pista": "lay-back.mp3",
+   "tema": "general",
+   "materia": "finanzas",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-24"
   }
  ]
 }

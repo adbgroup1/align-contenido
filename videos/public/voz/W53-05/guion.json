@@ -1,0 +1,39 @@
+{
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "Mi propósito para dos mil veintisiete: terminar de pagar la Navidad de dos mil veintiséis."
+  },
+  {
+   "id": "promesa",
+   "texto": "Y te enseño cuánto de tu enero ya está vendido."
+  },
+  {
+   "id": "regalos",
+   "texto": "En diciembre fueron cinco regalos. Cada uno, en cuatro pagos."
+  },
+  {
+   "id": "juntos",
+   "texto": "Y lo peor: esos veinte pagos nunca los ves juntos."
+  },
+  {
+   "id": "wow",
+   "texto": "Y no soy el único: en Estados Unidos, se calcula que esta Navidad se pagaron así más de veintiún mil millones de dólares."
+  },
+  {
+   "id": "acaba",
+   "texto": "[sighs] Y yo ya sé cómo acaba esto."
+  },
+  {
+   "id": "giro",
+   "texto": "Porque mi propósito de dos mil veintiséis era… terminar de pagar la de dos mil veinticinco."
+  },
+  {
+   "id": "cierre",
+   "texto": "No es si lo puedes pagar a plazos. Es cuánto de tu enero ya vendiste. ¿Cuál arrastras tú?"
+  }
+ ]
+}

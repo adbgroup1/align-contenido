@@ -1,0 +1,651 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v4",
+ "voz": "2MReRxwHryPADP3eO7Va",
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Mi propósito para dos mil veintisiete: terminar de pagar la Navidad de dos mil veintiséis.",
+   "archivo": "hook.mp3",
+   "segundos": 5.485714,
+   "palabras": [
+    {
+     "t": "Mi",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "propósito",
+     "inicio": 0.28,
+     "fin": 0.72
+    },
+    {
+     "t": "para",
+     "inicio": 0.84,
+     "fin": 0.96
+    },
+    {
+     "t": "dos",
+     "inicio": 1.04,
+     "fin": 1.12
+    },
+    {
+     "t": "mil",
+     "inicio": 1.2,
+     "fin": 1.28
+    },
+    {
+     "t": "veintisiete:",
+     "inicio": 1.32,
+     "fin": 2.48
+    },
+    {
+     "t": "terminar",
+     "inicio": 2.56,
+     "fin": 2.96
+    },
+    {
+     "t": "de",
+     "inicio": 3.04,
+     "fin": 3.12
+    },
+    {
+     "t": "pagar",
+     "inicio": 3.2,
+     "fin": 3.36
+    },
+    {
+     "t": "la",
+     "inicio": 3.44,
+     "fin": 3.52
+    },
+    {
+     "t": "Navidad",
+     "inicio": 3.64,
+     "fin": 4
+    },
+    {
+     "t": "de",
+     "inicio": 4.04,
+     "fin": 4.08
+    },
+    {
+     "t": "dos",
+     "inicio": 4.16,
+     "fin": 4.24
+    },
+    {
+     "t": "mil",
+     "inicio": 4.4,
+     "fin": 4.48
+    },
+    {
+     "t": "veintiséis.",
+     "inicio": 4.52,
+     "fin": 5.52
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Y te enseño cuánto de tu enero ya está vendido.",
+   "archivo": "promesa.mp3",
+   "segundos": 3.004082,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "te",
+     "inicio": 0.12,
+     "fin": 0.16
+    },
+    {
+     "t": "enseño",
+     "inicio": 0.24,
+     "fin": 0.64
+    },
+    {
+     "t": "cuánto",
+     "inicio": 0.8,
+     "fin": 1.16
+    },
+    {
+     "t": "de",
+     "inicio": 1.2,
+     "fin": 1.28
+    },
+    {
+     "t": "tu",
+     "inicio": 1.36,
+     "fin": 1.44
+    },
+    {
+     "t": "enero",
+     "inicio": 1.56,
+     "fin": 1.76
+    },
+    {
+     "t": "ya",
+     "inicio": 1.92,
+     "fin": 2.08
+    },
+    {
+     "t": "está",
+     "inicio": 2.16,
+     "fin": 2.32
+    },
+    {
+     "t": "vendido.",
+     "inicio": 2.36,
+     "fin": 3.04
+    }
+   ]
+  },
+  {
+   "id": "regalos",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "En diciembre fueron cinco regalos. Cada uno, en cuatro pagos.",
+   "archivo": "regalos.mp3",
+   "segundos": 4.205714,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "diciembre",
+     "inicio": 0.24,
+     "fin": 0.64
+    },
+    {
+     "t": "fueron",
+     "inicio": 0.68,
+     "fin": 1.04
+    },
+    {
+     "t": "cinco",
+     "inicio": 1.12,
+     "fin": 1.36
+    },
+    {
+     "t": "regalos.",
+     "inicio": 1.44,
+     "fin": 2
+    },
+    {
+     "t": "Cada",
+     "inicio": 2.32,
+     "fin": 2.56
+    },
+    {
+     "t": "uno,",
+     "inicio": 2.64,
+     "fin": 2.96
+    },
+    {
+     "t": "en",
+     "inicio": 3.08,
+     "fin": 3.2
+    },
+    {
+     "t": "cuatro",
+     "inicio": 3.24,
+     "fin": 3.44
+    },
+    {
+     "t": "pagos.",
+     "inicio": 3.52,
+     "fin": 4.24
+    }
+   ]
+  },
+  {
+   "id": "juntos",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Y lo peor: esos veinte pagos nunca los ves juntos.",
+   "archivo": "juntos.mp3",
+   "segundos": 3.970612,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "lo",
+     "inicio": 0.2,
+     "fin": 0.24
+    },
+    {
+     "t": "peor:",
+     "inicio": 0.32,
+     "fin": 1.12
+    },
+    {
+     "t": "esos",
+     "inicio": 1.2,
+     "fin": 1.44
+    },
+    {
+     "t": "veinte",
+     "inicio": 1.48,
+     "fin": 1.68
+    },
+    {
+     "t": "pagos",
+     "inicio": 1.76,
+     "fin": 2.24
+    },
+    {
+     "t": "nunca",
+     "inicio": 2.48,
+     "fin": 2.8
+    },
+    {
+     "t": "los",
+     "inicio": 2.88,
+     "fin": 2.96
+    },
+    {
+     "t": "ves",
+     "inicio": 3.04,
+     "fin": 3.12
+    },
+    {
+     "t": "juntos.",
+     "inicio": 3.2,
+     "fin": 4
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Y no soy el único: en Estados Unidos, se calcula que esta Navidad se pagaron así más de veintiún mil millones de dólares.",
+   "archivo": "wow.mp3",
+   "segundos": 7.706122,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "no",
+     "inicio": 0.16,
+     "fin": 0.24
+    },
+    {
+     "t": "soy",
+     "inicio": 0.32,
+     "fin": 0.44
+    },
+    {
+     "t": "el",
+     "inicio": 0.48,
+     "fin": 0.56
+    },
+    {
+     "t": "único:",
+     "inicio": 0.64,
+     "fin": 1.36
+    },
+    {
+     "t": "en",
+     "inicio": 1.4,
+     "fin": 1.44
+    },
+    {
+     "t": "Estados",
+     "inicio": 1.52,
+     "fin": 1.84
+    },
+    {
+     "t": "Unidos,",
+     "inicio": 1.92,
+     "fin": 2.48
+    },
+    {
+     "t": "se",
+     "inicio": 2.56,
+     "fin": 2.64
+    },
+    {
+     "t": "calcula",
+     "inicio": 2.8,
+     "fin": 3
+    },
+    {
+     "t": "que",
+     "inicio": 3.04,
+     "fin": 3.2
+    },
+    {
+     "t": "esta",
+     "inicio": 3.32,
+     "fin": 3.44
+    },
+    {
+     "t": "Navidad",
+     "inicio": 3.52,
+     "fin": 3.92
+    },
+    {
+     "t": "se",
+     "inicio": 4,
+     "fin": 4.08
+    },
+    {
+     "t": "pagaron",
+     "inicio": 4.16,
+     "fin": 4.48
+    },
+    {
+     "t": "así",
+     "inicio": 4.6,
+     "fin": 4.88
+    },
+    {
+     "t": "más",
+     "inicio": 4.96,
+     "fin": 5.12
+    },
+    {
+     "t": "de",
+     "inicio": 5.2,
+     "fin": 5.28
+    },
+    {
+     "t": "veintiún",
+     "inicio": 5.36,
+     "fin": 5.92
+    },
+    {
+     "t": "mil",
+     "inicio": 6.08,
+     "fin": 6.24
+    },
+    {
+     "t": "millones",
+     "inicio": 6.4,
+     "fin": 6.8
+    },
+    {
+     "t": "de",
+     "inicio": 6.88,
+     "fin": 6.92
+    },
+    {
+     "t": "dólares.",
+     "inicio": 6.96,
+     "fin": 7.76
+    }
+   ]
+  },
+  {
+   "id": "acaba",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Y yo ya sé cómo acaba esto.",
+   "archivo": "acaba.mp3",
+   "segundos": 2.925714,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.88,
+     "fin": 0.96
+    },
+    {
+     "t": "yo",
+     "inicio": 1.04,
+     "fin": 1.2
+    },
+    {
+     "t": "ya",
+     "inicio": 1.28,
+     "fin": 1.36
+    },
+    {
+     "t": "sé",
+     "inicio": 1.44,
+     "fin": 1.6
+    },
+    {
+     "t": "cómo",
+     "inicio": 1.68,
+     "fin": 1.84
+    },
+    {
+     "t": "acaba",
+     "inicio": 1.92,
+     "fin": 2.16
+    },
+    {
+     "t": "esto.",
+     "inicio": 2.24,
+     "fin": 2.96
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Porque mi propósito de dos mil veintiséis era… terminar de pagar la de dos mil veinticinco.",
+   "archivo": "giro.mp3",
+   "segundos": 5.485714,
+   "palabras": [
+    {
+     "t": "Porque",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "mi",
+     "inicio": 0.32,
+     "fin": 0.4
+    },
+    {
+     "t": "propósito",
+     "inicio": 0.48,
+     "fin": 0.88
+    },
+    {
+     "t": "de",
+     "inicio": 0.92,
+     "fin": 0.96
+    },
+    {
+     "t": "dos",
+     "inicio": 1.04,
+     "fin": 1.12
+    },
+    {
+     "t": "mil",
+     "inicio": 1.2,
+     "fin": 1.28
+    },
+    {
+     "t": "veintiséis",
+     "inicio": 1.36,
+     "fin": 1.92
+    },
+    {
+     "t": "era…",
+     "inicio": 2.16,
+     "fin": 2.96
+    },
+    {
+     "t": "terminar",
+     "inicio": 3.16,
+     "fin": 3.52
+    },
+    {
+     "t": "de",
+     "inicio": 3.6,
+     "fin": 3.68
+    },
+    {
+     "t": "pagar",
+     "inicio": 3.76,
+     "fin": 4
+    },
+    {
+     "t": "la",
+     "inicio": 4.08,
+     "fin": 4.16
+    },
+    {
+     "t": "de",
+     "inicio": 4.2,
+     "fin": 4.24
+    },
+    {
+     "t": "dos",
+     "inicio": 4.32,
+     "fin": 4.4
+    },
+    {
+     "t": "mil",
+     "inicio": 4.48,
+     "fin": 4.56
+    },
+    {
+     "t": "veinticinco.",
+     "inicio": 4.6,
+     "fin": 5.52
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "No es si lo puedes pagar a plazos. Es cuánto de tu enero ya vendiste. ¿Cuál arrastras tú?",
+   "archivo": "cierre.mp3",
+   "segundos": 6.034286,
+   "palabras": [
+    {
+     "t": "No",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "es",
+     "inicio": 0.24,
+     "fin": 0.4
+    },
+    {
+     "t": "si",
+     "inicio": 0.56,
+     "fin": 0.64
+    },
+    {
+     "t": "lo",
+     "inicio": 0.72,
+     "fin": 0.8
+    },
+    {
+     "t": "puedes",
+     "inicio": 0.853,
+     "fin": 1.04
+    },
+    {
+     "t": "pagar",
+     "inicio": 1.12,
+     "fin": 1.28
+    },
+    {
+     "t": "a",
+     "inicio": 1.36,
+     "fin": 1.4
+    },
+    {
+     "t": "plazos.",
+     "inicio": 1.44,
+     "fin": 2.32
+    },
+    {
+     "t": "Es",
+     "inicio": 2.44,
+     "fin": 2.56
+    },
+    {
+     "t": "cuánto",
+     "inicio": 2.8,
+     "fin": 3.2
+    },
+    {
+     "t": "de",
+     "inicio": 3.24,
+     "fin": 3.28
+    },
+    {
+     "t": "tu",
+     "inicio": 3.36,
+     "fin": 3.44
+    },
+    {
+     "t": "enero",
+     "inicio": 3.56,
+     "fin": 3.76
+    },
+    {
+     "t": "ya",
+     "inicio": 3.84,
+     "fin": 4
+    },
+    {
+     "t": "vendiste.",
+     "inicio": 4.04,
+     "fin": 4.96
+    },
+    {
+     "t": "¿Cuál",
+     "inicio": 4.987,
+     "fin": 5.12
+    },
+    {
+     "t": "arrastras",
+     "inicio": 5.24,
+     "fin": 5.6
+    },
+    {
+     "t": "tú?",
+     "inicio": 5.64,
+     "fin": 6.08
+    }
+   ]
+  }
+ ]
+}
