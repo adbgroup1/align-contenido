@@ -1,15 +1,37 @@
-# Parrilla de temas · 23 dic 2026 (Director de temas)
+# Parrilla de temas · 24 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Decimotercera parrilla. Cubre del mié 23 al jue 31 dic (y deja la reserva lista para la Semana del sáb 26, que
-produce W53). Los huecos ya ocupados por vídeos programados en Metricool no se tocan. Notion (23 dic): W51-13, W52-01 y
-W52-02 **Publicados**; W51-10, 14, 15 y W52-03, 05, 07, 08, 09, 10, 11 y 13 **Programados**; W51-11 y W52-04
-**Aprobados**; W51-12, W52-06 y W52-12 **Devueltos**. Sin filas W53 ni W01. Había 5 encargos libres (E-19, E-24, E-28,
-E-29, E-31) + E-30 en reserva: **AHORRO** (solo actualidad y huecos). **WebFetch no llega a los medios** (df.cl, fuera
-de la red permitida): cifras de los resúmenes del buscador, con fuente y «según…».*
+*Decimocuarta parrilla. Cubre del jue 24 dic al dom 3 ene (los últimos huecos de W53). Los huecos ya ocupados por
+vídeos programados en Metricool no se tocan. Notion (24 dic): W52-01, 02 y 13 **Publicados**; W52-03, 04, 05, 07, 08,
+09, 10, 11 y 14 **Programados**; W53-01, 02 y 03 **Aprobados**; W53-04 y 05 **Revisión manager OK**; W52-06, W52-12 y
+**W53-06 (rituales, E-28) Devueltos**. Hasta el 31 dic todo está encargado; libres solo la reserva (3) y E-28 de
+vuelta: menos de 5, así que se abren los huecos del 1 al 3 de enero. **WebFetch no llega a los medios**
+(bloomberglinea.com, fuera de la red permitida): cifras de los resúmenes del buscador, con fuente y «según…».*
 
-**Cambios de hoy (23 dic):**
+**Cambios de hoy (24 dic):**
+- **E-33 nuevo (sáb 2 ene, P1, actualidad · veta B):** Anthropic entró en el Nasdaq-100 el lun 21 dic tras ≈ +87 % en
+  su primer mes en bolsa, y ese mismo día cayó ≈10–11 %. Los fondos que copian el índice **tenían que comprarla**
+  (JPMorgan estimó ≈US$12.700 M de compras). Es la mejor excusa del año para contar **qué es un índice y qué hace un
+  fondo indexado por dentro**.
+- **E-34 nuevo (vie 1 ene, P3 · macro, actualidad · veta E):** el 1 de enero sube el salario mínimo en México un
+  **10,5 %** (DOF, 22 dic) y en otros países de la región: el aumento «en papel» contra el aumento real (inflación).
+- **E-35 nuevo (dom 3 ene, P1, veta C):** el balance de 2026: el oro («refugio») y el bitcoin («oro digital») fueron
+  los grandes activos en pérdidas; las materias primas, las que más subieron. Nadie lo anticipó: **diversificar** es
+  admitir que no sabes cuál gana.
+- **E-28 (rituales) vuelve a libre:** W53-06 devuelto por el manager. Caduca el 1 ene: solo vale para el 30–31 dic
+  con un guion nuevo; si no sale, al banco (T-45) para diciembre de 2027.
+- **A Encargados:** E-32 → W52-14 (Programado). E-29 → W53-03, E-30 → W53-01, E-24 → W53-04, E-31 → W53-05, YouTube
+  (E-X) → W53-02.
+- **Veta A (23–24 dic):** sin una noticia mundial con lado de dinero más fuerte que la Navidad (ya cubierta por E-32 y
+  W52-03); gasto en regalos (Kantar: ≈600.000 pesos colombianos y 5 regalos de media, Vanguardia, 21 dic): local, no
+  encargo. **Veta B:** cierre de Wall Street del 22 y 23 dic: **sin dato** en fuentes públicas a las 08:40 UTC; 24 dic
+  sesión corta y 25 cerrado. Anthropic → E-33. Inflación de México 1.ª quincena de dic 2026: **sin dato** aún (la
+  última, 3,96 % en la 1.ª de nov, INEGI). Veta D: Anthropic (E-33). Veta E: Año Nuevo y salario (E-34). Veta F: nada
+  nuevo mejor que E-31 y E-34.
+
+<details><summary>Cambios del 23 dic (para contexto)</summary>
+
 - **E-32 nuevo, exprés (jue 24, Nochebuena):** la canción de Navidad de 1994 que sigue pagando cada diciembre, contada
   como **un activo que trabaja solo** (lo que es un ingreso recurrente y por qué casi nada se parece a eso). Lo recoge la
   **Investigación de tarde** hoy; caduca el 26. Música y regalías: 0 de 15.
@@ -30,6 +52,8 @@ de la red permitida): cifras de los resúmenes del buscador, con fuente y «seg�
 - **Veta A (22–23 dic):** sin una noticia mundial con lado de dinero neutro más fuerte que la Navidad: la superluna del
   23 dic (sin dinero), gasto navideño de México (cifra de 2025, no de 2026). La canción navideña → E-32. Vetas C y D:
   E-32 (activo que paga). Veta E: Nochebuena (E-32), Inocentes (E-29), Año Nuevo (E-28, E-30). Veta F: E-31.
+
+</details>
 
 <details><summary>Cambios del 22 dic (para contexto)</summary>
 
@@ -276,7 +300,7 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
   - **Cuidado legal:** ni un bono, fondo ni banco con nombre; no decir «ahora conviene comprar bonos» ni predecir la
     próxima subida; concepto. Tasas como **concepto de bono**, no como dato suelto (exprés de tasas = MATAR).
   - **Separación:** no el día siguiente a E-27 si Decisiones solo pone uno el 27: entonces va E-28 el 27 y E-26 el 28.
-- **E-28 · Calzones amarillos, lentejas y la maleta: los rituales de Año Nuevo para «atraer dinero» contra el único que funciona** → W53 (Semana, tanda 1, idea 6) · `P4` · inversión: no · caduca: 1 ene · sale del banco (T-45)
+- **E-28 · Calzones amarillos, lentejas y la maleta: los rituales de Año Nuevo para «atraer dinero» contra el único que funciona** · **libre de nuevo el 24 dic** (W53-06 devuelto; solo 30–31 dic con guion nuevo, si no, al banco T-45) · `P4` · inversión: no · caduca: 1 ene · sale del banco (T-45)
   - **Por qué ahora:** la última semana del año; en toda Latinoamérica circulan los rituales de Nochevieja para la
     prosperidad (ropa interior amarilla, lentejas en el bolsillo, dar la vuelta a la manzana con una maleta, las 12
     uvas) y cada año se vuelven tema y meme (El Financiero, 31 dic 2025; banco `TEMAS.md`, T-45).
@@ -385,6 +409,72 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
     nada». **No repetir la asimetría −50/+50** de W52-02 y W52-07: aquí manda la euforia contra el silencio.
 
 
+### Vie 1 ene 2027 (Año Nuevo)
+- **E-34 · El 1 de enero te suben el sueldo mínimo un 10,5 %… ¿cuánto de eso es aumento de verdad?** · `P3` · inversión: no (macro) · caduca: 15 ene · **nuevo el 24 dic**
+  - **Por qué ahora:** la Conasami fijó para 2027 un aumento del **10,5 %** al salario mínimo general de México (de
+    315,04 a **348,12 pesos diarios**, ≈10.588,65 al mes) y del 5 % en la frontera norte, vigente el 1 de enero;
+    resolución publicada en el DOF ([La Razón, 22 dic 2026](https://www.razon.com.mx/negocios/2026/12/22/conasami-hace-oficial-alza-al-salario-minimo/);
+    [El Contribuyente, dic 2026](https://www.elcontribuyente.mx/2026/12/es-oficial-el-salario-minimo-sube-10-5-en-2027-y-5-en-la-frontera/)).
+    Es el menor aumento desde 2019 (13 % en 2026, según Líder Empresarial). Otros países de la región también ajustan
+    en estas fechas (Bloomberg Línea, «Salario mínimo 2027»), cada uno con su calendario.
+  - **Puente al dinero:** un aumento nominal no es un aumento real: lo que importa es cuánto sube tu sueldo **frente a
+    lo que suben los precios**. Si el sueldo sube 10,5 % y los precios ≈4 %, el poder de compra sube ≈6 %; si tu
+    sueldo no se mueve, cada año compras menos. Sirve para cualquier sueldo, no solo el mínimo.
+  - **Dato:** 10,5 % y 348,12 pesos/día (fuentes de arriba). Inflación de México: **3,96 %** anual en la 1.ª quincena
+    de noviembre de 2026 ([INEGI](https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_1q2026_11.pdf));
+    la de diciembre, **sin dato** a hoy (el guion usa la última publicada, con su fecha). La resta es aproximada:
+    decirlo así. En dólares, con el tipo de cambio del día y su fuente, o sin conversión.
+  - **Ángulo:** dos carritos del súper: el de enero de 2026 y el de enero de 2027, con el sueldo de cada año al lado;
+    «te subieron 10,5 %, pero el carrito también subió». La pregunta compartible: «¿a ti cuánto te subieron?».
+  - **Cuidado legal:** sin opinar de la política salarial ni de partidos o personas; hechos publicados. Nada de
+    «invierte tu aumento en…». **La Calcu (H57) está cerrada hasta medir**: no usar su plantilla. No pegarlo a E-31 ni
+    a W53-05 (deudas de Navidad) el mismo día.
+
+### Sáb 2 ene
+- **E-33 · Los fondos indexados no eligieron comprar Anthropic: estaban obligados. Qué es un índice por dentro** · `P1` · inversión: sí · caduca: 10 ene · candidato para Alain · **nuevo el 24 dic**
+  - **Por qué ahora:** Anthropic (la empresa de IA detrás de Claude) salió a bolsa en noviembre, subió ≈ +87 % en su
+    primer mes y Nasdaq la metió en el **Nasdaq-100** por su regla de «entrada rápida», antes de la apertura del lun 21
+    dic, en lugar de CoreWeave ([El Boletín](https://www.elboletin.com/anthropic-entra-en-el-nasdaq-100-tras-dispararse-un-868-en-apenas-un-mes-en-bolsa/);
+    [Diario Estrategia](https://www.diarioestrategia.cl/texto-diario/mostrar/6121515/anthropic-incorporara-nasdaq-100-21-diciembre)).
+    JPMorgan estimó ≈**US$12.700 M** de compras de los fondos que copian el índice (otras estimaciones, hasta
+    ≈US$19.000 M) y un peso de ≈2,78 % ([Diario Bitcoin](https://www.diariobitcoin.com/mercados/anthropic-entrara-al-nasdaq-100-y-podria-atraer-mas-de-usd-12-000-millones/)).
+    El día que entró, la acción **cayó ≈10–11 %** (Reuters, citado por
+    [Yahoo Finanzas](https://es-us.finanzas.yahoo.com/noticias/anthropic-cae-ma-s-8-170700540.html) y
+    [Minuto30](https://www.minuto30.com/anthropic-caida-wall-street-nasdaq-100/2465908/)).
+  - **Puente al dinero:** un fondo indexado no «elige» empresas: copia una lista con reglas. Si una empresa entra en
+    la lista, el fondo la compra; si sale, la vende. Quien tiene un fondo indexado ya es dueño de un trocito de lo que
+    entra, sin decidirlo. Por eso es barato y por eso no esquiva las modas: las sigue.
+  - **Dato:** solo las cifras de arriba, como «se estima» y «según…»; las caídas del 21 dic varían entre fuentes
+    (−9,6 % al cierre, −11,2 % en el día): redondear a «≈10 %» y citar. Precio de hoy: **sin dato** (el guion no lo usa).
+  - **Ángulo:** «Miles de millones de dólares compraron la misma acción el mismo día… y ninguno lo decidió»: la lista
+    del club que se actualiza sola y el portero que deja pasar al nuevo. Remate: el día que todos están obligados a
+    comprar no es el día en que el precio sube (cayó ≈10 %).
+  - **Cuidado legal:** **ni recomendar ni desaconsejar** la acción, ni ningún fondo con nombre o ticker (nada de QQQ);
+    el índice y el fondo indexado como concepto. Lo pasado con fecha y «no garantiza nada». **Conflicto de interés:**
+    este sistema funciona con Claude, de Anthropic: contarlo como hecho de mercado, sin elogios ni críticas a la
+    empresa. Asunto «índices y fondos indexados» (1 en los últimos 15, W51-14), no «Bolsa de EE. UU. cae»; aun así, no
+    el día después de E-24 (30 dic) si se mueve.
+
+### Dom 3 ene
+- **E-35 · El «refugio» y el «oro digital» fueron los que más perdieron en 2026: por qué nadie acierta y se diversifica** · `P1` · inversión: sí · caduca: 15 ene (balance del año) · **nuevo el 24 dic**
+  - **Por qué ahora:** primeros días del año, todos los medios hacen el balance de 2026. Según Charlie Bilello (citado
+    por [BeInCrypto](https://es.beincrypto.com/bitcoin-oro-peores-activos-2026-2/) y
+    [CryptoPotato](https://cryptopotato.com/es/bitcoin-y-el-oro-son-los-unicos-grandes-activos-en-perdidas-durante-2026/)),
+    bitcoin y oro fueron los únicos grandes activos en pérdidas del año (≈ −32 % y ≈ −16 % en su último corte), mientras
+    las materias primas subían ≈ +52 % (corte de octubre) y el S&P 500 ≈ +7–9 %. En enero de 2026 casi nadie lo
+    esperaba: el oro venía de más de US$5.500 la onza ([Euronews, 11 dic 2026](https://es.euronews.com/2026/12/11/el-oro-sufre-su-peor-ejercicio-en-mas-de-una-decada-tras-desplomarse-desde-sus-maximos-his)).
+  - **Puente al dinero:** diversificar no es «tener muchas cosas», es repartir entre cosas que **no se mueven igual**,
+    porque nadie sabe cuál ganará el año que viene. El que lo puso todo en «lo seguro» de 2025 tuvo su peor año.
+  - **Dato:** las cifras de arriba son de cortes distintos: decir «según…» y la fecha de cada una, o usar solo el signo
+    (ganó / perdió). Cierre definitivo de 2026: **sin dato** hasta el 31 dic; si el guion se escribe después, que lo
+    busque Investigación con fuente.
+  - **Ángulo:** «Si en enero de 2026 te preguntaban qué era lo más seguro, ¿qué decías?»: cuatro cajas de regalo
+    cerradas (oro, bitcoin, bolsa, materias primas) que se abren una a una; la que parecía segura está vacía. Remate:
+    «no se trata de adivinar la caja; se trata de no ponerlo todo en una».
+  - **Cuidado legal:** nada de «para 2027 compra…» ni predicciones; ningún producto, fondo o plataforma; cripto solo
+    como riesgo; lo pasado con fecha y «no garantiza nada». No repetir el gancho de W52-04 (oro) ni de W53-01
+    (bitcoin): aquí manda la **comparación entre cajas**, no un activo.
+
 ## Reserva (3 + E-5 en el banco)
 - **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no · **a reserva el 23 dic** (W52-06 devuelto el 16 dic; vuelve cuando no haya acciones al lado)
   - **Por qué ahora:** con la bolsa en corrección (E-20) y el debate de la burbuja de la IA (E-6), la pregunta de la
@@ -428,6 +518,10 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
   con nombre), no el cierre del día.
 
 ## Saturados (no encargar salvo ESCALAR)
+*24 dic: ventana de los 15 sin devueltos (W52-03, 04, 05, 07, 08, 09, 10, 11, 13, 14 y W53-01 a 05): Interés
+compuesto · 2 (W52-05, W52-08; W51-15 sale): ya no saturado, pero E-17 acaba de salir. Bolsa de EE. UU. y acciones ·
+2 (W52-07, W53-04) + W52-02 publicado: al límite; E-33 va como «índices y fondos indexados». Cripto · 1 (W53-01), oro
+· 1 (W52-04), estafas · 1 (W53-03), deudas · 2 (W52-03, W53-05): enero sin más deudas. Salario · 0 (E-34).*
 *23 dic: sin filas nuevas en Notion; la ventana de los 15 no cambia (Interés compuesto · 3, **saturado**; Bolsa de
 EE. UU. y acciones · 2 + E-24; Cine · 2: nada de cine hasta enero). Música y regalías · 0 (E-32). Oro · 1 (W52-04,
 sin publicar).*
@@ -467,6 +561,12 @@ saturado hasta enero.*
 - Deudas y tarjeta · 2 (W51-02, W51-05): E-16 va de regalos y del «yo de enero», no del pago mínimo.
 
 ## Encargados
+- E-32 · La canción de 1994 que vuelve a cobrar · **W52-14** (exprés, Programado) · 23 dic
+- E-29 · Inocentes: «10 % al mes» · **W53-03** (Aprobado) · 23 dic
+- E-30 · Bitcoin: dos pizzas, 10.000 BTC · **W53-01** (Aprobado) · 23 dic
+- E-24 · Tesla–SpaceX: una acción tiene una discusión · **W53-04** (Revisión manager OK) · 23 dic
+- E-31 · La Navidad a plazos: el propósito de 2027 · **W53-05** (Revisión manager OK) · 23 dic
+- E-28 · Rituales de Año Nuevo · W53-06 **Devuelto** (24 dic): vuelve a libre
 - E-X · YouTube por 1.650 M$ (2006) contra lo que factura hoy en 10 días (variación 1 de 2 de H84, buzón de Resultados 23 dic) · **W53** (Semana, tanda 1, idea 3) · 23 dic
 - E-X · Marvel por 4.000 M$ contra un fin de semana de *Avengers: Doomsday* (H84) · **W52-13** (exprés de Investigación, Programado) · 21 dic
 - E-18 · Lee Majors: los 6 millones de dólares, hoy · **W51-15** (exprés, Programado) · 20 dic
