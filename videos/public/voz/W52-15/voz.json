@@ -1,0 +1,635 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "HxRDsm0E8jdUUrG0lqbK + iBGVhgcEZS6A5gTOjqSJ + j3pzCmrdzkT5DUtyT61a",
+ "reparto": {
+  "narrador": "HxRDsm0E8jdUUrG0lqbK",
+  "mama": "mama",
+  "jitomate": "villano"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "HxRDsm0E8jdUUrG0lqbK",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "En una sola quincena, el jitomate subió cincuenta y ocho por ciento.",
+   "archivo": "hook.mp3",
+   "segundos": 5.146122,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0.139,
+     "fin": 0.16
+    },
+    {
+     "t": "una",
+     "inicio": 0.24,
+     "fin": 0.48
+    },
+    {
+     "t": "sola",
+     "inicio": 0.544,
+     "fin": 0.8
+    },
+    {
+     "t": "quincena,",
+     "inicio": 0.827,
+     "fin": 1.76
+    },
+    {
+     "t": "el",
+     "inicio": 1.787,
+     "fin": 1.84
+    },
+    {
+     "t": "jitomate",
+     "inicio": 1.9,
+     "fin": 2.4
+    },
+    {
+     "t": "subió",
+     "inicio": 2.46,
+     "fin": 2.8
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 2.88,
+     "fin": 3.44
+    },
+    {
+     "t": "y",
+     "inicio": 3.52,
+     "fin": 3.6
+    },
+    {
+     "t": "ocho",
+     "inicio": 3.68,
+     "fin": 3.84
+    },
+    {
+     "t": "por",
+     "inicio": 3.9,
+     "fin": 4.08
+    },
+    {
+     "t": "ciento.",
+     "inicio": 4.12,
+     "fin": 5.12
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "HxRDsm0E8jdUUrG0lqbK",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y llegó justo a la cena. Al final te digo cuánto cobrarías tú.",
+   "archivo": "promesa.mp3",
+   "segundos": 4.675918,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "llegó",
+     "inicio": 0.128,
+     "fin": 0.4
+    },
+    {
+     "t": "justo",
+     "inicio": 0.467,
+     "fin": 0.8
+    },
+    {
+     "t": "a",
+     "inicio": 0.84,
+     "fin": 0.88
+    },
+    {
+     "t": "la",
+     "inicio": 0.907,
+     "fin": 0.96
+    },
+    {
+     "t": "cena.",
+     "inicio": 1.04,
+     "fin": 1.8
+    },
+    {
+     "t": "Al",
+     "inicio": 1.947,
+     "fin": 2.24
+    },
+    {
+     "t": "final",
+     "inicio": 2.293,
+     "fin": 2.56
+    },
+    {
+     "t": "te",
+     "inicio": 2.587,
+     "fin": 2.64
+    },
+    {
+     "t": "digo",
+     "inicio": 2.7,
+     "fin": 2.96
+    },
+    {
+     "t": "cuánto",
+     "inicio": 3.013,
+     "fin": 3.4
+    },
+    {
+     "t": "cobrarías",
+     "inicio": 3.43,
+     "fin": 3.76
+    },
+    {
+     "t": "tú.",
+     "inicio": 3.84,
+     "fin": 4.64
+    }
+   ]
+  },
+  {
+   "id": "bacalao",
+   "personaje": "mama",
+   "voz": "iBGVhgcEZS6A5gTOjqSJ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Ay, no! ¿Y ahora con qué hago el bacalao?",
+   "archivo": "bacalao.mp3",
+   "segundos": 3.160816,
+   "palabras": [
+    {
+     "t": "¡Ay,",
+     "inicio": 0.32,
+     "fin": 0.6
+    },
+    {
+     "t": "no!",
+     "inicio": 0.667,
+     "fin": 0.96
+    },
+    {
+     "t": "¿Y",
+     "inicio": 1.04,
+     "fin": 1.24
+    },
+    {
+     "t": "ahora",
+     "inicio": 1.26,
+     "fin": 1.36
+    },
+    {
+     "t": "con",
+     "inicio": 1.42,
+     "fin": 1.6
+    },
+    {
+     "t": "qué",
+     "inicio": 1.66,
+     "fin": 1.84
+    },
+    {
+     "t": "hago",
+     "inicio": 1.88,
+     "fin": 2
+    },
+    {
+     "t": "el",
+     "inicio": 2.027,
+     "fin": 2.08
+    },
+    {
+     "t": "bacalao?",
+     "inicio": 2.16,
+     "fin": 3.12
+    }
+   ]
+  },
+  {
+   "id": "cabecera",
+   "personaje": "jitomate",
+   "voz": "j3pzCmrdzkT5DUtyT61a",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Este año me siento en la cabecera, señora.",
+   "archivo": "cabecera.mp3",
+   "segundos": 2.507755,
+   "palabras": [
+    {
+     "t": "Este",
+     "inicio": 0.269,
+     "fin": 0.32
+    },
+    {
+     "t": "año",
+     "inicio": 0.38,
+     "fin": 0.56
+    },
+    {
+     "t": "me",
+     "inicio": 0.613,
+     "fin": 0.72
+    },
+    {
+     "t": "siento",
+     "inicio": 0.8,
+     "fin": 1.12
+    },
+    {
+     "t": "en",
+     "inicio": 1.147,
+     "fin": 1.2
+    },
+    {
+     "t": "la",
+     "inicio": 1.253,
+     "fin": 1.36
+    },
+    {
+     "t": "cabecera,",
+     "inicio": 1.4,
+     "fin": 1.92
+    },
+    {
+     "t": "señora.",
+     "inicio": 2,
+     "fin": 2.48
+    }
+   ]
+  },
+  {
+   "id": "inflacion",
+   "personaje": "narrador",
+   "voz": "HxRDsm0E8jdUUrG0lqbK",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y no vino solo: la inflación de México subió a cuatro punto sesenta y ocho por ciento al año.",
+   "archivo": "inflacion.mp3",
+   "segundos": 5.955918,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "no",
+     "inicio": 0.133,
+     "fin": 0.24
+    },
+    {
+     "t": "vino",
+     "inicio": 0.28,
+     "fin": 0.48
+    },
+    {
+     "t": "solo:",
+     "inicio": 0.544,
+     "fin": 0.88
+    },
+    {
+     "t": "la",
+     "inicio": 1.093,
+     "fin": 1.52
+    },
+    {
+     "t": "inflación",
+     "inicio": 1.568,
+     "fin": 2
+    },
+    {
+     "t": "de",
+     "inicio": 2.027,
+     "fin": 2.08
+    },
+    {
+     "t": "México",
+     "inicio": 2.171,
+     "fin": 2.72
+    },
+    {
+     "t": "subió",
+     "inicio": 2.8,
+     "fin": 3.36
+    },
+    {
+     "t": "a",
+     "inicio": 3.44,
+     "fin": 3.52
+    },
+    {
+     "t": "cuatro",
+     "inicio": 3.566,
+     "fin": 3.84
+    },
+    {
+     "t": "punto",
+     "inicio": 3.907,
+     "fin": 4.24
+    },
+    {
+     "t": "sesenta",
+     "inicio": 4.3,
+     "fin": 4.64
+    },
+    {
+     "t": "y",
+     "inicio": 4.68,
+     "fin": 4.72
+    },
+    {
+     "t": "ocho",
+     "inicio": 4.76,
+     "fin": 4.88
+    },
+    {
+     "t": "por",
+     "inicio": 4.94,
+     "fin": 5.12
+    },
+    {
+     "t": "ciento",
+     "inicio": 5.2,
+     "fin": 5.44
+    },
+    {
+     "t": "al",
+     "inicio": 5.467,
+     "fin": 5.52
+    },
+    {
+     "t": "año.",
+     "inicio": 5.6,
+     "fin": 5.92
+    }
+   ]
+  },
+  {
+   "id": "quincena",
+   "personaje": "narrador",
+   "voz": "HxRDsm0E8jdUUrG0lqbK",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Si tu quincena de diez mil pesos subiera igual…",
+   "archivo": "quincena.mp3",
+   "segundos": 2.690612,
+   "palabras": [
+    {
+     "t": "Si",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "tu",
+     "inicio": 0.187,
+     "fin": 0.24
+    },
+    {
+     "t": "quincena",
+     "inicio": 0.267,
+     "fin": 0.72
+    },
+    {
+     "t": "de",
+     "inicio": 0.773,
+     "fin": 0.88
+    },
+    {
+     "t": "diez",
+     "inicio": 0.92,
+     "fin": 1.12
+    },
+    {
+     "t": "mil",
+     "inicio": 1.14,
+     "fin": 1.2
+    },
+    {
+     "t": "pesos",
+     "inicio": 1.32,
+     "fin": 1.92
+    },
+    {
+     "t": "subiera",
+     "inicio": 1.98,
+     "fin": 2.32
+    },
+    {
+     "t": "igual…",
+     "inicio": 2.4,
+     "fin": 2.8
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "HxRDsm0E8jdUUrG0lqbK",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "…cobrarías quince mil ochocientos veinte. Spoiler: no subió.",
+   "archivo": "wow.mp3",
+   "segundos": 6.269388,
+   "palabras": [
+    {
+     "t": "…cobrarías",
+     "inicio": 0.072,
+     "fin": 0.96
+    },
+    {
+     "t": "quince",
+     "inicio": 1.013,
+     "fin": 1.36
+    },
+    {
+     "t": "mil",
+     "inicio": 1.44,
+     "fin": 1.68
+    },
+    {
+     "t": "ochocientos",
+     "inicio": 1.76,
+     "fin": 2.4
+    },
+    {
+     "t": "veinte.",
+     "inicio": 2.453,
+     "fin": 3.56
+    },
+    {
+     "t": "Spoiler:",
+     "inicio": 3.73,
+     "fin": 4.92
+    },
+    {
+     "t": "no",
+     "inicio": 5.067,
+     "fin": 5.36
+    },
+    {
+     "t": "subió.",
+     "inicio": 5.42,
+     "fin": 6.24
+    }
+   ]
+  },
+  {
+   "id": "leccion",
+   "personaje": "mama",
+   "voz": "iBGVhgcEZS6A5gTOjqSJ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "A mí solo me subió la presión, mijo. Si los precios corren y tu sueldo no, te alcanza para menos.",
+   "archivo": "leccion.mp3",
+   "segundos": 7.392653,
+   "palabras": [
+    {
+     "t": "A",
+     "inicio": 0.44,
+     "fin": 0.48
+    },
+    {
+     "t": "mí",
+     "inicio": 0.56,
+     "fin": 0.72
+    },
+    {
+     "t": "solo",
+     "inicio": 0.768,
+     "fin": 0.96
+    },
+    {
+     "t": "me",
+     "inicio": 1.013,
+     "fin": 1.12
+    },
+    {
+     "t": "subió",
+     "inicio": 1.16,
+     "fin": 1.36
+    },
+    {
+     "t": "la",
+     "inicio": 1.413,
+     "fin": 1.52
+    },
+    {
+     "t": "presión,",
+     "inicio": 1.584,
+     "fin": 2.08
+    },
+    {
+     "t": "mijo.",
+     "inicio": 2.12,
+     "fin": 2.48
+    },
+    {
+     "t": "Si",
+     "inicio": 2.667,
+     "fin": 3.04
+    },
+    {
+     "t": "los",
+     "inicio": 3.1,
+     "fin": 3.28
+    },
+    {
+     "t": "precios",
+     "inicio": 3.34,
+     "fin": 3.76
+    },
+    {
+     "t": "corren",
+     "inicio": 3.84,
+     "fin": 4.24
+    },
+    {
+     "t": "y",
+     "inicio": 4.44,
+     "fin": 4.64
+    },
+    {
+     "t": "tu",
+     "inicio": 4.693,
+     "fin": 4.8
+    },
+    {
+     "t": "sueldo",
+     "inicio": 4.853,
+     "fin": 5.28
+    },
+    {
+     "t": "no,",
+     "inicio": 5.36,
+     "fin": 5.6
+    },
+    {
+     "t": "te",
+     "inicio": 5.76,
+     "fin": 6.08
+    },
+    {
+     "t": "alcanza",
+     "inicio": 6.12,
+     "fin": 6.48
+    },
+    {
+     "t": "para",
+     "inicio": 6.544,
+     "fin": 6.8
+    },
+    {
+     "t": "menos.",
+     "inicio": 6.88,
+     "fin": 7.36
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "personaje": "jitomate",
+   "voz": "j3pzCmrdzkT5DUtyT61a",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Nos vemos en el recalentado.",
+   "archivo": "remate.mp3",
+   "segundos": 2.194286,
+   "palabras": [
+    {
+     "t": "Nos",
+     "inicio": 0.22,
+     "fin": 0.24
+    },
+    {
+     "t": "vemos",
+     "inicio": 0.28,
+     "fin": 0.8
+    },
+    {
+     "t": "en",
+     "inicio": 0.853,
+     "fin": 0.96
+    },
+    {
+     "t": "el",
+     "inicio": 1.013,
+     "fin": 1.12
+    },
+    {
+     "t": "recalentado.",
+     "inicio": 1.2,
+     "fin": 2.16
+    }
+   ]
+  }
+ ]
+}

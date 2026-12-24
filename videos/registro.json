@@ -921,6 +921,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-24"
+  },
+  {
+   "id": "W52-15",
+   "estilo": "documental",
+   "formato": "personaje-invitado-hud",
+   "cierre": "pregunta",
+   "pista": "tech-synthpop.mp3",
+   "tema": "mexico",
+   "materia": "finanzas",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-24"
   }
  ]
 }

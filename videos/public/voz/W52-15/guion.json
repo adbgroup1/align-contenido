@@ -1,0 +1,51 @@
+{
+ "modelo": "eleven_v3",
+ "voz": "HxRDsm0E8jdUUrG0lqbK",
+ "reparto": {
+  "narrador": "HxRDsm0E8jdUUrG0lqbK",
+  "mama": "mama",
+  "jitomate": "villano"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[dramatic] En una sola quincena, el jitomate subió cincuenta y ocho por ciento."
+  },
+  {
+   "id": "promesa",
+   "texto": "Y llegó justo a la cena. Al final te digo cuánto cobrarías tú."
+  },
+  {
+   "id": "bacalao",
+   "personaje": "mama",
+   "texto": "[outraged] ¡Ay, no! ¿Y ahora con qué hago el bacalao?"
+  },
+  {
+   "id": "cabecera",
+   "personaje": "jitomate",
+   "texto": "[smug] Este año me siento en la cabecera, señora."
+  },
+  {
+   "id": "inflacion",
+   "texto": "Y no vino solo: la inflación de México subió a cuatro punto sesenta y ocho por ciento al año."
+  },
+  {
+   "id": "quincena",
+   "texto": "Si tu quincena de diez mil pesos subiera igual…"
+  },
+  {
+   "id": "wow",
+   "texto": "[excited] …cobrarías quince mil ochocientos veinte. Spoiler: no subió."
+  },
+  {
+   "id": "leccion",
+   "personaje": "mama",
+   "texto": "[sighs] A mí solo me subió la presión, mijo. Si los precios corren y tu sueldo no, te alcanza para menos."
+  },
+  {
+   "id": "remate",
+   "personaje": "jitomate",
+   "texto": "[mischievously] Nos vemos en el recalentado."
+  }
+ ]
+}
