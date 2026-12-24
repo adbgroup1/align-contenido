@@ -1,0 +1,142 @@
+{
+ "id": "4F3jVK-26DE",
+ "url": "https://www.youtube.com/shorts/4F3jVK-26DE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Rejected by KFC, Now Worth Near $24 Billion 🤯 #shorts",
+ "canal": "STORIES BILLIONAIRE",
+ "vistas": 1310,
+ "ratio": 1310,
+ "duracion_s": 54,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / biografías de emprendedores",
+ "hook": {
+  "texto_y_visual_0_3s": "Tres personas en un KFC; el protagonista es el único rechazado de 24 candidatos.",
+  "tecnica": "contraste de éxito vs fracaso inicial y número exacto",
+  "por_que_engancha": "Genera curiosidad instantánea al mostrar cómo alguien aparentemente inferior es rechazado en una gran multinacional."
+ },
+ "segundo_gancho": "La acumulación de rechazos en 30 trabajos y 10 veces en Harvard, intensificando la narrativa de superación.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Tres personajes en un KFC, cartel superior de '23 de 24 contratados' y el protagonista rechazado.",
+   "tecnica_visual": "stick figures animados, zoom in ligero, rotulación superior en caja roja."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Personaje caminando con sobres de 'No' flotando a su alrededor en Hangzhou, China.",
+   "tecnica_visual": "animación de bucle caminando, aparición de sobres con alpha, texto flotante superior."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 14,
+   "que_se_ve": "Rechazos de Harvard y decisión de convertirse en profesor.",
+   "tecnica_visual": "icono de puerta de Harvard, transición rápida con bocadillo de texto."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 20,
+   "que_se_ve": "Clase de inglés y luego fundación de Alibaba con 18 amigos en 1999.",
+   "tecnica_visual": "cambio de escenario interior, aparición de portátil con logo 'ALIBABA'."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 28,
+   "que_se_ve": "Reunión con Masayoshi Son de SoftBank con un reloj gigante marcando el tiempo.",
+   "tecnica_visual": "reloj analógico animado flotante, gráficos limpios sobre rascacielos."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 35,
+   "que_se_ve": "Jack Ma esperando sin plan ni dinero frente a otros inversores nerviosos.",
+   "tecnica_visual": "bocadillos amarillos de texto, sudor animado en personajes secundarios."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 42,
+   "que_se_ve": "Negociación del cheque de 50 millones reducido a 20 millones por el 32%.",
+   "tecnica_visual": "gráfico de tarta circular animado (32% / 68%), cheque gigante."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 46,
+   "que_se_ve": "Salida a bolsa en 2014 con récord de 25 mil millones de dólares.",
+   "tecnica_visual": "confeti animado, marquesina financiera superior tipo teletipo."
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 50,
+   "que_se_ve": "Fortuna actual de 24 mil millones según Forbes.",
+   "tecnica_visual": "cambio de color de fondo a atardecer naranja, personaje celebrando."
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 54,
+   "que_se_ve": "Cierre cíclico volviendo al KFC del inicio.",
+   "tecnica_visual": "foco cenital sobre el hueco vacío del protagonista."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 3.8,
+  "comentario": "Ritmo muy dinámico impulsado por cambio constante de hitos cronológicos y datos numéricos destacados."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "Se revela que Jack Ma consiguió 20 millones en 10 minutos sin tener un plan de negocio ni pedir dinero."
+ },
+ "cierre": {
+  "tipo": "bucle circular",
+  "hace_bucle": true,
+  "cta": "Implícita (conecta el final con el inicio del KFC)."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con bordes oscuros estilo meme de TikTok.",
+  "animacion": "Pop-in y escala dinámica palabra por palabra con colores de acento (amarillo y rojo).",
+  "subtitulos": "Sí, automáticos centrados en la parte inferior y superior según contexto."
+ },
+ "color_y_luz": "Paleta saturada y limpia propia de animación 2D vectorial, con fondos planos y contrastes altos.",
+ "camara_y_transiciones": [
+  "Cámara fija con zooms digitales sutiles",
+  "cortes directos sincronizados con la voz en off"
+ ],
+ "efectos": [
+  "Confeti",
+  "reloj analógico girando",
+  "sobres flotantes",
+  "gotas de sudor"
+ ],
+ "graficos_y_datos": "Gráfico de tarta interactivo animado, cheque bancario gigante, teletipo superior de bolsa.",
+ "sonido": {
+  "voz": "Locución masculina dinámica, tono narrativo de misterio y superación, alta compresión.",
+  "musica": "Beats de lo-fi corporativo con subida de tensión dramática.",
+  "efectos_sonido": [
+   "Whooshes en transiciones",
+   "campanitas de éxito",
+   "clics de dinero"
+  ],
+  "mezcla": "Voces altas y claras, efectos destacados por encima de la música de fondo."
+ },
+ "que_lo_hace_premium": [
+  "Animación vectorial fluida y consistente de personajes",
+  "storytelling visual impecable que conecta el principio y el fin",
+  "uso creativo de gráficos de datos incrustados en la escena"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico de tarta animado dinámicamente con porcentajes",
+   "como_hacerlo_en_codigo": "Usar SVG `path` con `strokeDasharray` interpolado mediante `spring()` en Remotion para revelar los sectores del 32% y 68% en sincronía con el audio."
+  },
+  {
+   "tecnica": "Bucle narrativo (Loop visual)",
+   "como_hacerlo_en_codigo": "Diseñar la escena final de modo que el elemento visual coincida exactamente con la composición y posición del fotograma 0 para permitir un bucle infinito perfecto."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie vertical en código usando Remotion donde cada episodio cuente el origen humilde de un magnate usando gráficos financieros interactivos generados por datos JSON.",
+ "mecanismo_humor": "ninguno (superación: rechazado 30 veces)",
+ "estilo_visual": "documental 2D con ticker de bolsa arriba",
+ "jerga": "inglés"
+}

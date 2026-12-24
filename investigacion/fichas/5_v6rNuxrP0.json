@@ -1,0 +1,110 @@
+{
+ "id": "5_v6rNuxrP0",
+ "url": "https://www.youtube.com/shorts/5_v6rNuxrP0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "PlayStation Prices: PS1 to PS5 Pro (Then vs Now) #shorts",
+ "canal": "Old Then Now",
+ "vistas": 18268,
+ "ratio": 730.7,
+ "duracion_s": 13,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / tecnología",
+ "hook": {
+  "texto_y_visual_0_3s": "PlayStation 1995 $299 y el precio actual de $620",
+  "tecnica": "Curiosidad por revalorización de clásicos y contraste temporal",
+  "por_que_engancha": "Combina nostalgia con datos financieros inesperados sobre la inflación y el valor de colección"
+ },
+ "segundo_gancho": "Evolución cronológica continua de precios y modelos de PlayStation en menos de 15 segundos",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "PlayStation 1 con precio de lanzamiento y precio actual",
+   "tecnica_visual": "Slide horizontal de tarjetas con indicadores de puntos abajo"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 4,
+   "que_se_ve": "PlayStation 2, año 2000 y $299",
+   "tecnica_visual": "Transición horizontal fluida tipo carrusel"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 6,
+   "que_se_ve": "PlayStation 3, año 2006 y $499",
+   "tecnica_visual": "Desplazamiento horizontal manteniendo estructura visual"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 8,
+   "que_se_ve": "PlayStation 4, año 2013 y $399",
+   "tecnica_visual": "Carrusel fluido con sombra y marcos limpios"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 10,
+   "que_se_ve": "PlayStation 5, año 2020 y $499",
+   "tecnica_visual": "Cambio de etiqueta a 'Now' en color cian"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 13,
+   "que_se_ve": "PlayStation 5 Pro, año 2024 y $699",
+   "tecnica_visual": "Cierre de secuencia con indicador de última tarjeta"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 2.1,
+  "comentario": "Ritmo hiper acelerado y constante de 2 segundos por consola, ideal para retener la atención sin fatiga"
+ },
+ "momento_wow": {
+  "segundo": 5,
+  "que_pasa": "El salto de precio a $800 en PlayStation 3 debido a su alto costo de lanzamiento original"
+ },
+ "cierre": {
+  "tipo": "Final abrupto con indicador de fin de carrusel",
+  "hace_bucle": true,
+  "cta": "Sin llamada a la acción explícita, diseñado para reproducción en bucle"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa y moderna",
+  "animacion": "Estática en pantalla con transición de contenedor",
+  "subtitulos": "No aplica, texto UI principal en pantalla"
+ },
+ "color_y_luz": "Fondo gris oscuro con tarjeta blanca central y acentos en cian brillante para precios actuales",
+ "camara_y_transiciones": [
+  "Desplazamiento lateral tipo carrusel continuo",
+  "Efecto de profundidad con sombras suaves"
+ ],
+ "efectos": [
+  "Indicadores de paginación con puntos inferiores que se iluminan",
+  "Destellos sutiles de luz en los bordes"
+ ],
+ "graficos_y_datos": "Tarjetas minimalistas de producto con año, precio original y precio actual destacados",
+ "sonido": {
+  "voz": "Sin voz en off, puramente musical y rítmica",
+  "musica": "Beat Lo-Fi electrónico con fuerte énfasis en cada cambio de plano",
+  "efectos_sonido": [
+   "Whoosh sutil en cada transición de consola"
+  ],
+  "mezcla": "Música alta y envolvente sincronizada con los cortes visuales"
+ },
+ "que_lo_hace_premium": [
+  "Diseño UI extremadamente limpio y consistente",
+  "Sincronización perfecta entre el ritmo musical y el cambio de diapositiva",
+  "Uso de paleta de colores coherente con acentos cian"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Carrusel horizontal automático sincronizado",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() para interpolar la propiedad transform: translateX() de un contenedor flex con spring() o interpolate(), sincronizando cada 60 frames con un índice activo."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta misma estructura de carrusel automático en Remotion para comparar la evolución de precios de la vivienda o la compra semanal en los últimos 20 años.",
+ "mecanismo_humor": "ninguno; el giro es el precio en dinero de hoy",
+ "estilo_visual": "tarjetas de producto en carrusel automático (ranking/grafica)",
+ "jerga": "inglés"
+}

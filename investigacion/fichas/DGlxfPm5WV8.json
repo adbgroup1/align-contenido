@@ -1,0 +1,104 @@
+{
+ "id": "DGlxfPm5WV8",
+ "url": "https://www.youtube.com/shorts/DGlxfPm5WV8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "1986 vs 2026 🇬🇧 British Prices Then & Now 😱",
+ "canal": "Daily Pulse Britain",
+ "vistas": 3611,
+ "ratio": 451.4,
+ "duracion_s": 47,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales e historia económica",
+ "hook": {
+  "texto_y_visual_0_3s": "Imagen en blanco y negro de una puerta con botellas de leche y periódicos antiguos, mientras la voz anuncia 1986.",
+  "tecnica": "Viaje en el tiempo con contraste histórico visual y auditivo inmediato",
+  "por_que_engancha": "Genera curiosidad instantánea al comparar precios del pasado con la realidad actual de forma muy gráfica."
+ },
+ "segundo_gancho": "La transición a 2026 mostrando cómo se multiplican drásticamente los precios en 40 años.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 15,
+   "que_se_ve": "Paisaje urbano de 1986 en blanco y negro, botellas de leche, pub británico antiguo y cerveza.",
+   "tecnica_visual": "Imágenes de archivo con filtro retro en blanco y negro, paneos suaves de cámara."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 27,
+   "que_se_ve": "Salto temporal a calles modernas de 2026 en color, coches compactos clásicos y ambiente urbano.",
+   "tecnica_visual": "Transición de color gradual, zoom sutil sobre casas adosadas en serie."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 37,
+   "que_se_ve": "Pasillo de supermercado moderno con estanterías llenas de leche, pan y huevos y sus precios actuales.",
+   "tecnica_visual": "Traveling frontal dinámico simulando caminata en el supermercado."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 47,
+   "que_se_ve": "Calle residencial moderna con coches eléctricos Tesla conectados a puntos de carga pública.",
+   "tecnica_visual": "Movimiento continuo de cámara y cierre con llamada a la acción en comentarios."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 5.8,
+  "comentario": "Ritmo constante impulsado por la narración que acompaña cada dato económico de manera sincronizada."
+ },
+ "momento_wow": {
+  "segundo": 29,
+  "que_pasa": "Se revela el precio exorbitante de la vivienda promedio en 2026 (más de 270,000 libras), marcando una diferencia brutal."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción",
+  "hace_bucle": false,
+  "cta": "Preguntar al espectador qué precio le sorprende más y pedir comentarios"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con contorno negro y letras resaltadas en amarillo para palabras clave",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz en off (estilo karaoke)",
+  "subtitulos": "Dinámicos, centrados en la parte inferior con alta legibilidad"
+ },
+ "color_y_luz": "Comienza en blanco y negro de época y evoluciona hacia color saturado y brillante en las escenas modernas",
+ "camara_y_transiciones": [
+  "Paneos horizontales y verticales suaves",
+  "Zoom ins/outs dinámicos en momentos clave de datos",
+  "Cortes directos sincronizados con la locución"
+ ],
+ "efectos": [
+  "Efecto de archivo histórico",
+  "Transiciones de color entre épocas",
+  "Aparición animada de texto kinético"
+ ],
+ "graficos_y_datos": "Comparativa numérica clara entre 1986 y 2026 de leche, cerveza y vivienda",
+ "sonido": {
+  "voz": "Locución masculina británica profunda, clara y narrativa",
+  "musica": "Ambiente sutil estilo documental que evoluciona con el ritmo",
+  "efectos_sonido": [
+   "Ambientes de calle y pub"
+  ],
+  "mezcla": "Voz principal alta y clara sobre música de fondo controlada"
+ },
+ "que_lo_hace_premium": [
+  "Uso impecable del archivo histórico combinado con metraje moderno",
+  "Sincronización perfecta entre datos financieros y texto kinético",
+  "Evolución visual clara y narrativa de blanco y negro a color"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto kinético tipo karaoke resaltando palabras en amarillo",
+   "como_hacerlo_en_codigo": "Usar timestamps de audio para mapear arrays de palabras, renderizando cada palabra con un color condicional según el tiempo actual de Remotion frame."
+  },
+  {
+   "tecnica": "Transición de blanco y negro a color con cambio de época",
+   "como_hacerlo_en_codigo": "Aplicar un filtro CSS de saturación (`grayscale()`) interpolado mediante `interpolate()` en Remotion para fundir del pasado al presente."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo comparativo interactivo usando Remotion donde los usuarios puedan ver cómo ha crecido el coste de vida en España en los últimos 30 años utilizando gráficos animados dinámicos.",
+ "mecanismo_humor": "ninguno (nostalgia + sorpresa de precio)",
+ "estilo_visual": "fotografía de archivo + rótulos de precio 1986/2026",
+ "jerga": "inglés británico"
+}

@@ -1,0 +1,117 @@
+{
+ "id": "Acumg9Ww6dE",
+ "url": "https://www.youtube.com/shorts/Acumg9Ww6dE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "If you were born in 2013… 🤯",
+ "canal": "Domino Years",
+ "vistas": 1390,
+ "ratio": 92.7,
+ "duracion_s": 29,
+ "formato": "motion sin cara",
+ "nicho": "datos demográficos y curiosidades del tiempo",
+ "hook": {
+  "texto_y_visual_0_3s": "If you were born in 2013, this was your world. Contador animado 2013.",
+  "tecnica": "Curiosidad por el año de nacimiento del espectador",
+  "por_que_engancha": "Genera identidad inmediata y llama a la pertenencia de una generación"
+ },
+ "segundo_gancho": "La comparación de población mundial (crecimiento masivo) y las subidas de precios",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Contador del año 2013 con efecto flip estilo reloj de estación",
+   "tecnica_visual": "Flip clock animado en vector minimalista"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 9,
+   "que_se_ve": "Puntos representando la población mundial en 2013 vs 2026",
+   "tecnica_visual": "Gráfico de puntos interactivo que se llena progresivamente"
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 17,
+   "que_se_ve": "Comparativa de precios de gasolina, cine y casa entre 2013 y hoy",
+   "tecnica_visual": "Tarjetas blancas con iconos minimalistas estilo tarjeta de crédito"
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 22,
+   "que_se_ve": "Aplicaciones y dispositivos más jóvenes que tú (Discord, AirPods, TikTok...)",
+   "tecnica_visual": "Grid de tarjetas con bordes redondeados y sello rojo 'YOUNGER'"
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 25,
+   "que_se_ve": "Película más taquillera de 2013 en formato ticket de cine",
+   "tecnica_visual": "Ticket perforado con tipografía bold centrada"
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 29,
+   "que_se_ve": "Llamada a la acción para comentar el año de nacimiento y bucle con años rotando",
+   "tecnica_visual": "Botón estilo píldora rojo brillante y ruleta de años al final"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 3.6,
+  "comentario": "Dinámico, guiado por cambios de sección rápidos y contadores incrementales"
+ },
+ "momento_wow": {
+  "segundo": 6,
+  "que_pasa": "Los puntos rojos aparecen de golpe sumando +1.01 billones de personas"
+ },
+ "cierre": {
+  "tipo": "Bucle con llamada a la acción interactiva",
+  "hace_bucle": true,
+  "cta": "Comment your birth year / Follow to find your year"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa y limpia",
+  "animacion": "Aparición escalonada tipo pop-in con rebote suave",
+  "subtitulos": "Sincronizados palabra por palabra con énfasis en datos clave"
+ },
+ "color_y_luz": "Fondo crema muy suave (#F7F4EE), tarjetas blancas, acentos en negro y rojo vibrante para llamadas de atención",
+ "camara_y_transiciones": [
+  "Scroll vertical automático guiado por el ritmo de la voz",
+  "Transiciones suaves de fundido y deslizamiento vertical"
+ ],
+ "efectos": [
+  "Sonido de tic-tac de reloj mecánico",
+  "Efectos de burbuja y pop en cada aparición de tarjeta",
+  "Zumbidos suaves en los cambios de sección"
+ ],
+ "graficos_y_datos": "Visualización de datos tipo infographic minimalista con iconos vectoriales planos",
+ "sonido": {
+  "voz": "Voz en off femenina, clara, amigable y con tono narrativo de documental moderno",
+  "musica": "Lo-fi instrumental suave y optimista con pulso constante",
+  "efectos_sonido": [
+   "Clock tick",
+   "Pop",
+   "Whoosh"
+  ],
+  "mezcla": "Voz muy nítida al 100%, música al 25% y efectos puntuales bien sincronizados"
+ },
+ "que_lo_hace_premium": [
+  "Diseño UI extremadamente limpio con esquinas sutilmente redondeadas",
+  "Sincronización milimétrica entre la voz, los contadores numéricos y los efectos de sonido",
+  "Uso de datos curiosos personalizados por año que generan altísima retención y comentarios"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador numérico animado con easing",
+   "como_hacerlo_en_codigo": "Usar interpolate() en Remotion mapeando frame a un valor numérico con toFixed() y separador de miles."
+  },
+  {
+   "tecnica": "Grid de puntos interactivo",
+   "como_hacerlo_en_codigo": "Mapear un array de 80 elementos renderizando componentes <Dot active={i < currentCount} /> con animaciones de escala usando spring()."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un generador automatizado en Remotion donde el usuario meta su año de nacimiento en una web y renderice este mismo vídeo personalizado al instante.",
+ "mecanismo_humor": "identificación por año de nacimiento («si naciste en…»)",
+ "estilo_visual": "grafica: infografía minimalista con contadores y scroll vertical",
+ "jerga": "inglés"
+}

@@ -1,0 +1,123 @@
+{
+ "id": "ickWHobZCaM",
+ "url": "https://www.youtube.com/shorts/ickWHobZCaM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "This \"Worthless\" Land Is Now Worth $40 Billion #shorts",
+ "canal": "Ever Wondered",
+ "vistas": 1276,
+ "ratio": 255.2,
+ "duracion_s": 63,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales e historia del dinero",
+ "hook": {
+  "texto_y_visual_0_3s": "Mapa de Texas con título superpuesto \"'Worthless' land. One rose. $40 billion.\"",
+  "tecnica": "curiosidad extrema y contraste de valor a través de tres datos aparentemente inconexos",
+  "por_que_engancha": "Genera una gran incógnita imposible de ignorar combinando 'inútil', 'una rosa' y una cifra astronómica."
+ },
+ "segundo_gancho": "La revelación a los 2 años de sequía de petróleo sin resultados que cambia radicalmente de rumbo en el segundo 33 con el reventón del pozo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Mapa animado de Texas resaltando el área oeste de University Lands",
+   "tecnica_visual": "mapa cenital con animación de zoom y texto superpuesto tipo TikTok"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 17,
+   "que_se_ve": "Recreación histórica estilo pintura o IA de una torre de perforación en medio del desierto",
+   "tecnica_visual": "imagen estática con efecto parallax y citas históricas recortadas"
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 30,
+   "que_se_ve": "Vaquero en lo alto de un derrick tirando pétalos de rosa al atardecer",
+   "tecnica_visual": "ilustración cinematográfica realista con movimiento sutil de partículas"
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 43,
+   "que_se_ve": "El pozo de petróleo Santa Rita echando humo y crudo negro al cielo",
+   "tecnica_visual": "imagen de archivo combinada con recreaciones de alta calidad y marca de fecha"
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 50,
+   "que_se_ve": "Gráfica con el primer cheque de regalía de 516.53$",
+   "tecnica_visual": "infografía flotante sobre fondo borroso del pozo"
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 58,
+   "que_se_ve": "Paisaje industrial de pozos petroleros actuales junto a un río",
+   "tecnica_visual": "toma cenital de dron con datos numéricos masivos apareciendo en pantalla"
+  },
+  {
+   "desde_s": 58,
+   "hasta_s": 63,
+   "que_se_ve": "Vista aérea de la Universidad de Texas y su campus principal",
+   "tecnica_visual": "paneo aéreo final con cierre de llamada a la acción"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 5.25,
+  "comentario": "Ritmo narrativo pausado pero constante, apoyado fuertemente en cambios visuales impactantes y revelación progresiva de datos."
+ },
+ "momento_wow": {
+  "segundo": 33,
+  "que_pasa": "El pozo \"Santa Rita No. 1\" explota con una columna masiva de petróleo negro tras dos años de aparente fracaso."
+ },
+ "cierre": {
+  "tipo": "llamada a la acción con gancho a historia completa",
+  "hace_bucle": true,
+  "cta": "FULL STORY: tap the link below"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa, estilo Bold Condensed (tipo Montserrat o Proxima Nova Black)",
+  "animacion": "aparición palabra por palabra con sincronización exacta al audio (karaoke style) y resaltado en amarillo",
+  "subtitulos": "centrados, cortos, máximo 4 palabras por línea"
+ },
+ "color_y_luz": "Tonos tierra cálidos, marrones desérticos contrastados con negro petróleo y amarillo dorado para resaltar cifras.",
+ "camara_y_transiciones": [
+  "zoom in gradual en mapas",
+  "desplazamiento lateral tipo parallax en imágenes estáticas",
+  "cortes directos sincronizados con golpes de voz"
+ ],
+ "efectos": [
+  "viñeta oscura en bordes",
+  "partículas flotantes doradas",
+  "efecto de grano de película antigua"
+ ],
+ "graficos_y_datos": "Incrustación de mapas vectoriales limpios, tarjetas de fecha minimalistas y contadores numéricos claros.",
+ "sonido": {
+  "voz": "narrador masculino con tono grave, pausado, estilo documental cinematográfico",
+  "musica": "banda sonora western moderna con guitarras acústicas lentas y crescendo de cuerdas dramáticas",
+  "efectos_sonido": [
+   "whooshes en transiciones",
+   "pulso grave en revelaciones financieras"
+  ],
+  "mezcla": "voz muy nítida por encima de una música envolvente con compresión alta"
+ },
+ "que_lo_hace_premium": [
+  "Dirección de arte unificada con estética western-cinematográfica en todas las ilustraciones",
+  "Sincronización milimétrica entre la narración y los cambios tipográficos",
+  "Estructura narrativa de 'Cenicienta financiera' muy bien ejecutada"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de subtítulos tipo karaoke con palabra resaltada en amarillo",
+   "comentario_codigo": "Usar un array de palabras con marcas de tiempo (`fps` y `frame`) usando `useCurrentFrame()`, mapeando cada palabra para aplicar escala y color condicional cuando `frame` coincide con su rango."
+  },
+  {
+   "tecnica": "Efecto Parallax 2.5D en imágenes estáticas históricas",
+   "comentario_codigo": "Dividir la imagen en capas (suelo, derrick, cielo) usando CSS absolute positioning y aplicar transformaciones `translate() ` basadas en `interpolate(frame, [0, 90], [0, 30])` para dar profundidad con código puro."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un Short con la misma estructura narrativa de 'inversión absurda que se convirtió en imperio' pero enfocado en cómo un error histórico de una empresa tecnológica o cripto generó accidentalmente a un multimillonario.",
+ "mecanismo_humor": "giro (la tierra «sin valor» y el pozo que revienta tras 2 años)",
+ "estilo_visual": "documental con mapas y tarjetas de fecha",
+ "jerga": "inglés"
+}

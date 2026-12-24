@@ -1,0 +1,103 @@
+{
+ "id": "Ol0y0Y8Serw",
+ "url": "https://www.youtube.com/shorts/Ol0y0Y8Serw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Tu nacimiento hace una junta en Navidad",
+ "canal": "Tus Cosas Hablan",
+ "vistas": 20968,
+ "ratio": 55.5,
+ "duracion_s": 40,
+ "formato": "motion sin cara",
+ "nicho": "Humor / Entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Título 'EN NAVIDAD' con personajes de nacimiento inusuales.",
+  "tecnica": "Contraste visual inesperado",
+  "por_que_engancha": "Rompe la expectativa de un nacimiento tradicional al incluir un dinosaurio y un pato de plástico."
+ },
+ "segundo_gancho": "La confesión del dinosaurio sobre no pertenecer al nacimiento.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Personajes del nacimiento reunidos.",
+   "tecnica_visual": "Animación 2D simple con personajes estáticos que se mueven al hablar."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 14,
+   "que_se_ve": "Borrego y serie de luces hablando.",
+   "tecnica_visual": "Zoom in y cambio de plano a personaje individual."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 24,
+   "que_se_ve": "Pato y pastor hablando.",
+   "tecnica_visual": "Animación de personajes con elementos cómicos (cabeza al revés)."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 40,
+   "que_se_ve": "Dinosaurio confesando su origen.",
+   "tecnica_visual": "Cambio de fondo a color sólido para enfatizar la confesión."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 5,
+  "comentario": "Ritmo constante marcado por los diálogos, con cortes precisos al cambio de personaje."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "El dinosaurio confiesa que no es parte del nacimiento, sino un juguete olvidado."
+ },
+ "cierre": {
+  "tipo": "Humorístico",
+  "hace_bucle": true,
+  "cta": "Ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, mayúsculas, con borde negro.",
+  "animacion": "Aparición tipo 'pop' sincronizada con la voz.",
+  "subtitulos": "Palabras clave resaltadas en color amarillo o blanco sobre fondo oscuro."
+ },
+ "color_y_luz": "Paleta de colores nocturnos (azul oscuro) con luces navideñas brillantes y saturadas.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom digital"
+ ],
+ "efectos": [
+  "Efectos de sonido de dibujos animados",
+  "Cambios de color de fondo"
+ ],
+ "graficos_y_datos": "Iconografía simple y minimalista.",
+ "sonido": {
+  "voz": "Voz en off con diferentes tonos para cada personaje.",
+  "musica": "Música navideña instrumental de fondo, suave.",
+  "efectos_sonido": [
+   "Sonidos de dibujos animados",
+   "Efectos de 'pop' al aparecer texto"
+  ],
+  "mezcla": "Voces claras sobre música de fondo a bajo volumen."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes consistente",
+  "Sincronización labial básica pero efectiva",
+  "Humor situacional bien ejecutado"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de personajes por componentes",
+   "como_hacerlo_en_codigo": "Crear componentes React para cada personaje con props para expresiones y animaciones de entrada/salida."
+  },
+  {
+   "tecnica": "Sincronización de subtítulos",
+   "como_hacerlo_en_codigo": "Usar un array de objetos con 'start' y 'end' times para renderizar el texto dinámicamente con 'AbsoluteFill'."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta estructura de 'reunión de personajes' para explicar conceptos financieros, donde cada personaje representa un activo o deuda con una personalidad única.",
+ "mecanismo_humor": "personaje tipo con objetos que hablan + giro (el dinosaurio no es del nacimiento)",
+ "estilo_visual": "objetos con cara (segunda fila) en 2D plano",
+ "jerga": "neutra"
+}

@@ -156,6 +156,19 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
 - **La línea grosera citable** (OD1QQ6sOfvI, 156 mil, 3,9 % de likes): los comentarios top repiten el remate
   («Resumen: ALV»). Para nosotros, sin groserías fuertes: una línea final corta y citable.
 
+### Aprendido en la ronda del 24 dic, noche (25 fichas, **las 25 vistas por Gemini**)
+- **El reloj que salta de hora hace reír solo** (Black Bodoke `EHyXT0stwk8`, **1,4 M**: «en mi casa la cena es hasta las 12, güey»; 9:00, 11:16, 14:00…
+  y el estómago lleno de cacahuates en el s 55). La espera de la cena es identificación pura en México; el reloj convierte la espera en progreso.
+  Para ALIGN: «tu aguinaldo, hora por hora» (H90). Jerga natural: «güey» en el cartel, acento marcado en la voz.
+- **«Si Santa fuera mexicano»** (CreadordeContenido `DUwjUloksvs`, **r 2.503**): icono global contra la realidad local (el tinaco, el perro en la
+  azotea). En neutro: «si tu banco fuera tu tía», «si Warren Buffett fuera latino» (la comisión por preguntar cuánto ganas).
+- **La coperacha que se fue en «logística»** (El Shrueko `kea_TSQIJrQ`, 114 mil): personaje tipo para C, **el tesorero de la posada**; el dinero
+  dentro del chiste (frasco de la cooperación → joyería). Cartel «CUANDO…» arriba en todos sus vídeos (490 mil con el diablito de luz, `Vot3_0TIitM`).
+- **La pregunta incómoda + el invento para contestarla** (Nena Glow `vIb17nBus7M`, **2,7 M**: el código de servilletas con mamá; Leo No Lo Sabía
+  `C6BaPXLEyuE`, r 106: el robot que contesta a la tía y la tía saca el suyo). El giro siempre es que **el otro también tiene su truco**.
+- **Lo que no se adapta:** memes de vídeo real con canción ajena (EL ONIX `nOtPpBMMoig`, 574 mil; la posada de las sillas, 6,2 M): solo enseñan
+  el cartel fijo de una línea y el corte al beat.
+
 ### Aprendido en la ronda del 23 dic, noche (25 fichas, **las 25 vistas por Gemini**)
 - **Las 12 uvas son el tema cómico de la semana** (4 cuentas en 30 días, todas G): el deseo que se repite 12 veces (Nena Glow `9-9z62zRbHA`,
   **300 mil**: «que mi amiga me preste su suéter»), el pueblo donde quien no se come las uvas **pierde un mes del calendario** (`daTlYC5UVpQ`, r 40),

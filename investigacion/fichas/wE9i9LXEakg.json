@@ -1,0 +1,111 @@
+{
+ "id": "wE9i9LXEakg",
+ "url": "https://www.youtube.com/shorts/wE9i9LXEakg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "La canasta navideña costaba $54 en 2015. ¿Y hoy? #Shorts",
+ "canal": "¿Rinde o no Rinde?",
+ "vistas": 1024,
+ "ratio": 146.3,
+ "duracion_s": 37,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / inflación",
+ "hook": {
+  "texto_y_visual_0_3s": "En diciembre de 2015 una canasta navideña económica costaba $54.",
+  "tecnica": "Curiosidad por el contraste temporal y salto de precios históricos",
+  "por_que_engancha": "Genera sorpresa inmediata al contrastar una cifra extremadamente baja con la realidad actual de precios."
+ },
+ "segundo_gancho": "Y una parecida hoy? $9.000",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Título de la serie 'ANTES Y AHORA EP. 02', canasta ilustrada, y el precio de 2015 ($54).",
+   "tecnica_visual": "Ilustración vectorial estática con tipografía en bloque retro."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 13,
+   "que_se_ve": "Canasta navideña actual con $9.000 y desglose de productos (pan dulce, sidra, turrón, budín, garrapiñada).",
+   "tecnica_visual": "Aparición progresiva de elementos animados dentro de la canasta."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 21,
+   "que_se_ve": "Comparativa visual en forma de árbol de navidad con iconos pequeños representando la pérdida de poder adquisitivo.",
+   "tecnica_visual": "Formación geométrica de elementos repetidos en forma de árbol."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 30,
+   "que_se_ve": "Comparación del salario mínimo de 2015 vs hoy en cantidad de canastas (103 vs 45).",
+   "tecnica_visual": "Dos árboles de Navidad de distinto tamaño con conteo de elementos."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 34,
+   "que_se_ve": "Evolución específica del pan dulce de $22 a $6.400.",
+   "tecnica_visual": "Escalado de iconos de pan dulce con etiquetas de precio contrastadas."
+  },
+  {
+   "desde_s": 34,
+   "hasta_s": 37,
+   "que_se_ve": "Pregunta de cierre para comentarios y llamada a la acción (@rindeonorinde).",
+   "tecnica_visual": "Pantalla final con caja de comentarios y redes sociales."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 4.5,
+  "comentario": "Ritmo constante impulsado por la voz en off y transiciones limpias de gráficos."
+ },
+ "momento_wow": {
+  "segundo": 27,
+  "que_pasa": "Se visualiza cómo el salario mínimo actual compra menos de la mitad de canastas que en 2015."
+ },
+ "cierre": {
+  "tipo": "Pregunta interactiva y llamada a la acción",
+  "hace_bucle": false,
+  "cta": "Comentá qué no puede faltar en tu mesa y seguí a @rindeonorinde"
+ },
+ "tipografia": {
+  "estilo": "Titulares estilo cómic/retro en negrita con bordes y sombras pronunciadas",
+  "animacion": "Aparición instantánea sincronizada con cada palabra clave de la voz",
+  "subtitulos": "Uso de palabras destacadas en rojo/amarillo"
+ },
+ "color_y_luz": "Fondo beige texturizado tipo papel vintage, guirnalda de luces navideñas arriba, paleta cálida (rojo, amarillo, verde)",
+ "camara_y_transiciones": [
+  "Cortes directos sincronizados con los acentos de la locución",
+  "Zoom sutil en elementos clave"
+ ],
+ "efectos": [
+  "Sombras paralelas en textos",
+  "Iconografía vectorial limpia",
+  "Efecto de medio tono en el fondo"
+ ],
+ "graficos_y_datos": "Uso de infografías acumulativas (árboles de navidad formados por decenas de iconos pequeños)",
+ "sonido": {
+  "voz": "Locución masculina dinámica, profesional y cercana",
+  "musica": "Música de fondo sutil y optimista de estilo corporativo-ligeramente festivo",
+  "efectos_sonido": [
+   "Pops y sfx de aparición de elementos gráficos"
+  ],
+  "mezcla": "Voz alta y clara por encima de la música"
+ },
+ "que_lo_hace_premium": [
+  "Dirección de arte coherente con estética vintage muy cuidada",
+  "Infografías complejas simplificadas visualmente en forma de árbol navideño",
+  "Tipografía y paleta de colores perfectamente integradas"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Generación procedural de árbol navideño con iconos",
+   "como_hacerlo_en_codigo": "Usar un bucle anidado en React para posicionar componentes de iconos en coordenadas polares o en matriz piramidal con retrasos escalonados (stagger) usando spring()."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de comparativas históricas usando metáforas visuales festivas (como regalos apilados o árboles que se encogen) para retener audiencia con datos económicos duros.",
+ "mecanismo_humor": "ninguno (la canasta navideña de 2015 contra hoy, en canastas por salario mínimo)",
+ "estilo_visual": "grafica 2D con iconos que forman un árbol",
+ "jerga": "rioplatense («comentá», «seguí»)"
+}

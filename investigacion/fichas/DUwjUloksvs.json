@@ -1,0 +1,101 @@
+{
+ "id": "DUwjUloksvs",
+ "url": "https://www.youtube.com/shorts/DUwjUloksvs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Si Santa fuera mexicano, no llega ni al 25 🎅🇲🇽 #shorts",
+ "canal": "CreadordeContenido",
+ "vistas": 35037,
+ "ratio": 2502.6,
+ "duracion_s": 32,
+ "formato": "motion sin cara",
+ "nicho": "humor / entretenimiento animado",
+ "hook": {
+  "texto_y_visual_0_3s": "Título grande con texto 'SI SANTA FUERA MEXICANO' sobre fondo urbano animado",
+  "tecnica": "planteamiento de premisa absurda y culturalmente cercana en segundos clave",
+  "por_que_engancha": "genera curiosidad inmediata por contrastar un icono global con una realidad local reconocible"
+ },
+ "segundo_gancho": "La escena del agua estancada y el salto por los tejados con el perro atado escalan la comedia rápidamente",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Título del video y personajes en la calle",
+   "tecnica_visual": "animación 2D plana con estilo caricaturesco"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 15,
+   "que_se_ve": "Santa saliendo del tinaco, saltando azoteas y siendo grabado por una vecina",
+   "tecnica_visual": "secuencia rápida de viñetas animadas"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 22,
+   "que_se_ve": "Muchedumbre indignada exigiendo justicia y diálogo cómico",
+   "tecnica_visual": "zoom out a multitud colorida"
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 32,
+   "que_se_ve": "Santa amarrado al poste con cartel de 'rata' y posterior escena en la cárcel",
+   "tecnica_visual": "desenlace humorístico con cierre de celda"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "ritmo ágil y constante acorde al gag visual"
+ },
+ "momento_wow": {
+  "segundo": 7,
+  "que_pasa": "Santa sale cubierto de verdín y con una rana en la cabeza tras meterse por el tinaco"
+ },
+ "cierre": {
+  "tipo": "remate humorístico",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, enfocado en viralidad"
+ },
+ "tipografia": {
+  "estilo": "fuente sans-serif gruesa estilo cartoon, alta legibilidad",
+  "animacion": "aparición estática con contraste fuerte",
+  "subtitulos": "no usa subtítulos de diálogo, solo texto narrativo ocasional"
+ },
+ "color_y_luz": "paleta vibrante y contrastada, transición de atardecer a noche urbana",
+ "camara_y_transiciones": [
+  "cortes directos",
+  "paneos rápidos",
+  "zoom in y zoom out para enfatizar chistes"
+ ],
+ "efectos": [
+  "efectos sonoros de caricatura",
+  "efecto de luz y destellos en el título inicial"
+ ],
+ "graficos_y_datos": "ninguno estadístico, todo narrativo animado",
+ "sonido": {
+  "voz": "narrador dinámico con tono humorístico y acento mexicano",
+  "musica": "pista instrumental ligera y cómica de fondo",
+  "efectos_sonido": [
+   "silbidos",
+   "gritos",
+   "efectos de salto y sirenas"
+  ],
+  "mezcla": "voz principal clara por encima de efectos y música"
+ },
+ "que_lo_hace_premium": [
+  "consistencia en el estilo de dibujo 2D",
+  "sincronización precisa entre gags visuales y narración",
+  "expresiones faciales muy cuidadas en cada personaje"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de personajes y elementos superpuestos con recortes vectoriales",
+   "como_hacerlo_en_codigo": "Usar componentes de SVG en React combinados con useCurrentFrame para animar transformaciones de posición y escala (interpolate)"
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de narrativa cómica animada rápida para explicar situaciones financieras cotidianas exageradas en México",
+ "mecanismo_humor": "lógica absurda + identificación (Santa contra el tinaco, el perro en la azotea)",
+ "estilo_visual": "animación 2D narrada «Si X fuera mexicano»",
+ "jerga": "tinaco, azotea, acento mexicano: natural"
+}

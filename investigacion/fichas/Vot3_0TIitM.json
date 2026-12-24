@@ -1,0 +1,93 @@
+{
+ "id": "Vot3_0TIitM",
+ "url": "https://www.youtube.com/shorts/Vot3_0TIitM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Cuando se va la luz en diciembre 🎄😏 #shorts #shrueko #navidad #posada #comedia",
+ "canal": "El Shrueko",
+ "vistas": 490494,
+ "ratio": 27.6,
+ "duracion_s": 10,
+ "formato": "otro",
+ "nicho": "comedia y entretenimiento navideño",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande en pantalla 'CUANDO SE VA LA LUZ EN DICIEMBRE' sobre un hombre manipulando cables en la calle a oscuras.",
+  "tecnica": "Problema cotidiano identificado de inmediato con humor.",
+  "por_que_engancha": "Genera curiosidad instantánea sobre el conflicto vecinal."
+ },
+ "segundo_gancho": "El corte rápido a la casa del vecino que se queda a oscuras creando contraste inmediato.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Hombre con gorra conectando cables piratas al medidor.",
+   "tecnica_visual": "Plano medio fijo con texto superior."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 4,
+   "que_se_ve": "Abuelo viendo la televisión cuando se va la luz.",
+   "tecnica_visual": "Corte de montaje rápido."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Discusión entre el vecino afectado y el infractor con fiesta de fondo.",
+   "tecnica_visual": "Cortes dinámicos de plano contra plano y zoom in en rostros."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 2,
+  "comentario": "Ritmo muy ágil ideal para retener audiencia en formato vertical."
+ },
+ "momento_wow": {
+  "segundo": 4,
+  "que_pasa": "El vecino sale furioso con una vela a reclamar el robo de luz."
+ },
+ "cierre": {
+  "tipo": "remate humorístico",
+  "hace_bucle": false,
+  "cta": "ninguna"
+ },
+ "tipografia": {
+  "estilo": "palo seco bold en mayúsculas con borde negro",
+  "animacion": "aparición estática central superior",
+  "subtitulos": "automáticos sincronizados con la voz de los personajes"
+ },
+ "color_y_luz": "iluminación nocturna de calle con contraste cálido y frío",
+ "camara_y_transiciones": [
+  "corte directo",
+  "zoom in sutil en expresiones"
+ ],
+ "efectos": [
+  "sonido de apagón eléctrico",
+  "murmullos de fiesta"
+ ],
+ "graficos_y_datos": "ninguno",
+ "sonido": {
+  "voz": "diálogos naturales con eco de calle",
+  "musica": "ambiente festivo apagándose",
+  "efectos_sonido": [
+   "chasquido eléctrico",
+   "apagón"
+  ],
+  "mezcla": "voces altas sobre ruido ambiente"
+ },
+ "que_lo_hace_premium": [
+  "actuación natural",
+  "humor muy cercano a la realidad cultural",
+  "edición con ritmo preciso"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición de texto de hook",
+   "como_hacerlo_en_codigo": "<AbsoluteFill><Sequence durationInFrames={90}><Text text=\"CUANDO SE VA LA LUZ EN DICIEMBRE\" /></Sequence></AbsoluteFill>"
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en código donde el medidor de luz represente los gastos hormiga y el vecino sea tu tarjeta de crédito.",
+ "mecanismo_humor": "identificación + remate visual (el diablito de luz deja al vecino a oscuras)",
+ "estilo_visual": "sketch real con cartel «CUANDO…» arriba",
+ "jerga": "«diablito» implícito, mexicano natural"
+}

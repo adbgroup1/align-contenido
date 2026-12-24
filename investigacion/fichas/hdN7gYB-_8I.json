@@ -1,0 +1,105 @@
+{
+ "id": "hdN7gYB-_8I",
+ "url": "https://www.youtube.com/shorts/hdN7gYB-_8I",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "2001 VS 2026 Xbox Price 🎮",
+ "canal": "PRICE DECODED",
+ "vistas": 24264,
+ "ratio": 411.3,
+ "duracion_s": 21,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / tecnología / comparativa de precios",
+ "hook": {
+  "texto_y_visual_0_3s": "Microsoft Xbox 2001 $299 vs Today ??? sobre fondo verde con la consola original",
+  "tecnica": "Curiosidad por precio actual y anclaje histórico de marca conocida",
+  "por_que_engancha": "Genera intriga inmediata sobre la evolución del precio de un producto muy familiar"
+ },
+ "segundo_gancho": "El salto de precio en Series X de $499 a $800",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Consola Xbox original en 2001 con precio $299 y signo de interrogación hoy",
+   "tecnica_visual": "Zoom in rápido sobre la consola y rótulos flotantes de precios con estilo neón"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 6,
+   "que_se_ve": "Secuencia rápida de Xbox 360 y Xbox One con sus precios de lanzamiento",
+   "tecnica_visual": "Cortes dinámicos con aparición de precios en cajas flotantes verdes y negras"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 12,
+   "que_se_ve": "Xbox Series X y el contraste de precio original vs precio actual de $800",
+   "tecnica_visual": "Rotación de cámara 3D alrededor de la consola y tipografía grande resaltada en rojo"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 21,
+   "que_se_ve": "Comparativa final entre el descenso histórico de la primera Xbox y el incremento de la Series X",
+   "tecnica_visual": "Pantalla dividida con comparativa de precios y llamada a la acción final"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 10,
+  "segundos_por_plano_medio": 2.1,
+  "comentario": "Ritmo extremadamente ágil, sin pausas, ideal para retención en shorts verticales"
+ },
+ "momento_wow": {
+  "segundo": 11,
+  "que_pasa": "Revelación de que la misma consola que costaba $499 en 2020 ahora cuesta $800"
+ },
+ "cierre": {
+  "tipo": "Pregunta directa al espectador",
+  "hace_bucle": false,
+  "cta": "¿Cuál fue tu primer Xbox?"
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif estilo gaming, letras mayúsculas con trazo grueso y colores contrastados",
+  "animacion": "Pop-in dinámico palabra por palabra sincronizado con la voz",
+  "subtitulos": "Dinámicos centrados abajo con resaltado de color en palabras clave"
+ },
+ "color_y_luz": "Verde marca Xbox predominante con fondos oscuros texturizados y acentos en rojo para precios altos",
+ "camara_y_transiciones": [
+  "Zooms in/out agresivos",
+  "Cortes secos al ritmo del beat",
+  "Movimientos de cámara simulados en 3D sobre los productos"
+ ],
+ "efectos": [
+  "Glitch sutil",
+  "Destellos de luz en los precios",
+  "Sombra paralela fuerte en textos"
+ ],
+ "graficos_y_datos": "Cajas de precios flotantes estilo HUD de videojuego con bordes redondeados y etiquetas US PRICE",
+ "sonido": {
+  "voz": "Locución masculina enérgica, tono comercial rápido y claro con compresión alta",
+  "musica": "Beat hip-hop tecnológico con bajo profundo y tensión ascendente",
+  "efectos_sonido": [
+   "Whooshes en cada transición",
+   "Clicks digitales al aparecer números"
+  ],
+  "mezcla": "Voces y efectos muy por encima de la música para máxima inteligibilidad"
+ },
+ "que_lo_hace_premium": [
+  "Modelos 3D y recortes de producto de alta calidad con iluminación cenital",
+  "Sincronización perfecta entre tipografía flotante y locución",
+  "Diseño UI limpio tipo infografía financiera de alta gama"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Cajas flotantes de precios con animación pop-in",
+   "como_hacerlo_en_codigo": "Usar interpolate y spring de Remotion para escalar desde scale: 0 con rebote, aplicando un fondo translúcido con border-radius grande y borde brillante."
+  },
+  {
+   "tecnica": "Subtitulos dinámicos palabra por palabra con cambio de color",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con timestamps, renderizando cada palabra con opacidad condicional basada en frame actual y destacando la palabra activa en color verde o rojo."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo similar comparando la evolución de precio de productos financieros cotidianos (ej. ETF S&P 500 o precio de la vivienda) usando el mismo estilo de cajas flotantes y ritmo agresivo.",
+ "mecanismo_humor": "ninguno (sorpresa: la misma consola sube de precio)",
+ "estilo_visual": "tarjetas de precio flotantes tipo HUD (rpg + grafica)",
+ "jerga": "inglés"
+}

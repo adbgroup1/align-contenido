@@ -1,0 +1,106 @@
+{
+ "id": "C6BaPXLEyuE",
+ "url": "https://www.youtube.com/shorts/C6BaPXLEyuE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Creó un robot para responder a su tía en Navidad 😂",
+ "canal": "Leo No Lo Sabía",
+ "vistas": 26914,
+ "ratio": 106.4,
+ "duracion_s": 31,
+ "formato": "motion sin cara",
+ "nicho": "humor / finanzas y estilo de vida",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta repetitiva de familiar en Navidad respondida por un robot preparado.",
+  "tecnica": "In Media Res con pregunta incómoda muy relatable en fiestas.",
+  "por_que_engancha": "Genera identificación inmediata y curiosidad por la solución tecnológica."
+ },
+ "segundo_gancho": "La tía saca su propio robot contestador que crea un giro inesperado de trama.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Tía preguntando por la novia y el sobrino con un robot asistente.",
+   "tecnica_visual": "Plano medio animado con zoom in y subtítulos grandes."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 15,
+   "que_se_ve": "Preguntas sobre trabajo y niños respondidas con datos precisos.",
+   "tecnica_visual": "Cortes rápidos con reacciones de la familia."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 26,
+   "que_se_ve": "La tía activa su robot que responde a todo y los robots se enamoran.",
+   "tecnica_visual": "Desplazamiento vertical de cámara y animación de corazones."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 31,
+   "que_se_ve": "La tía vuelve a preguntar lo mismo reiniciando la broma.",
+   "tecnica_visual": "Plano final estático con texto de cierre."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 3.8,
+  "comentario": "Dinámico con cambios de plano constantes y sincronización perfecta con los diálogos."
+ },
+ "momento_wow": {
+  "segundo": 25,
+  "que_pasa": "Los dos robots se enamoran y la familia entera celebra con corazones."
+ },
+ "cierre": {
+  "tipo": "bucle humorístico",
+  "hace_bucle": true,
+  "cta": "¿Qué pregunta odias en Navidad?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa estilo cartoon tipo Montserrat o Comic Neue bold",
+  "animacion": "Texto flotante con énfasis palabra por palabra y cambio de color.",
+  "subtitulos": "Dinámicos centrados arriba o abajo con fondo de contraste."
+ },
+ "color_y_luz": "Paleta navideña saturada (rojo, verde, blanco y amarillo cálido).",
+ "camara_y_transiciones": [
+  "Zoom in de 0 a 3s",
+  "Cortes directos al ritmo de la voz",
+  "Paneo vertical de mesa a suelo"
+ ],
+ "efectos": [
+  "Ondas de sonido del robot",
+  "Confeti y partículas de celebración",
+  "Corazones flotantes"
+ ],
+ "graficos_y_datos": "Ninguno cuantitativo financiero, puramente narrativo animado.",
+ "sonido": {
+  "voz": "Narrador masculino con tono humorístico y voces robóticas sintéticas.",
+  "musica": "Villancico en bucle con ritmo alegre.",
+  "efectos_sonido": [
+   "Bip electrónico",
+   "Sonido de pulsador",
+   "Efecto de acople"
+  ],
+  "mezcla": "Voces claras y efectos bien nivelados por encima de la música."
+ },
+ "que_lo_hace_premium": [
+  "Animaciones vectoriales fluidas estilo 2D moderno",
+  "Expresiones faciales muy cuidadas de los personajes",
+  "Timing cómico perfecto entre diálogos y efectos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico con resaltado palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar useVideoFrame() para calcular el índice de la palabra activa en un array de tiempos y aplicar escala condicional con interpolate."
+  },
+  {
+   "tecnica": "Animación de personajes en bucle",
+   "como_hacerlo_en_codigo": "Utilizar Math.sin(frame / 10) para simular la flotación y parpadeo de los robots."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado con ALIGN sobre cómo recortar gastos en Navidad usando la misma estructura de humor y bots contestones.",
+ "mecanismo_humor": "escalada + giro (la tía también trae robot)",
+ "estilo_visual": "animación 2D narrada",
+ "jerga": "neutra; «tía», «Navidad»"
+}

@@ -1,0 +1,138 @@
+{
+ "id": "EHyXT0stwk8",
+ "url": "https://www.youtube.com/shorts/EHyXT0stwk8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "En mi casa la cena de Navidad es hasta las doce wey",
+ "canal": "Black Bodoke",
+ "vistas": 1376476,
+ "ratio": 30.5,
+ "duracion_s": 68,
+ "formato": "motion sin cara",
+ "nicho": "Humor y comedia de situaciones cotidianas / cultura pop",
+ "hook": {
+  "texto_y_visual_0_3s": "El personaje hambriento golpeando cubiertos con el texto 'EN MI CASA LA NAVIDAD ES HASTA LAS 12 GÜEY', seguido del reloj marcando las 12 y la sopa hirviendo.",
+  "tecnica": "Empatía humorística inmediata basada en una experiencia cultural compartida",
+  "por_que_engancha": "Genera curiosidad y risa instantánea por la hipérbole del dilema familiar, marcando un ritmo súper ágil desde el primer segundo."
+ },
+ "segundo_gancho": "La inclusión de indicadores digitales de tiempo (9:00 AM, 11:16 AM, 2:00 PM) que actúan como una cuenta regresiva cómica.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Personaje impaciente en la mesa de nochebuena y el reloj de cuco dando la hora.",
+   "tecnica_visual": "Cortes rápidos con efectos de impacto tipográfico y zoom in al reloj."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 11,
+   "que_se_ve": "Cocina a las 9:00 AM; el hijo intenta agarrar pavo y la mamá lo golpea con la cuchara de madera.",
+   "tecnica_visual": "Bocadillos de diálogo dramáticos, zooms rápidos y animación de extremidades elásticas."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 18,
+   "que_se_ve": "2:00 PM a 5:00 PM; el hijo prueba solo una gota de comida con una cucharita minúscula.",
+   "tecnica_visual": "Zoom extremo a la gota cayendo con efecto de sonido 'pling'."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 26,
+   "que_se_ve": "El personaje sube a una silla para mover las manecillas del reloj a las 12, pero lo descubren.",
+   "tecnica_visual": "Interacción con elementos de fondo y transición con sacudida de pantalla (camera shake)."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 31,
+   "que_se_ve": "10:40 PM; el personaje devora un tazón completo de cacahuates al no poder comer la cena principal.",
+   "tecnica_visual": "Animación de llenado rápido de tazón con overlays brillantes y movimiento frenético."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 44,
+   "que_se_ve": "12:00 AM; suena el reloj verdadero pero obligado a dar abrazos a 30 familiares y al taxista.",
+   "tecnica_visual": "Panorámica horizontal veloz y cambio de escenarios en movimiento continuo."
+  },
+  {
+   "desde_s": 44,
+   "hasta_s": 56,
+   "que_se_ve": "1:30 AM a 2:15 AM; se calienta plato por plato en el microondas; al servirle ya está lleno de cacahuates.",
+   "tecnica_visual": "Corte de radiografía interna del estómago lleno de cacahuates estilo videojuego."
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 68,
+   "que_se_ve": "Al día siguiente; el refrigerador repleto de recalentado y se repite la historia para el almuerzo.",
+   "tecnica_visual": "Apertura de puerta de refrigerador con etiquetas de texto apiladas y bucle narrativo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 34,
+  "segundos_por_plano_medio": 2,
+  "comentario": "Ultra dinámico. Mantiene la atención intercalando cambios de plano cada 1-2 segundos con efectos sonoros continuos que marcan el ritmo del chiste."
+ },
+ "momento_wow": {
+  "segundo": 55,
+  "que_pasa": "La toma de radiografía interna del estómago del personaje completamente repleto de cacahuates crujientes en lugar de cena."
+ },
+ "cierre": {
+  "tipo": "Bucle narrativo cómico",
+  "hace_bucle": true,
+  "cta": "No explícito, confía en la viralidad del contenido relatable."
+ },
+ "tipografia": {
+  "estilo": "Bold Sans-serif en caja alta, color blanco con borde negro grueso y sombras paralelas de alto contraste.",
+  "animacion": "Pop-in / Bounce con escala al aparecer cada palabra clave sincronizada con la voz.",
+  "subtitulos": "Dinámicos por bloque de 2-4 palabras destacando sustantivos e interjecciones en colores amarillo o naranja."
+ },
+ "color_y_luz": "Paleta festiva saturada (rojos, amarillos, verdes, azules) con fondos planos contrastados y degradados en momentos de dramatización.",
+ "camara_y_transiciones": [
+  "Zooms in/out digitales muy rápidos (Crash zoom)",
+  "Paneo horizontal rápido (Whip pan) entre personajes",
+  "Efecto de sacudida (Screen shake) en momentos de frustración",
+  "Cortes limpios directo al grano"
+ ],
+ "efectos": [
+  "Pop-ups de texto tipográfico",
+  "Overlay de reloj digital con tiempo en cuenta regresiva",
+  "Líneas de velocidad (Speed lines) tipo anime",
+  "Efecto de radiografía interna"
+ ],
+ "graficos_y_datos": "Indicadores temporales digitales (marcadore estilo 'HH:MM PM/AM') que estructuran cronológicamente la narrativa visual.",
+ "sonido": {
+  "voz": "Locución expresiva, acelerada y teatral con modulación cómica y acento mexicano marcado.",
+  "musica": "Tema instrumental de fondo navideño animado y acelerado que mantiene la energía alta.",
+  "efectos_sonido": [
+   "Golpe de cuchara (wood impact)",
+   "Tic-tac de reloj de cuco",
+   "Pling de gota de agua",
+   "Pop de microondas",
+   "Sonido de masticado / crujido"
+  ],
+  "mezcla": "Voz principal al frente con pato de volumen (ducking) sobre la música; efectos de sonido acentuando cada gag visual."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes 2D altamente expresivo e icónico.",
+  "Sincronización impecable entre audio, locución, FX y animación en pantalla.",
+  "Uso inteligente de la interfaz visual de tiempo para sostener la narrativa sin necesidad de explicaciones largas."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Timer Digital de Cuenta Regresiva (Clock UI Overlay)",
+   "como_hacerlo_en_codigo": "Crear un componente <ClockBadge time={currentTime} /> usando `interpolate` de Remotion para cambiar las horas según el frame actual, animando la aparición con un `spring({ frame, fps, config: { damping: 12 } })` para el efecto pop-in."
+  },
+  {
+   "tecnica": "Efecto Zoom In Golpeado (Crash Zoom)",
+   "como_hacerlo_en_codigo": "Animar la propiedad `transform: scale(...)` de un contenedor <AbsoluteFill> usando `interpolate(frame, [zoomStart, zoomEnd], [1, 1.4], { extrapolateRight: 'clamp' })` combinado con un Easing.bezier para impacto seco."
+  },
+  {
+   "tecnica": "Subtítulos Dinámicos Paleta Bicolor con Borde",
+   "como_hacerlo_en_codigo": "Renderizar el texto actual con `-webkit-text-stroke: 4px black` y aplicar un color dinámico (`color: word.highlight ? '#FFD100' : '#FFFFFF'`) envuelto en un `<Sequence>` sincronizado con los timestamps del audio."
+  }
+ ],
+ "idea_para_ALIGN": "Un Short animado tipo 'La odisea de cobrar una factura a 90 días': mostrar una cuenta regresiva en reloj/calendario digital (Día 1, Día 30, Día 89) donde el emprendedor intenta usar su dinero y la contraparte financiera pone excusas cómicas hasta que por fin cobra pero ya se gastó todo en impuestos. Usa el mismo ritmo acelerado y recurso de sello de tiempo para enganchar.",
+ "mecanismo_humor": "exageración + identificación, con reloj que marca la hora (9:00, 11:16, 14:00… hasta las 12)",
+ "estilo_visual": "animación 2D de personajes con HUD de hora (rpg/HUD de reloj)",
+ "jerga": "«güey» en el título y acento mexicano marcado: natural"
+}

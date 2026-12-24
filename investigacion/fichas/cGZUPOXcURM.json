@@ -1,0 +1,102 @@
+{
+ "id": "cGZUPOXcURM",
+ "url": "https://www.youtube.com/shorts/cGZUPOXcURM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Bought a cow with bike money, now it's worth 500k! 😲 #shorts",
+ "canal": "Gen Z Muslim",
+ "vistas": 359461,
+ "ratio": 5.4,
+ "duracion_s": 14,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales / historias de inversión inspiradoras",
+ "hook": {
+  "texto_y_visual_0_3s": "Un joven de pie junto a un establo con una vaca gigante y una flecha roja apuntando al animal, combinado con un creador en pantalla inferior.",
+  "tecnica": "Curiosidad extrema con objeto de gran valor y contraste visual.",
+  "por_que_engancha": "Genera una pregunta inmediata en la mente del espectador: ¿cómo una simple compra de ganado se convierte en una historia financiera increíble?"
+ },
+ "segundo_gancho": "La revelación de que la inversión inicial de 50,000 rupias se multiplicó casi por diez en solo dos años.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "El joven sacando la vaca del corral con una flecha roja indicando el tamaño.",
+   "tecnica_visual": "Split screen superior con vídeo de archivo y inferior con el creador hablando."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 6,
+   "que_se_ve": "Primer plano de la vaca y el cuidador mostrando el precio inicial.",
+   "tecnica_visual": "Zoom lento en la cara de la vaca para enfatizar su valor."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 12,
+   "que_se_ve": "Toma amplia de la vaca en el exterior y cálculo del valor actual.",
+   "tecnica_visual": "Paneo suave de cámara."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 14,
+   "que_se_ve": "Imagen de la Kaaba con botón animado gigante de suscripción y like.",
+   "tecnica_visual": "Gráfico animado superpuesto de llamada a la acción."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Ritmo rápido pero constante, ideal para retención en formato vertical."
+ },
+ "momento_wow": {
+  "segundo": 6,
+  "que_pasa": "La revelación de que el activo ahora vale casi 10 veces más en solo dos años."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción visual y de suscripción",
+  "hace_bucle": false,
+  "cta": "Dar like y suscribirse para más historias de inversión"
+ },
+ "tipografia": {
+  "estilo": "Bold Sans-Serif en colores contrastantes (rojo y blanco)",
+  "animacion": "Aparición tipo pop-up con rebote",
+  "subtitulos": "Dinámicos palabra por palabra en la parte superior"
+ },
+ "color_y_luz": "Luz natural brillante en el vídeo superior y iluminación frontal cálida en la cámara inferior.",
+ "camara_y_transiciones": [
+  "Cortes directos sin transiciones complejas",
+  "Zoom in digital en momentos clave de la narración"
+ ],
+ "efectos": [
+  "Flecha roja animada apuntando al activo",
+  "Botón de suscripción animado con cursor"
+ ],
+ "graficos_y_datos": "Uso de cifras monetarias destacadas en texto grande (50,000 y 500,000).",
+ "sonido": {
+  "voz": "Narración en off masculina en bengalí con tono entusiasta",
+  "musica": "Fondo instrumental inspirador y dramático",
+  "efectos_sonido": [
+   "Whoosh en cambios de plano",
+   "Pop en aparición de textos"
+  ],
+  "mezcla": "Voz alta y clara por encima de la música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Estructura clara de historia de éxito financiero",
+  "Combinación perfecta entre prueba visual (el animal) y narrativa de retorno de inversión"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición de botón de suscripción animado",
+   "como_hacerlo_en_codigo": "Usar spring() de Remotion para escalar un contenedor con iconos de Like y Subscribe simulando un clic de ratón."
+  },
+  {
+   "tecnica": "Split-screen dinámico de vídeo y creador",
+   "como_hacerlo_en_codigo": "Dividir el AbsoluteFill en dos contenedores flex con bordes redondeados y sombra paralela."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar esta estructura para contar cómo un activo tradicional (como ganado o bienes raíces en mercados emergentes) superó la rentabilidad de las criptomonedas o acciones en un gráfico animado dinámico.",
+ "mecanismo_humor": "ninguno (sorpresa de cifra: 50.000 → 500.000 rupias)",
+ "estilo_visual": "vídeo real con creador en recuadro y flecha roja",
+ "jerga": "inglés/hindi"
+}

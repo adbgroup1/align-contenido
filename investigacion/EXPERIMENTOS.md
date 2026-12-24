@@ -134,6 +134,35 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 24 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini)
+- **Matiz con evidencia para H84 (no cambia el veredicto, que es de Resultados):** buscado fuera quién hace «la compra o venta histórica contra lo
+  que vale hoy» a lo grande. **No lo hace nadie a lo grande: lo hacen 60 canales en 30 días con mediana 1.209 vistas** (55 de 65 por debajo de
+  3 mil; «el 10 % de Apple por 800 $» en 8 canales, las pizzas de bitcoin en 4, «si hubieras invertido 1.000 $ en 2010» en 21 con mediana 173).
+  Las dos excepciones: Daily Money Brief **546 mil en 8 s** (`ioT6i69r-pI`, «Apple se negó a comprar Tesla por 60 mil M», dos cifras y un famoso
+  que lo dice) y Fraudario r 189 (`uuIvj2Bp8nU`, un estadio dentro de un carrito del súper en el s 0). **Lectura:** W52-13 despegó por **el
+  estreno de la semana** (H84 = titular caliente + compra histórica + HUD), no por la plantilla. **W53-01 (pizzas) y W53-02 (YouTube, 2006) son la
+  versión atemporal, la que fuera está quemada:** si se publican, compararlas con W52-13 sirve de prueba limpia («con titular» contra «sin
+  titular»); la siguiente variación de H84, solo con una noticia de esa semana o en 8–10 s. RADAR #10 y «Saturado».
+- **H89 · «Antes y hoy» en dinero de hoy o en horas de salario mínimo:** un producto que todos tuvieron (consola, GTA, Big Mac, la cena de
+  Navidad) con su año y su precio, y **el giro de la conversión** (en dinero de hoy lo viejo era más caro; en horas de sueldo, la cena costaba la
+  mitad), cerrando «¿cuál fue la tuya?» o «comenta tu año», da más comentarios por 1.000 vistas y más % que pasa de 3 s que la mediana, porque
+  enseña inflación sin decir «inflación» y cada uno pone su recuerdo. Fuera (19 cuentas en 30 días, 7 G esta noche): NTN PLAY **1,5 M**
+  (`rE4MwSagTK4`, los precios de cada GTA), Old Then Now **r 731** (`5_v6rNuxrP0`, tarjetas de 2,1 s sin voz), PRICE DECODED **r 411**
+  (`hdN7gYB-_8I`), Daily Pulse Britain r 451 (`DGlxfPm5WV8`) y en español ¿Rinde o no Rinde? r 146–173 (`wE9i9LXEakg`, la canasta navideña en
+  canastas por salario mínimo; `nxLlURRox-o`). En casa, la cifra antigua **sin** comparar no alcanzó (Lee Majors 141). **Probar:** «Cada GTA, en
+  horas de salario mínimo de su año» con La Calcu (variación de H57 que no es «el famoso por segundo») o «La consola de tu infancia costaba más que
+  la de hoy», 13–18 s, `grafica` o tarjetas `rpg`, fuentes oficiales (INEGI, BLS, salario mínimo) en pantalla. Métrica: comentarios por 1.000
+  vistas y % que pasa de 3 s frente a la mediana y a W51-09 (GTA VI, 1.306). RADAR #3.
+- **H90 · El reloj que salta de hora como progreso del chiste:** un HUD de hora (9:00 → 11:16 → 14:00 → 23:59) que avanza a saltos mientras el
+  saldo baja retiene más (tiempo visto, % que llega al final) que el mismo chiste contado sin reloj, porque el espectador quiere ver qué pasa a la
+  hora siguiente y sabe cuánto falta. Fuera (G): Black Bodoke **1,4 M** (`EHyXT0stwk8`, «la cena es hasta las 12», 34 cortes en 68 s, bucle), y
+  la misma familia de antes: Tycoonie 255 mil (doble HUD que baja), el color del cielo como hora, el calendario DÍA 1 → 10 de W53-02. **Probar:**
+  **«Tu aguinaldo, hora por hora»** (reloj arriba: 9:00 cobras · 11:16 la tanda · 14:00 el intercambio · 19:00 la cena · 00:00 del 1 de enero) o
+  «Tu quincena, hora por hora» en enero; 2D con personaje fijo o La Calcu, 20–30 s, comedia con la cifra dentro del chiste. Métrica: tiempo visto
+  medio y % que llega al final frente a la mediana. RADAR #4.
+- **Refuerzo H86 (paradoja en el s 0):** Ever Wondered r 255 (`ickWHobZCaM`, «tierra sin valor · una rosa · 40 mil millones») y OscarAnimations
+  r 223, calidad 10 (`xOXWGggLMgw`, el dilema final «¿FIRMAS o TE VAS?»). La paradoja y el dilema valen más que el dato de la venta. RADAR #7.
+
 ### Abiertas el 23 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini)
 - **H86 · La paradoja de cuenta en el segundo 0:** un gancho que es **una cuenta que no cuadra** («pagó 1,2 millones por un boleto que
   daba 1 millón», «un billete falso pagó las deudas de todo el pueblo», «pediste 100, te dio 50… y le debes tú») retiene (% que pasa de 3 s) y se

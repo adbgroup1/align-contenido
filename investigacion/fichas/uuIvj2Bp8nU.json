@@ -1,0 +1,118 @@
+{
+ "id": "uuIvj2Bp8nU",
+ "url": "https://www.youtube.com/shorts/uuIvj2Bp8nU",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "UN PAÍS compró el PSG por 70 millones… y hoy vale esto #shorts #viralshorts #psg #futbol",
+ "canal": "Fraudario",
+ "vistas": 35086,
+ "ratio": 188.6,
+ "duracion_s": 30,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas y Negocios Deportivos",
+ "hook": {
+  "texto_y_visual_0_3s": "Un carrito de supermercado con un estadio dentro y el texto 'Un país compró un club'.",
+  "tecnica": "Metáfora visual inmediata",
+  "por_que_engancha": "Genera curiosidad instantánea al combinar elementos incongruentes (estadio en carrito) con una afirmación contundente."
+ },
+ "segundo_gancho": "La revelación de que el club perdía dinero durante 13 años antes de la compra.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Carrito de supermercado con estadio, bandera de Qatar y texto 2011.",
+   "tecnica_visual": "Animación 2D vectorial"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 7,
+   "que_se_ve": "Gráfico de barras descendente con billetes cayendo.",
+   "tecnica_visual": "Motion graphics con interpolación"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 12,
+   "que_se_ve": "Tubería transfiriendo dinero de Qatar al PSG.",
+   "tecnica_visual": "Animación de flujo de datos"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 17,
+   "que_se_ve": "Balanza comparando el precio de Neymar vs el club.",
+   "tecnica_visual": "Animación de escala"
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 25,
+   "que_se_ve": "Jugadores entrando en una cinta de aeropuerto y trofeos apareciendo.",
+   "tecnica_visual": "Transiciones de entrada/salida"
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 30,
+   "que_se_ve": "Crecimiento del valor del club en una columna.",
+   "tecnica_visual": "Gráfico de barras ascendente"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo muy rápido, con cambios de escena sincronizados con el beat de la música."
+ },
+ "momento_wow": {
+  "segundo": 16,
+  "que_pasa": "La comparación visual de la balanza donde Neymar pesa 3 veces más que el club entero."
+ },
+ "cierre": {
+  "tipo": "Abierto / Bucle",
+  "hace_bucle": true,
+  "cta": "Implícita (invita a ver el origen del contrato)"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, tipo Montserrat o Impact",
+  "animacion": "Aparición con rebote (overshoot) y cambios de color según el valor",
+  "subtitulos": "Dinámicos, centrados, resaltando palabras clave en color"
+ },
+ "color_y_luz": "Paleta de colores corporativos del PSG (azul, rojo, blanco) con fondos oscuros para resaltar los gráficos.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in suave",
+  "Desplazamiento lateral"
+ ],
+ "efectos": [
+  "Sonidos de dinero (caja registradora)",
+  "Whooshes de transición",
+  "Sonidos de impacto"
+ ],
+ "graficos_y_datos": "Uso de infografía simplificada para explicar conceptos complejos de finanzas.",
+ "sonido": {
+  "voz": "Narración en off rápida y clara",
+  "musica": "Beat de hip-hop instrumental con ritmo marcado",
+  "efectos_sonido": [
+   "Cash register",
+   "Whoosh",
+   "Pop"
+  ],
+  "mezcla": "Voz predominante con música de fondo que sube en los silencios"
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta audio-visual",
+  "Uso inteligente de metáforas visuales",
+  "Estilo artístico consistente"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Balanza animada",
+   "como_hacerlo_en_codigo": "Usar `interpolate` para rotar un contenedor SVG basado en los valores de los pesos."
+  },
+  {
+   "tecnica": "Gráfico de barras ascendente",
+   "como_hacerlo_en_codigo": "Usar `spring` para animar la altura de un div o componente SVG desde 0 hasta el valor final."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie sobre 'El precio de la fama' analizando cómo las marcas personales de atletas afectan el valor de mercado de las empresas.",
+ "mecanismo_humor": "metáfora visual (un estadio dentro de un carrito del súper) + giro de balanza",
+ "estilo_visual": "documental 2D con infografía y balanza",
+ "jerga": "neutra; «millones», fútbol"
+}

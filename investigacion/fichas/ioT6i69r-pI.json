@@ -1,0 +1,97 @@
+{
+ "id": "ioT6i69r-pI",
+ "url": "https://www.youtube.com/shorts/ioT6i69r-pI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Tim Cook Refused to Buy Tesla for $60B… Now It’s Worth $1 Trillion 🤯",
+ "canal": "Daily Money Brief",
+ "vistas": 546128,
+ "ratio": 6.7,
+ "duracion_s": 8,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas y tecnología",
+ "hook": {
+  "texto_y_visual_0_3s": "Elon Musk diciendo que Apple se negó a comprar Tesla por 60 mil millones.",
+  "tecnica": "Autoridad de famosos + contrariedad impactante de mercado",
+  "por_que_engancha": "Genera curiosidad inmediata al revelar un rechazo histórico entre dos gigantes tecnológicos."
+ },
+ "segundo_gancho": "La drástica caída de producción en 2017 y las pérdidas millonarias que casi quiebran a Tesla.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Elon Musk y Tim Cook con subtítulos dinámicos resaltados en azul.",
+   "tecnica_visual": "Split visual de cabezas parlantes con texto resaltado clave."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 5,
+   "que_se_ve": "Línea de producción de un Tesla Model 3 y datos numéricos en pantalla.",
+   "tecnica_visual": "B-roll real superpuesto con cifras financieras clave."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 8,
+   "que_se_ve": "Coche autónomo de Apple con sensores en la calle y datos de cierre.",
+   "tecnica_visual": "Imágenes de archivo con resaltado de palabras clave en el texto."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 2.6,
+  "comentario": "Dinámico, cortes sincronizados perfectamente con las pausas de la locución."
+ },
+ "momento_wow": {
+  "segundo": 6,
+  "que_pasa": "Revela que Apple cerró su proyecto de coches tras 10 años sin vender ninguno, mientras Tesla vale un billón."
+ },
+ "cierre": {
+  "tipo": "dato contundente",
+  "hace_bucle": false,
+  "cta": "Ninguna explícita, cierre puramente informativo de alto impacto."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold moderna y limpia",
+  "animacion": "Palabra por palabra con destacados en color azul brillante",
+  "subtitulos": "Centrados, de alto contraste con fondo semitransparente"
+ },
+ "color_y_luz": "Contraste elevado, tonos fríos en las entrevistas y cálidos en la fábrica",
+ "camara_y_transiciones": [
+  "Cortes directos secos",
+  "Zoom in sutil en la primera escena"
+ ],
+ "efectos": [
+  "Efecto de glitch leve en transiciones de datos",
+  "Vibración de subtítulos en palabras clave"
+ ],
+ "graficos_y_datos": "Cifras financieras resaltadas ('$619 million', '$1 trillion') con animación tipográfica.",
+ "sonido": {
+  "voz": "Narración masculina profunda con acento nativo y dicción rápida",
+  "musica": "Beats de trap electrónico oscuro y futurista de fondo",
+  "efectos_sonido": [
+   "Whoosh en cambios de plano",
+   "Click digital al resaltar palabras"
+  ],
+  "mezcla": "Voces muy claras por encima de la música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Edición milimétrica sincronizada con el audio",
+  "Uso de B-roll real perfectamente integrado",
+  "Tipografía dinámica con cambios de color contextuales"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos con palabras clave resaltadas en color",
+   "como_hacerlo_en_codigo": "Usar un componente de texto en React que mapee un array de palabras con marcas de tiempo (timestamps) y aplique un estilo especial si active==true."
+  },
+  {
+   "tecnica": "Aparición de métricas financieras animadas",
+   "como_hacerlo_en_codigo": "Utilizar Interpolate de Remotion para animar la escala y opacidad de los contenedores de datos junto con un contador numérico."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video corto interactivo donde el usuario elija si Apple debió comprar Tesla en 2017 basándose en datos financieros animados en tiempo real.",
+ "mecanismo_humor": "ninguno (ironía de la decisión: rechazó por 60 mil M lo que hoy vale 1 billón)",
+ "estilo_visual": "clip de entrevista + tipografía de cifras (tipografia)",
+ "jerga": "inglés"
+}

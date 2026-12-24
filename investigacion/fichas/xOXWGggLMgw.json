@@ -1,0 +1,112 @@
+{
+ "id": "xOXWGggLMgw",
+ "url": "https://www.youtube.com/shorts/xOXWGggLMgw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "He Sold 10% of Apple for $800 😳 (Now Worth $500 Billion)",
+ "canal": "OscarAnimations",
+ "vistas": 1335,
+ "ratio": 222.5,
+ "duracion_s": 149,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales y curiosidades",
+ "hook": {
+  "texto_y_visual_0_3s": "Primer plano del personaje con gafas y bigote señalando un texto flotante '10% OF APPLE'.",
+  "tecnica": "Curiosidad extrema y cifra impactante en la primera milésima",
+  "por_que_engancha": "Genera una pregunta inmediata en la mente del espectador: ¿Quién es este tipo y por qué vendió el 10% de Apple?"
+ },
+ "segundo_gancho": "Minuto 0:10 - 'So why would anyone walk away?' planteando la paradoja antes de explicar la historia.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Presentación del hombre con gafas y texto 10% of apple",
+   "tecnica_visual": "Primer plano animado con texto grande y brillante"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 14,
+   "que_se_ve": "Calendario pasando de abril a 1976 y saltos temporales a valoraciones multimillonarias",
+   "tecnica_visual": "Zoom agresivo de números con animación de conteo rápido"
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 49,
+   "que_se_ve": "Recreación histórica en oficina de madera de 1976 con los tres fundadores",
+   "tecnica_visual": "Personajes estilo cartoon con infografías flotantes de porcentajes"
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 100,
+   "que_se_ve": "Comparativa de valor de 800 dólares en 1976 frente al gráfico de crecimiento de Apple",
+   "tecnica_visual": "Línea de tiempo ascendente con gráficos brillantes sobre fondo azul de cuadrícula"
+  },
+  {
+   "desde_s": 100,
+   "hasta_s": 149,
+   "que_se_ve": "Proyecciones a futuro hasta 2026, comparativas con Twitter y cierre con subasta",
+   "tecnica_visual": "Gráficos de barras tridimensionales y avatares reaccionando en bucle"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 42,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Ritmo extremadamente dinámico con cambios constantes de plano, gráficos interactivos y zoom in/out cada pocos segundos para evitar la fatiga visual."
+ },
+ "momento_wow": {
+  "segundo": 112,
+  "que_pasa": "La valoración de Apple cruza los 5 billones de dólares y el gráfico muestra el 10% alcanzando 500 mil millones."
+ },
+ "cierre": {
+  "tipo": "Pregunta interactiva al espectador",
+  "hace_bucle": true,
+  "cta": "Comentar 'SIGN' o 'WALK'"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold geométrica estilo YouTube Shorts",
+  "animacion": "Aparición palabra por palabra con resaltado en color amarillo",
+  "subtitulos": "Dinámicos, centrados abajo, con escala y color dinámico"
+ },
+ "color_y_luz": "Fondo cálido de madera en escenas históricas y azul oscuro digital con líneas de cuadrícula brillante en las escenas de datos.",
+ "camara_y_transiciones": [
+  "Zoom in rápido en momentos clave",
+  "Panorámicas laterales entre personajes",
+  "Transiciones de corte directo sincronizadas con efectos de sonido"
+ ],
+ "efectos": [
+  "Partículas de luz brillante en los números",
+  "Efecto de sudor en los personajes por estrés financiero",
+  "Líneas de gráfico animadas con curvas Bézier"
+ ],
+ "graficos_y_datos": "Gráficos de líneas temporales con nodos dorados, barras de porcentaje con relleno fluido y comparativas visuales con iconos de dinero y tecnología.",
+ "sonido": {
+  "voz": "Locución masculina en inglés, enérgica, clara y con ritmo narrativo profesional",
+  "musica": "Beats de lo-fi financiero con tensión creciente",
+  "efectos_sonido": [
+   "Whooshes en cada cambio de plano",
+   "Clicks de caja registradora",
+   "Sonido de monedas y aumentos numéricos"
+  ],
+  "mezcla": "Voz muy alta y nítida, efectos de sonido balanceados en los momentos de datos clave"
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes 2D vectoriales propios y consistentes",
+  "Sincronización milimétrica entre la voz, los gráficos y los efectos de sonido",
+  "Visualización creativa de datos abstractos (comparar el valor con Twitter o dinero por americano)"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Conteo numérico acelerado con escala",
+   "como_hacerlo_en_codigo": "Usar spring() de Remotion combinado con interpolate() para escalar el texto numérico cada vez que cambia de valor."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con sus timestamps de audio y aplicar una clase CSS o estilo condicional cuando frameActual >= palabra.start."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en Remotion explicando cómo una pequeña decisión financiera de hoy se multiplica exponencialmente usando la misma estética de gráficos sobre cuadrícula oscura.",
+ "mecanismo_humor": "ironía (vendió el 10 % de Apple por 800 $) + dilema final «firma o vete»",
+ "estilo_visual": "personaje 2D + grafica sobre cuadrícula oscura",
+ "jerga": "inglés"
+}

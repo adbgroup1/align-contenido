@@ -1,22 +1,27 @@
 # RADAR · lo que funciona fuera ahora
 
-*Lo reescribe Investigación cada noche (GUIA.md, «v5 · 1»). Última: **23 dic 2026, noche**. Base: las fichas de `investigacion/fichas/`
-(las de los últimos 21 días pesan más). **Esta noche, 25 fichas nuevas, las 25 de Gemini (vídeo visto entero; gemini-3.5-flash-lite: los flash
-normales dan 503 o se cuelgan).** 19 consultas de los últimos 30 días (~560 candidatos nuevos): cuesta de enero, Año Nuevo y 12 uvas con humor
-(México), pregunta trampa y acertijos de dinero (para H75, que escala en casa), «cuánto tardarías en ganar» y el reto con reloj (para La Calcu, que
-**despega otra vez**: W51-09 GTA VI 1.306, 5,1×), Ponzi y «10 % al mes» (E-29), Tesla–SpaceX (E-24: nada que pase de 2 mil vistas), bitcoin (E-30:
-nada grande), historias animadas de dinero y «rico contra pobre».*
+*Lo reescribe Investigación cada noche (GUIA.md, «v5 · 1»). Última: **24 dic 2026, noche (Nochebuena)**. Base: las fichas de `investigacion/fichas/`
+(las de los últimos 21 días pesan más). **Esta noche, 25 fichas nuevas, las 25 de Gemini (vídeo visto entero; gemini-3.5-flash-lite y 3.1-flash-lite:
+los flash normales dan 503).** 13 consultas de los últimos 14–30 días (~280 candidatos nuevos): **para H84, que despega en casa (Marvel 1.626, 6,4×),
+quién hace fuera «la compra o la venta histórica contra lo que vale hoy» a lo grande** («bought for… now worth», «sold for cheap», «biggest business
+mistakes», «if you invested 1000 in 2010», «price then vs now», «lo compró por… y hoy vale»), y comedia de Nochebuena en México (posada, tía, recalentado,
+cuesta de enero).*
 
-**Entra hoy:** **#7 la paradoja de cuenta** (442 mil con r 97: «pagó 1,2 M por un premio de 1 M»; H86) junto al dilema, y **#8 «cada país»** con
-el precio en cada país (3,2 M; H88). **Sube:** **#3 Año Nuevo** (las 12 uvas en 4 cuentas, hasta 300 mil), **#6 la estafa por dentro** para E-29
-(3 cuentas en español con el 10 % al mes y la bañera sin tapón) y **#2** (368 mil con r 436: **el final primero en 3 columnas**). **Baja:** #4
-Navidad (caduca el 27; sin cuentas nuevas), #9 bolsa y #10 tipos de personas (sin cuentas nuevas en 2 noches). **Para La Calcu (H57, ESCALAR):**
-fuera crece el **reto con reloj** (2.ª cuenta, r 178) y el **trato con doble contador** (r 578; H87), no el famoso por segundo (≥7 canales en 1–2 mil).
+**Entra hoy:** **#3 «Antes y hoy»: el precio de entonces en dinero de hoy o en horas de sueldo** (19 cuentas en 30 días, r hasta 731; 1,5 M en
+Brasil con GTA; en español ya hay una cuenta con r 146–173; **H89**). **Sube:** **#4 Navidad de humor** (10 fichas esta noche: 2,7 M, 1,4 M,
+490 mil; **el reloj que salta de hora** de Black Bodoke, 1,4 M, es lo que se lleva a todo el año: **H90**). **Baja fuerte:** **#10 «lo vendió
+barato… y hoy vale X»**: **60 canales en 30 días, mediana 1.209 vistas, 55 de 65 por debajo de 3 mil** (el 10 % de Apple por 800 $ en 8 canales, las
+pizzas en 4, todos ≈1,3 mil). **Para H84 (ESCALAR en casa):** lo que despegó fue **el titular de la semana** (Avengers), no la plantilla; la versión
+atemporal está quemada fuera. Las dos variaciones en cola (W53-01 pizzas, W53-02 YouTube) son atemporales: ver «Saturado». **Sale del top 10:**
+«tipos de personas» (sin cuentas nuevas en 3 noches; sigue abajo, en «Fuera del top 10»).
 
-**Ideas: cita el número** («Patrón: RADAR #7 · fichas 5Ho3TippWcY, OwW8R3wwp0A»). Vistas = las de YouTube en la fecha de la ficha.
+**Numeración nueva desde hoy** (dentro de los textos de noches anteriores quedan números viejos): antes #3 Año Nuevo → **#5** · #4 Navidad → **#4** · #5 cómo gana X → **#6** · #6 estafa → **#8** · #7 dilema → **#7** · #8 cada país → **#9** · #9 bolsa → **#10** · #10 tipos de personas → **fuera del top 10**.
+
+**Ideas: cita el número** («Patrón: RADAR #3 · fichas 5_v6rNuxrP0, nxLlURRox-o»). Vistas = las de YouTube en la fecha de la ficha.
 «r» = vistas / suscriptores. **G** = ficha de Gemini (vídeo visto entero); **F** = ficha mía con hoja de fotogramas.
 
 ---
+
 ## 1 · La cifra a escala: un número imposible convertido en tamaño, tiempo o un contador que corre, y el remate de la inflación
 
 - **Mecanismo:** una pregunta absurda y concreta («¿y si todos pudieran imprimir dinero?», «¿y si te duplicaran el dinero cada día?») y la
@@ -57,8 +62,9 @@ fuera crece el **reto con reloj** (2.ª cuenta, r 178) y el **trato con doble co
   duplica todo» **37 mil (r 88)**: la habitación se llena de billetes en el s 14 y bucle perfecto · Cometa Clips [MKfZg30Apok](https://www.youtube.com/shorts/MKfZg30Apok) «el millonario que no podía
   comprar ni un pan» **r 730**: todas las monedas del mundo vuelan a su casa (s 10) y **ya no hay pan**: el remate de la inflación en fábula. **Para La
   Calcu (DESPEGA otra vez: W51-09 GTA VI 1.306, 5,1×):** el reto con reloj y el doble contador (**H87**), no el famoso por segundo.
+- **Noche 24 dic (G):** Money Flashback [biZQ0kOsCrs](https://www.youtube.com/shorts/biZQ0kOsCrs) «las dos pizzas de 10.000 bitcoins» **r 1.096** (2,2 mil vistas): el contador que rompe los 1.000 millones en el s 31 con pilas de billetes y el cierre «¿te la habrías comido?». Ojo: es la misma historia en ≥4 canales este mes, todos ≈1,3 mil: la cifra a escala funciona cuando la pregunta es nueva, no cuando el dato ya circula.
 
-## 2 · «Rico contra pobre»: dos (o tres) destinos con etiqueta y el final primero · SUBE
+## 2 · «Rico contra pobre»: dos (o tres) destinos con etiqueta y el final primero
 
 - **Mecanismo:** **dos figuras con su rol escrito encima** («RICH KID» / «POOR KID», técnica 28) y **una ventaja injusta visible en el primer
   fotograma** (una mano gigante sube a uno; el otro trepa solo). A mitad, la ventaja desaparece; al final, **un giro moral** (el de abajo
@@ -107,32 +113,33 @@ fuera crece el **reto con reloj** (2.ª cuenta, r 178) y el **trato con doble co
   con salto a «DÍA 90» en el s 8 y «comment 1 or 2». **Técnica 30 (el final primero en columnas).** Para ALIGN: **«El mismo aguinaldo, tres eneros»**
   (final primero, luego cómo; HUD por columna) o «SUELDO ALTO vs HÁBITO · AÑO 10» en 15 s para la semana del gimnasio.
 
-## 3 · Año Nuevo: el propósito que se arrastra, las 12 uvas y el ritual con regla (caduca el 1 ene) · SUBE
+## 3 · «Antes y hoy»: el precio de entonces en dinero de hoy (o en horas de sueldo), con el giro de que no es lo que crees · ENTRA
 
-- **Mecanismo:** la noche del 31 todos prometen y todos saben que no cumplirán: **identificación recursiva** («mi propósito de 2027 es cumplir
-  los de 2026», que eran los de 2025…), **la regla absurda que obliga a cumplir** (el pueblo donde los propósitos se cumplen a la fuerza) o el
-  **ritual con dinero en el centro** (uvas, moneda en el zapato) convertido en lista guardable. **El remate se ve sin sonido:** la pila de
-  tarjetas de años, el cartel en la escena.
-- **Evidencia (11 cuentas en 30 días):** **esta noche (G):** Urcoco-18 [ibz3hhuMRXQ](https://www.youtube.com/shorts/ibz3hhuMRXQ) «mi meta de 2027 es terminar las de 2022» **358 mil (r 106)**,
-  un muñeco de nieve sobre celeste liso, **un solo plano de 15 s**, la lista de años hacia atrás como wow (s 9); 365 comentarios contando su
-  meta · Nada Sin Contar [mSiDUt1adaY](https://www.youtube.com/shorts/mSiDUt1adaY) «¿cuál es tu propósito para 2027?» **r 128**, 2,3 s por plano, **post-its de años apilados en cascada**
-  (2027 «cumplir los de 2026», 2026 «cumplir los de 2025») · Cabezotas [tGv4ylzEGwk](https://www.youtube.com/shorts/tGv4ylzEGwk) «en mi pueblo los propósitos se cumplen a la fuerza»
-  **r 111** (el tío ante el GYM, la familia ante «UNA CASA MÁS GRANDE» y el wow «32 PERSONAS · 1 BAÑO») · Don Ramón [n-5MmdJ9qJM](https://www.youtube.com/shorts/n-5MmdJ9qJM) «las 12
-  uvas nacieron como burla a los ricos» r 84 (narrador-personaje fijo) · **de antes:** BienestarIntegral wrdSxsMmWpg 317 mil (lámina de 14 rituales),
-  Reimaginemos LnRpkSs6Q-E r 294, DarkMotion vlNDVskFR8w r 114, TPlayss00 4rhwdK5UBWE r 131.
-- **Gancho de 0–3 s:** la pregunta «¿cuál es tu propósito para 2027?» escrita arriba + el personaje; o la regla del pueblo.
-- **En ALIGN (27–31 dic):** **«Mi propósito de 2027: terminar de pagar la Navidad de 2026»** (la pila de tarjetas de años y **el saldo de la
-  tarjeta que se arrastra con su interés**, 12–15 s, personaje fijo sobre azul marino; cierre «¿cuál arrastras tú?»; **H85**) · **«En este pueblo
-  los propósitos de dinero se cumplen a la fuerza»** (el que prometió ahorrar amanece con la tarjeta en un bloque de hielo) · **E-28:** la lámina
-  «ritual = resultado» con su gemelo que sí funciona (H83).
-- **Público:** neutro. **¿Probado?** No.
-- **Noche 23 dic (G, las 12 uvas en 4 cuentas; ya son 15 cuentas en 30 días):** Nena Glow [9-9z62zRbHA](https://www.youtube.com/shorts/9-9z62zRbHA) **300 mil**: los 12 deseos de Nati eran **el
-  mismo** (s 32), 2,8 s por plano · Kevincito del Pueblo [daTlYC5UVpQ](https://www.youtube.com/shorts/daTlYC5UVpQ) «si no te comes las 12 uvas pierdes un mes» **r 40**: **julio desaparece del
-  calendario** en el s 13 (regla del pueblo + consecuencia literal) · Imagina Ya [BDa9l7mjlKg](https://www.youtube.com/shorts/BDa9l7mjlKg) 37 mil, un corte por uva y los deseos al pie de la
-  letra · Silly Pause [XZSklJIfMBg](https://www.youtube.com/shorts/XZSklJIfMBg) **r 219 en 8 s**, mudo, contador 1→12 que acelera con la música y bucle. **Para ALIGN (28–31 dic):** «Mis 12 deseos
-  de dinero para 2027… eran el mismo» o **reel mudo de 8 s: «12 campanadas, 12 cargos a la tarjeta»** con el saldo que baja a cada uva (H85).
+- **Mecanismo:** **nostalgia + una cuenta que el espectador cree saber**. Se pone un producto que todos tuvieron (la consola, el GTA, el Big Mac,
+  la cena de Navidad) con su año y su precio, y **el giro es la conversión**: en dinero de hoy la PlayStation de 1995 costaba más que la PS5, o
+  en horas de salario mínimo la cena de Navidad de 2015 salía a la mitad. Enseña inflación **sin decir «inflación»**, y el cierre («¿cuál fue tu
+  primera consola?», «comenta el precio que más extrañas», «comenta tu año») llena los comentarios porque cada uno pone su recuerdo.
+- **Evidencia (19 cuentas en 30 días, 7 G esta noche):** NTN PLAY [rE4MwSagTK4](https://www.youtube.com/shorts/rE4MwSagTK4) «precios del GTA, antes
+  y ahora» **1,5 M** (Brasil, el creador en recuadro y la saga como escalera de precios; wow en el s 40: GTA VI casi 550 reales y sin disco) ·
+  Old Then Now [5_v6rNuxrP0](https://www.youtube.com/shorts/5_v6rNuxrP0) «PS1 a PS5 Pro» **r 731**, 13 s, **sin voz, una tarjeta cada 2,1 s** (año,
+  precio, precio en dinero de hoy), calidad 9; la misma cuenta con otros 3 vídeos en r 67–89 (UN9kzDIrbIM «it's not what you think») · PRICE
+  DECODED [hdN7gYB-_8I](https://www.youtube.com/shorts/hdN7gYB-_8I) «Xbox 2001 vs 2026» **24 mil (r 411)**, **tarjetas de precio flotantes tipo HUD**,
+  cierre «¿cuál fue tu primer Xbox?» · Daily Pulse Britain [DGlxfPm5WV8](https://www.youtube.com/shorts/DGlxfPm5WV8) «1986 vs 2026» **r 451** (foto de
+  época; wow, la vivienda) · **en español:** ¿Rinde o no Rinde? [nxLlURRox-o](https://www.youtube.com/shorts/nxLlURRox-o) «el Big Mac de 2014» **r 173**
+  (barra que salta a «160 veces») y [wE9i9LXEakg](https://www.youtube.com/shorts/wE9i9LXEakg) **«la canasta navideña de 2015, ¿y hoy?» r 146**, con el wow
+  **en canastas por salario mínimo** (s 27) · Domino Years [Acumg9Ww6dE](https://www.youtube.com/shorts/Acumg9Ww6dE) «si naciste en 2013…» r 93,
+  calidad 10, «comenta tu año» · sin ficha: Detroit Iron 0eAswny_RmQ r 264 (el Mustang de 1964), Roadside Rewind s2CJGERFoew (la gasolina desde
+  1950), Rise & Ruin v2uN6sk2_P8 (McDonald's, «¿de verdad 330 %?»), PickBlitze, KISHVORO, IMPROVE 499 135 mil.
+- **Gancho de 0–3 s:** «AÑO · PRECIO · vs HOY ???» sobre el objeto que todos reconocen; o «En 2015 esto costaba $54».
+- **En ALIGN:** **«La consola de tu infancia costaba más que la de hoy (en dinero de hoy)»** (13–18 s, 4–5 tarjetas tipo HUD, sin voz o voz
+  corta, cierre «¿cuál fue la tuya?») · **«Cada GTA, en horas de salario mínimo de su año»** (La Calcu lleva la cuenta: es la variación de H57
+  que no es «el famoso por segundo») · **«La cena de Navidad de 2015 contra la de 2026, en horas de salario mínimo»** (del 2 al 6 ene, cuesta de
+  enero) · «Si naciste en 1995, esto costaba tu mundo» (lámina o reel; «comenta tu año»). Estilo `grafica` o tarjetas `rpg`; no `objetos`.
+  **Legal:** cifras históricas con fuente en pantalla (INPC de INEGI, CPI del BLS, salario mínimo oficial de cada país); «precio de lanzamiento».
+- **Público:** neutro (cada país tiene su versión; el giro «¿y en tu país?» del #9 encaja). **¿Probado?** No. Lo más parecido, Lee Majors «6 M$ de
+  1974» (141, 0,55×): **la cifra antigua sin compararla con hoy no alcanza**; aquí la comparación es todo el vídeo. **H89.**
 
-## 4 · Navidad de humor: la tía en la cena, la mamá, el intercambio, el recalentado (caduca entre el 24 y el 27 dic) · BAJA
+## 4 · Navidad de humor: la tía en la cena, la mamá, la posada, el recalentado (caduca el 27 dic) y el reloj que salta de hora (vale todo el año) · SUBE
 
 - **Mecanismo:** la temporada que todos viven esta semana: **identificación** (te buscas en cada arquetipo), **la pregunta incómoda + la
   escalada** («¿y cuánto ganas?» → la tía saca la calculadora, el ábaco, llama al banco, a la NASA) o **la trampa revelada**.
@@ -181,8 +188,35 @@ fuera crece el **reto con reloj** (2.ª cuenta, r 178) y el **trato con doble co
 - **Noche 23 dic:** sin cuentas nuevas grandes (búsqueda «recalentado» sin humor útil). Baja solo porque caduca: lo que quede hay que publicarlo el 24–26.
   Personaje nuevo que sirve hasta Reyes: **el familiar interesado** (Tavilos Toons [nyyiEDOY5CE](https://www.youtube.com/shorts/nyyiEDOY5CE) **396 mil, r 132**: solo quiere a la hermana por su
   dinero) → «el primo que solo te llama cuando sabe que cobraste el aguinaldo».
+- **Noche 24 dic (G, 10 fichas; ya son 66 cuentas en 30 días):** Nena Glow [vIb17nBus7M](https://www.youtube.com/shorts/vIb17nBus7M) «las señas que uso con mi mamá en la cena de Navidad» **2,7 M (r 47)**, 2D de calidad 9, la pregunta incómoda en el s 0, **un código secreto como solución** y el giro en el s 37 (la tía se lo aplica a la mamá) · **Black Bodoke [EHyXT0stwk8](https://www.youtube.com/shorts/EHyXT0stwk8) «en mi casa la cena es hasta las 12, güey» 1,4 M (r 31)**: 34 cortes en 68 s y **un reloj digital que salta de hora (9:00, 11:16, 14:00…) como cuenta atrás cómica**; wow en el s 55 (la radiografía del estómago lleno de cacahuates) y bucle · Retro Arcade Games [AJmJRbwhlUk](https://www.youtube.com/shorts/AJmJRbwhlUk) «la mejor posada de la historia» **6,2 M**: cartel fijo arriba y **un corte por golpe de música** (meme de vídeo real) · El Shrueko [Vot3_0TIitM](https://www.youtube.com/shorts/Vot3_0TIitM) «cuando se va la luz en diciembre» 490 mil y [kea_TSQIJrQ](https://www.youtube.com/shorts/kea_TSQIJrQ) **«cuando organizas la cooperación de la posada» 114 mil** (el dinero se fue en «logística»: el dinero dentro del chiste) · CreadordeContenido [DUwjUloksvs](https://www.youtube.com/shorts/DUwjUloksvs) **«si Santa fuera mexicano» r 2.503**, 2D narrado, Santa sale del tinaco en el s 7 · Leo No Lo Sabía [C6BaPXLEyuE](https://www.youtube.com/shorts/C6BaPXLEyuE) «el robot que contesta a la tía» r 106 (la tía saca su propio robot: escalada + giro) · Tus Cosas Hablan [Ol0y0Y8Serw](https://www.youtube.com/shorts/Ol0y0Y8Serw) el nacimiento hace junta r 56 · EL ONIX [nOtPpBMMoig](https://www.youtube.com/shorts/nOtPpBMMoig) 574 mil (r 1.196) con un cartel sobre un concierto ajeno (no adaptable). **Lectura:** lo grande de la temporada no es un arquetipo nuevo, son **tres dispositivos que valen todo el año**: (1) **el reloj que salta de hora** como progreso del chiste (Black Bodoke 1,4 M; **H90**); (2) **«Si X fuera latino»**, un icono global contra la realidad local (r 2.503); (3) **la pregunta incómoda + el invento para contestarla** (señas, robot). **Para ALIGN (25–27 dic y después):** **«Tu aguinaldo, hora por hora»** (reloj arriba, saldo abajo, de las 9:00 del cobro a las 00:00 del 1 de enero) · «Si tu banco fuera tu tía» · «el código secreto con tu pareja para cuando preguntan ¿y cuánto ganas?».
 
-## 5 · «Cómo gana dinero de verdad X» y «cuánto se queda X»: la paradoja de un negocio resuelta con sus números
+## 5 · Año Nuevo: el propósito que se arrastra, las 12 uvas y el ritual con regla (caduca el 1 ene)
+
+- **Mecanismo:** la noche del 31 todos prometen y todos saben que no cumplirán: **identificación recursiva** («mi propósito de 2027 es cumplir
+  los de 2026», que eran los de 2025…), **la regla absurda que obliga a cumplir** (el pueblo donde los propósitos se cumplen a la fuerza) o el
+  **ritual con dinero en el centro** (uvas, moneda en el zapato) convertido en lista guardable. **El remate se ve sin sonido:** la pila de
+  tarjetas de años, el cartel en la escena.
+- **Evidencia (11 cuentas en 30 días):** **esta noche (G):** Urcoco-18 [ibz3hhuMRXQ](https://www.youtube.com/shorts/ibz3hhuMRXQ) «mi meta de 2027 es terminar las de 2022» **358 mil (r 106)**,
+  un muñeco de nieve sobre celeste liso, **un solo plano de 15 s**, la lista de años hacia atrás como wow (s 9); 365 comentarios contando su
+  meta · Nada Sin Contar [mSiDUt1adaY](https://www.youtube.com/shorts/mSiDUt1adaY) «¿cuál es tu propósito para 2027?» **r 128**, 2,3 s por plano, **post-its de años apilados en cascada**
+  (2027 «cumplir los de 2026», 2026 «cumplir los de 2025») · Cabezotas [tGv4ylzEGwk](https://www.youtube.com/shorts/tGv4ylzEGwk) «en mi pueblo los propósitos se cumplen a la fuerza»
+  **r 111** (el tío ante el GYM, la familia ante «UNA CASA MÁS GRANDE» y el wow «32 PERSONAS · 1 BAÑO») · Don Ramón [n-5MmdJ9qJM](https://www.youtube.com/shorts/n-5MmdJ9qJM) «las 12
+  uvas nacieron como burla a los ricos» r 84 (narrador-personaje fijo) · **de antes:** BienestarIntegral wrdSxsMmWpg 317 mil (lámina de 14 rituales),
+  Reimaginemos LnRpkSs6Q-E r 294, DarkMotion vlNDVskFR8w r 114, TPlayss00 4rhwdK5UBWE r 131.
+- **Gancho de 0–3 s:** la pregunta «¿cuál es tu propósito para 2027?» escrita arriba + el personaje; o la regla del pueblo.
+- **En ALIGN (27–31 dic):** **«Mi propósito de 2027: terminar de pagar la Navidad de 2026»** (la pila de tarjetas de años y **el saldo de la
+  tarjeta que se arrastra con su interés**, 12–15 s, personaje fijo sobre azul marino; cierre «¿cuál arrastras tú?»; **H85**) · **«En este pueblo
+  los propósitos de dinero se cumplen a la fuerza»** (el que prometió ahorrar amanece con la tarjeta en un bloque de hielo) · **E-28:** la lámina
+  «ritual = resultado» con su gemelo que sí funciona (H83).
+- **Público:** neutro. **¿Probado?** No.
+- **Noche 23 dic (G, las 12 uvas en 4 cuentas; ya son 15 cuentas en 30 días):** Nena Glow [9-9z62zRbHA](https://www.youtube.com/shorts/9-9z62zRbHA) **300 mil**: los 12 deseos de Nati eran **el
+  mismo** (s 32), 2,8 s por plano · Kevincito del Pueblo [daTlYC5UVpQ](https://www.youtube.com/shorts/daTlYC5UVpQ) «si no te comes las 12 uvas pierdes un mes» **r 40**: **julio desaparece del
+  calendario** en el s 13 (regla del pueblo + consecuencia literal) · Imagina Ya [BDa9l7mjlKg](https://www.youtube.com/shorts/BDa9l7mjlKg) 37 mil, un corte por uva y los deseos al pie de la
+  letra · Silly Pause [XZSklJIfMBg](https://www.youtube.com/shorts/XZSklJIfMBg) **r 219 en 8 s**, mudo, contador 1→12 que acelera con la música y bucle. **Para ALIGN (28–31 dic):** «Mis 12 deseos
+  de dinero para 2027… eran el mismo» o **reel mudo de 8 s: «12 campanadas, 12 cargos a la tarjeta»** con el saldo que baja a cada uva (H85).
+- **Noche 24 dic (G):** Dinero en 1 Minuto [cKsSb-X3wEw](https://www.youtube.com/shorts/cKsSb-X3wEw) «yo en diciembre vs yo en enero» **r 210 en 8 s**: un personaje 2D, cartel arriba, chiptune que pasa a alarma y bucle. Es la versión más corta posible de «el yo de enero» (#2 y H85): para el 2–6 ene, reel mudo de 8 s con La Calcu y el saldo que pasa a rojo.
+
+## 6 · «Cómo gana dinero de verdad X» y «cuánto se queda X»: la paradoja de un negocio resuelta con sus números
 
 - **Mecanismo:** una **paradoja de negocio** que el espectador ha vivido (comes 5 platos por 15 $; el gimnasio vende 2.000 membresías para
   100 plazas; el autolavado cobra poco) y la respuesta **pegada al producto**: cada ración con su coste, la balanza. Casi siempre va
@@ -212,29 +246,7 @@ fuera crece el **reto con reloj** (2.ª cuenta, r 178) y el **trato con doble co
 - **Noche 23 dic (G):** Makeshift Golf [BUboP7-HEnY](https://www.youtube.com/shorts/BUboP7-HEnY) «¿cuánto se queda un golfista de 1 millón?» **774 mil**: **el rótulo del desglose cambia línea a
   línea** hasta menos de la mitad (s 124). Variante «lo que queda» = `ticket` que resta (H88): «Ganaste el premio del Mundial / el Gordo: esto es lo que te
   queda». **¿Probado?** W52-01 cine 375 (1,47×, 74,0 %: REPETIR con otro negocio); W52-13 Marvel sin datos.
-
-## 6 · La estafa por dentro: la promesa imposible que sí pagaba… hasta que no (E-29, Día de los Inocentes, lun 28) · SUBE
-
-- **Mecanismo:** **una promesa con número** («50 % en 45 días», «doblo tus piedras cada luna») que **al principio se cumple**; un personaje
-  simpático la vende; **doble contador (lo prometido contra lo que hay)** hasta que la reserva llega a cero; un sello o una sola pregunta que lo
-  destapa todo («¿de dónde sale el dinero?»).
-- **Evidencia (13 cuentas):** **esta noche (G):** Caveman Capital [X374q8sIduY](https://www.youtube.com/shorts/X374q8sIduY) «Grug prometió doblar las piedras de todos (cero riesgo)» **r 277**
-  (5 suscriptores), 3D estilizado, 2,8 s por plano, **el contador de deuda se dispara mientras la reserva llega a cero** (s 24) y el sello **«NO FREE
-  ROCKS.»** · Crash Out Countdown [TKop50u4bhw](https://www.youtube.com/shorts/TKop50u4bhw) «pagó a todos 50 % en 45 días; luego desapareció» **r 1.201** (1 suscriptor), la torre de cupones
-  necesarios contra los que existían (s 106) · **de antes:** Professor of How vRI1NuPlyro 6,9 M · RemacheZClips FlXpuGfVdl4 1,8 M (r 374) · Madrazzo
-  Ar6Fqhg_fjw 1,2 M · NetoReal 1PLqXR9I-ug r 188. **En español sobre Ponzi:** hasta ayer, solo canales de <100 vistas; esta noche, 3 con 5–27 mil (abajo).
-- **Gancho de 0–3 s:** la promesa escrita en grande («10 % AL MES») + el personaje que la vende sonriendo.
-- **En ALIGN (E-29, lun 28; caduca el 29):** **«Te pagaba 10 % al mes. De verdad. Hasta el mes 7.»**: un compañero del recreo (o un vecino)
-  promete doblar las canicas; doble HUD RESERVA / PROMETIDO; la fila de nuevos se acaba; sello «NADIE DA 10 % AL MES» y la pregunta que lo destapa.
-  Cifra real con fuente: estafas de inversión US$7.900 M de los US$15.900 M denunciados en EE. UU. en 2025 (FTC, ver PARRILLA). **H69.** **Legal:**
-  sin acusar a nadie real, para defenderse.
-- **¿Probado?** No.
-- **Noche 23 dic (G, 3 cuentas en español; ya son 16):** Antigua Memoria [ZBmAt556f1A](https://www.youtube.com/shorts/ZBmAt556f1A) «Ponzi prometió 50 % en 45 días y nunca compró un cupón»
-  **27 mil (r 34)**: titular rojo fijo «PAGABA A LOS VIEJOS CON EL DINERO DE LOS NUEVOS» y el wow «existían 27.000 cupones; necesitaba 160 millones» · Archivo
-  Sterling [xSszchHXcO8](https://www.youtube.com/shorts/xSszchHXcO8) «el plan más tonto para hacerse rico» **r 97, calidad 10**, pizarra 2.5D, la cuenta del periodista en el s 34 · **Siguiendo el
-  Dinero [7aHIVCCSg_o](https://www.youtube.com/shorts/7aHIVCCSg_o) «el Ponzi del 10 % al mes» r 78**: nuestro encargo exacto, con **«¿de dónde sale ese 10 %?»** como segundo gancho y **la bañera sin
-  tapón** como metáfora (s 40). **Técnica 29 (la cuenta imposible que destapa la estafa).** Para diferenciarnos: personaje propio que lo vende sonriendo
-  + doble HUD RESERVA/PROMETIDO + la cuenta imposible + la bañera. **H69.**
+- **Noche 24 dic (G):** Fraudario [uuIvj2Bp8nU](https://www.youtube.com/shorts/uuIvj2Bp8nU) «un país compró el PSG por 70 millones… y hoy vale esto» **r 189**: **un estadio dentro de un carrito del súper** en el s 0 (metáfora visual absurda), el club que perdía dinero 13 años como segundo gancho y **una balanza** en el s 16 (un jugador pesa 3 veces el club). La forma de contar una compra sin caer en la plantilla quemada del #10: **la imagen absurda primero**, la cifra después.
 
 ## 7 · El dilema y la paradoja de cuenta: «¿prefieres A o B?», «¿aceptarías?» y la cuenta que no cuadra · SUBE
 
@@ -264,8 +276,32 @@ fuera crece el **reto con reloj** (2.ª cuenta, r 178) y el **trato con doble co
   «5 millones hoy o 5 mil diarios» r 66: dos hermanos, app bancaria que suma, «¿tú cuál habrías escogido?». **El trato con letra pequeña (H87):** Así Fue Todo
   [fDlV0DmrDv8](https://www.youtube.com/shorts/fDlV0DmrDv8) «un millón al día, pero cada día olvidas a alguien» **r 578**, «¿en qué día habrías parado?». **Para ALIGN:** la siguiente de H75 con
   una cuenta que no cuadra en el s 0 (W52-02 hizo 658, 2,58×), o «te pagan el doble… pero cada mes trabajas un domingo más» con doble HUD.
+- **Noche 24 dic (G):** OscarAnimations [xOXWGggLMgw](https://www.youtube.com/shorts/xOXWGggLMgw) «vendió el 10 % de Apple por 800 $» r 223, calidad 10: el valor de la historia está en **el dilema final «¿FIRMAS o TE VAS?»** (comenta SIGN o WALK), no en el dato (que llevan 8 canales en ≈1,3 mil) · Ever Wondered [ickWHobZCaM](https://www.youtube.com/shorts/ickWHobZCaM) **«tierra sin valor · una rosa · 40 mil millones»** r 255: **tres datos que no encajan** como gancho (H86, la paradoja en el s 0).
 
-## 8 · «Cada país»: países-bola con estereotipo y el mismo precio en cada país, con «¿y en tu país?» · SUBE
+## 8 · La estafa por dentro: la promesa imposible que sí pagaba… hasta que no (E-29, Día de los Inocentes, lun 28) · SUBE
+
+- **Mecanismo:** **una promesa con número** («50 % en 45 días», «doblo tus piedras cada luna») que **al principio se cumple**; un personaje
+  simpático la vende; **doble contador (lo prometido contra lo que hay)** hasta que la reserva llega a cero; un sello o una sola pregunta que lo
+  destapa todo («¿de dónde sale el dinero?»).
+- **Evidencia (13 cuentas):** **esta noche (G):** Caveman Capital [X374q8sIduY](https://www.youtube.com/shorts/X374q8sIduY) «Grug prometió doblar las piedras de todos (cero riesgo)» **r 277**
+  (5 suscriptores), 3D estilizado, 2,8 s por plano, **el contador de deuda se dispara mientras la reserva llega a cero** (s 24) y el sello **«NO FREE
+  ROCKS.»** · Crash Out Countdown [TKop50u4bhw](https://www.youtube.com/shorts/TKop50u4bhw) «pagó a todos 50 % en 45 días; luego desapareció» **r 1.201** (1 suscriptor), la torre de cupones
+  necesarios contra los que existían (s 106) · **de antes:** Professor of How vRI1NuPlyro 6,9 M · RemacheZClips FlXpuGfVdl4 1,8 M (r 374) · Madrazzo
+  Ar6Fqhg_fjw 1,2 M · NetoReal 1PLqXR9I-ug r 188. **En español sobre Ponzi:** hasta ayer, solo canales de <100 vistas; esta noche, 3 con 5–27 mil (abajo).
+- **Gancho de 0–3 s:** la promesa escrita en grande («10 % AL MES») + el personaje que la vende sonriendo.
+- **En ALIGN (E-29, lun 28; caduca el 29):** **«Te pagaba 10 % al mes. De verdad. Hasta el mes 7.»**: un compañero del recreo (o un vecino)
+  promete doblar las canicas; doble HUD RESERVA / PROMETIDO; la fila de nuevos se acaba; sello «NADIE DA 10 % AL MES» y la pregunta que lo destapa.
+  Cifra real con fuente: estafas de inversión US$7.900 M de los US$15.900 M denunciados en EE. UU. en 2025 (FTC, ver PARRILLA). **H69.** **Legal:**
+  sin acusar a nadie real, para defenderse.
+- **¿Probado?** No.
+- **Noche 23 dic (G, 3 cuentas en español; ya son 16):** Antigua Memoria [ZBmAt556f1A](https://www.youtube.com/shorts/ZBmAt556f1A) «Ponzi prometió 50 % en 45 días y nunca compró un cupón»
+  **27 mil (r 34)**: titular rojo fijo «PAGABA A LOS VIEJOS CON EL DINERO DE LOS NUEVOS» y el wow «existían 27.000 cupones; necesitaba 160 millones» · Archivo
+  Sterling [xSszchHXcO8](https://www.youtube.com/shorts/xSszchHXcO8) «el plan más tonto para hacerse rico» **r 97, calidad 10**, pizarra 2.5D, la cuenta del periodista en el s 34 · **Siguiendo el
+  Dinero [7aHIVCCSg_o](https://www.youtube.com/shorts/7aHIVCCSg_o) «el Ponzi del 10 % al mes» r 78**: nuestro encargo exacto, con **«¿de dónde sale ese 10 %?»** como segundo gancho y **la bañera sin
+  tapón** como metáfora (s 40). **Técnica 29 (la cuenta imposible que destapa la estafa).** Para diferenciarnos: personaje propio que lo vende sonriendo
+  + doble HUD RESERVA/PROMETIDO + la cuenta imposible + la bañera. **H69.**
+
+## 9 · «Cada país»: países-bola con estereotipo y el mismo precio en cada país, con «¿y en tu país?»
 
 - **Mecanismo:** personajes **fijos y reconocibles al instante** que **chocan en el segundo 0** por algo de la semana, con voces cómicas,
   2,3–5,5 s por plano y **escalada absurda**. Es el motor de nuestro Lupe y Fer (1.241, 4,9×) a escala de 12 cuentas.
@@ -286,7 +322,7 @@ fuera crece el **reto con reloj** (2.ª cuenta, r 178) y el **trato con doble co
   multipaís en español neutro: **«¿Cuántas horas de salario mínimo cuesta la rosca de Reyes / un kilo de tortilla en cada país?»** (cifras oficiales con fuente;
   2–6 ene). **H88.**
 
-## 9 · Historias de bolsa, «si hubieras invertido» y «perderse los mejores días»: una regla prudente que te hace perder · BAJA
+## 10 · Historias de bolsa y «lo vendió barato… hoy vale X»: solo con el titular de la semana o en 8 s; la regla prudente que te hace perder · BAJA FUERTE
 
 - **Mecanismo:** una paradoja que no encaja (la mayor fortuna y la casa de 31.500 $; la compra de la que todos se burlaron) o **una regla
   prudente que todos creen que cumplirían** («vendo si cae a la mitad», «salgo hasta que pase») y el marcador que demuestra que la regla
@@ -321,29 +357,10 @@ fuera crece el **reto con reloj** (2.ª cuenta, r 178) y el **trato con doble co
   hablaban de él», con la regla prudente que no siguió y la cifra con fuente; **cripto solo como riesgo**.
 - **Noche 23 dic:** sin cuentas nuevas (búsqueda del bitcoin: canales de 1–2 mil vistas, en inglés e hindi). Baja por falta de evidencia nueva, no porque
   falle: W52-07 (E-27, H79) está aprobado y se publica ≥26 dic.
-
-## 10 · «Tipos de personas en…» con número o etiqueta y «¿cuál eres tú?» al final · BAJA
-
-- **Mecanismo:** identificación: cada tipo es un mini-chiste de 4–8 s y **el nombre del tipo va escrito antes del chiste** (cartel o
-  etiqueta arriba); la lista es un progreso visible (H64). El cierre «¿cuál eres? comenta el número» llena los comentarios.
-- **Evidencia (11 cuentas en 30 días):** Kuriox [2GzuEydrNPk](https://www.youtube.com/shorts/2GzuEydrNPk) **396 mil (r 616)** · The Gilbert Twins
-  [sGuZXO9XoHI](https://www.youtube.com/shorts/sGuZXO9XoHI) 88 mil · ¿Y si...? [-4C52LBN3w4](https://www.youtube.com/shorts/-4C52LBN3w4) duelo
-  «EQUIPO A / B / VEREDICTO» r 104 · Planes Remolom -lfXdEWrHHc r 96 · **esta noche (F):** Dato Marciano [GWhtqb63kfg](https://www.youtube.com/shorts/GWhtqb63kfg)
-  «para el amigo que te debe plata» **27 mil, r 72, 725 likes (2,7 %)**: los tipos de deudor con **etiqueta de capítulo arriba** («SE OFENDIÓ»,
-  «EL MORIBUNDO») y la tarjeta final **«MÁNDASELO: TÚ / EL QUE TE DEBE»** · Luna en Acuario [tNcdaUrIiuA](https://www.youtube.com/shorts/tNcdaUrIiuA)
-  «¿qué carácter tienes según tu año de nacimiento?» **263 mil (r 834) con una sola lámina fija de 16 s**: «búscate en la lista» sin animación.
-- **En ALIGN:** **«Los 5 tipos de persona que te deben dinero»** con etiqueta arriba, HUD «TE DEBE: $1.500 · HACE 238 DÍAS» que sube y
-  cierre «mándaselo» (H70) · **«¿Cuánto tendrías hoy si hubieras invertido 100 $ al mes desde el año en que naciste?»** (lámina o reel de 15 s
-  con una fila por año, S&P 500 con fuente; se busca su año y comenta) · «Tipos de personas cuando cobran el extra de diciembre».
-- **¿Probado?** No.
-- **Tarde 20 dic (G):** Kuriox [2GzuEydrNPk](https://www.youtube.com/shorts/2GzuEydrNPk) «tipos de personas en el estreno de Avengers: Doomsday» **397 mil (r 616)**: el patrón pegado al estreno de la semana. Para ALIGN: «tipos de personas cuando cae la bolsa» o «…cuando llega el aguinaldo», con etiqueta encima de cada uno.
-- **Noche 21 dic (F), la lámina que se guarda:** BienestarIntegral [wrdSxsMmWpg](https://www.youtube.com/shorts/wrdSxsMmWpg) «14 rituales de fin
-  de año» **317 mil y 3,2 mil likes (r 11) con una sola lámina fija de 16 s** (ritual = resultado, en azul noche y dorado, «guarda y comparte» en la
-  propia lámina). Con Luna en Acuario (263 mil) ya son 2 láminas fijas > 250 mil: **H83**.
-- **Noche 23 dic:** sin cuentas nuevas. Baja por evidencia, no por resultado (aún sin probar).
+- **Noche 24 dic (G + recuento de 65 candidatos):** buscado a propósito para H84 (Marvel 1.626 en casa). **«Lo vendió barato / lo rechazó… y hoy vale X» lo hacen 60 canales en 30 días, mediana 1.209 vistas, 55 de 65 por debajo de 3 mil** (consultas «bought for now worth», «sold for cheap», «biggest business mistakes»); «el 10 % de Apple por 800 $» en 8 canales (todos ≈1,3 mil); las pizzas de bitcoin en 4; «si hubieras invertido 1.000 $ en 2010» en 21 canales con **mediana 173**. **Las dos excepciones dicen por qué:** Daily Money Brief [ioT6i69r-pI](https://www.youtube.com/shorts/ioT6i69r-pI) «Tim Cook se negó a comprar Tesla por 60 mil M… hoy vale 1 billón» **546 mil en 8 s** (dos cifras, un famoso diciéndolo, nada más) y Fraudario r 189 (la imagen absurda primero, #5). **Para H84:** sí, **con el titular de la semana** (Marvel salió del estreno de Avengers) o **en 8–10 s con dos cifras**; no la historia atemporal contada en 40 s. Las variaciones en cola W53-01 (pizzas) y W53-02 (YouTube, 2006) son atemporales: ver «Saturado».
 
 ---
-**Fuera del top 10 (siguen valiendo):** **el misterio con revelación de valor** (ToonData [Puy7KY9NpBY](https://www.youtube.com/shorts/Puy7KY9NpBY) r 75: el mendigo que paga la casa con 40 sacos de monedas porque el cobre valía más que la moneda) · **la fábula del austero burlado** (Small Change [BOfB0hgKSDU](https://www.youtube.com/shorts/BOfB0hgKSDU) **r 1.033**: comió frijoles fríos 3 años y compró en la subasta de la crisis; H72) · **«¿es negocio vender…?»** (6 cuentas en español, carnitas 459 mil, pozole 277 mil; H77; para la rosca de Reyes, 2–6 ene) · **«2026 en 20 segundos»** (el repaso del año empieza: RetroNoot Lwv5P6x4tsg 258 mil y 559 comentarios con «2026>>>»; para ALIGN, el año en cifras de dinero con fuente, 29–31 dic) · **el ciclo del sueldo** (Mswahil acvQzCdQprQ 115 mil «semana 1 contra semana 2»: para «tu quincena, día 1 contra día 13» en split) · **la parodia de anuncio con el dato real** (Medios de Masa [L-snUWzhP_M](https://www.youtube.com/shorts/L-snUWzhP_M) «Tarjeta Su Deuda, válida hasta: siempre», tasa de usura de diciembre con fuente, r 40; para la cuesta de enero) · **la metáfora física de la línea de crédito** (el garrafón «LÍMITE $30,000» que se vacía, yHm20iCcgTs r 18) · **el saldo que se vacía en tiempo real** (9 cuentas; Modo Monito 863TK6VXKzQ r 1.373; Distrito3
+**Fuera del top 10 (siguen valiendo):** **«tipos de personas en…» con etiqueta y «¿cuál eres tú?»** (era el #10; 11 cuentas, Kuriox [2GzuEydrNPk](https://www.youtube.com/shorts/2GzuEydrNPk) 396 mil r 616, Dato Marciano [GWhtqb63kfg](https://www.youtube.com/shorts/GWhtqb63kfg) «el amigo que te debe» r 72, láminas fijas de 250–320 mil; H83; sin cuentas nuevas en 3 noches) · **«Si X fuera latino»** (CreadordeContenido [DUwjUloksvs](https://www.youtube.com/shorts/DUwjUloksvs) r 2.503: «Si tu banco fuera tu tía») · **el misterio con revelación de valor** (ToonData [Puy7KY9NpBY](https://www.youtube.com/shorts/Puy7KY9NpBY) r 75: el mendigo que paga la casa con 40 sacos de monedas porque el cobre valía más que la moneda) · **la fábula del austero burlado** (Small Change [BOfB0hgKSDU](https://www.youtube.com/shorts/BOfB0hgKSDU) **r 1.033**: comió frijoles fríos 3 años y compró en la subasta de la crisis; H72) · **«¿es negocio vender…?»** (6 cuentas en español, carnitas 459 mil, pozole 277 mil; H77; para la rosca de Reyes, 2–6 ene) · **«2026 en 20 segundos»** (el repaso del año empieza: RetroNoot Lwv5P6x4tsg 258 mil y 559 comentarios con «2026>>>»; para ALIGN, el año en cifras de dinero con fuente, 29–31 dic) · **el ciclo del sueldo** (Mswahil acvQzCdQprQ 115 mil «semana 1 contra semana 2»: para «tu quincena, día 1 contra día 13» en split) · **la parodia de anuncio con el dato real** (Medios de Masa [L-snUWzhP_M](https://www.youtube.com/shorts/L-snUWzhP_M) «Tarjeta Su Deuda, válida hasta: siempre», tasa de usura de diciembre con fuente, r 40; para la cuesta de enero) · **la metáfora física de la línea de crédito** (el garrafón «LÍMITE $30,000» que se vacía, yHm20iCcgTs r 18) · **el saldo que se vacía en tiempo real** (9 cuentas; Modo Monito 863TK6VXKzQ r 1.373; Distrito3
 DT8idCJwtko r 174; Fonsi AI Clips 1BJ_hbv9nIg r 861; nuestro W51-13 lo prueba; la tarjeta RECHAZADA de Trazo Toxico va al #4 (Navidad); **cuesta de
 enero: 2–10 ene**) · **la fábula del burlado** (H72; vuelve con «el tonto que compró todo el mercado», #9) · **escalada absurda de un problema
 pequeño** (la cinta del regalo hasta la NASA, G; útil para «intentó cancelar su suscripción del gimnasio» con el coste que sube) · **«ahorré
@@ -357,6 +374,11 @@ más votado de Mattox History (68 mil) es «estoy harto de vídeos con IA»: el 
 animación genérica.
 
 ## Saturado en nuestro perfil (no hacer más de esto hasta nuevo aviso)
+
+- **«Lo vendió barato / lo rechazó… y hoy vale X» sin titular de la semana** (fuera, 24 dic: **60 canales en 30 días, mediana 1.209 vistas**;
+  el 10 % de Apple, las pizzas de bitcoin, Blockbuster y Netflix, Starbucks, «si hubieras invertido 1.000 $ en 2010» con mediana 173). En casa, H84
+  despegó con **el estreno de la semana** (Marvel 1.626). **W53-01 (las pizzas) y W53-02 (YouTube, 2006) son la versión atemporal:** si se
+  publican, que el HUD y el personaje lleven el vídeo y medir contra W52-13; la tercera, solo con un titular caliente o en 8–10 s con dos cifras.
 
 - **Chat «Nunca, NUNCA» / Tía Chuy como continuación:** W49-25, W50-13, W50-14, W50-15, W50-16, W50-18 y W50-07 (7 `chat` desde el 5 dic). La
   parte 3 (W51-11) va como pieza suelta y por plantilla (H66), nunca dos días seguidos de la serie.

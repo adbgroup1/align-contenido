@@ -1,0 +1,83 @@
+{
+ "id": "nOtPpBMMoig",
+ "url": "https://www.youtube.com/shorts/nOtPpBMMoig",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "25 cuando santa no me traiga lo que le pedí #Navidad #Humor #Risas #Navidad2026 #Shorts  #Viral",
+ "canal": "EL ONIX ",
+ "vistas": 574233,
+ "ratio": 1196.3,
+ "duracion_s": 12,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto superior con meme de cantante ranchero decepcionado",
+  "tecnica": "Asociación humorística de una decepción navideña con la falta de resultados financieros",
+  "por_que_engancha": "Genera identificación instantánea con la frustración de no obtener lo deseado"
+ },
+ "segundo_gancho": "La letra de la canción que habla de escribir una carta sin respuesta",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Primer plano del cantante con sombrero y texto superpuesto arriba",
+   "tecnica_visual": "Texto estático en la parte superior con fuente blanca simple"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 12,
+   "que_se_ve": "Plano general de la banda en el escenario tocando",
+   "tecnica_visual": "Corte de plano y zoom suave al personaje principal"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 1,
+  "segundos_por_plano_medio": 6,
+  "comentario": "Ritmo lento y pausado propio de una balada, ideal para reflexionar"
+ },
+ "momento_wow": {
+  "segundo": 7,
+  "que_pasa": "El cantante empieza la frase 'Escribí una carta y no me contestaste'"
+ },
+ "cierre": {
+  "tipo": "Fade out musical",
+  "hace_bucle": false,
+  "cta": "Ninguna"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde negro para legibilidad",
+  "animacion": "Aparición instantánea sin motion graphics complejos",
+  "subtitulos": "No tiene subtítulos automáticos de voz"
+ },
+ "color_y_luz": "Iluminación de concierto vintage de los 90s, tonos cálidos y oscuros",
+ "camara_y_transiciones": [
+  "Corte directo",
+  "Zoom in digital"
+ ],
+ "efectos": [
+  "Filtro VHS analógico sutil",
+  "Compresión de video de TikTok"
+ ],
+ "graficos_y_datos": "Ninguno",
+ "sonido": {
+  "voz": "Cantante de música norteña con voz melancólica",
+  "musica": "Balada norteña romántica y triste con acordeón",
+  "efectos_sonido": [],
+  "mezcla": "Audio original de concierto con reverb natural"
+ },
+ "que_lo_hace_premium": [
+  "Uso de material de archivo nostálgico",
+  "Conexión perfecta entre la letra de la canción y la queja humorística"
+ ],
+ "nota_calidad_visual_1_10": 5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto superior flotante con fondo semitransparente",
+   "como_hacerlo_en_codigo": "Usar un AbsoluteFill con un div superior, position absolute, padding y border-radius, tipografía Inter con text-shadow."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video animado en código donde la 'carta a Santa' sea un presupuesto anual que nunca se cumple y el gráfico muestre cero ahorro.",
+ "mecanismo_humor": "ironía (la canción triste contra la decepción de Santa)",
+ "estilo_visual": "meme de concierto con cartel fijo arriba",
+ "jerga": "norteña; ninguna jerga en el texto"
+}

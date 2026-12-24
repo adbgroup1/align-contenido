@@ -1,0 +1,111 @@
+{
+ "id": "nxLlURRox-o",
+ "url": "https://www.youtube.com/shorts/nxLlURRox-o",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Cuánto costaba un Big Mac en 2014 y cuánto cuesta hoy? 🍔 | Antes y Ahora Ep. 01",
+ "canal": "¿Rinde o no Rinde?",
+ "vistas": 1212,
+ "ratio": 173.1,
+ "duracion_s": 46,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "En 2014 un Big Mac costaba 50 pesos y una foto instantánea con estilo retro.",
+  "tecnica": "anclaje en el pasado con datos nostálgicos y visual contrastado",
+  "por_que_engancha": "genera curiosidad inmediata por la comparativa de precios y el impacto de la inflación"
+ },
+ "segundo_gancho": "La hamburguesa sola llegó a 8.000 pesos, 160 veces más.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Foto polaroid antigua con hamburguesa en 2014 a 50 pesos",
+   "tecnica_visual": "animación estilo polaroid flotante sobre fondo beige punteado"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 17,
+   "que_se_ve": "Gráfico de barras de crecimiento de precios hasta 2026",
+   "tecnica_visual": "barra vertical roja con animación de crecimiento y contador numérico"
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 27,
+   "que_se_ve": "Iconos repetidos de hamburguesas mostrando poder adquisitivo",
+   "tecnica_visual": "grid de iconos escalonados con efecto de aparición progresiva"
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 43,
+   "que_se_ve": "Podio mundial comparando precios en dólares con banderas",
+   "tecnica_visual": "infografía de podio con banderas nacionales y montos en dólares"
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 46,
+   "que_se_ve": "Llamado a la acción con pregunta interactiva",
+   "tecnica_visual": "tarjeta final centrada con botón rojo animado y redes sociales"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.8,
+  "comentario": "ritmo dinámico sincronizado perfectamente con los cambios de datos en la voz en off"
+ },
+ "momento_wow": {
+  "segundo": 14,
+  "que_pasa": "la barra de precios salta bruscamente hasta 8.000 pesos marcando 160 veces más"
+ },
+ "cierre": {
+  "tipo": "pregunta abierta con llamada a comentar",
+  "hace_bucle": false,
+  "cta": "comentá cuál es el precio de antes que más extrañás"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo cómic retro",
+  "animacion": "aparición por bloques con ligero rebote y cambio de color dinámico",
+  "subtitulos": "palabras clave resaltadas en amarillo o rojo según la importancia"
+ },
+ "color_y_luz": "paleta retro cálida con fondo beige crema, acentos en rojo vibrante, amarillo mostaza y marrón oscuro",
+ "camara_y_transiciones": [
+  "zoom in suave sobre elementos clave",
+  "desplazamiento vertical estilo scroll de infografía"
+ ],
+ "efectos": [
+  "textura de papel envejecido tipo halftone",
+  "sombra paralela en elementos flotantes",
+  "marcos estilo polaroid"
+ ],
+ "graficos_y_datos": "uso intensivo de gráficos vectoriales 2D, barras estadísticas animadas, iconos repetidos e infografía de podio",
+ "sonido": {
+  "voz": "narración masculina clara, dinámica y cercana",
+  "musica": "beats lo-fi instrumentales con ritmo constante y amigable",
+  "efectos_sonido": [
+   "pops de aparición",
+   "clics de cámara",
+   "silbidos de transición"
+  ],
+  "mezcla": "voces muy altas y claras sobre música de fondo nivelada"
+ },
+ "que_lo_hace_premium": [
+  "dirección de arte coherente con temática retro-vintage",
+  "transiciones fluidas entre gráficos complejos y datos numéricos",
+  "sincronización milimétrica entre audio, gráficos y texto"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Grid animado de iconos repetidos para mostrar poder adquisitivo",
+   "como_hacerlo_en_codigo": "usar un loop en React para renderizar componentes Icono con un stagger basándose en index * delay utilizando interpolate de Remotion."
+  },
+  {
+   "tecnica": "Barra de gráfico con crecimiento vertical y contador sincronizado",
+   "como_hacerlo_en_codigo": "animar la altura de un div usando spring() y mapear el valor numérico con interpolate para mostrar el precio en tiempo real."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un short comparando cuánto costaba llenar un tanque de nafta en el pasado versus hoy en día usando gráficos animados tipo polaroid en Remotion.",
+ "mecanismo_humor": "ninguno (sorpresa de cifra: 160 veces)",
+ "estilo_visual": "grafica 2D con barras y polaroid «antes»",
+ "jerga": "rioplatense («comentá», «extrañás»): para ALIGN, neutro"
+}

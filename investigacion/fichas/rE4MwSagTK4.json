@@ -1,0 +1,130 @@
+{
+ "id": "rE4MwSagTK4",
+ "url": "https://www.youtube.com/shorts/rE4MwSagTK4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Preços do GTA! Antigamente vs Atualmente #shorts",
+ "canal": "NTN PLAY ",
+ "vistas": 1500921,
+ "ratio": 5.3,
+ "duracion_s": 47,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales / gaming / cultura pop",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta directa sobre el precio de GTA San Andreas en formato sketch con un joven reaccionando en PiP.",
+  "tecnica": "Curiosidad nostálgica y contraste visual entre el pasado y el presente.",
+  "por_que_engancha": "Genera recuerdo inmediato en los jugadores y establece la temática de inflación y evolución de precios."
+ },
+ "segundo_gancho": "La escalada humorística del precio conforme avanza la saga hasta llegar a GTA VI por más de 500 reales sin disco físico.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Niño comprando GTA San Andreas por 10 reales, con reacción del creador arriba.",
+   "tecnica_visual": "Pantalla dividida (PiP) con video de archivo cinematográfico."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 10,
+   "que_se_ve": "Comentarios nostálgicos del creador sobre el precio antiguo.",
+   "tecnica_visual": "Primer plano del creador con cascos y camiseta de Brasil."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 15,
+   "que_se_ve": "Niño pregunta por GTA IV y el vendedor dice 120 reales.",
+   "tecnica_visual": "Split-screen y zoom dramático en la cara del niño."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 22,
+   "que_se_ve": "Reacción del creador y huida cómica del niño.",
+   "tecnica_visual": "Corte rápido a cámara frontal y regreso al sketch."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 31,
+   "que_se_ve": "Búsqueda de GTA V a 199 reales con tres NPC amenazantes de fondo.",
+   "tecnica_visual": "Composición de personajes y subtítulos dinámicos de precios."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 35,
+   "que_se_ve": "Reacción del creador sobre la opción de diez cuotas.",
+   "tecnica_visual": "Primer plano enfocado con iluminación de estudio."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 43,
+   "que_se_ve": "Pregunta por GTA VI, revelación del precio absurdo de 549,90 reales y solo código.",
+   "tecnica_visual": "Rotación de personajes icónicos de la saga sosteniendo la caja."
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 47,
+   "que_se_ve": "Reacción final de incredulidad del creador.",
+   "tecnica_visual": "Zoom in sutil en la cara del narrador con cierre en seco."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.9,
+  "comentario": "El ritmo es rápido y dinámico, alternando la reacción del creador con gags humorísticos en formato de evolución de precios."
+ },
+ "momento_wow": {
+  "segundo": 40,
+  "que_pasa": "La revelación de que GTA VI cuesta casi 550 reales y ni siquiera viene con disco físico, solo un código."
+ },
+ "cierre": {
+  "tipo": "Reflexión humorística final sobre la desaparición del formato físico y el coste de vida.",
+  "hace_bucle": false,
+  "cta": "Ninguna explícita, enfocado 100% en viralidad y retención."
+ },
+ "tipografia": {
+  "estilo": "Impact, negrita con bordes oscuros estilo meme clásico.",
+  "animacion": "Aparición instantánea sincronizada con el diálogo de los precios.",
+  "subtitulos": "Automáticos, grandes, centrados y con resaltado de color en cifras monetarias."
+ },
+ "color_y_luz": "Contraste alto en el video inferior (película/sketch) y luz suave de estudio LED en el creador superior.",
+ "camara_y_transiciones": [
+  "Cortes duros directos",
+  "Zoom in digital en rostros sorprendidos",
+  "Pantalla dividida constante"
+ ],
+ "efectos": [
+  "Efecto de sonido de caja registradora",
+  "Risas grabadas sutiles",
+  "Sonidos de UI tipo videojuego"
+ ],
+ "graficos_y_datos": "Indicadores de precios en reales brasileños (R$) con tipografía grande y llamativa.",
+ "sonido": {
+  "voz": "Voz en off natural y expresiva del creador en portugués con excelente dicción.",
+  "musica": "Lo-fi instrumental de fondo con baja ganancia para no opacar las voces.",
+  "efectos_sonido": [
+   "Whoosh de transición",
+   "Glitch de videojuego",
+   "Impacto dramático"
+  ],
+  "mezcla": "Voces altamente comprensibles sobre una mezcla limpia de música y efectos de apoyo."
+ },
+ "que_lo_hace_premium": [
+  "Estructura narrativa clara basada en la inflación del entretenimiento",
+  "Excelente sincronización entre la reacción del creador y el gag del sketch",
+  "Uso inteligente de la nostalgia generacional de los videojuegos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación escalonada de precios en pantalla con subtítulos dinámicos",
+   "como_hacerlo_en_codigo": "Usar interpolate y spring de Remotion para hacer crecer el texto del precio (ej. R$ 150 -> R$ 549) con un efecto de rebote en el eje Y al cambiar de escena."
+  },
+  {
+   "tecnica": "Split-screen dinámico con PiP superior",
+   "como_hacerlo_en_codigo": "Componer un contenedor flex con AbsoluteFill, dividiendo la pantalla 40% superior para el creador y 60% inferior para el contenido visual con bordes redondeados y sombras."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo comparativo animado en código (Remotion) sobre cómo ha subido el precio de la canasta básica o el entretenimiento en los últimos 20 años usando gráficos de barras interactivos y avatares.",
+ "mecanismo_humor": "exageración (cada GTA más caro) + identificación nostálgica",
+ "estilo_visual": "sketch con creador en recuadro y precios grandes",
+ "jerga": "portugués de Brasil"
+}
