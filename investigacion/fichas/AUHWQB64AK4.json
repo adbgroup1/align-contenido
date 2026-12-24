@@ -1,0 +1,110 @@
+{
+ "id": "AUHWQB64AK4",
+ "url": "https://www.youtube.com/shorts/AUHWQB64AK4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Pagó la cuenta de TODOS y se arrepintió 😂💸 #Shorts",
+ "canal": "El Club de las 5 PM",
+ "vistas": 24692,
+ "ratio": 262.7,
+ "duracion_s": 77,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Beto con gafas y suéter marrón en una hamburguesería con un fondo animado borroso, texto sobre frases que no debes decir.",
+  "tecnica": "Advertencia directa y visual llamativo con billetes",
+  "por_que_engancha": "Genera curiosidad inmediata sobre un error social cotidiano"
+ },
+ "segundo_gancho": "El contraste humorístico del sticker del gatito 'Dios te lo pague' tras tres semanas sin pagar.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 11,
+   "que_se_ve": "Beto pagando la cuenta completa de 4 hamburguesas y los amigos felices marchándose.",
+   "tecnica_visual": "Zoom in rápido, iconos flotantes de dinero."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 23,
+   "que_se_ve": "Desglose de pagos, Pau y Fer pagan, Chuy manda un sticker de gato rezando.",
+   "tecnica_visual": "Mockup de smartphone animado con notificaciones de chat."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 39,
+   "que_se_ve": "Días después, Beto intenta cobrarle a Chuy y se disculpa por la molestia.",
+   "tecnica_visual": "Transición de plano de chat a cara de asombro de Beto."
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 54,
+   "que_se_ve": "Beto manda foto del ticket y Chuy transfiere de inmediato.",
+   "tecnica_visual": "Pantalla dividida con animación de depósito bancario verde."
+  },
+  {
+   "desde_s": 54,
+   "hasta_s": 77,
+   "que_se_ve": "Nueva salida: Beto aplica la táctica inversa de cobrar antes de pagar.",
+   "tecnica_visual": "Gráfico de barras sumando $200 por persona y cierre con tarjeta."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Muy dinámico, cortes frecuentes al ritmo de la voz narrativa para mantener la atención."
+ },
+ "momento_wow": {
+  "segundo": 20,
+  "que_pasa": "Chuy responde al cobro con un sticker tierno de gatito diciendo 'Dios te lo pague'."
+ },
+ "cierre": {
+  "tipo": "moraleja humorística",
+  "hace_bucle": false,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold redondeada estilo meme",
+  "animacion": "Texto flotante con palabra resaltada en color amarillo",
+  "subtitulos": "Dinámicos, centrados, estilo karaoke de TikTok"
+ },
+ "color_y_luz": "Paleta cálida y vibrante con luces de neón en fondo de hamburguesería",
+ "camara_y_transiciones": [
+  "Zoom in y zoom out constante",
+  "Transiciones de corte rápido",
+  "Movimiento de cámara simulando handheld"
+ ],
+ "efectos": [
+  "Sonidos de caja registradora",
+  "Notificación de mensaje",
+  "Campanitas de logro",
+  "Efectos de zoom con distorsión leve"
+ ],
+ "graficos_y_datos": "Mockups detallados de smartphones, tickets de cobro digitales y paneles de montos totales.",
+ "sonido": {
+  "voz": "Locución masculina dinámica, expresiva y juvenil",
+  "musica": "Beat de fondo alegre y cómico estilo lo-fi",
+  "efectos_sonido": [
+   "bip de tarjeta",
+   "notificación de chat",
+   "ding de dinero"
+  ],
+  "mezcla": "Voces claras al frente, efectos de sonido resaltados en momentos clave"
+ },
+ "que_lo_hace_premium": [
+  "Animación fluida de personajes estilo chibi",
+  "Mockups de teléfono hiperrealistas dentro de la animación",
+  "Sincronización milimétrica entre audio y elementos visuales"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Mockup de chat animado con burbujas de texto",
+   "como_hacerlo_en_codigo": "Usar componentes absolutos de React con transiciones de opacidad y translateY usando spring() para la entrada de mensajes."
+  },
+  {
+   "tecnica": "Contador de dinero flotante",
+   "como_hacerlo_en_codigo": "Interpolate para animar números incrementales combinados con efectos de escala en CSS al recibir un depósito."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una plantilla en Remotion automatizada para dramatizar finanzas en grupo usando avatares 2D."
+}

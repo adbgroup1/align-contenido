@@ -1,0 +1,79 @@
+{
+ "id": "5CONfCnO-_o",
+ "url": "https://www.youtube.com/shorts/5CONfCnO-_o",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El jitomate llegó a 113 pesos el kilo #Shorts",
+ "canal": "Lo Político",
+ "vistas": 45962,
+ "ratio": 1351.8,
+ "duracion_s": 21,
+ "formato": "grabación de pantalla",
+ "nicho": "finanzas personales / economía",
+ "hook": {
+  "texto_y_visual_0_3s": "El jitomate llegó a 113 pesos ¿quién se quedó la diferencia?",
+  "tecnica": "pregunta retórica con dato impactante",
+  "por_que_engancha": "ataca directamente al bolsillo del consumidor con un precio exorbitante y genera curiosidad inmediata por saber la causa"
+ },
+ "segundo_gancho": "La bajada de precio actual en centrales de abasto y la brecha entre tiendas",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Manos seleccionando jitomates en un mercado local con precio visible",
+   "tecnica_visual": "toma cenital y cercana de mercado tradicional con subtítulos fijos"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 21,
+   "que_se_ve": "Cajas de jitomates, báscula y pasillo abarrotado de la central de abastos",
+   "tecnica_visual": "travelling y paneo rápido en mercado mayorista"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 7,
+  "comentario": "ritmo pausado pero constante apoyado por la narración informativa"
+ },
+ "momento_wow": {
+  "segundo": 10,
+  "que_pasa": "revelación del contraste entre el precio alto en tiendas y lo bajo en central de abastos"
+ },
+ "cierre": {
+  "tipo": "reflexivo",
+  "hace_bucle": false,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa y llamativa",
+  "animacion": "texto estático sobre banda inferior",
+  "subtitulos": "quemados en el vídeo centrados en la parte inferior"
+ },
+ "color_y_luz": "luz natural de mercado, tonos rojos intensos de los jitomates resaltados",
+ "camara_y_transiciones": [
+  "corte directo",
+  "movimiento manual de cámara"
+ ],
+ "efectos": [
+  "ninguno digital destacado"
+ ],
+ "graficos_y_datos": "mención de precios (113 pesos, 10 pesos, brecha de 40 pesos)",
+ "sonido": {
+  "voz": "locución femenina seria y profesional",
+  "musica": "ninguna o muy sutil ambiente",
+  "efectos_sonido": [],
+  "mezcla": "voz clara sobre ruido ambiente de mercado"
+ },
+ "que_lo_hace_premium": [
+  "uso de material audiovisual real de mercados mexicanos",
+  "edición limpia y directa al grano"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfica animada de barras comparando precios",
+   "como_hacerlo_en_codigo": "Usar componentes de React con spring animations de Remotion para mostrar el salto de 10 a 113 pesos con barras comparativas."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un gráfico animado vertical con Remotion que desglose la cadena de suministro del jitomate desde el productor hasta el consumidor final para explicar dónde se queda el dinero."
+}

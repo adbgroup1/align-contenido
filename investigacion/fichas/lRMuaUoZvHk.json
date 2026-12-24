@@ -1,0 +1,95 @@
+{
+ "id": "lRMuaUoZvHk",
+ "url": "https://www.youtube.com/shorts/lRMuaUoZvHk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "«El año que viene invito yo» #shorts",
+ "canal": "ShareCostsNow",
+ "vistas": 10350,
+ "ratio": 940.9,
+ "duracion_s": 20,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje dice 'El año que viene invito yo!' con fecha 2026 en calendario",
+  "tecnica": "Promesa de futuro y broma recurrente",
+  "por_que_engancha": "Genera curiosidad inmediata sobre si cumplirá su palabra o si se postergará en el tiempo"
+ },
+ "segundo_gancho": "El envejecimiento acelerado de los personajes a lo largo de décadas para mantener la broma",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Pareja joven en cena con año 2026",
+   "tecnica_visual": "Personajes animados 2D estilo cómic"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Pareja madura con año 2046",
+   "tecnica_visual": "Salto temporal y envejecimiento"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 15,
+   "que_se_ve": "Pareja anciana con año 2071, aparece nieto",
+   "tecnica_visual": "Salto temporal extremo y foto polaroid"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 20,
+   "que_se_ve": "Llamada a la acción y logo ShareCostsNow",
+   "tecnica_visual": "Cierre con app de gastos compartidos"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 4,
+  "comentario": "Ritmo cómico muy medido basado en el gag visual del paso del tiempo"
+ },
+ "momento_wow": {
+  "segundo": 8,
+  "que_pasa": "El hombre saca una foto de su nieto para delegar la promesa de invitar"
+ },
+ "cierre": {
+  "tipo": "CTA de descarga de app",
+  "hace_bucle": false,
+  "cta": "Descárgala gratis en Google Play"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de comic",
+  "animacion": "Texto flotante sincronizado con voz",
+  "subtitulos": "Palabras clave destacadas en color"
+ },
+ "color_y_luz": "Paleta pastel con fondo verde turquesa e iluminación plana",
+ "camara_y_transiciones": [
+  "Corte directo con sonido de página de calendario"
+ ],
+ "efectos": [
+  "Sonido de pasar hojas de calendario",
+  "Efectos de voz"
+ ],
+ "graficos_y_datos": "Calendario superior con cambio de año progresivo (2026 -> 2046 -> 2071 -> 2072)",
+ "sonido": {
+  "voz": "Doblaje cómico expresivo en español",
+  "musica": "Comedia instrumental ligera",
+  "efectos_sonido": [
+   "Cambio de calendario",
+   "Efectos de transición"
+  ],
+  "mezcla": "Voces altas y claras sobre música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Animación fluida de personajes",
+  "Gag visual consistente y bien ejecutado",
+  "Integración natural de la app al final"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Cambio de fecha dinámico en UI",
+   "como_hacerlo_en_codigo": "Usar un componente de calendario animado con `spring` physics para las hojas que pasan"
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en Remotion donde una pareja posponga indefinidamente ahorrar para un objetivo común hasta que aparezca ShareCostsNow como solución"
+}

@@ -141,6 +141,8 @@ atemporal está quemada fuera. Las dos variaciones en cola (W53-01 pizzas, W53-0
 
 ## 4 · Navidad de humor: la tía en la cena, la mamá, la posada, el recalentado (caduca el 27 dic) y el reloj que salta de hora (vale todo el año) · SUBE
 
+- **Tarde 24 dic (G):** ShareCostsNow [lRMuaUoZvHk](https://www.youtube.com/shorts/lRMuaUoZvHk) «El año que viene invito yo» **10 mil (r 941)**: **calendario arriba que salta 2026 → 2046 → 2071** y los personajes envejecen a cada salto: el reloj que salta (H90) en versión años; sirve para propósitos de Año Nuevo («este año sí empiezo a invertir») · El Club de las 5 PM [AUHWQB64AK4](https://www.youtube.com/shorts/AUHWQB64AK4) «pagó la cuenta de todos» **25 mil (r 263)**, chat con sticker «Dios te lo pague» (nuestra tanda, fuera) · Destinos opuestos [hpnZJz3umUM](https://www.youtube.com/shorts/hpnZJz3umUM) aguinaldo escondido en el pavo, r 432 · **el precio de la cena** es el tema del día en México: [5CONfCnO-_o](https://www.youtube.com/shorts/5CONfCnO-_o) «el jitomate llegó a 113 pesos» **46 mil (r 1.352)** → EXPRÉS W52-15.
+
 - **Mecanismo:** la temporada que todos viven esta semana: **identificación** (te buscas en cada arquetipo), **la pregunta incómoda + la
   escalada** («¿y cuánto ganas?» → la tía saca la calculadora, el ábaco, llama al banco, a la NASA) o **la trampa revelada**.
 - **Evidencia (56 cuentas en 30 días):** **esta noche, «la tía en la cena» en 15 canales en español (r 15–216):** Mundo Curioso Animdo

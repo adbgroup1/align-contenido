@@ -1,0 +1,90 @@
+{
+ "id": "bqeDf-iVC2k",
+ "url": "https://www.youtube.com/shorts/bqeDf-iVC2k",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "¡La cena navideña me salió carísima! 😂🎄💸 #Shorts #humorlatino",
+ "canal": "juancho",
+ "vistas": 9404,
+ "ratio": 69.7,
+ "duracion_s": 12,
+ "formato": "cara + gráficos",
+ "nicho": "Humor financiero / Costo de vida",
+ "hook": {
+  "texto_y_visual_0_3s": "Creador sosteniendo un recibo gigante de $984.93 USD con expresión de impacto.",
+  "tecnica": "Prop exagerado y cifra chocante.",
+  "por_que_engancha": "Genera curiosidad inmediata por el alto costo de una cena."
+ },
+ "segundo_gancho": "Corte dramático a servido de porciones microscópicas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Creador mostrando el recibo gigante y haciendo una broma sobre el costo.",
+   "tecnica_visual": "Plano medio con overlay gráfico de recibo."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Plano detalle cortando dos lonjas minúsculas de jamón.",
+   "tecnica_visual": "Plano cenital/picado con SFX de corte estilo ASMR."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 12,
+   "que_se_ve": "Creador levantando el plato rácano y gritando el remate cómico.",
+   "tecnica_visual": "Plano medio con reaparición de gráfico de factura."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 4,
+  "comentario": "Edición rápida y cómica, sincronizada con los remates verbales y SFX."
+ },
+ "momento_wow": {
+  "segundo": 8,
+  "que_pasa": "Muestra del plato con dos rodajas diminutas en contraste con el banquete."
+ },
+ "cierre": {
+  "tipo": "Remate cómico",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa, texto amarillo con fondo oscuro.",
+  "animacion": "Aparición sincronizada por línea de voz.",
+  "subtitulos": "Ubicados en la parte inferior central."
+ },
+ "color_y_luz": "Iluminación cálida festiva con tonos rojos y verdes altamente saturados.",
+ "camara_y_transiciones": [
+  "Corte directo entre plano medio y plano detalle picado",
+  "Zoom digital sutil"
+ ],
+ "efectos": [
+  "Gráfico desplegable de recibo",
+  "Texto animado en pantalla"
+ ],
+ "graficos_y_datos": "Factura animada con desglose de precios y total destacado en rojo.",
+ "sonido": {
+  "voz": "Locución expresiva y cómica.",
+  "musica": "Música navideña/jazz de fondo suave.",
+  "efectos_sonido": [
+   "Swoosh de papel",
+   "Corte de cuchillo sobre plato"
+  ],
+  "mezcla": "Voz y SFX predominantes sobre la música."
+ },
+ "que_lo_hace_premium": [
+  "Uso de props gigantes combinados con gráficos",
+  "Diseño de sonido detallado",
+  "Excelente ritmo cómico"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de recibo desplegable",
+   "como_hacerlo_en_codigo": "Utilizar `spring()` de Remotion para animar `translateY` y `scale` de un contenedor SVG que simule la factura al aparecer."
+  }
+ ],
+ "idea_para_ALIGN": "Vídeo corto sobre presupuestos navideños donde un gráfico de factura animada crece sin control hasta que el personaje aplica un 'recorte de gastos' extremo."
+}

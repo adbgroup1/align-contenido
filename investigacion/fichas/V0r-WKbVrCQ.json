@@ -1,0 +1,103 @@
+{
+ "id": "V0r-WKbVrCQ",
+ "url": "https://www.youtube.com/shorts/V0r-WKbVrCQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Me apunté a la tarifa plana de café y llevo tres noches sin dormir",
+ "canal": "Nico del 13",
+ "vistas": 21935,
+ "ratio": 124.6,
+ "duracion_s": 37,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Un hombre de Lego en una cafetería junto a un cartel de 'Café ilimitado 20 euros al mes'",
+  "tecnica": "Curiosidad inmediata y propuesta de valor disruptiva",
+  "por_que_engancha": "Introduce una situación cotidiana pero llevada al extremo financiero de forma visual y humorística"
+ },
+ "segundo_gancho": "Llevo tres noches sin dormir (segundo 7)",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Presentación de la tarifa plana de café y el protagonista bebiendo mucho",
+   "tecnica_visual": "Zoom in rápido y aparición de torre de tazas de café"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 16,
+   "que_se_ve": "Cuentas matemáticas de cuántos cafés toma y el ahorro generado",
+   "tecnica_visual": "Contador de cafés y monedas sumando sobre la barra"
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 24,
+   "que_se_ve": "Conversación nocturna con su hermana sobre sus temblores",
+   "tecnica_visual": "Cambio de escenario a sala de estar oscura con reloj digital"
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 37,
+   "que_se_ve": "Petición de tila para dormir y aparición de nueva tarifa de tila",
+   "tecnica_visual": "Cartel nuevo reemplazando al anterior con giro cómico final"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 4.6,
+  "comentario": "Dinámico, cortes frecuentes sincronizados con golpes de voz y efectos"
+ },
+ "momento_wow": {
+  "segundo": 33,
+  "que_pasa": "La dueña coloca un cartel de 'Tila ilimitada 30 € al mes' tras cobrarle la tila individual"
+ },
+ "cierre": {
+  "tipo": "Giro humorístico inesperado",
+  "hace_bucle": false,
+  "cta": "Ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de alto impacto en carteles y subtítulos dinámicos",
+  "animacion": "Pop-in de palabras individuales sincronizadas con la voz",
+  "subtitulos": "Palabra por palabra resaltada en color amarillo"
+ },
+ "color_y_luz": "Paleta cálida y acogedora de cafetería que contrasta con tonos oscuros en las escenas nocturnas",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zooms sutiles de acercamiento",
+  "Paneos laterales cortos"
+ ],
+ "efectos": [
+  "Apilado de tazas procedural",
+  "Contadores numéricos animados",
+  "Efectos de monedas y caja registradora"
+ ],
+ "graficos_y_datos": "Pilas de tazas contadoras, números flotantes de euros y carteles de precios tipo pizarra",
+ "sonido": {
+  "voz": "Locución masculina expresiva, cómica y rápida",
+  "musica": "Beats de jazz/lo-fi humorísticos y ligeros",
+  "efectos_sonido": [
+   "Clinks de tazas",
+   "Monedas",
+   "Timbre de caja"
+  ],
+  "mezcla": "Voces claras por encima de la música con efectos muy presentes"
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D estilo Lego con expresiones faciales dinámicas",
+  "Sincronización perfecta entre datos financieros y gags visuales",
+  "Narrativa con arco completo (problema, optimización, consecuencia, solución absurda)"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador incremental de tazas apiladas",
+   "como_hacerlo_en_codigo": "Usar un bucle en React para renderizar componentes de tazas con translateY animado mediante spring physics basándose en un estado numérico."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Dividir el texto en array de palabras con timestamps y aplicar escala y cambio de color condicional usando useCurrentFrame()."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en 3D sobre cómo un servicio de suscripción 'ilimitada' de cualquier producto cotidiano puede destruir tus finanzas o salud mental."
+}

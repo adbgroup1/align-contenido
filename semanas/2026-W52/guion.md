@@ -179,3 +179,34 @@ descontado al 3 % = 82,9).
 | W52-10 | El barril bajó en elevador. La gasolina, por la escalera | E-12 | Reel · dos figuras etiquetadas, sin voz | — | 0 · ~20 | H80 + H61 |
 | W52-11 | ¿Quién te compra tu bono viejo? | E-26 | Reel · dilema con el bono como personaje (collage) | Valeria | 88 · ~30 | H81 + H62 + H75 |
 | W52-12 | Ni su jefe sabe cuánto vale | E-24 | Reel · un personaje a los dos lados de la mesa (pizarra) | Alain | 100 · ~34 | H82 + H61 + H62 + H65 |
+
+---
+
+## W52-15 · EXPRÉS · El jitomate subió 58 % en una quincena (y llegó a la cena de Nochebuena)
+
+*Investigación de tarde, 24 dic. Carril exprés: caduca el 26 dic (cena de Nochebuena, Navidad y recalentado).*
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+|---|---|---|---|---|---|
+| 1 | narrador | `[dramatic]` En una sola quincena, el jitomate subió cincuenta y ocho por ciento. | JITOMATE: +58 % EN UNA QUINCENA | DIBUJO: estilo `documental` 2D. Mesa de Nochebuena con alfombra roja encima del mantel; el Jitomate (con cara, lentes oscuros y abrigo de peluche) baja de una limusina diminuta; flashes. HUD arriba todo el vídeo: «JITOMATE +58 %» | 1 GANCHO |
+| 2 | narrador | Y llegó justo a la cena. Quédate: al final te digo cuánto cobrarías si tu sueldo hiciera lo mismo. | ¿Y SI TU SUELDO HICIERA LO MISMO? | El HUD muestra una segunda línea vacía: «TU QUINCENA: ¿?» parpadeando | 2 PROMESA · 4 BUCLE |
+| 3 | mama | `[outraged]` ¡Ay, no! ¿Y ahora con qué hago el bacalao? ¿Con pura fe? | — | La Mamá (delantal, cuchara de palo) frente a la olla; la báscula del mercado pone al Jitomate en un cojín de terciopelo, como joya | 3 CUERPO · BROMA |
+| 4 | villano (Jitomate) | `[smug]` Este año me siento en la cabecera, señora. | — | El Jitomate se sienta en la cabecera; el pavo se cambia de silla, resignado | BROMA |
+| 5 | narrador | Y no vino solo: con él a la cabeza, la inflación de México subió a cuatro punto sesenta y ocho por ciento al año. | INFLACIÓN ANUAL: 3,88 % (NOV) → 4,68 % · INEGI | Detrás del Jitomate entran en fila otros invitados con lentes oscuros (sin marcas ni productos con nombre); el HUD añade «INFLACIÓN 4,68 %» | 5 CUERPO |
+| 6 | narrador | Ahora sí: si tu quincena de diez mil pesos subiera como el jitomate… | TU QUINCENA: $10,000 → … · Ejemplo hipotético | El contador del HUD «TU QUINCENA» arranca y corre; redoble | 6 BUCLE |
+| 7 | narrador | `[excited]` …cobrarías quince mil ochocientos veinte. Spoiler: no subió. | $15,820 · Ejemplo hipotético | El contador llega a $15,820 con confeti… y se apaga de golpe: vuelve a $10,000. La Mamá, que ya estaba sonriendo, se queda congelada | 7 CUERPO FINAL · WOW · GIRO |
+| 8 | mama | `[sighs]` Lo único que me subió a mí fue la presión, mijo. Cuando los precios corren y tu sueldo no, ganas lo mismo y te alcanza para menos. | GANAS LO MISMO, TE ALCANZA PARA MENOS | La Mamá se toma la presión con un baumanómetro que pita | LECCIÓN |
+| 9 | villano (Jitomate) | `[mischievously]` Nos vemos en el recalentado. | ¿TU CENA LLEVÓ JITOMATE O FUE DE LUJO? 👇 · Contenido informativo, no es asesoramiento financiero | El Jitomate se va en la limusina; la Mamá le cierra la puerta con la cuchara | 8 CIERRE · CTA COMENTAR + `<Aviso />` |
+
+- **ENCARGO:** exprés de Investigación (24 dic), fuera de la parrilla; no choca con E-32/W52-14 (canción de 1994) ni con E-25/W52-09.
+- **Patrón:** ficha 5CONfCnO-_o («El jitomate llegó a 113 pesos el kilo», Lo Político, 46 mil vistas con 34 suscriptores, r 1.352, 18 dic: el precio del jitomate es lo que México está comentando) + RADAR #1 (la cifra a escala con HUD que corre: aquí, el sueldo que sube como el jitomate) + nuestro W50-08 tomate verde con personaje (495, 1,9×; frente a W50-19 inflación sin personaje, 130: MATAR el dato suelto).
+- **Hipótesis:** H17 (noticia de México con cifra) + H64 (progreso visible: HUD) + H61 (actualidad). Mide vistas a 24 h frente a 255 y a W50-08 (495), % que pasa de 3 s y comentarios por 1.000.
+- **Fuentes:** [Inflación anual 4,68 % en la 1.ª quincena de diciembre de 2026 (noviembre: 3,88 %), +1,02 % quincenal; el jitomate fue el genérico de mayor incidencia al alza, +58,20 % en la quincena: INEGI, INPC 1.ª quincena de diciembre 2026, vía Aristegui Noticias (24 dic 2026), Radio Fórmula y Yahoo Noticias (23 dic 2026)] [Quincena de 10.000 pesos: ejemplo hipotético; 10.000 × 1,582 = 15.820].
+- **Caption:** «El jitomate subió 58 % en una quincena y llegó directo a la cena de Nochebuena 🍅🎄 ¿Tu cena llevó jitomate o fue de lujo? #inflacion #jitomate #nochebuena #finanzaspersonales · Dato: INEGI, 1.ª quincena de diciembre 2026. Ejemplo hipotético. Contenido informativo, no es asesoramiento financiero.» **Comentario fijado:** «¿Con jitomate o de lujo? 👇»
+- **Título de YouTube:** El jitomate subió 58 % en UNA quincena 🍅 (y llegó a la cena)
+- **Duración:** ~30 s · ~105 palabras.
+- **ESTILO:** `documental` 2D + HUD (como W52-13) · **CIERRE:** `pregunta` · **TEMA:** `mexico` · **MATERIA:** `finanzas` (inflación) · **LECCION:** `si` · **CTA:** `si` (comentar) · **FORMATO:** personaje-invitado + HUD de sueldo comparado
+- **ESTRUCTURA:** 8 · **PROGRESO:** sí (HUD «TU QUINCENA» que corre)
+- **REPARTO:** narrador → rotación (voz mexicana de `rotacion_mexico` si está: público MX) · Mamá → `mama` · Jitomate → `villano`
+- **3 remates alternativos:** (a) Jitomate: «Nos vemos en el recalentado.» (elegido) · (b) La Mamá sirve bacalao «a la vizcaína sin vizcaína»: un plato de aceite y aceitunas. · (c) La Mamá: «El año que viene, tú pagas la cena.» y el Jitomate se quita los lentes, ofendido.
+- **Notas de producción:** el 58 % es **quincenal**, nunca «al año»; el 4,68 % sí es anual. «Ejemplo hipotético» en pantalla mientras corre el HUD del sueldo. Sin marcas, supermercados ni políticos. No usar La Calcu (tope de su serie). Si sale de 32 s, quitar «¿Con pura fe?» y la segunda frase de la fila 2.
