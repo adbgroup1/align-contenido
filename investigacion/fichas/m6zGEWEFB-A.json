@@ -1,0 +1,128 @@
+{
+ "id": "m6zGEWEFB-A",
+ "url": "https://www.youtube.com/shorts/m6zGEWEFB-A",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "La máquina que imprime dinero (y nadie preguntó) #shorts",
+ "canal": "Villaganga",
+ "vistas": 2892,
+ "ratio": 723,
+ "duracion_s": 53,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Estafas financieras",
+ "hook": {
+  "texto_y_visual_0_3s": "Un personaje con sombrero dice '¡Vecinos! ¡Esta máquina imprime dinero!' junto a una caja misteriosa.",
+  "tecnica": "Promesa de beneficio rápido y fácil + elemento misterioso (caja con interrogante)",
+  "por_que_engancha": "Activa el sesgo de curiosidad y la ambición inmediata del espectador."
+ },
+ "segundo_gancho": "Aparece una máquina roja con la leyenda '100% real' y el truco de meter 100 y sacar 200.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Personaje principal presentando la máquina tapada.",
+   "tecnica_visual": "Personaje recortable estilo papel (papercut), animación de extremidades"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "La máquina roja imprimiendo billetes.",
+   "tecnica_visual": "Zoom in a la máquina, aparición de elementos de dinero"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 12,
+   "que_se_ve": "Reacción de los vecinos y pregunta del policía.",
+   "tecnica_visual": "Cambio de plano a grupo de personajes sorprendidos"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 20,
+   "que_se_ve": "Los vecinos entregan la alcaldía y un familiar a cambio de la máquina.",
+   "tecnica_visual": "Personajes flotando y siendo intercambiados"
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 27,
+   "que_se_ve": "Apertura de la máquina y revelación de la estafa.",
+   "tecnica_visual": "Plano detalle de la puerta de la máquina abriéndose"
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 34,
+   "que_se_ve": "A la mañana siguiente, vecinos arruinados en barriles.",
+   "tecnica_visual": "Transición de tiempo, personajes con ropa de barril"
+  },
+  {
+   "desde_s": 34,
+   "hasta_s": 42,
+   "que_se_ve": "El estafador vuelve ofreciendo recuperar el dinero por 100.",
+   "tecnica_visual": "Bucle narrativo de la estafa"
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 53,
+   "que_se_ve": "Explicación gráfica del Esquema Ponzi.",
+   "tecnica_visual": "Pirámide animada con piezas de colores y billetes"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 2.9,
+  "comentario": "Ritmo ágil y constante, cada 3 segundos hay un cambio visual o narrativo clave."
+ },
+ "momento_wow": {
+  "segundo": 18,
+  "que_pasa": "Abren la máquina y descubren que dentro solo hay una persona pagando con el mismo dinero."
+ },
+ "cierre": {
+  "tipo": "Explicación conceptual y moraleja",
+  "hace_bucle": false,
+  "cta": "Ninguna explícita, cierre educativo"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa en carteles tipo madera/papel",
+  "animacion": "Aparición tipo pop-up con ligera escala",
+  "subtitulos": "Palabras clave destacadas en colores llamativos (rojo, blanco, amarillo)"
+ },
+ "color_y_luz": "Paleta retro de tonos tierra, rojo vibrante para la máquina y verde para los billetes",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zooms rápidos",
+  "Pánaneos laterales simulando stop-motion"
+ ],
+ "efectos": [
+  "Efecto de textura de papel arrugado",
+  "Sonidos de fuelles y resortes",
+  "Monedas y billetes flotantes"
+ ],
+ "graficos_y_datos": "Diagrama piramidal animado en la parte final para explicar el Esquema Ponzi",
+ "sonido": {
+  "voz": "Locución masculina teatral y dinámica con diferentes acentos para cada personaje",
+  "musica": "Música circense y pícara que aumenta la tensión",
+  "efectos_sonido": [
+   "Resortes",
+   "Monedas",
+   "Golpes secos",
+   "Efectos de imprenta"
+  ],
+  "mezcla": "Voces claras al frente, efectos de sonido muy marcados y música alegre de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Estética visual artesanal única (estilo papercraft digital)",
+  "Narrativa en formato de fábula con giros de guion",
+  "Claridad absoluta para explicar un concepto financiero complejo"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto de papercraft con textura",
+   "como_hacerlo_en_codigo": "Usar componentes de React con sombras CSS (`box-shadow`) pronunciadas y un filtro SVG de ruido (feTurbulence) para simular textura de papel."
+  },
+  {
+   "tecnica": "Diagrama de pirámide Ponzi animado",
+   "como_hacerlo_en_codigo": "Calcular posiciones X e Y en bucle con `interpolate` de Remotion para hacer aparecer nodos en cascada conectados por líneas SVG."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un Short vertical explicando estafas piramidales modernas (cripto/NFTs) usando este mismo estilo de animación papercraft digital en Remotion."
+}
