@@ -1,5 +1,27 @@
 # Resultados 2026-W52 (Instagram Reels, Metricool; hora de publicación en México)
 
+## Medida 24 dic 2026 (10:00 Madrid)
+| Pieza | Publicado (MX) | Edad | Vistas | Alcance | Likes | Com. | Guard. | Compart. | Tiempo medio s | % pasa 3 s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **W52-05 La Calcu var. 2 (H57)** | 22 dic 19:30 | ≈1,3 d | **1.403** | 1.173 | 27 | 1 | 2 | 0 | 20,3 | 75,0 |
+| **W52-13 Marvel exprés (H84)** | 21 dic 20:00 | ≈2,3 d | **1.627** | 1.177 | 18 | 1 | 3 | 0 | 15,6 | 64,0 |
+| W51-09 GTA/Calcu (H57 var. 1) | 20 dic 13:30 | ≈3,6 d | 1.310 | 1.068 | 13 | 1 | 1 | 0 | 13,2 | 68,1 |
+| W52-02 «Bajó 50 %» (H75) | 19 dic 13:30 | ≈4,6 d | 658 | 565 | 9 | 1 | 0 | 2 | 14,4 | 59,5 |
+| W52-01 cine (H73) | 19 dic 19:30 | ≈4,3 d | 376 | 321 | 2 | 1 | 1 | 0 | 16,1 | 74,1 |
+| W51-05 frutinovela P1 | 17 dic 13:30 | ≈6,6 d | 207 | 170 | 1 | 1 | 0 | 0 | 9,7 | 69,6 |
+| cofres Netflix/fondo indexado | 20 dic 08:00 | ≈3,8 d | 150 | 128 | 1 | 1 | 0 | 0 | 7,4 | 55,4 |
+| W51-13 lotería | 18 dic 19:00 | ≈5,3 d | 149 | 117 | 0 | 1 | 0 | 0 | 10,1 | 51,3 |
+| W51-08 montaña rusa 3D (H64/H48) | 23 dic 13:30 | ≈0,8 d | 145 | 126 | 0 | 1 | 1 | 0 | 14,9 | 72,1 |
+| Lee Majors 6 M$ de 1974 | 20 dic 20:00 | ≈3,5 d | 142 | 119 | 0 | 1 | 0 | 0 | 12,7 | 69,7 |
+| W52-03 «regalo a 12 meses» (H76) | 21 dic 13:30 | ≈2,8 d | 136 | 109 | 1 | 1 | 0 | 0 | 11,5 | 52,3 |
+| W51-10 «Esta vez es diferente» (H71) | 22 dic 13:30 | ≈1,8 d | 113 | 108 | 0 | 1 | 0 | 0 | 9,6 | 72,9 |
+| W51-07 Buffett | 17 dic 19:30 | ≈6,3 d | 39 (alcance 119) | 119 | 2 | 1 | 0 | 0 | 19,0 | 39,1 |
+| W51-03 POV mudo | 18 dic 13:30 | ≈5,6 d | 19 | 12 | 0 | 1 | 0 | 0 | 5,2 | 23,1 |
+| W52-14 canción de 1994 (exprés) | 23 dic 19:30 | — | sin datos aún (publicada en IG, Metricool aún sin fila; YouTube: ERROR cuota diaria de subidas) | | | | | | | |
+
+- Mediana fija 255 a 48 h. **W52-05 5,50× → DESPEGA (umbral 1.275) a solo 1,3 d** (Marvel a la misma edad: 1.626, así que van a la par). Marvel 6,38× (plano: 1.626 → 1.627). GTA 5,14×. W52-02 2,58×. Cine 1,47×. W51-10 0,44× a 1,8 d (retención 72,9 %, alcance bajo). W52-03 0,53× (muerto). W51-08 3D a 0,8 d: 145, 72,1 % pasa de 3 s, 14,9 s; pendiente.
+- Compartidos: 0 en casi todo; el único con 2 es W52-02. Guardados máximo 3 (Marvel). YouTube por vídeo y seguidores ganados: sin dato.
+
 ## Medida 23 dic 2026 (10:00 Madrid)
 | Pieza | Publicado (MX) | Edad | Vistas | Alcance | Likes | Com. | Guard. | Compart. | Tiempo medio s | % pasa 3 s |
 |---|---|---|---|---|---|---|---|---|---|---|
