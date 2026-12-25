@@ -1,15 +1,39 @@
-# Parrilla de temas · 24 dic 2026 (Director de temas)
+# Parrilla de temas · 25 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Decimocuarta parrilla. Cubre del jue 24 dic al dom 3 ene (los últimos huecos de W53). Los huecos ya ocupados por
-vídeos programados en Metricool no se tocan. Notion (24 dic): W52-01, 02 y 13 **Publicados**; W52-03, 04, 05, 07, 08,
-09, 10, 11 y 14 **Programados**; W53-01, 02 y 03 **Aprobados**; W53-04 y 05 **Revisión manager OK**; W52-06, W52-12 y
-**W53-06 (rituales, E-28) Devueltos**. Hasta el 31 dic todo está encargado; libres solo la reserva (3) y E-28 de
-vuelta: menos de 5, así que se abren los huecos del 1 al 3 de enero. **WebFetch no llega a los medios**
-(bloomberglinea.com, fuera de la red permitida): cifras de los resúmenes del buscador, con fuente y «según…».*
+*Decimoquinta parrilla. Cubre del vie 25 dic al lun 4 ene. Los huecos ya ocupados por vídeos programados en Metricool
+no se tocan. Notion (25 dic): W52-01, 02 y 13 **Publicados**; W52-03, 04 (28 dic), 05, 07 (27 dic), 08 (25 dic), 09,
+10 (26 dic), 11 (29 dic), 14 y **W52-15 (jitomate, exprés de Investigación)** **Programados**; **W53-01 a 05
+Aprobados** (sin fecha aún); W52-06, W52-12 y W53-06 **Devueltos**. Libres: E-28, E-34, E-33, E-35 y la reserva (3) =
+7, así que por AHORRO solo se actualiza la actualidad y se rellena el hueco del lun 4 ene. **WebFetch no llega a los
+medios** (nmas.com.mx y eltiempolatino.com, fuera de la red permitida): cifras de los resúmenes del buscador, con
+fuente y «según…».*
 
-**Cambios de hoy (24 dic):**
+**Cambios de hoy (25 dic):**
+- **E-36 nuevo (lun 4 ene, P3 · macro, actualidad · veta A/B):** EE. UU. y China prorrogaron el 23 dic su tregua
+  comercial hasta el **10 de julio de 2027**; evita que vuelvan aranceles de represalia que llegaron al **145 %**. Y ese
+  alivio fue lo que movió Wall Street en Nochebuena. Es la excusa para contar **qué es un arancel y quién lo paga de
+  verdad** (spoiler: casi nunca el país al que «se castiga»). Cifra enorme + noticia caliente, como piden H57 y H84.
+- **Veta B (24 dic):** sesión corta de Nochebuena: Dow **+0,86 % a ≈50.539**, S&P 500 **+0,71 % a ≈7.430,9** (su mejor
+  cierre desde el 13 nov), Nasdaq +0,63 %, por la tregua con China y las grandes tecnológicas
+  ([El Tiempo Latino, 24 dic 2026](https://eltiempolatino.com/2026/12/24/mercados/dow-jones-sube-433-puntos-hasta-50-539-en-nochebuena-s-p-500-0-71-y-nasdaq-0-63-avanzan-con-la-tregua-con-china/);
+  [Yahoo Noticias](https://es-us.noticias.yahoo.com/wall-street-cierra-verde-jornada-183700770.html)). Del mínimo
+  del 15 dic (6.893,46) a ≈7.431 son ≈ +7,8 % en siete sesiones: **remate posible para W52-07 / E-27** (Programado
+  27 dic) si Producción aún puede tocar el texto final; si no, nada. Hoy 25 cerrado; reabre el lun 28. Sin decisiones
+  de bancos centrales. Bitcoin ≈ por debajo de US$47.000 (resumen del buscador, sin fecha exacta: **sin dato** firme).
+- **Veta A (24–25 dic):** *Avengers: Doomsday* pasó los **1.000 M$** en taquilla mundial en seis días (Disney, 22 dic,
+  [blogmickey](https://blogmickey.com/2026/12/avengers-doomsday-passes-1-billion-at-the-box-office/)): cine ya va con
+  W52-01 y W52-13 (Marvel): **no se encarga**; queda como dato si alguien hace la variación H84. Compras navideñas en
+  línea de EE. UU. +9,8 % del 1 nov al 20 dic (Visa/NRF, vía
+  [Merca2.0](https://www.merca20.com/compras-navidenas-en-linea-estados-unidos-visa-2026/)): dato para E-31/W53-05, no
+  encargo nuevo (deudas ya 2 en la ventana). Veta C, D, E y F: nada mejor que lo ya encargado (E-33, E-35, E-34, E-28).
+- **A Encargados:** E-X (jitomate +58 %) → **W52-15** (exprés de Investigación, Programado 25 dic). W53-04 y W53-05
+  pasan a **Aprobado**.
+- **E-28 (rituales):** sigue libre solo para el 30–31 dic con guion nuevo; si mañana nadie lo ha cogido, al banco (T-45).
+
+<details><summary>Cambios del 24 dic (para contexto)</summary>
+
 - **E-33 nuevo (sáb 2 ene, P1, actualidad · veta B):** Anthropic entró en el Nasdaq-100 el lun 21 dic tras ≈ +87 % en
   su primer mes en bolsa, y ese mismo día cayó ≈10–11 %. Los fondos que copian el índice **tenían que comprarla**
   (JPMorgan estimó ≈US$12.700 M de compras). Es la mejor excusa del año para contar **qué es un índice y qué hace un
@@ -29,6 +53,8 @@ vuelta: menos de 5, así que se abren los huecos del 1 al 3 de enero. **WebFetch
   sesión corta y 25 cerrado. Anthropic → E-33. Inflación de México 1.ª quincena de dic 2026: **sin dato** aún (la
   última, 3,96 % en la 1.ª de nov, INEGI). Veta D: Anthropic (E-33). Veta E: Año Nuevo y salario (E-34). Veta F: nada
   nuevo mejor que E-31 y E-34.
+
+</details>
 
 <details><summary>Cambios del 23 dic (para contexto)</summary>
 
@@ -475,6 +501,27 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
     como riesgo; lo pasado con fecha y «no garantiza nada». No repetir el gancho de W52-04 (oro) ni de W53-01
     (bitcoin): aquí manda la **comparación entre cajas**, no un activo.
 
+### Lun 4 ene
+- **E-36 · Un arancel del 145 % no lo paga China: quién paga de verdad una guerra comercial** · `P3` · inversión: no (macro; puente a bolsa) · caduca: 15 ene (el ancla; la idea no caduca) · **nuevo el 25 dic**
+  - **Por qué ahora:** el 23 dic EE. UU. y China acordaron prorrogar hasta el **10 de julio de 2027** la tregua comercial
+    que vencía en enero; la tregua evita que vuelvan los aranceles de represalia, que en lo peor de la guerra comercial
+    llegaron al **145 %** (EFE vía [Prensa Libre](https://www.prensalibre.com/ahora/internacional/estados-unidos-y-china-acuerdan-seis-meses-de-tregua-comercial/);
+    [Univision](https://www.univision.com/noticias/politica/la-administracion-trump-afirma-que-estados-unidos-y-china-han-acordado-extender-su-tregua-comercial-por-6-meses)).
+    Al día siguiente, Wall Street subió en Nochebuena «por la tregua» (S&P 500 +0,71 %, El Tiempo Latino, 24 dic).
+  - **Puente al dinero:** un arancel es un impuesto que paga **quien importa** al cruzar la aduana, y casi siempre acaba
+    en el precio que pagas tú; por eso una tregua mueve la bolsa y los precios de lo que compras (teléfonos, juguetes,
+    piezas de autos), vivas donde vivas.
+  - **Dato:** 145 % (máximo de los aranceles de represalia) y la nueva fecha, 10 jul 2027, según EFE/Prensa Libre (23
+    dic 2026). Cuánto subieron los precios por los aranceles: **sin dato** con fuente pública de 2026: el guion no
+    inventa; puede usar un ejemplo redondo **marcado como ejemplo** («un juguete de 10 dólares…»).
+  - **Ángulo:** La Calcu (H57) o HUD: «un juguete de 10 dólares sale de China; en la aduana le ponen el 145 %: ¿quién
+    pone los 14,50?». Tres sospechosos (la fábrica china, la tienda, tú) y la cuenta va cayendo hasta tu carrito.
+    Remate: «la próxima vez que oigas "tregua", piensa en tu carrito, no en dos presidentes».
+  - **Cuidado legal:** política solo como hechos publicados, sin opinar sobre gobiernos ni personas; nada de «compra
+    acciones de… porque llega la tregua»; ninguna predicción de precios. Neutro: no centrarlo en un solo país
+    hispanohablante. Asunto «comercio y aranceles» · 0 en los últimos 15; **no el mismo día ni el siguiente que E-34**
+    (precios e inflación).
+
 ## Reserva (3 + E-5 en el banco)
 - **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no · **a reserva el 23 dic** (W52-06 devuelto el 16 dic; vuelve cuando no haya acciones al lado)
   - **Por qué ahora:** con la bolsa en corrección (E-20) y el debate de la burbuja de la IA (E-6), la pregunta de la
@@ -518,6 +565,10 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
   con nombre), no el cierre del día.
 
 ## Saturados (no encargar salvo ESCALAR)
+*25 dic: ventana de los 15 (W52-03, 04, 05, 07, 08, 09, 10, 11, 13, 14, 15 y W53-01 a 05; sin devueltos; sale
+W52-01): Precios e inflación · 2 (W52-10 gasolina, W52-15 jitomate) + E-34: al límite, E-36 va como «comercio y
+aranceles» y separado. Cine · 1 (W52-13) + *Doomsday* ya contado dos veces: nada de cine hasta enero. Bolsa de EE. UU.
+y acciones · 2 (W52-07, W53-04). Interés compuesto · 2. Deudas · 2 (W52-03, W53-05). Cripto · 1, oro · 1, estafas · 1.*
 *24 dic: ventana de los 15 sin devueltos (W52-03, 04, 05, 07, 08, 09, 10, 11, 13, 14 y W53-01 a 05): Interés
 compuesto · 2 (W52-05, W52-08; W51-15 sale): ya no saturado, pero E-17 acaba de salir. Bolsa de EE. UU. y acciones ·
 2 (W52-07, W53-04) + W52-02 publicado: al límite; E-33 va como «índices y fondos indexados». Cripto · 1 (W53-01), oro
@@ -561,11 +612,12 @@ saturado hasta enero.*
 - Deudas y tarjeta · 2 (W51-02, W51-05): E-16 va de regalos y del «yo de enero», no del pago mínimo.
 
 ## Encargados
+- E-X · El jitomate subió 58 % en una quincena (exprés de Investigación, 24 dic) · **W52-15** (Programado 25 dic) · 24 dic
 - E-32 · La canción de 1994 que vuelve a cobrar · **W52-14** (exprés, Programado) · 23 dic
 - E-29 · Inocentes: «10 % al mes» · **W53-03** (Aprobado) · 23 dic
 - E-30 · Bitcoin: dos pizzas, 10.000 BTC · **W53-01** (Aprobado) · 23 dic
-- E-24 · Tesla–SpaceX: una acción tiene una discusión · **W53-04** (Revisión manager OK) · 23 dic
-- E-31 · La Navidad a plazos: el propósito de 2027 · **W53-05** (Revisión manager OK) · 23 dic
+- E-24 · Tesla–SpaceX: una acción tiene una discusión · **W53-04** (Aprobado) · 23 dic
+- E-31 · La Navidad a plazos: el propósito de 2027 · **W53-05** (Aprobado) · 23 dic
 - E-28 · Rituales de Año Nuevo · W53-06 **Devuelto** (24 dic): vuelve a libre
 - E-X · YouTube por 1.650 M$ (2006) contra lo que factura hoy en 10 días (variación 1 de 2 de H84, buzón de Resultados 23 dic) · **W53** (Semana, tanda 1, idea 3) · 23 dic
 - E-X · Marvel por 4.000 M$ contra un fin de semana de *Avengers: Doomsday* (H84) · **W52-13** (exprés de Investigación, Programado) · 21 dic
