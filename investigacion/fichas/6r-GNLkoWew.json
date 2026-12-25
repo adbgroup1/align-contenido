@@ -1,0 +1,102 @@
+{
+ "id": "6r-GNLkoWew",
+ "url": "https://www.youtube.com/shorts/6r-GNLkoWew",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Tu quincena 💸",
+ "canal": "El Becario Eterno",
+ "vistas": 9719,
+ "ratio": 388.8,
+ "duracion_s": 13,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Humor laboral",
+ "hook": {
+  "texto_y_visual_0_3s": "El jefe entrega el sueldo y los empleados celebran el día de pago.",
+  "tecnica": "Relatabilidad inmediata y empatía financiera.",
+  "por_que_engancha": "Apela a la emoción común de cobrar la quincena."
+ },
+ "segundo_gancho": "La rápida reducción del saldo bancario tras pagar servicios básicos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Jefe entregando dinero; compañera emocionada por ir de compras.",
+   "tecnica_visual": "Plano general 3D con animación de personajes."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 4,
+   "que_se_ve": "Protagonista muestra pantalla con saldo inicial de $500.",
+   "tecnica_visual": "Primer plano del personaje sosteniendo smartphone."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 9,
+   "que_se_ve": "El saldo descuenta renta, luz y transporte hasta llegar a $3.",
+   "tecnica_visual": "Animación de texto en pantalla y cambio de expresión a angustia."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 13,
+   "que_se_ve": "Protagonista llora pero se consuela celebrando que le alcanza para un café.",
+   "tecnica_visual": "Efectos de lágrimas 3D y vapor de taza de café."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 3.25,
+  "comentario": "Dinámico y directo, enfocado en el avance rápido de los gastos."
+ },
+ "momento_wow": {
+  "segundo": 8,
+  "que_pasa": "Caída drástica del saldo a $3 y llanto exagerado del personaje."
+ },
+ "cierre": {
+  "tipo": "Humorístico / Resignación",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada y gruesa en miniatura superior y subtítulos inferiores.",
+  "animacion": "Pop-in sencillo para subtítulos conforme habla el personaje.",
+  "subtitulos": "Texto blanco con borde oscuro y contenedor destacado para palabras clave."
+ },
+ "color_y_luz": "Paleta pastel cálida con iluminación 3D suave de estudio.",
+ "camara_y_transiciones": [
+  "Plano medio fijo con ligero zoom in",
+  "Cortes directos entre enfocar personaje y smartphone"
+ ],
+ "efectos": [
+  "Lágrimas estilizadas en 3D",
+  "Vapor de café animado",
+  "Interfaz gráfica de saldo bancario en smartphone"
+ ],
+ "graficos_y_datos": "Pantalla de smartphone con saldo descontándose en tiempo real.",
+ "sonido": {
+  "voz": "Voz en off expresiva con tono dinámico (de euforia a tristeza).",
+  "musica": "Fondo musical infantil/alegre que contrasta con la tragedia.",
+  "efectos_sonido": [
+   "Sonido de monedas / caja registradora",
+   "Pop de texto",
+   "Efecto cómico de llanto"
+  ],
+  "mezcla": "Voz clara en primer plano, música de fondo sutil."
+ },
+ "que_lo_hace_premium": [
+  "Modelado y renderizado 3D de alta calidad",
+  "Expresiones faciales y actuación de personajes fluidas",
+  "Diseño de personajes tierno y reconocible"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador dinámico de saldo descontándose",
+   "como_hacerlo_en_codigo": "Usar `interpolate()` de Remotion vinculando el frame actual con los valores de saldo ($500 a $3)."
+  },
+  {
+   "tecnica": "Subtítulos emergentes con efecto pop",
+   "como_hacerlo_en_codigo": "Aplicar `spring()` en las propiedades `transform: scale()` de CSS sincronizado con los tiempos de la voz."
+  }
+ ],
+ "idea_para_ALIGN": "Recrear la animación de gastos mediante un dashboard interactivo dinámico que descuente presupuesto de forma visual y cómica."
+}

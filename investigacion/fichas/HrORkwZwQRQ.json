@@ -1,0 +1,106 @@
+{
+ "id": "HrORkwZwQRQ",
+ "url": "https://www.youtube.com/shorts/HrORkwZwQRQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Le di dinero para los regalos - Humor",
+ "canal": "Secretos de Pecera",
+ "vistas": 29870,
+ "ratio": 129.3,
+ "duracion_s": 43,
+ "formato": "cara + gráficos",
+ "nicho": "Comedia / Entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Mujer gritando 'Ni un acuario más' rodeada de peceras.",
+  "tecnica": "Conflicto inmediato",
+  "por_que_engancha": "Establece una tensión emocional alta desde el primer segundo, generando curiosidad sobre el desenlace."
+ },
+ "segundo_gancho": "El hombre le da dinero para 'regalos' y ella acepta, creando un giro de expectativas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Discusión en sala llena de acuarios.",
+   "tecnica_visual": "Plano medio fijo"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 17,
+   "que_se_ve": "Hombre en tienda de mascotas mirando peces.",
+   "tecnica_visual": "Plano medio con zoom in"
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 27,
+   "que_se_ve": "Hombre entrega regalo grande que gotea.",
+   "tecnica_visual": "Plano medio"
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 37,
+   "que_se_ve": "Apertura del regalo y revelación del pez.",
+   "tecnica_visual": "Corte rápido"
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 43,
+   "que_se_ve": "Hombre durmiendo junto al nuevo acuario.",
+   "tecnica_visual": "Plano general"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 5.3,
+  "comentario": "Ritmo pausado que prioriza la actuación y el remate cómico sobre el montaje frenético."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_se_ve": "La revelación de que el 'regalo' es otro acuario a pesar de la promesa previa."
+ },
+ "cierre": {
+  "tipo": "Humorístico",
+  "hace_bucle": false,
+  "cta": "Ninguna"
+ },
+ "tipografia": {
+  "estilo": "N/A",
+  "animacion": "N/A",
+  "subtitulos": "No tiene"
+ },
+ "color_y_luz": "Iluminación cálida de hogar con luces navideñas que contrastan con el azul de los acuarios.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom digital sutil"
+ ],
+ "efectos": [
+  "Sonido de goteo",
+  "Música de comedia"
+ ],
+ "graficos_y_datos": "Ninguno",
+ "sonido": {
+  "voz": "Actuación de voz natural",
+  "musica": "Pizzicato cómico",
+  "efectos_sonido": [
+   "Goteo",
+   "Sonido de apertura de regalo"
+  ],
+  "mezcla": "Equilibrada"
+ },
+ "que_lo_hace_premium": [
+  "Escenografía real y coherente",
+  "Actuación natural",
+  "Remate visual claro"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Superposición de elementos",
+   "como_hacerlo_en_codigo": "Usar AbsoluteFill para colocar el pez sobre la caja de regalo con un componente <Img /> con opacidad animada."
+  },
+  {
+   "tecnica": "Efecto de goteo",
+   "como_hacerlo_en_codigo": "Crear un componente de partículas con <AbsoluteFill /> que genere gotas cayendo desde coordenadas específicas."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta estructura de 'conflicto de pareja sobre gastos' para ilustrar cómo el ahorro o la inversión pueden ser temas de fricción, usando gráficos animados que aparecen en el fondo de la sala (en los acuarios) para explicar conceptos financieros."
+}

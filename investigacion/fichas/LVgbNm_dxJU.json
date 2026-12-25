@@ -1,0 +1,128 @@
+{
+ "id": "LVgbNm_dxJU",
+ "url": "https://www.youtube.com/shorts/LVgbNm_dxJU",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Te toca el Gordo: ¿cuánto se queda Hacienda? 💸 #shorts",
+ "canal": "Catalunya 3D",
+ "vistas": 1227,
+ "ratio": 613.5,
+ "duracion_s": 56,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta directa sobre si te ha tocado 'el gordo' de lotería y la cifra escandalosa de lo que se queda Hacienda.",
+  "tecnica": "Apertura con dolor/pérdida económica inmediata y pregunta provocativa.",
+  "por_que_engancha": "Toca un tema de máxima actualidad emocional y genera curiosidad instantánea por saber la cifra real."
+ },
+ "segundo_gancho": "Y si juegas el décimo a medias, quédate hasta el final que la cuenta cambia.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Título superior y personaje animado con cara de celebración que se transforma en asombro al ver la resta de Hacienda.",
+   "tecnica_visual": "Zoom in rápido, texto dinámico resaltado en verde y blanco."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Mención a décimo a medias y gesto de mano pidiendo pausa.",
+   "tecnica_visual": "Icono de décimo cortado por la mitad."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Desglose de los 400.000 euros brutos y concepto antes de impuestos.",
+   "tecnica_visual": "Billetes animados cayendo y bocadillos explicativos."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 23,
+   "que_se_ve": "Dos montones: 40.000 exentos y 360.000 sujetos a impuestos.",
+   "tecnica_visual": "Gráfico de pilas de monedas comparativas."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 29,
+   "que_se_ve": "Cálculo del 20% para Hacienda sobre los 360.000.",
+   "tecnica_visual": "Animación de monedas volando hacia un icono de banco."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 39,
+   "que_se_ve": "Resultado neto de 328.000 euros y desglose proporcional.",
+   "tecnica_visual": "Matriz de 100 cuadraditos verdes y grises."
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 47,
+   "que_se_ve": "Cálculo si el décimo es a medias entre dos personas.",
+   "tecnica_visual": "Tabla comparativa dividida en dos columnas."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 56,
+   "que_se_ve": "Consejo de guardar prueba del reparto y llamada a la acción final.",
+   "tecnica_visual": "Icono de papel firmado y lupa, seguido de botones de interacción."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.1,
+  "comentario": "Ritmo muy ágil, cortes cada 2-4 segundos sincronizados con el cambio de palabra clave o frase."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "La revelación visual de los 72.000 euros exactos que se lleva Hacienda volando en forma de monedas."
+ },
+ "cierre": {
+  "tipo": "pregunta a la comunidad",
+  "hace_bucle": false,
+  "cta": "¿Qué harías primero con ese dinero? Coméntalo en los comentarios."
+ },
+ "tipografia": {
+  "estilo": "Palo seco bold geométrica, alta legibilidad en dispositivos móviles.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz (karaoke style) con cambios de color en términos clave.",
+  "subtitulos": "Inferiores y centrados, con fondo opaco o sombra paralela fuerte."
+ },
+ "color_y_luz": "Fondo blanco limpio para la mayor parte del vídeo, transiciones a fondo azul oscuro nocturno para explicar los impuestos. Colores corporativos: verde dinero y morado oscuro.",
+ "camara_y_transiciones": [
+  "Zooms in y out sutiles continuos",
+  "Desplazamientos laterales de iconos",
+  "Cortes directos sin transiciones complejas"
+ ],
+ "efectos": [
+  "Confeti animado",
+  "Monedas cayendo",
+  "Iconos de advertencia parpadeantes",
+  "Efectos de sonido pop y cash"
+ ],
+ "graficos_y_datos": "Infografías simplificadas de pilas de monedas, matriz de 100 cuadrados y tablas de reparto a medias.",
+ "sonido": {
+  "voz": "Locución masculina en español de España, tono enérgico, comercial y muy dinámico.",
+  "musica": "Beat de fondo tipo lo-fi corporativo alegre y optimista.",
+  "efectos_sonido": [
+   "Whooshes en cada cambio de plano",
+   "Sonido de caja registradora / monedas",
+   "Campanita en momentos clave"
+  ],
+  "mezcla": "Voz alta y clara por encima de la música, efectos de sonido bien espacializados."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personaje propio consistente y carismático",
+  "Sincronización perfecta entre locución, texto y gráficos animados",
+  "Uso de infografías visuales muy claras para conceptos fiscales complejos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto tipo karaoke con resaltado de color por palabra",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() para calcular el índice activo de un array de palabras con timestamps y aplicar interpolate() o condicionales de color."
+  },
+  {
+   "tecnica": "Matriz de 100 cuadrados interactivos",
+   "como_hacerlo_en_codigo": "Generar un grid de 10x10 usando flexbox o CSS Grid en React, animando la opacidad o color de cada celda con spring() basado en el progreso."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo similar explicando el impacto fiscal de las criptomonedas o deducciones de alquiler usando el mismo avatar y estilo de infografías en bucle."
+}

@@ -1,0 +1,97 @@
+{
+ "id": "127kvhIx_Jg",
+ "url": "https://www.youtube.com/shorts/127kvhIx_Jg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Enero 2027: la tarjeta no perdona 💳 #shorts",
+ "canal": "Finanzas Inteligentes",
+ "vistas": 750,
+ "ratio": 83.3,
+ "duracion_s": 35,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande: ENERO 2027 LA TARJETA NO PERDONA sobre una mano usando una tarjeta en un datáfono.",
+  "tecnica": "Urgencia temporal y miedo a la pérdida (FOMO/Loss aversion).",
+  "por_que_engancha": "Conecta con un problema financiero universal y estacional (la cuesta de enero) usando un tono de autoridad y urgencia."
+ },
+ "segundo_gancho": "El error es gastar el primer ingreso del año como si el mes ya estuviera resuelto.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "Mano usando tarjeta en datáfono.",
+   "tecnica_visual": "Stock footage con subtítulos dinámicos."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 17,
+   "que_se_ve": "Calendario de enero.",
+   "tecnica_visual": "Stock footage con superposición de texto."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 26,
+   "que_se_ve": "Cartera vacía.",
+   "tecnica_visual": "Primer plano de manos abriendo una cartera."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 35,
+   "que_se_ve": "Persona escribiendo en una libreta con calculadora.",
+   "tecnica_visual": "Plano cenital de escritorio."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 8.75,
+  "comentario": "Ritmo pausado y reflexivo, adecuado para contenido educativo."
+ },
+ "momento_wow": {
+  "segundo": 17,
+  "que_se_ve": "La transición de la teoría a la acción práctica: 'aparta en papel renta, servicios y mercado básico'."
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta",
+  "hace_bucle": true,
+  "cta": "¿Tu gasto pesado de enero es la tarjeta o la renta?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, color blanco con sombra o borde para legibilidad.",
+  "animacion": "Aparecen sincronizados con la locución (karaoke style).",
+  "subtitulos": "Presentes en todo el vídeo."
+ },
+ "color_y_luz": "Iluminación natural, tonos neutros y profesionales.",
+ "camara_y_transiciones": [
+  "Cortes directos entre clips."
+ ],
+ "efectos": [
+  "Subtítulos que resaltan palabras clave en color amarillo."
+ ],
+ "graficos_y_datos": "Uso de elementos visuales reales (calendario, cartera, libreta) en lugar de gráficos complejos.",
+ "sonido": {
+  "voz": "Locución en off, tono serio y directo.",
+  "musica": "Lo-fi beat suave de fondo.",
+  "efectos_sonido": [
+   "Ninguno notable."
+  ],
+  "mezcla": "Voz clara sobre música a bajo volumen."
+ },
+ "que_lo_hace_premium": [
+  "Coherencia visual entre el mensaje y las imágenes.",
+  "Sincronización precisa de subtítulos.",
+  "Estructura narrativa clara (problema-solución)."
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos sincronizados",
+   "como_hacerlo_en_codigo": "Usar 'useCurrentFrame' y un array de objetos con 'start' y 'end' para renderizar el texto correspondiente en cada frame."
+  },
+  {
+   "tecnica": "Efecto de resaltado en texto",
+   "como_hacerlo_en_codigo": "Aplicar un estilo condicional al componente de texto basado en el tiempo actual para cambiar el color de la fuente."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una animación donde el calendario de enero se va tachando visualmente a medida que se mencionan los gastos, reforzando la idea de 'la cuesta'."
+}

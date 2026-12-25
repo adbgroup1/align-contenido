@@ -1,0 +1,117 @@
+{
+ "id": "kgDNQkFT8y8",
+ "url": "https://www.youtube.com/shorts/kgDNQkFT8y8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Pagó 300 € y seguía debiendo 900 €: la trampa de las tarjetas. 💳 #finanzas #humor #inversiones",
+ "canal": "Velora Wave Club",
+ "vistas": 6289,
+ "ratio": 59.3,
+ "duracion_s": 57,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y deuda",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje muestra una tarjeta de crédito dentro de un bloque de hielo congelado.",
+  "tecnica": "Metáfora visual extrema y chocante.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre por qué alguien congelaría su tarjeta para 2027."
+ },
+ "segundo_gancho": "La comparación entre dos vecinos y sus métodos de consumo navideño.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Introducción del personaje con la tarjeta congelada.",
+   "tecnica_visual": "Zoom corto e ilustración animada 2D."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 11,
+   "que_se_ve": "Compras masivas de diciembre y congelamiento de la tarjeta.",
+   "tecnica_visual": "Transición de plano general a plano de cocina."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 24,
+   "que_se_ve": "El vecino presumido comprando regalos lujosos a plazos.",
+   "tecnica_visual": "Pop-ups de precios, destellos y elementos flotantes."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 37,
+   "que_se_ve": "Cuesta de enero y revelación de la deuda real en 2027.",
+   "tecnica_visual": "Carteles emergentes de deuda en color rojo de alerta."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 51,
+   "que_se_ve": "Explicación del 23% de interés revolving con la metáfora de la bañera y la cuchara.",
+   "tecnica_visual": "Metáfora animada con salto temporal a 2032."
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 57,
+   "que_se_ve": "Conclusión comparativa entre ambos personajes.",
+   "tecnica_visual": "Pantalla dividida implícita y cierre en bucle."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo dinámico constante optimizado para mantener la atención mediante cambios de escena frecuentes."
+ },
+ "momento_wow": {
+  "segundo": 45,
+  "que_pasa": "Metáfora del personaje envejeciendo en la bañera intentando vaciarla con una cuchara mientras corre el agua."
+ },
+ "cierre": {
+  "tipo": "Bucle narrativo / Moraleja",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito, enfocado en retención y compartibilidad."
+ },
+ "tipografia": {
+  "estilo": "Bold Sans-serif blanca con borde negro.",
+  "animacion": "Aparición palabra por palabra sincronizada con la locución.",
+  "subtitulos": "Ubicación central inferior en formato resaltado."
+ },
+ "color_y_luz": "Paleta saturada y de alto contraste. Tonos cálidos en compras y rojos de alerta para deudas.",
+ "camara_y_transiciones": [
+  "Zooms rápidos hacia personajes",
+  "Desplazamientos laterales (whip pans)",
+  "Cortes limpios en momentos de acento narrativo"
+ ],
+ "efectos": [
+  "Destellos luminosos (glint/sparkle)",
+  "Vapor/humo de congelador",
+  "Partículas de dinero",
+  "Indicadores de texto emergentes"
+ ],
+ "graficos_y_datos": "Pancartas emergentes con precios ('25 €/MES', '23% INTERÉS', '902 € DEUDA').",
+ "sonido": {
+  "voz": "Locución masculina dinámica, irónica y acelerada.",
+  "musica": "Pista electrónica/hip-hop de fondo a volumen moderado.",
+  "efectos_sonido": [
+   "Pop al congelar",
+   "Swoosh de transiciones",
+   "Chime de destellos",
+   "Alarma de deuda"
+  ],
+  "mezcla": "Voz prominente en primer plano con patos de volumen (ducking) en la música."
+ },
+ "que_lo_hace_premium": [
+  "Uso inteligente de metáforas visuales claras.",
+  "Sincronización impecable de audio, subtítulos y animaciones.",
+  "Narrativa fluida de principio a fin."
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos sincrónicos palabra a palabra",
+   "como_hacerlo_en_codigo": "Usar marco temporal de audio para renderizar palabras clave animando `scale` mediante `spring()` según el timestamp."
+  },
+  {
+   "tecnica": "Aparición de cartelera de deuda",
+   "como_hacerlo_en_codigo": "Interpolar `transform: scale(interpolate(frame, [0, 10], [0, 1]))` con un efecto `bounce` en Remotion."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el interés compuesto usando la metáfora animada de una bola de nieve que crece cuesta abajo."
+}

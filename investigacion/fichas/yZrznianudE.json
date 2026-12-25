@@ -1,0 +1,121 @@
+{
+ "id": "yZrznianudE",
+ "url": "https://www.youtube.com/shorts/yZrznianudE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Pediste una bici por Navidad y no llegaba el dinero 🚲 #historias #animacion #infancia",
+ "canal": "Historiasdiarias",
+ "vistas": 44622,
+ "ratio": 10.8,
+ "duracion_s": 26,
+ "formato": "motion sin cara",
+ "nicho": "Historias financieras / Sacrificio y valor del dinero",
+ "hook": {
+  "texto_y_visual_0_3s": "Niño mirando una bicicleta roja en el escaparate para Navidad.",
+  "tecnica": "Nostalgia y empatía inmediata",
+  "por_que_engancha": "Conecta con recuerdos de la infancia y deseos no garantizados."
+ },
+ "segundo_gancho": "Los padres contando monedas de noche sin llegar al presupuesto.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Niño señalando bicicleta roja en tienda.",
+   "tecnica_visual": "Ilustración 2D con texto dinámico."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 4,
+   "que_se_ve": "Bicicleta roja sobre fondo de rayos amarillos.",
+   "tecnica_visual": "Fondo 'sunburst' animado."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 7,
+   "que_se_ve": "Padres preocupados contando monedas en la cocina.",
+   "tecnica_visual": "Plano medio nocturno con luz de lámpara."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 10,
+   "que_se_ve": "Niño triste en la cama asumiendo que no habrá regalo.",
+   "tecnica_visual": "Paleta azul nocturna de baja saturación."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 13,
+   "que_se_ve": "Mañana de Navidad con la bici bajo el árbol.",
+   "tecnica_visual": "Revelación alegre y colorida."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 17,
+   "que_se_ve": "Padre e hijo celebrando; zoom a la muñeca vacía del padre.",
+   "tecnica_visual": "Zoom in focalizado con círculo rojo."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 21,
+   "que_se_ve": "Hombre adulto frente al ordenador limpiando un cajón.",
+   "tecnica_visual": "Salto temporal de 30 años."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 26,
+   "que_se_ve": "Recibo de empeño del reloj con fecha 23/12.",
+   "tecnica_visual": "Primer plano de documento con CTA superior."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 3.25,
+  "comentario": "Pausado y estructurado para enfatizar la carga emotiva."
+ },
+ "momento_wow": {
+  "segundo": 17,
+  "que_pasa": "Zoom a la muñeca del padre mostrando que vendió su reloj para comprar la bici."
+ },
+ "cierre": {
+  "tipo": "Emocional con llamada a compartir",
+  "hace_bucle": false,
+  "cta": "Mándaselo a tu padre ❤️"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada en mayúsculas",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz",
+  "subtitulos": "Texto inferior en amarillo y blanco"
+ },
+ "color_y_luz": "Contrastes entre tonos fríos (preocupación/noche) y cálidos (Navidad/recuerdos).",
+ "camara_y_transiciones": [
+  "Cortes directos entre escenas",
+  "Zoom in rápido para destacar la falta del reloj"
+ ],
+ "efectos": [
+  "Fondo sunburst giratorio",
+  "Círculo rojo de resaltado focal"
+ ],
+ "graficos_y_datos": "Estilo de animación vectorial 2D tipo cómic.",
+ "sonido": {
+  "voz": "Narración masculina pausada y emotiva",
+  "musica": "Melodía suave de piano de fondo",
+  "efectos_sonido": [],
+  "mezcla": "Voz destacada en primer plano sobre fondo musical tenue"
+ },
+ "que_lo_hace_premium": [
+  "Guion emotivo con giro final potente",
+  "Diseño de personajes coherente y expresivo",
+  "Sincronización impecable de voz y gráficos"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto Sunburst de fondo",
+   "como_hacerlo_en_codigo": "Crear un SVG de rayos y aplicar transform: rotate(frame * speed) dentro de un AbsoluteFill."
+  },
+  {
+   "tecnica": "Zoom in focal a la muñeca",
+   "como_hacerlo_en_codigo": "Usar interpolate(frame, [start, end], [1, 2.5]) en el transform: scale y coordinar translate(x, y)."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar a la historia de un padre que empezó a invertir 50€ al mes al nacer su hijo para pagarle la universidad años después."
+}

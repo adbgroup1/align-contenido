@@ -14,6 +14,8 @@ México (la tía, el regalo, el recalentado); «en qué invertir en 2027» y las
 cuentas nuevas esta noche; no fallan, solo no hay evidencia nueva) · **las listas de «en qué invertir en 2027»** (20 candidatos en 5 idiomas, r
 bajo): lo que viaja es el giro honesto (Lupa Financiera, «6 de 7 te hicieron perder», #10), no la predicción.
 
+**Tarde 25 dic (6 G):** refuerza **#2** el saldo que baja en el móvil el día de pago (`6r-GNLkoWew` «Tu quincena», r 389, 13 s, a $3 en el s 8) y **#4 Navidad** con el detalle que falta como remate (`yZrznianudE`, 44,6 mil: la muñeca sin el reloj que se vendió para la bici). Nuevo para enero, sin puesto propio aún: **la cuesta de enero se busca y nadie la ha hecho grande** (`127kvhIx_Jg` r 83 y 7 más, todos pequeños) y la bañera del pago mínimo (`kgDNQkFT8y8`, r 59). El Gordo mexicano (204 M) no entra: lotería en MATAR.
+
 **Numeración:** igual que ayer (#1 cifra a escala · #2 rico/pobre · #3 antes y hoy · #4 Navidad · #5 Año Nuevo · #6 cómo gana X · #7 dilema ·
 #8 estafa · #9 cada país · #10 bolsa). Cambian los nombres de #1, #2, #4, #7 y #10 porque absorben las variantes de esta noche.
 
