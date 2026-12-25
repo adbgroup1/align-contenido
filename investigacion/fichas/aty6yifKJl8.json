@@ -1,0 +1,143 @@
+{
+  "id": "aty6yifKJl8",
+  "url": "https://www.youtube.com/shorts/aty6yifKJl8",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash",
+  "titulo": "Le cambió la letra chica a un BANCO… y firmaron",
+  "canal": "Te Lo Explica Un Monigote",
+  "vistas": 29545,
+  "ratio": 123.1,
+  "duracion_s": 61,
+  "formato": "otro",
+  "nicho": "Finanzas personales e historias sobre contratos bancarios",
+  "hook": {
+    "texto_y_visual_0_3s": "Sofía modifica la letra chica de un contrato bancario con un bolígrafo.",
+    "tecnica": "Curiosidad por alteración de contrato",
+    "por_que_engancha": "Plantea una venganza cómica contra las comisiones bancarias."
+  },
+  "segundo_gancho": "El banco firma el contrato alterado sin haberlo leído.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Sofía cambiando el interés del 40% a 0% en el contrato.",
+      "tecnica_visual": "Plano medio con zoom al documento"
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 6,
+      "que_se_ve": "Sofía junto al buzón recibiendo la carta del banco.",
+      "tecnica_visual": "Plano general exterior estilo animación 3D cartoon"
+    },
+    {
+      "desde_s": 7,
+      "hasta_s": 14,
+      "que_se_ve": "Primer plano del bolígrafo alterando las cláusulas a $100 por llamada.",
+      "tecnica_visual": "Insert de texto animado sobre papel"
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 20,
+      "que_se_ve": "Oficinista del banco sellando el contrato sin leerlo.",
+      "tecnica_visual": "Corte rápido con animación de sello"
+    },
+    {
+      "desde_s": 21,
+      "hasta_s": 30,
+      "que_se_ve": "Sofía en el sofá acumulando dinero por cada llamada recibida.",
+      "tecnica_visual": "Contador digital en pared incrementando"
+    },
+    {
+      "desde_s": 31,
+      "hasta_s": 35,
+      "que_se_ve": "Robot de llamadas automáticas llamando repetidamente.",
+      "tecnica_visual": "Animación de interfaz con marcador acelerado"
+    },
+    {
+      "desde_s": 36,
+      "hasta_s": 45,
+      "que_se_ve": "Abogados intentan embargar, pero descubren que el banco debe $84,000.",
+      "tecnica_visual": "Expresión exagerada de personajes"
+    },
+    {
+      "desde_s": 46,
+      "hasta_s": 53,
+      "que_se_ve": "El director del banco le ofrece un nuevo acuerdo a Sofía.",
+      "tecnica_visual": "Plano conjunto con tensión cómica"
+    },
+    {
+      "desde_s": 54,
+      "hasta_s": 57,
+      "que_se_ve": "Sofía agrega la cláusula de pizza gratis todos los viernes.",
+      "tecnica_visual": "Sello de 'FIRMADO' animado sobre el papel"
+    },
+    {
+      "desde_s": 58,
+      "hasta_s": 61,
+      "que_se_ve": "El director entregando pizza a Sofía bajo la lluvia.",
+      "tecnica_visual": "Plano final con pregunta de cierre al espectador"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 18,
+    "segundos_por_plano_medio": 3.3,
+    "comentario": "Ritmo ágil y constante acorde a la narración de la voz en off."
+  },
+  "momento_wow": {
+    "segundo": 40,
+    "que_pasa": "El marcador muestra que el banco le debe $84,000 a Sofía."
+  },
+  "cierre": {
+    "tipo": "Pregunta directa al espectador",
+    "hace_bucle": false,
+    "cta": "¿Tú lees lo que firmas?"
+  },
+  "tipografia": {
+    "estilo": "Manuscrita roja en contrato y números digitales verdes en pantalla",
+    "animacion": "Trazado simulado de bolígrafo y conteo digital acelerado",
+    "subtitulos": "Sin subtítulos flotantes estándar; texto integrado en la animación"
+  },
+  "color_y_luz": "Paleta vibrante estilo cel-shading 3D con iluminación cálida.",
+  "camara_y_transiciones": [
+    "Cortes directos entre planos",
+    "Zooms rápidos a documentos y pantallas"
+  ],
+  "efectos": [
+    "Conteo digital en pantalla",
+    "Efecto de sello estampado",
+    "Lluvia animada al final"
+  ],
+  "graficos_y_datos": "Contador de deuda en tiempo real en la pared ($0 a $84,000).",
+  "sonido": {
+    "voz": "Voz masculina narrativa en español, dinámica y enérgica.",
+    "musica": "Fondo instrumental alegre y rítmico de tono cómico.",
+    "efectos_sonido": [
+      "Trazado de lápiz",
+      "Sello de papel",
+      "Timbre de teléfono",
+      "Beeps de contador digital"
+    ],
+    "mezcla": "Voz prominente con música y SFX equilibrados de fondo."
+  },
+  "que_lo_hace_premium": [
+    "Animación 3D/2D estilizada impecable",
+    "Excelente integración narrativa de elementos visuales (el contador en pared)",
+    "Diseño de personajes expresivos"
+  ],
+  "nota_calidad_visual_1_10": 9.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Contador dinámico de dinero",
+      "como_hacerlo_en_codigo": "Usar la función interpolate() de Remotion ligada al frame actual para incrementar progresivamente el valor numérico en un componente de texto."
+    },
+    {
+      "tecnica": "Efecto de sello estampado",
+      "como_hacerlo_en_codigo": "Aplicar spring() a las propiedades scale y rotate del elemento gráfico al llegar a determinado frame para simular el impacto del sello."
+    }
+  ],
+  "idea_para_ALIGN": "Crear una historia animada corta explicando el interés compuesto usando un contador dinámico similar.",
+  "mecanismo_humor": "revancha (el banco firma la letra chica cambiada) + contador",
+  "estilo_visual": "2D monigote con marcador",
+  "jerga": "neutro latino («letra chica»)",
+  "fecha_ficha": "2026-12-25"
+}

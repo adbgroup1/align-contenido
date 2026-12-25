@@ -1,0 +1,146 @@
+{
+  "id": "CMa2AY6APCI",
+  "url": "https://www.youtube.com/shorts/CMa2AY6APCI",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "If Your Number Hits ZERO, You're Gone Forever 😱 #shorts  #animation",
+  "canal": "Amzi",
+  "vistas": 30529,
+  "ratio": 430,
+  "duracion_s": 206,
+  "formato": "motion sin cara",
+  "nicho": "finanzas personales",
+  "hook": {
+    "texto_y_visual_0_3s": "Un rey estornuda y destruye la luna, cambiando el sistema numérico del pueblo.",
+    "tecnica": "Absurdo fantástico con escala numérica inmediata y destrucción visual exagerada.",
+    "por_que_engancha": "Genera curiosidad instantánea al romper las leyes de la física y establecer reglas de poder numérico."
+  },
+  "segundo_gancho": "El protagonista (Leo) con número 1 roba el poder al número 85, desafiando el orden establecido.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 6,
+      "que_se_ve": "El rey estornuda y reduce las lunas a una, estableciendo su valor de un millón.",
+      "tecnica_visual": "Zoom rápido alejado con partículas brillantes y texto flotante destacado."
+    },
+    {
+      "desde_s": 6,
+      "hasta_s": 16,
+      "que_se_ve": "Presentación de los ciudadanos y sus números de fuerza: panadero (50), capitán (900).",
+      "tecnica_visual": "Cámara paneando de izquierda a derecha con tarjetas numéricas sobre la cabeza de cada personaje."
+    },
+    {
+      "desde_s": 16,
+      "hasta_s": 25,
+      "que_se_ve": "El capitán desafía al rey y es desintegrado con un simple chasquido a 0.",
+      "tecnica_visual": "Corte de plano dramático con destello de luz, reducción numérica en cascada y efecto poof de humo."
+    },
+    {
+      "desde_s": 25,
+      "hasta_s": 35,
+      "que_se_ve": "Reglas del mundo: si caes a 0 desapareces. Gary pierde contra un oca.",
+      "tecnica_visual": "Animación de persecución rápida con cuenta regresiva flotante."
+    },
+    {
+      "desde_s": 35,
+      "hasta_s": 50,
+      "que_se_ve": "Fiesta de cumpleaños número 10. Jax tiene 85, Leo tiene 1.",
+      "tecnica_visual": "Plano general de celebración y primer plano de vergüenza en el personaje principal."
+    },
+    {
+      "desde_s": 50,
+      "hasta_s": 65,
+      "que_se_ve": "Jax ataca a Leo tirándolo al agua, reduciéndolo a 0, pero aparece una estrella negra.",
+      "tecnica_visual": "Cámara lenta en la caída al agua, destello de impacto y aparición de un icono estelar con recuento ascendente."
+    },
+    {
+      "desde_s": 65,
+      "hasta_s": 90,
+      "que_se_ve": "El número de Leo sube robando la mitad de Jax (43) y empieza a cazar bestias para subir su poder.",
+      "tecnica_visual": "Split-screen mental, conteo rápido de puntos y peleas aceleradas contra toros y osos."
+    },
+    {
+      "desde_s": 90,
+      "hasta_s": 125,
+      "que_se_ve": "Un monstruo gigante de 8000 ataca el pueblo; Leo se interpone y absorbe poder masivo.",
+      "tecnica_visual": "Escala de tamaño exagerada, explosiones de partículas blancas y números gigantescos saltando."
+    },
+    {
+      "desde_s": 125,
+      "hasta_s": 170,
+      "que_se_ve": "Leo es invitado por el rey, se dan la mano y el rey le roba la mitad del poder.",
+      "tecnica_visual": "Iluminación de palacio roja y dorada, descenso numérico inverso rápido."
+    },
+    {
+      "desde_s": 170,
+      "hasta_s": 206,
+      "que_se_ve": "El rey revela que su estrella lo absorbe todo, la pantalla se apaga y se abren unos ojos gigantescos.",
+      "tecnica_visual": "Apagón total con viñeta estelar, zoom in extremo a ojos púrpuras y tarjeta de Parte 2."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 82,
+    "segundos_por_plano_medio": 2.5,
+    "comentario": "Ritmo extremadamente dinámico con cortes constantes en cada frase y cambio de acción para evitar fatiga visual."
+  },
+  "momento_wow": {
+    "segundo": 60,
+    "que_pasa": "Leo llega a 0 en el agua pero despierta con una estrella negra mística que le permite robar números."
+  },
+  "cierre": {
+    "tipo": "Cliffhanger narrativo con anuncio de segunda parte",
+    "hace_bucle": false,
+    "cta": "Esperar la Parte 2"
+  },
+  "tipografia": {
+    "estilo": "Rounded Bold Sans-Serif con bordes negros marcados y tarjetas de colores sólidos flotantes",
+    "animacion": "Escalado elástico (pop-in) en cada aparición y vibración al recibir daño",
+    "subtitulos": "Palabra por palabra centrados en la parte inferior con resaltado en amarillo corporativo"
+  },
+  "color_y_luz": "Paleta vibrante estilo pastel-neón con contrastes marcados entre cielos rosados de día y púrpuras oscuros de noche.",
+  "camara_y_transiciones": [
+    "Zooms rápidos hacia el rostro",
+    "Panorámicas horizontales de seguimiento",
+    "Cámara en órbita 360 grados en momentos clave",
+    "Cortes directos sin transiciones difuminadas"
+  ],
+  "efectos": [
+    "Partículas de humo rosadas y blancas",
+    "Destellos de luz estelares",
+    "Efecto de impacto con ondas expansivas",
+    "Vibración de pantalla (screen shake)"
+  ],
+  "graficos_y_datos": "Indicadores numéricos flotantes sobre los personajes que cambian dinámicamente según ganan o pierden batallas.",
+  "sonido": {
+    "voz": "Narrador enérgico, juvenil y expresivo con acento dinámico",
+    "musica": "Beat de trap electrónico alegre y acelerado que evoluciona a tonos oscuros y misteriosos hacia el final",
+    "efectos_sonido": [
+      "Whooshes en cada corte",
+      "Impactos metálicos",
+      "Sonidos de monedas o puntos al subir",
+      "Explosiones de humo"
+    ],
+    "mezcla": "Voces muy claras por encima de la música, efectos de sonido fuertemente comprimidos y ecualizados para destacar los impactos."
+  },
+  "que_lo_hace_premium": [
+    "Modelos 3D personalizados altamente expresivos",
+    "Sincronización milimétrica entre la voz, los números flotantes y las acciones",
+    "Evolución visual clara del personaje principal mediante accesorios y efectos de aura"
+  ],
+  "nota_calidad_visual_1_10": 10,
+  "recetas_remotion": [
+    {
+      "tecnica": "Contador numérico animado con interpolación de valores",
+      "como_hacerlo_en_codigo": "Usar useSpring de Remotion para animar el valor numérico desde el número anterior al nuevo con un efecto de rebote (damping bajo)."
+    },
+    {
+      "tecnica": "Tarjetas flotantes fijas sobre coordenadas 3D de personajes",
+      "como_hacerlo_en_codigo": "Calcular la posición proyectada del personaje en pantalla y renderizar un AbsoluteFill con el componente de tarjeta CSS posicionado mediante transform translate."
+    }
+  ],
+  "idea_para_ALIGN": "Crear un vídeo donde los ahorros de los usuarios se representen como avatares numéricos que crecen o se reducen al tomar decisiones financieras correctas o incorrectas.",
+  "mecanismo_humor": "regla del mundo (tu número = tu vida) en serie",
+  "estilo_visual": "2D anime-cartoon, número sobre la cabeza",
+  "jerga": "inglés",
+  "fecha_ficha": "2026-12-25"
+}

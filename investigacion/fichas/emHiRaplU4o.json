@@ -1,0 +1,126 @@
+{
+  "id": "emHiRaplU4o",
+  "url": "https://www.youtube.com/shorts/emHiRaplU4o",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "¿Y si el dinero CADUCARA cada domingo? 💸",
+  "canal": "Y Si La Liamos",
+  "vistas": 29224,
+  "ratio": 649.4,
+  "duracion_s": 42,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales / Educación financiera humorística",
+  "hook": {
+    "texto_y_visual_0_3s": "Un billete de 50€ agujereado con el texto '¿Y si el dinero caducara cada domingo?'",
+    "tecnica": "Premisa absurda con pregunta hipotética y representación visual de caducidad.",
+    "por_que_engancha": "Genera curiosidad inmediata al plantear un escenario económico caótico e inusual."
+  },
+  "segundo_gancho": "Un personaje guarda dinero en el colchón creyéndose listo mientras todos gastan.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Personaje sosteniendo billete de 50€ que se deteriora.",
+      "tecnica_visual": "Texto emergente y animación de agujeros en el billete."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 8,
+      "que_se_ve": "El tacaño esconde ahorros en el colchón mientras la gente gasta masivamente.",
+      "tecnica_visual": "Plano general de multitud corriendo con paquetes."
+    },
+    {
+      "desde_s": 8,
+      "hasta_s": 15,
+      "que_se_ve": "Vecino en caballo de madera y bancos ofreciendo préstamos a la fuerza.",
+      "tecnica_visual": "Movimiento de cámara y carteles flotantes."
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 23,
+      "que_se_ve": "Abuela invierte pensión en croquetas y se corona millonaria.",
+      "tecnica_visual": "Acumulación de objetos 3D y corona descendente."
+    },
+    {
+      "desde_s": 23,
+      "hasta_s": 30,
+      "que_se_ve": "Llega el domingo y el dinero del colchón se transforma en confeti sin valor.",
+      "tecnica_visual": "Sistema de partículas de confeti y contador a 0€."
+    },
+    {
+      "desde_s": 30,
+      "hasta_s": 35,
+      "que_se_ve": "El personaje pide prestada una croqueta a la abuela con interés del 3%.",
+      "tecnica_visual": "Badge flotante con porcentaje."
+    },
+    {
+      "desde_s": 35,
+      "hasta_s": 42,
+      "que_se_ve": "Teaser del próximo episodio flotando sin gravedad.",
+      "tecnica_visual": "Animación de levitación y cartel de suscripción."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 12,
+    "segundos_por_plano_medio": 3.5,
+    "comentario": "Ritmo ágil apoyado en dinamismo visual y cambios constantes de escenario."
+  },
+  "momento_wow": {
+    "segundo": 28,
+    "que_pasa": "El dinero guardado en el colchón explota convirtiéndose en confeti inservible."
+  },
+  "cierre": {
+    "tipo": "Teaser + CTA",
+    "hace_bucle": false,
+    "cta": "SÍGUENOS Y NO TE LO PIERDAS"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif ultra bold con contorno negro y cajas de fondo de color.",
+    "animacion": "Pop-in por palabra con seguimiento del audio.",
+    "subtitulos": "Ubicados en la parte superior e inferior según la acción."
+  },
+  "color_y_luz": "Estética 3D low-poly con colores muy saturados y luz uniforme de tipo cartoon.",
+  "camara_y_transiciones": [
+    "Zoom rápido a caras de personajes",
+    "Panorámica lateral de persecución",
+    "Cortes directos entre habitaciones y exteriores"
+  ],
+  "efectos": [
+    "Partículas de confeti",
+    "Desintegración de billetes",
+    "Simulación básica de física/levitación"
+  ],
+  "graficos_y_datos": "UI flotante en la esquina superior derecha mostrando 'AHORROS DEL CUÑADO' y variaciones del contador.",
+  "sonido": {
+    "voz": "Locución en español dinámica, expresiva y enérgica.",
+    "musica": "Tema cómico instrumental a ritmo de pizzicato.",
+    "efectos_sonido": [
+      "Pop de texto",
+      "Explosión de confeti",
+      "Relincho de caballo",
+      "Monedas / caja registradora"
+    ],
+    "mezcla": "Voz prominente al frente con efectos de sonido puntuales bien enfatizados."
+  },
+  "que_lo_hace_premium": [
+    "Diseño de personajes 3D bajo en polígonos pero con gran expresividad.",
+    "Narrativa disparatada pero conectada con conceptos financieros reales.",
+    "Integración limpia de elementos UI interactivos."
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Contador de ahorros dinámico en UI",
+      "como_hacerlo_en_codigo": "Uso de `interpolate()` sobre la propiedad `frame` para decrementar de 12.000 a 0 en el frame exacto de la explosión."
+    },
+    {
+      "tecnica": "Efecto Confeti",
+      "como_hacerlo_en_codigo": "Componente con array de partículas renderizadas en SVG/Canvas cuyas posiciones X, Y y rotación se calculan con `spring()` al activar el frame."
+    }
+  ],
+  "idea_para_ALIGN": "¿Y si los impuestos se pagaran en horas de trabajo en lugar de euros? Un vídeo animado que muestre a personas 'donando' minutos físicamente al estado.",
+  "mecanismo_humor": "regla del mundo cambiada + lógica absurda (el colchón explota en confeti)",
+  "estilo_visual": "3D low-poly con HUD «AHORROS DEL CUÑADO»",
+  "jerga": "España («cuñado»); el mecanismo es neutro",
+  "fecha_ficha": "2026-12-25"
+}

@@ -1,0 +1,121 @@
+{
+  "id": "lYmcPePTsuE",
+  "url": "https://www.youtube.com/shorts/lYmcPePTsuE",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "Las acciones que más dividendos pagaran en 2027",
+  "canal": "Lupa Financiera",
+  "vistas": 57533,
+  "ratio": 13.3,
+  "duracion_s": 69,
+  "formato": "motion sin cara",
+  "nicho": "finanzas personales e inversión",
+  "hook": {
+    "texto_y_visual_0_3s": "Hay una acción que te paga más de 15% de dividendos al año solo por tenerla.",
+    "tecnica": "Promesa de alto rendimiento pasivo + visual de dinero cayendo en una hamaca",
+    "por_que_engancha": "Combina el deseo de ingresos pasivos elevados con un tono accesible y visuales relajantes."
+  },
+  "segundo_gancho": "Te muestro siete de las que más pagan hoy, pero ojo: solo una te dejó ganando dinero en el último año.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5,
+      "que_se_ve": "Monigote en hamaca con billetes cayendo y texto 'ACCIÓN MÁS DE 15% AL AÑO'",
+      "tecnica_visual": "Ilustración vectorial animada en bucle con iconos de dinero descendentes"
+    },
+    {
+      "desde_s": 5,
+      "hasta_s": 11,
+      "que_se_ve": "Gráfico de barras punteadas ascendentes con advertencia de riesgo (icono de exclamación)",
+      "tecnica_visual": "Líneas discontinuas estilo blueprint y contraste con alerta roja"
+    },
+    {
+      "desde_s": 11,
+      "hasta_s": 43,
+      "que_se_ve": "Desfile de 7 acciones con banderas, logos y porcentajes de dividendo (Bradesco, Telkom, Petrobras, Blue Owl, Ares, Annaly, AGNC)",
+      "tecnica_visual": "Barras escalonadas acumulativas con tarjetas corporativas y banderas nacionales"
+    },
+    {
+      "desde_s": 43,
+      "hasta_s": 58,
+      "que_se_ve": "Sello de 'TRAMPA' y caída del valor de 1000 dólares iniciales en 6 de las 7 acciones",
+      "tecnica_visual": "Gráficos de barras que cambian a rojo con flechas descendentes y valores negativos"
+    },
+    {
+      "desde_s": 58,
+      "hasta_s": 68,
+      "que_se_ve": "Excepción positiva: Petrobras subiendo a $1.380, revelando la única ganadora real",
+      "tecnica_visual": "Barra verde destacada sobre fondo oscuro con comparativa de dividendo vs precio"
+    },
+    {
+      "desde_s": 68,
+      "hasta_s": 69,
+      "que_se_ve": "Pantalla final con logotipo 'La Lupa Financiera'",
+      "tecnica_visual": "Logo minimalista centrado con tipografía serif elegante"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 22,
+    "segundos_por_plano_medio": 3.1,
+    "comentario": "Ritmo ágil impulsado por la aparición secuencial de datos financieros y revelaciones de 'trampa'."
+  },
+  "momento_wow": {
+    "segundo": 48,
+    "que_pasa": "Se revela que 6 de las 7 acciones con dividendos altísimos hicieron perder dinero al inversor por caída de precio."
+  },
+  "cierre": {
+    "tipo": "llamada a la acción de marca",
+    "hace_bucle": false,
+    "cta": "Sígueme para ver qué esconde cada dividendo."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif geométrica para datos y títulos, combinada con serif corporativa en la marca",
+    "animacion": "Texto sincronizado palabra por palabra con resaltado dinámico",
+    "subtitulos": "Centrados, grandes, con colores contrastados según el contexto (amarillo/blanco/rojo)"
+  },
+  "color_y_luz": "Fondo azul marino oscuro (#0b132b) con cuadrícula estilo plano técnico, detalles en amarillo oro y alertas en rojo.",
+  "camara_y_transiciones": [
+    "zoom in suave",
+    "desplazamiento lateral de barras",
+    "cortes directos sincronizados con la voz"
+  ],
+  "efectos": [
+    "monedas cayendo",
+    "sellos de advertencia animados",
+    "flechas rojas de caída de precio",
+    "destellos en barras ganadoras"
+  ],
+  "graficos_y_datos": "Gráficos de barras vectoriales minimalistas con porcentajes exactos y comparativas de capital inicial vs actual.",
+  "sonido": {
+    "voz": "Locución masculina profesional, enérgica y cercana, con dicción perfecta en español latino",
+    "musica": "Beat corporativo de fondo con tensión creciente y notas de misterio",
+    "efectos_sonido": [
+      "clics",
+      "monedas",
+      "alertas",
+      "silbidos de caída"
+    ],
+    "mezcla": "Voz nítida al frente, efectos de sonido sincronizados exactamente con las animaciones visuales"
+  },
+  "que_lo_hace_premium": [
+    "Ilustraciones vectoriales personalizadas y coherentes con la temática",
+    "Narrativa visual de suspense financiero (promesa alta vs trampa real)",
+    "Sincronización milimétrica entre locución, gráficos y efectos de sonido"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Gráfico de barras escalonado con actualización de altura y color condicional",
+      "como_hacerlo_en_codigo": "Usar interpolate() en Remotion para animar la altura de las barras <div style={{height: interpolate(frame, [0, 30], [0, targetHeight])}} /> combinando estados condicionales para cambiar el color a rojo si el valor final es menor a 1000."
+    },
+    {
+      "tecnica": "Aparición de subtítulos palabra por palabra con resaltado de color",
+      "como_hacerlo_en_codigo": "Mapear un array de timestamps de palabras con useCurrentFrame() para aplicar clases CSS o estilos inline de color amarillo al texto activo en función del segundo actual."
+    }
+  ],
+  "idea_para_ALIGN": "Crear un vídeo comparativo animado en Remotion donde se muestren los tres errores más comunes al invertir en acciones de alto dividendo, usando gráficos de barras interactivos en 2D.",
+  "mecanismo_humor": "ninguno (giro informativo: 6 de 7 hicieron perder)",
+  "estilo_visual": "grabación de pantalla con gráficas",
+  "jerga": "neutro",
+  "fecha_ficha": "2026-12-25"
+}

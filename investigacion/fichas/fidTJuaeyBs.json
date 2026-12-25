@@ -1,0 +1,114 @@
+{
+  "id": "fidTJuaeyBs",
+  "url": "https://www.youtube.com/shorts/fidTJuaeyBs",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "¿1 millón de dólares HOY o 1 centavo que se duplica 30 días? 💰🤯 #Shorts",
+  "canal": "Aprende el Porque",
+  "vistas": 26031,
+  "ratio": 180.8,
+  "duracion_s": 43,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales / Crecimiento exponencial",
+  "hook": {
+    "texto_y_visual_0_3s": "¿1 millón de dólares ahora o 1 centavo que se duplica cada día?",
+    "tecnica": "Pregunta de dilema financiero con alto contraste de opciones.",
+    "por_que_engancha": "Genera curiosidad inmediata y activa la intuición del espectador haciéndole elegir de entrada."
+  },
+  "segundo_gancho": "Al día 10 Inés apenas tiene $5.12 frente al millón de Leo, creando tensión y duda sobre la elección.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Presentación del escenario tipo programa de concursos con dos opciones sobre podios.",
+      "tecnica_visual": "Iluminación de foco cenital y carteles interactivos."
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 10,
+      "que_se_ve": "Leo escoge el millón alegremente; Inés escoge el centavo.",
+      "tecnica_visual": "Animación de personajes 2D expresivos con entrada por lados opuestos."
+    },
+    {
+      "desde_s": 10,
+      "hasta_s": 22,
+      "que_se_ve": "Progreso diario del centavo (días 1 al 20) mostrando el marcador y la lentitud del crecimiento inicial.",
+      "tecnica_visual": "Contadores numéricos animados y expresiones de duda en los personajes."
+    },
+    {
+      "desde_s": 22,
+      "hasta_s": 33,
+      "que_se_ve": "Aceleración del crecimiento del día 20 al 27 con columnas de dinero elevándose.",
+      "tecnica_visual": "Gráficos de barras que crecen dinámicamente y lluvia de billetes."
+    },
+    {
+      "desde_s": 33,
+      "hasta_s": 43,
+      "que_se_ve": "Día 30: Explotación del crecimiento exponencial superando los 5.3 millones. Cierre educativo.",
+      "tecnica_visual": "Montaña gigante de dinero cayendo y texto final de moraleja."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 18,
+    "segundos_por_plano_medio": 2.3,
+    "comentario": "Dinámico y acelerado progresivamente para reflejar el concepto de crecimiento exponencial."
+  },
+  "momento_wow": {
+    "segundo": 38,
+    "que_pasa": "El contador salta a $5,368,709.12 y cae una montaña masiva de dinero que sepulta el podio."
+  },
+  "cierre": {
+    "tipo": "Explicación conceptual de cierre",
+    "hace_bucle": false,
+    "cta": "Sin CTA explícito"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif moderna, gruesa con bordes oscuros en marcadores.",
+    "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+    "subtitulos": "Amarillo y blanco resaltado en la parte inferior."
+  },
+  "color_y_luz": "Fondo morado teatral con focos amarillos cenitales de gran contraste.",
+  "camara_y_transiciones": [
+    "Zooms rápidos hacia los marcadores",
+    "Paneos horizontales entre competidores",
+    "Transiciones de subida vertical para simular crecimiento"
+  ],
+  "efectos": [
+    "Resplandor de luz en marcadores",
+    "Partículas doradas en pantalla",
+    "Lluvia de billetes animados"
+  ],
+  "graficos_y_datos": "Tablero de calendario interactivo de 30 días y pantalla digital de contador de dólares.",
+  "sonido": {
+    "voz": "Voz en off en español neutro, entusiasta y narrativa.",
+    "musica": "Fondo orquestal intrigante de programa de concursos que sube de intensidad.",
+    "efectos_sonido": [
+      "Pop de selección",
+      "Caja registradora",
+      "Conteo rápido digital",
+      "Impacto de explosión de dinero"
+    ],
+    "mezcla": "Voz clara al frente con efectos marcando cada salto de valor numérico."
+  },
+  "que_lo_hace_premium": [
+    "Narrativa visual clara respaldada por gráficos animados",
+    "Excelente ritmo visual que acompaña la matemática de la historia",
+    "Diseño de personajes y escenarios consistente"
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Contador de dinero exponencial",
+      "como_hacerlo_en_codigo": "Usar interpolate() de Remotion mapeando frames a funciones Math.pow(2, day) para actualizar el estado del texto del contador de forma fluida."
+    },
+    {
+      "tecnica": "Barras verticales de comparación progresiva",
+      "como_hacerlo_en_codigo": "Animar la propiedad height en CSS con spring() para que las columnas suban elásticamente al actualizar el valor."
+    }
+  ],
+  "idea_para_ALIGN": "Crear un vídeo animado comparando ahorrar $100 al mes bajo el colchón vs. invertirlos con interés compuesto a 30 años usando un formato visual de carreras.",
+  "mecanismo_humor": "dilema + contador que lleva la contraria (centavo que se duplica)",
+  "estilo_visual": "2D/3D con dos personajes en podio y contador",
+  "jerga": "neutro latino",
+  "fecha_ficha": "2026-12-25"
+}

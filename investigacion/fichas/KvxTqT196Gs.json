@@ -1,0 +1,113 @@
+{
+  "id": "KvxTqT196Gs",
+  "url": "https://www.youtube.com/shorts/KvxTqT196Gs",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "Te despiertas y TODO cuesta 1 € 😱 #shorts",
+  "canal": "Paco La Lia",
+  "vistas": 26374,
+  "ratio": 125.6,
+  "duracion_s": 30,
+  "formato": "motion sin cara",
+  "nicho": "Humor financiero y conceptos económicos",
+  "hook": {
+    "texto_y_visual_0_3s": "Paco despierta y descubre que todo en el mundo cuesta 1€.",
+    "tecnica": "Premisa contrafactual absurda",
+    "por_que_engancha": "Apela a la fantasía de riqueza e hiperinflación/deflación extrema de forma cómica."
+  },
+  "segundo_gancho": "Gasta en lujos pensando que es rico hasta que llega la revelación del sueldo.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Paco despierta en cama y va a una tienda a 1€.",
+      "tecnica_visual": "Zoom in rápido y cartelería animada"
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 7,
+      "que_se_ve": "Consulta precios de chicle y coche deportivo.",
+      "tecnica_visual": "Fondo de líneas de velocidad y etiquetado gigante de precio"
+    },
+    {
+      "desde_s": 7,
+      "hasta_s": 16,
+      "que_se_ve": "Paco compra coche, isla con volcán y le sobran 17€.",
+      "tecnica_visual": "Transición de escenarios con lluvia de monedas"
+    },
+    {
+      "desde_s": 16,
+      "hasta_s": 25,
+      "que_se_ve": "Llega fin de mes y el jefe le paga solo 1€ de sueldo.",
+      "tecnica_visual": "Pase de hojas de calendario y remate con etiqueta de precio en la frente"
+    },
+    {
+      "desde_s": 25,
+      "hasta_s": 30,
+      "que_se_ve": "Pantalla de llamadas a la acción (CTA).",
+      "tecnica_visual": "Pop-up de botones con física de partículas"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 12,
+    "segundos_por_plano_medio": 2.5,
+    "comentario": "Ritmo ágil y constante para mantener la retención alta mediante dinamismo visual."
+  },
+  "momento_wow": {
+    "segundo": 24,
+    "que_pasa": "El jefe le coloca la etiqueta de 1€ en la frente a Paco."
+  },
+  "cierre": {
+    "tipo": "CTA animación interactiva",
+    "hace_bucle": false,
+    "cta": "Suscríbete, activa la campanita y da a like."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif gruesa con borde negro",
+    "animacion": "Pop de entrada con rebote",
+    "subtitulos": "Texto inferior en amarillo y blanco destacado"
+  },
+  "color_y_luz": "Paleta saturada estilo cartoon con fondos de colores planos y efectos radiales.",
+  "camara_y_transiciones": [
+    "Cortes directos",
+    "Zooms de choque (punch zoom)",
+    "Fondos dinámicos en movimiento"
+  ],
+  "efectos": [
+    "Lluvia de monedas",
+    "Líneas de velocidad anime",
+    "Vibración de cámara"
+  ],
+  "graficos_y_datos": "Marcadores estilo UI de juego que actualizan el dinero restante en pantalla.",
+  "sonido": {
+    "voz": "Locución cómica con tonos exagerados y voces de personajes",
+    "musica": "Tema alegre tipo dibujo animado",
+    "efectos_sonido": [
+      "Pop de texto",
+      "Sonido de caja registradora",
+      "Deslizar de papel"
+    ],
+    "mezcla": "Voz principal alta y clara sobre música de fondo atenuada"
+  },
+  "que_lo_hace_premium": [
+    "Animación 2D fluida y expresiva",
+    "Excelente diseño de sonido sincronizado",
+    "Contraste de color vibrante"
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Marcador de dinero flotante",
+      "como_hacerlo_en_codigo": "Usar interpolate() para reducir el contador de dinero frame a frame con un Spring para la escala al cambiar."
+    },
+    {
+      "tecnica": "Aparición de botones CTA con rebote",
+      "como_hacerlo_en_codigo": "Aplicar spring() de Remotion sobre el valor de scale y translateY para crear el efecto pop-in."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el concepto a la inflación: ¿Qué pasaría si tu dinero valiera la mitad cada día?",
+  "mecanismo_humor": "regla del mundo cambiada + giro económico (si todo cuesta 1 €, tu sueldo también)",
+  "estilo_visual": "2D cartoon con marcador de saldo tipo juego",
+  "jerga": "España; mecanismo neutro",
+  "fecha_ficha": "2026-12-25"
+}

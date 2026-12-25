@@ -1,0 +1,108 @@
+{
+  "id": "gld6e49ZqlI",
+  "url": "https://www.youtube.com/shorts/gld6e49ZqlI",
+  "fuente": "gemini",
+  "modelo": "gemini-3.1-flash-lite",
+  "titulo": "Día 2 viviendo con el dinero que me da el chat 🏚️ (5,49 €)",
+  "canal": "Sobreviviendo con Paco",
+  "vistas": 56982,
+  "ratio": 9.5,
+  "duracion_s": 117,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales / Storytelling",
+  "hook": {
+    "texto_y_visual_0_3s": "El protagonista recibe una lluvia de monedas en un entorno pobre.",
+    "tecnica": "Contraste visual inmediato y gratificación instantánea.",
+    "por_que_engancha": "Establece una narrativa de 'de la pobreza a la riqueza' (o viceversa) y genera curiosidad sobre el origen del dinero."
+  },
+  "segundo_gancho": "El personaje muestra una lista de gastos y el total acumulado, creando un formato de 'diario de progreso'.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Personaje recibiendo monedas",
+      "tecnica_visual": "Animación 2D con partículas"
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 12,
+      "que_se_ve": "Personaje mostrando lista de ingresos",
+      "tecnica_visual": "Zoom in a interfaz de usuario"
+    },
+    {
+      "desde_s": 12,
+      "hasta_s": 50,
+      "que_se_ve": "Personaje en el supermercado",
+      "tecnica_visual": "Escenas de interacción con objetos"
+    },
+    {
+      "desde_s": 50,
+      "hasta_s": 117,
+      "que_se_ve": "Regreso a casa y cierre",
+      "tecnica_visual": "Transición de vuelta al entorno inicial"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 18,
+    "segundos_por_plano_medio": 6.5,
+    "comentario": "Ritmo dinámico que alterna entre la acción del personaje y la visualización de datos financieros."
+  },
+  "momento_wow": {
+    "segundo": 46,
+    "que_pasa": "El personaje paga una compra cara exclusivamente con monedas, enfatizando la precariedad."
+  },
+  "cierre": {
+    "tipo": "Interactivo",
+    "hace_bucle": true,
+    "cta": "Pregunta directa al espectador sobre qué debería comprar el personaje mañana."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold, legible y con alto contraste",
+    "animacion": "Aparición tipo 'pop' con ligero rebote",
+    "subtitulos": "Dinámicos, resaltando palabras clave en color"
+  },
+  "color_y_luz": "Paleta de colores saturados para el personaje y objetos, con fondos ligeramente desaturados para dar profundidad.",
+  "camara_y_transiciones": [
+    "Cortes directos",
+    "Zoom in/out para enfatizar datos",
+    "Paneos laterales"
+  ],
+  "efectos": [
+    "Partículas de monedas",
+    "Efectos de sonido de dinero",
+    "Brillos en objetos caros"
+  ],
+  "graficos_y_datos": "Interfaz estilo 'HUD' de videojuego que muestra el saldo y el progreso de forma constante.",
+  "sonido": {
+    "voz": "Narración en off con tono cómico y expresivo",
+    "musica": "Música de fondo tipo 'lo-fi' o 'quirky' que cambia según la situación",
+    "efectos_sonido": [
+      "Monedas cayendo",
+      "Pasos",
+      "Sonidos de interfaz",
+      "Efectos de lluvia"
+    ],
+    "mezcla": "Equilibrada, priorizando la voz sobre la música"
+  },
+  "que_lo_hace_premium": [
+    "Sincronización perfecta entre audio y animación",
+    "Estilo artístico consistente",
+    "Uso de gamificación para retener la audiencia"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Interfaz de datos animada",
+      "como_hacerlo_en_codigo": "Usar 'interpolate' de Remotion para animar el contador de dinero y 'spring' para el efecto de rebote en los textos."
+    },
+    {
+      "tecnica": "Lluvia de monedas",
+      "como_hacerlo_en_codigo": "Crear un componente de partículas con 'AbsoluteFill' y usar 'useCurrentFrame' para calcular la posición Y de cada moneda."
+    }
+  ],
+  "idea_para_ALIGN": "Implementar un sistema de 'decisiones de usuario' donde el saldo real del personaje cambie en tiempo real según los comentarios más votados.",
+  "mecanismo_humor": "serie por días + participación (el chat decide)",
+  "estilo_visual": "3D low-poly, lista de gastos con total",
+  "jerga": "España",
+  "fecha_ficha": "2026-12-25"
+}

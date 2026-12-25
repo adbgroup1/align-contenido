@@ -1,0 +1,108 @@
+{
+  "id": "ViGewkjKZIg",
+  "url": "https://www.youtube.com/shorts/ViGewkjKZIg",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "Bank Balance Dekh Kar Aatma Bahar Aa Gayi! 😂💀 #shorts #comedy #relatable",
+  "canal": "Ulti Tarikh",
+  "vistas": 30597,
+  "ratio": 485.7,
+  "duracion_s": 44,
+  "formato": "motion sin cara",
+  "nicho": "humor financiero y cajeros",
+  "hook": {
+    "texto_y_visual_0_3s": "Un monigote llega a un cajero automático y este lo escanea reconociendo su falta de fondos antes de empezar.",
+    "tecnica": "planteamiento de situación cómica absurda y exageración de la IA del cajero",
+    "por_que_engancha": "Genera curiosidad inmediata sobre cómo reaccionará el cajero ante el usuario."
+  },
+  "segundo_gancho": "El cajero muestra en pantalla '¡Thoda dheere sapne dekho!' y se burla de sus aspiraciones.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5,
+      "que_se_ve": "El personaje llega al cajero y el ATM lo escanea con ojos verdes.",
+      "tecnica_visual": "Zoom in facial en la pantalla del cajero"
+    },
+    {
+      "desde_s": 5,
+      "hasta_s": 15,
+      "que_se_ve": "Intenta sacar 10,000 y el cajero le dice que baje sus sueños.",
+      "tecnica_visual": "Cambio de expresiones faciales instantáneas"
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 25,
+      "que_se_ve": "El cajero dice '404 not found' en su sistema y llega otro usuario molesto.",
+      "tecnica_visual": "Aparición de personajes secundarios en fila"
+    },
+    {
+      "desde_s": 25,
+      "hasta_s": 35,
+      "que_se_ve": "Discute con el de atrás, presiona botones y logra sacar 500.",
+      "tecnica_visual": "Globo de diálogo con lectura de mano y confeti"
+    },
+    {
+      "desde_s": 35,
+      "hasta_s": 44,
+      "que_se_ve": "Sale el recibo con saldo de 3.50 y asusta al protagonista.",
+      "tecnica_visual": "Corte seco con acercamiento al papel y cierre humorístico"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 12,
+    "segundos_por_plano_medio": 3.6,
+    "comentario": "Ritmo constante impulsado por gags rápidos de comedia visual."
+  },
+  "momento_wow": {
+    "segundo": 28,
+    "que_pasa": "El cajero dispensa 500 y explota confeti con texto 'WINNER!' de forma inesperada."
+  },
+  "cierre": {
+    "tipo": "humorístico con moraleja familiar",
+    "hace_bucle": false,
+    "cta": "ninguna explícita"
+  },
+  "tipografia": {
+    "estilo": "sans-serif gruesa estilo cómic digital",
+    "animacion": "aparición por salto de escala con rebote",
+    "subtitulos": "dinámicos en hindi/inglés superpuestos en pantalla"
+  },
+  "color_y_luz": "Paleta brillante tipo vector plano con tonos azules y naranjas contrastados",
+  "camara_y_transiciones": [
+    "plano general estático con ligeros travellings digitales",
+    "cortes directos sin transiciones complejas"
+  ],
+  "efectos": [
+    "confeti",
+    "parpadeo de ojos en la pantalla",
+    "efectos de error de sistema"
+  ],
+  "graficos_y_datos": "Pantallas de ATM simulando interfaces reales con errores absurdos (404 Not Found)",
+  "sonido": {
+    "voz": "narrador dinámico en hindi con tonos cómicos",
+    "musica": "pista de fondo alegre y juguetona estilo cartoon",
+    "efectos_sonido": [
+      "clicks de teclado",
+      "campanitas de error",
+      "sonido de dispensador de dinero"
+    ],
+    "mezcla": "voces y efectos muy destacados sobre música suave"
+  },
+  "que_lo_hace_premium": [
+    "animación vectorial fluida y expresiva de los personajes",
+    "sincronización precisa entre gags visuales y efectos de sonido",
+    "guion cómico con giros constantes"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Cambio dinámico de expresiones faciales y estados de pantalla en componentes vectoriales",
+      "como_hacerlo_en_codigo": "Usar useCurrentFrame() para alternar entre diferentes SVGs de rostros y estados de la pantalla del ATM según intervalos de tiempo definidos."
+    }
+  ],
+  "idea_para_ALIGN": "Crear un vídeo donde un cajero automático rechace el retiro de un usuario mostrando sus gastos hormiga en tiempo real.",
+  "mecanismo_humor": "objeto con cara que se burla (cajero) + giro (premio)",
+  "estilo_visual": "2D monigote y cajero con pantalla parlante",
+  "jerga": "hindi",
+  "fecha_ficha": "2026-12-25"
+}

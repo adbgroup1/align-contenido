@@ -1,0 +1,106 @@
+{
+  "id": "nxo65vJojnU",
+  "url": "https://www.youtube.com/shorts/nxo65vJojnU",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "¿Qué pasaría si TODOS fuéramos MILLONARIOS? 💶🌍",
+  "canal": "Capinomico",
+  "vistas": 9914,
+  "ratio": 51.4,
+  "duracion_s": 16,
+  "formato": "motion sin cara",
+  "nicho": "finanzas personales y economía",
+  "hook": {
+    "texto_y_visual_0_3s": "¿Qué pasaría si mañana todos fuéramos millonarios? Personaje animado en 3D preocupado frente a edificios.",
+    "tecnica": "pregunta contraria a la intuición + personaje expresivo en primer plano",
+    "por_que_engancha": "Plantea un escenario utópico deseado por todos pero con una duda inquietante que fuerza a quedarse."
+  },
+  "segundo_gancho": "Un millón para cada persona del planeta (minuto 0:03)",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 2,
+      "que_se_ve": "Personaje 3D en la calle rodeado de gente",
+      "tecnica_visual": "zoom in rápido + subtítulos dinámicos"
+    },
+    {
+      "desde_s": 2,
+      "hasta_s": 5,
+      "que_se_ve": "Personaje volando sobre el planeta Tierra con cartel de 1.000.000€",
+      "tecnica_visual": "cámara orbital 3D + UI flotante"
+    },
+    {
+      "desde_s": 5,
+      "hasta_s": 11,
+      "que_se_ve": "Panadería cerrada y billetes volando por hiperinflación",
+      "tecnica_visual": "animación de objetos cayendo (bills) + cambio de escenario rápido"
+    },
+    {
+      "desde_s": 11,
+      "hasta_s": 16,
+      "que_se_ve": "Pantalla de bolsa cayendo y cartel final 'Millonarios y sin pan'",
+      "tecnica_visual": "gráfico de líneas decrecientes + stamp final de texto con bordes"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 5,
+    "segundos_por_plano_medio": 3.2,
+    "comentario": "Ritmo muy ágil, cortes cada 3 segundos acompañados de cambios de plano 3D completos."
+  },
+  "momento_wow": {
+    "segundo": 9,
+    "que_pasa": "El pan pasa a costar 1.000€ y caen billetes del cielo de forma caótica."
+  },
+  "cierre": {
+    "tipo": "moraleja / frase contundente",
+    "hace_bucle": false,
+    "cta": "ninguna explícita, formato viral puro de reflexión"
+  },
+  "tipografia": {
+    "estilo": "fuente sans-serif gruesa estilo meme o cómic (impact/montserrat bold)",
+    "animacion": "aparición palabra por palabra con escala y cambio de color (amarillo/blanco)",
+    "subtitulos": "sí, centrados, resaltando palabras clave en amarillo"
+  },
+  "color_y_luz": "Paleta vibrante urbana (azules, grises, verde en la boina del personaje) con iluminación suave de estudio 3D.",
+  "camara_y_transiciones": [
+    "zoom in inicial",
+    "rotación orbital alrededor de la Tierra",
+    "corte directo dinámico entre escenas"
+  ],
+  "efectos": [
+    "billetes cayendo en bucle",
+    "gráfica de bolsa animada en pantalla",
+    "sellos rojos con texto emergente"
+  ],
+  "graficos_y_datos": "Carteles de precios y billetes flotantes con bordes redondeados y estilo UI 3D.",
+  "sonido": {
+    "voz": "narrador enérgico, tono divulgativo y divertido",
+    "musica": "beat de fondo rítmico y moderno de misterio/comedia",
+    "efectos_sonido": [
+      "whoosh en transiciones",
+      "ding de caja registradora o monedas"
+    ],
+    "mezcla": "voces muy altas y claras sobre música equilibrada"
+  },
+  "que_lo_hace_premium": [
+    "personaje 3D propio consistente y carismático",
+    "animaciones 3D fluidas estilo Blender",
+    "sincronización perfecta de subtítulos y efectos de texto UI"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado",
+      "como_hacerlo_en_codigo": "Usar useCurrentFrame() para calcular el índice activo del array de palabras sincronizado con audio, aplicando scale(1.2) y color amarillo condicional."
+    },
+    {
+      "tecnica": "UI flotante 3D (carteles de precios y billetes)",
+      "como_hacerlo_en_codigo": "Usar @remotion/three para renderizar canvas 3D con Three.js, animando la posición Y y rotación de los carteles con interpolación interpolate()."
+    }
+  ],
+  "idea_para_ALIGN": "Crear un vídeo estilo 3D similar en Remotion usando Three.js donde explicamos conceptos de economía compleja (inflación, tipos de interés) usando avatares 3D sencillos y gráficos flotantes interactivos.",
+  "mecanismo_humor": "regla del mundo cambiada (todos millonarios) + remate inflación (pan a 1.000 €)",
+  "estilo_visual": "3D personaje propio, carteles de precio UI",
+  "jerga": "España; neutro",
+  "fecha_ficha": "2026-12-25"
+}

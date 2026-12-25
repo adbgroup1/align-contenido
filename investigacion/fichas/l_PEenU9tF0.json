@@ -1,0 +1,127 @@
+{
+  "id": "l_PEenU9tF0",
+  "url": "https://www.youtube.com/shorts/l_PEenU9tF0",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash",
+  "titulo": "¿Y si respirar costara dinero? 😮‍💨💸",
+  "canal": "Capitulo Cero",
+  "vistas": 28913,
+  "ratio": 143.8,
+  "duracion_s": 39,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales / Narrativa hipotética",
+  "hook": {
+    "texto_y_visual_0_3s": "Personaje despertando con contador digital de euros por respiración en 0,00€.",
+    "tecnica": "Pregunta hipotética absurda con elemento monetario visible.",
+    "por_que_engancha": "Genera curiosidad inmediata al monetizar una función biológica básica."
+  },
+  "segundo_gancho": "Factura en el móvil de 47€ por 8 horas de oxígeno mientras dormía.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Despertar en cama con contador de gasto en el pecho incrementando.",
+      "tecnica_visual": "UI flotante animada con contador dinámico."
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 9,
+      "que_se_ve": "Pantalla de móvil mostrando app 'O2 PLUS' con desgloses de horas y cobro.",
+      "tecnica_visual": "Simulación de interfaz móvil con física de monedas."
+    },
+    {
+      "desde_s": 9,
+      "hasta_s": 16,
+      "que_se_ve": "Calle con máquinas expendedoras de latas de aire y cola de personas.",
+      "tecnica_visual": "Plano general de ilustración 2D con movimiento de personajes."
+    },
+    {
+      "desde_s": 16,
+      "hasta_s": 20,
+      "que_se_ve": "Personaje aguantando la respiración, mareo y aparición del 'cielo'.",
+      "tecnica_visual": "Cuenta atrás superpuesta y distorsión de pantalla."
+    },
+    {
+      "desde_s": 20,
+      "hasta_s": 29,
+      "que_se_ve": "Firma de plan Premium a 99€/mes vs versión gratis con anuncios invasivos.",
+      "tecnica_visual": "Pop-ups animados estilo web/app emergiendo rápidamente."
+    },
+    {
+      "desde_s": 29,
+      "hasta_s": 36,
+      "que_se_ve": "Diálogo con su madre en el salón sobre factura impagada y prueba gratuita.",
+      "tecnica_visual": "Ilustración de factura física con sello 'VENCIDA'."
+    },
+    {
+      "desde_s": 36,
+      "hasta_s": 39,
+      "que_se_ve": "Personaje en cama con etiqueta de oferta y pregunta final al usuario.",
+      "tecnica_visual": "Cierre en plano medio con texto en pantalla."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 8,
+    "segundos_por_plano_medio": 4.8,
+    "comentario": "Transiciones rápidas apoyadas en movimientos de cámara y efectos de interfaz."
+  },
+  "momento_wow": {
+    "segundo": 28,
+    "que_pasa": "Bombardeo de múltiples pop-ups publicitarios al intentar respirar en la versión freemium."
+  },
+  "cierre": {
+    "tipo": "Pregunta de interacción final",
+    "hace_bucle": true,
+    "cta": "¿Pagarías por respirar?"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif redondeada, gruesa y llamativa.",
+    "animacion": "Aparición palabra por palabra sincronizada con locución.",
+    "subtitulos": "Texto inferior en blanco y amarillo con borde negro."
+  },
+  "color_y_luz": "Colores planos saturados estilo cartoon 2D con tonos azules y amarillos predominantes.",
+  "camara_y_transiciones": [
+    "Cortes limpios entre escenas",
+    "Zooms rápidos hacia pantallas UI",
+    "Desplazamiento vertical simulando scroll"
+  ],
+  "efectos": [
+    "Monedas animadas saltando",
+    "Pop-ups emergentes estilo adware",
+    "Líneas de movimiento y sudor cartoon",
+    "Overlay de contador numérico"
+  ],
+  "graficos_y_datos": "Interfases de aplicaciones ficticias, recibos de cobro y contadores financieros.",
+  "sonido": {
+    "voz": "Locución narrativa profesional en español, tono cómico e irónico.",
+    "musica": "Pista electrónica alegre de ritmo rápido en segundo plano.",
+    "efectos_sonido": [
+      "Notificación de smartphone",
+      "Sonido de caja registradora/monedas",
+      "Pop de elementos gráficos",
+      "Bip de contador"
+    ],
+    "mezcla": "Voz prioritaria con SFX acentuando cada acción visual clave."
+  },
+  "que_lo_hace_premium": [
+    "Diseño de UI muy cuidado y coherente",
+    "Narrativa satírica adaptada al modelo de suscripciones actual",
+    "Sincronización impecable entre voz y gráficos"
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Contador incremental en euros",
+      "como_hacerlo_en_codigo": "Usar `interpolate(frame, [0, duration], [0, targetValue])` formateado con `toFixed(2)` en un componente `<Text>`."
+    },
+    {
+      "tecnica": "Aparición de Pop-up invasivo",
+      "como_hacerlo_en_codigo": "Aplicar `spring()` sobre `scale` y `opacity` con un valor de `overshootClamping: false` para el efecto de rebote."
+    }
+  ],
+  "idea_para_ALIGN": "Vídeo animado sobre '¿Y si cobraran por el tiempo de pantalla?' mostrando contadores de euros restándose según el uso de apps.",
+  "mecanismo_humor": "regla del mundo cambiada + sátira de suscripción (versión freemium con anuncios)",
+  "estilo_visual": "2D con contador de euros por respiración",
+  "jerga": "España; mecanismo neutro",
+  "fecha_ficha": "2026-12-25"
+}

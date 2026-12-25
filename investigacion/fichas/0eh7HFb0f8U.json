@@ -1,0 +1,114 @@
+{
+  "id": "0eh7HFb0f8U",
+  "url": "https://www.youtube.com/shorts/0eh7HFb0f8U",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "El \"uuuy\" más caro de mi vida 🔧💸 #shorts #mecanico #carros #humor #viral",
+  "canal": "Dato Marciano",
+  "vistas": 18884,
+  "ratio": 21.1,
+  "duracion_s": 81,
+  "formato": "motion sin cara",
+  "nicho": "finanzas personales y humor",
+  "hook": {
+    "texto_y_visual_0_3s": "El mecánico abre tu carro y te saca un riñón a ti.",
+    "tecnica": "impacto absurdo e inesperado",
+    "por_que_engancha": "mezcla una situación cotidiana (ir al taller) con una exageración violenta y cómica que atrapa la atención al instante."
+  },
+  "segundo_gancho": "La transformación progresiva del coche (sin puertas, sin motor, con una gallina) mantiene la curiosidad de ver qué más puede salir mal.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Mecánico con gorra y bigote sacando un riñón a la chica.",
+      "tecnica_visual": "animación 2D minimalista de monigotes"
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 12,
+      "que_se_ve": "La chica conduciendo con ruido tiqui-tiqui y el mecánico rascándose la cabeza.",
+      "tecnica_visual": "zoom y paneo horizontal"
+    },
+    {
+      "desde_s": 12,
+      "hasta_s": 30,
+      "que_se_ve": "Diálogo sobre precios inflados, billetes volando y el mecánico diciendo que mañana está listo.",
+      "tecnica_visual": "aparición de elementos flotantes como dinero y números"
+    },
+    {
+      "desde_s": 30,
+      "hasta_s": 49,
+      "que_se_ve": "La chica regresa y el coche pierde puertas, motor y aparece una gallina.",
+      "tecnica_visual": "secuencia de saltos temporales (mañana, 1 semana, 1 mes)"
+    },
+    {
+      "desde_s": 49,
+      "hasta_s": 81,
+      "que_se_ve": "La chica se marcha, encuentra su labial perdido, paga la cuenta final y el mecánico anuncia que volverá el lunes.",
+      "tecnica_visual": "primeros planos al recibo y a la guantera"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 22,
+    "segundos_por_plano_medio": 3.6,
+    "comentario": "ritmo dinámico apoyado por cambios constantes de encuadre y aparición de textos de apoyo"
+  },
+  "momento_wow": {
+    "segundo": 41,
+    "que_pasa": "la chica abre el coche al mes y encuentra una gallina viviendo en el asiento"
+  },
+  "cierre": {
+    "tipo": "pregunta interactiva para comentarios",
+    "hace_bucle": false,
+    "cta": "¿Cuánto te cobraron por arreglar NADA?"
+  },
+  "tipografia": {
+    "estilo": "sans-serif gruesa estilo meme/comic",
+    "animacion": "pop-in con ligera escala y cambio de color en palabras clave",
+    "subtitulos": "palabra por palabra con resaltado en rojo o amarillo"
+  },
+  "color_y_luz": "paleta brillante de dibujos animados con fondos grises de taller y ciudad colorida",
+  "camara_y_transiciones": [
+    "cortes directos rápidos",
+    "zoom ins a expresiones faciales",
+    "paneos laterales en escenas de conducción"
+  ],
+  "efectos": [
+    "billetes volando",
+    "iconos de duda flotantes",
+    "humo de escape"
+  ],
+  "graficos_y_datos": "recibos de taller detallados con sumas absurdas y calendario de plazos falsos",
+  "sonido": {
+    "voz": "narrador masculino con tono humorístico y dinámico",
+    "musica": "comedia instrumental ligera y repetitiva de fondo",
+    "efectos_sonido": [
+      "bocina",
+      "crujidos",
+      "sonidos de caja registradora",
+      "cloqueo de gallina"
+    ],
+    "mezcla": "voces y efectos de sonido muy destacados por encima de la música"
+  },
+  "que_lo_hace_premium": [
+    "humor muy visual y universal",
+    "sincronización perfecta entre los textos en pantalla y la voz",
+    "storytelling con una progresión dramática exagerada pero coherente"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "aparición escalonada de elementos en recibos o listas",
+      "como_hacerlo_en_codigo": "Usar useCurrentFrame combinado con interpolate para revelar filas de una tabla basada en CSS transform translateY y opacity."
+    },
+    {
+      "tecnica": "texto dinámico sincronizado palabra por palabra",
+      "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo (timestamps) y aplicar una clase CSS con escala activa cuando el frame actual coincide."
+    }
+  ],
+  "idea_para_ALIGN": "Crear un vídeo animado en Remotion sobre cómo los bancos o suscripciones ocultas te sacan dinero poco a poco, usando la misma metáfora visual del mecánico.",
+  "mecanismo_humor": "escalada absurda (el mecánico desmonta todo y vive una gallina)",
+  "estilo_visual": "2D cartoon",
+  "jerga": "«uuuy», «carro»: latino, natural",
+  "fecha_ficha": "2026-12-25"
+}

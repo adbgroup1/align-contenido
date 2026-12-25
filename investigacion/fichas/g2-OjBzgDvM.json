@@ -1,0 +1,113 @@
+{
+  "id": "g2-OjBzgDvM",
+  "url": "https://www.youtube.com/shorts/g2-OjBzgDvM",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "En esta ciudad, cada palabra cuesta dinero 🤐💸",
+  "canal": "SolamenteTV",
+  "vistas": 24749,
+  "ratio": 32.4,
+  "duracion_s": 21,
+  "formato": "motion sin cara",
+  "nicho": "finanzas personales",
+  "hook": {
+    "texto_y_visual_0_3s": "En esta ciudad cada palabra que dices te cuesta dinero.",
+    "tecnica": "Premisa contraintuitiva y distópica desde el primer segundo",
+    "por_que_engancha": "Genera curiosidad inmediata y plantea una regla absurda pero fascinante."
+  },
+  "segundo_gancho": "La diferencia extrema entre ricos y pobres usando el café y el 'te quiero' como métrica.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 2,
+      "que_se_ve": "Personaje rico saludando y sumando coste por palabra.",
+      "tecnica_visual": "Contador dinámico de dinero flotando al lado de las palabras."
+    },
+    {
+      "desde_s": 2,
+      "hasta_s": 6,
+      "que_se_ve": "Discurso largo para pedir un café vs personaje pobre durmiendo.",
+      "tecnica_visual": "Burbujas de diálogo gigantes y contador de gasto acelerado."
+    },
+    {
+      "desde_s": 6,
+      "hasta_s": 10,
+      "que_se_ve": "Familia cenando en silencio absoluto mediante gestos.",
+      "tecnica_visual": "Etiquetas de 'SILENCIO' y bocadillos vacíos."
+    },
+    {
+      "desde_s": 10,
+      "hasta_s": 14,
+      "que_se_ve": "Línea temporal de años y hucha de ahorro.",
+      "tecnica_visual": "Cambio rápido de fechas en calendario flotante."
+    },
+    {
+      "desde_s": 14,
+      "hasta_s": 21,
+      "que_se_ve": "Aniversario 50 años, 'TE QUIERO' y respuesta '¿QUÉ?' duplicando el gasto.",
+      "tecnica_visual": "Zoom al contador de gasto total con color rojo de alerta y sonido triste."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 7,
+    "segundos_por_plano_medio": 3,
+    "comentario": "Ritmo ágil apoyado en la progresión dramática del contador de dinero."
+  },
+  "momento_wow": {
+    "segundo": 18,
+    "que_pasa": "La abuela responde '¿Qué?' y la hucha multiplica por dos el coste del 'Te quiero'."
+  },
+  "cierre": {
+    "tipo": "narrativo con moraleja",
+    "hace_bucle": false,
+    "cta": "ninguna explícita, cierre enfocado en retención total"
+  },
+  "tipografia": {
+    "estilo": "sans-serif gruesa y geométrica estilo meme moderno",
+    "animacion": "palabra por palabra con resaltado en amarillo",
+    "subtitulos": "quemados en el vídeo, grandes y centrados abajo"
+  },
+  "color_y_luz": "paleta pastel cálida con contrastes fuertes en rojo para el gasto negativo",
+  "camara_y_transiciones": [
+    "plano general fijo",
+    "zoom in brusco en momentos clave",
+    "cortes directos sin transiciones complejas"
+  ],
+  "efectos": [
+    "monedas cayendo",
+    "contadores numéricos animados",
+    "burbujas de diálogo expansivas"
+  ],
+  "graficos_y_datos": "contadores de saldo negativo flotantes sincronizados con las acciones de los personajes",
+  "sonido": {
+    "voz": "narrador masculino con tono pausado e irónico",
+    "musica": "lo-fi suave y melancólica de fondo",
+    "efectos_sonido": [
+      "clink de monedas",
+      "bostezo",
+      "alarma o sonido grave de error"
+    ],
+    "mezcla": "voces limpias y efectos de sonido muy presentes"
+  },
+  "que_lo_hace_premium": [
+    "animación vectorial fluida y limpia",
+    "sincronización perfecta entre datos numéricos y elementos visuales",
+    "narrativa visual potente que cuenta una historia sin necesidad de imagen real"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Contador de dinero animado que sube/baja con interpolación numérica",
+      "como_hacerlo_en_codigo": "Usar interpolate() de Remotion combinado con un estado de frame para animar transiciones de valores flotantes con formato de moneda."
+    },
+    {
+      "tecnica": "Subtítulos dinámicos palabra por palabra con cambio de color",
+      "como_hacerlo_en_codigo": "Mapear un array de palabras con timestamps de inicio y fin, aplicando una clase CSS condicional cuando `frame` esté dentro del rango de la palabra."
+    }
+  ],
+  "idea_para_ALIGN": "Crear un vídeo similar en Remotion donde se muestre el coste invisible de los pequeños gastos diarios (suscripciones fantasma, cafés) usando la misma metáfora visual de contadores de dinero sobre personajes minimalistas.",
+  "mecanismo_humor": "regla del mundo cambiada + emoción (la abuela dice «¿qué?» y el te quiero cuesta doble)",
+  "estilo_visual": "2D minimalista con contadores sobre personajes",
+  "jerga": "neutro",
+  "fecha_ficha": "2026-12-25"
+}

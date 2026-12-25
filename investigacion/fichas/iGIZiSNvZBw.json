@@ -1,0 +1,131 @@
+{
+  "id": "iGIZiSNvZBw",
+  "url": "https://www.youtube.com/shorts/iGIZiSNvZBw",
+  "fuente": "gemini",
+  "modelo": "gemini-3.1-flash-lite",
+  "titulo": "Where your returned gifts REALLY go 🎁",
+  "canal": "One Cent Smarter",
+  "vistas": 1980,
+  "ratio": 396,
+  "duracion_s": 36,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales y economía",
+  "hook": {
+    "texto_y_visual_0_3s": "Un personaje de moneda devuelve un suéter y el texto dice: 'Ese suéter que estás devolviendo...'",
+    "tecnica": "Personificación de un objeto cotidiano con una premisa contraintuitiva.",
+    "por_que_engancha": "Desafía la percepción del espectador sobre las devoluciones gratuitas, generando curiosidad inmediata."
+  },
+  "segundo_gancho": "La revelación de que las devoluciones 'gratuitas' tienen un coste oculto de 15 dólares.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Moneda devolviendo suéter, texto grande en pantalla.",
+      "tecnica_visual": "Animación 2D tipo cartoon con personajes expresivos."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 6,
+      "que_se_ve": "Gráfico de 1 de cada 5 dólares.",
+      "tecnica_visual": "Animación de iconos y texto dinámico."
+    },
+    {
+      "desde_s": 6,
+      "hasta_s": 10,
+      "que_se_ve": "Cinta transportadora con costes desglosados.",
+      "tecnica_visual": "Gráfico de flujo con animaciones de entrada de texto."
+    },
+    {
+      "desde_s": 10,
+      "hasta_s": 14,
+      "que_se_ve": "Moneda apilando cajas con un martillo.",
+      "tecnica_visual": "Animación de bucle de apilamiento."
+    },
+    {
+      "desde_s": 14,
+      "hasta_s": 17,
+      "que_se_ve": "Gráfico de depreciación de precio de 100 a 20.",
+      "tecnica_visual": "Gráfico de barras animado con flecha descendente."
+    },
+    {
+      "desde_s": 17,
+      "hasta_s": 22,
+      "que_se_ve": "Smartphone mostrando mensaje 'Keep it'.",
+      "tecnica_visual": "Interfaz de usuario (UI) animada."
+    },
+    {
+      "desde_s": 22,
+      "hasta_s": 31,
+      "que_se_ve": "Tres monedas con cajas de costes.",
+      "tecnica_visual": "Composición de personajes múltiples."
+    },
+    {
+      "desde_s": 31,
+      "hasta_s": 36,
+      "que_se_ve": "Botón de suscripción y llamada a la acción.",
+      "tecnica_visual": "Animación de UI interactiva."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 12,
+    "segundos_por_plano_medio": 3,
+    "comentario": "Ritmo rápido, constante y sincronizado con la locución."
+  },
+  "momento_wow": {
+    "segundo": 20,
+    "que_pasa": "La revelación de que las tiendas prefieren regalar el producto antes que pagar el envío de vuelta."
+  },
+  "cierre": {
+    "tipo": "Llamada a la acción directa",
+    "hace_bucle": true,
+    "cta": "Suscríbete para ser más inteligente con el dinero."
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold, estilo cómic, muy legible.",
+    "animacion": "Entradas con rebote (bounce) y escalado.",
+    "subtitulos": "Palabras clave resaltadas en colores brillantes."
+  },
+  "color_y_luz": "Paleta vibrante, saturada, con fondos degradados que cambian según el contexto.",
+  "camara_y_transiciones": [
+    "Cortes directos",
+    "Zoom in/out rápidos",
+    "Desplazamientos laterales"
+  ],
+  "efectos": [
+    "Partículas de confeti",
+    "Efectos de sonido de dinero",
+    "Destellos de luz"
+  ],
+  "graficos_y_datos": "Simplificación extrema de conceptos financieros complejos mediante iconos y números grandes.",
+  "sonido": {
+    "voz": "Narración enérgica, clara y con tono educativo.",
+    "musica": "Pista de fondo rítmica y alegre tipo 'corporate pop'.",
+    "efectos_sonido": [
+      "Sonido de monedas",
+      "Pop de texto",
+      "Sonido de caja registradora"
+    ],
+    "mezcla": "Voces claras sobre la música, efectos de sonido integrados en las acciones visuales."
+  },
+  "que_lo_hace_premium": [
+    "Sincronización perfecta entre audio y visual",
+    "Diseño de personajes coherente",
+    "Simplificación visual de conceptos abstractos"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Animación de texto con rebote",
+      "como_hacerlo_en_codigo": "Usar 'spring' de 'remotion' para animar la propiedad 'scale' en el componente de texto."
+    },
+    {
+      "tecnica": "Gráficos de barras dinámicos",
+      "como_hacerlo_en_codigo": "Mapear un array de datos a componentes 'div' con altura animada mediante 'interpolate'."
+    }
+  ],
+  "idea_para_ALIGN": "Utilizar el mismo estilo de 'personaje moneda' pero aplicado a un concepto de inversión, mostrando cómo el interés compuesto 'crece' físicamente al personaje.",
+  "mecanismo_humor": "revelación del coste oculto (devolver cuesta 15 $)",
+  "estilo_visual": "2D personaje-moneda narrador",
+  "jerga": "inglés",
+  "fecha_ficha": "2026-12-25"
+}

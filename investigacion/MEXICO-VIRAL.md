@@ -156,6 +156,18 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
 - **La línea grosera citable** (OD1QQ6sOfvI, 156 mil, 3,9 % de likes): los comentarios top repiten el remate
   («Resumen: ALV»). Para nosotros, sin groserías fuertes: una línea final corta y citable.
 
+### Aprendido en la ronda del 25 dic, noche (25 fichas, **las 25 vistas por Gemini**)
+
+- **El remate con dinero dentro gana en Navidad:** la tía tramposa del intercambio pierde el sobre de 5.000 que había en la taza (2hgFyAh9ezk,
+  1,27 M, r 211); la mamá que «te guarda» el dinero del bautizo saca el ticket de cobros («renta de la panza», nIaaeMF4Rk0, 112 mil); la tía de
+  la rifa cobra 200 de envío al ganador (Mm524P3sdoY, r 146). Personajes tipo nuevos para la sección C: **la mamá banco** (guarda tu dinero y te
+  cobra intereses de crianza) y **la tía vendedora** (rifas, catálogo, siempre con un cargo extra).
+- **Contraataque a la tía:** la pregunta incómoda devuelta (jrrYn3YYkKI, 16 s, «etiqueta a tu tía»): el espectador quiere ganar la discusión.
+- **Jerga:** «mi jefa» (mamá), «wey», «uuuy» del mecánico (0eh7HFb0f8U) suenan naturales en México, pero en ALIGN van neutros («mi mamá»).
+  «Pelado» (sin dinero; lkQHBmb-kVI, de España) también se entiende en Latinoamérica.
+- **Humor de «¿y si…?»** (7 cuentas en español, casi todas de España): la regla absurda + el personaje que se cree listo + el castigo visual
+  (el colchón que explota en confeti). Es humor de lógica absurda que viaja sin jerga: bueno para el español neutro (H91).
+
 ### Aprendido en la ronda del 24 dic, noche (25 fichas, **las 25 vistas por Gemini**)
 - **El reloj que salta de hora hace reír solo** (Black Bodoke `EHyXT0stwk8`, **1,4 M**: «en mi casa la cena es hasta las 12, güey»; 9:00, 11:16, 14:00…
   y el estómago lleno de cacahuates en el s 55). La espera de la cena es identificación pura en México; el reloj convierte la espera en progreso.

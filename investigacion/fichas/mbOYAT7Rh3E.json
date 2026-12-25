@@ -1,0 +1,95 @@
+{
+  "id": "mbOYAT7Rh3E",
+  "url": "https://www.youtube.com/shorts/mbOYAT7Rh3E",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "Are Lowe's Christmas Tree Prices Out of Control?! 🎄💀 #comedy #shorts #christmas",
+  "canal": "Pack Plug Play Media",
+  "vistas": 5734,
+  "ratio": 382.3,
+  "duracion_s": 10,
+  "formato": "otro",
+  "nicho": "Humor de consumo y finanzas cotidianas",
+  "hook": {
+    "texto_y_visual_0_3s": "Plano exterior de árboles de Navidad desaliñados en la entrada de una tienda con texto superior 'Lowe's, what are you doing?'",
+    "tecnica": "Incredulidad visual ante un producto decepcionante",
+    "por_que_engancha": "Genera curiosidad inmediata y empatía al ver un artículo de baja calidad a precio elevado."
+  },
+  "segundo_gancho": "El giro de cámara que muestra un árbol aún más esmirriado y caro ($79.98)",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 4,
+      "que_se_ve": "Recorrido por la zona de venta exterior mostrando árboles y sus precios.",
+      "tecnica_visual": "Paneo horizontal rápido de cámara en mano"
+    },
+    {
+      "desde_s": 4,
+      "hasta_s": 8,
+      "que_se_ve": "Comparativa de árboles feos con precios altos y remate humorístico sobre decoraciones.",
+      "tecnica_visual": "Corte dinámico manteniendo el foco en el absurdo del producto"
+    },
+    {
+      "desde_s": 8,
+      "hasta_s": 10,
+      "que_se_ve": "Reacción final de un hombre con cara de incredulidad en plano cerrado.",
+      "tecnica_visual": "Corte seco a plano autorreferencial para cerrar con remate cómico"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 5,
+    "segundos_por_plano_medio": 2,
+    "comentario": "Dinámico y ágil, sincronizado perfectamente con el ritmo de la música y el humor."
+  },
+  "momento_wow": {
+    "segundo": 6,
+    "que_pasa": "Aparece un árbol extremadamente delgado con precio alto seguido de la frase irónica sobre ahorrar en decoraciones."
+  },
+  "cierre": {
+    "tipo": "Remate humorístico de reacción facial",
+    "hace_bucle": false,
+    "cta": "Ninguna"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif gruesa con borde negro y sombra blanca",
+    "animacion": "Aparición instantánea palabra por palabra sincronizada con la voz",
+    "subtitulos": "Dinámicos centrados en la parte superior del encuadre"
+  },
+  "color_y_luz": "Luz natural de día nublado con tonos fríos y realistas en exterior, iluminación interior plana en el plano final.",
+  "camara_y_transiciones": [
+    "Paneo manual fluido",
+    "Cortes directos sin transiciones complejas"
+  ],
+  "efectos": [
+    "Acentos de texto flotante"
+  ],
+  "graficos_y_datos": "Precios reales en carteles de tienda ($59.98, $64.98, $79.98)",
+  "sonido": {
+    "voz": "Locución en off con tono sarcástico e incrédulo",
+    "musica": "Beat instrumental ligero y cómico con tempo rápido",
+    "efectos_sonido": [
+      "Ninguno destacado"
+    ],
+    "mezcla": "Voces y música en primer plano con excelente claridad"
+  },
+  "que_lo_hace_premium": [
+    "Sincronización milimétrica entre el paneo de cámara, el precio mostrado y la música",
+    "Estructura narrativa clara de planteamiento, nudo cómico y reacción final"
+  ],
+  "nota_calidad_visual_1_10": 7,
+  "recetas_remotion": [
+    {
+      "tecnica": "Animación tipográfica de subtítulos palabra por palabra",
+      "como_hacerlo_en_codigo": "Usar useCurrentFrame() y interpolate() para revelar cada palabra de un array de texto basándose en los timestamps del audio."
+    },
+    {
+      "tecnica": "Tarjetas flotantes de precios comparativos con entrada elástica",
+      "como_hacerlo_en_codigo": "Aplicar spring() en Remotion para animar la escala y posición de contenedores estilo etiqueta de precio."
+    }
+  ],
+  "idea_para_ALIGN": "Crear un vídeo animado en Remotion donde se comparen de forma exagerada y humorística los precios de productos absurdos frente a opciones de ahorro inteligente usando gráficas dinámicas.",
+  "mecanismo_humor": "ironía de precio (árbol esmirriado a 79,98 $)",
+  "estilo_visual": "vídeo real con cartel arriba",
+  "jerga": "inglés",
+  "fecha_ficha": "2026-12-25"
+}

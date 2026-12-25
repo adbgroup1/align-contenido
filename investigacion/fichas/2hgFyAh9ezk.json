@@ -1,0 +1,107 @@
+{
+  "id": "2hgFyAh9ezk",
+  "url": "https://www.youtube.com/shorts/2hgFyAh9ezk",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "Mi tía SIEMPRE se quedaba con el mejor regalo… hasta que revisamos su taza 🎁😳",
+  "canal": "Historias Cúbicas",
+  "vistas": 1266169,
+  "ratio": 211,
+  "duracion_s": 16,
+  "formato": "otro",
+  "nicho": "Humor animado / Historias festivas",
+  "hook": {
+    "texto_y_visual_0_3s": "Cartel 'REGLAS DE LA TÍA: MÁX 2 CAMBIOS' mientras la tía intercambia objetos.",
+    "tecnica": "Planteamiento de conflicto inmediato y personaje antagónico.",
+    "por_que_engancha": "Genera expectativa de justicia o karma ante una regla tramposa."
+  },
+  "segundo_gancho": "La niña descubre un sobre con 5.000 dentro de la taza intercambiada.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Tía impone regla de máximo 2 cambios para quedarse con el mejor regalo.",
+      "tecnica_visual": "Texto emergente y encuadre medio de personajes."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 7,
+      "que_se_ve": "Tía realiza los dos cambios acumulando el regalo más grande.",
+      "tecnica_visual": "Cortes rápidos con contadores 'CAMBIO 1/2' y 'CAMBIO 2/2'."
+    },
+    {
+      "desde_s": 7,
+      "hasta_s": 11,
+      "que_se_ve": "La niña revisa la taza y halla un sobre de 5.000; la tía se percata pero no puede cambiar más.",
+      "tecnica_visual": "Primer plano de reacción y revelación de elemento sorpresa."
+    },
+    {
+      "desde_s": 11,
+      "hasta_s": 16,
+      "que_se_ve": "La tía abre la caja gigante y encuentra solo una taza vacía.",
+      "tecnica_visual": "Panorámica vertical rápida y revelación cómica de remate."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 7,
+    "segundos_por_plano_medio": 2.28,
+    "comentario": "Rápido y fluido, alineado con los golpes de voz y giros dramáticos."
+  },
+  "momento_wow": {
+    "segundo": 14,
+    "que_pasa": "La tía abre el regalo gigante esperando un tesoro y solo halla una taza vacía."
+  },
+  "cierre": {
+    "tipo": "Remate cómico / Karma",
+    "hace_bucle": false,
+    "cta": "Ninguno implícito"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif gruesa, estilo cómic con borde grueso e inclinación dinámica.",
+    "animacion": "Pop-up por palabra sincrónico con la voz narradora.",
+    "subtitulos": "Palabra por palabra en la zona inferior con resaltados en amarillo y blanco."
+  },
+  "color_y_luz": "Paleta festiva saturada con tonos cálidos de fondo y contrastes planos en personajes.",
+  "camara_y_transiciones": [
+    "Cortes directos rápidos",
+    "Zoom in de impacto en reacciones",
+    "Movimiento de cámara vertical para mostrar la caja gigante"
+  ],
+  "efectos": [
+    "Bordes gruesos de texto estilo sticker",
+    "Etiquetas de contador emergentes (CAMBIO 1/2)",
+    "Líneas de movimiento y expresiones animadas"
+  ],
+  "graficos_y_datos": "Contador de cambios en esquina superior y sobre con cifra '5 000'.",
+  "sonido": {
+    "voz": "Voz en off narrativa acelerada y expresiva en español.",
+    "musica": "Fondo dinámico y cómico de tempo rápido.",
+    "efectos_sonido": [
+      "Swoosh en apariciones de texto",
+      "Pop al realizar intercambios",
+      "Efecto de sorpresa dramática al revelar el dinero"
+    ],
+    "mezcla": "Voz destacada en primer plano con efectos acentuando momentos clave."
+  },
+  "que_lo_hace_premium": [
+    "Diseño de personajes expresivo y limpio",
+    "Sincronización impecable de subtítulos y efectos sonoros",
+    "Estructura narrativa compacta con giro irónico efectivo"
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Subtítulos estilo Pop-up sincronizados",
+      "como_hacerlo_en_codigo": "Usar `useCurrentFrame()` con `interpolate()` y `spring()` para escalar cada palabra desde 0 a 1 según los timestamps del audio."
+    },
+    {
+      "tecnica": "Contador dinámico 'CAMBIO X/Y'",
+      "como_hacerlo_en_codigo": "Componente absoluto en capa superior animado con `spring()` en eje Y al activarse los eventos clave del video."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar la historia a un dilema financiero: intentar obtener la comisión más alta mediante trampas y terminar perdiendo el interés compuesto por no leer las letras pequeñas.",
+  "mecanismo_humor": "giro + karma (la tramposa se queda con la taza vacía; el dinero estaba dentro)",
+  "estilo_visual": "3D vóxel tipo Roblox/Minecraft con cartel fijo arriba (regla del juego)",
+  "jerga": "«tía», «intercambio»: neutro, natural",
+  "fecha_ficha": "2026-12-25"
+}

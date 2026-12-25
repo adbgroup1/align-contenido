@@ -141,6 +141,35 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 25 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini)
+
+- **H91 · «¿Y si el dinero…?»: una regla nueva del mundo con contador, y el remate es economía de verdad:** un reel de 16–40 s que abre
+  con **una regla absurda escrita en grande** («¿y si el dinero caducara cada domingo?», «te despiertas y todo cuesta 1 $», «en esta ciudad
+  cada palabra cuesta dinero», «¿y si todos fuéramos millonarios?»), un personaje fijo que la vive con **su saldo en un HUD** y **un remate que
+  es un concepto real** (inflación, precios relativos, el colchón que pierde), da más vistas a 24 h y más comentarios por 1.000 que la
+  mediana, porque el espectador quiere ver qué pasa en ese mundo y sale sabiendo algo. Es **el mecanismo de La Calcu var. 2** (W52-05 «¿y si
+  todos empezáramos con 1.000 $?», **1.403 = 5,5×, DESPEGA**) visto a lo grande fuera: **7 cuentas en español en 30 días, r 32–649**, todas
+  de esta noche (G): Y Si La Liamos **r 649** (`emHiRaplU4o`, el colchón explota en confeti, HUD «AHORROS DEL CUÑADO»), Aprende el Porque
+  r 181 (`fidTJuaeyBs`), Capítulo Cero **2 de 2 con r ≥144** (`W8JLFwr0CSc` 1 € por paso; `l_PEenU9tF0` respirar cuesta), Paco La Lia r 126
+  (`KvxTqT196Gs`, el giro: tu sueldo también vale 1 €), Capinomico r 51 **en 16 s** (`nxo65vJojnU`, el pan a 1.000 €), SolamenteTV r 32
+  (`g2-OjBzgDvM`); más las de noches anteriores (Osadaron 2,3 M «todos imprimen dinero», Planeta Hipótesis r 617, MichiNovaa). **Es la
+  variación de H57 que no es «el famoso por segundo»** (quemado) **ni la compra histórica** (quemada): la regla cambia, el HUD se queda.
+  **Probar:** «¿Y si tu dinero caducara cada domingo?» → giro «ya caduca, solo que despacio» con la inflación real (con fuente) y un HUD
+  TACOS QUE COMPRAS 10 → 9; o «Te despiertas y todo cuesta 1 $… tu sueldo también» (precio en horas de trabajo, enlaza con H89). 20–30 s,
+  personaje 2D o La Calcu, no `objetos`. Métrica: vistas a 24 h frente a 255 y a W52-05 (1.403); comentarios por 1.000. RADAR #1.
+- **H92 · El saldo sobre la cabeza: el HUD que revela lo que cada uno tiene de verdad:** un sketch en el que **sobre cada personaje flota su
+  saldo o su patrimonio** (verde/rojo) y la historia lo contradice (el amigo «pelado» tiene 14.000; el primo que presume va en rojo; el papá
+  llega a 0 al pagar el regalo), con cierre de envío a una persona concreta («envíaselo a tu amigo el que siempre está pelado», H70), da más
+  compartidos por 1.000 vistas que la mediana, porque convierte un secreto social (cuánto tiene cada uno) en un dato visible y señala a alguien
+  que el espectador conoce. Fuera (G, 4 cuentas): Zost 35 mil (`lkQHBmb-kVI`), Otherworlds r 104 (`_XhQZ8GBYp8`, el giro emotivo del papá),
+  Amzi r 430 (`CMa2AY6APCI`, el número sobre la cabeza como regla del mundo), SolamenteTV (`g2-OjBzgDvM`, contadores sobre los personajes).
+  **Probar:** «Si en la cena de fin de año se viera el saldo real de cada uno» (patrimonio neto, no sueldo: el que gana más va en rojo por la
+  tarjeta; cifras de ejemplo) o «el amigo que nunca trae cartera», 20–30 s, 2D con burbujas HUD. Métrica: compartidos por 1.000 vistas frente a
+  la mediana. RADAR #2 (variante) y #4.
+- **Refuerzo #4 (Navidad, el dinero dentro del chiste):** Historias Cúbicas **1,27 M (r 211)** en 16 s (`2hgFyAh9ezk`: la tía tramposa del
+  intercambio y el sobre de 5.000 escondido en la taza que despreció) y Black Bodoke otra vez, 112 mil (`nIaaeMF4Rk0`: la mamá que «te guarda»
+  el dinero del bautizo y el wow es su TICKET de cobros). Lo grande de la temporada lleva un billete o un ticket en el remate.
+
 ### Abiertas el 24 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini)
 - **Matiz con evidencia para H84 (no cambia el veredicto, que es de Resultados):** buscado fuera quién hace «la compra o venta histórica contra lo
   que vale hoy» a lo grande. **No lo hace nadie a lo grande: lo hacen 60 canales en 30 días con mediana 1.209 vistas** (55 de 65 por debajo de

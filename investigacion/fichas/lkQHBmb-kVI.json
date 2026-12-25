@@ -1,0 +1,119 @@
+{
+  "id": "lkQHBmb-kVI",
+  "url": "https://www.youtube.com/shorts/lkQHBmb-kVI",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "Si encima de tu amigo «pelado» saliera lo que tiene de verdad 💸 #shorts",
+  "canal": "Zost",
+  "vistas": 34926,
+  "ratio": 8.8,
+  "duracion_s": 51,
+  "formato": "motion sin cara",
+  "nicho": "finanzas personales",
+  "hook": {
+    "texto_y_visual_0_3s": "Pregunta hipotética sobre cuánto dinero tiene cada amigo con avatares y contadores flotantes verdes/rojos",
+    "tecnica": "Curiosidad e identificación social inmediata",
+    "por_que_engancha": "Plantea un dilema cotidiano reconocible sobre amigos que siempre dicen estar sin dinero"
+  },
+  "segundo_gancho": "El amigo que dice estar pelado tiene 14.000€ y va acumulando con los gastos de los demás",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 6,
+      "que_se_ve": "Tres personajes en la calle con contadores monetarios flotando",
+      "tecnica_visual": "Plano general animado 2D con globos de saldo"
+    },
+    {
+      "desde_s": 6,
+      "hasta_s": 17,
+      "que_se_ve": "Álex con chat de WhatsApp diciendo que está pelado pero 14k en verde",
+      "tecnica_visual": "Burbuja de chat emergente sobre personaje"
+    },
+    {
+      "desde_s": 17,
+      "hasta_s": 25,
+      "que_se_ve": "Cena en restaurante, cuenta de chuletón y pago del amigo",
+      "tecnica_visual": "Transición a interior con ticket de gasto detallado"
+    },
+    {
+      "desde_s": 25,
+      "hasta_s": 35,
+      "que_se_ve": "Paso del tiempo, Bizum, regalo de la abuela y consejo bancario",
+      "tecnica_visual": "Time-lapse gráfico con incrementos de saldo"
+    },
+    {
+      "desde_s": 35,
+      "hasta_s": 42,
+      "que_se_ve": "Álex invita a medio chicle y presume en grupo",
+      "tecnica_visual": "Plano de playa al atardecer con chat superpuesto"
+    },
+    {
+      "desde_s": 42,
+      "hasta_s": 51,
+      "que_se_ve": "Revelación de la hucha y moraleja para enviar al amigo",
+      "tecnica_visual": "Hucha rosa con sello de dinero ajeno"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 12,
+    "segundos_por_plano_medio": 4.25,
+    "comentario": "Ritmo ágil impulsado por la narrativa de evolución de saldo y micro-acontecimientos"
+  },
+  "momento_wow": {
+    "segundo": 44,
+    "que_pasa": "Se revela que el personaje 'pelado' en realidad está ahorrando 15.000€ a costa de sus amigos"
+  },
+  "cierre": {
+    "tipo": "Llamada a la acción social y humorística",
+    "hace_bucle": false,
+    "cta": "Envíaselo a tu amigo el que siempre está pelado y que te devuelva la cena"
+  },
+  "tipografia": {
+    "estilo": "Font bold gruesa tipo cartoon con borde negro",
+    "animacion": "Pop-in palabra por palabra con resaltado en verde y rojo según contexto",
+    "subtitulos": "Dinámicos, centrados, estilo short viral moderno"
+  },
+  "color_y_luz": "Paleta vibrante estilo animación 2D con contraste fuerte entre verde (positivo) y rojo (negativo)",
+  "camara_y_transiciones": [
+    "Cortes directos de escenario",
+    "Zooms rápidos a contadores",
+    "Desplazamientos laterales de cámara virtual"
+  ],
+  "efectos": [
+    "Burbujas de chat flotantes",
+    "Contadores numéricos animados con incremento/decremento",
+    "Tickets flotantes"
+  ],
+  "graficos_y_datos": "Contadores flotantes de saldo con colores semánticos, globos de WhatsApp y recibos de restaurante",
+  "sonido": {
+    "voz": "Locución masculina expresiva, dinámica y cercana",
+    "musica": "Beats rítmicos divertidos estilo comedia animada",
+    "efectos_sonido": [
+      "Clicks de interfaz",
+      "Sonidos de caja registradora",
+      "Notificaciones de mensaje"
+    ],
+    "mezcla": "Voces limpias y nítidas sobre música con volumen controlado"
+  },
+  "que_lo_hace_premium": [
+    "Animación de personajes fluida y expresiva estilo cartoon profesional",
+    "Integración perfecta de elementos UI (WhatsApp, tickets, huchas)",
+    "Narrativa financiera con humor muy identificable"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Contador monetario flotante animado",
+      "como_hacerlo_en_codigo": "Usar useSpring de Remotion para interpolar valores numéricos de saldo y cambiar color de fondo dinámicamente entre verde y rojo según el signo."
+    },
+    {
+      "tecnica": "Burbuja de chat flotante sincronizada",
+      "como_hacerlo_en_codigo": "Componer componentes SVG de mensajes de texto con animación de escala inicial usando spring y opacidad controlada por frame."
+    }
+  ],
+  "idea_para_ALIGN": "Crear un video similar en Remotion comparando los gastos hormiga de dos perfiles de amigos usando contadores en tiempo real que se cruzan al final.",
+  "mecanismo_humor": "saldo visible sobre la cabeza + personaje tipo (el amigo «pelado») + giro",
+  "estilo_visual": "2D cartoon con contadores verde/rojo, WhatsApp y tickets",
+  "jerga": "España («pelado» también se entiende en Latam)",
+  "fecha_ficha": "2026-12-25"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "UfdVkb9G6Zw",
+  "url": "https://www.youtube.com/shorts/UfdVkb9G6Zw",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "México sin tacos #countryballs #humor #memes #shorts #2026",
+  "canal": "Mandes lodes 1294 countryballs",
+  "vistas": 103265,
+  "ratio": 4.2,
+  "duracion_s": 16,
+  "formato": "motion sin cara",
+  "nicho": "finanzas personales y entretenimiento con countryballs",
+  "hook": {
+    "texto_y_visual_0_3s": "EE.UU. le pregunta a México si ha visto los tacos que venden en la esquina.",
+    "tecnica": "Curiosidad inmediata y diálogo humorístico entre personajes conocidos (countryballs)",
+    "por_que_engancha": "Introduce un misterio cotidiano absurdo de forma dinámica con expresiones faciales exageradas"
+  },
+  "segundo_gancho": "México desaparece de golpe para ir a comprarlos y EE.UU. se queda esperando frustrado",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 5,
+      "que_se_ve": "EE.UU. y México conversando sobre unos tacos en la esquina con mapa de fondo",
+      "tecnica_visual": "Zoom in sutil, cambio de expresión en los ojos de EE.UU."
+    },
+    {
+      "desde_s": 5,
+      "hasta_s": 9,
+      "que_se_ve": "México se va corriendo y EE.UU. se queda solo gritando",
+      "tecnica_visual": "Desplazamiento rápido de cámara y transición de plano"
+    },
+    {
+      "desde_s": 9,
+      "hasta_s": 12,
+      "que_se_ve": "Pantalla negra con texto de transición 'UNA HORA DESPUÉS'",
+      "tecnica_visual": "Texto con efecto neón/borde blanco y animación pop-up"
+    },
+    {
+      "desde_s": 12,
+      "hasta_s": 16,
+      "que_se_ve": "EE.UU. esperando aburrido hasta que explota de furia",
+      "tecnica_visual": "Efecto de sacudida de pantalla (shake) y explosión de ira"
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 4,
+    "segundos_por_plano_medio": 4,
+    "comentario": "Ritmo ágil impulsado por los diálogos rápidos y los cambios de expresión"
+  },
+  "momento_wow": {
+    "segundo": 12,
+    "que_pasa": "EE.UU. pierde la paciencia tras una hora y explota violentamente de frustración"
+  },
+  "cierre": {
+    "tipo": "clímax cómico sin CTA explícito",
+    "hace_bucle": false,
+    "cta": "ninguno"
+  },
+  "tipografia": {
+    "estilo": "Letras gruesas estilo comic con borde negro y brillo blanco",
+    "animacion": "Aparición instantánea tipo pop-up",
+    "subtitulos": "no usa subtítulos de texto flotante, todo es diálogo hablado"
+  },
+  "color_y_luz": "Colores primarios muy saturados (azul, amarillo, verde) estilo animación web",
+  "camara_y_transiciones": [
+    "Cortes directos",
+    "Zoom in/out programático",
+    "Efecto temblor de cámara (shake)"
+  ],
+  "efectos": [
+    "Sonidos de golpes",
+    "Gritos caricaturescos",
+    "Efectos de transición de texto"
+  ],
+  "graficos_y_datos": "Mapa geográfico estilizado de fondo con división de estados",
+  "sonido": {
+    "voz": "Voces sintetizadas y agudas con efectos de humor",
+    "musica": "Música de fondo estilo comedia o persecución ligera",
+    "efectos_sonido": [
+      "Gritos",
+      "Golpes",
+      "Sonidos de salto"
+    ],
+    "mezcla": "Voces altas y claras sobre efectos de sonido y música de fondo"
+  },
+  "que_lo_hace_premium": [
+    "Animación fluida de expresiones faciales en vectores",
+    "Sincronización perfecta entre audio y reacciones visuales",
+    "Uso de humor visual dinámico"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Temblor de pantalla (Camera Shake) ante un evento de ira",
+      "como_hacerlo_en_codigo": "Usar interpolate y Math.sin para modificar translateX e translateY del contenedor principal según el frame actual."
+    },
+    {
+      "tecnica": "Texto de transición con borde grueso y sombra difusa",
+      "como_hacerlo_en_codigo": "Aplicar propiedades CSS de text-shadow múltiples y WebkitTextStroke sobre un componente de texto animado con spring."
+    }
+  ],
+  "idea_para_ALIGN": "Crear una comparativa animada de finanzas donde dos countryballs discuten sobre ahorrar vs gastar en tacos con gráficos flotantes en código.",
+  "mecanismo_humor": "estereotipo de país + lógica absurda",
+  "estilo_visual": "countryballs",
+  "jerga": "sin jerga",
+  "fecha_ficha": "2026-12-25"
+}

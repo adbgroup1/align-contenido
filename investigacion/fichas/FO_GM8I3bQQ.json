@@ -1,0 +1,132 @@
+{
+  "duracion_s": 72,
+  "formato": "otro",
+  "nicho": "Entretenimiento / Parodia 3D / Gaming",
+  "hook": {
+    "texto_y_visual_0_3s": "Helado mágico congelando y destruyendo una consola PS5 Pro.",
+    "tecnica": "Desastre visual inmediato y caos",
+    "por_que_engancha": "Genera impacto visual instantáneo y curiosidad por el origen del poder."
+  },
+  "segundo_gancho": "La comparación cómica entre la consola nueva del aguacate y la antigua del niño coco.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "El personaje coco accidentalmente congela la consola con helado mágico.",
+      "tecnica_visual": "Plano detalle con efecto de vapor y partículas 3D."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 7,
+      "que_se_ve": "El aguacate presume su PS5 Pro en una transmisión en vivo.",
+      "tecnica_visual": "Plano medio con animación de smartphone y luz de aro."
+    },
+    {
+      "desde_s": 7,
+      "hasta_s": 14,
+      "que_se_ve": "El niño recibe una Nintendo 64 retro de su padre.",
+      "tecnica_visual": "Plano conjunto con expresividad facial exagerada."
+    },
+    {
+      "desde_s": 14,
+      "hasta_s": 24,
+      "que_se_ve": "El aguacate se burla en directo y el niño coco se enfurece liberando hielo.",
+      "tecnica_visual": "Acercamiento rápido de cámara y aura de vapor mágico."
+    },
+    {
+      "desde_s": 24,
+      "hasta_s": 35,
+      "que_se_ve": "El niño destruye la PS5 del aguacate convirtiéndola en helado.",
+      "tecnica_visual": "Efecto de transformación de superficie."
+    },
+    {
+      "desde_s": 35,
+      "hasta_s": 44,
+      "que_se_ve": "El niño prueba el helado y congela objetos navideños de la casa.",
+      "tecnica_visual": "Montaje rápido de acciones con congelamiento instantáneo."
+    },
+    {
+      "desde_s": 44,
+      "hasta_s": 53,
+      "que_se_ve": "Llora sobre la consola vieja y la transforma en una PS5 Pro con GTA 6.",
+      "tecnica_visual": "Efecto de revelación con humo blanco y brillo."
+    },
+    {
+      "desde_s": 53,
+      "hasta_s": 72,
+      "que_se_ve": "El padre revela su secreto y planean congelar un banco juntos.",
+      "tecnica_visual": "Transición de plano interior a vista exterior del banco."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 32,
+    "segundos_por_plano_medio": 2.25,
+    "comentario": "Ritmo rápido de narrativa corta con cambios constantes de plano según las reacciones emocionales."
+  },
+  "momento_wow": {
+    "segundo": 52,
+    "que_pasa": "La consola antigua se limpia del helado congelado y se transforma milagrosamente en una PS5 Pro."
+  },
+  "cierre": {
+    "tipo": "Cliffhanger",
+    "hace_bucle": false,
+    "cta": "Llamado a ver la Parte 2"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif gruesa con borde negro y sombra",
+    "animacion": "Aparición palabra por palabra sincronizada con la voz",
+    "subtitulos": "Subtítulos dinámicos de colores vibrantes en la zona inferior-media"
+  },
+  "color_y_luz": "Iluminación cálida navideña contrastada con tonos fríos y brillantes del efecto congelado.",
+  "camara_y_transiciones": [
+    "Zooms rápidos hacia los rostros",
+    "Planos contraplano picados y contrapicados",
+    "Cortes secos entre reacciones"
+  ],
+  "efectos": [
+    "Simulación de fluidos y helado derretido",
+    "Partículas de hielo y vapor de congelación",
+    "Glow mágico en elementos transformados"
+  ],
+  "graficos_y_datos": "Watermark del canal y subtítulos dinámicos estilizados.",
+  "sonido": {
+    "voz": "Doblaje de voz en español expresivo con tonos de parodia",
+    "musica": "Pista orquestal dramática de estilo cinemático y navideño",
+    "efectos_sonido": [
+      "Vapor de hielo",
+      "Llanto dramático",
+      "Crujido de congelamiento",
+      "Notificaciones de celular"
+    ],
+    "mezcla": "Voces principales prominentes con efectos de sonido destacados sobre la música"
+  },
+  "que_lo_hace_premium": [
+    "Render 3D de alta calidad estilo película de animación",
+    "Expresiones faciales y acting detallado",
+    "Simulación de física de fluidos y partículas cuidada"
+  ],
+  "nota_calidad_visual_1_10": 9.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Subtítulos emergentes dinámicos (Pop-in Word by Word)",
+      "como_hacerlo_en_codigo": "Usar `useCurrentFrame` con `spring()` en Remotion para animar la escala de 0.8 a 1.0 por cada palabra según timestamps de audio."
+    },
+    {
+      "tecnica": "Transición de congelamiento/humo",
+      "como_hacerlo_en_codigo": "Crear una superposición de partículas SVG animadas con `interpolate()` en opacidad y desfoque CSS (`filter: blur()`)."
+    }
+  ],
+  "idea_para_ALIGN": "Crear un cortometraje animado en Remotion donde un personaje congela sus gastos hormiga para ver cómo su cuenta bancaria se transforma mágicamente en un fondo de inversión.",
+  "id": "FO_GM8I3bQQ",
+  "url": "https://www.youtube.com/shorts/FO_GM8I3bQQ",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "COCARDITO volvió helado la PS5 Pro de su primo en Navidad 🎄 PARTE 1",
+  "canal": "NovatoGTA",
+  "vistas": 67386,
+  "ratio": 2.2,
+  "mecanismo_humor": "envidia entre primos + objeto mágico (frutinovela de consola)",
+  "estilo_visual": "3D frutas con cara (frutinovela)",
+  "jerga": "latino neutro",
+  "fecha_ficha": "2026-12-25"
+}

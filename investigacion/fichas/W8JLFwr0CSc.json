@@ -1,0 +1,120 @@
+{
+  "id": "W8JLFwr0CSc",
+  "url": "https://www.youtube.com/shorts/W8JLFwr0CSc",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "¿Y si te pagaran 1 € por cada paso que das? 🚶💶",
+  "canal": "Capitulo Cero",
+  "vistas": 29678,
+  "ratio": 147.7,
+  "duracion_s": 42,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas personales y humor",
+  "hook": {
+    "texto_y_visual_0_3s": "Pregunta hipotética ('¿Qué pasaría si ganaras 1€ por paso?') con contador de saldo sumando rápido en pantalla.",
+    "tecnica": "Premisa contrafactual + Contador visual en tiempo real",
+    "por_que_engancha": "Genera curiosidad inmediata sobre una fantasía de dinero fácil y gamificado."
+  },
+  "segundo_gancho": "Giro humorístico a los 4s introduciendo a la Agencia Tributaria persiguiéndole.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Personaje camina por la calle y el contador de saldo aumenta por paso.",
+      "tecnica_visual": "UI flotante en pecho con animación de conteo numérico."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 9,
+      "que_se_ve": "Hacienda lo persigue y cae exhausta mientras él acumula 20.000€.",
+      "tecnica_visual": "Desplazamiento horizontal rápido y partículas de monedas."
+    },
+    {
+      "desde_s": 9,
+      "hasta_s": 18,
+      "que_se_ve": "Compra mansión/Ferrari y camina en rutinas diarias (baño, ducha, comida).",
+      "tecnica_visual": "Cortes rápidos entre diferentes fondos y situaciones."
+    },
+    {
+      "desde_s": 18,
+      "hasta_s": 25,
+      "que_se_ve": "Madre perpleja en el sofá; descubre que estar sentado le resta dinero.",
+      "tecnica_visual": "Iconografía de penalización (-1€/s) en rojo y sweat drops."
+    },
+    {
+      "desde_s": 25,
+      "hasta_s": 32,
+      "que_se_ve": "Camina dormido, sueña con caminar y aparece en la hierba como Pokémon.",
+      "tecnica_visual": "Filtro nocturno, bocadillo de pensamiento y Pokeball flotante."
+    },
+    {
+      "desde_s": 32,
+      "hasta_s": 42,
+      "que_se_ve": "Llega a 1.000.000€, muestra piernas hipertrofiadas y ojos mareados. Pregunta final.",
+      "tecnica_visual": "Transformación de sprite (piernas enormes) e iluminación dorada."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 14,
+    "segundos_por_plano_medio": 3,
+    "comentario": "Ritmo ágil y constante con transiciones continuas para sostener la retención."
+  },
+  "momento_wow": {
+    "segundo": 33,
+    "que_pasa": "Revelación del personaje con piernas gigantes de Hulk y la cifra final de 1.000.000€."
+  },
+  "cierre": {
+    "tipo": "Pregunta abierta a la audiencia",
+    "hace_bucle": false,
+    "cta": "¿Tú aceptarías o mandarías todo a tomar por culo?"
+  },
+  "tipografia": {
+    "estilo": "Sans-serif bold de alto impacto con bordes negros.",
+    "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+    "subtitulos": "Caja de texto oscura semitransparente centrada abajo con resaltado amarillo."
+  },
+  "color_y_luz": "Paleta saturada estilo dibujo 2D (vectorial flat), con efectos de resplandor dorado para el dinero.",
+  "camara_y_transiciones": [
+    "Wipe lateral rápido",
+    "Zoom in punzante",
+    "Pan horizontal continuo"
+  ],
+  "efectos": [
+    "Partículas de monedas cayendo",
+    "Icono de alerta/exclamación Pop-up",
+    "Líneas de movimiento/velocidad"
+  ],
+  "graficos_y_datos": "UI estilo videojuego integrada al personaje con contador de pasos/saldo cambiante.",
+  "sonido": {
+    "voz": "Voz en español dinámica, expresiva y acelerada.",
+    "musica": "Fondo instrumental alegre y enérgico de ritmo constante.",
+    "efectos_sonido": [
+      "Ding de caja registradora / moneda",
+      "Swoosh de transición",
+      "Pop de texto",
+      "Sonido de alerta"
+    ],
+    "mezcla": "Voz prominente al frente con FX audibles pero secundarios."
+  },
+  "que_lo_hace_premium": [
+    "Sincronización impecable de animación 2D con la narrativa.",
+    "Uso inteligente del UI gamificado adjunto al personaje.",
+    "Narrativa hiperbólica altamente entretenida."
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Contador dinámico de saldo",
+      "como_hacerlo_en_codigo": "Utilizar interpolate() de Remotion mapeando frames de entrada a valores numéricos y dar formato con Intl.NumberFormat."
+    },
+    {
+      "tecnica": "UI Flotante vinculada al personaje",
+      "como_hacerlo_en_codigo": "Posicionar un div absoluto sobre el avatar usando transform: translateY() impulsado por una función Math.sin(frame) para simular el rebote al caminar."
+    }
+  ],
+  "idea_para_ALIGN": "Crear una animación similar que responda a '¿Qué pasaría si ganaras el interés compuesto de 1€ invertido a los 18 años?' con contador en tiempo real y metamorfosis visual del personaje al envejecer rico.",
+  "mecanismo_humor": "regla del mundo cambiada + escalada (Hacienda le persigue, piernas de Hulk)",
+  "estilo_visual": "2D/3D con contador de saldo arriba",
+  "jerga": "España; mecanismo neutro",
+  "fecha_ficha": "2026-12-25"
+}

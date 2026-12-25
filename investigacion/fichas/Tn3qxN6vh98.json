@@ -1,0 +1,137 @@
+{
+  "id": "Tn3qxN6vh98",
+  "url": "https://www.youtube.com/shorts/Tn3qxN6vh98",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "Cuando tu tía te regala medias 🧦",
+  "canal": "Y Si Fueras…",
+  "vistas": 31030,
+  "ratio": 12,
+  "duracion_s": 40,
+  "formato": "motion sin cara",
+  "nicho": "Humor / Animación 2D",
+  "hook": {
+    "texto_y_visual_0_3s": "Una tía entrega un enorme regalo navideño mientras la mente del joven desea unos audífonos.",
+    "tecnica": "Expectativa vs. Realidad",
+    "por_que_engancha": "Apela a una experiencia universal e identificable de recibir un mal regalo en Navidad."
+  },
+  "segundo_gancho": "Apertura del regalo y revelación de que son medias por tercer año consecutivo.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Tía entregando regalo gigante a su sobrino.",
+      "tecnica_visual": "Plano medio con personajes 2D ilustrados."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 6,
+      "que_se_ve": "Vista dentro de la cabeza (cerebro) deseando audífonos.",
+      "tecnica_visual": "Transición a espacio mental con bocadillo de pensamiento."
+    },
+    {
+      "desde_s": 6,
+      "hasta_s": 11,
+      "que_se_ve": "El chico rompe la envoltura y saca una media navideña.",
+      "tecnica_visual": "Animación de confeti/papel rompiéndose y zoom al regalo."
+    },
+    {
+      "desde_s": 11,
+      "hasta_s": 14,
+      "que_se_ve": "El cerebro recuerda los años anteriores viendo un cajón repleto de medias.",
+      "tecnica_visual": "Corte rápido a plano de cajón 2024-2025."
+    },
+    {
+      "desde_s": 14,
+      "hasta_s": 18,
+      "que_se_ve": "La tía pregunta si le gustó; el cerebro ordena fingir alegría.",
+      "tecnica_visual": "Alternancia de planos mente/realidad."
+    },
+    {
+      "desde_s": 18,
+      "hasta_s": 24,
+      "que_se_ve": "El chico sonríe exageradamente y el cerebro le pide bajar la intensidad.",
+      "tecnica_visual": "Animación de expresión facial extrema."
+    },
+    {
+      "desde_s": 25,
+      "hasta_s": 30,
+      "que_se_ve": "La tía se alegra y saca 3 pares más de la cartera.",
+      "tecnica_visual": "Efecto de sonido de revelación 'Ta-da' y gráfica de medias."
+    },
+    {
+      "desde_s": 30,
+      "hasta_s": 34,
+      "que_se_ve": "El cerebro se rinde y se añade la tanda 2026 al cajón.",
+      "tecnica_visual": "Animación del cajón llenándose aún más."
+    },
+    {
+      "desde_s": 35,
+      "hasta_s": 40,
+      "que_se_ve": "El cerebro hace la pregunta final a la audiencia.",
+      "tecnica_visual": "Iconos flotantes alrededor del cerebro y texto CTA."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 12,
+    "segundos_por_plano_medio": 3.3,
+    "comentario": "Dinámico con alternancia constante entre la escena exterior y el plano interno del cerebro."
+  },
+  "momento_wow": {
+    "segundo": 28,
+    "que_pasa": "La tía regala tres pares adicionales por la sobreactuación del sobrino."
+  },
+  "cierre": {
+    "tipo": "Pregunta de interacción",
+    "hace_bucle": false,
+    "cta": "¿Cuál fue el peor regalo que te dieron en Navidad? Escríbelo en los comentarios."
+  },
+  "tipografia": {
+    "estilo": "Rounded sans-serif moderna, blanca con borde negro.",
+    "animacion": "Aparición texto a texto sincronizada con la voz.",
+    "subtitulos": "Destacados en la parte central e inferior."
+  },
+  "color_y_luz": "Paleta festiva saturada con tonos rojos, verdes, morados y rosados.",
+  "camara_y_transiciones": [
+    "Cortes directos entre mente y plano exterior",
+    "Zoom de cámara para enfatizar expresiones"
+  ],
+  "efectos": [
+    "Partículas de papel de regalo",
+    "Bocadillos de pensamiento animados",
+    "Brillos de aprobación"
+  ],
+  "graficos_y_datos": "Ilustraciones 2D estilo cartoon vectorial.",
+  "sonido": {
+    "voz": "Doblaje actuado en español con voz narrativa del cerebro y personajes.",
+    "musica": "Fondo instrumental navideño sutil.",
+    "efectos_sonido": [
+      "Papel rasgándose",
+      "Efecto de desilusión (wah wah)",
+      "Golpe dramático (paf)",
+      "Fanfarria (ta-dá)"
+    ],
+    "mezcla": "Voz prominente con efectos puntuales marcando el humor."
+  },
+  "que_lo_hace_premium": [
+    "Narrativa split de realidad vs. mente",
+    "Expresiones faciales y timing cómico bien coordinado",
+    "Diseño de sonido detallado"
+  ],
+  "nota_calidad_visual_1_10": 8.5,
+  "recetas_remotion": [
+    {
+      "tecnica": "Alternancia de vista ocular / cerebro",
+      "como_hacerlo_en_codigo": "Usar un estado global o renderizado condicional basado en frames con `<Sequence>` para conmutar componentes `<RealidadView />` y `<MenteView />`."
+    },
+    {
+      "tecnica": "Bocadillo de pensamiento animado",
+      "como_hacerlo_en_codigo": "Aplicar `spring()` a la propiedad `transform: scale()` del contenedor SVG para aparición elástica."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el concepto de 'Expectativa vs Realidad' a las finanzas: la mente esperando recibir un bono navideño o dividendos grandes y la realidad recibiendo un descuento minúsculo.",
+  "mecanismo_humor": "expectativa contra realidad + escalada (te regala 3 pares más)",
+  "estilo_visual": "2D cartoon con burbuja de pensamiento",
+  "jerga": "neutro",
+  "fecha_ficha": "2026-12-25"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "yyYgT09QaXc",
+  "url": "https://www.youtube.com/shorts/yyYgT09QaXc",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "Cereza rompió el adorno… ¿dirá la verdad? | Frutinovela #Shorts",
+  "canal": "Frutinovela",
+  "vistas": 5456,
+  "ratio": 62,
+  "duracion_s": 41,
+  "formato": "motion sin cara",
+  "nicho": "educación moral infantil / animación de moralejas",
+  "hook": {
+    "texto_y_visual_0_3s": "Tres personajes animados antropomórficos (cereza, uva, mango) junto a un árbol de Navidad navideño; la cereza lanza una bola brillante de Navidad.",
+    "tecnica": "Acción inmediata y contraste emocional sorpresivo.",
+    "por_que_engancha": "Genera curiosidad instantánea al ver un acto travieso en un entorno festivo muy atractivo."
+  },
+  "segundo_gancho": "La bola de Navidad cae y se rompe estrepitosamente, provocando tensión inmediata sobre quién fue el culpable.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Personajes sonrientes posando frente a un árbol de navidad; una cereza lanza la esfera dorada.",
+      "tecnica_visual": "Plano medio con iluminación cálida navideña y bokeh de luces."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 15,
+      "que_se_ve": "La esfera cae al suelo y se rompe en pedazos. La cereza se aterra con las manos en la boca.",
+      "tecnica_visual": "Zoom in dramático a la cara de la cereza con expresiones faciales hiperrealistas."
+    },
+    {
+      "desde_s": 15,
+      "hasta_s": 30,
+      "que_se_ve": "Discusión entre los personajes; la cereza acusa a la uva señalándola con enojo.",
+      "tecnica_visual": "Cambios rápidos de plano con expresiones de tristeza y llanto en la uva."
+    },
+    {
+      "desde_s": 30,
+      "hasta_s": 41,
+      "que_se_ve": "La uva confiesa con lágrimas y manos juntas pidiendo perdón con honestidad.",
+      "tecnica_visual": "Primer plano emotivo con iluminación suave de fondo y música reflexiva."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 8,
+    "segundos_por_plano_medio": 5,
+    "comentario": "Ritmo narrativo pausado pero con cambios marcados por los giros dramáticos de la historia."
+  },
+  "momento_wow": {
+    "segundo": 3,
+    "que_pasa": "La esfera dorada cae y explota en pequeños fragmentos brillantes con sonido crujiente."
+  },
+  "cierre": {
+    "tipo": "moraleja final con reflexión emocional",
+    "hace_bucle": false,
+    "cta": "ninguna explícita"
+  },
+  "tipografia": {
+    "estilo": "sin texto en pantalla",
+    "animacion": "ninguna",
+    "subtitulos": "ninguno"
+  },
+  "color_y_luz": "Paleta cálida y festiva dominada por rojos, dorados y luces navideñas difuminadas.",
+  "camara_y_transiciones": [
+    "Cortes directos",
+    "Zoom in dramático",
+    "Paneos cortos entre personajes"
+  ],
+  "efectos": [
+    "Brillos estelares",
+    "Partículas doradas al romperse la esfera",
+    "Lágrimas brillantes en los personajes"
+  ],
+  "graficos_y_datos": "ninguno",
+  "sonido": {
+    "voz": "Narración doblada con voces interpretativas y emotivas.",
+    "musica": "Fondo musical navideño orquestal y melancólico.",
+    "efectos_sonido": [
+      "Lanzamiento",
+      "Cristal rompiéndose",
+      "Sollozos"
+    ],
+    "mezcla": "Voces claras sobre música y efectos de sonido muy realistas."
+  },
+  "que_lo_hace_premium": [
+    "Modelado 3D de personajes con texturas hiperrealistas",
+    "Expresiones faciales y lágrimas de calidad cinematográfica",
+    "Iluminación volumétrica navideña muy detallada"
+  ],
+  "nota_calidad_visual_1_10": 10,
+  "recetas_remotion": [
+    {
+      "tecnica": "Animación de partículas de cristales rotos al chocar",
+      "como_hacerlo_en_codigo": "Usar componentes de React con canvas o librerías de partículas (ej. react-tsparticles) para simular la explosión de fragmentos dorados con física básica."
+    },
+    {
+      "tecnica": "Transición de zoom dramático focalizado en la expresión",
+      "como_hacerlo_en_codigo": "Animar la propiedad `transform: scale()` y `transformOrigin` usando interpolaciones de Remotion (`interpolate`) basadas en el tiempo de la escena."
+    }
+  ],
+  "idea_para_ALIGN": "Crear una mini animación en Remotion donde un personaje financiero comete un error con su presupuesto y debe aprender a admitirlo para solucionar sus deudas.",
+  "mecanismo_humor": "culpa y moraleja (frutinovela)",
+  "estilo_visual": "3D frutas con cara, calidad alta",
+  "jerga": "neutro",
+  "fecha_ficha": "2026-12-25"
+}

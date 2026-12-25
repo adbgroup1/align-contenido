@@ -1,0 +1,113 @@
+{
+  "id": "_XhQZ8GBYp8",
+  "url": "https://www.youtube.com/shorts/_XhQZ8GBYp8",
+  "fuente": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "titulo": "What If Everyone Could See How Much Money You Have? #shorts",
+  "canal": "Otherworlds Stories",
+  "vistas": 8404,
+  "ratio": 103.8,
+  "duracion_s": 41,
+  "formato": "motion sin cara",
+  "nicho": "finanzas personales y emotivas",
+  "hook": {
+    "texto_y_visual_0_3s": "Pregunta existencial sobre ver el dinero de los demás flotando sobre sus cabezas con avatares 3D.",
+    "tecnica": "Curiosidad inmediata y concepto high-concept fantástico.",
+    "por_que_engancha": "Plantea un mundo alternativo que apela al morbo y a la curiosidad social."
+  },
+  "segundo_gancho": "La revelación de que el padre siempre tiene muy poco dinero ($10 o menos), lo que rompe las expectativas.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Personaje principal en la calle con avatares alrededor mostrando cifras de dinero sobre su cabeza.",
+      "tecnica_visual": "Cámara cenital en movimiento y render 3D estilo Roblox."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 12,
+      "que_se_ve": "Desfile de personajes secundarios (alcalde, mejor amigo, papá) con sus respectivos contadores flotantes.",
+      "tecnica_visual": "Planes medios frontales con zoom in gradual."
+    },
+    {
+      "desde_s": 12,
+      "hasta_s": 25,
+      "que_se_ve": "Escena de la escuela con burlas y la posterior fiesta de cumpleaños donde recibe las zapatillas deseadas.",
+      "tecnica_visual": "Transiciones de corte rápido y animación de números decreciendo en tiempo real."
+    },
+    {
+      "desde_s": 25,
+      "hasta_s": 34,
+      "que_se_ve": "El protagonista observa cómo el saldo del padre baja a cero por cada gasto realizado para él.",
+      "tecnica_visual": "Primer plano del personaje con expresión de tristeza y lágrimas estilizadas."
+    },
+    {
+      "desde_s": 34,
+      "hasta_s": 41,
+      "que_se_ve": "El hijo devuelve el dinero y el saldo del padre sube por primera vez a $50.",
+      "tecnica_visual": "Animación festiva con partículas de estrella y texto en verde brillante."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 14,
+    "segundos_por_plano_medio": 2.9,
+    "comentario": "Ritmo dinámico guiado por la progresión narrativa y la aparición de nuevos datos financieros."
+  },
+  "momento_wow": {
+    "segundo": 23,
+    "que_pasa": "El saldo del padre cae drásticamente hasta $0 justo cuando el hijo abre su regalo de cumpleaños."
+  },
+  "cierre": {
+    "tipo": "emocional y resolutivo",
+    "hace_bucle": false,
+    "cta": "ninguna explícita, se centra en la moraleja"
+  },
+  "tipografia": {
+    "estilo": "sans-serif gruesa estilo arcade/Roblox",
+    "animacion": "pop-in con ligera escala y flotación",
+    "subtitulos": "palabra por palabra con resaltado en amarillo"
+  },
+  "color_y_luz": "Tonos pastel suaves en entornos urbanos y hogareños con iluminación cálida.",
+  "camara_y_transiciones": [
+    "Cortes directos al ritmo del voiceover",
+    "Zooms sutiles de aproximación",
+    "Paneos laterales cortos"
+  ],
+  "efectos": [
+    "Contadores numéricos animados con cambio de color (rojo/verde)",
+    "Lágrimas 3D",
+    "Partículas de estallido al subir saldo"
+  ],
+  "graficos_y_datos": "Burbujas flotantes estilo HUD de videojuego con iconos minimalistas (autobús, gafas, camisa) y montos en dólares.",
+  "sonido": {
+    "voz": "narración masculina cálida, expresiva y pausada",
+    "musica": "piano emotivo y nostálgico que evoluciona a esperanzador",
+    "efectos_sonido": [
+      "whooshes en transiciones",
+      "campanillas de caja registradora o incremento",
+      "sonidos de interfaz"
+    ],
+    "mezcla": "voces nítidas al frente, música a volumen medio-bajo"
+  },
+  "que_lo_hace_premium": [
+    "Estética 3D unificada y limpia estilo Roblox",
+    "Narrativa emocional muy bien integrada con mecánicas visuales de finanzas",
+    "Sincronización perfecta entre los cambios de números y la historia"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Contadores flotantes sobre personajes 3D",
+      "como_hacerlo_en_codigo": "Usar @react-three/fiber para renderizar avatares y posicionar componentes HTML flotantes usando Html de drei sincronizados con la posición 3D de la cabeza."
+    },
+    {
+      "tecnica": "Subtítulos dinámicos con resaltado de palabras",
+      "como_hacerlo_en_codigo": "Mapear un array de palabras con timestamps usando useCurrentFrame() para cambiar el color de texto activo a amarillo con una animación de escala spring."
+    }
+  ],
+  "idea_para_ALIGN": "Crear un vídeo donde los gastos hormiga de diferentes perfiles de amigos se visualicen como barras de energía o contadores que se vacían en tiempo real.",
+  "mecanismo_humor": "saldo visible sobre la cabeza + giro emotivo (el papá a $0 al pagar el regalo)",
+  "estilo_visual": "3D estilo Roblox con burbujas HUD flotantes",
+  "jerga": "inglés",
+  "fecha_ficha": "2026-12-25"
+}
