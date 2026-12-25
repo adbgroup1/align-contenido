@@ -1,0 +1,95 @@
+{
+ "id": "oc9P0wOxxAM",
+ "url": "https://www.youtube.com/shorts/oc9P0wOxxAM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Cómo cobrarle a tu amigo que se hace pendejo y no te paga 👊💸 #Shorts",
+ "canal": "Tutoriales Muy Necesarios",
+ "vistas": 1469,
+ "ratio": 61.2,
+ "duracion_s": 136,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Cómo cobrarle a tu amigo que se hace pendejo",
+  "tecnica": "Problema universal con lenguaje coloquial",
+  "por_que_engancha": "Identifica un dolor común (deudas entre amigos) con un tono directo y humorístico que genera curiosidad inmediata."
+ },
+ "segundo_gancho": "El uso de 'respaldo científico' falso para validar una táctica absurda.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 13,
+   "que_se_ve": "Dos personajes low-poly interactuando en un entorno minimalista.",
+   "tecnica_visual": "Animación 3D estilo low-poly con movimientos robóticos intencionales."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 55,
+   "que_se_ve": "Pasos numerados con elementos visuales (calendario, nube de pensamiento, arbusto).",
+   "tecnica_visual": "Uso de iconos flotantes y texto cinético sobre el plano principal."
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 136,
+   "que_se_ve": "Resumen de pasos y cierre con llamado a la acción.",
+   "tecnica_visual": "Interfaz de checklist interactiva que se marca en pantalla."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4.5,
+  "comentario": "Ritmo constante que se acelera mediante el uso de subtítulos dinámicos y cambios de escala."
+ },
+ "momento_wow": {
+  "segundo": 50,
+  "que_pasa": "El personaje se disfraza de arbusto de forma literal y absurda, rompiendo la expectativa del espectador."
+ },
+ "cierre": {
+  "tipo": "CTA de comunidad",
+  "hace_bucle": true,
+  "cta": "Etiqueta a ese amigo que te debe y pide otro tema en comentarios."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, alta legibilidad, colores contrastantes (amarillo/blanco).",
+  "animacion": "Aparición tipo 'pop-in' sincronizada con la voz.",
+  "subtitulos": "Estilo karaoke, resaltando palabras clave en color."
+ },
+ "color_y_luz": "Paleta de colores planos, saturados, con iluminación global suave sin sombras complejas.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in sutil para enfatizar puntos clave"
+ ],
+ "efectos": [
+  "Sonidos de interfaz (clics)",
+  "Efectos de sonido de 'pop' al aparecer texto",
+  "Ruido de riego"
+ ],
+ "graficos_y_datos": "Uso de elementos UI (checklist, barras de porcentaje) que simulan un videojuego.",
+ "sonido": {
+  "voz": "Narración en off con tono irónico y autoritario.",
+  "musica": "Lo-fi beat rítmico, minimalista, que no compite con la voz.",
+  "efectos_sonido": [
+   "Sonidos de UI",
+   "Efectos de ambiente"
+  ],
+  "mezcla": "Voz clara y centrada, música en segundo plano con ducking automático."
+ },
+ "que_lo_hace_premium": [
+  "Estética visual consistente y única",
+  "Humor absurdo bien ejecutado",
+  "Estructura de tutorial gamificada"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto cinético con resaltado",
+   "como_hacerlo_en_codigo": "Usar 'interpolate' para cambiar el color de las palabras clave según el tiempo del audio."
+  },
+  {
+   "tecnica": "Checklist animado",
+   "como_hacerlo_en_codigo": "Crear un componente con 'Spring' para la animación de entrada de cada ítem y el icono de check."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta estética de 'tutorial de videojuego' para explicar conceptos financieros complejos (ej. interés compuesto) de forma simplificada."
+}
