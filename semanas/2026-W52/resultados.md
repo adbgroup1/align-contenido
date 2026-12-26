@@ -1,5 +1,20 @@
 # Resultados 2026-W52 (Instagram Reels, Metricool; hora de publicación en México)
 
+## Medida 26 dic 2026 (10:00 Madrid)
+| Pieza | Publicado (MX) | Edad | Vistas | Alcance | Likes | Com. | Guard. | Compart. | Tiempo medio s | % pasa 3 s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| W52-13 Marvel (H84) | 21 dic 20:00 | ≈4,4 d | 1.628 | 1.177 | 18 | 1 | 3 | 0 | 15,6 | 64,0 |
+| W52-05 La Calcu var. 2 (H57) | 22 dic 19:30 | ≈3,4 d | 1.405 | 1.177 | 27 | 1 | 2 | 0 | 20,3 | 75,0 |
+| W51-09 GTA/Calcu | 20 dic 13:30 | ≈5,6 d | 1.310 | 1.068 | 13 | 1 | 1 | 0 | 13,2 | 68,1 |
+| W52-14 canción 1994 | 23 dic 19:30 | ≈2,4 d | 729 | 553 | 8 | 1 | 0 | 0 | 16,3 | 68,1 |
+| W52-08 «0,5 % o 10.000 $» (H75 var. 1) | 25 dic 19:30 | ≈0,6 d | 241 | 194 | 1 | 1 | 0 | 0 | 15,9 | 63,0 |
+| W52-15 jitomate | 24 dic 19:30 | ≈1,6 d | 178 | 155 | 2 | 1 | 0 | 0 | 8,5 | 66,2 |
+| W51-08 montaña rusa 3D | 23 dic 13:30 | ≈2,8 d | 171 | 150 | 0 | 1 | 1 | 0 | 13,9 | 69,7 |
+| W52-09 12 días de Navidad | 24 dic 13:30 | ≈1,7 d | 162 | 137 | 1 | 1 | 1 | 0 | 14,0 | 71,7 |
+| (resto sin cambios: W52-02 658, W52-01 376, W51-05 207, cofres 150, W51-13 149, Lee Majors 142, W52-03 136, W51-10 113, W51-07 39, W51-03 19) | | | | | | | | | | |
+
+- Mediana fija 255. Nadie >5× nuevo. Canción 2,86×; 3D 0,67×; jitomate 0,70×; 12 días 0,64×; W52-08 0,95× a 0,6 d. YouTube por vídeo y seguidores ganados: sin dato.
+
 ## Medida 25 dic 2026 (10:00 Madrid)
 | Pieza | Publicado (MX) | Edad | Vistas | Alcance | Likes | Com. | Guard. | Compart. | Tiempo medio s | % pasa 3 s |
 |---|---|---|---|---|---|---|---|---|---|---|
