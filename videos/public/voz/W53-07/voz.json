@@ -1,0 +1,576 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "JddqVF50ZSIR7SRbJE6u",
+ "reparto": null,
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Solo puedes abrir una de estas tres cajas.",
+   "archivo": "hook.mp3",
+   "segundos": 2.429388,
+   "palabras": [
+    {
+     "t": "Solo",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "puedes",
+     "inicio": 0.286,
+     "fin": 0.56
+    },
+    {
+     "t": "abrir",
+     "inicio": 0.613,
+     "fin": 0.88
+    },
+    {
+     "t": "una",
+     "inicio": 0.96,
+     "fin": 1.2
+    },
+    {
+     "t": "de",
+     "inicio": 1.227,
+     "fin": 1.28
+    },
+    {
+     "t": "estas",
+     "inicio": 1.333,
+     "fin": 1.6
+    },
+    {
+     "t": "tres",
+     "inicio": 1.632,
+     "fin": 1.76
+    },
+    {
+     "t": "cajas.",
+     "inicio": 1.84,
+     "fin": 2.4
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Elige ya. Al final te digo quién pierde dinero.",
+   "archivo": "promesa.mp3",
+   "segundos": 3.082449,
+   "palabras": [
+    {
+     "t": "Elige",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "ya.",
+     "inicio": 0.48,
+     "fin": 0.72
+    },
+    {
+     "t": "Al",
+     "inicio": 0.853,
+     "fin": 1.12
+    },
+    {
+     "t": "final",
+     "inicio": 1.173,
+     "fin": 1.44
+    },
+    {
+     "t": "te",
+     "inicio": 1.52,
+     "fin": 1.68
+    },
+    {
+     "t": "digo",
+     "inicio": 1.74,
+     "fin": 2.04
+    },
+    {
+     "t": "quién",
+     "inicio": 2.07,
+     "fin": 2.24
+    },
+    {
+     "t": "pierde",
+     "inicio": 2.288,
+     "fin": 2.56
+    },
+    {
+     "t": "dinero.",
+     "inicio": 2.629,
+     "fin": 3.04
+    }
+   ]
+  },
+  {
+   "id": "ab",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "La A: diez mil dólares hoy. La B: mil al mes, durante un año.",
+   "archivo": "ab.mp3",
+   "segundos": 5.564082,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "A:",
+     "inicio": 0.2,
+     "fin": 0.4
+    },
+    {
+     "t": "diez",
+     "inicio": 0.56,
+     "fin": 1.12
+    },
+    {
+     "t": "mil",
+     "inicio": 1.18,
+     "fin": 1.36
+    },
+    {
+     "t": "dólares",
+     "inicio": 1.44,
+     "fin": 1.84
+    },
+    {
+     "t": "hoy.",
+     "inicio": 1.92,
+     "fin": 2.24
+    },
+    {
+     "t": "La",
+     "inicio": 2.533,
+     "fin": 3.12
+    },
+    {
+     "t": "B:",
+     "inicio": 3.2,
+     "fin": 3.36
+    },
+    {
+     "t": "mil",
+     "inicio": 3.54,
+     "fin": 4.08
+    },
+    {
+     "t": "al",
+     "inicio": 4.107,
+     "fin": 4.16
+    },
+    {
+     "t": "mes,",
+     "inicio": 4.24,
+     "fin": 4.72
+    },
+    {
+     "t": "durante",
+     "inicio": 4.75,
+     "fin": 4.96
+    },
+    {
+     "t": "un",
+     "inicio": 5.013,
+     "fin": 5.12
+    },
+    {
+     "t": "año.",
+     "inicio": 5.18,
+     "fin": 5.52
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "La C: una moneda. Cara, veinticinco mil. Cruz, cero.",
+   "archivo": "c.mp3",
+   "segundos": 5.146122,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "C:",
+     "inicio": 0.24,
+     "fin": 0.48
+    },
+    {
+     "t": "una",
+     "inicio": 0.62,
+     "fin": 1.04
+    },
+    {
+     "t": "moneda.",
+     "inicio": 1.1,
+     "fin": 1.52
+    },
+    {
+     "t": "Cara,",
+     "inicio": 1.712,
+     "fin": 2.64
+    },
+    {
+     "t": "veinticinco",
+     "inicio": 2.693,
+     "fin": 3.28
+    },
+    {
+     "t": "mil.",
+     "inicio": 3.36,
+     "fin": 4.08
+    },
+    {
+     "t": "Cruz,",
+     "inicio": 4.16,
+     "fin": 4.8
+    },
+    {
+     "t": "cero.",
+     "inicio": 4.84,
+     "fin": 5.12
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Si abriste la A… ¿error?",
+   "archivo": "bucle.mp3",
+   "segundos": 1.959184,
+   "palabras": [
+    {
+     "t": "Si",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "abriste",
+     "inicio": 0.107,
+     "fin": 0.4
+    },
+    {
+     "t": "la",
+     "inicio": 0.453,
+     "fin": 0.56
+    },
+    {
+     "t": "A…",
+     "inicio": 0.64,
+     "fin": 1.44
+    },
+    {
+     "t": "¿error?",
+     "inicio": 1.48,
+     "fin": 1.92
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Sí. La B suma doce mil: dos mil más por esperar.",
+   "archivo": "b.mp3",
+   "segundos": 3.787755,
+   "palabras": [
+    {
+     "t": "Sí.",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "La",
+     "inicio": 0.427,
+     "fin": 0.8
+    },
+    {
+     "t": "B",
+     "inicio": 0.92,
+     "fin": 1.04
+    },
+    {
+     "t": "suma",
+     "inicio": 1.104,
+     "fin": 1.36
+    },
+    {
+     "t": "doce",
+     "inicio": 1.413,
+     "fin": 1.6
+    },
+    {
+     "t": "mil:",
+     "inicio": 1.66,
+     "fin": 2.24
+    },
+    {
+     "t": "dos",
+     "inicio": 2.28,
+     "fin": 2.4
+    },
+    {
+     "t": "mil",
+     "inicio": 2.46,
+     "fin": 2.64
+    },
+    {
+     "t": "más",
+     "inicio": 2.72,
+     "fin": 2.96
+    },
+    {
+     "t": "por",
+     "inicio": 3.02,
+     "fin": 3.2
+    },
+    {
+     "t": "esperar.",
+     "inicio": 3.253,
+     "fin": 3.76
+    }
+   ]
+  },
+  {
+   "id": "bucle2",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Y la C? En promedio vale más: doce mil quinientos.",
+   "archivo": "bucle2.mp3",
+   "segundos": 3.787755,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "la",
+     "inicio": 0.107,
+     "fin": 0.16
+    },
+    {
+     "t": "C?",
+     "inicio": 0.28,
+     "fin": 0.48
+    },
+    {
+     "t": "En",
+     "inicio": 0.72,
+     "fin": 1.2
+    },
+    {
+     "t": "promedio",
+     "inicio": 1.248,
+     "fin": 1.68
+    },
+    {
+     "t": "vale",
+     "inicio": 1.728,
+     "fin": 1.92
+    },
+    {
+     "t": "más:",
+     "inicio": 1.98,
+     "fin": 2.56
+    },
+    {
+     "t": "doce",
+     "inicio": 2.613,
+     "fin": 2.84
+    },
+    {
+     "t": "mil",
+     "inicio": 2.87,
+     "fin": 2.96
+    },
+    {
+     "t": "quinientos.",
+     "inicio": 3.013,
+     "fin": 3.76
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Pero la mitad de las veces te deja en cero. La mejor caja es la que puedes permitirte perder.",
+   "archivo": "giro.mp3",
+   "segundos": 5.407347,
+   "palabras": [
+    {
+     "t": "Pero",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "la",
+     "inicio": 0.187,
+     "fin": 0.24
+    },
+    {
+     "t": "mitad",
+     "inicio": 0.3,
+     "fin": 0.56
+    },
+    {
+     "t": "de",
+     "inicio": 0.587,
+     "fin": 0.64
+    },
+    {
+     "t": "las",
+     "inicio": 0.68,
+     "fin": 0.8
+    },
+    {
+     "t": "veces",
+     "inicio": 0.867,
+     "fin": 1.2
+    },
+    {
+     "t": "te",
+     "inicio": 1.253,
+     "fin": 1.36
+    },
+    {
+     "t": "deja",
+     "inicio": 1.408,
+     "fin": 1.6
+    },
+    {
+     "t": "en",
+     "inicio": 1.627,
+     "fin": 1.68
+    },
+    {
+     "t": "cero.",
+     "inicio": 1.76,
+     "fin": 2.08
+    },
+    {
+     "t": "La",
+     "inicio": 2.32,
+     "fin": 2.8
+    },
+    {
+     "t": "mejor",
+     "inicio": 2.853,
+     "fin": 3.12
+    },
+    {
+     "t": "caja",
+     "inicio": 3.2,
+     "fin": 3.44
+    },
+    {
+     "t": "es",
+     "inicio": 3.52,
+     "fin": 3.68
+    },
+    {
+     "t": "la",
+     "inicio": 3.733,
+     "fin": 3.84
+    },
+    {
+     "t": "que",
+     "inicio": 3.86,
+     "fin": 3.92
+    },
+    {
+     "t": "puedes",
+     "inicio": 3.977,
+     "fin": 4.32
+    },
+    {
+     "t": "permitirte",
+     "inicio": 4.366,
+     "fin": 4.88
+    },
+    {
+     "t": "perder.",
+     "inicio": 4.937,
+     "fin": 5.36
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "JddqVF50ZSIR7SRbJE6u",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Cuál abriste tú? Defiéndela en los comentarios.",
+   "archivo": "cierre.mp3",
+   "segundos": 3.317551,
+   "palabras": [
+    {
+     "t": "¿Cuál",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "abriste",
+     "inicio": 0.187,
+     "fin": 0.6
+    },
+    {
+     "t": "tú?",
+     "inicio": 0.64,
+     "fin": 0.8
+    },
+    {
+     "t": "Defiéndela",
+     "inicio": 1.02,
+     "fin": 2
+    },
+    {
+     "t": "en",
+     "inicio": 2.08,
+     "fin": 2.24
+    },
+    {
+     "t": "los",
+     "inicio": 2.28,
+     "fin": 2.4
+    },
+    {
+     "t": "comentarios.",
+     "inicio": 2.46,
+     "fin": 3.28
+    }
+   ]
+  }
+ ]
+}

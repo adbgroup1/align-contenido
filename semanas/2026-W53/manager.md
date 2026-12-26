@@ -42,3 +42,25 @@ Nada nuevo en la tabla: prueban H84 (×2), H69 + H87, H85, H86 (+ H64, H65). H86
 - **W53-06** (12 uvas, 7,9): recuperable como exprés el 30–31 dic con un 2.º giro visual (nota en la fila).
 - **W52-06** (PER, E-19, 7,9) sigue en `Devuelto` desde el 16 dic por cartera: vale tal cual para la primera tanda de
   enero (la parrilla lo tiene en reserva; actualizar los datos de FactSet del 11 dic).
+
+---
+
+## Encargo a mano del 26 dic (tarde): rehacer 29 dic – 1 ene (guionista + manager Modo A + Producción en una sesión)
+
+### W53-07 · «Tres cajas: ¿cuál abres?» (mar 29) — sale de la idea de W49-20, en neutro y en dólares
+
+**¿Por qué pasaría de 1.000 y no se quedaría en 200?** Es el mecanismo 2 de `ERRORES.md` con el mismo esqueleto que W52-05
+(1.405): tres opciones en pantalla desde el fotograma 0, el que mira elige antes del segundo 5 («Elige ya») y el vídeo le
+dice que la elección más intuitiva (la A, el dinero hoy) pierde 2.000 $. Hay dos «respuestas correctas» que chocan (la B por
+seguridad, la C por media), así que el comentario de una letra («B», «C, y sin miedo») abre discusión sin esfuerzo. Lo que lo
+separa de un 200: no explica un concepto, lo hace jugar; y no es un sorteo (la fórmula bloqueada de 12 cofres, 150): no hay
+premio de nadie, solo cuentas. Riesgo: que el envoltorio de cajas recuerde a un concurso; por eso el giro es de dinero real
+(el alquiler que no puedes jugarte) y no de suerte.
+
+| Vuelta | Gancho | Estructura | Reacción | Retención | Gracia | Público | Distinto | Nota | Qué cambió |
+|---|---|---|---|---|---|---|---|---|---|
+| v1 | 8 | 9 | 8,5 | 8 | 6,5 | 9 | 7,5 | 7,8 | 8 piezas desde el guion de W49-20; «casi todo el mundo abre la A» era una afirmación sin fuente |
+| v2 | 8,5 | 9 | 8,5 | 8,5 | 8 | 9 | 8 | **8,3** | Bucle en segunda persona («Si abriste la A… ¿error?», sin dato inventado); cuenta atrás 3-2-1 en el gancho; la moneda cae de canto en el cierre («nadie gana») y vuelve al gancho; personaje con el recibo del alquiler sudando junto a la C |
+
+Remates probados: «La mejor caja es la que puedes permitirte perder» (elegido) · «La C es la mejor… para el que no paga
+alquiler» · «El promedio no paga facturas». **OK.**

@@ -1,0 +1,46 @@
+{
+ "modelo": "eleven_v3",
+ "apuesta": {
+  "patron": "W52-05 «¿y si todos empezáramos con 1.000 $?», 1.405 vistas (el que mira elige entre 3 caminos y le dicen cuál pierde); RADAR #1 (H91, el contador y la elección)",
+  "eleccion": "Abrir la caja A (10.000 $ hoy), la B (1.000 $ al mes durante un año) o la C (cara o cruz: 25.000 $ o nada), antes del segundo 5, y defenderla en comentarios",
+  "error_evitado": "Lotería, concursos y premios (12 cofres 150, El Gordo 149): aquí no hay premio, sorteo ni concurso de nadie; es un dilema de riesgo con las cuentas a la vista y el giro es que la caja «segura» pierde 2.000 $. Y concepto explicado sin decidir (Cetes 143): el que mira elige primero y el concepto (valor esperado, riesgo) llega solo."
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "Solo puedes abrir una de estas tres cajas."
+  },
+  {
+   "id": "promesa",
+   "texto": "Elige ya. Al final te digo quién pierde dinero."
+  },
+  {
+   "id": "ab",
+   "texto": "La A: diez mil dólares hoy. La B: mil al mes, durante un año."
+  },
+  {
+   "id": "c",
+   "texto": "La C: una moneda. Cara, veinticinco mil. Cruz, cero."
+  },
+  {
+   "id": "bucle",
+   "texto": "Si abriste la A… ¿error?"
+  },
+  {
+   "id": "b",
+   "texto": "Sí. La B suma doce mil: dos mil más por esperar."
+  },
+  {
+   "id": "bucle2",
+   "texto": "¿Y la C? En promedio vale más: doce mil quinientos."
+  },
+  {
+   "id": "giro",
+   "texto": "Pero la mitad de las veces te deja en cero. La mejor caja es la que puedes permitirte perder."
+  },
+  {
+   "id": "cierre",
+   "texto": "¿Cuál abriste tú? Defiéndela en los comentarios."
+  }
+ ]
+}

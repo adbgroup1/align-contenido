@@ -933,6 +933,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-24"
+  },
+  {
+   "id": "W53-07",
+   "estilo": "objetos-dibujo",
+   "formato": "dilema de tres cajas",
+   "cierre": "pregunta",
+   "pista": "tech-synthpop.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-26"
   }
  ]
 }
