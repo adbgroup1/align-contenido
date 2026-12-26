@@ -33,10 +33,10 @@ pasados se mueven al histórico los lunes (Resultados).
 | Sáb 26 | W53-02 YouTube, 1.650 millones | H84 (Marvel, var. 1) + H61 | Programado 20:30 España |
 | Dom 27 | W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain) | H79 + H64 + H65 | Programado |
 | Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Programado |
-| Mar 29 | W53-07 «Tres cajas: ¿cuál abres?» (nuevo, en dólares; voz Valeria) | H16 + H38 | Aprobado 26 dic (8,2; 40,5 s) |
-| Mié 30 | W53-01 pizzas y bitcoins, corregido (quien las cobró las gastó; precio del 26 dic; voz Brian) | H84 (var. 2) + H64 | Aprobado 26 dic (8,2; 44,3 s) |
-| Jue 31 | W52-06 «Dos panaderías iguales: ¿cuál compras?» (PER; voz Mario) | H62 + H75 | Aprobado 26 dic (8,1; 40,1 s) |
-| Vie 1 | W52-04 «Año 2000, 10.000 $: ¿oro o acciones?» (Alain, eleven_v4) | H62 + H65 | Aprobado 26 dic (8,2; 42,1 s) |
+| Mar 29 | W53-07 «Tres cajas: ¿cuál abres?» (nuevo, en dólares; voz Valeria) | H16 + H38 | Programado 13:30 MX (20:30 ES), 4 redes |
+| Mié 30 | W53-01 pizzas y bitcoins, corregido (quien las cobró las gastó; precio del 26 dic; voz Brian) | H84 (var. 2) + H64 | Programado 13:30 MX (20:30 ES), 4 redes |
+| Jue 31 | W52-06 «Dos panaderías iguales: ¿cuál compras?» (PER; voz Mario) | H62 + H75 | Programado 13:30 MX (20:30 ES), 4 redes |
+| Vie 1 | W52-04 «Año 2000, 10.000 $: ¿oro o acciones?» (Alain, eleven_v4) | H62 + H65 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Sáb 2 | W53-05 propósito de Navidad a plazos (Alain) | H85 + H65 | Aprobado; sale solo si no hay nada mejor |
 
 **Retirados el 26 dic** (borrador en Metricool, no se reactivan): W52-10 petróleo (sin voz), W52-04 oro (versión vieja) y
