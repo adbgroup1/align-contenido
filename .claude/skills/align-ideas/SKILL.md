@@ -28,8 +28,8 @@ creas que tiene más opciones de explotar y lo que más nos va a enseñar. Lo qu
 
 Andrés: «todos iguales», «solo explicativos», humor «lamentable». Desde ahora:
 - **Cada idea es un sketch, una historia o un chiste de vida adulta y dinero**; la lección va de remate
-  (`GUIA.md`, «v4 · 1»). Explicativo puro ha funcionado peor (pista, no cuota). Fuente principal de ideas:
-  `investigacion/MEXICO-VIRAL.md` (formatos B, personajes C, ganchos E) y `investigacion/ESTILOS.md`.
+  (`GUIA.md`, «v4 · 1»). Explicativo puro ha funcionado peor (pista, no cuota). Los estilos, en
+  `investigacion/ESTILOS.md`; de `MEXICO-VIRAL.md`, solo las estructuras de humor, nunca la jerga ni los temas.
 - **Cada idea declara:** `ESTILO` (piel visual de `ESTILOS.md`), `CIERRE` (remate, bucle, personaje, pregunta,
   comentario, serie, silencio, guardar o tarjeta), `TEMA` (`general`) y `PERSONAJES` (con quién habla:
   narrador, Mamá, Tía Chuy, Primo Charly, Abuelita, la Tarjeta…).
@@ -63,7 +63,7 @@ recompensas** y un bucle abierto entre ellas. Si solo hay un dato, no es una ide
 1. **`investigacion/EXPERIMENTOS.md`**: qué ESCALA, qué se MATA, los indicios y las hipótesis abiertas.
 2. En Aprendizajes (Notion), «Qué funciona en NUESTRO perfil».
 3. Las fichas de Investigación sin usar («Usado en» vacío) y `investigacion/TECNICAS.md`, sobre todo las de
-   «Origen» = Andrés y las de creadores de México.
+   «Origen» = Andrés.
 4. Los títulos de Vídeos de las últimas 4 semanas, para no repetir tema sin querer.
 
 ## Qué produces

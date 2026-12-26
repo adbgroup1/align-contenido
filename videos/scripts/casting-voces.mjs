@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// 26 dic (v6): todo va en neutro. Narradores: --acento "latin american". Personajes: casting-personajes.mjs.
 // CASTING DE VOCES MEXICANAS (27 nov). Andrés: «las voces no suenan nada mexicano». Este script:
 //   1) busca en la Voice Library voces con acento mexicano, jóvenes y de personaje/redes/conversación (no
 //      narradores ni call center), por orden de tendencia;

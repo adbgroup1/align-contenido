@@ -45,7 +45,7 @@ Si no hay ninguna y los próximos 3 días ya tienen publicación, responde «Sin
      Si caduca antes de poder salir, déjalo en `Descartado` con la nota «Fuera de fecha».
   2. **Variaciones de lo que DESPEGA o ESCALA** (con el tope por serie de abajo): se adelantan aunque haya que mover cola (puedes cambiar la fecha de
      lo ya programado con `updateScheduledPost` si lo nuevo es mejor apuesta; nunca lo borres).
-  3. Lo que tiene fecha límite (aguinaldo, Navidad, cuesta de enero…).
+  3. Lo que tiene fecha límite (Navidad, rebajas, resultados de empresas…).
   4. Lo que más opciones tenga de despegar según el tablero; después, el más antiguo.
 - **Una al día (v6).** La segunda, solo si es un EXPRÉS o una variación de algo que despega; nunca para vaciar la
   reserva. Antes de programar, comprueba que el vídeo y el caption no llevan pesos ni una fórmula bloqueada en

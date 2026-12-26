@@ -28,8 +28,8 @@ con el motivo.
 
 ### 2 · Nota de potencial viral (1–10)
 
-Puntúa cada guion como lo haría el algoritmo y como lo haría su público haciendo scroll (el que el guion elija: México,
-hispano en general, España…; v5, «Público abierto»):
+Puntúa cada guion como lo haría el algoritmo y como lo haría su público haciendo scroll (cualquier
+hispanohablante de 22 a 40 años):
 
 | Criterio | Pregunta |
 |---|---|
@@ -104,7 +104,7 @@ Cuenta los **días de publicación cubiertos**: días desde hoy con algo ya prog
 - **No le preguntes a Andrés lo que deciden los datos** (voz, formato, hora, música…): eso lo resuelve el bucle.
 - **Atascos:**
   - filas en `Revisión manager OK` sin vídeo después de 2 días;
-  - filas en `Aprobado` sin programar **con un día libre en los próximos 4**. **Antes de darlo por atasco, míralo en
+  - filas en `Aprobado` sin programar **con un día libre en los próximos 3**. **Antes de darlo por atasco, míralo en
     Metricool** (`getScheduledPosts`, marca 5900765, de hoy a 30 días). Busca el post por el nombre del archivo en
     `media`.
     - Si ya está programado, no es atasco: Notion no guardó el cambio. Arregla la fila tú, con
@@ -153,15 +153,18 @@ bien**. Va aparte de «Necesito de ti:» y se hace después del parte, en la mis
 
 ### Qué agente debía correr y cuándo
 
+(Hora de Madrid. Si una rutina cambia de hora, se cambia también aquí.)
 - **Ideas de Andrés**, cada noche a las 02:30: solo deja rastro si había links.
 - **Investigación**, cada noche a las 03:00 y cada tarde a las 15:00: un commit en cada ronda.
-- **Resultados**, cada día a las 07:00: commit `resultados:` y `EXPERIMENTOS.md` al día.
-- **Semana**, el miércoles a las 09:00 y el domingo a las 09:00: commits `ideas:`, `hooks:`, `guion:` y
-  `manager:`.
-- **Producción**, cada día a las 13:00: commits `produccion:` cuando hay guiones esperando.
-- **Decisiones**, cada día a las 21:00: los próximos 4 días programados, si hay reserva.
-- **El propio parte**, cada día.
+- **Temas** (Director de temas), cada día a las 09:30: commit `temas:` y `PARRILLA.md` al día.
+- **Resultados**, cada día a las 10:00: commit `resultados:`, `EXPERIMENTOS.md` y `ERRORES.md` al día.
+- **El propio parte**, cada día a las 10:45.
+- **Semana**, miércoles y domingo a las 11:00: commits `ideas:`, `hooks:`, `guion:` y `manager:`. **Corre después que
+  tú:** en el informe de esos días va como «toca hoy a las 11:00», no como «no corrió».
+- **Producción**, cada día a las 13:00, y la **exprés**, a las 17:00: commits `produccion:` solo si había guiones.
+- **Decisiones**, cada día a las 21:00: los próximos 3 días programados, si hay reserva.
 
+Para lo que corre después de las 10:45 (Investigación de tarde, Producción, exprés, Decisiones), mira **ayer**, no hoy.
 Si falta el rastro de un agente que tocaba, ponlo como **«no corrió o no dejó rastro»**. No digas «falló» sin
 pruebas: no ves las ejecuciones de las rutinas.
 

@@ -200,10 +200,10 @@ Un **estilo** es la piel entera del vídeo: fondo, tipografía, subtítulos, son
 | Estilo | Pieza | Para qué | Subtítulos | Ejemplo |
 |---|---|---|---|---|
 | `chat` | `Chat` (mensajes con `en`, tipo texto/audio/sticker/borrado/foto, `borraEn` (se borra en vivo y el ✓✓ azul brilla), reacciones, «escribiendo…») | familia, primo, tanda, oficina | `ninguno` (narrador: `caja` arriba, `subY≈1430`) | W49-25 |
-| `banco` | `AppBanco` (saldo animado, movimientos, notificaciones) | a dónde se fue la quincena, cargos hormiga, MSI | `caja` | W49-27 |
+| `banco` | `AppBanco` (saldo animado, movimientos, notificaciones) | a dónde se fue el sueldo, cargos pequeños, compras a plazos | `caja` | W49-27 |
 | `noticiero` | `Noticiero` (EN VIVO, rótulo, cintillo; `children` en el centro) | lo cotidiano como noticia nacional | `ninguno` o `limpio` | W49-29 |
 | `telenovela` | `MarcoTelenovela`, `TituloCapitulo`, `ZoomDrama` + objetos con cara | drama exagerado, series por capítulos | `limpio` | W49-26 |
-| `cinetica` | `Cinetica` (palabra a palabra, fondos planos, `resalta`) | rants, listas rápidas, «matemáticas de quincena» | `ninguno` (ya es el texto) | W49-28 |
+| `cinetica` | `Cinetica` (palabra a palabra, fondos planos, `resalta`) | rants, listas rápidas, «matemáticas de fin de mes» | `ninguno` (ya es el texto) | W49-28 |
 | `meme` | `Meme` (franja blanca con texto + reacción debajo) | «yo cuando…», reacciones | `ninguno` | — |
 | `notas` | `Notas` (se escribe sola, casillas, tachones) | listas, planes, presupuestos | `ninguno` | — |
 | `libreta` | `HojaLibreta`, `Manuscrito`, `Trazo`, `CirculoMano`; variante pizarrón: `Pizarron` (pizarrón verde con marco, restos de borrado y bandeja; `x`,`y`,`w`,`h`, lo de dentro con color `GIS`) | cuentas a mano, «te lo explico como a mi abuelita», rayitas de un juicio | `limpio` (`subY≈470`: `subY` es la distancia desde abajo) | W50-01 |
@@ -241,7 +241,7 @@ Siempre el mismo diseño para el mismo personaje: son la serie.
  "modelo": "eleven_v3",
  "reparto": { "narrador": "narrador", "mama": "mama", "primo": "compa" },
  "escenas": [
-  { "id": "hook", "texto": "[sarcastic] Error número uno: avisar en el grupo que ya te cayó el aguinaldo." },
+  { "id": "hook", "texto": "[sarcastic] Error número uno: avisar en el grupo que ya te pagaron el bono." },
   { "id": "mama", "personaje": "mama", "texto": "[excited] ¡Ay, mijo! ¿Entonces ahora sí me pagas lo de la luz?" }
  ]
 }
@@ -254,7 +254,7 @@ Siempre el mismo diseño para el mismo personaje: son la serie.
 
 ### Control de variedad
 
-`node scripts/variedad.mjs <ID> --estilo … --formato … --cierre … --pista … --tema mexico|general` antes de cada
+`node scripts/variedad.mjs <ID> --estilo … --formato … --cierre … --pista … --tema general` antes de cada
 render; `node scripts/variedad.mjs --ver` para ver lo último. Escribe `registro.json` (haz commit). Las reglas están
 en la cabecera del script y en `GUIA.md`, «v4 · 3».
 

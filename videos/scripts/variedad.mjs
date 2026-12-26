@@ -6,7 +6,7 @@
 // CONTROL DE VARIEDAD (27 nov). Andrés: «los vídeos son todos iguales… siempre el formato y la manera es la misma,
 // y pones la misma pantalla de CTA». Este script lo impide con datos, no con buenas intenciones.
 //
-//   node scripts/variedad.mjs W49-31 --estilo chat --formato historia --cierre remate --pista lay-back.mp3 --tema mexico
+//   node scripts/variedad.mjs W49-31 --estilo chat --formato historia --cierre remate --pista lay-back.mp3 --tema general
 //      → comprueba contra los últimos vídeos de registro.json y, si pasa, lo apunta. Si no pasa, sale con código 2
 //        y dice qué cambiar. Producción lo ejecuta ANTES de renderizar; el manager, al aprobar guiones.
 //   node scripts/variedad.mjs --ver   → enseña los últimos 10 y el reparto de estilos, cierres y temas.
@@ -20,11 +20,11 @@
 //   · en los últimos 7, como mucho 2 del mismo estilo;
 //   · el cierre no se repite en el vídeo anterior, y la tarjeta (cierre «tarjeta») como mucho 2 de cada 7;
 //   · la pista de música no se repite en los 2 anteriores;
-//   · de cada 10, al menos 3 son de tema «general» (para todo hispano) y al menos 5 de «mexico».
+//   · (26 dic, v6) el tema es siempre «general»: se retiró la cuota de «mexico».
 //   (28 nov, Andrés: «haz más vídeos de inversión… que no siempre tenga que ser todo de aprender… prueba que algún
 //    vídeo no tenga la pantalla de los CTA»). Cuentan solo los vídeos que ya llevan el campo (desde el 28 nov):
-//   · --materia inversion|finanzas|vida: de cada 10, al menos 3 de inversión (bolsa, interés compuesto, CETES,
-//     fondos indexados, Afore, riesgo, inflación…) y como mucho 6 de finanzas del día a día;
+//   · --materia inversion|finanzas|vida: de cada 10, al menos 3 de inversión (bolsa, interés compuesto, bonos,
+//     fondos indexados, ETF, riesgo, inflación…) y como mucho 6 de finanzas del día a día;
 //   · --leccion si|no: de cada 7, al menos 2 sin lección (comedia pura de la vida con dinero, sin enseñar nada);
 //   · --cta si|no: «no» = ni tarjeta, ni personaje que lo pida, ni «síguenos»; solo el aviso legal. De cada 7, al
 //     menos 2 sin ningún CTA (hipótesis H26);
@@ -52,7 +52,7 @@ if (args.includes("--ver")) {
 const id = args[0];
 const nuevo = { id, estilo: val("estilo"), formato: val("formato") ?? "", cierre: val("cierre"), pista: val("pista") ?? "ninguna", tema: val("tema") ?? "general", materia: val("materia"), leccion: val("leccion"), cta: val("cta"), fecha: new Date().toISOString().slice(0, 10) };
 if (!id || !nuevo.estilo || !nuevo.cierre) {
-  console.error("Uso: node scripts/variedad.mjs <ID> --estilo <e> --cierre <c> --materia inversion|finanzas|vida --leccion si|no --cta si|no [--formato f] [--pista p] [--tema mexico|general] [--escalar]");
+  console.error("Uso: node scripts/variedad.mjs <ID> --estilo <e> --cierre <c> --materia inversion|finanzas|vida --leccion si|no --cta si|no [--formato f] [--pista p] [--tema general] [--escalar]");
   process.exit(1);
 }
 if (!["inversion", "finanzas", "vida"].includes(nuevo.materia) || !["si", "no"].includes(nuevo.leccion) || !["si", "no"].includes(nuevo.cta))
@@ -73,8 +73,7 @@ if (!libre.estilo && ult(6).filter((v) => v.estilo === nuevo.estilo).length >= 2
 if (!libre.cierre && ult(1).some((v) => v.cierre === nuevo.cierre)) fallos.push(`El cierre «${nuevo.cierre}» es el mismo que el del vídeo anterior.`);
 if (nuevo.cierre === "tarjeta" && ult(6).filter((v) => v.cierre === "tarjeta").length >= 2) fallos.push("Ya hay 2 tarjetas de CTA en los últimos 7: cierra con remate, bucle, personaje, pregunta o comentario.");
 if (nuevo.pista !== "ninguna" && !libre.pista && ult(2).some((v) => v.pista === nuevo.pista)) fallos.push(`La pista «${nuevo.pista}» sonó en uno de los 2 anteriores.`);
-const diez = [...ult(9).filter((v) => !String(v.fecha).startsWith("antes")), nuevo]; // la regla de temas cuenta desde el 27 nov
-if (diez.length >= 10 && diez.filter((v) => v.tema === "general").length < 3) fallos.push("En los últimos 10 hay menos de 3 de tema «general»: este debería serlo.");
+if (nuevo.tema !== "general") fallos.push("El tema tiene que ser «general» (v6): nada que solo se entienda en un país.");
 const conCampo = (n) => [...previos.filter((v) => v.materia).slice(-(n - 1)), nuevo]; // reglas del 28 nov
 const d = conCampo(10), s7 = conCampo(7);
 if (d.length >= 4 && d.filter((v) => v.materia === "inversion").length < Math.floor((3 * d.length) / 10))

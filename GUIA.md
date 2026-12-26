@@ -138,7 +138,7 @@ hecho él mismo con esa estructura (19 mil compartidos). Desde hoy, **todo guion
 
 Andrés, 11 dic: **«Las finanzas al final son muy aburridas, entonces tenemos que hablar de más temas y relacionarlo
 un poco a las finanzas o inversiones. Las inversiones tienen más enganche e interés, así que hay que empezar a
-tocarlo más. El funnel del curso va a ser para México, pero los vídeos que sean en neutro. Quiero que el agente que
+tocarlo más. […] los vídeos que sean en neutro. Quiero que el agente que
 haga los guiones tenga alguien que le diga el tema que debe seguir, puede ser también de cosas de actualidad, no solo
 en el mundo de inversiones sino el mundo general.»**
 
@@ -148,9 +148,8 @@ en el mundo de inversiones sino el mundo general.»**
 - **Moneda (v6):** dólares o euros, siempre. Nunca pesos.
 - **Datos:** de fuentes internacionales o del país que corresponda (Banco Mundial, FMI, OCDE, bancos centrales,
   bolsas, empresas), siempre con fuente y fecha.
-- **Voz:** narradores con acento latino neutro. Producción hace el casting neutro en su próxima ejecución (buzón del
-  11 dic) y cambia la «rotacion» de `videos/voces.json`; la ganadora la deciden los datos, como siempre. Las voces
-  mexicanas quedan para un personaje que *sea* mexicano en la historia, no para narrar.
+- **Voz:** narradores y personajes con acento latino neutro (`videos/voces.json`, «rotacion» y «personajes»). La
+  ganadora la deciden los datos, como siempre.
 - **Las series que funcionan siguen** (Tía Chuy, el de la oficina…), pero hablando en neutro.
 - **México sigue siendo el mercado del curso:** eso lo lleva Andrés por separado; el contenido no se adapta a México.
 
@@ -176,7 +175,7 @@ o la inversión. Los cuatro **pilares** (idea tomada de `marketingskills`, «con
 **Director de temas** (`align-temas`) y corre **cada día a las 09:30** (antes de la Semana de las 11:00 y de
 Producción). Cada día deja **`investigacion/PARRILLA.md`**: el **encargo** de los próximos 7 días, un tema por hueco
 de publicación (E-número), con pilar, tema, el puente al dinero, la fuente y por qué ahora. Incluye **actualidad del
-mundo**, no solo de inversiones ni de México.
+mundo**, no solo de inversiones.
 - **Ideas** escribe cada idea sobre un encargo de la parrilla (`ENCARGO: E-12`) y elige el formato en `RADAR.md`
   (v5 · 1 sigue: el cómo sale de los virales de fuera; el qué, de la parrilla).
 - **El guionista** escribe sobre el encargo: no cambia de tema. Si el encargo no da para un buen vídeo, lo dice en la
@@ -241,25 +240,15 @@ despegar.»**
   salir nada por debajo de 8 de nota (v6) y, si pasa, la fila va **directa a `Aprobado`**. Decisiones lo publica sin
   esperar a nadie. «Tu revisión» y «Tu decisión» ya no se usan (si Andrés alguna vez escribe «Descartar» o
   «Cambios» por su cuenta, se respeta: es su veto, no un paso obligatorio).
-- **Publicación libre.** Ni «1 al día a las 13:30» ni «solo los próximos 4 días»: cuántas, qué día y a qué hora lo
-  deciden los datos y la oportunidad. Lo mínimo es que **no haya ningún día sin publicar**; se pueden hacer 2 o 3 en
-  un día si hay material y una razón (un tema caliente, escalar algo que despega, probar una hora). La hora es un
-  experimento más.
+- **Publicación (v6):** uno al día y ningún día sin publicar. Un segundo, solo si es EXPRÉS o variación de algo que
+  despega. Qué día y a qué hora lo deciden los datos; la hora es un experimento más.
 - **Carril exprés para lo que es tendencia** (ver «Cadencia»): un tema caliente puede pasar de la noticia al post
   el mismo día, saltándose la Semana.
-- **Sin cuotas.** Todas las proporciones de abajo («1 de cada 7», «3 de cada 10», «2 de cada 7»…) dejan de ser reglas:
-  son lo que sabíamos, y sirven de pista. `variedad.mjs` ya **no frena nada**: apunta y avisa. Si lo que funciona es
-  repetir la misma fórmula diez veces con variaciones, se repite.
+- **Proporciones:** mandan las de v6, v5 · 4 (reparto de Alain) y v5 · 1 (tope por serie). Las de v4 para abajo son
+  pistas. `variedad.mjs` solo avisa; `control.mjs` sí frena.
 - **Lo que despega se exprime ya.** Cuando Resultados marque DESPEGA, la prioridad de todos es sacar variaciones
   de eso cuanto antes (la siguiente Producción, no la siguiente semana). **10 dic (v5 · 1): con tope.** Como mucho
   2 variaciones por tanda, 2 de cada 7 publicaciones y nunca dos días seguidos.
-- **Público abierto (Andrés, 6 dic: «la idea es vender el curso en México, pero no hace falta que todo sea
-  mexicano; si consideras que es bueno, sí, pero que no sea una regla de oro»).** México es **el mercado donde se
-  venderá el curso**, así que interesa que la audiencia acabe teniendo mucho público mexicano. Pero **cada vídeo
-  elige su público y su registro**: mexicano, neutro para cualquier hispano, de España, latino en general o
-  global. **(Sustituido por v5 · 2 y v6: siempre neutro, general y en dólares o euros.)** Resultados mide qué público y qué registro crecen más (y cuántos seguidores de México traen:
-  apúntalo cuando Metricool dé el país). Todo lo de «Para quién: México» y «v4 · 2/5» es una opción que ha
-  funcionado (Tía Chuy), no una obligación.
 - **Lo único que queda fijo:** los «Límites legales» (protegen a ALIGN y a Alain) y «Qué no hacer» (Atlas, curso,
   landing). Pagar, claves y cuentas siguen siendo cosa de Andrés: avísale solo de eso y de lo que despega.
 - **Ideas de Andrés del 6 dic (7 reels, fichas `ig-*` del 6 dic):**
@@ -274,26 +263,25 @@ despegar.»**
 
 ## v4 · Lo que cambia el 27 nov (manda sobre todo lo de abajo que lo contradiga)
 
-Andrés revisó los vídeos de W49 y su veredicto fue claro: **«todos iguales», voces que «no suenan nada mexicano, no
-usan ni jerga ni acento», solo «pesos y casos en México», «solo vídeos explicativos», humor e índices de viralidad
-«lamentables» y «siempre la misma pantalla de CTA»**. «ESTO TIENE QUE FUNCIONAR.» El diagnóstico (en la pantalla se
-ve): los 20 últimos vídeos eran el mismo vídeo con otro tema (rótulo blanco arriba, muñeco blob en el centro,
-subtítulo en mayúsculas abajo, tarjeta blanca «MÁNDASELO» al final, voz de narrador neutro y música lo-fi).
+Andrés revisó los vídeos de W49 y su veredicto fue claro: **«todos iguales», «solo vídeos explicativos», humor e
+índices de viralidad «lamentables» y «siempre la misma pantalla de CTA»**. «ESTO TIENE QUE FUNCIONAR.» Los 20 últimos
+vídeos eran el mismo vídeo con otro tema (rótulo blanco arriba, muñeco blob en el centro, subtítulo en mayúsculas
+abajo, tarjeta blanca «MÁNDASELO» al final, voz de narrador y música lo-fi).
 
 ### 1 · Primero comedia, después finanzas
 
-- **El vídeo es un sketch, una historia o un chiste sobre la vida adulta y el dinero en México.** El dato o la
+- **El vídeo es un sketch, una historia o un chiste sobre la vida adulta y el dinero.** El dato o la
   lección van de **remate o giro**, nunca de premisa. Prueba: si quitas la lección, ¿el vídeo sigue teniendo gracia?
-  Si no, no está listo. (Investigación: `investigacion/MEXICO-VIRAL.md`, A1–A15.)
+  Si no, no está listo. (De `investigacion/MEXICO-VIRAL.md` se toman solo las estructuras de humor, nunca la jerga ni los temas de un país.)
 - **Lo explicativo puro (narrador que cuenta un concepto) ha funcionado peor** (pista, no cuota: si los datos dicen lo contrario, se hace).
-- **Personajes de serie con voz propia** (`MEXICO-VIRAL.md`, C): la Mamá, la Tía Chuy, el Primo Charly (el que pide
-  prestado), la Abuelita, el Godín y los objetos con cara (la Tarjeta, el Aguinaldo, el Cochinito, la Quincena:
-  `videos/src/estilos/objetos.tsx`). Siempre con el mismo diseño, nombre y voz para que la gente los reconozca y siga
+- **Personajes de serie con voz propia y neutra**: la Mamá, la Tía Chuy, el Primo Charly (el que pide
+  prestado), la Abuelita, el de la oficina y los objetos con cara (la Tarjeta, el Cochinito y el Sueldo, que en el código
+  se llama `Quincena`: `videos/src/estilos/objetos.tsx`). Siempre con el mismo diseño, nombre y voz para que la gente los reconozca y siga
   la serie.
 - **Dos o tres risas por vídeo, no una.** El guionista escribe 3 remates posibles para el final y el manager elige el
   mejor (ver `align-guion` y `align-manager`).
 
-### 2 · Voces con actuación (la parte mexicana se retiró el 26 dic, v6)
+### 2 · Voces con actuación
 
 - **Voces neutras y con vida**, no de narrador corporativo. Modelo `eleven_v3` con etiquetas de actuación
   (`[laughs]`, `[sarcastic]`, `[sighs]`, `[whispers]`, `[excited]`, `[mischievously]`…): una o dos por frase, donde haya
@@ -330,9 +318,9 @@ Cualquier hispanohablante. Nada que solo se entienda en un país.
 
 ### 6 · Investigación de comedia, no solo de finanzas
 
-- La investigación nocturna estudia **también creadores de comedia mexicana sin finanzas** (vida adulta, familia,
-  oficina, sketches animados, frutinovelas, doblajes): de ahí salen las estructuras de humor. Unas 5 de las 15 (orientativo, v5)
-  fichas de cada noche son de comedia (ver `align-investigacion`).
+- La investigación nocturna estudia **también creadores de comedia sin finanzas, de cualquier país** (vida adulta, familia,
+  oficina, sketches animados, frutinovelas, doblajes): de ahí salen las estructuras de humor. Hasta 10 de las 25
+  fichas de cada noche son de comedia y formatos (ver `align-investigacion`).
 - Cada ficha apunta **el mecanismo del chiste** (identificación, exageración, personaje tipo, giro, lógica absurda,
   remate visual) además del gancho y el formato.
 
@@ -341,12 +329,12 @@ Cualquier hispanohablante. Nada que solo se entienda en un país.
 Andrés: **«haz más vídeos de inversión también, no solo finanzas; que no siempre tenga que ser todo tanto de
 aprender, métele humor y diferentes tipos; prueba que algún vídeo no tenga la pantalla de los CTA».**
 
-- **Inversión, bastante presente** (antes «al menos 3 de cada 10»; v5: pista, no cuota) (`--materia inversion`): bolsa, interés compuesto, inflación que se come el
-  ahorro, CETES, fondos indexados, Afore, el riesgo, el miedo a invertir, el cuñado que «invierte» en cripto, el
+- **Inversión, bastante presente** (reparto: v5 · 4) (`--materia inversion`): bolsa, interés compuesto, inflación que se come el
+  ahorro, bonos, fondos indexados, ETF, el riesgo, el miedo a invertir, el cuñado que «invierte» en cripto, el
   pánico cuando baja la bolsa, el «lo hubiera comprado en…». **Con la misma comedia que lo demás**: la Tarjeta tiene
   telenovela; el Interés Compuesto, la Inflación o la Bolsa también pueden ser personajes. Límites legales de siempre:
   nada de «compra X», rentabilidades como ejemplo hipotético y realista, y el riesgo siempre presente.
-  Finanzas del día a día (quincena, tarjeta, aguinaldo) (`--materia finanzas`); el resto,
+  Finanzas del día a día (sueldo, tarjeta, deudas) (`--materia finanzas`); el resto,
   `--materia vida` (comedia de la vida con dinero sin tema financiero concreto).
 - **Al menos 2 de cada 7, sin lección** (`--leccion no`): comedia pura de la vida con dinero, sin enseñar nada; el
   final es solo el chiste. Lo que se busca ahí es que lo compartan y que sigan la cuenta por la gracia.
@@ -362,11 +350,7 @@ aprender, métele humor y diferentes tipos; prueba que algún vídeo no tenga la
 
 ### 8 · De qué hablamos: el agente Temas (28 nov)
 
-Andrés: los vídeos nuevos le gustan, «lo único es que son del mismo tema siempre». El agente **Temas**
-(`align-temas`, martes y sábado a las 20:00) investiga el nicho en siete vetas (actualidad de México, calendario,
-inversión, lo que pregunta el público, vida adulta con dinero, cultura del momento y temas generales) y deja un banco
-de 20–30 temas con fuente en `investigacion/TEMAS.md`, con los asuntos **saturados** aparte. Ideas saca de ahí al
-menos 5 de cada 7 ideas. El formato y el tono los sigue decidiendo el tablero; el tema, el banco.
+Lo lleva el **Director de temas** cada día a las 09:30: ver «v5 · 2», punto 3.
 
 ## La misión (Andrés, 24 nov 2026)
 
@@ -377,7 +361,7 @@ y mejorar de verdad con ellos.
 - **Objetivos en escalera** (Andrés, 2 dic): vistas en un solo vídeo. 1.000, cumplido (27–30 nov) → **10.000, objetivo
   actual a corto plazo** → 100.000 → y así, poco a poco. El ×5 de la mediana sigue midiéndose, pero se llama
   «despega», no «viral».
-- **Ningún día sin publicar, y más si hay con qué** (v5). Cada publicación es un experimento con su hipótesis (ver «El bucle de
+- **Ningún día sin publicar: uno al día, y bueno** (v6). Cada publicación es un experimento con su hipótesis (ver «El bucle de
   viralidad»).
 - **Lo que manda son los datos**, no esta guía. Si los datos dicen que algo de aquí abajo no funciona, se cambia.
 - **Lo único fijo son los límites legales** (más abajo). Todo lo demás son pistas y puntos de partida.
@@ -421,7 +405,11 @@ No son reglas de viralidad: protegen a ALIGN de problemas legales y de perder cr
 6. **Criptomonedas:** solo como concepto o para advertir del riesgo.
 7. **No copiar:** de otros creadores se toman estructuras y técnicas, nunca frases, guiones, imágenes ni música.
    Sin música, imágenes ni clips con copyright: solo lo que hay en `videos/public/` o lo generado.
-8. **Sin hablar mal de nadie** (ni bancos ni «gurús» con nombre) y nada de personas reconocibles.
+8. **Sin hablar mal de nadie** (ni bancos ni «gurús» con nombre).
+   - **Famosos y empresas: se pueden nombrar**, solo con hechos públicos sobre su dinero o su negocio, con fuente y
+     fecha. Nada de rumores, vida privada, burlas ni intenciones supuestas.
+   - **Nunca su imagen:** ni foto, ni caricatura o muñeco que se les parezca, ni su voz, ni logotipos. En pantalla van
+     el nombre escrito, un objeto o una silueta genérica. Nunca se da a entender que apoyan a ALIGN.
 9. **No se vende en el contenido:** ni curso, ni llamada, ni enlaces, mientras Andrés no diga otra cosa.
 
 ## El bucle de viralidad (lo hacen todos los agentes)
@@ -504,20 +492,19 @@ Son lecciones de la investigación y de Andrés. Úsalas mientras no haya datos 
 - **Voz (v4, 27 nov):** ElevenLabs, modelo `eleven_v3`, voces elegidas por `scripts/casting-voces.mjs` (Gemini
   puntúa el acento) y **personajes con voz propia** (`voces.json`, «personajes»). Lo de abajo sigue valiendo para la
   rotación del narrador. La voz principal está en `videos/voces.json` (`principal`).
-  - **La voz la deciden los datos, no Andrés (24 nov: «decide tú»).** Mientras no haya ganadora, `voz.mjs`
-    reparte los vídeos entre las 4 voces de `rotacion` (Regina, Alejandro, Marlene y Enrique; muestras en
-    `media/pruebas/voces-mx/LISTA.md`) y apunta cada una en `asignadas`. Es la hipótesis H6.
+  - **La voz la deciden los datos, no Andrés.** Mientras no haya ganadora, `voz.mjs` reparte los vídeos entre las
+    voces neutras de `rotacion` y apunta cada una en `asignadas` (H68).
   - **Resultados elige la ganadora** cuando cada voz tenga al menos 3 vídeos medidos: la que más % pasa de 3 s y
     más tiempo visto, con 15 % de ventaja o más, pasa a `principal` con `"ganadora": true`. Si ninguna gana, quita
-    la peor de `rotacion` y prueba otra (las descartadas o nuevas con `scripts/probar-voces.mjs`).
+    la peor de `rotacion` y prueba otra neutra (`scripts/casting-voces.mjs --acento "latin american"`).
   - Un guion puede forzar otra voz con `"voz": "<voice_id>"` en su `guion.json`, si la hipótesis lo pide.
 - **Música:** pistas con licencia de `videos/public/musica/LICENCIAS.md`. Se pueden probar otros tonos.
 - **Efectos:** `videos/public/sfx/`. La voz se entiende siempre. La mezcla, entre -16 y -12 LUFS.
 
 ## Cadencia y Metricool (v5, 6 dic)
 
-- **Mínimo: ningún día sin publicar. Máximo: lo que tenga sentido.** Si hay material bueno y una razón, 2 o 3 en un
-  día. Reel o carrusel.
+- **Uno al día (v6)**, y ningún día sin publicar. El segundo, solo si es EXPRÉS o variación de algo que despega. Reel
+  o carrusel.
 - **Hora libre.** La de partida es las 13:30 de Ciudad de México (20:30 de España), pero la hora es un experimento:
   Decisiones prueba otras (mañana MX, noche MX) y Resultados dice cuál gana. Se programa en `America/Mexico_City`.
 - **Se publica también el mismo día.** Decisiones (21:00 de Madrid = 14:00 de México) puede programar algo para esa
@@ -526,7 +513,7 @@ Son lecciones de la investigación y de Andrés. Úsalas mientras no haya datos 
   1. La **Investigación de tarde (15:00)** encuentra un tema caliente que encaje y no pueda esperar a la Semana:
      escribe ella misma el guion (skill `align-guion`, formato corto, sin `IMAGEN:`), crea la fila en Vídeos con
      Estado = `Revisión manager OK` y en «Nota del manager» empieza por **`EXPRÉS · caduca <fecha>`**.
-  2. La **Producción exprés (17:00)** la renderiza antes que nada; si pasa de 7, a `Aprobado`.
+  2. La **Producción exprés (17:00)** la renderiza antes que nada; si llega a 8, a `Aprobado`.
   3. **Decisiones (21:00)** publica lo exprés primero, esa misma tarde-noche de México o al día siguiente, aunque ya
      haya otra publicación ese día.
 - **Nada espera a Andrés.** Si un guion pide `IMAGEN:` y la imagen no está, esa escena se dibuja en código. Andrés

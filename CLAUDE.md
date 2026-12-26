@@ -6,17 +6,16 @@ desaparece al terminar.
 ## Qué es ALIGN
 
 - Marca de finanzas personales de Alain De La Bastide.
-- **Público:** hispanohablantes de 22 a 40 años sin formación financiera. **El curso se venderá en México, pero los
-  vídeos van en español latino neutro** (Andrés, 11 dic; `GUIA.md`, «v5 · 2»): sin jerga de un país, voz neutra,
-  **siempre en dólares o euros, nunca en pesos** (v6, 26 dic), y con temas que se entiendan en cualquier país.
+- **Público:** hispanohablantes de 22 a 40 años sin formación financiera, de cualquier país. Español latino neutro, voz
+  neutra, **siempre en dólares o euros, nunca en pesos** (v6), y temas que se entiendan en todas partes.
 - **De qué hablamos (11 dic):** el **Director de temas** (`align-temas`, cada día) encarga el tema de cada vídeo en
-  `investigacion/PARRILLA.md`: actualidad del mundo, inversión, empresas y famosos, cruzados con el dinero. Al menos
-  la mitad toca inversión. Ideas y el guionista escriben sobre el encargo.
-- **Publicamos todos los días, y más de una vez si hay con qué** (reel o carrusel; v5, 6 dic), animado (Remotion, sin cara), en Instagram
+  `investigacion/PARRILLA.md`: actualidad del mundo, inversión, empresas y famosos, cruzados con el dinero. Reparto
+  de Alain: ~60 % inversión, ~20 % macro y noticias, ~20 % finanzas personales. Ideas y el guionista escriben sobre el encargo.
+- **Publicamos uno al día** (reel o carrusel; el segundo, solo si es EXPRÉS o variación de algo que despega; v6), animado (Remotion), en Instagram
   (@align_finanzas) y YouTube Shorts (@ALIGNbyADB). TikTok está conectado, pero no se publica ahí hasta que Andrés
   lo active.
 - **La misión: ser muy virales lo antes posible** (Andrés, 24 nov 2026). **Desde el 6 dic (v5), autonomía total:** Andrés ya no
-  aprueba vídeos ni hay cuotas; los agentes deciden qué, cuánto y cuándo se publica, con el bucle de
+  aprueba vídeos; los agentes deciden qué, cuánto y cuándo se publica, con el bucle de
   `investigacion/EXPERIMENTOS.md`. Lo único fijo son los límites legales y «Qué no hacer» de `GUIA.md`.
 - El embudo irá al curso de finanzas, pero todavía no está completo: el curso, la llamada y la landing **no se
   mencionan** y no se tocan (lo lleva Andrés).

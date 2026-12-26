@@ -1,6 +1,6 @@
 ---
 name: align-investigacion
-description: Agente 1 de ALIGN. Busca sin descanso lo que se está haciendo viral (finanzas en México y Latinoamérica, motion de cualquier nicho, carruseles y temas calientes del día), hace que Gemini los vea enteros (imagen y sonido) o, si Gemini falla, escribe él mismo la ficha con los datos y comentarios de YouTube, y convierte lo aprendido en una biblioteca de técnicas (investigacion/TECNICAS.md) y en fichas de Notion. Tiene tres modos: estudio de 100, ronda nocturna (hasta 15 fichas) y ronda de tarde. Alimenta el bucle de viralidad de investigacion/EXPERIMENTOS.md con hipótesis nuevas. Además, cada noche y antes que nada, revisa las imágenes de escena de la semana: las aprueba, las corrige o pide rehacerlas (Paso 0).
+description: Agente 1 de ALIGN. Busca sin descanso lo que se está haciendo viral (inversión, empresas y dinero en cualquier país, comedia, motion de cualquier nicho, carruseles y temas calientes del día), hace que Gemini los vea enteros (imagen y sonido) o, si Gemini falla, escribe él mismo la ficha con los datos y comentarios de YouTube, y convierte lo aprendido en una biblioteca de técnicas (investigacion/TECNICAS.md) y en fichas de Notion. Tiene tres modos: estudio de 100, ronda nocturna (hasta 25 fichas) y ronda de tarde. Alimenta el bucle de viralidad de investigacion/EXPERIMENTOS.md con hipótesis nuevas. Además, cada noche y antes que nada, revisa las imágenes de escena de la semana: las aprueba, las corrige o pide rehacerlas (Paso 0).
 ---
 
 
@@ -142,8 +142,8 @@ Escribe o actualiza `videos/public/img/<ID>/revision.json`:
      «explainer animation business».
    - **Finanzas personales animadas** en español e inglés: «finanzas personales animación», «compound
      interest animation», «personal finance explained animated», «money tips animation».
-   - **Finanzas personales en México**, de cualquier formato (con cara incluida, para aprender temas y ganchos):
-     «finanzas personales México», «quincena», «aguinaldo», «meses sin intereses».
+   - **Inversión, empresas y dinero en español e inglés**, de cualquier formato (con cara incluida, para aprender temas
+     y ganchos): «cómo gana dinero», «qué es un ETF», «how index funds work», «PE ratio explained».
 2. **Filtra:**
    - quita los que tengan cara como formato principal, los que sean solo grabación de pantalla y los
      duplicados;
@@ -184,25 +184,18 @@ Lee `investigacion/EXPERIMENTOS.md` entero y tu `investigacion/RADAR.md` de ayer
 
 ### Qué hacer
 
-- **v6 (26 dic), manda sobre el reparto de abajo:** unas **15 de las 25 fichas son de inversión, empresas y negocio** que
-  hayan reventado en cualquier idioma, y dentro de ellas busca a propósito los temas pendientes de Alain (`GUIA.md`,
-  «v6 · 2»: fondos, ETF, PER, P/S, EBITDA, vivienda, patrimonio, inflación y tipos). Lo que hay que averiguar es **cómo
-  consiguen que un tema seco se comparta**. Las otras 10, comedia y formatos de cualquier país.
-- **Hasta 25 vídeos nuevos por noche** (antes 15; 10 dic), con 6 a 8 consultas. Reparto orientativo (v4, 27 nov: Andrés quiere humor y viralidad de
-  verdad, no solo explicativos):
-  - **8, COMEDIA sin finanzas** (mexicana sobre todo, también hispana en general): sketches de vida adulta, familia, oficina, godínez, tías, mamá mexicana,
-    animación con humor, frutinovelas u objetos con cara, doblajes, «tipos de personas», POV. Consultas como «sketch
-    mamá mexicana», «humor godín», «tipos de mexicanos», «telenovela animada», «POV mexicano», «animación humor
-    México». Ahí está cómo se hace reír a nuestro público;
-  - **8, finanzas, inversión o dinero con humor** en México y Latinoamérica (quincena, aguinaldo, meses sin intereses, tandas,
-    cuesta de enero), y lo que más vistas por suscriptor tenga;
-  - **9, lo viral de cualquier nicho o idioma** que se pueda trasladar: formatos, estilos visuales sin cara (chat,
-    notas, noticiero, Reddit story, split screen…), tendencias de esta semana.
+- **Hasta 25 vídeos nuevos por noche**, con 6 a 8 consultas, en español de cualquier país y en inglés:
+  - **unas 15, inversión, empresas y negocio** que hayan reventado. Busca a propósito los temas pendientes de Alain
+    (`GUIA.md`, «v6 · 2»: fondos, ETF, PER, P/S, EBITDA, vivienda, patrimonio, inflación y tipos). Lo que hay que
+    averiguar es **cómo consiguen que un tema seco se comparta**;
+  - **unas 10, comedia y formatos de cualquier país o nicho**: sketches de vida adulta, familia y oficina, animación con
+    humor, objetos con cara, «tipos de personas», POV, y estilos sin cara (chat, notas, noticiero, pantalla partida).
+    Interesa lo que haría gracia igual en Madrid, Bogotá y Miami.
 - **Cada ficha apunta además (v4):** `"mecanismo_humor"` (identificación, exageración, personaje tipo, giro, lógica
   absurda, remate visual, ironía… o «ninguno»), `"estilo_visual"` (con los nombres de `investigacion/ESTILOS.md`) y
-  `"jerga"` (expresiones mexicanas que usa y si suenan naturales). Lo que aprendas de comedia y jerga, añádelo a
-  `investigacion/MEXICO-VIRAL.md` (secciones B, C, D o E) con la ficha de origen.
-- `buscar-shorts.mjs` con 6 a 8 consultas variadas (con `--region MX --idioma es` en las de México y `--dias 30` para ver lo que funciona ahora) y después
+  `"se_entiende_fuera"` (sí o no: ¿funciona el chiste o el tema en cualquier país?). Los mecanismos de humor nuevos,
+  a `investigacion/TECNICAS.md` con la ficha de origen.
+- `buscar-shorts.mjs` con 6 a 8 consultas variadas (con `--dias 30` para ver lo que funciona ahora) y después
   `ver-videos.mjs --n 25` (plan A). Si sale con `GEMINI NO DISPONIBLE`, completa con el plan B
   (`datos-videos.mjs`, de 5 en 5) y escribe tú esas fichas.
 - **Cada noche tiene que acabar con fichas nuevas**, no solo con candidatos.
@@ -212,8 +205,8 @@ Lee `investigacion/EXPERIMENTOS.md` entero y tu `investigacion/RADAR.md` de ayer
     cuántas cuentas distintas lo hacen, vistas y vistas/suscriptores. Uno que funciona en 5 cuentas pesa más que un
     solo vídeo enorme.
   - Por patrón: nombre corto · **mecanismo** (por qué engancha, en una frase) · 2–4 enlaces con vistas · gancho de
-    0–3 s típico · cómo se haría en ALIGN con el kit (estilo de `ESTILOS.md` o qué habría que construir) · público
-    (México, neutro, España…) · **¿ya lo hemos probado?** (ID y vistas, o «no»).
+    0–3 s típico · cómo se haría en ALIGN con el kit (estilo de `ESTILOS.md` o qué habría que construir) · casilla
+    de Alain para la que sirve · **¿ya lo hemos probado?** (ID y vistas, o «no»).
   - Arriba, 3 líneas: qué ha entrado hoy, qué ha subido y qué ha bajado. Debajo, «Saturado en nuestro perfil»:
     las fórmulas nuestras que ya se han repetido mucho (mira `videos/registro.json` o los últimos 14 días de Vídeos).
   - Ideas lo lee antes que nada y **al menos 5 de cada 7 ideas salen de aquí**: si el radar es flojo, la tanda es floja.
@@ -224,9 +217,9 @@ Lee `investigacion/EXPERIMENTOS.md` entero y tu `investigacion/RADAR.md` de ayer
   - una vez por semana (los domingos), reordena el ranking de `TECNICAS.md` con todas las fichas.
 - **Commit y push** de `investigacion/`.
 
-## Modo C — Ronda de tarde (15:00): México, carruseles y lo que pasa hoy
+## Modo C — Ronda de tarde (15:00): carruseles y lo que pasa hoy en el mundo
 
-**v6 (26 dic): donde diga México, busca en todo el mundo hispano y en inglés.** El tema del día tiene que importar en
+El tema del día tiene que importar en
 cualquier país y contarse en dólares o euros; si solo importa en uno, no hay exprés.
 
 Es una ronda de unas 8 fichas (antes 5; 10 dic), que el mensaje de lanzamiento activa. Si algo de lo que ves entra en el top 10, actualiza `RADAR.md`. Tampoco tiene AHORRO.
@@ -235,21 +228,21 @@ Es una ronda de unas 8 fichas (antes 5; 10 dic), que el mensaje de lanzamiento a
    (artículos, rankings y cuentas que los citen). Apunta la estructura de la portada, el número de láminas, el
    gancho de la lámina 2 y el CTA. Escríbelo en `TECNICAS.md`, sección «Carruseles» (créala si no existe). No inicies
    sesión ni te saltes bloqueos: solo lo público.
-2. **Lo que pasa hoy en México:** con WebSearch, mira noticias económicas y tendencias de hoy (Buen Fin, aguinaldo,
-   inflación, la cuesta de enero, una subida de tasas de Banxico…). Si hay un tema caliente que encaje, deja una
+2. **Lo que pasa hoy en el mundo:** con WebSearch, mira las noticias de empresas, mercados, tecnología, deporte y cultura
+   que se comentan en varios países. Si hay un tema caliente que encaje, deja una
    ficha de tipo «Tema del día» en Investigación, con la fuente, y una línea en `EXPERIMENTOS.md`, en «Indicios»:
    «Tema caliente: … (caduca el <fecha>)».
    **Carril exprés (v5, 6 dic: «si hay algo trending y no está programado, lo puedes colar»):** si el tema es de los
-   que se pasan en 1–3 días (una noticia que todo México comenta hoy, un meme o un audio del momento, una fecha que
+   que se pasan en 1–3 días (una noticia que se comenta en medio mundo, un meme o un audio del momento, una fecha que
    llega ya) y encaja con ALIGN, **no lo dejes solo en el tablero: conviértelo en vídeo hoy.**
    - Escribe tú el guion siguiendo `.claude/skills/align-guion/SKILL.md`: corto (15–25 s), un estilo que ya exista en
      `videos/src/estilos/`, sin `IMAGEN:`, comedia primero y los límites legales de `GUIA.md` (cifras con fuente; si
      no está verificada, sin cifra).
    - Crea la fila en Vídeos (ID: el siguiente libre de la semana en curso) con Estado = `Revisión manager OK` y
      «Nota del manager» empezando por **`EXPRÉS · caduca <fecha> · <tema>`**. Commit y push.
-   - La **Producción exprés de las 17:00** la renderiza y **Decisiones (21:00)** la publica esa misma noche de México.
+   - La **Producción exprés de las 17:00** la renderiza y **Decisiones (21:00)** la publica esa misma noche.
    - Como mucho 1 exprés al día, y solo si de verdad caduca: lo atemporal va al banco de temas, no aquí.
-3. **Creadores:** 5–8 Shorts de creadores de finanzas y de comedia (`buscar-shorts.mjs … --dias 14`), con su ficha; de México cuando busques México.
+3. **Creadores:** 5–8 Shorts de creadores de finanzas y de comedia (`buscar-shorts.mjs … --dias 14`), de inversión, empresas y negocio sobre todo, con su ficha.
 4. Commit y push.
 
 ## Fila de Notion (Investigación, `collection://418cc81e-aca2-811d-821b-000b03502156`)
@@ -273,8 +266,8 @@ Es una ronda de unas 8 fichas (antes 5; 10 dic), que el mensaje de lanzamiento a
 
 - **Patrones y técnicas, nunca contenido:** no copies frases, guiones, imágenes ni música.
 - Viral = muchas vistas para el tamaño del canal (≥5× sus suscriptores) o más de 500.000 vistas.
-- **Fíjate en el tema y el humor mexicanos:** qué preocupa allí, qué palabras usan y de qué se ríen en los
-  comentarios. Apúntalo en `idea_para_ALIGN`.
+- **Fíjate en la reacción:** qué se preguntan, qué discuten y de qué se ríen en los comentarios. Apúntalo en
+  `idea_para_ALIGN`.
 - **Instagram y TikTok:** solo lo público vía buscador, sin iniciar sesión ni saltarte bloqueos. Si das con
   el mismo vídeo en YouTube, usa ese.
 

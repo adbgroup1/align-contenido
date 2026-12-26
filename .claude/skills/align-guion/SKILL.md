@@ -18,8 +18,8 @@ Lee antes `CLAUDE.md`, `GUIA.md` («v6», «Límites legales» y «Lo que sabemo
 ## v4 (27 nov): así se escribe ahora
 
 - **Comedia primero:** sketch o historia de vida adulta y dinero; la lección, de remate (`GUIA.md`, «v4 · 1»).
-- **Una columna nueva, «Quién»:** narrador o el personaje que habla. Cada personaje con su forma de hablar
-  (`investigacion/MEXICO-VIRAL.md`, C). La Mamá no habla como el Primo.
+- **Una columna nueva, «Quién»:** narrador o el personaje que habla. Cada personaje con su forma de hablar,
+  siempre en neutro. La Mamá no habla como el Primo.
 - **Voz con actuación:** en «Voz en off» van las etiquetas de `eleven_v3` donde hay actuación (`[laughs]`,
   `[sarcastic]`, `[sighs]`, `[whispers]`, `[excited]`, `[mischievously]`, `[nervous]`), una o dos por frase como mucho.
 - **Sin jerga de ningún país.** La gracia sale de la situación y del personaje, no del vocabulario.
@@ -31,8 +31,8 @@ Lee antes `CLAUDE.md`, `GUIA.md` («v6», «Límites legales» y «Lo que sabemo
   hipotético», el riesgo presente y nada de «compra X».
 - **CTA solo si suma** (`GUIA.md`, «v4 · 4»). Si lo hay, mejor dicho por un personaje que en una tarjeta.
 - **Ejemplos de referencia:** los pilotos W49-25 a W49-29 (`videos/public/voz/W49-2*/guion.json` y
-  `videos/src/videos/W49-2*.tsx`): chat de la familia, telenovela «La Tarjeta», POV de la app del banco, matemáticas
-  de quincena y noticiero de la quincena desaparecida.
+  `videos/src/videos/W49-2*.tsx`): chat de la familia, telenovela «La Tarjeta», POV de la app del banco, cinética
+  y noticiero. Sirven por el montaje, no por el texto: son de antes del español neutro.
 
 ## Alain narra (v5 · 5, 11 dic)
 
