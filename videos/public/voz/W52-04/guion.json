@@ -1,42 +1,18 @@
 {
  "modelo": "eleven_v3",
- "reparto": {
-  "narrador": "alain",
-  "tranquilino": "HxRDsm0E8jdUUrG0lqbK"
+ "reparto": { "narrador": "alain" },
+ "apuesta": {
+  "patron": "W52-05, 1.405 vistas (el que mira elige y se equivoca) y «bajó 50 %, subió 50 %», 658; las dos hermanas y el dólar, 1.242 (dos caminos, dos finales)",
+  "eleccion": "Enero de 2000, 10.000 $: ¿oro o acciones? Se elige en el segundo 2; después, el giro de 1980 hace dudar al que eligió oro",
+  "error_evitado": "Concepto de inversión explicado sin decidir (montaña rusa 171, Cetes 143): aquí se elige primero y hay dos giros. Y la versión anterior de W52-04 (el oro del año, sin elección): ahora la elección va en el segundo 0, con cifras de 26 años fechadas y con fuente."
  },
  "escenas": [
-  {
-   "id": "hook",
-   "personaje": "tranquilino",
-   "texto": "[old man, sleepy] Oro: lo más seguro del mundo. [sighs] Ahora sí… a dormir tranquilo."
-  },
-  {
-   "id": "promesa",
-   "texto": "Compró oro en enero porque es lo más seguro. Mira cómo durmió este año."
-  },
-  {
-   "id": "feb",
-   "texto": "Febrero: baja un poquito. Cuenta ovejitas."
-  },
-  {
-   "id": "mar",
-   "texto": "[mischievously] Y en marzo… todavía no había pasado lo peor."
-  },
-  {
-   "id": "wow",
-   "texto": "El récord fue en enero. Desde ahí llegó a perder casi un treinta y cinco por ciento, según el Consejo Mundial del Oro."
-  },
-  {
-   "id": "cuando",
-   "texto": "¿Cuándo fue la última vez que el oro tuvo un año así?"
-  },
-  {
-   "id": "trece",
-   "texto": "En dos mil trece. De enero a noviembre, menos dieciséis por ciento: su peor año en más de una década. El único que durmió bien… fue el oro. [laughs]"
-  },
-  {
-   "id": "cierre",
-   "texto": "Refugio no quiere decir que no baja. Ningún activo es seguro del todo."
-  }
+  { "id": "hook", "texto": "Enero del año dos mil. Te doy diez mil dólares. ¿Oro o acciones?" },
+  { "id": "promesa", "texto": "Elige ya. Te digo cuánto tendrías hoy." },
+  { "id": "bucle", "texto": "Si elegiste acciones… tengo malas noticias." },
+  { "id": "oro", "texto": "El oro: unos ciento veintiséis mil dólares. Las acciones grandes de Estados Unidos: unos cincuenta mil, sin contar dividendos." },
+  { "id": "bucle2", "texto": "¿Entonces, oro siempre? Mira antes." },
+  { "id": "giro", "texto": "Quien compró oro en mil novecientos ochenta tardó casi veintiocho años en volver a su precio. Y este año ha caído un tercio desde su récord." },
+  { "id": "cierre", "texto": "Ninguno gana siempre. Por eso hay quien reparte. ¿Tú qué elegiste?" }
  ]
 }

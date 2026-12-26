@@ -1,76 +1,85 @@
 {
  "proveedor": "elevenlabs",
- "modelo": "eleven_v3 + eleven_v4",
- "voz": "HxRDsm0E8jdUUrG0lqbK + 2MReRxwHryPADP3eO7Va",
+ "modelo": "eleven_v4",
+ "voz": "2MReRxwHryPADP3eO7Va",
  "reparto": {
-  "narrador": "alain",
-  "tranquilino": "HxRDsm0E8jdUUrG0lqbK"
+  "narrador": "alain"
  },
  "escenas": [
   {
    "id": "hook",
-   "personaje": "tranquilino",
-   "voz": "HxRDsm0E8jdUUrG0lqbK",
-   "modelo": "eleven_v3",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
    "tiempos": "elevenlabs",
-   "texto": "Oro: lo más seguro del mundo. Ahora sí… a dormir tranquilo.",
+   "texto": "Enero del año dos mil. Te doy diez mil dólares. ¿Oro o acciones?",
    "archivo": "hook.mp3",
-   "segundos": 5.616327,
+   "segundos": 5.067755,
    "palabras": [
     {
-     "t": "Oro:",
-     "inicio": 0.06,
-     "fin": 0.47
-    },
-    {
-     "t": "lo",
-     "inicio": 0.497,
-     "fin": 0.55
-    },
-    {
-     "t": "más",
-     "inicio": 0.63,
-     "fin": 0.87
-    },
-    {
-     "t": "seguro",
-     "inicio": 0.939,
-     "fin": 1.35
+     "t": "Enero",
+     "inicio": 0,
+     "fin": 0.4
     },
     {
      "t": "del",
-     "inicio": 1.39,
-     "fin": 1.51
+     "inicio": 0.48,
+     "fin": 0.56
     },
     {
-     "t": "mundo.",
-     "inicio": 1.577,
-     "fin": 1.91
+     "t": "año",
+     "inicio": 0.64,
+     "fin": 0.8
     },
     {
-     "t": "Ahora",
-     "inicio": 3.265,
-     "fin": 3.51
+     "t": "dos",
+     "inicio": 0.88,
+     "fin": 0.96
     },
     {
-     "t": "sí…",
-     "inicio": 3.617,
-     "fin": 4.19
+     "t": "mil.",
+     "inicio": 1.04,
+     "fin": 1.76
     },
     {
-     "t": "a",
-     "inicio": 4.37,
-     "fin": 4.55
+     "t": "Te",
+     "inicio": 1.84,
+     "fin": 1.92
     },
     {
-     "t": "dormir",
-     "inicio": 4.614,
-     "fin": 4.95
+     "t": "doy",
+     "inicio": 1.96,
+     "fin": 2.16
     },
     {
-     "t": "tranquilo.",
-     "inicio": 4.996,
-     "fin": 5.59
+     "t": "diez",
+     "inicio": 2.32,
+     "fin": 2.48
+    },
+    {
+     "t": "mil",
+     "inicio": 2.56,
+     "fin": 2.72
+    },
+    {
+     "t": "dólares.",
+     "inicio": 2.8,
+     "fin": 3.68
+    },
+    {
+     "t": "¿Oro",
+     "inicio": 3.733,
+     "fin": 4
+    },
+    {
+     "t": "o",
+     "inicio": 4.16,
+     "fin": 4.24
+    },
+    {
+     "t": "acciones?",
+     "inicio": 4.56,
+     "fin": 5.12
     }
    ]
   },
@@ -80,529 +89,372 @@
    "voz": "2MReRxwHryPADP3eO7Va",
    "modelo": "eleven_v4",
    "tiempos": "elevenlabs",
-   "texto": "Compró oro en enero porque es lo más seguro. Mira cómo durmió este año.",
+   "texto": "Elige ya. Te digo cuánto tendrías hoy.",
    "archivo": "promesa.mp3",
-   "segundos": 4.440816,
+   "segundos": 2.847347,
    "palabras": [
     {
-     "t": "Compró",
+     "t": "Elige",
      "inicio": 0,
      "fin": 0.4
     },
     {
-     "t": "oro",
+     "t": "ya.",
      "inicio": 0.48,
-     "fin": 0.64
+     "fin": 0.92
     },
     {
-     "t": "en",
-     "inicio": 0.68,
-     "fin": 0.72
+     "t": "Te",
+     "inicio": 1.12,
+     "fin": 1.2
     },
     {
-     "t": "enero",
-     "inicio": 0.8,
-     "fin": 1.12
-    },
-    {
-     "t": "porque",
-     "inicio": 1.2,
+     "t": "digo",
+     "inicio": 1.24,
      "fin": 1.44
     },
     {
-     "t": "es",
+     "t": "cuánto",
      "inicio": 1.52,
-     "fin": 1.6
+     "fin": 1.84
     },
     {
-     "t": "lo",
-     "inicio": 1.64,
-     "fin": 1.68
+     "t": "tendrías",
+     "inicio": 1.88,
+     "fin": 2.32
     },
     {
-     "t": "más",
-     "inicio": 1.76,
-     "fin": 1.92
-    },
-    {
-     "t": "seguro.",
-     "inicio": 2.04,
+     "t": "hoy.",
+     "inicio": 2.4,
      "fin": 2.88
-    },
-    {
-     "t": "Mira",
-     "inicio": 2.92,
-     "fin": 3.12
-    },
-    {
-     "t": "cómo",
-     "inicio": 3.16,
-     "fin": 3.36
-    },
-    {
-     "t": "durmió",
-     "inicio": 3.44,
-     "fin": 3.68
-    },
-    {
-     "t": "este",
-     "inicio": 3.8,
-     "fin": 3.92
-    },
-    {
-     "t": "año.",
-     "inicio": 4,
-     "fin": 4.48
     }
    ]
   },
   {
-   "id": "feb",
+   "id": "bucle",
    "personaje": "narrador",
    "voz": "2MReRxwHryPADP3eO7Va",
    "modelo": "eleven_v4",
    "tiempos": "elevenlabs",
-   "texto": "Febrero: baja un poquito. Cuenta ovejitas.",
-   "archivo": "feb.mp3",
-   "segundos": 3.474286,
+   "texto": "Si elegiste acciones… tengo malas noticias.",
+   "archivo": "bucle.mp3",
+   "segundos": 3.552653,
    "palabras": [
     {
-     "t": "Febrero:",
-     "inicio": 0,
-     "fin": 0.96
-    },
-    {
-     "t": "baja",
-     "inicio": 1.04,
-     "fin": 1.28
-    },
-    {
-     "t": "un",
-     "inicio": 1.32,
-     "fin": 1.36
-    },
-    {
-     "t": "poquito.",
-     "inicio": 1.44,
-     "fin": 2.24
-    },
-    {
-     "t": "Cuenta",
-     "inicio": 2.28,
-     "fin": 2.56
-    },
-    {
-     "t": "ovejitas.",
-     "inicio": 2.68,
-     "fin": 3.52
-    }
-   ]
-  },
-  {
-   "id": "mar",
-   "personaje": "narrador",
-   "voz": "2MReRxwHryPADP3eO7Va",
-   "modelo": "eleven_v4",
-   "tiempos": "elevenlabs",
-   "texto": "Y en marzo… todavía no había pasado lo peor.",
-   "archivo": "mar.mp3",
-   "segundos": 3.970612,
-   "palabras": [
-    {
-     "t": "Y",
-     "inicio": 0.24,
-     "fin": 0.32
-    },
-    {
-     "t": "en",
-     "inicio": 0.4,
-     "fin": 0.48
-    },
-    {
-     "t": "marzo…",
-     "inicio": 0.64,
-     "fin": 1.6
-    },
-    {
-     "t": "todavía",
-     "inicio": 1.76,
-     "fin": 2.24
-    },
-    {
-     "t": "no",
-     "inicio": 2.32,
-     "fin": 2.4
-    },
-    {
-     "t": "había",
-     "inicio": 2.44,
-     "fin": 2.64
-    },
-    {
-     "t": "pasado",
-     "inicio": 2.72,
-     "fin": 3.12
-    },
-    {
-     "t": "lo",
-     "inicio": 3.2,
-     "fin": 3.28
-    },
-    {
-     "t": "peor.",
-     "inicio": 3.36,
-     "fin": 4
-    }
-   ]
-  },
-  {
-   "id": "wow",
-   "personaje": "narrador",
-   "voz": "2MReRxwHryPADP3eO7Va",
-   "modelo": "eleven_v4",
-   "tiempos": "elevenlabs",
-   "texto": "El récord fue en enero. Desde ahí llegó a perder casi un treinta y cinco por ciento, según el Consejo Mundial del Oro.",
-   "archivo": "wow.mp3",
-   "segundos": 6.765714,
-   "palabras": [
-    {
-     "t": "El",
+     "t": "Si",
      "inicio": 0,
      "fin": 0.16
     },
     {
-     "t": "récord",
+     "t": "elegiste",
      "inicio": 0.2,
-     "fin": 0.48
+     "fin": 0.64
     },
     {
-     "t": "fue",
-     "inicio": 0.56,
-     "fin": 0.72
-    },
-    {
-     "t": "en",
-     "inicio": 0.76,
-     "fin": 0.8
-    },
-    {
-     "t": "enero.",
-     "inicio": 0.88,
+     "t": "acciones…",
+     "inicio": 1,
      "fin": 1.6
     },
     {
-     "t": "Desde",
-     "inicio": 1.72,
-     "fin": 1.84
+     "t": "tengo",
+     "inicio": 2.08,
+     "fin": 2.32
     },
     {
-     "t": "ahí",
-     "inicio": 1.92,
+     "t": "malas",
+     "inicio": 2.4,
+     "fin": 2.64
+    },
+    {
+     "t": "noticias.",
+     "inicio": 2.72,
+     "fin": 3.6
+    }
+   ]
+  },
+  {
+   "id": "oro",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "El oro: unos ciento veintiséis mil dólares. Las acciones grandes de Estados Unidos: unos cincuenta mil, sin contar dividendos.",
+   "archivo": "oro.mp3",
+   "segundos": 8.359184,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0,
+     "fin": 0.12
+    },
+    {
+     "t": "oro:",
+     "inicio": 0.16,
+     "fin": 0.4
+    },
+    {
+     "t": "unos",
+     "inicio": 0.8,
+     "fin": 1.2
+    },
+    {
+     "t": "ciento",
+     "inicio": 1.36,
+     "fin": 1.6
+    },
+    {
+     "t": "veintiséis",
+     "inicio": 1.68,
      "fin": 2.16
     },
     {
-     "t": "llegó",
-     "inicio": 2.32,
-     "fin": 2.507
+     "t": "mil",
+     "inicio": 2.24,
+     "fin": 2.4
     },
     {
-     "t": "a",
-     "inicio": 2.533,
-     "fin": 2.56
-    },
-    {
-     "t": "perder",
-     "inicio": 2.64,
-     "fin": 2.88
-    },
-    {
-     "t": "casi",
-     "inicio": 2.96,
-     "fin": 3.2
-    },
-    {
-     "t": "un",
-     "inicio": 3.28,
+     "t": "dólares.",
+     "inicio": 2.48,
      "fin": 3.36
     },
     {
-     "t": "treinta",
+     "t": "Las",
      "inicio": 3.44,
-     "fin": 3.68
+     "fin": 3.52
     },
     {
-     "t": "y",
-     "inicio": 3.76,
+     "t": "acciones",
+     "inicio": 3.6,
      "fin": 3.92
     },
     {
-     "t": "cinco",
+     "t": "grandes",
      "inicio": 4,
-     "fin": 4.16
+     "fin": 4.32
     },
     {
-     "t": "por",
+     "t": "de",
+     "inicio": 4.36,
+     "fin": 4.4
+    },
+    {
+     "t": "Estados",
+     "inicio": 4.48,
+     "fin": 4.72
+    },
+    {
+     "t": "Unidos:",
+     "inicio": 4.8,
+     "fin": 5.6
+    },
+    {
+     "t": "unos",
+     "inicio": 5.76,
+     "fin": 5.92
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 6,
+     "fin": 6.4
+    },
+    {
+     "t": "mil,",
+     "inicio": 6.48,
+     "fin": 6.96
+    },
+    {
+     "t": "sin",
+     "inicio": 7.04,
+     "fin": 7.12
+    },
+    {
+     "t": "contar",
+     "inicio": 7.2,
+     "fin": 7.44
+    },
+    {
+     "t": "dividendos.",
+     "inicio": 7.52,
+     "fin": 8.4
+    }
+   ]
+  },
+  {
+   "id": "bucle2",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Entonces, oro siempre? Mira antes.",
+   "archivo": "bucle2.mp3",
+   "segundos": 3.082449,
+   "palabras": [
+    {
+     "t": "¿Entonces,",
+     "inicio": 0,
+     "fin": 0.88
+    },
+    {
+     "t": "oro",
+     "inicio": 1,
+     "fin": 1.12
+    },
+    {
+     "t": "siempre?",
+     "inicio": 1.2,
+     "fin": 2.08
+    },
+    {
+     "t": "Mira",
+     "inicio": 2.16,
+     "fin": 2.4
+    },
+    {
+     "t": "antes.",
+     "inicio": 2.64,
+     "fin": 3.12
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Quien compró oro en mil novecientos ochenta tardó casi veintiocho años en volver a su precio. Y este año ha caído un tercio desde su récord.",
+   "archivo": "giro.mp3",
+   "segundos": 8.594286,
+   "palabras": [
+    {
+     "t": "Quien",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "compró",
+     "inicio": 0.24,
+     "fin": 0.56
+    },
+    {
+     "t": "oro",
+     "inicio": 0.68,
+     "fin": 0.8
+    },
+    {
+     "t": "en",
+     "inicio": 0.88,
+     "fin": 0.96
+    },
+    {
+     "t": "mil",
+     "inicio": 1,
+     "fin": 1.04
+    },
+    {
+     "t": "novecientos",
+     "inicio": 1.12,
+     "fin": 1.68
+    },
+    {
+     "t": "ochenta",
+     "inicio": 1.8,
+     "fin": 2.16
+    },
+    {
+     "t": "tardó",
+     "inicio": 2.4,
+     "fin": 2.64
+    },
+    {
+     "t": "casi",
+     "inicio": 2.68,
+     "fin": 2.96
+    },
+    {
+     "t": "veintiocho",
+     "inicio": 3.04,
+     "fin": 3.68
+    },
+    {
+     "t": "años",
+     "inicio": 3.84,
+     "fin": 4.08
+    },
+    {
+     "t": "en",
+     "inicio": 4.16,
+     "fin": 4.24
+    },
+    {
+     "t": "volver",
      "inicio": 4.32,
      "fin": 4.48
     },
     {
-     "t": "ciento,",
-     "inicio": 4.52,
-     "fin": 5.04
-    },
-    {
-     "t": "según",
-     "inicio": 5.12,
-     "fin": 5.28
-    },
-    {
-     "t": "el",
-     "inicio": 5.36,
-     "fin": 5.4
-    },
-    {
-     "t": "Consejo",
-     "inicio": 5.44,
-     "fin": 5.76
-    },
-    {
-     "t": "Mundial",
-     "inicio": 5.84,
-     "fin": 6.08
-    },
-    {
-     "t": "del",
-     "inicio": 6.16,
-     "fin": 6.24
-    },
-    {
-     "t": "Oro.",
-     "inicio": 6.32,
-     "fin": 6.8
-    }
-   ]
-  },
-  {
-   "id": "cuando",
-   "personaje": "narrador",
-   "voz": "2MReRxwHryPADP3eO7Va",
-   "modelo": "eleven_v4",
-   "tiempos": "elevenlabs",
-   "texto": "¿Cuándo fue la última vez que el oro tuvo un año así?",
-   "archivo": "cuando.mp3",
-   "segundos": 3.160816,
-   "palabras": [
-    {
-     "t": "¿Cuándo",
-     "inicio": 0,
-     "fin": 0.32
-    },
-    {
-     "t": "fue",
-     "inicio": 0.4,
-     "fin": 0.48
-    },
-    {
-     "t": "la",
-     "inicio": 0.56,
-     "fin": 0.64
-    },
-    {
-     "t": "última",
-     "inicio": 0.68,
-     "fin": 1.04
-    },
-    {
-     "t": "vez",
-     "inicio": 1.16,
-     "fin": 1.28
-    },
-    {
-     "t": "que",
-     "inicio": 1.36,
-     "fin": 1.44
-    },
-    {
-     "t": "el",
-     "inicio": 1.52,
-     "fin": 1.6
-    },
-    {
-     "t": "oro",
-     "inicio": 1.68,
-     "fin": 1.84
-    },
-    {
-     "t": "tuvo",
-     "inicio": 1.92,
-     "fin": 2.16
-    },
-    {
-     "t": "un",
-     "inicio": 2.24,
-     "fin": 2.32
-    },
-    {
-     "t": "año",
-     "inicio": 2.4,
-     "fin": 2.56
-    },
-    {
-     "t": "así?",
-     "inicio": 2.64,
-     "fin": 3.2
-    }
-   ]
-  },
-  {
-   "id": "trece",
-   "personaje": "narrador",
-   "voz": "2MReRxwHryPADP3eO7Va",
-   "modelo": "eleven_v4",
-   "tiempos": "elevenlabs",
-   "texto": "En dos mil trece. De enero a noviembre, menos dieciséis por ciento: su peor año en más de una década. El único que durmió bien… fue el oro.",
-   "archivo": "trece.mp3",
-   "segundos": 10.109388,
-   "palabras": [
-    {
-     "t": "En",
-     "inicio": 0,
-     "fin": 0.16
-    },
-    {
-     "t": "dos",
-     "inicio": 0.24,
-     "fin": 0.32
-    },
-    {
-     "t": "mil",
-     "inicio": 0.4,
-     "fin": 0.48
-    },
-    {
-     "t": "trece.",
-     "inicio": 0.56,
-     "fin": 1.44
-    },
-    {
-     "t": "De",
-     "inicio": 1.48,
-     "fin": 1.52
-    },
-    {
-     "t": "enero",
-     "inicio": 1.6,
-     "fin": 1.88
-    },
-    {
      "t": "a",
-     "inicio": 1.92,
-     "fin": 1.96
-    },
-    {
-     "t": "noviembre,",
-     "inicio": 2,
-     "fin": 2.72
-    },
-    {
-     "t": "menos",
-     "inicio": 2.8,
-     "fin": 2.96
-    },
-    {
-     "t": "dieciséis",
-     "inicio": 3.04,
-     "fin": 3.6
-    },
-    {
-     "t": "por",
-     "inicio": 3.68,
-     "fin": 3.76
-    },
-    {
-     "t": "ciento:",
-     "inicio": 3.84,
-     "fin": 4.64
+     "inicio": 4.52,
+     "fin": 4.56
     },
     {
      "t": "su",
-     "inicio": 4.68,
+     "inicio": 4.64,
      "fin": 4.72
     },
     {
-     "t": "peor",
-     "inicio": 4.88,
-     "fin": 5.12
+     "t": "precio.",
+     "inicio": 4.92,
+     "fin": 5.6
     },
     {
-     "t": "año",
-     "inicio": 5.2,
-     "fin": 5.36
-    },
-    {
-     "t": "en",
-     "inicio": 5.44,
-     "fin": 5.52
-    },
-    {
-     "t": "más",
-     "inicio": 5.6,
+     "t": "Y",
+     "inicio": 5.64,
      "fin": 5.68
     },
     {
-     "t": "de",
-     "inicio": 5.76,
-     "fin": 5.8
-    },
-    {
-     "t": "una",
-     "inicio": 5.84,
+     "t": "este",
+     "inicio": 5.8,
      "fin": 5.92
     },
     {
-     "t": "década.",
+     "t": "año",
      "inicio": 6,
+     "fin": 6.32
+    },
+    {
+     "t": "ha",
+     "inicio": 6.4,
+     "fin": 6.48
+    },
+    {
+     "t": "caído",
+     "inicio": 6.56,
      "fin": 6.88
     },
     {
-     "t": "El",
+     "t": "un",
      "inicio": 6.96,
      "fin": 7.04
     },
     {
-     "t": "único",
-     "inicio": 7.12,
-     "fin": 7.28
+     "t": "tercio",
+     "inicio": 7.2,
+     "fin": 7.52
     },
     {
-     "t": "que",
-     "inicio": 7.36,
-     "fin": 7.44
+     "t": "desde",
+     "inicio": 7.6,
+     "fin": 7.8
     },
     {
-     "t": "durmió",
-     "inicio": 7.52,
-     "fin": 7.76
+     "t": "su",
+     "inicio": 7.84,
+     "fin": 7.92
     },
     {
-     "t": "bien…",
-     "inicio": 7.8,
-     "fin": 8.72
-    },
-    {
-     "t": "fue",
-     "inicio": 8.76,
-     "fin": 8.88
-    },
-    {
-     "t": "el",
-     "inicio": 8.96,
-     "fin": 9.04
-    },
-    {
-     "t": "oro.",
-     "inicio": 9.16,
-     "fin": 9.52
+     "t": "récord.",
+     "inicio": 8,
+     "fin": 8.64
     }
    ]
   },
@@ -612,73 +464,63 @@
    "voz": "2MReRxwHryPADP3eO7Va",
    "modelo": "eleven_v4",
    "tiempos": "elevenlabs",
-   "texto": "Refugio no quiere decir que no baja. Ningún activo es seguro del todo.",
+   "texto": "Ninguno gana siempre. Por eso hay quien reparte. ¿Tú qué elegiste?",
    "archivo": "cierre.mp3",
    "segundos": 4.597551,
    "palabras": [
     {
-     "t": "Refugio",
+     "t": "Ninguno",
      "inicio": 0,
-     "fin": 0.56
+     "fin": 0.48
     },
     {
-     "t": "no",
-     "inicio": 0.72,
-     "fin": 0.8
+     "t": "gana",
+     "inicio": 0.56,
+     "fin": 0.72
     },
     {
-     "t": "quiere",
-     "inicio": 0.88,
-     "fin": 1.12
-    },
-    {
-     "t": "decir",
-     "inicio": 1.24,
-     "fin": 1.44
-    },
-    {
-     "t": "que",
-     "inicio": 1.52,
-     "fin": 1.6
-    },
-    {
-     "t": "no",
-     "inicio": 1.64,
+     "t": "siempre.",
+     "inicio": 0.8,
      "fin": 1.68
     },
     {
-     "t": "baja.",
+     "t": "Por",
      "inicio": 1.76,
-     "fin": 2.56
+     "fin": 1.84
     },
     {
-     "t": "Ningún",
-     "inicio": 2.64,
-     "fin": 2.88
+     "t": "eso",
+     "inicio": 2,
+     "fin": 2.16
     },
     {
-     "t": "activo",
-     "inicio": 2.96,
-     "fin": 3.36
+     "t": "hay",
+     "inicio": 2.24,
+     "fin": 2.32
     },
     {
-     "t": "es",
-     "inicio": 3.44,
+     "t": "quien",
+     "inicio": 2.4,
+     "fin": 2.48
+    },
+    {
+     "t": "reparte.",
+     "inicio": 2.56,
      "fin": 3.52
     },
     {
-     "t": "seguro",
-     "inicio": 3.6,
-     "fin": 3.84
+     "t": "¿Tú",
+     "inicio": 3.56,
+     "fin": 3.68
     },
     {
-     "t": "del",
-     "inicio": 3.92,
-     "fin": 4
+     "t": "qué",
+     "inicio": 3.72,
+     "fin": 3.76
     },
     {
-     "t": "todo.",
-     "inicio": 4.08,
+     "t": "elegiste?",
+     "inicio": 3.8,
      "fin": 4.64
     }
    ]

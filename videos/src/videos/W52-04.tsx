@@ -1,409 +1,226 @@
-// W52-04 · «Compró oro para dormir tranquilo» · marcador que solo baja + calendario ENE→NOV (H62 + H64 + H65).
-// Encargo E-9 · RADAR #7. Estilo banco (app de inversión inventada, sin marca y sin precio en $: solo la barra y
-// porcentajes) arriba; abajo, el cuarto de don Tranquilino (señor bajito, bata azul, gorro de dormir con pompón).
-// Narra Alain (voz clonada, eleven_v4); don Tranquilino dice el gancho.
-// Datos (World Gold Council vía Nation Thailand, BeInCrypto, Euronews, dic 2026): −16,4 % de enero a noviembre de
-// 2026, rumbo a su peor año desde 2013; casi −35 % desde el récord de enero. Sin «ya tocó fondo» ni «compra/vende».
+// W52-04 · «Año 2000, 10.000 $: ¿oro o acciones?» · REHECHO el 26 dic 2026 como elección desde el segundo 0.
+// Casilla «protección y gestión patrimonial» de la lista de Alain. Narra Alain (voz clonada, su modelo eleven_v4, sin acelerar).
+// Estilo gráfica (papel milimetrado, líneas que se dibujan) con Alain abajo a la derecha.
+// Cifras reales, con fecha y fuente (cálculo: 10.000 / precio inicial × precio final):
+//   Oro: 288,75 $/oz el 19 ene 2000 (fijación de Londres, LBMA vía SD Bullion) → ≈3.636 $ el 25 dic 2026 (Macrotrends) → ≈125.900 $.
+//   S&P 500, solo precio: 1.469,25 el 31 dic 1999 → 7.431 el 24 dic 2026 (TheStreet) → ≈50.600 $ (sin dividendos; con
+//   dividendos sube más: ≈8 % anual 2000–2025 frente a ≈11 % del oro, MeltValue).
+//   1980: 850 $/oz el 21 ene 1980 (LBMA; USGS); el récord aguantó casi 28 años (BullionVault). 2026: récord 5.379 $ el
+//   29 ene 2026 → 3.636 $ (−32 %, Macrotrends). Las curvas intermedias son aproximadas (solo trazo); las cifras en
+//   pantalla son las de arriba. Lo pasado no garantiza nada.
 import React from "react";
 import { interpolate } from "remotion";
 import { Chispas, DefEscena, Inicios, Montaje, PropsVoz, Sfx, Voz } from "../kit";
-import { Aviso, clamp, en, entrada, F, useSeg } from "../estilos";
+import { clamp, en, entrada, F, useSeg } from "../estilos";
 import { Alain, type PoseAlain } from "../estilos/alain";
+import { FG, GRAF, LineaViva, RejillaMilimetrada, type Punto } from "../estilos/grafica";
 
-export const EXTRA_W5204: Record<string, number> = { trece: 0.2, cierre: 1.1 };
+export const EXTRA_W5204: Record<string, number> = { hook: 0.2, oro: 0.5, giro: 0.5, cierre: 1.6 };
 
 const ORO = "#FBBF24";
-const ORO2 = "#B45309";
-const ROJO = "#EF4444";
-const VERDE = "#22C55E";
-const AZUL = "#2563EB";
-const MESES = ["ENE", "FEB", "MAR", "ABR", "MAY", "JUN", "JUL", "AGO", "SEP", "OCT", "NOV"];
+const ACC = "#7C9BFF";
+const ROJO = "#F87171";
 
-const limpia = (s: string) => s.replace(/[¡¿«»…!?:.,]/g, "").toLowerCase();
+const limpia = (s: string) => s.replace(/[¡¿«»…!?:;.,\[\]]/g, "").toLowerCase();
 const usaPalabra = (voz: Voz, inicios: Inicios) => (id: string, pre: string, def = 0) => {
   const p = voz.escenas.find((e) => e.id === id)?.palabras.find((x) => limpia(x.t).startsWith(pre.toLowerCase()));
   return en(inicios, id, p?.inicio ?? def);
 };
-const ventana = (t: number, a: number, b: number, f = 0.3) => Math.min(entrada(t, a, f), interpolate(t, [b - 0.25, b], [1, 0], clamp));
 
-/* ---------- Lingote ---------- */
-const Lingote: React.FC<{ x: number; y: number; s?: number; rot?: number; gorro?: boolean; cara?: boolean; t?: number }> = ({ x, y, s = 1, rot = 0, gorro, cara, t = 0 }) => (
-  <svg width={180} height={140} viewBox="-90 -100 180 140" style={{ position: "absolute", left: x - 90 * s, top: y - 100 * s, width: 180 * s, height: 140 * s, rotate: `${rot}deg`, overflow: "visible" }}>
-    <path d="M-70 30 L-50 -20 L50 -20 L70 30 Z" fill={ORO} stroke={ORO2} strokeWidth={5} />
-    <path d="M-50 -20 L50 -20 L40 -8 L-40 -8 Z" fill="#FDE68A" />
-    {cara ? (
-      <g>
-        <path d="M-22 6 Q-14 12 -6 6" stroke="#7C2D12" strokeWidth={4} fill="none" />
-        <path d="M6 6 Q14 12 22 6" stroke="#7C2D12" strokeWidth={4} fill="none" />
-        <path d="M-8 18 Q0 24 8 18" stroke="#7C2D12" strokeWidth={4} fill="none" />
-      </g>
-    ) : null}
-    {gorro ? (
-      <g>
-        <path d={`M-45 -18 Q-10 -70 40 -${60 + Math.sin(t * 2) * 4} L30 -18 Z`} fill={AZUL} />
-        <circle cx={42} cy={-60 + Math.sin(t * 2) * 4} r={12} fill="white" />
-        <rect x={-50} y={-26} width={86} height={14} rx={7} fill="white" />
-      </g>
-    ) : null}
-  </svg>
-);
+// gráfica: x de 110 a 980, y de 470 (arriba) a 930 (abajo)
+const X0 = 110, X1 = 980, YT = 470, YB = 930;
+const pts = (serie: [number, number][], a0: number, a1: number, vmax: number): Punto[] =>
+  serie.map(([anio, v]) => ({ x: X0 + ((anio - a0) / (a1 - a0)) * (X1 - X0), y: YB - (v / vmax) * (YB - YT) }));
+// valor de 10.000 $ (miles), curvas aproximadas; extremos exactos
+const ORO_2000: [number, number][] = [[2000, 10], [2005, 17.8], [2008, 30], [2011, 54], [2015, 37], [2019, 53], [2020, 65], [2023, 71], [2024, 91], [2025.9, 150], [2026.08, 186], [2026.98, 126]];
+const ACC_2000: [number, number][] = [[2000, 10], [2002.8, 6], [2007.8, 10.5], [2009.2, 4.6], [2013, 12.6], [2019, 22], [2021.9, 32.4], [2022.8, 24], [2024.9, 40], [2025.9, 46.6], [2026.98, 50.6]];
+const ORO_1980: [number, number][] = [[1980.05, 10], [1982.5, 3.5], [1987.9, 5.7], [1993, 4.1], [1999.6, 3], [2002, 3.8], [2005, 6], [2007, 9.4], [2008.05, 10.6]];
 
-/* ---------- Don Tranquilino acostado (cabeza a la izquierda) ---------- */
-type Ojos = "cerrados" | "uno" | "abiertos" | "ojeras";
-const Tranquilino: React.FC<{ x: number; y: number; t: number; ojos: Ojos; abraza: "oro" | "almohada" | "nada" }> = ({ x, y, t, ojos, abraza }) => {
-  const resp = Math.sin(t * 2.2) * 4;
-  const ojo = (cx: number, abierto: boolean) =>
-    abierto ? (
-      <g>
-        <circle cx={cx} cy={-4} r={13} fill="white" />
-        <circle cx={cx + 2} cy={-3} r={6} fill="#1a1a1a" />
-      </g>
-    ) : (
-      <path d={`M${cx - 12} -4 Q${cx} 6 ${cx + 12} -4`} stroke="#1a1a1a" strokeWidth={5} fill="none" strokeLinecap="round" />
-    );
-  return (
-    <svg width={560} height={300} viewBox="-120 -150 560 300" style={{ position: "absolute", left: x - 120, top: y - 150, overflow: "visible" }}>
-      {/* cuerpo con bata (bajo la manta) */}
-      <ellipse cx={170} cy={30 + resp * 0.5} rx={170} ry={60 + resp} fill="#1D4ED8" />
-      {/* cabeza */}
-      <circle cx={0} cy={0} r={62} fill="#E0A877" />
-      {ojo(-20, ojos === "abiertos" || ojos === "ojeras")}
-      {ojo(22, ojos !== "cerrados")}
-      {ojos === "ojeras" ? (
-        <g fill="#6D28D9" opacity={0.55}>
-          <ellipse cx={-20} cy={22} rx={16} ry={20} />
-          <ellipse cx={22} cy={22} rx={16} ry={20} />
-          <rect x={-30} y={30} width={18} height={70} rx={9} />
-          <rect x={12} y={30} width={18} height={60} rx={9} />
-        </g>
-      ) : null}
-      {/* bigote blanco */}
-      <path d="M-26 22 Q0 10 26 22 Q14 34 0 28 Q-14 34 -26 22 Z" fill="#F8FAFC" />
-      {/* gorro de dormir */}
-      <path d={`M-58 -22 Q-30 -88 40 -60 Q80 -50 ${-110 + Math.sin(t * 2) * 6} -${70 - Math.sin(t * 2) * 4} Q-90 -40 -58 -22 Z`} fill={AZUL} />
-      <circle cx={-110 + Math.sin(t * 2) * 6} cy={-70 + Math.sin(t * 2) * 4} r={18} fill="white" />
-      <rect x={-64} y={-34} width={118} height={20} rx={10} fill="white" transform="rotate(-8)" />
-      {/* brazos */}
-      {abraza !== "nada" ? <path d="M70 0 Q120 -50 170 -10" stroke="#1E40AF" strokeWidth={30} fill="none" strokeLinecap="round" /> : null}
-    </svg>
+const Boton: React.FC<{ x: number; y: number; txt: string; color: string; k: number; brilla?: number }> = ({ x, y, txt, color, k, brilla = 0 }) =>
+  k <= 0 ? null : (
+    <div style={{ position: "absolute", left: x, top: y, width: 400, height: 130, borderRadius: 30, background: "#111827", border: `7px solid ${color}`, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: F.anton, fontSize: 84, color, scale: String(Math.min(1, k) + 0.06 * brilla), boxShadow: `0 0 ${20 + 40 * brilla}px ${color}88` }}>{txt}</div>
   );
-};
-
-/* ---------- Oveja (o lingote que salta) ---------- */
-const Oveja: React.FC<{ x: number; y: number; lingote: boolean; t: number }> = ({ x, y, lingote, t }) =>
-  lingote ? (
-    <Lingote x={x} y={y + 20} s={0.55} t={t} />
-  ) : (
-    <svg width={120} height={90} viewBox="-60 -50 120 90" style={{ position: "absolute", left: x - 60, top: y - 50, overflow: "visible" }}>
-      {[-24, 0, 24, -12, 12].map((dx, i) => (
-        <circle key={i} cx={dx} cy={i < 3 ? -6 : -22} r={20} fill="white" />
-      ))}
-      <ellipse cx={38} cy={-10} rx={14} ry={11} fill="#334155" />
-      <rect x={-22} y={8} width={8} height={26} fill="#334155" />
-      <rect x={14} y={8} width={8} height={26} fill="#334155" />
-    </svg>
-  );
-
-const Cuarto: React.FC<{ t: number; noche: number }> = ({ t, noche }) => (
-  <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
-    <defs>
-      <linearGradient id="pared" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stopColor="#1E1B4B" />
-        <stop offset="1" stopColor="#312E81" />
-      </linearGradient>
-    </defs>
-    <rect x={0} y={700} width={1080} height={700} fill="url(#pared)" />
-    {/* ventana con luna */}
-    <rect x={90} y={760} width={220} height={190} rx={14} fill="#0B1026" stroke="#A5B4FC" strokeWidth={8} />
-    <circle cx={240} cy={820} r={34} fill="#FEF3C7" />
-    <circle cx={226} cy={812} r={30} fill="#0B1026" />
-    {Array.from({ length: 6 }, (_, i) => (
-      <circle key={i} cx={120 + i * 32} cy={880 + (i % 2) * 30} r={3} fill="white" opacity={0.4 + 0.4 * Math.sin(t * 3 + i)} />
-    ))}
-    <rect x={195} y={760} width={8} height={190} fill="#A5B4FC" />
-    {/* suelo */}
-    <rect x={0} y={1330} width={1080} height={90} fill="#1F1A3A" />
-    {/* lámpara de noche */}
-    <rect x={0} y={700} width={1080} height={700} fill="#000" opacity={0.25 * noche} />
-  </svg>
-);
-
-const Cama: React.FC = () => (
-  <>
-    <div style={{ position: "absolute", left: 40, top: 1110, width: 40, height: 260, borderRadius: 12, background: "#7C2D12" }} />
-    <div style={{ position: "absolute", left: 60, top: 1230, width: 600, height: 90, borderRadius: 16, background: "#92400E" }} />
-    <div style={{ position: "absolute", left: 640, top: 1200, width: 34, height: 170, borderRadius: 12, background: "#7C2D12" }} />
-    <div style={{ position: "absolute", left: 70, top: 1170, width: 580, height: 70, borderRadius: 20, background: "#E0E7FF" }} />
-  </>
-);
 
 const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) => {
   const t = useSeg();
   const w = usaPalabra(voz, inicios);
   const ini = (id: string) => inicios[id].escena / 30;
 
-  const tDormir = w("hook", "dormir", 3.5);
+  const tDiez = w("hook", "diez", 2.3);
+  const tOro = w("hook", "oro", 3.7);
+  const tAcc = w("hook", "acciones", 4.5);
   const tProm = ini("promesa");
-  const tFeb = ini("feb");
-  const tOvejitas = w("feb", "ovejitas", 2.4);
-  const tMar = ini("mar");
-  const tPeor = w("mar", "peor", 3.0);
-  const tWow = ini("wow");
-  const tPerder = w("wow", "perder", 2.4);
-  const tTreinta = w("wow", "treinta", 3.0);
-  const tCuando = ini("cuando");
-  const tTrece = ini("trece");
-  const tMenos = w("trece", "menos", 2.2);
-  const tPeorA = w("trece", "peor", 4.0);
-  const tUnico = w("trece", "único", 6.4);
-  const tOro2 = w("trece", "oro", 8.6);
+  const tBucle = ini("bucle");
+  const tMalas = w("bucle", "malas", 2.4);
+  const tOroE = ini("oro");
+  const tCiento = w("oro", "ciento", 1.3);
+  const tCinc = w("oro", "cincuenta", 6.0);
+  const tSin = w("oro", "sin", 7.0);
+  const tB2 = ini("bucle2");
+  const tMira = w("bucle2", "mira", 2.1);
+  const tGiro = ini("giro");
+  const tOchenta = w("giro", "ochenta", 1.8);
+  const tVeinti = w("giro", "veintiocho", 3.0);
+  const tEste = w("giro", "este", 5.8);
+  const tTercio = w("giro", "tercio", 7.2);
   const tCierre = ini("cierre");
-  const tNingun = w("cierre", "ningún", 2.5);
+  const tReparte = w("cierre", "reparte", 2.5);
+  const tTu = w("cierre", "tú", 3.5);
 
-  // ---- Alain: escena, pose y boca ----
-  const ids = voz.escenas.map((e) => e.id);
-  const actual = [...ids].reverse().find((id) => t >= inicios[id].escena / 30) ?? ids[0];
-  const ev = voz.escenas.find((e) => e.id === actual)!;
-  const v0 = en(inicios, actual, 0);
-  const palabrasAbs = ev.palabras.map((p) => ({ ...p, inicio: p.inicio + v0, fin: p.fin + v0 }));
-  let pose: PoseAlain = "habla";
-  if (actual === "mar") pose = "piensa";
-  else if (actual === "wow" && t >= tTreinta) pose = "sorpresa";
-  else if (actual === "wow" && t >= tPerder - 0.3) pose = "senala";
-  else if (actual === "cuando") pose = "piensa";
-  else if (actual === "trece" && t >= tOro2 - 0.2) pose = "carcajada";
-  else if (actual === "trece" && t < tMenos) pose = "senala";
-  else if (actual === "cierre" && t >= tNingun) pose = "encoge";
-  const kAlain = t >= tProm - 0.1 ? 1 : 0;
-  const alainBote = t >= tProm - 0.1 ? interpolate(t, [tProm - 0.1, tProm + 0.35], [500, 0], { ...clamp, easing: (x) => 1 - (1 - x) ** 3 }) : 500;
+  // fases
+  const fase2000 = t >= tProm && t < tB2 + 0.4;
+  const fase1980 = t >= tB2 + 0.4 && t < tCierre;
+  const progreso = interpolate(t, [tProm + 0.2, tBucle + 1.2, tCiento - 0.2, tCiento + 1.6], [0, 0.45, 0.45, 1], clamp);
+  const prog1980 = interpolate(t, [tOchenta - 0.2, tVeinti + 1.2], [0, 1], clamp);
+  const anio = Math.round(interpolate(progreso, [0, 1], [2000, 2026]));
+  const sinDiv = entrada(t, tSin - 0.1, 0.3);
 
-  // ---- calendario (progreso) ----
-  let mes = 0;
-  if (t >= tFeb) mes = 1;
-  if (t >= tMar) mes = 2;
-  if (t >= tWow) mes = 2 + Math.floor(interpolate(t, [tWow + 0.6, tTreinta], [0, 6.99], clamp));
-  if (t >= tCuando) mes = 9;
-  if (t >= tTrece) mes = 10;
-  const kCal = entrada(t, tProm + 0.3, 0.35);
-  const golpeMes = (() => {
-    const cambios = [tFeb, tMar, tTrece];
-    const u = cambios.filter((c) => t >= c).pop();
-    return u ? Math.exp(-(t - u) * 7) : 0;
-  })();
+  // Alain
+  let pose: PoseAlain = "piensa";
+  if (t >= tProm) pose = "senala";
+  if (t >= tBucle) pose = "habla";
+  if (t >= tMalas) pose = "encoge";
+  if (t >= tOroE) pose = "habla";
+  if (t >= tCiento + 0.8) pose = "sorpresa";
+  if (t >= tB2) pose = "piensa";
+  if (t >= tGiro) pose = "habla";
+  if (t >= tTercio) pose = "panico";
+  if (t >= tCierre) pose = "habla";
+  if (t >= tTu) pose = "presenta";
+  const escena = voz.escenas.find((e) => t >= ini(e.id) && t < ini(e.id) + inicios[e.id].dur / 30);
+  const palabrasAbs = escena ? escena.palabras.map((p) => ({ ...p, inicio: p.inicio + inicios[escena.id].voz / 30, fin: p.fin + inicios[escena.id].voz / 30 })) : [];
 
-  // ---- app: barra de valor (desde el récord) ----
-  const valor = t < tFeb ? 1 : t < tMar ? interpolate(t, [tFeb + 0.6, tFeb + 1.4], [1, 0.94], clamp) : t < tWow ? interpolate(t, [tMar + 0.4, tPeor], [0.94, 0.86], clamp) : interpolate(t, [tWow + 0.6, tTreinta + 0.4], [0.86, 0.65], clamp);
-  const colorApp = valor > 0.97 ? VERDE : ROJO;
-  const caidas = [tFeb + 0.6, tMar + 0.4, tPerder];
-  const golpeApp = caidas.reduce((a, g) => a + (t >= g ? Math.exp(-(t - g) * 8) : 0), 0);
-  // línea de la gráfica: puntos
-  const puntos = MESES.slice(0, mes + 1).map((_, i) => {
-    const v = [1, 0.94, 0.86, 0.82, 0.78, 0.74, 0.72, 0.69, 0.67, 0.65, 0.66][i];
-    return [40 + i * 58, 20 + (1 - v) * 260] as const;
-  });
-
-  // ---- textos grandes ----
-  const kTitulo = t < tProm + 0.2 ? 1 : 0;
-  const kFeb = ventana(t, tFeb + 0.5, tMar, 0.3);
-  const kMar = ventana(t, tMar + 0.4, tWow, 0.3);
-  const kWowTxt = ventana(t, tTreinta, tCuando, 0.35);
-  const kCuando = ventana(t, tCuando + 0.2, tTrece, 0.3);
-  const anioCal = t >= tCuando ? Math.round(interpolate(t, [tCuando + 0.6, tTrece], [2026, 2013], clamp)) : 2026;
-  const k2013 = ventana(t, tTrece, tCierre, 0.25);
-  const kDato = ventana(t, tMenos, tCierre, 0.3);
-  const kRefugio = entrada(t, tCierre + 0.2, 0.35);
-
-  // ---- Tranquilino ----
-  const ojos: Ojos = t < tDormir ? "abiertos" : t < tFeb ? "cerrados" : t < tMar ? "cerrados" : t < tWow ? "uno" : t < tTrece ? "uno" : t < tCierre ? "ojeras" : "cerrados";
-  const abraza = t >= tCierre ? "almohada" : "oro";
-  const kOvejas = ventana(t, tFeb + 0.3, tWow, 0.3);
-  const ovejasSon = t >= tMar;
-  const zzz = t >= tDormir && t < tWow ? 1 : t >= tCierre + 0.4 ? 1 : 0;
-
-  const sac = [tPerder, tTrece, tOro2].reduce((a, g) => a + (t >= g ? Math.exp(-(t - g) * 10) : 0), 0);
-  const dx = Math.sin(t * 90) * 9 * sac;
-  const dy = Math.cos(t * 77) * 7 * sac;
+  const sac = [tOro, tMalas, tCiento + 1.6, tTercio].reduce((a, g) => a + (t >= g ? Math.exp(-(t - g) * 10) : 0), 0);
+  const dx = Math.sin(t * 90) * 8 * sac;
 
   return (
-    <div style={{ position: "absolute", inset: 0, overflow: "hidden", background: "linear-gradient(180deg,#0F172A,#1E1B4B)" }}>
-      <div style={{ position: "absolute", inset: 0, translate: `${dx}px ${dy}px` }}>
-        <Cuarto t={t} noche={t >= tWow && t < tCierre ? 1 : 0} />
-        <Cama />
-        {/* almohada */}
-        <div style={{ position: "absolute", left: 80, top: 1100, width: 190, height: 90, borderRadius: 40, background: "white" }} />
-        {/* lingote bajo la almohada en el wow */}
-        {t >= tPerder && t < tCierre ? <Lingote x={175} y={1150} s={0.6} /> : null}
-        <Tranquilino x={170} y={1130} t={t} ojos={ojos} abraza={abraza} />
-        {/* lo que abraza */}
-        {abraza === "oro" && !(t >= tPerder && t < tTrece) ? <Lingote x={330} y={1125} s={0.95} rot={-8} /> : null}
-        {abraza === "oro" && t >= tTrece ? null : null}
-        {abraza === "almohada" ? <div style={{ position: "absolute", left: 270, top: 1060, width: 150, height: 110, borderRadius: 40, background: "#FDF2F8", rotate: "-10deg" }} /> : null}
-        {/* manta */}
-        <div style={{ position: "absolute", left: 300, top: 1155, width: 350, height: 90, borderRadius: "30px 30px 12px 12px", background: "repeating-linear-gradient(45deg,#4338CA 0 26px,#6366F1 26px 52px)" }} />
-        {/* mesita con el lingote de gorro en el cierre */}
-        <div style={{ position: "absolute", left: 690, top: 1160, width: 0, height: 0 }} />
-        {kRefugio > 0 ? (
-          <div style={{ opacity: Math.min(1, kRefugio) }}>
-            <div style={{ position: "absolute", left: 60, top: 1000, width: 0 }} />
-            <Lingote x={560} y={1030} s={1.0 * kRefugio} gorro cara t={t} />
+    <div style={{ position: "absolute", inset: 0, overflow: "hidden" }}>
+      <RejillaMilimetrada desplaza={t * 12} />
+      <div style={{ position: "absolute", inset: 0, translate: `${dx}px 0` }}>
+        {/* ===== Gancho: la elección ===== */}
+        {t < tProm + 0.4 ? (
+          <div style={{ position: "absolute", inset: 0, opacity: interpolate(t, [tProm, tProm + 0.4], [1, 0], clamp) }}>
+            <div style={{ position: "absolute", left: 90, right: 120, top: 250, textAlign: "center", fontFamily: FG.mono, fontWeight: 800, fontSize: 64, color: "#E5E7EB" }}>ENERO 2000</div>
+            <div style={{ position: "absolute", left: 90, right: 120, top: 330, textAlign: "center", fontFamily: FG.mono, fontWeight: 800, fontSize: 150, color: "#fff", textShadow: "0 0 30px #ffffff44", scale: String(1 + 0.12 * (t >= tDiez ? Math.exp(-(t - tDiez) * 6) : 0)) }}>10.000 $</div>
+            <Boton x={90} y={600} txt="ORO" color={ORO} k={entrada(t, -0.2, 0.3)} brilla={t >= tOro ? Math.exp(-(t - tOro) * 4) : 0} />
+            <Boton x={560} y={600} txt="ACCIONES" color={ACC} k={entrada(t, -0.1, 0.3)} brilla={t >= tAcc ? Math.exp(-(t - tAcc) * 4) : 0} />
+            <div style={{ position: "absolute", left: 470, top: 625, width: 120, textAlign: "center", fontFamily: F.anton, fontSize: 80, color: "#fff", rotate: `${Math.sin(t * 6) * 8}deg` }}>?</div>
           </div>
         ) : null}
 
-        {/* ovejas (o lingotes) saltando la valla en un globo de sueño */}
-        {kOvejas > 0 ? (
-          <div style={{ position: "absolute", left: 330, top: 760, width: 340, height: 230, opacity: Math.min(1, kOvejas), scale: String(Math.min(1, kOvejas)) }}>
-            <div style={{ position: "absolute", inset: 0, borderRadius: 120, background: "rgba(224,231,255,0.18)", border: "4px solid rgba(224,231,255,0.5)" }} />
-            <div style={{ position: "absolute", left: -40, top: 230, width: 22, height: 22, borderRadius: 11, background: "rgba(224,231,255,0.4)" }} />
-            <svg width={340} height={230} style={{ position: "absolute", inset: 0 }}>
-              <rect x={160} y={140} width={10} height={60} fill="#A16207" />
-              <rect x={130} y={150} width={70} height={8} fill="#A16207" />
-              <rect x={130} y={175} width={70} height={8} fill="#A16207" />
-            </svg>
-            {[0, 1].map((i) => {
-              const ciclo = ((t - tFeb) * 0.9 + i * 0.5) % 1;
-              const ox = 30 + ciclo * 280;
-              if (ovejasSon) {
-                // los lingotes no logran saltar: rebotan contra la valla y caen
-                const cx = Math.min(ox, 120);
-                const caida = ox > 120 ? (ox - 120) * 0.6 : 0;
-                return <Oveja key={i} x={cx} y={170 + caida * 0.3} lingote t={t} />;
-              }
-              const oy = 170 - Math.max(0, Math.sin(((ox - 80) / 180) * Math.PI)) * 110 * (ox > 80 && ox < 260 ? 1 : 0);
-              return <Oveja key={i} x={ox} y={oy} lingote={false} t={t} />;
+        {/* ===== 2000 → 2026 ===== */}
+        {fase2000 ? (
+          <div style={{ position: "absolute", inset: 0, opacity: Math.min(entrada(t, tProm, 0.3), interpolate(t, [tB2, tB2 + 0.4], [1, 0], clamp)) }}>
+            <div style={{ position: "absolute", left: 90, right: 120, top: 240, display: "flex", justifyContent: "space-between", alignItems: "baseline", fontFamily: FG.mono, fontWeight: 800 }}>
+              <span style={{ fontSize: 46, color: GRAF.etiqueta }}>10.000 $ en</span>
+              <span style={{ fontSize: 110, color: "#fff" }}>{anio}</span>
+            </div>
+            <LineaViva puntos={pts(ORO_2000, 2000, 2027, 190)} progreso={progreso} color={ORO} grosor={12} relleno />
+            <LineaViva puntos={pts(ACC_2000, 2000, 2027, 190)} progreso={progreso} color={ACC} grosor={12} relleno />
+            <div style={{ position: "absolute", left: X0, top: YB + 10, fontFamily: FG.mono, fontSize: 28, color: GRAF.etiqueta }}>2000</div>
+            <div style={{ position: "absolute", left: X1 - 90, top: YB + 10, fontFamily: FG.mono, fontSize: 28, color: GRAF.etiqueta }}>2026</div>
+            {t >= tBucle && t < tOroE ? (
+              <div style={{ position: "absolute", left: 140, top: 360, fontFamily: F.anton, fontSize: 70, color: ACC, rotate: "-3deg", scale: String(entrada(t, tBucle + 0.2, 0.25)) }}>¿ELEGISTE ACCIONES? 😬</div>
+            ) : null}
+            {t >= tCiento - 0.1 ? (
+              <div style={{ position: "absolute", left: 90, top: 990, scale: String(entrada(t, tCiento - 0.1, 0.3)), transformOrigin: "0 50%" }}>
+                <div style={{ fontFamily: FG.mono, fontWeight: 800, fontSize: 30, color: ORO }}>ORO HOY</div>
+                <div style={{ fontFamily: FG.mono, fontWeight: 800, fontSize: 76, color: ORO }}>≈125.900 $</div>
+              </div>
+            ) : null}
+            {t >= tCinc - 0.1 ? (
+              <div style={{ position: "absolute", left: 90, top: 1130, scale: String(entrada(t, tCinc - 0.1, 0.3)), transformOrigin: "0 50%" }}>
+                <div style={{ fontFamily: FG.mono, fontWeight: 800, fontSize: 30, color: ACC }}>ACCIONES (S&P 500) HOY</div>
+                <div style={{ fontFamily: FG.mono, fontWeight: 800, fontSize: 76, color: ACC }}>≈50.600 $</div>
+                <div style={{ fontFamily: FG.mono, fontWeight: 500, fontSize: 26, color: "#E5E7EB", opacity: sinDiv }}>solo precio, sin dividendos (con ellos, más)</div>
+              </div>
+            ) : null}
+            <div style={{ position: "absolute", left: 90, width: 540, top: 1265, fontFamily: FG.mono, fontSize: 21, color: GRAF.etiqueta, lineHeight: 1.3, opacity: entrada(t, tCiento, 0.3) }}>
+              Oro 288,75 $/oz (19 ene 2000, LBMA) → 3.636 $ (25 dic 2026, Macrotrends) · S&P 500 1.469 → 7.431 (24 dic 2026) · curvas aproximadas · lo pasado no garantiza nada
+            </div>
+          </div>
+        ) : null}
+
+        {/* ===== bucle 2 ===== */}
+        {t >= tB2 && t < tGiro + 0.3 ? (
+          <div style={{ position: "absolute", left: 90, right: 120, top: 560, textAlign: "center", fontFamily: F.anton, fontSize: 110, color: ORO, opacity: Math.min(entrada(t, tB2 + 0.1, 0.25), interpolate(t, [tGiro, tGiro + 0.3], [1, 0], clamp)), textShadow: "0 0 40px #FBBF2466" }}>
+            ¿ORO SIEMPRE?
+            <div style={{ fontFamily: FG.mono, fontSize: 60, color: "#E5E7EB", opacity: entrada(t, tMira, 0.25) }}>⏪ 1980</div>
+          </div>
+        ) : null}
+
+        {/* ===== 1980 → 2008 y 2026 ===== */}
+        {fase1980 && t >= tGiro ? (
+          <div style={{ position: "absolute", inset: 0, opacity: entrada(t, tGiro, 0.3) }}>
+            <div style={{ position: "absolute", left: 90, right: 120, top: 240, fontFamily: FG.mono, fontWeight: 800, fontSize: 46, color: ORO }}>ORO COMPRADO EN ENERO DE 1980</div>
+            <div style={{ position: "absolute", left: 90, right: 120, top: 300, fontFamily: FG.mono, fontWeight: 800, fontSize: 40, color: GRAF.etiqueta }}>850 $/oz · 21 ene 1980</div>
+            {/* línea del precio de compra */}
+            <div style={{ position: "absolute", left: X0, width: X1 - X0, top: pts([[1980, 10]], 1980, 2009, 12)[0].y, borderTop: "4px dashed #FDE68A88" }} />
+            <LineaViva puntos={pts(ORO_1980, 1980, 2009, 12)} progreso={prog1980} color={ORO} grosor={12} relleno />
+            <div style={{ position: "absolute", left: X0, top: YB + 10, fontFamily: FG.mono, fontSize: 28, color: GRAF.etiqueta }}>1980</div>
+            <div style={{ position: "absolute", left: X1 - 90, top: YB + 10, fontFamily: FG.mono, fontSize: 28, color: GRAF.etiqueta }}>2008</div>
+            {t >= tVeinti - 0.1 ? (
+              <div style={{ position: "absolute", left: 300, top: 640, fontFamily: F.anton, fontSize: 120, color: "#fff", scale: String(entrada(t, tVeinti - 0.1, 0.3)), textShadow: "0 6px 0 #000" }}>CASI 28 AÑOS</div>
+            ) : null}
+            {t >= tEste - 0.1 ? (
+              <div style={{ position: "absolute", left: 90, width: 540, top: 1000, background: "#111827", border: `6px solid ${ROJO}`, borderRadius: 26, padding: "14px 26px", scale: String(entrada(t, tEste - 0.1, 0.3)), transformOrigin: "0 50%" }}>
+                <div style={{ fontFamily: FG.mono, fontWeight: 800, fontSize: 27, color: "#E5E7EB", lineHeight: 1.25 }}>Y EN 2026:<br />5.379 $ (29 ene) → 3.636 $</div>
+                <div style={{ fontFamily: F.anton, fontSize: 96, color: ROJO, scale: String(1 + 0.15 * (t >= tTercio ? Math.exp(-(t - tTercio) * 6) : 0)), transformOrigin: "0 50%" }}>−32 %</div>
+              </div>
+            ) : null}
+            <div style={{ position: "absolute", left: 90, width: 540, top: 1290, fontFamily: FG.mono, fontSize: 21, color: GRAF.etiqueta, lineHeight: 1.3 }}>LBMA · USGS · BullionVault · Macrotrends · curva aproximada · lo pasado no garantiza nada</div>
+          </div>
+        ) : null}
+
+        {/* ===== Cierre ===== */}
+        {t >= tCierre ? (
+          <div style={{ position: "absolute", inset: 0, opacity: entrada(t, tCierre, 0.3) }}>
+            <div style={{ position: "absolute", left: 90, right: 120, top: 260, textAlign: "center", fontFamily: F.anton, fontSize: 96, color: "#fff", lineHeight: 1.05 }}>NINGUNO GANA<br />SIEMPRE</div>
+            {/* reparte: dos montones */}
+            {[{ c: ORO, x: 180, txt: "ORO" }, { c: ACC, x: 470, txt: "ACCIONES" }].map((m, i) => {
+              const k = entrada(t, tReparte - 0.2 + i * 0.25, 0.3);
+              return (
+                <div key={m.txt} style={{ position: "absolute", left: m.x, top: 560, width: 260, textAlign: "center", opacity: Math.min(1, k), translate: `0 ${(1 - Math.min(1, k)) * 60}px` }}>
+                  {Array.from({ length: 4 }, (_, j) => (
+                    <div key={j} style={{ width: 200, height: 44, margin: "0 auto 6px", borderRadius: 10, background: m.c, border: "4px solid #0B1026" }} />
+                  ))}
+                  <div style={{ fontFamily: FG.mono, fontWeight: 800, fontSize: 34, color: m.c }}>{m.txt}</div>
+                </div>
+              );
             })}
-          </div>
-        ) : null}
-
-        {zzz > 0 ? (
-          <div style={{ position: "absolute", left: 120, top: 960, fontFamily: F.anton, fontSize: 60, color: "#C7D2FE" }}>
-            {["Z", "z", "z"].map((z, i) => (
-              <span key={i} style={{ position: "absolute", left: i * 40, top: -((t * 40 + i * 30) % 90), opacity: 0.4 + 0.6 * ((i + t) % 1) }}>{z}</span>
-            ))}
+            <div style={{ position: "absolute", left: 90, top: 910, background: "#FDE68A", color: "#0B1026", fontFamily: F.anton, fontSize: 70, padding: "6px 30px", borderRadius: 999, scale: String(entrada(t, tTu - 0.1, 0.3)), transformOrigin: "0 50%" }}>¿TÚ QUÉ ELEGISTE? 👇</div>
+            <div style={{ position: "absolute", left: 90, width: 540, top: 1040, background: "rgba(17,24,39,0.85)", color: "#fff", fontFamily: F.roboto, fontWeight: 500, fontSize: 27, lineHeight: 1.3, padding: "8px 16px", borderRadius: 10 }}>
+              <b style={{ color: "#FDE68A" }}>Lo pasado no garantiza nada.</b> Esto no es una recomendación de inversión. Contenido informativo, no es asesoramiento financiero.
+            </div>
           </div>
         ) : null}
       </div>
 
-      {/* ===== App de inversión inventada ===== */}
-      <div style={{ position: "absolute", top: 220, left: 90, right: 120, height: 330, borderRadius: 34, background: "linear-gradient(170deg,#0F3D3E,#111827)", border: `5px solid ${colorApp}`, boxShadow: `0 0 ${16 + 30 * Math.min(1, golpeApp)}px ${colorApp}88`, overflow: "hidden", translate: `${Math.sin(t * 70) * 8 * Math.min(1, golpeApp)}px 0px` }}>
-        <div style={{ position: "absolute", left: 30, top: 20, fontFamily: F.roboto, fontWeight: 700, fontSize: 32, color: "rgba(255,255,255,0.75)" }}>Mi inversión · ORO</div>
-        <div style={{ position: "absolute", right: 30, top: 16, fontFamily: F.anton, fontSize: 44, color: colorApp }}>{t < tFeb ? "RÉCORD ▲" : t < tMar ? "FEB ▼" : t < tWow ? "MAR ▼▼" : t < tTrece ? `${MESES[mes]} ▼` : "NOV ▼"}</div>
-        <div style={{ position: "absolute", left: 30, top: 70, fontFamily: F.anton, fontSize: 96, color: "white", lineHeight: 1 }}>{t < tProm ? "ENERO 2026" : t < tTrece ? (t >= tTreinta ? "≈ −35 %" : "DESDE EL RÉCORD") : "−16,4 %"}</div>
-        {/* barra */}
-        <div style={{ position: "absolute", left: 30, right: 30, top: 200, height: 46, borderRadius: 23, background: "rgba(255,255,255,0.12)", overflow: "hidden" }}>
-          <div style={{ width: `${(t >= tTrece ? 0.65 : valor) * 100}%`, height: "100%", background: `linear-gradient(90deg, ${ORO2}, ${ORO})` }} />
-        </div>
-        <div style={{ position: "absolute", left: 30, right: 30, top: 258, fontFamily: F.roboto, fontWeight: 500, fontSize: 30, color: "rgba(255,255,255,0.8)" }}>
-          {t < tTrece ? "valor desde el récord de enero" : "ene–nov 2026 · peor año desde 2013"}
-        </div>
-        {/* mini gráfica */}
-        {mes > 0 && t < tTrece ? (
-          <svg width={680} height={300} style={{ position: "absolute", right: -40, top: 40, opacity: 0.35 }}>
-            <polyline points={puntos.map(([x, y]) => `${x},${y}`).join(" ")} stroke={ROJO} strokeWidth={8} fill="none" strokeLinejoin="round" />
-          </svg>
-        ) : null}
-      </div>
-
-      {/* calendario ENE → NOV */}
-      {kCal > 0 ? (
-        <div style={{ position: "absolute", top: 570, left: 60, right: 90, display: "flex", justifyContent: "space-between", opacity: Math.min(1, kCal) }}>
-          {MESES.map((m, i) => (
-            <div key={m} style={{ width: 76, height: 58, borderRadius: 12, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: F.anton, fontSize: 30, color: i === mes ? "#0B1026" : i < mes ? "#FCA5A5" : "rgba(255,255,255,0.5)", background: i === mes ? ORO : i < mes ? "rgba(239,68,68,0.25)" : "rgba(255,255,255,0.08)", border: i === mes ? "3px solid white" : "3px solid transparent", scale: String(i === mes ? 1.15 + 0.2 * golpeMes : 1) }}>
-              {m}
-            </div>
-          ))}
-        </div>
-      ) : null}
-
-      {/* rótulos */}
-      {kTitulo > 0 ? (
-        <div style={{ position: "absolute", top: 650, left: 90, right: 120, textAlign: "center", fontFamily: F.anton, fontSize: 64, color: ORO, textShadow: "0 4px 18px rgba(0,0,0,0.8)" }}>
-          «LO MÁS SEGURO DEL MUNDO»
-        </div>
-      ) : null}
-      {kMar > 0 ? (
-        <div style={{ position: "absolute", top: 680, left: 280, width: 460, textAlign: "center", scale: String(kMar), fontFamily: F.anton, fontSize: 48, color: "white", whiteSpace: "nowrap" }}>
-          <span style={{ background: ROJO, padding: "4px 18px", borderRadius: 14 }}>LO PEOR… AÚN NO</span>
-        </div>
-      ) : null}
-      {kFeb > 0 ? (
-        <div style={{ position: "absolute", top: 680, left: 280, width: 460, textAlign: "center", scale: String(kFeb), fontFamily: F.anton, fontSize: 48, color: "#0B1026", whiteSpace: "nowrap" }}>
-          <span style={{ background: "white", padding: "4px 18px", borderRadius: 14 }}>1, 2, 3 OVEJITAS…</span>
-        </div>
-      ) : null}
-      {kWowTxt > 0 ? (
-        <div style={{ position: "absolute", top: 650, left: 60, right: 380, textAlign: "center", scale: String(kWowTxt) }}>
-          <div style={{ display: "inline-block", background: "white", color: "#0B1026", fontFamily: F.anton, fontSize: 70, padding: "6px 24px", borderRadius: 22, border: `7px solid ${ROJO}`, rotate: "-3deg" }}>≈ −35 %</div>
-          <div style={{ marginTop: 10, fontFamily: F.roboto, fontWeight: 700, fontSize: 28, color: "white" }}>
-            <span style={{ background: "rgba(11,16,38,0.85)", padding: "4px 12px", borderRadius: 8 }}>Datos pasados: no garantizan nada</span>
-          </div>
-        </div>
-      ) : null}
-      {kCuando > 0 ? (
-        <div style={{ position: "absolute", top: 660, left: 140, width: 360, textAlign: "center", scale: String(kCuando) }}>
-          <div style={{ display: "inline-block", width: 260, borderRadius: 18, overflow: "hidden", border: "5px solid white", background: "white", rotate: `${Math.sin(t * 20) * 4}deg` }}>
-            <div style={{ background: ROJO, color: "white", fontFamily: F.anton, fontSize: 40, padding: "4px 0" }}>¿CUÁNDO?</div>
-            <div style={{ fontFamily: F.anton, fontSize: 92, color: "#0B1026", lineHeight: 1.15 }}>{anioCal}</div>
-          </div>
-        </div>
-      ) : null}
-      {k2013 > 0 ? (
-        <div style={{ position: "absolute", top: 640, left: 60, right: 380, textAlign: "center", scale: String(0.5 + 0.5 * Math.min(1, k2013) + 0.6 * Math.exp(-(t - tTrece) * 9)) }}>
-          <div style={{ display: "inline-block", background: ROJO, color: "white", fontFamily: F.anton, fontSize: 110, padding: "0 26px", borderRadius: 22, rotate: "-4deg", boxShadow: "0 14px 30px rgba(0,0,0,0.5)" }}>2013</div>
-          {kDato > 0 ? (
-            <div style={{ marginTop: 14, fontFamily: F.anton, fontSize: 40, color: "white", opacity: Math.min(1, kDato) }}>
-              <span style={{ background: "rgba(11,16,38,0.88)", padding: "4px 14px", borderRadius: 12, border: `3px solid ${ORO}` }}>{t >= tPeorA ? "PEOR AÑO DESDE 2013" : "ENE–NOV 2026: −16,4 %"}</span>
-            </div>
-          ) : null}
-        </div>
-      ) : null}
-      {kRefugio > 0 ? (
-        <div style={{ position: "absolute", top: 660, left: 60, right: 380, textAlign: "center", scale: String(kRefugio) }}>
-          <span style={{ display: "inline-block", background: "white", color: "#0B1026", fontFamily: F.anton, fontSize: 64, padding: "6px 22px", borderRadius: 20, border: `6px solid ${ORO}` }}>REFUGIO ≠ NO BAJA</span>
-        </div>
-      ) : null}
-
-      {/* Alain */}
-      {kAlain > 0 ? (
-        <div style={{ position: "absolute", inset: 0, translate: `0px ${alainBote}px` }}>
-          <Alain pose={pose} palabras={pose === "habla" ? palabrasAbs : undefined} alto={600} x={650} bottom={500} entrada={false} espejo={pose === "senala"} />
-        </div>
-      ) : null}
-
-      {t >= tCierre + 0.3 ? <Aviso y={1262} caja texto="Esto no es una recomendación de inversión. Contenido informativo, no es asesoramiento financiero." /> : null}
+      <Alain pose={pose} palabras={pose === "habla" ? palabrasAbs : undefined} alto={470} x={650} bottom={500} entrada={false} />
 
       {/* efectos */}
-      <Sfx s="ding" volumen={0.3} en={0.1} />
-      <Sfx s="pop" volumen={0.35} en={tProm + 0.1} />
-      <Sfx s="swoosh" volumen={0.3} en={tFeb} />
-      <Sfx s="pop" volumen={0.3} en={tOvejitas} />
-      <Sfx s="swoosh" volumen={0.3} en={tMar} />
-      <Sfx s="riser" volumen={0.3} en={tWow} />
-      <Sfx s="impacto" volumen={0.45} en={tPerder} />
-      <Sfx s="ding" volumen={0.35} en={tTreinta} />
-      <Sfx s="riser" volumen={0.25} en={tCuando + 0.4} />
-      <Sfx s="impacto" volumen={0.5} en={tTrece} />
-      <Chispas en={tTrece} x={360} y={720} color={ROJO} n={24} />
-      <Sfx s="pop" volumen={0.35} en={tMenos} />
-      <Sfx s="pop" volumen={0.3} en={tUnico} />
-      <Sfx s="impacto" volumen={0.35} en={tOro2} />
-      <Sfx s="pop" volumen={0.4} en={tCierre + 0.2} />
+      <Sfx s="impacto" volumen={0.4} en={0.05} />
+      <Sfx s="pop" volumen={0.4} en={tOro} />
+      <Sfx s="pop" volumen={0.4} en={tAcc} />
+      <Sfx s="swoosh" volumen={0.3} en={tProm} />
+      <Sfx s="impacto" volumen={0.45} en={tMalas} />
+      <Sfx s="riser" volumen={0.3} en={tCiento - 1.2} />
+      <Sfx s="ding" volumen={0.45} en={tCiento + 0.2} />
+      <Chispas en={tCiento + 0.2} x={300} y={1040} color={ORO} n={16} />
+      <Sfx s="pop" volumen={0.4} en={tCinc} />
+      <Sfx s="whoosh" volumen={0.35} en={tB2 + 0.1} />
+      <Sfx s="swoosh" volumen={0.3} en={tMira} />
+      <Sfx s="ding" volumen={0.35} en={tVeinti} />
+      <Sfx s="impacto" volumen={0.5} en={tTercio} />
+      <Sfx s="pop" volumen={0.35} en={tReparte} />
+      <Sfx s="click" volumen={0.4} en={tTu} />
     </div>
   );
 };
 
-const ESCENAS: DefEscena[] = ["hook", "promesa", "feb", "mar", "wow", "cuando", "trece", "cierre"].map((id) => ({ id, render: () => null }));
+const ESCENAS: DefEscena[] = ["hook", "promesa", "bucle", "oro", "bucle2", "giro", "cierre"].map((id) => ({ id, render: () => null }));
 
 export const W5204: React.FC<PropsVoz> = ({ voz, videoId }) =>
   voz ? (
-    <Montaje
-      videoId={videoId}
-      voz={voz}
-      escenas={ESCENAS}
-      extra={EXTRA_W5204}
-      pista="quiet-courtyard.mp3"
-      nivelMusica={0.85}
-      subtitulos="caja"
-      subY={440}
-      fondoFijo={({ inicios }) => <Escenario inicios={inicios} voz={voz} />}
-    />
+    <Montaje videoId={videoId} voz={voz} escenas={ESCENAS} extra={EXTRA_W5204} pista="piano-strings-light.mp3" subtitulos="caja" subY={430} fondoFijo={({ inicios }) => <Escenario inicios={inicios} voz={voz} />} />
   ) : null;

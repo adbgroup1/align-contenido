@@ -64,7 +64,7 @@ salen de una casilla pendiente:
 | Cómo gana dinero un negocio | Funciona (GTA, Marvel) | Seguir: es lo que mejor va |
 | Bonos | Rehacer (W52-11) | Dos bonos en la mesa: ¿cuál compras tú? |
 | Interés compuesto | Hecho (1.405 y 241) | Solo con una elección delante |
-| Protección y gestión patrimonial | Rehaciéndose (W52-04, oro) | Dos familias con lo mismo; a una se le cae todo a la vez |
+| Protección y gestión patrimonial | Hecho: W52-04, vie 1 ene (oro o acciones) | Dos familias con lo mismo; a una se le cae todo a la vez |
 | Planificar la compra de una vivienda | Pendiente | Dos amigos, la misma casa, dos entradas: lo que paga cada uno al final |
 | Inflación, tipos y productividad («superimportante») | Pendiente | Un solo tablero: se mueve una pieza y se ve qué arrastra |
 

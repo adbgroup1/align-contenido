@@ -731,18 +731,6 @@
    "fecha": "2026-12-17"
   },
   {
-   "id": "W52-04",
-   "estilo": "banco",
-   "formato": "marcador-baja-calendario",
-   "cierre": "remate",
-   "pista": "quiet-courtyard.mp3",
-   "tema": "general",
-   "materia": "inversion",
-   "leccion": "si",
-   "cta": "no",
-   "fecha": "2026-12-17"
-  },
-  {
    "id": "W51-13",
    "estilo": "objetos",
    "formato": "saldo que se vacía",
@@ -952,6 +940,18 @@
    "formato": "dilema A/B con contador",
    "cierre": "pregunta",
    "pista": "sunlight.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-26"
+  },
+  {
+   "id": "W52-04",
+   "estilo": "grafica",
+   "formato": "eleccion con dos giros",
+   "cierre": "pregunta",
+   "pista": "piano-strings-light.mp3",
    "tema": "general",
    "materia": "inversion",
    "leccion": "si",

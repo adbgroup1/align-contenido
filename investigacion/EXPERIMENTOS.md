@@ -34,7 +34,7 @@ pasados se mueven al histórico los lunes (Resultados).
 | Mar 29 | W53-07 «Tres cajas: ¿cuál abres?» (nuevo, en dólares; voz Valeria) | H16 + H38 | Aprobado 26 dic (8,2; 40,5 s) |
 | Mié 30 | W53-01 pizzas y bitcoins, corregido (quien las cobró las gastó; precio del 26 dic; voz Brian) | H84 (var. 2) + H64 | Aprobado 26 dic (8,2; 44,3 s) |
 | Jue 31 | W52-06 «Dos panaderías iguales: ¿cuál compras?» (PER; voz Mario) | H62 + H75 | Aprobado 26 dic (8,1; 40,1 s) |
-| Vie 1 | W52-04 oro o acciones, como elección (Alain) | H62 + H65 | Se rehace el 26 por la noche |
+| Vie 1 | W52-04 «Año 2000, 10.000 $: ¿oro o acciones?» (Alain, eleven_v4) | H62 + H65 | Aprobado 26 dic (ver nota en Notion) |
 | Sáb 2 | W53-05 propósito de Navidad a plazos (Alain) | H85 + H65 | Aprobado; sale solo si no hay nada mejor |
 
 **Retirados el 26 dic** (borrador en Metricool, no se reactivan): W52-10 petróleo (sin voz), W52-04 oro (versión vieja) y
