@@ -19,7 +19,7 @@ cambios antes que nada.
 4. **ID:** `W<nn>-<nn>`, la semana de trabajo y el siguiente número libre en Notion.
 5. **Crea la fila en Vídeos:** ID, Título, Estado = `Guion`, Semana, Pilar, Palabra clave (el CTA, o vacía), Hook, Tipo de
    idea (`Probado` si repite un mecanismo que ya pasó de 1.000; si no, `Experimento`), Tipo de gancho, Plataformas
-   (Instagram y YouTube; TikTok cuando `GUIA.md` lo permita; carrusel, solo Instagram) y **Patrón**:
+   (Instagram, YouTube y TikTok; carrusel, solo Instagram) y **Patrón**:
    `Reel · A/B · H5 · ficha «…»`. El guion va dentro de la página.
 
 ## Guion de un reel

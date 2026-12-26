@@ -75,8 +75,8 @@ Cuenta los **días de publicación cubiertos**: días desde hoy con algo ya prog
 
 ### Qué entra en «Necesito de ti:»
 
-- **TikTok sin conectar:** mientras `getBrandSettings` no diga `align_finanzas`, una línea, **solo los lunes**: «Falta
-  conectar @align_finanzas en Metricool».
+- **TikTok desconectado:** si `tiktokData` está vacío o no es `align_finance`, una línea: «Hay que volver a conectar
+  @align_finance en Metricool».
 - **Metricool al límite** del plan este mes (lo avisa Decisiones; recuérdalo si sigue igual): «Hay que pagar
   Metricool para seguir publicando».
 - **Ideas de Andrés sin ver:** filas de la base «Ideas de Andrés» con «Estado» = `Sin ver` (y fichas de

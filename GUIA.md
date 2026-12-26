@@ -166,9 +166,8 @@ fuera) y 2 para explorar. Explorar más cuesta vídeos flojos, y la meta es que 
 - **Hora:** de partida, 13:30 de Ciudad de México (20:30 de España). La hora es un experimento. `America/Mexico_City`.
 - **Instagram @align_finanzas:** reels solo en la pestaña Reels; nunca Trial Reel. Carruseles, solo aquí.
 - **YouTube @ALIGNbyADB:** Shorts, con título propio de 70 caracteres como máximo.
-- **TikTok @align_finanzas:** Andrés lo activó el 26 dic. **Solo se publica si la cuenta conectada en Metricool
-  (`getBrandSettings` → `tiktokData`) es `align_finanzas`.** El 26 dic estaba conectada otra, `adlb167`: ahí no se
-  publica nada. En cuanto aparezca la buena, se añade a cada reel sin preguntar.
+- **TikTok @align_finance:** conectada por Andrés el 26 dic. Va en todos los reels. Si Metricool (`getBrandSettings` →
+  `tiktokData`) muestra otra cuenta, no se publica en ella y se avisa.
 - **Carril exprés:** Investigación de tarde (15:00) escribe el guion de lo que caduca en 1–3 días → Producción exprés
   (17:00) → Decisiones (21:00) lo publica esa noche. Como mucho 1 al día.
 - **Metricool:** el límite del plan es el que diga su error. Si frena, un correo a Andrés al mes y se prioriza Instagram.

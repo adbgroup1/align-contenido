@@ -19,7 +19,7 @@ pasados se mueven al histórico los lunes (Resultados).
 
 - **Instagram:** 11 de 47 reels llegan a 1.000; mediana de todos, 193; 29 por debajo de 250. Mejor: W49-25 «Tía Chuy», 2.649.
 - **YouTube:** mediana de unas 1.050 por vídeo; va mejor que Instagram.
-- **TikTok:** sin vídeos (cuenta por reconectar).
+- **TikTok:** conectada el 26 dic (@align_finance); el primer vídeo sale esa noche.
 - **Lo último:** W52-14 «canción de 1994» 729 (corto; repetir una vez con otro activo famoso) · W52-08 «0,5 % o 10.000 $» 241
   a las 14 h (sin veredicto) · W52-09 «12 días» 162 y W52-15 «jitomate» 178 (flojos).
 - **Compartidos:** 0 desde el 23 dic. El CTA «envíaselo a…» no los mueve.
@@ -65,7 +65,7 @@ Las fórmulas bloqueadas están en `ERRORES.md`. Además: retos de ahorro con ca
 - **H64 · Progreso visible:** contador o estaciones suben el tiempo visto.
 - **H65 · Alain narra:** retiene y gana seguidores más que el narrador anónimo.
 - **H68 · Voz latina neutra:** qué narrador de `voces.json` gana (3 vídeos o más y +15 %).
-- **H94 · Misma pieza, tres redes:** cuando TikTok esté conectado, ¿el vídeo que cumple en YouTube y no en Instagram cumple en
+- **H94 · Misma pieza, tres redes:** ¿el vídeo que cumple en YouTube y no en Instagram cumple en
   TikTok? Si es así, el problema de Instagram es de la cuenta (pocos seguidores), no del vídeo.
 
 ## Hipótesis de Investigación, por fecha

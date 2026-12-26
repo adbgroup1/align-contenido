@@ -47,14 +47,13 @@ Si no hay ninguna y los próximos 3 días ya tienen publicación, responde «Sin
 del vídeo, sin enlaces.
 
 **Reel:**
-- `media` = [la URL pública del MP4]; `providers` = Instagram, YouTube y, si toca, TikTok;
+- `media` = [la URL pública del MP4]; `providers` = Instagram, YouTube y TikTok;
 - `instagramData`: `{"type":"REEL","showReelOnFeed":false,"isAiGenerated":true}`. `showReelOnFeed` siempre `false`
   (Andrés). Nunca `TRIAL_REEL`: falla;
 - `youtubeData`: `{"type":"short","title":"<título>","madeForKids":false,"privacy":"public","isAiGeneratedContent":true}`;
-- **TikTok, solo si `getBrandSettings` dice que `tiktokData` es `align_finanzas`.** Entonces va en todos los reels, sin
-  preguntar: `tiktokData`: `{"privacyOption":"PUBLIC_TO_EVERYONE","isAigc":true}`. **Con cualquier otra cuenta (el 26 dic era
-  `adlb167`) no se publica en TikTok.** El primer día que aparezca la buena, añade TikTok también a lo ya programado y dilo
-  en el resumen.
+- **TikTok, en todos los reels** (cuenta `align_finance`): `tiktokData`:
+  `{"title":"<el título de YouTube>","privacyOption":"PUBLIC_TO_EVERYONE","isAigc":true}`. Sin `title` da error. Si
+  `getBrandSettings` muestra otra cuenta en `tiktokData`, no publiques en ella y dilo en el resumen.
 
 **Carrusel:** `media` = las láminas en orden; solo Instagram; `instagramData`: `{"type":"POST","isAiGenerated":true}`.
 
@@ -72,5 +71,5 @@ Apunta en `EXPERIMENTOS.md`, junto a su hipótesis, el ID, la fecha y la hora.
 
 ## Termina
 
-Resumen corto: qué se ha programado (ID, día, hora y redes), días cubiertos, huecos sin cubrir y si TikTok ya está bien
-conectado.
+Resumen corto: qué se ha programado (ID, día, hora y redes), días cubiertos, huecos sin cubrir y si alguna red ha dado
+error.
