@@ -1,0 +1,112 @@
+{
+ "id": "6kA00k5pu2M",
+ "url": "https://www.youtube.com/shorts/6kA00k5pu2M",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "The Difference Between Rich And Poor #2danimation #animation",
+ "canal": "Tiny Head Studio",
+ "vistas": 29781,
+ "ratio": 438,
+ "duracion_s": 76,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y economía",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta existencial sobre ricos y pobres con animación 3D de un hombre rico flotando sobre monedas.",
+  "tecnica": "Pregunta desafiante + contraste visual inmediato de riqueza extrema.",
+  "por_que_engancha": "Apela a una injusticia percibida en la sociedad y promete una explicación sencilla."
+ },
+ "second_gancho": "La metáfora extrema de perderlo todo y empezar de cero con una sola gallina.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Animación de un hombre rico flotando y luego un minero pobre con una moneda.",
+   "tecnica_visual": "Contraste 3D y pizarra explicativa con gallina animada."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 15,
+   "que_se_ve": "Mano gigante divina elimina toda la riqueza del mundo; personajes metidos en barriles.",
+   "tecnica_visual": "Zoom out masivo y plano cenital de barriles ordenados."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 33,
+   "que_se_ve": "Reparto de una gallina por persona y las tres reacciones diferentes de los grupos.",
+   "tecnica_visual": "Split screen mental y paneo horizontal entre barriles."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 56,
+   "que_se_ve": "Alianzas entre grupos, gráficos en pizarra y multiplicación de pollos y gallineros.",
+   "tecnica_visual": "Timelapses rápidos de crecimiento arquitectónico y animal."
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 76,
+   "que_se_ve": "Consolidación de las tres clases sociales: pobres, clase media y ricos.",
+   "tecnica_visual": "Plano general comparativo de las viviendas y división final de clases."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 2.7,
+  "comentario": "Ritmo dinámico constante impulsado por la narrativa de fábula y cambios de escala."
+ },
+ "momento_wow": {
+  "segundo": 6,
+  "que_pasa": "La mano gigante de Dios borra todas las casas y monedas de golpe en un instante."
+ },
+ "cierre": {
+  "tipo": "Conclusión sociológica y moraleja del sistema económico.",
+  "hace_bucle": false,
+  "cta": "Ninguna explícita, formato de divulgación pura."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con bordes oscuros para máxima legibilidad.",
+  "animacion": "Pop-in palabra por palabra sincronizado con la locución.",
+  "subtitulos": "Dinámicos, resaltando palabras clave en amarillo o blanco."
+ },
+ "color_y_luz": "Paleta brillante tipo videojuego casual 3D con colores saturados y alegres.",
+ "camar_y_transiciones": [
+  "Cámara cenital en transiciones clave",
+  "Zooms rápidos hacia adelante",
+  "Paneos laterales entre personajes"
+ ],
+ "efectos": [
+  "Monedas cayendo",
+  "Efecto de luz divina",
+  "Sonidos de pollos y ambiente de granja"
+ ],
+ "graficos_y_datos": "Pizarra escolar improvisada que explica ecuaciones sencillas con gallinas.",
+ "sonido": {
+  "voz": "Locución masculina enérgica, clara y cercana.",
+  "musica": "Beats rítmicos de fondo estilo comedia animada.",
+  "efectos_sonido": [
+   "Cloqueo de gallinas",
+   "Monedas",
+   "Whooshes de transición"
+  ],
+  "mezcla": "Voces y efectos muy destacados sobre música alegre y ligera."
+ },
+ "que_lo_hace_premium": [
+  "Narrativa impecable de fábula económica aplicable a la vida real.",
+  "Modelos 3D limpios y expresivos sin saturar.",
+  "Sincronización perfecta entre la animación y el concepto financiero."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico palabra por palabra con resaltado",
+   "como_hacerlo_en_codigo": "Usar un array de palabras con timestamps y aplicar interpolaciones de escala (spring) en cada span al activarse."
+  },
+  {
+   "tecnica": "Multiplicación de elementos en cuadrícula (gallineros)",
+   "como_hacerlo_en_codigo": "Generar bucles en React para renderizar componentes grid con transformaciones CSS basadas en el tiempo transcurrido."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar la inflación o el interés compuesto usando la misma metáfora de criar gallinas pero aplicada al código y servidores.",
+ "mecanismo_humor": "ninguno (parábola)",
+ "estilo_visual": "2D/3D minimalista con mano gigante",
+ "jerga": "inglés"
+}

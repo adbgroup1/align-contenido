@@ -1,0 +1,124 @@
+{
+ "id": "ws9xFW4_AH8",
+ "url": "https://www.youtube.com/shorts/ws9xFW4_AH8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Cuántos años tendrías que trabajar para acumular el aguinaldo de un senador?",
+ "canal": "Capital Sano",
+ "vistas": 7226,
+ "ratio": 233.1,
+ "duracion_s": 138,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y desigualdad económica",
+ "hook": {
+  "texto_y_visual_0_3s": "¿Cuántos años tendrías que trabajar para acumular el aguinaldo de un senador?",
+  "tecnica": "pregunta retórica provocadora con contraste visual extremo",
+  "por_que_engancha": "ataca directamente un sesgo de justicia social y presenta una cifra exorbitante en el primer segundo"
+ },
+ "segundo_gancho": "Si ganas el salario mínimo en México... necesitarías ahorrar íntegramente casi 81 aguinaldos como el de este año.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Ilustración estilo cómic de un hombre pobre y un político cargando un sobre gigante lleno de dinero frente al congreso",
+   "tecnica_visual": "Zoom lento hacia adelante sobre ilustración estática con texto grande en la parte inferior"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Hombre mirando un sobre con un billete pequeño frente a un reloj",
+   "tecnica_visual": "Transición de corte con cambio de plano, texto destacado sobre fondo oscuro con patrón de semitono"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 20,
+   "que_se_ve": "Torre gigante de sobres de aguinaldo con el hombre intentando alcanzar el último",
+   "tecnica_visual": "Paneo vertical simulado con escala de elementos gráficos"
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 39,
+   "que_se_ve": "Comparativa de cifras de aguinaldo entre salario mínimo, diputado, senador y alcalde",
+   "tecnica_visual": "Gráficos tipográficos con tarjetas numéricas resaltadas en amarillo y naranja"
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 70,
+   "que_se_ve": "Político sonriente usando smartphone y visualización de inversión en CETES",
+   "tecnica_visual": "Animación de iconos financieros flotantes y simulación de pantalla de teléfono"
+  },
+  {
+   "desde_s": 70,
+   "hasta_s": 108,
+   "que_se_ve": "Comparación de intereses generados frente a aguinaldos mínimos",
+   "tecnica_visual": "Aparición secuencial de sobres apilados con monedas"
+  },
+  {
+   "desde_s": 108,
+   "hasta_s": 138,
+   "que_se_ve": "Reflexión final con planta de dinero y llamada a la acción",
+   "tecnica_visual": "Zoom out final con logotipo corporativo y colores de marca"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 4.9,
+  "comentario": "El ritmo visual está perfectamente sincronizado con el tempo de la locución y los golpes musicales"
+ },
+ "momento_wow": {
+  "segundo": 61,
+  "que_pasa": "Se revela que los intereses de un solo aguinaldo invertido superan tres aguinaldos mínimos completos"
+ },
+ "cierre": {
+  "tipo": "pregunta reflexiva + llamada a seguir la cuenta",
+  "hace_bucle": true,
+  "cta": "Síguenos y analicemos juntos los datos"
+ },
+ "tipografia": {
+  "estilo": "fuente sans-serif bold estilo cómic/titular (tipo Komika o Montserrat Black)",
+  "animacion": "aparición con rebote elástico (scale-in con overshoot)",
+  "subtitulos": "palabra por palabra con resaltado en amarillo y sombra negra pronunciada"
+ },
+ "color_y_luz": "paleta cálida vintage tipo cómic impreso en tonos beige, azules oscuros de fondo y acentos en amarillo vibrante y rojo",
+ "camara_y_transiciones": [
+  "zoom in constante de baja velocidad en ilustraciones",
+  "cortes secos al ritmo del beat",
+  "desplazamientos verticales simulados"
+ ],
+ "efectos": [
+  "textura de papel de cómic (halftone dots)",
+  "viñeta oscura en bordes",
+  "destellos estelares decorativos"
+ ],
+ "graficos_y_datos": "tarjetas con bordes redondeados, números gigantes en relieve tipográfico y sellos con fuentes oficiales simuladas",
+ "sonido": {
+  "voz": "locución masculina profesional con tono narrativo, pausado y ligeramente irónico",
+  "musica": "beats de lo-fi hip hop con tensión y misterio corporativo",
+  "efectos_sonido": [
+   "whooshes en cada cambio de plano",
+   "clicks metálicos en números",
+   "campanadas sutiles en momentos wow"
+  ],
+  "mezcla": "voces altas y nítidas, música en segundo plano sin saturar"
+ },
+ "que_lo_hace_premium": [
+  "coherencia visual total con ilustraciones estilo cómic editorial de alta gama",
+  "animación tipográfica fluida sin sobrecargar la pantalla",
+  "diseño de datos complejos traducidos a metáforas visuales sencillas"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado",
+   "como_hacerlo_en_codigo": "Usar useVideoConfig y interpolate para calcular el tiempo exacto de cada palabra obtenida de un JSON de transcripción, aplicando scale y color amarillo condicional cuando currentFrame coincida con el rango de tiempo de la palabra."
+  },
+  {
+   "tecnica": "Animación de tarjetas numéricas con efecto rebote",
+   "como_hacerlo_en_codigo": "Utilizar spring({ frame, fps, config: { damping: 12 } }) para animar la propiedad transform: scale() y translateY() de contenedores div con fondo oscuro y bordes redondeados."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un generador automático en Remotion donde, a partir de un archivo CSV con datos de presupuestos gubernamentales, se rendericen automáticamente comparativas visuales con ilustraciones vectoriales de personajes y sobres de dinero.",
+ "mecanismo_humor": "ironía/indignación con cifra (aguinaldo de un senador)",
+ "estilo_visual": "pizarra/collage con sobres y personajes vectoriales",
+ "jerga": "«aguinaldo»; mexicano formal"
+}

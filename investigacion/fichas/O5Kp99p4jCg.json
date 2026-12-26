@@ -1,0 +1,132 @@
+{
+ "id": "O5Kp99p4jCg",
+ "url": "https://www.youtube.com/shorts/O5Kp99p4jCg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "How a 1994 Christmas Song Still Earns Millions",
+ "canal": "The QuarterFold.",
+ "vistas": 2272,
+ "ratio": 252.4,
+ "duracion_s": 34,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / curiosidades musicales",
+ "hook": {
+  "texto_y_visual_0_3s": "Vinilo con gorro de Papá Noel durmiendo en la nieve, despertando al cambiar el calendario a diciembre.",
+  "tecnica": "Animación de personaje entrañable + contraste temporal inmediato (invierno/Navidad) + misterio financiero.",
+  "por_que_engancha": "Introduce un personaje personificado muy mono y plantea un enigma económico desconocido sobre una fecha universalmente famosa."
+ },
+ "second_gancho": "La cifra millonaria que genera y el desglose de cómo cobra dos veces por la misma reproducción (autor + master).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Vinilo con gorro de Papá Noel durmiendo en la nieve, calendario marca diciembre, reloj marcando la hora.",
+   "tecnica_visual": "Personaje 3D animado (vinilo antropomórfico) con expresiones faciales y elementos navideños."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Lluvia de monedas de oro cayendo sobre el vinilo feliz, luego números 3D flotando con estimaciones de ingresos.",
+   "tecnica_visual": "Partículas 3D (monedas), tipografía 3D metálica dorada con relieve y sombras."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 13,
+   "que_se_ve": "Ilustración tipo paper-cut de una mujer con calculadora haciendo cuentas, luego interrogante dorado gigante.",
+   "tecnica_visual": "Cambio de estilo visual a 2.5D recortado con textura de papel y calculadoras animadas."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 19,
+   "que_se_ve": "Símbolos de reproducción de video (YouTube/Spotify), hucha transparente llenándose de monedas y partitura musical.",
+   "tecnica_visual": "Metáforas visuales claras en 3D isométrico y plano con animación fluida de llenado."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 24,
+   "que_se_ve": "Micrófono vintage con cara cantando, grifo doble soltando monedas simultáneamente.",
+   "tecnica_visual": "Animación de tuberías conceptuales explicando el doble flujo de ingresos (composición y fonograma)."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 29,
+   "que_se_ve": "Carrera de atletismo con personajes navideños (caja de regalo, árbol, vinilo) cruzando meta con cifras de streams.",
+   "tecnica_visual": "Escena dinámica de carrera en pista con contador de streaming en tiempo real y confeti."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 34,
+   "que_se_ve": "Calendario pasando años rápidamente hasta 70, vinilo volviendo a la nieve a dormir.",
+   "tecnica_visual": "Bucle narrativo con caída de hojas de calendario y el personaje regresando a su postura inicial."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Ritmo extremadamente ágil y dinámico, con cambios de escenario y micro-animaciones constantes cada 2-3 segundos para evitar la fatiga."
+ },
+ "momento_wow": {
+  "segundo": 13,
+  "que_pasa": "La explicación visual del doble pago (dos grifos llenando una hucha) para revelar por qué gana tanto dinero."
+ },
+ "cierre": {
+  "tipo": "Bucle narrativo (el vinilo vuelve a dormirse en la nieve esperando el próximo diciembre)",
+  "hace_bucle": true,
+  "cta": "Implícita en la curiosidad (no hay CTA verbal directa, se basa en la re-visualización por el bucle)."
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif gruesa, estilo fuente de meme moderno pero limpia y tridimensional en muchos rótulos.",
+  "animacion": "Texto flotante con ligera escala, efectos de rebote y aparición palabra por palabra al ritmo de la voz.",
+  "subtitulos": "Palabras clave resaltadas en colores llamativos (amarillo, rojo, blanco) centradas en la parte inferior."
+ },
+ "color_y_luz": {
+  "color_y_luz": "Paleta invernal y navideña predominante (azules nocturnos, blancos de nieve, rojos navideños y dorados brillantes para el dinero)."
+ },
+ "camira_y_transiciones": [
+  "Zooms in y out constantes",
+  "Paneos laterales rápidos",
+  "Transiciones basadas en movimiento de objetos (Match cuts implícitos)",
+  "Cámara orbital suave alrededor de los elementos 3D"
+ ],
+ "efectos": [
+  "Partículas de nieve cayendo",
+  "Monedas doradas rebotando",
+  "Destellos de luz (lens flares)",
+  "Efectos de sonido de caja registradora, campanas y notas musicales"
+ ],
+ "graficos_y_datos": {
+  "graficos_y_datos": "Cifras financieras flotantes en 3D ($3.4M, $8.5M, 2,000,000,000 streams), infografías animadas de tuberías y partituras."
+ },
+ "sonido": {
+  "voz": "Voz en off masculina en inglés, enérgica, clara, con tono narrativo de divulgación rápida.",
+  "musica": "Beat hip-hop lo-fi navideño sutil de fondo que evoluciona con efectos festivos.",
+  "efectos_sonido": [
+   "Campanitas de Navidad",
+   "Sonido de monedas tintineando",
+   "Bostezo",
+   "Clics de reloj"
+  ],
+  "mezcla": "Voces y efectos de sonido muy por encima de la música, con compresión alta típica de TikTok/Shorts."
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D propio de alta calidad con personajes carismáticos y cohesivos",
+  "Coherencia visual estricta en toda la paleta de colores y estilo de iluminación",
+  "Sincronización perfecta entre cada palabra de la voz y los elementos visuales en pantalla",
+  "Uso impecable del bucle narrativo al final"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de contador de dinero o streams con efecto de rebote",
+   "como_hacerlo_en_codigo": "Usar spring() de Remotion combinado interpolate() para escalar el texto numérico cada vez que cambia el valor, simulando un impacto físico."
+  },
+  {
+   "tecnica": "Bucle perfecto de escena inicial y final",
+   "como_hacerlo_en_codigo": "Alinear exactamente el fotograma 0 y el fotograma final (duración total en frames exacta) haciendo que la posición de la cámara y el personaje de nieve coincidan."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un Short animado en Remotion sobre cuánto gana Warren Buffett cada diciembre usando un personaje de alcancía 3D que se despierta solo para invertir en bolsa.",
+ "mecanismo_humor": "personaje-objeto entrañable (el vinilo que despierta en diciembre)",
+ "estilo_visual": "2D con objeto con cara, dos grifos llenando una hucha",
+ "jerga": "inglés"
+}

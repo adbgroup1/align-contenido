@@ -1,0 +1,117 @@
+{
+ "id": "CdNqJ5P_cmo",
+ "url": "https://www.youtube.com/shorts/CdNqJ5P_cmo",
+ "fuente": "gemini",
+ "titulo": "Esta cárcel dejaba la puerta abierta… y nadie se escapó 🚪 #shorts",
+ "canal": "Short New",
+ "vistas": 87129,
+ "ratio": 288.5,
+ "duracion_s": 53,
+ "formato": "motion sin cara",
+ "nicho": "Historias animadas / Humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Puerta de cárcel abierta con el texto 'Esta cárcel dejaba la puerta abierta'.",
+  "tecnica": "Paradoja inicial / Curiosidad",
+  "por_que_engancha": "Plantea una premisa absurda e intrigante desde el primer segundo."
+ },
+ "segundo_gancho": "Cartel gigante pidiendo a los presos que escapen por favor.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Fachada de la prisión con puerta abierta y presoS.",
+   "tecnica_visual": "Zoom in lento con subtítulos resaltados."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Cartel de 'Por favor escapen' y reacción de presos.",
+   "tecnica_visual": "Corte a plano general y reacción de personajes."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 17,
+   "que_se_ve": "Preso 12 se acerca a la salida, se asusta y se encierra.",
+   "tecnica_visual": "Animación de personaje con cambio de expresión."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 26,
+   "que_se_ve": "Evolución por años: alfombra roja, autobús gratis y petición de más barrotes.",
+   "tecnica_visual": "Secuencia rápida de eventos con texto de año."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 33,
+   "que_se_ve": "Explicación del coste de reparar la cerradura vs el cartel.",
+   "tecnica_visual": "Gráficos flotantes con precios en monedas."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 53,
+   "que_se_ve": "Llegada del inspector y revelación del origen del falso director.",
+   "tecnica_visual": "Flashback 'Hace 11 años' y resolución humorística."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 20,
+  "segundos_por_plano_medio": 2.6,
+  "comentario": "Ritmo constante sostenido por la narración y cambios visuales rápidos."
+ },
+ "momento_wow": {
+  "segundo": 38,
+  "que_pasa": "Se revela que el director era un preso que se equivocó de puerta buscando el baño."
+ },
+ "cierre": {
+  "tipo": "Giro humorístico",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa, texto amarillo con borde negro.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Ubicados en el tercio inferior, alto contraste."
+ },
+ "color_y_luz": "Paleta vibrante y saturada estilo dibujo animado 2D.",
+ "camara_y_transiciones": [
+  "Zooms digitales rápidos",
+  "Cortes directos entre escenas",
+  "Panorámicas verticales sencillas"
+ ],
+ "efectos": [
+  "Puppet animation 2D",
+  "Bocadillos de texto y carteles dinámicos",
+  "Líneas de movimiento/expresión"
+ ],
+ "graficos_y_datos": "Indicadores de precio ($200 vs $2) y carteles de años/marquesinas.",
+ "sonido": {
+  "voz": "Voz narrativa masculina, dinámica y humorística.",
+  "musica": "Fondo instrumental alegre y cómico en volumen bajo.",
+  "efectos_sonido": [
+   "Pop de texto",
+   "Sonido de puerta/candado",
+   "Efecto de sorpresa"
+  ],
+  "mezcla": "Voz principal destacada sobre la música de fondo."
+ },
+ "que_lo_hace_premium": [
+  "Narrativa visual fluida",
+  "Sincronización impecable de animación y voz",
+  "Diseño de personajes simple pero expresivo"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos animados por palabra",
+   "como_hacerlo_en_codigo": "Usar `useCurrentFrame` con marcas de tiempo (timestamps) de audio para renderizar solo la palabra activa."
+  },
+  {
+   "tecnica": "Zoom dinámico a personajes",
+   "como_hacerlo_en_codigo": "Interpolar `transform: scale()` usando `interpolate` o `spring` de Remotion."
+  }
+ ],
+ "idea_para_ALIGN": "Contar la historia paradójica de un banco que regala dinero pero nadie lo retira pensando que es un fraude, aplicando el mismo estilo narrativo a finanzas.",
+ "mecanismo_humor": "paradoja + lógica absurda que se explica con dinero (cerradura contra cartel)",
+ "estilo_visual": "2D/3D cartoon con gráficos flotantes de precio",
+ "jerga": "neutro"
+}

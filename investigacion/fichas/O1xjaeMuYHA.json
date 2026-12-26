@@ -1,0 +1,112 @@
+{
+ "id": "O1xjaeMuYHA",
+ "url": "https://www.youtube.com/shorts/O1xjaeMuYHA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "¿Qué pasa si te tiras un pedo en el cine? 💀 #Shorts #Humor #Comedia #Animacion3D",
+ "canal": "ORIGIN CODE🗿",
+ "vistas": 1820753,
+ "ratio": 304.5,
+ "duracion_s": 59,
+ "formato": "motion sin cara",
+ "nicho": "Humor y storytelling absurdo",
+ "hook": {
+  "texto_y_visual_0_3s": "Chico en el cine con palomitas mientras la película se queda en silencio tras un pedo.",
+  "tecnica": "Planteamiento de situación vergonzosa e hiperbólica.",
+  "por_que_engancha": "Genera empatía y curiosidad por la solución absurda."
+ },
+ "segundo_gancho": "Aviso de error al quedarse quieto y propuesta de 3 pasos extremos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 13,
+   "que_se_ve": "Cine en silencio tras el ruido del pedo; zoom a la cara del protagonista.",
+   "tecnica_visual": "Zoom in dramático a rostro 3D."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 28,
+   "que_se_ve": "Paso 1: Mirar al vecino de asiento y cambiarse para culparlo.",
+   "tecnica_visual": "Corte rápido y cambio de perspectiva."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 36,
+   "que_se_ve": "Paso 2: Seguimiento hasta la casa del vecino y nota de película favorita.",
+   "tecnica_visual": "Transición de exterior a ilustración plana."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 49,
+   "que_se_ve": "Paso 3: Estudio de cine, rodaje en plató y firma de contrato.",
+   "tecnica_visual": "Montaje rápido de progreso."
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 59,
+   "que_se_ve": "Gala de los Óscar, discurso de revelación y regreso al cine.",
+   "tecnica_visual": "Plano general de gala y cierre en bucle."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "Ritmo narrativo ágil apoyado en pausas dramáticas de voz."
+ },
+ "momento_wow": {
+  "segundo": 49,
+  "que_pasa": "Discurso en los Óscar revelando que la película está basada en hechos reales."
+ },
+ "cierre": {
+  "tipo": "Bucle narrativo perfecto.",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif moderna en blanco sobre negro.",
+  "animacion": "Aparición palabra por palabra sincronizada.",
+  "subtitulos": "Ubicación central inferior, alta legibilidad."
+ },
+ "color_y_luz": "Renders 3D con iluminación cálida de cine y contrastes en plató/gala.",
+ "camara_y_transiciones": [
+  "Zoom digital in/out",
+  "Cortes limpios por frase",
+  "Panorámica horizontal"
+ ],
+ "efectos": [
+  "Sonido de pedo estilizado",
+  "Aplausos de público",
+  "Desenfoque de fondo"
+ ],
+ "graficos_y_datos": "Elementos 2D integrados como bocetos e ilustraciones de películas.",
+ "sonido": {
+  "voz": "Locución masculina profunda y seria que contrasta con el humor.",
+  "musica": "Banda sonora cinemática crescendo.",
+  "efectos_sonido": [
+   "Fart sound",
+   "Pasos",
+   "Murmullo de sala"
+  ],
+  "mezcla": "Voz prioritaria con música de fondo en baja intensidad."
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D consistente",
+  "Diseño de sonido cinematográfico",
+  "Estructura narrativa en bucle"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos sincronizados por palabra",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() con timestamps de palabras para cambiar la opacidad/escala de cada palabra dentro del componente de texto."
+  },
+  {
+   "tecnica": "Efecto Zoom-In dramático",
+   "como_hacerlo_en_codigo": "Aplicar interpolate() sobre la propiedad transform scale de la capa de vídeo entre frames específicos."
+  }
+ ],
+ "idea_para_ALIGN": "Guión estilo '3 pasos absurdos para recuperar las comisiones de tu banco': cambiar de banco, comprar sus acciones y despedir al director.",
+ "mecanismo_humor": "escalada absurda de un problema pequeño hasta los Óscar, bucle",
+ "estilo_visual": "3D cartoon",
+ "jerga": "neutro"
+}

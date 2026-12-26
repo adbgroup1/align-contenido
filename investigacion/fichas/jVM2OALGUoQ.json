@@ -1,0 +1,108 @@
+{
+ "id": "jVM2OALGUoQ",
+ "url": "https://www.youtube.com/shorts/jVM2OALGUoQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Que pasaria si trabajas para el DrDoom 🦸😱 #avengersdoomsday #avengers #marvel #animation #shorts",
+ "canal": "ElTestMoral",
+ "vistas": 219793,
+ "ratio": 224,
+ "duracion_s": 69,
+ "formato": "motion sin cara",
+ "nicho": "curiosidades / entretenimiento geek",
+ "hook": {
+  "texto_y_visual_0_3s": "Primer día trabajando para Doctor Doom y solo hay una regla: nunca mires debajo de la máscara.",
+  "tecnica": "Conflicto inmediato con regla estricta + apuesta numérica alta",
+  "por_que_engancha": "Genera curiosidad instantánea y peligro percibido en los primeros segundos."
+ },
+ "segundo_gancho": "La barra de probabilidad de sobrevivir baja progresivamente con cada error, manteniendo la tensión.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "El personaje llega al castillo, conoce a Doom y recibe la única regla.",
+   "tecnica_visual": "Zoom in a la máscara con barra de probabilidad verde al 100%."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Limpiando la armadura, la máscara está floja y baja al 70%.",
+   "tecnica_visual": "Animación de personaje nervioso con sudor y cambios en barra."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 39,
+   "que_se_ve": "Flashback de la historia de Victor Von Doom, la explosión y cómo se puso la máscara caliente.",
+   "tecnica_visual": "Cambio de escenario a laboratorio y forja con efectos de partículas."
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 69,
+   "que_se_ve": "El empleado intenta levantar la máscara, ve un ojo abierto, huye y descubre que todo el castillo está lleno de Dooms robot.",
+   "tecnica_visual": "Primer plano extremo de ojo brillante, zoom out rápido y revelación de ejército."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 2.4,
+  "comentario": "Ritmo muy dinámico con cambios constantes de plano, zooms y barras de estado visibles."
+ },
+ "momento_wow": {
+  "segundo": 60,
+  "que_pasa": "El protagonista huye del castillo y se encuentra con un ejército infinito de robots de Doctor Doom."
+ },
+ "cierre": {
+  "tipo": "Pregunta retórica abierta al espectador",
+  "hace_bucle": true,
+  "cta": "¿Tú la habrías levantado?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con bordes marcados tipo cómic",
+  "animacion": "Pop-in dinámico palabra por palabra con colores contrastados (blanco y verde)",
+  "subtitulos": "Centrales, grandes, con colores dinámicos según palabras clave"
+ },
+ "color_y_luz": "Paleta oscura nocturna dominada por tonos verdes y púrpuras, con acentos de luz brillante en máscaras y ojos.",
+ "camara_y_transiciones": [
+  "Zooms in/out rápidos",
+  "Cortes directos al ritmo de la voz",
+  "Paneos verticales simulados"
+ ],
+ "efectos": [
+  "Partículas de chispas",
+  "Efecto de sudor en personajes",
+  "Barras de progreso animadas",
+  "Glitch visual en pantallas"
+ ],
+ "graficos_y_datos": "Barra superior permanente de 'Probabilidad de sobrevivir' que desciende del 100% al 0%.",
+ "sonido": {
+  "voz": "Narración masculina enérgica, rápida y expresiva",
+  "musica": "Track instrumental de tensión con tintes épicos y misteriosos",
+  "efectos_sonido": [
+   "Whooshes en cada corte",
+   "Sonidos metálicos",
+   "Explosiones",
+   "Zumbidos robóticos"
+  ],
+  "mezcla": "Voces y efectos muy destacados sobre música ambiental"
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes 3D estilo cartoon estilizado muy pulido",
+  "Integración perfecta de UI (barra de supervivencia) en el mundo 3D",
+  "Micro-animaciones constantes que evitan que el espectador parpadee"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Barra de progreso de supervivencia animada",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion ligado al frame actual para reducir el ancho y color de una barra con CSS width y background-color."
+  },
+  {
+   "tecnica": "Texto pop-in palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con spring() individual para escala y opacidad con un offset de frames por palabra."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo estilo 'Primer día trabajando para el fondo de inversión más peligroso' usando la misma barra de salud financiera que disminuye con cada mala decisión.",
+ "mecanismo_humor": "regla prohibida + tensión (no mires bajo la máscara) con tema caliente (Doomsday)",
+ "estilo_visual": "3D cartoon con barra de «probabilidad de sobrevivir» arriba (rpg)",
+ "jerga": "neutro"
+}

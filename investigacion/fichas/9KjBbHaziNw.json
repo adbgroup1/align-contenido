@@ -1,0 +1,108 @@
+{
+ "id": "9KjBbHaziNw",
+ "url": "https://www.youtube.com/shorts/9KjBbHaziNw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Qué llevan estas hormigas? #shorts",
+ "canal": "El Efecto Dominó",
+ "vistas": 224237,
+ "ratio": 886.3,
+ "duracion_s": 67,
+ "formato": "motion sin cara",
+ "nicho": "animación entretenida y humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta en pantalla '¿Qué llevan estas hormigas?' sobre dos mascotas animadas mirando curiosas.",
+  "tecnica": "Curiosidad visual y pregunta directa al espectador",
+  "por_que_engancha": "Genera una incógnita inmediata que obliga a mirar qué transportan los insectos."
+ },
+ "segundo_gancho": "Aparece un giro humorístico donde las hormigas transportan dulces que las mascotas deciden robar.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Mascotas mirando curiosas a unas hormigas.",
+   "tecnica_visual": "Plano medio con zoom lento hacia los ojos grandes."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 12,
+   "que_se_ve": "Hormigas cargando golosinas, mascotas sorprendidas.",
+   "tecnica_visual": "Travelling lateral siguiendo el movimiento de las hormigas."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 29,
+   "que_se_ve": "Las mascotas roban los dulces y se los comen con gula.",
+   "tecnica_visual": "Cortes rápidos de acción y reacción con expresiones exageradas."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 50,
+   "que_se_ve": "Las hormigas se organizan furiosas para vengarse y empujar un barco de papel con las mascotas.",
+   "tecnica_visual": "Planos contrapicados para dar autoridad a las hormigas y gran angular en el agua."
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 67,
+   "que_se_ve": "Las mascotas flotan felices hasta que el barco se hunde lentamente.",
+   "tecnica_visual": "Plano general cerrado sobre el río con cierre cómico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.7,
+  "comentario": "Ritmo muy dinámico apoyado en la expresividad de los personajes y el gag visual constante."
+ },
+ "momento_wow": {
+  "segundo": 58,
+  "que_pasa": "El barco de papel hecho con azúcar o material soluble empieza a disolverse bajo las mascotas."
+ },
+ "cierre": {
+  "tipo": "Gag final con resolución cómica",
+  "hace_bucle": false,
+  "cta": "Ninguna"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa y blanca con borde negro para máxima legibilidad",
+  "animacion": "Aparición estática superior",
+  "subtitulos": "No aplica subtítulos de diálogo continuo, solo pregunta inicial"
+ },
+ "color_y_luz": "Paleta cálida y vibrante con iluminación natural simulando luz de atardecer en exteriores.",
+ "camara_y_transiciones": [
+  "Zooms faciales rápidos",
+  "Panned lateral",
+  "Cortes directos sin transiciones complejas"
+ ],
+ "efectos": [
+  "Efectos de sonido cartoon sincronizados",
+  "Rebotes elásticos en las animaciones"
+ ],
+ "graficos_y_datos": "Ninguno",
+ "sonido": {
+  "voz": "Sin voz en off, sólo efectos y música",
+  "musica": "Banda sonora alegre y cinematográfica estilo Pixar",
+  "efectos_sonido": [
+   "Pasos",
+   "Masticar",
+   "Gritos de sorpresa",
+   "Sonidos de agua"
+  ],
+  "mezcla": "Efectos muy frontales y detallados sobre una música envolvente."
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D de personajes con texturas de pelo hiperrealistas",
+  "Microexpresiones faciales muy cuidadas",
+  "Sincronización perfecta entre música y gags visuales"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de escala elástica en reacciones",
+   "como_hacerlo_en_codigo": "Usar spring() de Remotion para animar la propiedad scale de un contenedor al cambiar de escena."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta misma estructura narrativa de 'curiosidad inicial + giro cómico financiero' usando gráficos 3D sencillos en Remotion para explicar el ahorro.",
+ "mecanismo_humor": "curiosidad + giro absurdo (barco de azúcar)",
+ "estilo_visual": "3D cartoon con mascotas",
+ "jerga": "neutro"
+}

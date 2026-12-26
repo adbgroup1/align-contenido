@@ -1,0 +1,98 @@
+{
+ "id": "gFTlYzHbE5I",
+ "url": "https://www.youtube.com/shorts/gFTlYzHbE5I",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Watch Till End Trader's 🤣 #shorts #trader #comedy #trading",
+ "canal": "Divyansh",
+ "vistas": 86428,
+ "ratio": 366.2,
+ "duracion_s": 58,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas personales / Trading",
+ "hook": {
+  "texto_y_visual_0_3s": "Un hombre hablando por teléfono con expresión arrogante mientras se ve un cartel flotante que dice 'New Trader After Making ₹1,000' y un contador de ganancias en verde.",
+  "tecnica": "Ironía extrema y contraste visual entre la ganancia mínima y las expectativas absurdas.",
+  "por_que_engancha": "Genera curiosidad instantánea y humor al ver la exageración del personaje."
+ },
+ "segundo_gancho": "La rápida oscilación del contador de P&L hacia pérdidas desastrosas en pocos segundos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "El protagonista habla por teléfono exigiendo mansiones de 10 crores mientras el contador marca ganancias leves.",
+   "tecnica_visual": "Plano medio con texto dinámico superior de P&L en verde."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 39,
+   "que_se_ve": "El personaje baja sus pretensiones a casas de 50 lakhs y luego a alquileres, mientras el contador fluctúa.",
+   "tecnica_visual": "Cambios rápidos en los dígitos del contador sincronizados con la bajada de expectativas."
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 56,
+   "que_se_ve": "El contador pasa a negativo profundo, el protagonista rompe en llanto dramático pidiendo que vendan su casa.",
+   "tecnica_visual": "Primer plano con lágrimas falsas y efectos de sonido de llanto."
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 58,
+   "que_se_ve": "Meme final de un niño riendo en la calle.",
+   "tecnica_visual": "Corte rápido a vídeo de archivo de humor."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 7.25,
+  "comentario": "Ritmo sostenido por la comedia de la llamada, acelerado hacia el final con la caída libre del P&L."
+ },
+ "momento_wow": {
+  "segundo": 40,
+  "que_pasa": "El P&L pasa bruscamente a negativo y el trader empieza a llorar desconsoladamente."
+ },
+ "cierre": {
+  "tipo": "Meme humorístico",
+  "hace_bucle": false,
+  "cta": "Ninguna"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de alta legibilidad en caja negra con bordes redondeados",
+  "animacion": "Aparición instantánea sincronizada con los cambios de número",
+  "subtitulos": "No usa subtítulos de diálogo, solo el contador de P&L fijo arriba"
+ },
+ "color_y_luz": "Iluminación interior casera, tonos neutros en la estancia y luz frontal directa.",
+ "camara_y_transiciones": [
+  "Plano selfie fijo",
+  "Cortes directos sin transiciones complejas"
+ ],
+ "efectos": [
+  "Contadores de P&L animados con decimales que cambian en tiempo real",
+  "Efectos de sonido de llanto y risa"
+ ],
+ "graficos_y_datos": "Caja superior flotante 'Total P&L' con números verdes/rojos dinámicos.",
+ "sonido": {
+  "voz": "Actuación de voz cómica muy expresiva y exagerada",
+  "musica": "Ausente de música de fondo, prioriza efectos de sonido y diálogos",
+  "efectos_sonido": [
+   "Llantos exagerados",
+   "Risas de meme"
+  ],
+  "mezcla": "Enfoque total en las voces y efectos de comedia"
+ },
+ "que_lo_hace_premium": [
+  "Sincronización impecable entre los números que bajan y la desesperación del actor",
+  "Humor autorreferencial muy preciso sobre los novatos en bolsa"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de P&L animado con fluctuación numérica",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() para interpolar valores numéricos con interpolate() y mostrar en formato de moneda con toFixed(2), cambiando el color de texto de verde a rojo si pasa de 0."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un short animado en código donde una interfaz de broker simule ganancias ridículas de 1$ que se evaporan instantáneamente con animaciones de partículas rojas y efectos de sonido de alarma.",
+ "mecanismo_humor": "ironía (trader arrogante por 1.000 rupias) + caída",
+ "estilo_visual": "acción real con P&L flotante",
+ "jerga": "ninguna (hindi)"
+}

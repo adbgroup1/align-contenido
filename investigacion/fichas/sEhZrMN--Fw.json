@@ -1,0 +1,106 @@
+{
+ "id": "sEhZrMN--Fw",
+ "url": "https://www.youtube.com/shorts/sEhZrMN--Fw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Les darías tu aguinaldo a tus 9 sobrinos? 💸",
+ "canal": "¿Tú qué harías?",
+ "vistas": 31699,
+ "ratio": 108.6,
+ "duracion_s": 20,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / dilemas navideños",
+ "hook": {
+  "texto_y_visual_0_3s": "9 sobrinos en fila y 1 aguinaldo de 3,000 pesos",
+  "tecnica": "problema cuantificado + dilema social inmediato",
+  "por_que_engancha": "plantea un escenario cotidiano incómodo de dinero y familia con cifras claras desde el segundo uno"
+ },
+ "segundo_gancho": "El sobrino más chiquito dice: «Mi papá dice que tú eres el rico».",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Fila de sobrinos con mano estirada y título grande",
+   "tecnica_visual": "zoom in rápido sobre personaje principal con expresión de shock"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Muestra el sobre rojo con billetes de 500 y total de 3000",
+   "tecnica_visual": "gráfico superpuesto estilo flat design con partículas brillantes"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 15,
+   "que_se_ve": "Presentación de opción A (mentir) y opción B (dar a todos)",
+   "tecnica_visual": "animaciones de personajes encogiéndose de hombros y billetes volando"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 20,
+   "que_se_ve": "Diálogo del sobrino pequeño y pregunta final al espectador",
+   "tecnica_visual": "split screen de botones de opción superior A y B"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "ritmo dinámico con cortes frecuentes al ritmo de la música y cambios de plano cada 2 segundos"
+ },
+ "momento_wow": {
+  "segundo": 10,
+  "que_pasa": "La tía descubre el sobre de dinero escondido en el bolsillo generando expresión de pánico"
+ },
+ "cierre": {
+  "tipo": "pregunta interactiva tipo test",
+  "hace_bucle": false,
+  "cta": "¿Tú qué harías? Vota opción A o B"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo cartoon baturro/bold con borde negro",
+  "animacion": "aparición por palabra con rebote (pop-up)",
+  "subtitulos": "automáticos centrados resaltando palabras clave en amarillo"
+ },
+ "color_y_luz": "paleta cálida navideña (rojo, verde pino, dorado) con iluminación cenital suave y brillos pop",
+ "camara_y_transiciones": [
+  "zoom in constante de acercamiento",
+  "panorámicas laterales de la fila",
+  "cortes directos sin transiciones complejas"
+ ],
+ "efectos": [
+  "destellos dorados (sparkles)",
+  "polillas volando de bolsillos vacíos",
+  "billetes animados flotando"
+ ],
+ "graficos_y_datos": "UI flotante simulando sobres de dinero, billetes de 500 y botones de votación A/B tipo quiz",
+ "sonido": {
+  "voz": "narrador enérgico, juvenil y expresivo con tono cómico",
+  "musica": "beats navideños alegres estilo upbeat con percusión juguetona",
+  "efectos_sonido": [
+   "pop de aparición",
+   "brillo mágico",
+   "zumbido de insecto"
+  ],
+  "mezcla": "voz alta y clara sobre música de fondo con efectos sincronizados milimétricamente"
+ },
+ "que_lo_hace_premium": [
+  "personajes 2D vectoriales con rigging facial expresivo",
+  "sincronización perfecta entre elementos UI flotantes y la voz",
+  "diseño de juego interactivo nativo de TikTok/Shorts"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición de billetes y sobres con animación spring",
+   "como_hacerlo_en_codigo": "Usar `useSpring` de Remotion con `config: { damping: 10 }` para animar la escala y opacidad del sobre rojo al abrirse."
+  },
+  {
+   "tecnica": "Botones de opción superior A y B tipo quiz interactivo",
+   "como_hacerlo_en_codigo": "Crear componentes absolutos en React posicionados en `top: 5%` y `top: 15%` con animaciones de entrada escalonadas usando `frame`."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de dilema financiero familiar a conceptos de inversión o presupuesto mensual (ej: gastar en gustos vs ahorrar para emergencias con 3 amigos opinando).",
+ "mecanismo_humor": "dilema familiar con cifra + identificación (9 sobrinos, 3.000 pesos)",
+ "estilo_visual": "2D vectorial con UI flotante de sobres y botones A/B",
+ "jerga": "«aguinaldo», «la tía»; mexicano natural"
+}

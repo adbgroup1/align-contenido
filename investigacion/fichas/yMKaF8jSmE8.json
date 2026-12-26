@@ -1,0 +1,127 @@
+{
+ "id": "yMKaF8jSmE8",
+ "url": "https://www.youtube.com/shorts/yMKaF8jSmE8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Tu mamá acaba de trapear y el baño está del otro lado 🚽",
+ "canal": "Tu Mamá Ya Sabe",
+ "vistas": 1631418,
+ "ratio": 327.6,
+ "duracion_s": 96,
+ "formato": "otro",
+ "nicho": "Animación narrativa / Comedia diaria",
+ "hook": {
+  "texto_y_visual_0_3s": "Mamá advierte que acaba de trapear mientras el hijo sufre de urgencia por ir al baño.",
+  "tecnica": "Conflicto directo de alto riesgo humorístico.",
+  "por_que_engancha": "Empatía universal inmediata con una situación familiar cotidiana."
+ },
+ "segundo_gancho": "Interfaz tipo videojuego con temporizador de urgencia y distancia en mosaicos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Madre con trapeador avisa el estado del piso y el hijo evalúa el riesgo.",
+   "tecnica_visual": "Plano medio con cuadros de texto cómic."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 16,
+   "que_se_ve": "Cálculo de tiempo de secado e inspección minuciosa con lupa de la mamá.",
+   "tecnica_visual": "Superposición de UI de juego y zoom focalizado."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 27,
+   "que_se_ve": "Intento de cruce con cojines y la hermana removiendo el camino.",
+   "tecnica_visual": "Desplazamiento lateral y metáfora de isla rodeada de tiburones."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 46,
+   "que_se_ve": "El padre entra por la ventana y la mamá realiza tareas domésticas que mojan todo.",
+   "tecnica_visual": "Insertos en burbuja y movimiento de escena."
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 59,
+   "que_se_ve": "Cruce a gran velocidad sobre un cojín patineta hacia la puerta.",
+   "tecnica_visual": "Líneas de velocidad e imágenes en ráfaga."
+  },
+  {
+   "desde_s": 59,
+   "hasta_s": 124,
+   "que_se_ve": "Investigación estilo policial probando la huella en las chancletas de la familia.",
+   "tecnica_visual": "Alineación de sospechosos y marcas de descarte."
+  },
+  {
+   "desde_s": 124,
+   "hasta_s": 136,
+   "que_se_ve": "Uso del baño y revelación final que reinicia la situación.",
+   "tecnica_visual": "Estructura de bucle circular."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 42,
+  "segundos_por_plano_medio": 2.28,
+  "comentario": "Dinámico y acelerado, maximiza la tensión cómica."
+ },
+ "momento_wow": {
+  "segundo": 49,
+  "que_pasa": "El personaje se desliza en un cojín esquivando a la familia a toda velocidad."
+ },
+ "cierre": {
+  "tipo": "Bucle narrativo",
+  "hace_bucle": true,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif estilo cómic/game con trazo grueso.",
+  "animacion": "Aparición instantánea y pequeños rebotes.",
+  "subtitulos": "Cajas de texto amarillas y blancas resaltando diálogo y voz en off."
+ },
+ "color_y_luz": "Paleta de color 2D saturada con tonos pastel y altos contrastes visuales.",
+ "camara_y_transiciones": [
+  "Zooms drásticos de impacto",
+  "Panorámicas horizontales",
+  "Cortes rápidos de reacción"
+ ],
+ "efectos": [
+  "Líneas de velocidad",
+  "Efecto de lente de aumento",
+  "HUD de juego (temporizador)",
+  "Confeti y destellos"
+ ],
+ "graficos_y_datos": "HUD superior de videojuego con gota de agua, tiempo restante y contador de mosaicos.",
+ "sonido": {
+  "voz": "Narración expresiva y dramática en español latino.",
+  "musica": "Fondo rítmico e instrumental de comedia/suspenso en sintonia.",
+  "efectos_sonido": [
+   "Trapeador humedecido",
+   "Reloj corriendo",
+   "Deslizamiento",
+   "Gota de agua",
+   "Cierre de puerta"
+  ],
+  "mezcla": "Voz prominente sincronizada con efectos puntuales."
+ },
+ "que_lo_hace_premium": [
+  "Animación vectorial limpia y expresiva",
+  "Integración fluida de gamificación (HUD)",
+  "Excelente ritmo y actuación de voz"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Barra de estado / Temporizador HUD",
+   "como_hacerlo_en_codigo": "Crear un componente con useCurrentFrame e interpolate para restar ancho al SVG de la barra conforme avanza el tiempo."
+  },
+  {
+   "tecnica": "Líneas de velocidad en movimiento",
+   "como_hacerlo_en_codigo": "Renderizar varias barras horizontales blancas con opacity e interpolate desplazando translateX velozmente."
+  }
+ ],
+ "idea_para_ALIGN": "Gamificar el reto de sobrevivir a fin de mes sin gastar los últimos $50, usando un HUD con temporizador de días y contador de dinero restante mientras se esquivan 'gastos hormiga'.",
+ "mecanismo_humor": "exageración + identificación (la mamá que acaba de trapear) convertida en nivel de videojuego",
+ "estilo_visual": "rpg (HUD de juego sobre animación 2D de familia)",
+ "jerga": "«mamá», tono mexicano doméstico; natural"
+}

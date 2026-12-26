@@ -1,0 +1,106 @@
+{
+ "id": "L1V2VV6I6Ww",
+ "url": "https://www.youtube.com/shorts/L1V2VV6I6Ww",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Podrías resistir sin moverte por un millón? #retos #shorts #dinero",
+ "canal": "Los del ¿Y Si?",
+ "vistas": 127718,
+ "ratio": 413.3,
+ "duracion_s": 70,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y retos de dinero",
+ "hook": {
+  "texto_y_visual_0_3s": "Si te pagaran un dólar por paso, pararte diez segundos te costaría un millón.",
+  "tecnica": "planteamiento de reto contraintuitivo con apuesta extrema",
+  "por_que_engancha": "activa la curiosidad matemática inmediata y genera tensión sobre si logrará el objetivo"
+ },
+ "segundo_gancho": "A los 35 segundos introduce el problema crítico de dormir en la caminadora",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Personaje stickman con gorra roja caminando en la calle mientras se actualiza el contador de dinero",
+   "tecnica_visual": "contador flotante con números verdes estilo neón"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 25,
+   "que_se_ve": "Explicación matemática del ritmo de pasos y comparativa con una persona promedio",
+   "tecnica_visual": "gráficos de calculadoras flotantes y carteles informativos"
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 50,
+   "que_se_ve": "Intento de correr 24 horas y dormir en una caminadora con explicación de microsueños",
+   "tecnica_visual": "animación de cerebro brillando con conexiones neuronales apagándose"
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 70,
+   "que_se_ve": "Último día intentando no parar ante semáforos, policía persiguiéndole y el desenlace trágico a un paso de la meta",
+   "tecnica_visual": "zoom in rápido y cartel de meta a cero dólares"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 2.2,
+  "comentario": "Ritmo extremadamente ágil con cambios de plano constantes y contadores dinámicos actualizándose en tiempo real"
+ },
+ "momento_wow": {
+  "segundo": 67,
+  "que_pasa": "A un solo paso de conseguir el millón de dólares ($999,999), sufre un microsueño, se detiene y pierde absolutamente todo ($0)"
+ },
+ "cierre": {
+  "tipo": "trágico con pérdida total",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, centrado en retención y desenlace"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo meme moderno",
+  "animacion": "aparición palabra por palabra sincronizada con la voz",
+  "subtitulos": "mayúsculas con fondo negro o borde blanco"
+ },
+ "color_y_luz": "paleta vibrante y saturada estilo cartoon con UI flotante en verde brillante",
+ "camara_y_transiciones": [
+  "zoom in constante en momentos de tensión",
+  "cortes directos sin transiciones complejas",
+  "movimientos de cámara cenitales para mostrar mapas y recorridos"
+ ],
+ "efectos": [
+  "efectos de sonido estilo dibujos animados (whooshes, pops)",
+  "zumbidos de alerta en cuenta regresiva",
+  "efecto de máquina registradora"
+ ],
+ "graficos_y_datos": "contadores digitales flotantes tipo HUD que aumentan sin parar, calculadoras animadas y esquemas de cerebro",
+ "sonido": {
+  "voz": "narrador dinámico con tono narrativo de misterio y emoción",
+  "musica": "beats de suspense estilo lo-fi con tensión progresiva",
+  "efectos_sonido": [
+   "clics de dinero",
+   "bocinas",
+   "alarmas de cuenta atrás"
+  ],
+  "mezcla": "voces altas y claras sobre música de fondo moderada con efectos bien timados"
+ },
+ "que_lo_hace_premium": [
+  "animación 2D fluida y expresiva de los personajes",
+  "integración perfecta de elementos de UI (contadores, carteles) en el espacio 3D de la escena",
+  "narrativa impecable de principio a fin con tensión in crescendo"
+ ],
+ "nota_calidad_visual_1_10": 9.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de dinero flotante sincronizado",
+   "como_hacerlo_en_codigo": "Usar interpolate en Remotion con useCurrentFrame para incrementar un número de 0 a 1,000,000 con formato de moneda y color verde neón."
+  },
+  {
+   "tecnica": "Visualización de microsueño cerebral",
+   "como_hacerlo_en_codigo": "Renderizar un modelo SVG o canvas de un cerebro con nodos conectados mediante line y hacer parpadear la opacidad de los trazos con spring."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en Remotion donde un personaje gane dinero por cada línea de código escrita, mostrando el desgaste físico y mental en gráficos flotantes.",
+ "mecanismo_humor": "reto con regla + tensión + pérdida total a 1 $ del final",
+ "estilo_visual": "2D con HUD contador en espacio 3D",
+ "jerga": "neutro"
+}

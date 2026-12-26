@@ -1,0 +1,118 @@
+{
+ "id": "1iN19Kbv9og",
+ "url": "https://www.youtube.com/shorts/1iN19Kbv9og",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Por qué en enero todos quiebran tras el aguinaldo?",
+ "canal": "Lana al Grano",
+ "vistas": 36036,
+ "ratio": 55.6,
+ "duracion_s": 29,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta existencial sobre la cuesta de enero con personajes animados 2D y cajero automático de fondo.",
+  "tecnica": "Pregunta de dolor financiero universal combinada con animación dinámica de personajes",
+  "por_que_engancha": "Identifica un problema común inmediato que sufre la audiencia a inicios de año y plantea una duda irónica."
+ },
+ "segundo_gancho": "La comparativa visual entre el cuñado derrochador y el protagonista previsor que guarda su aguinaldo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Dos personajes frente a un cajero y bote de basura con texto en pantalla.",
+   "tecnica_visual": "Plano general animado con tipografía inferior dinámica."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Protagonista guardando dinero en una caja etiquetada 'enero' y metiéndola al refrigerador.",
+   "tecnica_visual": "Transición de plano interior de casa con iluminación brillante."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 13,
+   "que_se_ve": "Cuñado comprando pantalla gigante y celebrando con tarjeta de crédito.",
+   "tecnica_visual": "Efectos de brillo y zoom rápido sobre objetos de lujo."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 18,
+   "que_se_ve": "Cuñado rodeado de recibos de pago con expresión de tristeza.",
+   "tecnica_visual": "Aparición de documentos flotantes con montos altos en rojo."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 22,
+   "que_se_ve": "Explicación mental visual de la diferencia entre sueldo y premio.",
+   "tecnica_visual": "Infografía animada estilo tablero de juego de arcade."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 29,
+   "que_se_ve": "Protagonista sufriendo por romper su alcancía y el cuñado pidiendo prestado.",
+   "tecnica_visual": "Cierre narrativo con humor y calendario marcando el 15 de enero."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.4,
+  "comentario": "Ritmo muy dinámico con cambios constantes de escenario y escala para evitar fatiga visual."
+ },
+ "momento_wow": {
+  "segundo": 18,
+  "que_pasa": "La transformación visual del cerebro en un tablero contable animado estilo arcade."
+ },
+ "cierre": {
+  "tipo": "narrativo humorístico con moraleja",
+  "hace_bucle": false,
+  "cta": "ninguna directa"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa estilo meme/comic con bordes negros",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz en off",
+  "subtitulos": "Dinámicos, centrados con resaltado de color en palabras clave"
+ },
+ "color_y_luz": "Colores saturados, alegres y contrastados propios de caricatura web con efectos de destello luminoso",
+ "camara_y_transiciones": [
+  "Zoom in y zoom out rápidos",
+  "Cortes directos entre escenas",
+  "Paneos horizontales cortos"
+ ],
+ "efectos": [
+  "Destellos de luz (lens flare animado)",
+  "Monedas volando",
+  "Efectos de sonido cartoon"
+ ],
+ "graficos_y_datos": "Infografías sencillas tipo tablero de sueldos y premios, recibos de pago con montos grandes en rojo",
+ "sonido": {
+  "voz": "Locución masculina express clara, con tono humorístico y narrativo",
+  "musica": "Pista instrumental alegre tipo comedia/cartoon en loop",
+  "efectos_sonido": [
+   "Campanitas de dinero",
+   "Efectos de papel",
+   "Sonidos de sorpresa cartoon"
+  ],
+  "mezcla": "Voces altas y claras sobre música de fondo nivelada y efectos puntuales sincronizados"
+ },
+ "que_lo_hace_premium": [
+  "Animación vectorial fluida y expresiva de personajes",
+  "Uso inteligente de metáforas visuales para finanzas",
+  "Sincronización milimétrica entre audio y elementos gráficos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto animado palabra por palabra con subtítulos dinámicos",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() para calcular el índice activo de las palabras en un array de timestamps y aplicar scale/opacity con interpolate()."
+  },
+  {
+   "tecnica": "Aparición de elementos flotantes con rebote (Spring)",
+   "como_hacerlo_en_codigo": "Aplicar spring({ frame, fps, config: { damping: 12 } }) para animar la escala y posición de los recibos y cajas de enero."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video corto animado en Remotion contrastando cómo dos personas manejan el aguinaldo usando avatares 2D con infografías flotantes de ingresos y gastos.",
+ "mecanismo_humor": "identificación (cuesta de enero) + metáfora del cerebro como tablero arcade",
+ "estilo_visual": "2D con personajes y tablero arcade",
+ "jerga": "«lana», «cuesta de enero»; mexicano natural"
+}

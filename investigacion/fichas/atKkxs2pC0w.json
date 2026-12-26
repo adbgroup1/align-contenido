@@ -1,0 +1,101 @@
+{
+ "id": "atKkxs2pC0w",
+ "url": "https://www.youtube.com/shorts/atKkxs2pC0w",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Los 2 tipos de personas en el trabajo en Navidad 🎄💚 | El Grinch de la oficina | Towers & Towers",
+ "canal": "TOWERS TOWERS",
+ "vistas": 7396,
+ "ratio": 435.1,
+ "duracion_s": 19,
+ "formato": "otro",
+ "nicho": "Humor laboral y contenido festivo",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto 'En el trabajo existen dos tipos de personas en navidad' mientras dos empleadas entran cargando cuadros navideños grandes.",
+  "tecnica": "Planteamiento de premisa por contraste",
+  "por_que_engancha": "Genera identificación rápida con situaciones cotidianas del entorno de trabajo."
+ },
+ "segundo_gancho": "Corte de plano mostrando el armado entusiasta del árbol con música festiva.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Dos chicas cargan y cuelgan cuadros decorativos navideños.",
+   "tecnica_visual": "Plano medio con seguimiento de cámara."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 10,
+   "que_se_ve": "Armado y decoración del árbol de Navidad.",
+   "tecnica_visual": "Plano medio en movimiento."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 14,
+   "que_se_ve": "Colocación de pancarta gigante de 'Feliz Navidad'.",
+   "tecnica_visual": "Plano general de pared."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 19,
+   "que_se_ve": "Empleado tomando agua desinteresadamente al lado del árbol.",
+   "tecnica_visual": "Plano medio fijo con sticker del Grinch."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 4.75,
+  "comentario": "Estructura narrativa clara dividida en dos bloques temáticos opuestos."
+ },
+ "momento_wow": {
+  "segundo": 15,
+  "que_pasa": "Corte abrupto de la música festiva para dar paso al audio dramático del Grinch."
+ },
+ "cierre": {
+  "tipo": "Remate cómico",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada en negrita con borde oscuro.",
+  "animacion": "Aparición estática por bloque de texto.",
+  "subtitulos": "Texto inferior centrado de fácil lectura."
+ },
+ "color_y_luz": "Iluminación interior cálida con acentos en tonos rojos y festivos.",
+ "camara_y_transiciones": [
+  "Cortes directos entre escenas",
+  "Cámara en mano con movimientos suaves"
+ ],
+ "efectos": [
+  "Texto superpuesto en pantalla",
+  "Sticker ilustrado del Grinch"
+ ],
+ "graficos_y_datos": "Cuadros y banners impresos navideños en alta resolución.",
+ "sonido": {
+  "voz": "Voz en off narrativa al inicio y doblaje del Grinch al final.",
+  "musica": "Tema festivo de Navidad en la primera sección.",
+  "efectos_sonido": [
+   "Corte repentino de audio"
+  ],
+  "mezcla": "Contraste marcado entre la música alegre y el audio del remate."
+ },
+ "que_lo_hace_premium": [
+  "Excelente timing cómico",
+  "Producción sencilla pero coordinada en espacio real"
+ ],
+ "nota_calidad_visual_1_10": 7.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Corte de audio sincronizado por frame",
+   "como_hacerlo_en_codigo": "Utilizar la etiqueta `<Audio />` controlando el `startFrom` y silenciando el track principal con condicionales en `useCurrentFrame()`."
+  },
+  {
+   "tecnica": "Aparición de sticker animado con muelle",
+   "como_hacerlo_en_codigo": "Animar la escala del gráfico con `spring({ frame, fps, config: { dampening: 12 } })` al entrar a la escena final."
+  }
+ ],
+ "idea_para_ALIGN": "Vídeo comparativo de 'Dos tipos de inversores en finanzas: El que diversifica tranquilo vs. El que mira los gráficos cada 5 segundos', adaptando el formato de contraste humorístico.",
+ "mecanismo_humor": "tipos de personas + contraste",
+ "estilo_visual": "acción real de oficina con texto arriba (no trasladable salvo la estructura)",
+ "jerga": "ninguna"
+}

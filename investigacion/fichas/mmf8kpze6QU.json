@@ -1,0 +1,118 @@
+{
+ "id": "mmf8kpze6QU",
+ "url": "https://www.youtube.com/shorts/mmf8kpze6QU",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "How 20 Feet of Useless Highway Grass Pays $40,000 a Year 😳 ($0 Built!) #shorts",
+ "canal": "stickonic tales",
+ "vistas": 1246,
+ "ratio": 29,
+ "duracion_s": 45,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y real estate alternativo",
+ "hook": {
+  "texto_y_visual_0_3s": "Un agricultor en Iowa alquiló un trozo diminuto de hierba inútil junto a una autopista y ahora marcas le pagan 40.000$ al año solo por mirarlo.",
+  "tecnica": "contraste extremo (hierba inútil vs gran cantidad de dinero) y promesa de beneficio pasivo",
+  "por_que_engancha": "desafía la lógica común de que las inversiones inmobiliarias requieren mucho dinero y esfuerzo"
+ },
+ "segundo_gancho": "Aquí está la parte salvaje: el terrateniente no gastó ni un solo dólar.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Personaje animado confundido al lado de una autopista muy transitada con gráficos de dinero",
+   "tecnica_visual": "personaje 2D con rigging sencillo sobre fondo 3D cinematográfico"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 12,
+   "que_se_ve": "Casas tradicionales y problemas de mantenimiento inmobiliario",
+   "tecnica_visual": "animación de contraste con elementos inmobiliarios cotidianos"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 19,
+   "que_se_ve": "Dos agricultores sonrientes junto a un terreno baldío al lado de la carretera",
+   "tecnica_visual": "zoom in lento con texto flotante resaltado"
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 25,
+   "que_se_ve": "Firma de contrato de arrendamiento de terreno y despacho clásico",
+   "tecnica_visual": "panorámica lateral de elementos de oficina y documentos"
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 36,
+   "que_se_ve": "Camión de hormigón, grúa instalando pantalla LED gigante y animaciones de ingresos",
+   "tecnica_visual": "secuencia rápida de montaje de infraestructura con iconos flotantes"
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 45,
+   "que_se_ve": "Hombre feliz recogiendo cheques, mansión de fondo y plano final de la autopista con tráfico",
+   "tecnica_visual": "transiciones de escenas rurales a urbanas con refuerzo de métricas"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.75,
+  "comentario": "Ritmo muy ágil con cambios frecuentes de escenario para mantener la retención alta"
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "La grúa instala la pantalla LED gigante mientras se revela que todo fue costeado al 100% por la empresa de publicidad"
+ },
+ "cierre": {
+  "tipo": "reflexión final sorprendente",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, formato enfocado en retención y viralidad"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo meme moderno con borde negro y sombra paralela",
+  "animacion": "aparición por palabra con resaltado de color amarillo en palabras clave",
+  "subtitulos": "centrados, dinámicos, máximo 4 palabras por línea"
+ },
+ "color_y_luz": "iluminación dorada de atardecer tipo 'golden hour' con colores muy saturados y atractivos",
+ "camara_y_transiciones": [
+  "zoom in constante",
+  "cortes directos al ritmo de la voz",
+  "paneos suaves de izquierda a derecha"
+ ],
+ "efectos": [
+  "partículas de luz ambiental",
+  "sombras dinámicas",
+  "efectos de sonido de transición y dinero"
+ ],
+ "graficos_y_datos": "badges superiores fijos con contadores y métricas clave en verde y blanco",
+ "sonido": {
+  "voz": "narración masculina enérgica, profesional y con alta compresión",
+  "musica": "beat de lo-fi corporativo optimista y dinámico",
+  "efectos_sonido": [
+   "whooshes en cambios de plano",
+   "sonido de caja registradora",
+   "clics"
+  ],
+  "mezcla": "voz alta y clara por encima de la música con efectos de sonido perfectamente sincronizados"
+ },
+ "que_lo_hace_premium": [
+  "fondos 3D generados con IA de altísima calidad visual",
+  "personajes animados con expresiones faciales variadas y naturales",
+  "sincronización milimétrica entre texto, voz y gráficos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "subtítulos dinámicos palabra por palabra con resaltado",
+   "como_hacerlo_en_codigo": "Usar useVideoConfig y calcular el frame actual para cambiar el color de cada palabra en un array de strings según su tiempo de inicio y durabilidad."
+  },
+  {
+   "tecnica": "badges flotantes superiores con sombra y bordes redondeados",
+   "como_hacerlo_en_codigo": "Crear un componente React reutilizable con display flex, border-radius alto, fondo oscuro semitransparente y efecto spring para la entrada inicial."
+  }
+ ],
+ "idea_para_ALIGN": "Hacer un vídeo similar explicando cómo monetizar tejados vacíos en zonas urbanas para antenas de telecomunicaciones usando componentes modulares en Remotion.",
+ "mecanismo_humor": "contraste (hierba inútil que paga 40.000 $)",
+ "estilo_visual": "stickman 2D",
+ "jerga": "inglés"
+}

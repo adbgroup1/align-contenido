@@ -1,0 +1,113 @@
+{
+ "id": "Vfh42VAmtV4",
+ "url": "https://www.youtube.com/shorts/Vfh42VAmtV4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "¿Y si te comieras los tamales de Nochebuena un día antes? 🫔",
+ "canal": "Ahorita, Ma",
+ "vistas": 30133,
+ "ratio": 381.4,
+ "duracion_s": 58,
+ "formato": "otro",
+ "nicho": "Animación / Humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Premisa '¿Y si te comieras los tamales un día antes?' con mamá advirtiendo al niño.",
+  "tecnica": "Pregunta de escenario hipotético relatable con dilema.",
+  "por_que_engancha": "Genera curiosidad inmediata usando una situación cómica y culturalmente reconocible."
+ },
+ "segundo_gancho": "Aparece un contador masivo indicando que quedan solo 3 tamales de 24.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Mamá advierte al niño que no toque los tamales.",
+   "tecnica_visual": "Plano medio 2D con texto superior."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 15,
+   "que_se_ve": "El niño se come casi todos los tamales y entra en pánico.",
+   "tecnica_visual": "UI tipo videojuego con contador de tamales e inflación de estómago."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 25,
+   "que_se_ve": "Conteo regresivo; el niño llena hojas vacías con calcetines.",
+   "tecnica_visual": "Fondo de líneas de velocidad y temporizador gigante."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 39,
+   "que_se_ve": "Pide ayuda a la abuela y luego al perro sin éxito.",
+   "tecnica_visual": "Cortes rápidos con zooms dramáticos a los personajes."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 58,
+   "que_se_ve": "La mamá regresa, descubre la trampa, pero el perro revela que ella también comió.",
+   "tecnica_visual": "Giro narrativo con elementos visuales destacados."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 2.6,
+  "comentario": "Ritmo frenético marcado por un temporizador regresivo que incrementa la tensión cómica."
+ },
+ "momento_wow": {
+  "segundo": 49,
+  "que_pasa": "El perro olfatea migajas en la ropa de la mamá, revelando que ella se comió 6 tamales."
+ },
+ "cierre": {
+  "tipo": "Giro cómico con bucle narrativo",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Bold, Sans-Serif estilo cómic con bordes negros gruesos.",
+  "animacion": "Pop-in por palabra sincronizada con la voz.",
+  "subtitulos": "Ubicados en la parte inferior central con resaltados amarillos."
+ },
+ "color_y_luz": "Paleta cálida y saturada de estilo animado 2D, con fondos de contraste en momentos de tensión.",
+ "camara_y_transiciones": [
+  "Zoom in rápido a expresiones faciales",
+  "Transición de corte seco impulsada por temporizador",
+  "Fondo animado de líneas de velocidad (speedlines)"
+ ],
+ "efectos": [
+  "HUD de juego (contador de ítems y reloj)",
+  "Brillos alrededor de objetos",
+  "Efecto de impacto radial visual"
+ ],
+ "graficos_y_datos": "Barra superior estilo videojuego que trackea tamales restantes y tiempo límite.",
+ "sonido": {
+  "voz": "Locución enérgica en tercera persona combinada con voces de personajes.",
+  "musica": "Pista dinámica de tensión cómica que acelera con el tiempo.",
+  "efectos_sonido": [
+   "Pop de texto",
+   "Tic-tac de reloj",
+   "Golpe dramático",
+   "Ladrido / Olfateo"
+  ],
+  "mezcla": "Voz narrativa en primer plano, voz de personajes integrada y SFX bien acentuados."
+ },
+ "que_lo_hace_premium": [
+  "Integración fluida de narrativa con interfaz de usuario tipo videojuego.",
+  "Excelente sincronización de voz, texto y animación de personajes.",
+  "Uso efectivo del tiempo regresivo para mantener retención alta."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "HUD / Contador de tiempo y recursos",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion sobre frame para reducir el tiempo y actualizar la cifra del contador de forma sincrónica."
+  },
+  {
+   "tecnica": "Fondo de Speedlines animadas",
+   "como_hacerlo_en_codigo": "Crear un componente SVG con rotación continua usando un loop con frame % 360 y transform: scale/rotate."
+  }
+ ],
+ "idea_para_ALIGN": "'¿Y si te gastas todo el aguinaldo en un solo día?' Usar la interfaz de juego con contador de dinero bajando a cero en 60 segundos.",
+ "mecanismo_humor": "«¿y si…?» doméstico + giro (la mamá se comió 6 tamales)",
+ "estilo_visual": "rpg (barra de tamales y cuenta atrás) sobre 2D de familia",
+ "jerga": "«tamales de Nochebuena», «ahorita»; natural"
+}

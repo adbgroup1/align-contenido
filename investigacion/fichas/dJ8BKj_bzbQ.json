@@ -1,0 +1,111 @@
+{
+ "id": "dJ8BKj_bzbQ",
+ "url": "https://www.youtube.com/shorts/dJ8BKj_bzbQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Dinero prestado: tu primo ataca en Nochebuena",
+ "canal": "Manual del Caradura",
+ "vistas": 16406,
+ "ratio": 100.7,
+ "duracion_s": 26,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Si tu primo te pide dinero en Nochebuena, llora tú primero",
+  "tecnica": "Situación absurda y cómica de Navidad + storytelling en primera persona",
+  "por_que_engancha": "Genera curiosidad inmediata sobre cómo salir de un apuro económico familiar usando la psicología inversa"
+ },
+ "segundo_gancho": "La aparición sorpresa del jefe como novio de la tía en el segundo 21",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Cena navideña, primo pidiendo dinero y protagonista llorando",
+   "tecnica_visual": "Personajes 3D expresivos con subtítulos dinámicos arriba"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Tía apagando la música tras enterarse del despido",
+   "tecnica_visual": "Cambio de plano enfocado en la tía sorprendida"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 11,
+   "que_se_ve": "Abrazo familiar y abuelo pasando el sombrero",
+   "tecnica_visual": "Animación de sombrero recolectando dinero"
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 18,
+   "que_se_ve": "Conteo de dinero y aportaciones de cada familiar",
+   "tecnica_visual": "Efectos de billetes volando y primer plano de caras"
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 26,
+   "que_se_ve": "Llegada del novio nuevo (jefe) en la puerta con el sombrero",
+   "tecnica_visual": "Giro argumental cómico con primer plano del jefe serio"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 3.25,
+  "comentario": "Ritmo muy ágil con cambios de plano constantes y microgiros narrativos cada 3 segundos"
+ },
+ "momento_wow": {
+  "segundo": 21,
+  "que_pasa": "El novio rico de la tía resulta ser el jefe que lo despidió"
+ },
+ "cierre": {
+  "tipo": "pregunta abierta de elección",
+  "hace_bucle": false,
+  "cta": "¿Equipo presta o equipo llora? Elige bando"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con bordes oscuros estilo meme de TikTok",
+  "animacion": "Pop-in palabra por palabra con sincronización de voz",
+  "subtitulos": "Palabras clave en colores llamativos (amarillo, verde, rojo)"
+ },
+ "color_y_luz": "Ambiente navideño nocturno con tonos cálidos de luces de árbol y velas, contrastando con ropa colorida de los personajes",
+ "camara_y_transiciones": [
+  "Plano medio fijo de la mesa con cortes directos",
+  "Zoom in rápido en momentos de revelación"
+ ],
+ "efectos": [
+  "Billetes saliendo del sombrero",
+  "Efectos de iluminación en velas",
+  "Notas musicales flotantes"
+ ],
+ "graficos_y_datos": "Indicadores numéricos de dinero ($300, $20) animados sobre el sombrero",
+ "sonido": {
+  "voz": "Narración en off masculina, enérgica, rápida y expresiva",
+  "musica": "Música navideña alegre de fondo que se silencia en momentos clave",
+  "efectos_sonido": [
+   "Grito de sorpresa",
+   "Dinero cayendo",
+   "Silencio dramático"
+  ],
+  "mezcla": "Voces y efectos muy destacados por encima de la música"
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D propio y consistente de los personajes",
+  "Expresiones faciales exageradas y muy bien sincronizadas",
+  "Guion con estructura de comedia de enredo en menos de 30 segundos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar interpolate y spring de Remotion sincronizados con un array de timestamps de audio para escalar cada palabra al ser pronunciada"
+  },
+  {
+   "tecnica": "Contador de dinero animado con billetes",
+   "como_hacerlo_en_codigo": "Crear un componente con AbsoluteFill donde los elementos PNG de billetes caigan usando física simple o keyframes de transform en CSS"
+  }
+ ],
+ "idea_para_ALIGN": "Crear una mini serie animada en 3D sobre finanzas personales donde cada festividad del año plantee un dilema de dinero diferente con giros inesperados",
+ "mecanismo_humor": "personaje tipo (el primo que pide) + giro (el novio rico es tu exjefe)",
+ "estilo_visual": "3D cartoon con narración en primera persona",
+ "jerga": "«equipo presta o equipo llora»; neutro latino"
+}

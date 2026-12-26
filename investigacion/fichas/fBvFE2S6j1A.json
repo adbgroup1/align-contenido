@@ -1,0 +1,120 @@
+{
+ "id": "fBvFE2S6j1A",
+ "url": "https://www.youtube.com/shorts/fBvFE2S6j1A",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El banco me quiso VER LA CARA 🏦 #shorts #humor",
+ "canal": "Mente_Maestra",
+ "vistas": 14167,
+ "ratio": 63.2,
+ "duracion_s": 65,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "El banco me quiso ver la cara / Primer plano del protagonista con lupa leyendo un contrato con tipo 12% vs 45%",
+  "tecnica": "Contraste extremo y conflicto inicial de injusticia",
+  "por_que_engancha": "Genera indignación inmediata y curiosidad sobre cómo se vengará del banco."
+ },
+ "segundo_gancho": "La revelación de que reescribió el contrato para estafar al banco legalmente.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Protagonista revisando contrato con lupa",
+   "tecnica_visual": "Zoom óptico digital y énfasis en números"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Discusión en el banco con el gerente",
+   "tecnica_visual": "Plano contra plano rápido y gestos exagerados"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Trabajando en casa con ordenadores y firmando",
+   "tecnica_visual": "Cámara rápida y cambio de iluminación"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 27,
+   "que_se_ve": "Notificaciones de cambios y demanda del banco",
+   "tecnica_visual": "Papeles volando y zoom a cifras rojas"
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 44,
+   "que_se_ve": "Juicio con juez y abogado sonriente",
+   "tecnica_visual": "Contraste de trajes y lectura de letra pequeña"
+  },
+  {
+   "desde_s": 44,
+   "hasta_s": 65,
+   "que_se_ve": "El banco pierde, paga y el gerente se lamenta",
+   "tecnica_visual": "Efectos de congelación, giros de cámara y cierre de bucle"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 2,
+  "comentario": "Ritmo extremadamente acelerado con cortes dinámicos cada 1.5 a 2.5 segundos para evitar churn."
+ },
+ "momento_wow": {
+  "segundo": 40,
+  "que_pasa": "El juez lee las condiciones reales puestas por el protagonista (intereses 0%, comisiones 0, sin límite)."
+ },
+ "cierre": {
+  "tipo": "moraleja con bucle natural",
+  "hace_bucle": true,
+  "cta": "No incluye CTA explícita, se apoya en el bucle perfecto"
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif en mayúsculas con colores de alto contraste (blanco, amarillo, rojo)",
+  "animacion": "Pop-in dinámico palabra por palabra sincronizado con la locución",
+  "subtitulos": "Centrales con resaltado de color en palabras clave"
+ },
+ "color_y_luz": "Paleta corporativa sobria (verde oscuro, marrón madera, gris) con acentos en rojo y amarillo para alertas.",
+ "camira_y_transiciones": [
+  "Zooms agresivos in/out",
+  "Pans laterales rápidos",
+  "Cortes directos sin transiciones suaves"
+ ],
+ "efectos": [
+  "Lupa flotante",
+  "Papeles volando",
+  "Tijeras cortando tarjeta",
+  "Mazo de juez"
+ ],
+ "graficos_y_datos": "Contratos animados, porcentajes gigantescos (12% vs 45%), montos en dinero (45,000 rublos).",
+ "sonido": {
+  "voz": "Locución masculina neutra, rápida, con tono narrativo y dramático",
+  "musica": "Pista de suspense corporativo con crescendo constante",
+  "efectos_sonido": [
+   "Whooshes en cada corte",
+   "Clics",
+   "Golpe de mazo",
+   "Papel arrugándose"
+  ],
+  "mezcla": "Efectos y voz muy destacados sobre la música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D de personajes muy expresiva",
+  "Sincronización milimétrica entre texto, voz y acción",
+  "Narrativa tipo thriller financiero con giro de guion"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico sincronizado palabra por palabra con resaltado de color",
+   "como_hacerlo_en_codigo": "Usar un array de palabras con timestamps y aplicar useCurrentFrame() para cambiar el color de fill según el rango activo."
+  },
+  {
+   "tecnica": "Zoom y paneo dinámico sobre documentos (efecto Ken Burns en código)",
+   "como_hacerlo_en_codigo": "Animar la propiedad `transform: scale()` y `translate()` usando interpolations con easing spring o easeInOut."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo donde un algoritmo detecte cláusulas abusivas automáticamente usando animación de código estilo terminal de hacker superpuesta al contrato.",
+ "mecanismo_humor": "revancha contra la letra chica (él pone las condiciones)",
+ "estilo_visual": "2D cartoon de contrato, cortes cada 2 s",
+ "jerga": "«ver la cara»; mexicano natural"
+}

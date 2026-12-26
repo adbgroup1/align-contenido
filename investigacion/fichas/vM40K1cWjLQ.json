@@ -1,0 +1,93 @@
+{
+ "id": "vM40K1cWjLQ",
+ "url": "https://www.youtube.com/shorts/vM40K1cWjLQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "How much Mariah Carey earns every Christmas from ONE song #Shorts",
+ "canal": "Mango Juice",
+ "vistas": 4562,
+ "ratio": 87.7,
+ "duracion_s": 12,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / curiosidades de famosos",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta directa en texto sobre cuánto gana Mariah Carey con una canción de Navidad, acompañado de imágenes de archivo de ella.",
+  "tecnica": "Curiosidad y datos impactantes sobre dinero de celebridades.",
+  "por_que_engancha": "Combina una cara famosa muy asociada a una fecha concreta con una cifra millonaria desde el primer segundo."
+ },
+ "segundo_gancho": "Revelación de los 100 millones generados y las ganancias anuales estratosféricas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Imágenes de archivo antiguas de Mariah Carey con texto superpuesto sobre cuánto gana con un villancico.",
+   "tecnica_visual": "Texto central centrado con sombra y fondo de vídeo vintage."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 7,
+   "que_se_ve": "Ilustración de Mariah Carey en la nieve con datos de 100 millones en royalties.",
+   "tecnica_visual": "Imagen estática con texto grande destacando cifras clave."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 10,
+   "que_se_ve": "Mariah Carey sentada en un trono navideño con texto sobre sus ganancias anuales de 2.5M a 3M.",
+   "tecnica_visual": "Foto fija con subtítulos resaltados."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 12,
+   "que_se_ve": "Mariah en concierto junto a un árbol de Navidad con texto sobre exclusión de tours y merch.",
+   "tecnica_visual": "Vídeo en directo con subtítulos dinámicos."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 3,
+  "comentario": "Ritmo constante de cambio de escena cada 3 segundos, ideal para mantener la atención."
+ },
+ "momento_wow": {
+  "segundo": 4,
+  "que_pasa": "La cifra de 100 millones de dólares en total royalties."
+ },
+ "cierre": {
+  "tipo": "cortante",
+  "hace_bucle": false,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa, estilo meme o TikTok",
+  "animacion": "Aparición estática por bloques de texto",
+  "subtitulos": "Frases cortas centradas en pantalla"
+ },
+ "color_y_luz": "Tonos navideños dominados por el rojo y el blanco",
+ "camira_y_transiciones": [
+  "Cortes directos entre imágenes y vídeos de archivo"
+ ],
+ "efectos": [
+  "Zoom in sutil en algunas imágenes fijas"
+ ],
+ "graficos_y_datos": "Uso de cifras grandes y destacadas ($100 million, $2.5M to $3M)",
+ "sonido": {
+  "voz": "Voz generada por IA (Text-to-Speech) en inglés",
+  "musica": "Villancico de fondo icónico (All I Want for Christmas Is You)",
+  "efectos_sonido": [],
+  "mezcla": "Música alta integrada con la voz sintetizada"
+ },
+ "que_lo_hace_premium": [
+  "Uso de material visual nostálgico y reconocible",
+  "Sincronización perfecta del tema musical con el contenido"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de texto resaltado con cifras financieras",
+   "como_hacerlo_en_codigo": "Usar interpolate y spring de Remotion para hacer aparecer contenedores con estadísticas de ingresos de forma fluida."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un Short financiero en Remotion comparando los ingresos pasivos de canciones virales vs inversiones tradicionales en S&P 500.",
+ "mecanismo_humor": "ninguno (dato de famoso)",
+ "estilo_visual": "imágenes de archivo + texto",
+ "jerga": "inglés"
+}

@@ -1,0 +1,119 @@
+{
+ "id": "qwYwMA10iUY",
+ "url": "https://www.youtube.com/shorts/qwYwMA10iUY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Nadie Sabe Qué Pasa si tu Mamá Cuenta Hasta Tres 😨",
+ "canal": "Lo Dijo Mi Mamá",
+ "vistas": 14632,
+ "ratio": 562.8,
+ "duracion_s": 52,
+ "formato": "motion sin cara",
+ "nicho": "Humor y storytelling animado 3D",
+ "hook": {
+  "texto_y_visual_0_3s": "Niño huye corriendo mientras su mamá inicia el conteo hasta tres.",
+  "tecnica": "Acción inmediata y premisa cómica altamente identificable.",
+  "por_que_engancha": "Conecta con una experiencia infantil universal de tensión cómica."
+ },
+ "segundo_gancho": "La madre saca un megáfono y empieza a contar usando fracciones.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "El niño huye por la calle mientras la madre inicia el conteo.",
+   "tecnica_visual": "Tracking de cámara lateral en animación 3D."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Vecinos y perros se esconden; la madre usa un megáfono.",
+   "tecnica_visual": "Cortes rápidos y utilería exagerada."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 27,
+   "que_se_ve": "Conteo en fracciones y distracción con risas entre naranjas.",
+   "tecnica_visual": "Superposición de bocadillos emoji y física de objetos."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 34,
+   "que_se_ve": "Escondite en el contenedor de basura y llegada al número tres.",
+   "tecnica_visual": "Encuadre cerrado y cambio de ambiente de iluminación."
+  },
+  {
+   "desde_s": 34,
+   "hasta_s": 40,
+   "que_se_ve": "Cielo oscuro, aparece la abuela para regañar a la madre.",
+   "tecnica_visual": "Transición de fondo dramática con nubes y escala de personajes."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 52,
+   "que_se_ve": "Aparición de la bisabuela y resolución jugando fútbol.",
+   "tecnica_visual": "Escalada de jerarquía de personajes y cierre cómico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Ritmo ágil y creciente guiado por el tempo de la narración en off."
+ },
+ "momento_wow": {
+  "segundo": 34,
+  "que_pasa": "El cielo cambia a tormentoso y surge la abuela superando la autoridad de la mamá."
+ },
+ "cierre": {
+  "tipo": "Resolución cómica circular",
+  "hace_bucle": false,
+  "cta": "Suscríbete antes de que te cache tu mamá"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada en negrita con contorno oscuro.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Destacados en amarillo y blanco en la zona inferior."
+ },
+ "color_y_luz": "Estética cartoon 3D de alta saturación con cambio de iluminación dramático a mitad del video.",
+ "camara_y_transiciones": [
+  "Desplazamiento horizontal (Pan)",
+  "Cortes directos al pulso del audio",
+  "Zoom-in para enfatizar expresiones"
+ ],
+ "efectos": [
+  "Bocadillos de diálogo estilo historieta con emojis",
+  "Transición de clima/cielo",
+  "Símbolos de conteo en pizarra flotante"
+ ],
+ "graficos_y_datos": "UI estilo tablero de conteo tipo tiza en pared superior derecha.",
+ "sonido": {
+  "voz": "Voz narrativa masculina expresiva y dinámica en español.",
+  "musica": "Tema instrumental animado y juguetón en segundo plano.",
+  "efectos_sonido": [
+   "SFX de pasos",
+   "Megáfono",
+   "Trueno/clima dramático",
+   "Golpe de balón"
+  ],
+  "mezcla": "Voz prioritaria con SFX acentuando los momentos clave de comedia."
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D fluida y expresiva",
+  "Excelente temporización cómica entre guion y visuales",
+  "Diseño de personajes y entornos coloridos e integrados"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición de bocadillos emoji con rebote",
+   "como_hacerlo_en_codigo": "Uso de spring() para escalar el contenedor desde 0 a 1 con overdamping para el efecto elástico."
+  },
+  {
+   "tecnica": "Tablero de conteo dinámico",
+   "como_hacerlo_en_codigo": "Componente SVG que dibuja líneas de conteo mediante interpolación de strokeDashoffset basada en el frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Representar la 'escalada de deudas' o 'interés compuesto' con una secuencia narrativa animada 3D donde cada nivel de postergar la inversión suma un personaje de mayor autoridad/consecuencia financiera.",
+ "mecanismo_humor": "escalada absurda + personaje tipo (mamá, luego abuela con más autoridad)",
+ "estilo_visual": "2D/3D cartoon de familia, cielo que cambia como marcador de tensión",
+ "jerga": "«te cachó»; natural"
+}

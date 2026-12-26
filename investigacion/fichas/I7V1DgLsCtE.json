@@ -1,0 +1,130 @@
+{
+ "id": "I7V1DgLsCtE",
+ "url": "https://www.youtube.com/shorts/I7V1DgLsCtE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El día más triste del año es mentira 😮 #shorts",
+ "canal": "Código Capital",
+ "vistas": 1215,
+ "ratio": 81,
+ "duracion_s": 24,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande en pantalla 'EL DÍA MÁS TRISTE ES UN INVENTO' junto a un calendario de enero y un emoji triste.",
+  "tecnica": "Desmentir un mito popular de forma contundente en los primeros segundos.",
+  "por_que_engancha": "Genera curiosidad inmediata al cuestionar algo que la gente da por sentado."
+ },
+ "segundo_gancho": "La aparición de la moneda animada (Centavito) que comenta y guía la narrativa durante todo el vídeo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Título principal con calendario y emoji llorando sobre fondo nocturno.",
+   "tecnica_visual": "Texto en negrita con contraste alto y elementos gráficos flotantes."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Balanza de laboratorio con matraces y un signo de interrogación sobre el calendario de lunes.",
+   "tecnica_visual": "Iconografía minimalista en estilo 2D plano."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 9,
+   "que_se_ve": "Letrero de publicidad de viajes con avión y sombrilla de playa.",
+   "tecnica_visual": "Transición lateral rápida simulando movimiento de viaje."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 12,
+   "que_se_ve": "Personaje triste bajo la noche con texto 'NO HAY QUE CREERLE'.",
+   "tecnica_visual": "Uso de viñetas de texto emergentes."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 14,
+   "que_se_ve": "Gráfico de rampa nevada representando la cuesta de enero.",
+   "tecnica_visual": "Metáfora visual en forma de rampa con icono de aprobado."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 17,
+   "que_se_ve": "Teatro con asientos rojos vacíos y texto sobre 100 años.",
+   "tecnica_visual": "Ilustración cenital o frontal de patio de butacas."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 20,
+   "que_se_ve": "Moneda asomándose desde un bolsillo con expresión de preocupación.",
+   "tecnica_visual": "Personaje mascota interacturando con el borde inferior del vídeo."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 24,
+   "que_se_ve": "Calendario haciendo ejercicio y llamada a la acción final.",
+   "tecnica_visual": "Animación de bucle suave con botón CTA inferior resaltado en amarillo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 3,
+  "comentario": "Ritmo dinámico constante con cambios de escena cada 2 o 3 segundos que mantienen la atención alta."
+ },
+ "momento_wow": {
+  "segundo": 6,
+  "que_pasa": "Se revela que el mito del día más triste fue creado por una agencia de viajes para vender más."
+ },
+ "cierre": {
+  "tipo": "Invitación a ver el vídeo completo en el canal",
+  "hace_bucle": true,
+  "cta": "Video completo en el canal"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa, muy legible para formatos verticales.",
+  "animacion": "Pop-in y rebotes sutiles en cada palabra clave.",
+  "subtitulos": "Dinámicos, palabra por palabra con resaltado en amarillo y blanco."
+ },
+ "color_y_luz": "Paleta nocturna oscura (azul marino profundo) con elementos destacados en amarillo brillante y rojo para alertas.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Desplazamientos laterales rápidos",
+  "Zoom in sutil en elementos clave"
+ ],
+ "efectos": [
+  "Burbujas de texto emergentes",
+  "Brillos y sombras suaves en objetos 2D",
+  "Movimiento flotante continuo en la mascota"
+ ],
+ "graficos_y_datos": "Uso de calendarios, matraces de laboratorio, rampas y teatros simplificados en vectores limpios.",
+ "sonido": {
+  "voz": "Locución masculina enérgica, clara y con tono divulgativo amigable.",
+  "musica": "Beat rítmico y moderno de fondo con aire misterioso y divertido.",
+  "efectos_sonido": [
+   "Whooshes en transiciones",
+   "Pops al aparecer texto",
+   "Campanitas en revelaciones"
+  ],
+  "mezcla": "Voz muy nítida por encima de la música, efectos de sonido sincronizados exactamente con las animaciones."
+ },
+ "que_lo_hace_premium": [
+  "Personaje mascota carismático y consistente que da identidad al canal",
+  "Sincronización perfecta entre locución, gráficos y efectos de sonido",
+  "Diseño visual limpio sin saturación a pesar de la alta densidad de información"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición de subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() junto con un array de palabras con timestamps para cambiar el color de activeIndex en <span style={{ color: index === active ? 'yellow' : 'white' }}>."
+  },
+  {
+   "tecnica": "Animación flotante infinita para la mascota inferior",
+   "como_hacerlo_en_codigo": "Aplicar interpolación con Math.sin(frame / 15) en la propiedad translateY para crear un efecto de rebote o flotación constante."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un Short explicativo sobre cómo calcular el ahorro real para la cuesta de enero usando gráficos interactivos animados mediante componentes de React.",
+ "mecanismo_humor": "ninguno (desmentido de un mito)",
+ "estilo_visual": "tipografia + iconos",
+ "jerga": "neutro España"
+}

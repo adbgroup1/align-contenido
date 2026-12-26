@@ -1,0 +1,113 @@
+{
+ "id": "Hbe1L68e08Q",
+ "url": "https://www.youtube.com/shorts/Hbe1L68e08Q",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Qué pasaría si ganaras 1 € cada milisegundo?",
+ "canal": "JeCaHistorias",
+ "vistas": 41131,
+ "ratio": 247.8,
+ "duracion_s": 44,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / humor",
+ "hook": {
+  "texto_y_visual_0_3s": "El personaje muestra un teléfono móvil con dinero subiendo rápidamente y dice 'Nico, gano un euro cada milisegundo'",
+  "tecnica": "promesa exagerada de riqueza inmediata",
+  "por_que_engancha": "atrapa la atención con una cifra absurda e imposible en los primeros tres segundos"
+ },
+ "segundo_gancho": "La transformación de milisegundos a euros por segundo (1000€/s) que sube vertiginosamente en pantalla",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Dos amigos en los pasillos del colegio, uno enseña el móvil donde el dinero no para de subir",
+   "tecnica_visual": "animación 2D plana estilo cómic con contadores flotantes"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 12,
+   "que_se_ve": "El amigo escéptico saca una hucha de cerdito de su mochila para pagar",
+   "tecnica_visual": "transición de escala y aparición de elementos cómicos"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 22,
+   "que_se_ve": "Van a la cafetería y compran toda la máquina de snacks de golpe",
+   "tecnica_visual": "cambio de fondo a cafetería escolar, tarjeta bloqueada con animación roja"
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 32,
+   "que_se_ve": "Discusión sobre quién paga mientras el contador sigue sumando miles",
+   "tecnica_visual": "splitscreen vertical y zoom al cronómetro"
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 44,
+   "que_se_ve": "Castigados fregando platos con pilas gigantes de vajilla mientras el contador sigue sumando",
+   "tecnica_visual": "escena final con loop visual en la cocina"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.6,
+  "comentario": "ritmo muy dinámico apoyado por contadores en tiempo real que nunca paran de sumar"
+ },
+ "momento_wow": {
+  "segundo": 18,
+  "que_pasa": "La tarjeta se bloquea con una alarma visual roja gigante al intentar comprar una máquina entera"
+ },
+ "cierre": {
+  "tipo": "humorístico / irónico",
+  "hace_bucle": true,
+  "cta": "ninguna explícita, formato viral puro"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo cartoon, color amarillo y blanco con borde negro",
+  "animacion": "pop-in con ligera escala al cambiar de frase",
+  "subtitulos": "automáticos sincronizados palabra por palabra"
+ },
+ "color_y_luz": "paleta de colores vivos y saturados típica de animación webtoon",
+ "camara_y_transiciones": [
+  "cortes directos",
+  "zoom in rápido a los contadores",
+  "splitscreen"
+ ],
+ "efectos": [
+  "sonidos de caja registradora",
+  "bips de tarjeta",
+  "efectos de monedas cayendo",
+  "alarma de bloqueo"
+ ],
+ "graficos_y_datos": "contador numérico animado con interpolación lineal fluida en euros y gráfico de líneas verde ascendente",
+ "sonido": {
+  "voz": "doblaje expresivo muy animado con tonos exagerados",
+  "musica": "beat de fondo tipo lo-fi alegre y acelerado",
+  "efectos_sonido": [
+   "coins",
+   "beep",
+   "alarm"
+  ],
+  "mezcla": "voces altas y claras sobre música comprimida"
+ },
+ "que_lo_hace_premium": [
+  "animación de personajes fluida y expresiva",
+  "sincronización perfecta entre los números que suben y los efectos de sonido",
+  "guion cómico con giro final inesperado"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador numérico animado en tiempo real",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() junto con interpolate() para incrementar un valor monetario con formato de divisa de forma fluida."
+  },
+  {
+   "tecnica": "Pop-in de bocadillos y textos",
+   "como_hacerlo_en_codigo": "Aplicar spring() en la propiedad scale de los contenedores de texto para dar un efecto rebote orgánico."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de animación financiera en código donde dos avatares compitan por quién genera más interés compuesto segundo a segundo.",
+ "mecanismo_humor": "«¿y si…?» con cifra absurda + giro (la tarjeta se bloquea)",
+ "estilo_visual": "2D con contador en el móvil",
+ "jerga": "neutro España («euro»)"
+}

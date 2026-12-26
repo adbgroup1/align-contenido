@@ -1,0 +1,115 @@
+{
+ "id": "tgnScV46B6s",
+ "url": "https://www.youtube.com/shorts/tgnScV46B6s",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Cuando mamá te ayuda con la tarea de ciencias 😂 #Shorts #humor",
+ "canal": "TRAMOPIA",
+ "vistas": 4736025,
+ "ratio": 157.9,
+ "duracion_s": 13,
+ "formato": "otro",
+ "nicho": "Comedia y entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta rápida sobre cómo respiran los peces y corte visual absurdo a un pez CGI con nariz.",
+  "tecnica": "Contraste visual absurdo e inesperado.",
+  "por_que_engancha": "Rompe la expectativa inmediatamente con un recurso 3D cómico."
+ },
+ "segundo_gancho": "Corte a un pez usando un popote bajo el agua tras una segunda respuesta incorrecta.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Beto en la mesa con su abuela respondiendo '¡Con la nariz!'.",
+   "tecnica_visual": "Plano medio con texto dinámico."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 3,
+   "que_se_ve": "Pez 3D con nariz humana respirando bajo el agua.",
+   "tecnica_visual": "Inserción CGI realista con efecto de burbujas."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 6,
+   "que_se_ve": "La madre interviene y Beto responde '¿Un popote?'.",
+   "tecnica_visual": "Plano conjunto con reacción expresiva."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 7,
+   "que_se_ve": "Pez 3D utilizando un popote bajo el agua.",
+   "tecnica_visual": "CGI cómico contextualizado."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 10,
+   "que_se_ve": "Madre amenaza con chancleta y Beto acierta diciendo '¡Branquias!'.",
+   "tecnica_visual": "Corte rápido y Zoom-in a la cara asustada."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 13,
+   "que_se_ve": "Beto pregunta '¿Y eso qué es?' y la madre lo mira fijamente.",
+   "tecnica_visual": "Primer plano de tensión cómica."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 1.6,
+  "comentario": "Edición picada optimizada para mantener la atención mediante remates cómicos visuales cada 2 segundos."
+ },
+ "momento_wow": {
+  "segundo": 3,
+  "que_pasa": "Aparición hiperrealista del pez 3D con nariz humana."
+ },
+ "cierre": {
+  "tipo": "Remate cómico (punchline final)",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Bold Sans-Serif en blanco y amarillo",
+  "animacion": "Pop-in por palabra",
+  "subtitulos": "Subtítulos centrados en zona baja, alta legibilidad"
+ },
+ "color_y_luz": "Paleta cálida y saturada en escena principal; tonos azules marinos intensos en las tomas CGI.",
+ "camara_y_transiciones": [
+  "Cortes directos de alto impacto",
+  "Zooms digitales de énfasis cómico"
+ ],
+ "efectos": [
+  "Render 3D fotorrealista (CGI)",
+  "Simulación de fluidos y partículas (burbujas)"
+ ],
+ "graficos_y_datos": "Subtitulado kinético activado por voz.",
+ "sonido": {
+  "voz": "Doblaje / actuación de voz cómica expresiva",
+  "musica": "Tema de comedia clásico de fondo",
+  "efectos_sonido": [
+   "SFX de burbujas",
+   "Golpe dramático / Whack",
+   "Efecto de tensión"
+  ],
+  "mezcla": "Voces principales prominentes con SFX puntualizando los remates."
+ },
+ "que_lo_hace_premium": [
+  "Integración perfecta de CGI 3D de alta calidad",
+  "Timing dramático y cómico impecable"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Insertos visuales sincrónicos con audio",
+   "como_hacerlo_en_codigo": "Utilizar `<Sequence>` condicionales guiadas por marcas de tiempo del audio para cambiar de plano al instante."
+  },
+  {
+   "tecnica": "Zooms de énfasis en momentos de choque",
+   "como_hacerlo_en_codigo": "Aplicar `spring()` en `transform: scale()` dentro de un container durante el frame exacto de la reacción."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar un error financiero común (ej. '¿Los impuestos se pagan solos?') usando un inserto CGI absurdo como remate antes de dar la respuesta correcta.",
+ "mecanismo_humor": "remate visual absurdo (pez con nariz)",
+ "estilo_visual": "inserto CGI absurdo en sketch corto",
+ "jerga": "ninguna"
+}
