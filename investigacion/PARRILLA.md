@@ -1,7 +1,7 @@
 # Parrilla de temas · 26 dic 2026 (Director de temas)
 
 > **26 dic, v6 (Andrés): dólares o euros, nunca pesos; temas generales; y la lista de Alain por casillas (`GUIA.md`,
-> «v6 · 2»).** Cambia ya, sin esperar a la próxima parrilla:
+> «De qué hablamos»).** Cambia ya, sin esperar a la próxima parrilla:
 > - **E-34 (salario mínimo de México): RETIRADO.** Es de un solo país y en pesos. Si se quiere el ángulo «te suben el
 >   sueldo, ¿es un aumento de verdad?», con encargo nuevo, un sueldo en dólares o euros y una elección.
 > - **E-37 (propósito de ahorrar):** sin la encuesta de México ni «quincena»; se dice «el día que cobras».
@@ -228,7 +228,7 @@ ene. WebFetch no llega a los medios: cifras de los resúmenes del buscador, con 
 
 </details>
 
-Reparto (`GUIA.md` «v5 · 4»), los 7 encargos del 30 dic al 5 ene: **4 de inversión** (E-24, E-30, E-33, E-35), **2 de
+Reparto (`GUIA.md` «De qué hablamos»), los 7 encargos del 30 dic al 5 ene: **4 de inversión** (E-24, E-30, E-33, E-35), **2 de
 macro y noticias** (E-34, E-36) y **1 de vida con dinero** (E-37). De actualidad con caducidad: E-24, E-30, E-34, E-33,
 E-36 (y E-35, E-37 de temporada). **Libres: E-34, E-33, E-35, E-36, E-37** (+ reserva E-19, E-7, E-4).
 
@@ -237,13 +237,13 @@ E-27, E-26, E-29, E-24, E-30), 1 de macro y noticias del mundo (E-25) y **2 de v
 también lo toca). De actualidad con caducidad: E-32 (exprés), E-25, E-27, E-28, E-29, E-31, E-24, E-30.
 **Libres: E-32 (exprés), E-28, E-29, E-31, E-24, E-30** (+ reserva E-19, E-7, E-4).
 
-**Para Alain (`GUIA.md` «v5 · 5», H65):** **E-29** (Alain ante el amigo que le ofrece «10 % al mes»), E-32 (Alain y
+**Para Alain (`GUIA.md` «Voz, música y sonido», H65):** **E-29** (Alain ante el amigo que le ofrece «10 % al mes»), E-32 (Alain y
 la canción que cobra sola), E-24 o E-30. E-31 también admite a Alain (el que paga en cuotas los regalos).
 
 **Recuerda (tablero, 11–14 dic):** el exprés de **dato suelto sin personaje** está en MATAR. Los encargos de
 actualidad se cuentan con historia, personaje o una cifra que sorprende, no como noticiero. Todo en **español
 neutro**: «tasas de interés», dólares (US$) y la moneda del país con su equivalencia. Estructura de 8 piezas
-(`GUIA.md` «v5 · 3»). ESCALAR: La Calcu + HUD de contador (H57, máx. 2 variaciones; ya van GTA VI y W52-05: **cerrada
+(`GUIA.md` «La estructura de todo reel»). ESCALAR: La Calcu + HUD de contador (H57, máx. 2 variaciones; ya van GTA VI y W52-05: **cerrada
 hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
 
 ## Esta semana

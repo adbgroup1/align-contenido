@@ -105,7 +105,7 @@ búscalo en Openverse y bájalo de Freesound. Los dos dominios ya están permiti
 
 ## Dibujos en código (método «dibujo + kit»)
 
-*Pista de la `GUIA.md`, «Lo que sabemos hoy», punto «Imagen o dibujo». Va en las escenas `DIBUJO:` del guion y
+*Pista de la `GUIA.md`, «Humor, personajes y cierre». Va en las escenas `DIBUJO:` del guion y
 en las `IMAGEN:` que Producción decida dibujar.*
 
 - **Qué es:** ilustración plana en SVG dentro del propio `.tsx`, animada con `useSpring`, `interpolate` y

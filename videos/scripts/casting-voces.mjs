@@ -11,7 +11,7 @@
 //
 //   node scripts/casting-voces.mjs --n 12 --diseno --aplicar
 //
-// --acento <valor de la Voice Library> (12 dic, v5 · 2): por defecto «mexican». Con «latin american» (latino neutro,
+// --acento <valor de la Voice Library> (12 dic): por defecto «mexican». Con «latin american» (latino neutro,
 // el que piden los vídeos desde el 11 dic) cambia la muestra (sin jerga), la nota de Gemini puntúa «neutro» en vez de
 // «mexicano», deja el ranking en ../media/pruebas/casting-<acento>/ y, con --aplicar, pone 4 narradores (2 y 2) en
 // «rotacion» y pasa la rotación mexicana a «rotacion_mexico» (para personajes mexicanos). No toca «personajes».
@@ -49,7 +49,7 @@ const MUESTRA_MX =
   "[excited] ¡No manches, ya cayó la quincena! [laughs] … [sarcastic] Y para el martes ya ando bien bruja, contando moneditas para el camión. " +
   "[sighs] Neta, no es que gane poquito, es que la lana se me va en puro antojito. " +
   "[mischievously] Ahorita te digo el truco… pero no le digas a mi mamá.";
-// Neutra (v5 · 2): sin jerga de ningún país, con el mismo humor y cambios de tono.
+// Neutra: sin jerga de ningún país, con el mismo humor y cambios de tono.
 const MUESTRA_NEUTRA =
   "[excited] ¡Por fin llegó el día de pago! [laughs] … [sarcastic] Y para el martes ya estoy contando monedas para el autobús. " +
   "[sighs] En serio, no es que gane poco, es que el dinero se me va en antojos. " +

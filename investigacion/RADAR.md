@@ -1,6 +1,6 @@
 # RADAR · lo que funciona fuera ahora
 
-*Lo reescribe Investigación cada noche (GUIA.md, «v5 · 1»). Última: **26 dic 2026, noche**. Base: las fichas de `investigacion/fichas/`
+*Lo reescribe Investigación cada noche (GUIA.md, «Se aprende de fuera»). Última: **26 dic 2026, noche**. Base: las fichas de `investigacion/fichas/`
 (las de los últimos 21 días pesan más). **Esta noche, 25 fichas nuevas, las 25 de Gemini (vídeo visto entero; gemini-3.5/3.6-flash y
 3.5-flash-lite, tras 503 en 3.8).** 14 consultas de los últimos 30 días (~250 candidatos nuevos): comedia mexicana de familia («mamá mexicana»,
 «tipos de personas en Navidad», «año nuevo mexicano»), aguinaldo y enero sin dinero (MX), «qué pasaría si dinero», «humor finanzas» y, **para
