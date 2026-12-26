@@ -1,5 +1,5 @@
 {
- "nota": "Voz de ALIGN (v5 · 2, 12 dic: español latino neutro). voz.mjs reparte los vídeos entre las voces de «rotacion» (4 narradores con acento latin american de la Voice Library, 2 y 2, casting del 12 dic puntuado por Gemini en «neutro») y apunta cada una en «asignadas». «rotacion_mexico» guarda las 4 mexicanas anteriores para personajes o guiones con público mexicano (el guion pide la voz con \"voz\": <id> en su guion.json). Resultados compara las voces (H68) y, cuando una gana con datos, la pone en «principal» con ganadora: true. Los IDs de ElevenLabs no son secretos.",
+ "nota": "Voz de ALIGN (v5 · 2, 12 dic: español latino neutro). voz.mjs reparte los vídeos entre las voces de «rotacion» (4 narradores con acento latin american de la Voice Library, 2 y 2, casting del 12 dic puntuado por Gemini en «neutro») y apunta cada una en «asignadas». «rotacion_mexico» guarda las 4 mexicanas anteriores para personajes o guiones con público mexicano (el guion pide la voz con \"voz\": <id> en su guion.json). Resultados compara las voces (H68) y, cuando una gana con datos, la pone en «principal» con ganadora: true. Los IDs de ElevenLabs no son secretos. Personajes neutros desde el 26 dic (voces latin american; las mexicanas, en «personajes_mexico»): casting en media/pruebas/casting-personajes/RANKING.md.",
  "principal": {
   "id": "U9TSK9KHMlMU2qkeXlQP",
   "nombre": "Brian - Social Media",
@@ -129,29 +129,34 @@
  ],
  "personajes": {
   "mama": {
-   "id": "iBGVhgcEZS6A5gTOjqSJ",
-   "nombre": "Gabiyoya - Warm, Gentle and Friendly",
-   "nota": 8.8
+   "id": "TNI5EQSCUrYwvhb2wpzt",
+   "nombre": "Soraya - Confident, Commanding and Deep",
+   "nota": 9.2,
+   "acento": "latin american"
   },
   "abuelita": {
-   "id": "D3ws14YxTqcjPaXEOehR",
-   "nombre": "Azu - Calm, Soft and Melodic",
-   "nota": 9.1
+   "id": "aYQAm4rWuigkeuRA5i92",
+   "nombre": "Grandma Aurora - Warm, Deep & Loving",
+   "nota": 7.8,
+   "acento": "latin american"
   },
   "compa": {
-   "id": "KaqDAydogRM91Fctgddi",
-   "nombre": "Arath Figueroa - Mexican Chilango",
-   "nota": 9.4
+   "id": "R2Pq3ERXfDMQB548iPNB",
+   "nombre": "Ivan - Loud, Eccentric & Dramatic",
+   "nota": 9.7,
+   "acento": "latin american"
   },
   "tia": {
-   "id": "twZzvyYIl5ntDHC1Vatv",
-   "nombre": "Angelica - Friendly, Energetic & Professional",
-   "nota": 9.1
+   "id": "tbfu7H6JPPlpF9clW89V",
+   "nombre": "Emma - Fierce, Intense & Eloquent",
+   "nota": 8.2,
+   "acento": "latin american"
   },
   "villano": {
-   "id": "j3pzCmrdzkT5DUtyT61a",
-   "nombre": "Paloma - Resonant and Earthy",
-   "nota": 9
+   "id": "CE9m1PQE2E76CKUkNL7C",
+   "nombre": "Jack - Deep Voice",
+   "nota": 8.2,
+   "acento": "latin american"
   },
   "alain": {
    "id": "2MReRxwHryPADP3eO7Va",
@@ -199,5 +204,32 @@
    "genero": "female",
    "nota": 8.9
   }
- ]
+ ],
+ "personajes_mexico": {
+  "mama": {
+   "id": "iBGVhgcEZS6A5gTOjqSJ",
+   "nombre": "Gabiyoya - Warm, Gentle and Friendly",
+   "nota": 8.8
+  },
+  "abuelita": {
+   "id": "D3ws14YxTqcjPaXEOehR",
+   "nombre": "Azu - Calm, Soft and Melodic",
+   "nota": 9.1
+  },
+  "compa": {
+   "id": "KaqDAydogRM91Fctgddi",
+   "nombre": "Arath Figueroa - Mexican Chilango",
+   "nota": 9.4
+  },
+  "tia": {
+   "id": "twZzvyYIl5ntDHC1Vatv",
+   "nombre": "Angelica - Friendly, Energetic & Professional",
+   "nota": 9.1
+  },
+  "villano": {
+   "id": "j3pzCmrdzkT5DUtyT61a",
+   "nombre": "Paloma - Resonant and Earthy",
+   "nota": 9
+  }
+ }
 }

@@ -1,0 +1,287 @@
+[
+ {
+  "rol": "mama",
+  "id": "TNI5EQSCUrYwvhb2wpzt",
+  "nombre": "Soraya - Confident, Commanding and Deep",
+  "genero": "female",
+  "edad": "middle_aged",
+  "uso": "characters_animation",
+  "acento": "latin american",
+  "archivo": "mama-TNI5EQSCUrYwvhb2wpzt.mp3",
+  "nota": {
+   "neutro": 9,
+   "personaje": 10,
+   "gracia": 7,
+   "claridad": 10,
+   "edad_aparente": 50,
+   "pais_que_suena": "México",
+   "comentario": "Muy natural y con tono de madre, pero se desliza un pequeño dejes mexicano en la entonación."
+  }
+ },
+ {
+  "rol": "mama",
+  "id": "tbfu7H6JPPlpF9clW89V",
+  "nombre": "Emma - Fierce, Intense & Eloquent",
+  "genero": "female",
+  "edad": "middle_aged",
+  "uso": "characters_animation",
+  "acento": "latin american",
+  "archivo": "mama-tbfu7H6JPPlpF9clW89V.mp3",
+  "nota": {
+   "neutro": 7,
+   "personaje": 9,
+   "gracia": 7,
+   "claridad": 10,
+   "edad_aparente": 50,
+   "pais_que_suena": "mexicano neutro",
+   "comentario": "Suena muy natural y de madre, aunque tiene un ligero dejes mexicano que se aleja del neutro puro."
+  }
+ },
+ {
+  "rol": "mama",
+  "id": "4SvoAvHFF1wAZU7uCg9D",
+  "nombre": "Guadalupe - Wry and Expressive",
+  "genero": "female",
+  "edad": "middle_aged",
+  "uso": "characters_animation",
+  "acento": "latin american",
+  "archivo": "mama-4SvoAvHFF1wAZU7uCg9D.mp3",
+  "nota": {
+   "neutro": 8,
+   "personaje": 7,
+   "gracia": 7,
+   "claridad": 9,
+   "edad_aparente": 38,
+   "pais_que_suena": "México",
+   "comentario": "Consigue bien la actitud maternal cariñosa y regañona, aunque el timbre suena algo más joven de los 50 años solicitados."
+  }
+ },
+ {
+  "rol": "abuelita",
+  "id": "aYQAm4rWuigkeuRA5i92",
+  "nombre": "Grandma Aurora - Warm, Deep & Loving",
+  "genero": "female",
+  "edad": "old",
+  "uso": "characters_animation",
+  "acento": "latin american",
+  "archivo": "abuelita-aYQAm4rWuigkeuRA5i92.mp3",
+  "nota": {
+   "neutro": 8.5,
+   "personaje": 7,
+   "gracia": 7,
+   "claridad": 9,
+   "edad_aparente": 65,
+   "pais_que_suena": "México (neutro de doblaje)",
+   "comentario": "Tiene buen tono dulce y dicción clara, aunque la voz suena a caracterización de doblaje más que a una abuela natural."
+  }
+ },
+ {
+  "rol": "abuelita",
+  "id": "wAYEahsBfCwardPsJGC0",
+  "nombre": "Amparo P - Mature",
+  "genero": "female",
+  "edad": "old",
+  "uso": "conversational",
+  "acento": "latin american",
+  "archivo": "abuelita-wAYEahsBfCwardPsJGC0.mp3",
+  "nota": {
+   "neutro": 8,
+   "personaje": 7,
+   "gracia": 6,
+   "claridad": 9,
+   "edad_aparente": 65,
+   "pais_que_suena": "México / Colombia (neutro)",
+   "comentario": "Transmite dulzura y la dicción es impecable, pero la voz suena a actriz impostando la vejez más que a una abuela real de 75."
+  }
+ },
+ {
+  "rol": "abuelita",
+  "id": "UOxKeHS7lixzgw35mtAR",
+  "nombre": "Grandma Titina - Relaxed and Reassuring",
+  "genero": "female",
+  "edad": "old",
+  "uso": "narrative_story",
+  "acento": "latin american",
+  "archivo": "abuelita-UOxKeHS7lixzgw35mtAR.mp3",
+  "nota": {
+   "neutro": 2,
+   "personaje": 6,
+   "gracia": 5,
+   "claridad": 8,
+   "edad_aparente": 75,
+   "pais_que_suena": "España",
+   "comentario": "Tiene buen registro de anciana, pero el acento y la entonación son marcadamente de España, no neutro latino."
+  }
+ },
+ {
+  "rol": "tia",
+  "id": "TNI5EQSCUrYwvhb2wpzt",
+  "nombre": "Soraya - Confident, Commanding and Deep",
+  "genero": "female",
+  "edad": "middle_aged",
+  "uso": "characters_animation",
+  "acento": "latin american",
+  "archivo": "tia-TNI5EQSCUrYwvhb2wpzt.mp3",
+  "nota": {
+   "neutro": 9,
+   "personaje": 9,
+   "gracia": 8,
+   "claridad": 9,
+   "edad_aparente": 45,
+   "pais_que_suena": "México",
+   "comentario": "Buena interpretación con acento neutro pero con ligera cadencia mexicana."
+  }
+ },
+ {
+  "rol": "tia",
+  "id": "tbfu7H6JPPlpF9clW89V",
+  "nombre": "Emma - Fierce, Intense & Eloquent",
+  "genero": "female",
+  "edad": "middle_aged",
+  "uso": "characters_animation",
+  "acento": "latin american",
+  "archivo": "tia-tbfu7H6JPPlpF9clW89V.mp3",
+  "nota": {
+   "neutro": 7,
+   "personaje": 9,
+   "gracia": 8,
+   "claridad": 10,
+   "edad_aparente": 45,
+   "pais_que_suena": "México",
+   "comentario": "Tiene buena energía de tía mandona, pero se le escapa un deje mexicano un poco marcado."
+  }
+ },
+ {
+  "rol": "tia",
+  "id": "4SvoAvHFF1wAZU7uCg9D",
+  "nombre": "Guadalupe - Wry and Expressive",
+  "genero": "female",
+  "edad": "middle_aged",
+  "uso": "characters_animation",
+  "acento": "latin american",
+  "archivo": "tia-4SvoAvHFF1wAZU7uCg9D.mp3",
+  "nota": {
+   "neutro": 7,
+   "personaje": 9,
+   "gracia": 8,
+   "claridad": 9,
+   "edad_aparente": 45,
+   "pais_que_suena": "España",
+   "comentario": "Suena con acento de España muy claro, pero la interpretación y la energía son excelentes para el personaje."
+  }
+ },
+ {
+  "rol": "compa",
+  "id": "R2Pq3ERXfDMQB548iPNB",
+  "nombre": "Ivan - Loud, Eccentric & Dramatic",
+  "genero": "male",
+  "edad": "young",
+  "uso": "characters_animation",
+  "acento": "latin american",
+  "archivo": "compa-R2Pq3ERXfDMQB548iPNB.mp3",
+  "nota": {
+   "neutro": 10,
+   "personaje": 10,
+   "gracia": 8,
+   "claridad": 10,
+   "edad_aparente": 25,
+   "pais_que_suena": "neutro latino",
+   "comentario": "Excelente acento neutro y tono perfecto para el personaje caradura."
+  }
+ },
+ {
+  "rol": "compa",
+  "id": "zSPJ694fdnzmEKl5n9wI",
+  "nombre": "Carlos",
+  "genero": "male",
+  "edad": "young",
+  "uso": "characters_animation",
+  "acento": "latin american",
+  "archivo": "compa-zSPJ694fdnzmEKl5n9wI.mp3",
+  "nota": {
+   "neutro": 9,
+   "personaje": 9,
+   "gracia": 8,
+   "claridad": 10,
+   "edad_aparente": 25,
+   "pais_que_suena": "ninguno en concreto",
+   "comentario": "Excelente acento neutro y tono muy caradura, encaja perfectamente con el perfil requerido."
+  }
+ },
+ {
+  "rol": "compa",
+  "id": "JIfdwGbJNfJKbPNRYqP2",
+  "nombre": "Isaak - Youthful, Energetic",
+  "genero": "male",
+  "edad": "young",
+  "uso": "characters_animation",
+  "acento": "latin american",
+  "archivo": "compa-JIfdwGbJNfJKbPNRYqP2.mp3",
+  "nota": {
+   "neutro": 5,
+   "personaje": 9,
+   "gracia": 8,
+   "claridad": 9,
+   "edad_aparente": 25,
+   "pais_que_suena": "España",
+   "comentario": "El acento peninsular es demasiado marcado y resta neutralidad, pero el tono caradura y simpático clava el personaje."
+  }
+ },
+ {
+  "rol": "villano",
+  "id": "tbfu7H6JPPlpF9clW89V",
+  "nombre": "Emma - Fierce, Intense & Eloquent",
+  "genero": "female",
+  "edad": "middle_aged",
+  "uso": "characters_animation",
+  "acento": "latin american",
+  "archivo": "villano-tbfu7H6JPPlpF9clW89V.mp3",
+  "nota": {
+   "neutro": 8,
+   "personaje": 9,
+   "gracia": 8,
+   "claridad": 10,
+   "edad_aparente": 45,
+   "pais_que_suena": "mexicano neutro",
+   "comentario": "Tiene el tono altanero perfecto para villana de telenovela, aunque se desliza un poco hacia el acento mexicano."
+  }
+ },
+ {
+  "rol": "villano",
+  "id": "TNI5EQSCUrYwvhb2wpzt",
+  "nombre": "Soraya - Confident, Commanding and Deep",
+  "genero": "female",
+  "edad": "middle_aged",
+  "uso": "characters_animation",
+  "acento": "latin american",
+  "archivo": "villano-TNI5EQSCUrYwvhb2wpzt.mp3",
+  "nota": {
+   "neutro": 8,
+   "personaje": 9,
+   "gracia": 8,
+   "claridad": 9,
+   "edad_aparente": 35,
+   "pais_que_suena": "Neutro / Colombia",
+   "comentario": "Excelente tono de villana de telenovela financiera; elegante, amenazante y con un timing cómico impecable."
+  }
+ },
+ {
+  "rol": "villano",
+  "id": "CE9m1PQE2E76CKUkNL7C",
+  "nombre": "Jack - Deep Voice",
+  "genero": "male",
+  "edad": "middle_aged",
+  "uso": "characters_animation",
+  "acento": "latin american",
+  "archivo": "villano-CE9m1PQE2E76CKUkNL7C.mp3",
+  "nota": {
+   "neutro": 8,
+   "personaje": 9,
+   "gracia": 6,
+   "claridad": 9,
+   "edad_aparente": 40,
+   "pais_que_suena": "Mexico",
+   "comentario": "Suena a villano de telenovela mexicana elegante, pero el acento geográfico es detectable."
+  }
+ }
+]
