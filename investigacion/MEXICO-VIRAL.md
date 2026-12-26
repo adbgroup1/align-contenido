@@ -312,6 +312,16 @@ siempre hipotéticas, datos reales con fuente, la línea de «no es asesoramient
   «ahorita regreso», «nuevecita», «tianguis» (90O1P63vRww); en neutro, «ya vuelvo», «el mercado». **Año Nuevo:** la uva 13
   (vlNDVskFR8w) y «condenado a comerse las 12 uvas» con el reloj arriba (LnRpkSs6Q-E): regla absurda del ritual, RADAR #5.
 
+### B·26 dic · La escena de familia jugada como nivel (fichas `yMKaF8jSmE8`, `Vfh42VAmtV4`, `S100tANTmEY`, `sEhZrMN--Fw`; Gemini)
+- **Mecánica:** la mamá que acaba de trapear, los tamales que no se tocan hasta Nochebuena, el aguinaldo con fila de parientes: la situación
+  doméstica mexicana con **HUD de videojuego** (recurso, reloj, objetos que quedan) y un giro de quién hizo trampa (la mamá se comió 6 tamales).
+  1,63 M (r 328), r 381, 85 mil, 32 mil. Los comentarios y el ritmo dicen lo mismo: el público se ríe de reconocerse y se queda por el marcador.
+- **Personajes que funcionan:** la mamá que «ya sabe», la abuela que manda más que la mamá (escalada de autoridad, `qwYwMA10iUY` r 563), los
+  sobrinos en fila, el primo que pide prestado («¿equipo presta o equipo llora?», `dJ8BKj_bzbQ`).
+- **Jerga natural en esas fichas:** «le cayó el aguinaldo», «ya tenía fila», «te cachó», «ahorita». En ALIGN, neutro con el sabor en los objetos
+  (tamal, rosca, quincena), no en las palabras.
+- **Adaptación:** «Sobrevive a enero» (RADAR #3, H93).
+
 ## C. Personajes tipo mexicanos reutilizables
 
 Hay que hacerlos **serie**: siempre el mismo diseño, la misma voz y sus frases propias. Las frases de abajo son

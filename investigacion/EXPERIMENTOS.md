@@ -143,6 +143,23 @@
   tiempo (montaña que aplasta la casa, esqueleto que espera). Siguiente variación de La Calcu: con escala física, no
   otra vez solo el HUD. RADAR #2.
 
+### Abiertas el 26 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini)
+- **H93 · La misión con HUD de videojuego (RADAR #3):** una escena de familia o de dinero que todos han vivido, **jugada como un nivel**
+  (barra de recurso que baja + cuenta atrás + contador de objetos o días, cartel «NIVEL 1» al arrancar y la pérdida o el giro a 1 del final),
+  retiene más (% que pasa de 3 s, tiempo medio y % que llega al final) que nuestra mediana y que un sketch o explicativo del mismo tema sin HUD.
+  Fuera, 6 cuentas vistas por Gemini esta noche: Tu Mamá Ya Sabe **1,63 M (r 328)** (`yMKaF8jSmE8`), ElTestMoral **220 mil (r 224)** con barra
+  «probabilidad de sobrevivir» (`jVM2OALGUoQ`), Los del ¿Y Si? **128 mil (r 413)** (`L1V2VV6I6Ww`), Ahorita, Ma r 381 (`Vfh42VAmtV4`), THElectriCOC
+  85 mil (`S100tANTmEY`), Lana al Grano 36 mil (`1iN19Kbv9og`). En casa, el pariente es La Calcu (HUD sin personaje ni objetivo, ESCALAR H57).
+  **Probar (2–12 ene):** «Sobrevive a enero: $1.200 y 16 días para la quincena», estilo `rpg` + 2D con personaje, obstáculos con nombre y precio,
+  giro a 1 día del final (el cargo automático olvidado), cierre «¿en qué nivel te quedaste?». Cuenta como comedia y como finanzas personales (no
+  cuenta para el tope de La Calcu: tiene personaje y objetivo). Cruza con H64 (progreso visible) y H57. Técnica 35 de `TECNICAS.md` (por implementar).
+- **Indicio en contra para W52-14 «canción de 1994» (H84/H61):** fuera, **22 canales hicieron «cuánto cobra cada Navidad [la canción]» en 30 días,
+  mediana ~1 mil, el mejor 4,5 mil** (`O5Kp99p4jCg`, `vM40K1cWjLQ`). Nuestros 720 están en la mediana de fuera: el tema no estaba libre. La repetición
+  que pide Resultados («otro activo famoso»), con **un activo que no circule** y, si se puede, el personaje-objeto que duerme 11 meses y despierta a
+  cobrar (el vinilo de `O5Kp99p4jCg`, calidad 10, bucle).
+- **Refuerzo H91 (¿y si el dinero…?):** 3 cuentas más (`Hbe1L68e08Q` r 248, `TNaY2SKi_Yw` r 395 con la inflación como remate, `L1V2VV6I6Ww` r 413).
+  Remate nuevo que se repite: **el límite real** (la tarjeta que se bloquea) además de la inflación.
+
 ### Abiertas el 25 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini)
 
 - **H91 · «¿Y si el dinero…?»: una regla nueva del mundo con contador, y el remate es economía de verdad:** un reel de 16–40 s que abre
