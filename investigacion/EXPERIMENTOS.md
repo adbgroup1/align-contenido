@@ -31,7 +31,7 @@ pasados se mueven al histórico los lunes (Resultados).
 | Sáb 26 | W53-02 YouTube, 1.650 millones | H84 (Marvel, var. 1) + H61 | Programado 20:30 España |
 | Dom 27 | W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain) | H79 + H64 + H65 | Programado |
 | Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Programado |
-| Mar 29 | Tres cajas: ¿cuál abres? (nuevo, en dólares) | H16 + H38 | Se produce el 26 por la noche |
+| Mar 29 | W53-07 «Tres cajas: ¿cuál abres?» (nuevo, en dólares; voz Valeria) | H16 + H38 | Aprobado 26 dic (8,2; 40,5 s) |
 | Mié 30 | W53-01 pizzas y bitcoins, corregido | H84 (var. 2) + H64 | Se corrige el 26 por la noche |
 | Jue 31 | W52-06 PER: dos negocios, ¿cuál compras? | H62 + H75 | Se rehace el 26 por la noche |
 | Vie 1 | W52-04 oro o acciones, como elección (Alain) | H62 + H65 | Se rehace el 26 por la noche |

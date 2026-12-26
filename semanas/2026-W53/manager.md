@@ -64,3 +64,24 @@ premio de nadie, solo cuentas. Riesgo: que el envoltorio de cajas recuerde a un 
 
 Remates probados: «La mejor caja es la que puedes permitirte perder» (elegido) · «La C es la mejor… para el que no paga
 alquiler» · «El promedio no paga facturas». **OK.**
+
+### W53-01 · «Dos pizzas, 10.000 bitcoins: ¿te las habrías comido?» (mié 30) — CORREGIDO
+
+**Lo que estaba mal:** decía «nadie las ha tocado» / «NADIE LAS TOCÓ» y es falso. Quien cobró los 10.000 BTC (el chico de 19
+años que encargó las pizzas) los gastó en viajes y gastos del día a día (BeInCrypto y Crypto.news, 2025; Bitcoin Wiki).
+Además, el precio era del 21 dic. Revisado todo: 22 may 2010 y ≈41 $ (sí); récord ≈126.200 $ el 6 oct 2025 → 1.260 M$ (sí,
+sigue siendo el récord); hoy ≈49.267 $ (26 dic 2026, Coinbase) → 493 M$; −769 M$ en 14 meses.
+
+**¿Por qué pasaría de 1.000 y no se quedaría en 200?** Mecanismo 1 (cifra gigante de algo que todos conocen: dos pizzas contra
+1.260 millones), el de Marvel (1.628). Ahora además pone al que mira a elegir en el segundo 4 («¿te comes las pizzas o guardas
+las monedas?») y le da un giro que nadie espera (el que las cobró tampoco las guardó) y otro que pincha la fantasía (−770 M en
+14 meses). El comentario natural es «yo me las comía» o «yo las guardaba»: discusión sin esfuerzo. Riesgo: el tema es muy
+conocido; lo compensan el dato del receptor (poco contado) y el precio de esta semana.
+
+| Vuelta | Gancho | Estructura | Reacción | Retención | Gracia | Público | Distinto | Nota | Qué cambió |
+|---|---|---|---|---|---|---|---|---|---|
+| v1 | 8,5 | 8 | 7,5 | 8 | 7,5 | 9 | 7 | 7,9 | Corregida la afirmación falsa y el precio; faltaba la elección del que mira |
+| v2 | 8,5 | 8,5 | 8,5 | 8,5 | 8 | 9 | 7,5 | **8,3** | Elección en la promesa; «¿Las guardó?» como bucle; «Pero no las gastó… ¡A VIAJAR!» con las monedas volando; cierre «Nadie sabía el final» (contra el FOMO: cripto solo como riesgo) |
+
+Remates probados: «Nadie sabía el final. ¿Tú te las habrías comido?» (elegido) · «Lo que sube así, baja así» (se queda en la
+7) · «El que las guardó no existe: el que las gastó, sí». **OK.**

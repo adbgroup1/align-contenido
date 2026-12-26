@@ -1,18 +1,21 @@
-// W53-01 · «Dos pizzas, 10.000 bitcoins: 1.260 millones… y hoy 459»
+// W53-01 · «Dos pizzas, 10.000 bitcoins: ¿te las habrías comido?» (corregido el 26 dic 2026)
+// CORRECCIÓN: la versión anterior decía «nadie las ha tocado» y era FALSO: quien cobró los 10.000 BTC (el chico que
+// encargó las pizzas, Jeremy Sturdivant, 19 años) los gastó en viajes y gastos del día a día (BeInCrypto y Crypto.news,
+// 2025; Bitcoin Wiki «Jercos»). No sale su nombre ni su cara.
 // (H84 variación 2 de 2, la del activo + H64; escala W52-13 Marvel con HUD que corre y, aquí, también cae).
 // Estilo documental 2D (PersonaPlana) sobre azul marino + HUD gigante arriba todo el vídeo + chapas 2010 → 2025 → 2026.
 // Cripto SOLO como concepto y riesgo: aviso de riesgo en pantalla con la cifra de 2025 y al final. Sin marcas, sin la
 // persona real (el Programador es genérico) y sin predicción de precio.
 // Cifras: 22 may 2010, 10.000 BTC por dos pizzas ≈ 41 $ (CriptoNoticias; Expansión, 22 may 2023); máximo ≈126.000 $
-// el 6 oct 2025 (Cointribune / Diario Bitcoin) → 1.260 M$; ≈45.892 $ el 21 dic 2026 (FinanceFeeds) → 458,9 ≈ 459 M$;
-// diferencia ≈ 801 M$ («ochocientos millones»); oct 2025 → dic 2026 = 14 meses.
+// el 6 oct 2025 (Cointribune / Diario Bitcoin; ≈126.200 $) → 1.260 M$; ≈49.267 $ el 26 dic 2026 (Coinbase, vía The Company
+// Chronicle; Fortune daba 48.179 $ el 24 dic) → 492,7 ≈ 493 M$; diferencia ≈ 769 M$ («setecientos setenta»); oct 2025 → dic 2026 = 14 meses.
 import React from "react";
 import { Audio, interpolate, Sequence, staticFile } from "remotion";
 import { Chispas, DefEscena, Inicios, Montaje, PropsVoz, Sfx, Voz } from "../kit";
 import { Aviso, clamp, en, entrada, F, useSeg } from "../estilos";
 import { DOC, PersonaPlana } from "../estilos/documental";
 
-export const EXTRA_W5301: Record<string, number> = { cena: 0.2, wow: 0.6, raro: 0.4, giro: 0.6, cta: 1.8 };
+export const EXTRA_W5301: Record<string, number> = { cena: 0.2, wow: 0.4, raro: 0.3, giro: 0.3, cta: 1.3 };
 
 const SUELO = 1370;
 const ROJO = "#EF4444";
@@ -95,7 +98,7 @@ const Vitrina: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
     <div style={{ position: "absolute", left: 270, top: 1080, width: 540, height: 36, background: "#475569", borderRadius: 8 }} />
     {children}
     <div style={{ position: "absolute", left: 290, top: 640, width: 500, height: 450, border: "6px solid rgba(203,213,225,0.9)", borderRadius: 14, background: "linear-gradient(135deg, rgba(255,255,255,0.14), rgba(255,255,255,0.03) 40%, rgba(255,255,255,0.12))" }} />
-    <div style={{ position: "absolute", left: 420, top: 1180, width: 240, height: 64, background: ROJO, borderRadius: 10, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: F.anton, fontSize: 40, color: "white", border: "4px solid white" }}>NO TOCAR</div>
+    <div style={{ position: "absolute", left: 420, top: 1180, width: 240, height: 64, background: ROJO, borderRadius: 10, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: F.anton, fontSize: 40, color: "white", border: "4px solid white" }}>PRECIO HOY</div>
   </>
 );
 
@@ -119,39 +122,41 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
   const tBit = w("hook", "bitcoins", 2.6);
   const tProm = ini("promesa");
   const tHoy = w("promesa", "hoy", 1.2);
-  const tAnio = w("promesa", "año", 3.2);
+  const tAnio = tHoy;
+  const tElige = w("promesa", "elige", 1.5);
+  const tGuarda = w("promesa", "guardas", 3.4);
   const tCena = ini("cena");
   const tCuarenta = w("cena", "cuarenta", 1.6);
   const tNormal = w("cena", "normal", 3.4);
   const tMon = ini("monedas");
-  const tNadie = w("monedas", "nadie", 1.6);
+  const tNadie = w("monedas", "chico", 1.0);
   const tWow = ini("wow");
   const tRecord = w("wow", "récord", 2.2);
   const tMil = w("wow", "mil", 3.4);
   const tDolares = w("wow", "dólares", 5.8);
   const tRaro = ini("raro");
-  const tTocado = w("raro", "tocado", 2.4);
+  const tTocado = w("raro", "gastó", 2.3);
   const tGiro = ini("giro");
   const tCuatro = w("giro", "cuatrocientos", 0.8);
-  const tPerd = w("giro", "perdieron", 3.8);
+  const tPerd = w("giro", "setecientos", 3.6);
   const tCatorce = w("giro", "catorce", 5.4);
   const tSube = w("giro", "sube", 6.6);
   const tCta = ini("cta");
 
   // ---- HUD (corre y cae) ----
   const sube = interpolate(t, [tMil - 0.3, tDolares + 0.3], [41, 1_260_000_000], { ...clamp, easing: (x) => x ** 3 });
-  const baja = interpolate(t, [tCuatro - 0.2, tPerd], [1_260_000_000, 459_000_000], { ...clamp, easing: (x) => 1 - (1 - x) ** 2 });
+  const baja = interpolate(t, [tCuatro - 0.2, tPerd], [1_260_000_000, 492_670_000], { ...clamp, easing: (x) => 1 - (1 - x) ** 2 });
   type H = { linea: string; cifra: string; nota?: string; color: string; riesgo?: boolean };
   let hud: H;
   if (t < tProm) hud = { linea: "22 MAY 2010 · VALOR: 41 $", cifra: "2 PIZZAS = 10.000 BTC", color: VERDE };
-  else if (t < tCena) hud = { linea: "2 PIZZAS · 10.000 BITCOINS", cifra: "¿CUÁNTO VALEN?", color: DOC.ambar };
+  else if (t < tCena) hud = t < tElige ? { linea: "2 PIZZAS · 10.000 BITCOINS", cifra: "¿CUÁNTO VALEN HOY?", color: DOC.ambar } : { linea: "TÚ ELIGES, YA", cifra: t < tGuarda ? "¿PIZZAS…" : "¿PIZZAS O MONEDAS?", color: DOC.ambar };
   else if (t < tMon) hud = { linea: "2010 · UNA CENA NORMAL", cifra: "41 $", color: VERDE };
-  else if (t < tWow) hud = { linea: "¿Y LAS MONEDAS?", cifra: "41 $", color: DOC.ambar };
+  else if (t < tWow) hud = { linea: "¿LAS GUARDÓ?", cifra: "41 $", color: DOC.ambar };
   else if (t < tRaro) hud = { linea: t < tRecord ? "OCT 2025" : "6 OCT 2025 · RÉCORD", cifra: fmt$(sube), nota: "récord ≈126.000 $ por bitcoin", color: VERDE, riesgo: true };
-  else if (t < tGiro) hud = { linea: "NADIE LAS TOCÓ", cifra: "1.260.000.000 $", color: DOC.ambar };
-  else if (t < tCta) hud = { linea: t < tPerd ? "21 DIC 2026 · HOY" : "−800 M EN 14 MESES", cifra: fmt$(baja), nota: "≈45.900 $ por bitcoin (21 dic 2026)", color: ROJO, riesgo: true };
-  else hud = { linea: "2010: 41 $ · 2025: 1.260 M$ · HOY: 459 M$", cifra: "¿TE LAS HABRÍAS COMIDO?", color: DOC.ambar };
-  const cambios = [tProm, tCena, tMon, tWow, tDolares + 0.3, tRaro, tGiro, tPerd, tCta];
+  else if (t < tGiro) hud = { linea: t < tTocado ? "¿LAS GUARDÓ? NO" : "LAS GASTÓ", cifra: t < tTocado ? "1.260.000.000 $" : "VIAJES Y DÍA A DÍA", color: DOC.ambar };
+  else if (t < tCta) hud = { linea: t < tPerd ? "26 DIC 2026 · HOY" : "−770 M EN 14 MESES", cifra: fmt$(baja), nota: "≈49.300 $/bitcoin · 26 dic 2026 · Coinbase", color: ROJO, riesgo: true };
+  else hud = { linea: "2010: 41 $ · 2025: 1.260 M$ · HOY: 493 M$", cifra: "¿TE LAS HABRÍAS COMIDO?", color: DOC.ambar };
+  const cambios = [tProm, tElige, tCena, tTocado, tMon, tWow, tDolares + 0.3, tRaro, tGiro, tPerd, tCta];
   const ultimo = cambios.filter((c) => t >= c).sort((a, b) => b - a)[0] ?? -9;
   const golpe = Math.exp(-(t - ultimo) * 8);
   const tiembla = t >= tMon && t < tWow ? interpolate(t, [tMon, tWow], [0.3, 1], clamp) : t >= tMil - 0.3 && t < tDolares + 0.3 ? 0.6 : 0;
@@ -160,11 +165,12 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
   // casillas HOY · HACE UN AÑO
   const kCasillas = entrada(t, tHoy - 0.2, 0.3);
   const casillaAnio = t >= tDolares + 0.3 ? "1.260 M$" : "?";
-  const casillaHoy = t >= tPerd ? "459 M$" : "?";
+  const casillaHoy = t >= tPerd ? "493 M$" : "?";
 
   // ---- fases ----
   const enCasa = t < tRaro;
-  const enMuseo = t >= tRaro && t < tCta;
+  const enViaje = t >= tRaro && t < tGiro;
+  const enMuseo = t >= tGiro && t < tCta;
   const progX = interpolate(t, [0, 2.4], [260, 300], clamp);
   const entrega = interpolate(t, [tPizzas, tBit + 0.4], [0, 1], { ...clamp, easing: (x) => 1 - (1 - x) ** 2 });
   const zoomCajas = t >= tProm && t < tCena ? interpolate(t, [tProm, tCena], [1, 1.12], clamp) : 1;
@@ -173,7 +179,6 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
   const oro = interpolate(t, [tMil, tDolares], [0, 1], clamp);
   const desmayo = interpolate(t, [tDolares + 0.1, tDolares + 0.6], [0, -88], { ...clamp, easing: (x) => x * x });
   const kRepWow = entrada(t, tRecord - 0.2, 0.3);
-  const kPropina = ventana(t, tTocado - 0.3, tGiro + 0.2, 0.25);
   const porciones = t < tGiro ? 8 : Math.max(3, 8 - Math.floor(interpolate(t, [tCuatro, tPerd + 0.4], [0, 5.99], clamp)));
   const encoge = t >= tGiro ? interpolate(t, [tCuatro, tPerd + 0.4], [1, 0.8], clamp) : 1;
   const kSube = ventana(t, tSube - 0.15, tCta + 0.1, 0.25);
@@ -250,18 +255,29 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
             <Pizza x={540} y={870} r={190 * encoge} n={porciones} oro={1} t={t} />
           </Vitrina>
         ) : null}
-        {enMuseo && t < tGiro + 1.2 ? (
-          <div style={{ opacity: interpolate(t, [tGiro + 0.6, tGiro + 1.2], [1, 0], clamp) }}>
-            <Repartidor x={880} ojos="abiertos" boca="preocupado" />
-            {/* cara pegada al cristal */}
-            <div style={{ position: "absolute", left: 780, top: 900, width: 30, height: 90, borderRadius: 15, background: "rgba(255,255,255,0.25)" }} />
-          </div>
-        ) : null}
-        {kPropina > 0 ? (
-          <div style={{ position: "absolute", left: 600, top: 700, width: 420, scale: String(kPropina), transformOrigin: "80% 100%" }}>
-            <div style={{ background: "white", borderRadius: 30, padding: "16px 22px", fontFamily: F.anton, fontSize: 60, color: "#0B1026", textAlign: "center", boxShadow: "0 8px 0 rgba(0,0,0,0.25)" }}>¿Y MI PROPINA?</div>
-            <div style={{ marginLeft: 290, width: 0, height: 0, borderLeft: "24px solid transparent", borderRight: "24px solid transparent", borderTop: "34px solid white" }} />
-          </div>
+        {/* ===== Las gastó: el chico se va de viaje y las monedas salen volando ===== */}
+        {enViaje ? (
+          <>
+            <div style={{ position: "absolute", left: 0, right: 0, top: SUELO - 40, height: 700, background: "#312E81" }} />
+            <Repartidor x={interpolate(t, [tRaro, tGiro], [380, 520], clamp)} ojos="abiertos" boca="sonrisa" />
+            <div style={{ position: "absolute", left: interpolate(t, [tRaro, tGiro], [480, 620], clamp), top: SUELO - 200, width: 150, height: 120, background: "#0EA5E9", border: "6px solid #0B1026", borderRadius: 16 }}>
+              <div style={{ position: "absolute", left: 45, top: -34, width: 50, height: 30, border: "6px solid #0B1026", borderBottom: "none", borderRadius: "10px 10px 0 0" }} />
+            </div>
+            {Array.from({ length: 10 }, (_, i) => {
+              const t0 = tTocado - 0.2 + i * 0.22;
+              const k = interpolate(t, [t0, t0 + 1.1], [0, 1], clamp);
+              if (k <= 0 || k >= 1) return null;
+              return <Moneda key={i} x={560 + k * (420 + (i % 3) * 60)} y={1050 - Math.sin(k * Math.PI) * (260 + (i % 4) * 50) - k * 120} r={26} rot={k * 540} />;
+            })}
+            {[{ e: "✈️", x: 860, y: 760 }, { e: "🍔", x: 900, y: 950 }, { e: "⛽", x: 820, y: 1100 }].map((o, i) => (
+              <div key={i} style={{ position: "absolute", left: o.x, top: o.y, fontSize: 90, scale: String(entrada(t, tTocado + 0.3 + i * 0.4, 0.3)) }}>{o.e}</div>
+            ))}
+            {t > tRaro + 0.6 ? (
+              <div style={{ position: "absolute", left: 150, top: 720, scale: String(entrada(t, tRaro + 0.6, 0.25)) }}>
+                <div style={{ background: "white", borderRadius: 30, padding: "14px 22px", fontFamily: F.anton, fontSize: 58, color: "#0B1026", boxShadow: "0 8px 0 rgba(0,0,0,0.25)" }}>¡A VIAJAR!</div>
+              </div>
+            ) : null}
+          </>
         ) : null}
         {kSube > 0 ? (
           <div style={{ position: "absolute", left: 0, right: 0, top: 1110, textAlign: "center", scale: String(kSube) }}>
@@ -285,7 +301,7 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
       <div style={{ position: "absolute", top: 225, left: 90, right: 120, height: 230, translate: `${hdx}px 0` }}>
         <div style={{ position: "absolute", inset: 0, background: "#0B1220", border: `7px solid ${hud.color}`, borderRadius: 30, scale: String(1 + 0.05 * golpe), boxShadow: `0 0 ${18 + 36 * golpe}px ${hud.color}88, 0 14px 30px rgba(0,0,0,0.4)` }}>
           <div style={{ position: "absolute", left: 22, right: 22, top: 14, fontFamily: F.anton, fontSize: hud.linea.length > 34 ? 36 : hud.linea.length > 22 ? 46 : 58, color: hud.color, lineHeight: 1.05, textAlign: "center", whiteSpace: "nowrap" }}>{hud.linea}</div>
-          <div style={{ position: "absolute", left: 16, right: 16, top: 84, fontFamily: F.inter, fontWeight: 900, fontSize: hud.cifra.length > 22 ? 56 : hud.cifra.length > 18 ? 68 : hud.cifra.length > 12 ? 80 : 104, color: "#F8FAFC", lineHeight: 1.1, textAlign: "center", fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap", marginTop: hud.cifra.length > 22 ? 22 : hud.cifra.length > 18 ? 12 : 0 }}>{hud.cifra}</div>
+          <div style={{ position: "absolute", left: 16, right: 16, top: 84, fontFamily: F.inter, fontWeight: 900, fontSize: hud.cifra.length > 22 ? 56 : hud.cifra.length > 15 ? 64 : hud.cifra.length > 12 ? 80 : 104, color: "#F8FAFC", lineHeight: 1.1, textAlign: "center", fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap", marginTop: hud.cifra.length > 22 ? 22 : hud.cifra.length > 15 ? 14 : 0 }}>{hud.cifra}</div>
         </div>
       </div>
       {hud.nota || hud.riesgo ? (
@@ -298,7 +314,7 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
       {kCasillas > 0 && t < tCta ? (
         <div style={{ position: "absolute", top: 530, left: 150, right: 180, display: "flex", justifyContent: "space-between", opacity: Math.min(1, kCasillas) }}>
           {[
-            { tit: "HACE UN AÑO", v: casillaAnio, c: VERDE, on: t >= tAnio - 0.2 },
+            { tit: "RÉCORD 2025", v: casillaAnio, c: VERDE, on: t >= tAnio - 0.2 },
             { tit: "HOY", v: casillaHoy, c: ROJO, on: true },
           ].map((b) => (
             <div key={b.tit} style={{ width: 340, height: 104, borderRadius: 18, background: "rgba(11,18,32,0.9)", border: `5px solid ${b.v === "?" ? "#64748B" : b.c}`, textAlign: "center", opacity: b.on ? 1 : 0.3 }}>
