@@ -1,16 +1,40 @@
-# Parrilla de temas · 25 dic 2026 (Director de temas)
+# Parrilla de temas · 26 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Decimoquinta parrilla. Cubre del vie 25 dic al lun 4 ene. Los huecos ya ocupados por vídeos programados en Metricool
-no se tocan. Notion (25 dic): W52-01, 02 y 13 **Publicados**; W52-03, 04 (28 dic), 05, 07 (27 dic), 08 (25 dic), 09,
-10 (26 dic), 11 (29 dic), 14 y **W52-15 (jitomate, exprés de Investigación)** **Programados**; **W53-01 a 05
-Aprobados** (sin fecha aún); W52-06, W52-12 y W53-06 **Devueltos**. Libres: E-28, E-34, E-33, E-35 y la reserva (3) =
-7, así que por AHORRO solo se actualiza la actualidad y se rellena el hueco del lun 4 ene. **WebFetch no llega a los
-medios** (nmas.com.mx y eltiempolatino.com, fuera de la red permitida): cifras de los resúmenes del buscador, con
-fuente y «según…».*
+*Decimosexta parrilla. Cubre del sáb 26 dic al mar 5 ene. Los huecos ya ocupados por vídeos programados en Metricool
+no se tocan. Notion (26 dic, sin cambios desde ayer): W52-01, 02 y 13 **Publicados**; W52-03, 04, 05, 07, 08, 09, 10,
+11, 14 y 15 **Programados**; **W53-01 a 05 Aprobados**; W52-06, W52-12 y W53-06 **Devueltos**. Libres: E-34, E-33,
+E-35, E-36 y la reserva (3) = 7, así que por AHORRO solo se actualiza la actualidad y se rellena el hueco del mar 5
+ene. WebFetch no llega a los medios: cifras de los resúmenes del buscador, con fuente y «según…».*
 
-**Cambios de hoy (25 dic):**
+**Cambios de hoy (26 dic):**
+- **E-37 nuevo (mar 5 ene, P4 · vida con dinero, veta E/F):** la primera semana del año, cuando se caen los
+  propósitos. «Ahorrar» vuelve a ser el propósito número 1 (Kantar, México, propósitos 2026), y según los estudios de
+  John Norcross solo ≈40 % sigue con su propósito a los 6 meses y ≈19 % a los 2 años. El ángulo: el propósito que no
+  depende de la fuerza de voluntad (que el ahorro salga solo el día de pago). Cierra la semana de inversión y macro
+  con el hueco de vida con dinero que faltaba.
+- **E-28 (rituales) vuelve al banco (T-45, para diciembre de 2027):** nadie lo cogió y el 30–31 ya lo ocupan E-24
+  (W53-04) y E-30 (W53-01).
+- **E-35 (balance del año) suma una caja:** el **dólar** se encamina a cerrar 2026 con su **mejor año desde 2022**
+  (≈ +8 % en el año, corte del 23 dic) cuando a principios de año los grandes bancos pronosticaban un dólar débil
+  ([Ámbito, 24 dic 2026](https://www.ambito.com/uruguay/el-dolar-global-retrocedio-pero-se-encamina-cerrar-el-ano-su-mejor-desempeno-2022-n6359579);
+  [Ámbito, 23 dic 2026](https://www.ambito.com/uruguay/economia/el-dolar-global-se-mantiene-cerca-su-maximo-21-meses-antes-datos-inflacion-n6359001/amp)).
+  Es otra predicción de enero que falló: refuerza «nadie acierta». No es encargo propio (iría pegado a E-35).
+- **Veta B (23–24 dic):** S&P 500 **7.378,44 (+0,82 %)** el 23 dic ([XTB, 24 dic 2026](https://www.xtb.com/es/analisis-de-mercado/que-ha-ocurrido-en-la-bolsa-en-el-dia-de-nochebuena));
+  en la semana de Nochebuena **+1,8 %** y **+8,6 %** en el año, según AP ([La Nación/AP, 24 dic 2026](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/)).
+  El «rally de Santa Claus» (24 dic–5 ene) lleva tres años sin dar positivo, según XTB: curiosidad, no encargo (Bolsa
+  de EE. UU. al límite). Los operadores dan ≈85 % de probabilidad a que la **Fed suba tasas en enero** (Ámbito, 23 dic):
+  para el calendario de finales de enero, no ahora (tasas como dato suelto = MATAR). Bitcoin volvió a pasar de
+  US$48.000 el 24 dic (resumen del buscador, sin nota propia: «según…» o sin dato). Cierre del 26 dic: aún sin dato.
+- **Veta A (24–26 dic):** sin una noticia mundial nueva con lado de dinero neutro: Lotería de Navidad de España con
+  récord de ventas (3.637 M€ provisionales, [El Debate, 22 dic](https://www.eldebate.com/loteria-de-navidad/20261222/espana-gasta-nunca-loteria-navidad-3637-millones-83-2025-cns_494290.html)):
+  lotería ya contada (W51-13) y local; ventas navideñas de EE. UU. +5 % (Visa, [El Diario NY, 22 dic](https://eldiariony.com/2026/12/22/las-ventas-navidenas-suben-5-en-ee-uu-y-las-compras-en-linea-ya-crecen-9-8/)):
+  dato para W53-05/E-31, no encargo. Netflix–Warner (banco T-47): sin decisión final localizada en 2026, sigue en el
+  banco. Vetas C y D: nada mejor que E-33 y E-35.
+
+<details><summary>Cambios del 25 dic (para contexto)</summary>
+
 - **E-36 nuevo (lun 4 ene, P3 · macro, actualidad · veta A/B):** EE. UU. y China prorrogaron el 23 dic su tregua
   comercial hasta el **10 de julio de 2027**; evita que vuelvan aranceles de represalia que llegaron al **145 %**. Y ese
   alivio fue lo que movió Wall Street en Nochebuena. Es la excusa para contar **qué es un arancel y quién lo paga de
@@ -31,6 +55,8 @@ fuente y «según…».*
 - **A Encargados:** E-X (jitomate +58 %) → **W52-15** (exprés de Investigación, Programado 25 dic). W53-04 y W53-05
   pasan a **Aprobado**.
 - **E-28 (rituales):** sigue libre solo para el 30–31 dic con guion nuevo; si mañana nadie lo ha cogido, al banco (T-45).
+
+</details>
 
 <details><summary>Cambios del 24 dic (para contexto)</summary>
 
@@ -193,7 +219,11 @@ fuente y «según…».*
 
 </details>
 
-Reparto (`GUIA.md` «v5 · 4»), los 10 encargos del 23 al 31 (el dom 27 lleva dos): **7 de inversión** (E-17, E-32,
+Reparto (`GUIA.md` «v5 · 4»), los 7 encargos del 30 dic al 5 ene: **4 de inversión** (E-24, E-30, E-33, E-35), **2 de
+macro y noticias** (E-34, E-36) y **1 de vida con dinero** (E-37). De actualidad con caducidad: E-24, E-30, E-34, E-33,
+E-36 (y E-35, E-37 de temporada). **Libres: E-34, E-33, E-35, E-36, E-37** (+ reserva E-19, E-7, E-4).
+
+*Reparto del 23 dic, para contexto:* los 10 encargos del 23 al 31 (el dom 27 lleva dos): **7 de inversión** (E-17, E-32,
 E-27, E-26, E-29, E-24, E-30), 1 de macro y noticias del mundo (E-25) y **2 de vida con dinero** (E-28, E-31; E-29
 también lo toca). De actualidad con caducidad: E-32 (exprés), E-25, E-27, E-28, E-29, E-31, E-24, E-30.
 **Libres: E-32 (exprés), E-28, E-29, E-31, E-24, E-30** (+ reserva E-19, E-7, E-4).
@@ -326,20 +356,6 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
   - **Cuidado legal:** ni un bono, fondo ni banco con nombre; no decir «ahora conviene comprar bonos» ni predecir la
     próxima subida; concepto. Tasas como **concepto de bono**, no como dato suelto (exprés de tasas = MATAR).
   - **Separación:** no el día siguiente a E-27 si Decisiones solo pone uno el 27: entonces va E-28 el 27 y E-26 el 28.
-- **E-28 · Calzones amarillos, lentejas y la maleta: los rituales de Año Nuevo para «atraer dinero» contra el único que funciona** · **libre de nuevo el 24 dic** (W53-06 devuelto; solo 30–31 dic con guion nuevo, si no, al banco T-45) · `P4` · inversión: no · caduca: 1 ene · sale del banco (T-45)
-  - **Por qué ahora:** la última semana del año; en toda Latinoamérica circulan los rituales de Nochevieja para la
-    prosperidad (ropa interior amarilla, lentejas en el bolsillo, dar la vuelta a la manzana con una maleta, las 12
-    uvas) y cada año se vuelven tema y meme (El Financiero, 31 dic 2025; banco `TEMAS.md`, T-45).
-  - **Puente al dinero:** el ritual que sí mueve tu dinero en 2027 es aburrido: ver a dónde se fue el de 2026 y decidir
-    el de enero antes de que llegue (la cuesta de enero). Cultura y humor, sin burlarse de las creencias.
-  - **Dato:** sin dato (no hay encuesta 2026 localizada de cuánta gente hace cada ritual ni de cuánto cuestan). El
-    guion no inventa porcentajes; si quiere una cifra, el gasto en uvas o en la cena se cuenta como ejemplo propio y
-    redondo, marcado como ejemplo.
-  - **Ángulo:** «Hice los 7 rituales para tener dinero en 2027. Este es el que funcionó»: checklist que se tacha uno a
-    uno, el último es abrir la app del banco. Personaje, no noticiero. Encaja con la serie «Nunca digas» solo si
-    Decisiones no la tiene ya en los dos días previos.
-  - **Cuidado legal:** no prometer que nada «atrae dinero»; sin productos ni bancos; respeto a las tradiciones (se ríe
-    de la situación, no de la gente). Sin localismos: cada ritual, explicado en una línea.
 
 ### Lun 28 dic
 - **E-29 · Día de los Inocentes: la inocentada más cara no es una broma, es una «inversión» que paga 10 % al mes** → W53 (Semana, tanda 1, idea 1) · `P1` · inversión: sí · caduca: 29 dic · candidato para Alain · **nuevo el 21 dic**
@@ -493,7 +509,9 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
     porque nadie sabe cuál ganará el año que viene. El que lo puso todo en «lo seguro» de 2025 tuvo su peor año.
   - **Dato:** las cifras de arriba son de cortes distintos: decir «según…» y la fecha de cada una, o usar solo el signo
     (ganó / perdió). Cierre definitivo de 2026: **sin dato** hasta el 31 dic; si el guion se escribe después, que lo
-    busque Investigación con fuente.
+    busque Investigación con fuente. **Caja nueva (26 dic):** el dólar, ≈ +8 % en 2026 y su mejor año desde 2022
+    (Ámbito, 23–24 dic 2026), cuando en enero los grandes bancos pronosticaban un dólar débil (Bloomberg Línea, fin de
+    2025): una predicción más que falló. Cifra de cierre: «según…» y fecha.
   - **Ángulo:** «Si en enero de 2026 te preguntaban qué era lo más seguro, ¿qué decías?»: cuatro cajas de regalo
     cerradas (oro, bitcoin, bolsa, materias primas) que se abren una a una; la que parecía segura está vacía. Remate:
     «no se trata de adivinar la caja; se trata de no ponerlo todo en una».
@@ -521,6 +539,27 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
     acciones de… porque llega la tregua»; ninguna predicción de precios. Neutro: no centrarlo en un solo país
     hispanohablante. Asunto «comercio y aranceles» · 0 en los últimos 15; **no el mismo día ni el siguiente que E-34**
     (precios e inflación).
+
+### Mar 5 ene
+- **E-37 · El propósito número 1 de cada año es «ahorrar»… y el que lo cumple no tiene más fuerza de voluntad** · `P4` · inversión: no (vida con dinero; puente a «págate primero») · caduca: 20 ene (temporada de propósitos; la idea no caduca) · candidato para Alain · **nuevo el 26 dic** · sale del banco (T-41)
+  - **Por qué ahora:** primera semana de 2027, cuando los propósitos se empiezan a caer. Ahorrar y pagar deudas
+    encabezan los propósitos (Kantar, propósitos 2026 de México, vía [El Universal](https://www.eluniversal.com.mx/cartera/ahorrar-y-pagar-deudas-encabezan-propositos/);
+    banco T-41). Según los estudios del psicólogo John Norcross, ≈**40 %** sigue con su propósito a los 6 meses y
+    ≈**19 %** a los 2 años ([CORDIS, Comisión Europea](https://cordis.europa.eu/article/id/442773-trending-science-what-does-science-say-about-all-the-failed-new-year-s-resolutions/es)).
+  - **Puente al dinero:** el ahorro que dura no depende de acordarte cada quincena: sale solo el día que cobras
+    (transferencia automática a otra cuenta, «págate primero»), antes de que lo veas. Lo que no ves, no lo gastas; y es
+    el primer paso para tener algo que invertir.
+  - **Dato:** 40 % y 19 % (Norcross, citado por CORDIS; muestra de ≈200 personas: decirlo «según un estudio»). Otras
+    cifras que circulan (el 80 % abandona antes del 19 de enero) son de **propósitos deportivos** (Strava): no usarlas
+    para el ahorro. De 2027: **sin dato** (no hay encuesta publicada). El ejemplo de cuánto ahorrar, propio y redondo,
+    marcado como ejemplo.
+  - **Ángulo:** «Este año sí voy a ahorrar» dicho por la misma persona en cinco eneros seguidos (2023, 2024, 2025,
+    2026, 2027), con la alcancía siempre vacía; el sexto enero no promete nada: programa el ahorro y se olvida.
+    Remate: «no te faltó fuerza de voluntad, te sobró la decisión de cada quincena».
+  - **Cuidado legal:** sin bancos, apps ni cuentas con nombre; no prometer cuánto se acumula; no decir dónde invertir
+    lo ahorrado. Sin localismos: «quincena», «día de pago», «cobrar», explicados una vez. **No pegarlo a W53-05**
+    (propósito de pagar la Navidad) si Decisiones lo pone cerca: ese es de deudas, este de ahorro; mínimo dos días entre
+    ellos.
 
 ## Reserva (3 + E-5 en el banco)
 - **E-19 · ¿Cuándo está «cara» una acción? El PER contado con un puesto de limonada** · `P1` · inversión: sí · caduca: no · **a reserva el 23 dic** (W52-06 devuelto el 16 dic; vuelve cuando no haya acciones al lado)
@@ -565,6 +604,7 @@ hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca
   con nombre), no el cierre del día.
 
 ## Saturados (no encargar salvo ESCALAR)
+*26 dic: sin filas nuevas en Notion; la ventana de los 15 no cambia. E-37 es «ahorro y hábitos» · 0 en la ventana.*
 *25 dic: ventana de los 15 (W52-03, 04, 05, 07, 08, 09, 10, 11, 13, 14, 15 y W53-01 a 05; sin devueltos; sale
 W52-01): Precios e inflación · 2 (W52-10 gasolina, W52-15 jitomate) + E-34: al límite, E-36 va como «comercio y
 aranceles» y separado. Cine · 1 (W52-13) + *Doomsday* ya contado dos veces: nada de cine hasta enero. Bolsa de EE. UU.
@@ -618,7 +658,7 @@ saturado hasta enero.*
 - E-30 · Bitcoin: dos pizzas, 10.000 BTC · **W53-01** (Aprobado) · 23 dic
 - E-24 · Tesla–SpaceX: una acción tiene una discusión · **W53-04** (Aprobado) · 23 dic
 - E-31 · La Navidad a plazos: el propósito de 2027 · **W53-05** (Aprobado) · 23 dic
-- E-28 · Rituales de Año Nuevo · W53-06 **Devuelto** (24 dic): vuelve a libre
+- E-28 · Rituales de Año Nuevo · W53-06 **Devuelto** (24 dic); nadie lo cogió: **al banco (T-45)** el 26 dic
 - E-X · YouTube por 1.650 M$ (2006) contra lo que factura hoy en 10 días (variación 1 de 2 de H84, buzón de Resultados 23 dic) · **W53** (Semana, tanda 1, idea 3) · 23 dic
 - E-X · Marvel por 4.000 M$ contra un fin de semana de *Avengers: Doomsday* (H84) · **W52-13** (exprés de Investigación, Programado) · 21 dic
 - E-18 · Lee Majors: los 6 millones de dólares, hoy · **W51-15** (exprés, Programado) · 20 dic
