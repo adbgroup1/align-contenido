@@ -20,6 +20,11 @@ const Ctx = React.createContext<{ t: Tono; hist: boolean }>({ t: "crema", hist: 
 const useTono = () => FONDO[React.useContext(Ctx).t];
 
 /* ---------- Piezas ---------- */
+// El logo verdadero (public/logo-align.png), teñido según el fondo
+const Logo: React.FC<{ color: string }> = ({ color }) => {
+  const m = `url(${staticFile("logo-align.png")}) left center / contain no-repeat`;
+  return <div style={{ width: 150, height: 78, background: color, mask: m, WebkitMask: m }} />;
+};
 type Lam = { t?: Tono; hist?: boolean; paso?: string; sigue?: boolean; nota?: string; foto?: string; pos?: string; zoom?: number; abajo?: boolean; mini?: [PoseAlain, number, number, number?]; children: React.ReactNode }; // mini: [pose, alto, x, bottom]
 const Lamina: React.FC<Lam> = ({ t = "crema", hist = false, paso, sigue, nota, foto, pos = "50% 30%", zoom = 1, abajo, mini, children }) => {
   const k = FONDO[t];
@@ -35,7 +40,7 @@ const Lamina: React.FC<Lam> = ({ t = "crema", hist = false, paso, sigue, nota, f
         {mini ? <Alain entrada={false} pose={mini[0]} alto={mini[1]} x={mini[2]} bottom={mini[3] ?? -14} /> : null}
         <div style={{ position: "absolute", inset: hist ? "260px 76px 290px" : "68px 76px 68px", display: "flex", flexDirection: "column" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", height: 48, flexShrink: 0 }}>
-            <span style={{ fontSize: 46, fontWeight: 900, letterSpacing: -2.5 }}>align</span>
+            <Logo color={foto ? C.blanco : t === "tinta" ? C.menta : C.tinta} />
             {paso ? <span style={{ fontSize: 32, fontWeight: 700, color: foto ? C.blanco : k.suave }}>{paso}</span> : null}
           </div>
           <div style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", justifyContent: abajo ? "flex-end" : "flex-start", paddingTop: 52, paddingBottom: 36 }}>{children}</div>
