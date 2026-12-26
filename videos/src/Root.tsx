@@ -29,6 +29,7 @@ import { EXTRA_W4908, W4908 } from "./videos/W49-08";
 import { EXTRA_W4909, W4909 } from "./videos/W49-09";
 import { EXTRA_W4917, W4917 } from "./videos/W49-17";
 import { LAMINAS_W4911, W4911 } from "./videos/W49-11";
+import { PERFIL } from "./videos/PERFIL";
 import { EXTRA_W4913, W4913 } from "./videos/W49-13";
 import { EXTRA_W4915, W4915 } from "./videos/W49-15";
 import { EXTRA_W4914, W4914 } from "./videos/W49-14";
@@ -680,6 +681,10 @@ export const RemotionRoot: React.FC = () => {
         calculateMetadata={metadataConVoz(EXTRA_W5005)}
       />
       <Composition id="W49-11" component={W4911} durationInFrames={LAMINAS_W4911} fps={30} width={1080} height={1350} />
+      {/* Perfil de Instagram: carruseles fijados, historias y portadas de destacadas (una lámina por fotograma) */}
+      {PERFIL.map((p) => (
+        <Composition key={p.id} id={p.id} component={p.c} durationInFrames={p.n} fps={30} width={1080} height={p.h} />
+      ))}
       <Composition id="EJ-3d" component={EJ3d} durationInFrames={180} fps={30} width={1080} height={1920} />
       <Composition id="EJ-alain" component={EJAlain} durationInFrames={DURACION_EJALAIN} fps={30} width={1080} height={1920} />
       <Composition id="EJ-remocn" component={EJRemocn} durationInFrames={DURACION_EJREMOCN} fps={30} width={1080} height={1920} />

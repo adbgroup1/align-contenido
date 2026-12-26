@@ -77,6 +77,8 @@ Cuenta los **días de publicación cubiertos**: días desde hoy con algo ya prog
 
 - **TikTok desconectado:** si `tiktokData` está vacío o no es `align_finance`, una línea: «Hay que volver a conectar
   @align_finance en Metricool». Lo mismo con Facebook si falta la página «ALIGN by ADB» (`385924937945899`).
+- **Reel para el feed:** si el tablero tiene una línea `Al feed:` nueva: «<título> lleva N vistas: añádelo a la cuadrícula desde
+  el móvil», con su enlace. Se pide una vez; después cambia la línea a `Al feed (pedido <fecha>):`.
 - **Metricool al límite** del plan este mes (lo avisa Decisiones; recuérdalo si sigue igual): «Hay que pagar
   Metricool para seguir publicando».
 - **Ideas de Andrés sin ver:** filas de la base «Ideas de Andrés» con «Estado» = `Sin ver` (y fichas de

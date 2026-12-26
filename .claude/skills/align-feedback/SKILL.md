@@ -86,6 +86,9 @@ Reescribe la sección «Estado» de `investigacion/EXPERIMENTOS.md`:
    hemos probado y cómo han ido. Un patrón que funciona en muchas cuentas de fuera y nos sale flojo una vez es
    REPETIR (otra ejecución mejor), no MATAR. Nunca des ESCALAR a una serie nuestra con una sola publicación.
 
+9. **Al feed:** si un reel llega a **1.500 vistas** en Instagram y cumple la guía de hoy (neutro, sin pesos), apúntalo en «Estado» del
+   tablero: `Al feed: <ID> · <título> · <vistas> · <enlace>`. Una sola vez por vídeo.
+
 Cada punto, con su evidencia (IDs y cifras). **Sé brutal:** si algo no funciona, dilo y mátalo.
 
 ## 3 · Los lunes, además: Dashboard y Aprendizajes

@@ -18,6 +18,8 @@ YouTube y activar el resto de redes (TikTok).»**
 - **Los 1.000 son la vara para decidir, no una promesa:** ningún agente puede garantizarlos. Lo que sí hacemos es no
   producir nada que no se parezca a algo que ya llegó.
 - **Objetivo grande, en escalera:** un vídeo de **10.000 vistas** (el mejor lleva 2.649); después, 100.000.
+- **Ahora solo buscamos seguidores, no vender** (Andrés, 26 dic): ni curso, ni llamadas, ni enlaces, tampoco en carruseles
+  ni historias.
 - **También cuentan** los seguidores, los compartidos y los comentarios. Un vídeo que nadie manda ni comenta no está
   funcionando, aunque retenga.
 - **Cómo se llama a cada resultado en Instagram:** **cumple** (1.000 o más), **corto** (de 250 a 999), **flojo** (menos
@@ -165,7 +167,12 @@ fuera) y 2 para explorar. Explorar más cuesta vídeos flojos, y la meta es que 
   separación. **Si no hay nada que llegue a 8, el hueco lo arregla Producción o la Semana**; no se rellena con reserva
   floja ni vieja.
 - **Hora:** de partida, 13:30 de Ciudad de México (20:30 de España). La hora es un experimento. `America/Mexico_City`.
-- **Instagram @align_finanzas:** reels solo en la pestaña Reels; nunca Trial Reel. Carruseles, solo aquí.
+- **Instagram @align_finanzas:** los reels salen solo en la pestaña Reels; nunca Trial Reel. Carruseles, solo aquí.
+  - **Los que van muy bien se añaden después a la cuadrícula** (Andrés, 26 dic): **1.500 vistas o más**, en neutro y sin
+    pesos. Metricool no puede hacerlo con un reel ya publicado: Resultados lo apunta y el Parte se lo pide a Andrés, que lo
+    hace desde el móvil.
+  - **Los 3 carruseles fijados del perfil y las historias destacadas** (`videos/src/videos/PERFIL.tsx`) están hechos y **sin
+    publicar**: salen solo cuando Andrés lo diga. Ningún agente los programa.
 - **YouTube @ALIGNbyADB:** Shorts, con título propio de 70 caracteres como máximo.
 - **TikTok @align_finance:** conectada por Andrés el 26 dic. Va en todos los reels. Si Metricool (`getBrandSettings` →
   `tiktokData`) muestra otra cuenta, no se publica en ella y se avisa.
