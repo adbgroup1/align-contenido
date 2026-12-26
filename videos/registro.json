@@ -945,6 +945,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-26"
+  },
+  {
+   "id": "W52-06",
+   "estilo": "split",
+   "formato": "dilema A/B con contador",
+   "cierre": "pregunta",
+   "pista": "sunlight.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "si",
+   "fecha": "2026-12-26"
   }
  ]
 }

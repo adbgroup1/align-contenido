@@ -85,3 +85,39 @@ conocido; lo compensan el dato del receptor (poco contado) y el precio de esta s
 
 Remates probados: «Nadie sabía el final. ¿Tú te las habrías comido?» (elegido) · «Lo que sube así, baja así» (se queda en la
 7) · «El que las guardó no existe: el que las gastó, sí». **OK.**
+
+### W52-06 · «Dos panaderías iguales: ¿cuál compras?» (jue 31) — REHECHO como elección (casilla PER)
+
+**¿Por qué pasaría de 1.000 y no se quedaría en 200?** Mecanismo 2 (elige y se equivoca), como W52-05 (1.405): dos negocios
+iguales y dos precios en pantalla desde el fotograma 0, «¿CUÁL COMPRAS?» en el divisor, y la elección intuitiva (la barata)
+termina costando 20 años de ganancias mientras la cara baja a 10. La palabra PER no sale hasta el segundo 30, en una tarjeta:
+no es una clase (Cetes 143, burbujas 113), es un dilema con contador de panes (progreso visible). Comentario fácil: «la
+barata» / «la cara» / «depende de la calle». Riesgo: el concepto financiero puede espantar al que no invierte; lo compensan
+las tiendas, los panes y la calle que se vacía. Negocios inventados, «Ejemplo hipotético» en pantalla, sin «compra» ni «está
+barata» de ninguna empresa real; «Un PER bajo no dice "compra". Un PER alto no dice "vende".»
+
+| Vuelta | Gancho | Estructura | Reacción | Retención | Gracia | Público | Distinto | Nota | Qué cambió |
+|---|---|---|---|---|---|---|---|---|---|
+| v1 | 7,5 | 8,5 | 8 | 7,5 | 6,5 | 9 | 8 | 7,8 | Guion de W52-06 (limonada, Alain, 42 s, dato FactSet de 11 dic): ya no cabía Alain el 31 (lo lleva el 1 ene) y explicaba antes de elegir |
+| v2 | 8,5 | 9 | 8,5 | 8 | 7,5 | 9 | 8,5 | **8,2** | Panaderías inventadas, precios en el fotograma 0, la trampa de la barata (10 → 20 años), PER en una frase al final; 36 s de voz (Mario) |
+
+Remates probados: «Bajo puede ser ganga… o trampa» (elegido) · «Lo barato sale caro… a veces» (demasiado refrán) · «La
+limonada es la misma: lo que pagas es la calle». **OK.**
+
+### W52-04 · «Año 2000, 10.000 $: ¿oro o acciones?» (vie 1 ene) — REHECHO como elección (casilla protección; narra Alain)
+
+**¿Por qué pasaría de 1.000 y no se quedaría en 200?** Mecanismo 2 con dos giros: se elige en el segundo 4 entre dos botones
+(ORO / ACCIONES); la mayoría de los que siguen finanzas elegiría acciones y el vídeo les da «malas noticias» con cifras
+reales (≈125.900 $ frente a ≈50.600 $ sin dividendos). Luego castiga también al que eligió oro (1980: casi 28 años para
+volver a su precio; 2026: −32 % desde el récord). Nadie sale ganando: discusión asegurada («con dividendos no», «el oro no
+paga nada», «yo reparto»). La versión anterior (el oro del año, sin elección) se quedaba en una noticia. Alain narra (H65),
+cara y voz suyas, su modelo, sin acelerar.
+
+| Vuelta | Gancho | Estructura | Reacción | Retención | Gracia | Público | Distinto | Nota | Qué cambió |
+|---|---|---|---|---|---|---|---|---|---|
+| v1 | 8 | 8 | 8,5 | 8 | 6,5 | 9 | 8 | 7,9 | Elección + cifras 2000–2026; faltaba el segundo giro y la gracia |
+| v2 | 8,5 | 8,5 | 9 | 8,5 | 7,5 | 9 | 8,5 | **8,3** | «Si elegiste acciones… tengo malas noticias» (Alain se encoge); el giro de 1980 y el −32 % de 2026 con Alain en pánico; cierre «Ninguno gana siempre. Por eso hay quien reparte» |
+
+Remates probados: «Ninguno gana siempre. Por eso hay quien reparte» (elegido; reparto como concepto, sin producto) · «El
+refugio también se moja» · «El mejor activo es el que no vendes con pánico». **OK.** Estructura: 7 frases de voz; el cuerpo 1
+es la carrera de las dos líneas (2000 → 2026) que se dibuja durante la promesa y el bucle.

@@ -57,7 +57,7 @@ salen de una casilla pendiente:
 |---|---|---|
 | Fondos: qué hay dentro | Pendiente | Abrir la caja: de cada 100 dólares, a dónde va cada uno |
 | ETF: cómo funcionan | Pendiente | Una cesta contra elegir una sola fruta: ¿cuál habrías cogido? |
-| PER | Rehaciéndose (W52-06) | Dos negocios iguales, dos precios: ¿por cuál pagarías 50 años? |
+| PER | Hecho: W52-06, jue 31 dic (dos panaderías) | Dos negocios iguales, dos precios: ¿por cuál pagarías 50 años? |
 | P/S (precio/ventas) | Pendiente | Vende muchísimo y no gana nada: ¿cuánto pagarías? |
 | EBITDA | Pendiente | El negocio que «gana» dinero hasta que cuentas todo lo que no contó |
 | Analizar una empresa concreta | A medias (YouTube, Tesla) | Una empresa famosa y una sola cifra que lo cambia todo |

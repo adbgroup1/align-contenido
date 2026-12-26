@@ -1,0 +1,47 @@
+{
+ "modelo": "eleven_v3",
+ "apuesta": {
+  "patron": "W52-05, 1.405 vistas (el que mira elige y la elección intuitiva pierde) y «bajó 50 %, subió 50 %», 658 (cuenta que engaña); RADAR #1 (dilema con contador)",
+  "eleccion": "Comprar la panadería de 100.000 $ o la de 300.000 $ (las dos ganan 10.000 $ al año) antes de saber qué es el PER, y decirlo en comentarios",
+  "error_evitado": "Concepto de inversión explicado sin nada que decidir (Cetes 143, burbujas 113): aquí se elige en el segundo 3 y la palabra PER no sale hasta el final, en una frase. Negocios inventados («Ejemplo hipotético»), ninguna empresa real ni «está barata»."
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "Dos panaderías iguales. Una, cien mil dólares. La otra, trescientos mil."
+  },
+  {
+   "id": "promesa",
+   "texto": "Elige una. Al final sabrás si acertaste."
+  },
+  {
+   "id": "ganan",
+   "texto": "Las dos ganan diez mil al año: una la recuperas en diez años; la otra, en treinta."
+  },
+  {
+   "id": "bucle",
+   "texto": "[mischievously] La barata, ¿no? Espera."
+  },
+  {
+   "id": "crece",
+   "texto": "La cara está creciendo: si llega a ganar treinta mil, vuelven a ser diez años."
+  },
+  {
+   "id": "bucle2",
+   "texto": "¿Y por qué la barata costaba tan poco?"
+  },
+  {
+   "id": "trampa",
+   "texto": "Su calle se está vaciando. Si gana la mitad, tus diez años se vuelven veinte."
+  },
+  {
+   "id": "per",
+   "texto": "Esos años de ganancias son el PER. Bajo puede ser ganga… o trampa."
+  },
+  {
+   "id": "cierre",
+   "texto": "¿Cuál compraste tú?"
+  }
+ ],
+ "voz": "tomkxGQGz4b1kE0EM722"
+}

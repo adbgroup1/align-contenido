@@ -1,0 +1,581 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "tomkxGQGz4b1kE0EM722",
+ "reparto": null,
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Dos panaderías iguales. Una, cien mil dólares. La otra, trescientos mil.",
+   "archivo": "hook.mp3",
+   "segundos": 5.146122,
+   "palabras": [
+    {
+     "t": "Dos",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "panaderías",
+     "inicio": 0.2,
+     "fin": 0.8
+    },
+    {
+     "t": "iguales.",
+     "inicio": 0.853,
+     "fin": 1.92
+    },
+    {
+     "t": "Una,",
+     "inicio": 1.98,
+     "fin": 2.24
+    },
+    {
+     "t": "cien",
+     "inicio": 2.28,
+     "fin": 2.4
+    },
+    {
+     "t": "mil",
+     "inicio": 2.46,
+     "fin": 2.64
+    },
+    {
+     "t": "dólares.",
+     "inicio": 2.693,
+     "fin": 3.52
+    },
+    {
+     "t": "La",
+     "inicio": 3.547,
+     "fin": 3.6
+    },
+    {
+     "t": "otra,",
+     "inicio": 3.68,
+     "fin": 4.16
+    },
+    {
+     "t": "trescientos",
+     "inicio": 4.208,
+     "fin": 4.72
+    },
+    {
+     "t": "mil.",
+     "inicio": 4.8,
+     "fin": 5.12
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Elige una. Al final sabrás si acertaste.",
+   "archivo": "promesa.mp3",
+   "segundos": 2.586122,
+   "palabras": [
+    {
+     "t": "Elige",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "una.",
+     "inicio": 0.46,
+     "fin": 0.84
+    },
+    {
+     "t": "Al",
+     "inicio": 0.907,
+     "fin": 1.04
+    },
+    {
+     "t": "final",
+     "inicio": 1.093,
+     "fin": 1.36
+    },
+    {
+     "t": "sabrás",
+     "inicio": 1.4,
+     "fin": 1.68
+    },
+    {
+     "t": "si",
+     "inicio": 1.707,
+     "fin": 1.76
+    },
+    {
+     "t": "acertaste.",
+     "inicio": 1.813,
+     "fin": 2.56
+    }
+   ]
+  },
+  {
+   "id": "ganan",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Las dos ganan diez mil al año: una la recuperas en diez años; la otra, en treinta.",
+   "archivo": "ganan.mp3",
+   "segundos": 5.32898,
+   "palabras": [
+    {
+     "t": "Las",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "dos",
+     "inicio": 0.2,
+     "fin": 0.32
+    },
+    {
+     "t": "ganan",
+     "inicio": 0.36,
+     "fin": 0.56
+    },
+    {
+     "t": "diez",
+     "inicio": 0.6,
+     "fin": 0.8
+    },
+    {
+     "t": "mil",
+     "inicio": 0.84,
+     "fin": 0.96
+    },
+    {
+     "t": "al",
+     "inicio": 1.013,
+     "fin": 1.12
+    },
+    {
+     "t": "año:",
+     "inicio": 1.2,
+     "fin": 1.92
+    },
+    {
+     "t": "una",
+     "inicio": 1.96,
+     "fin": 2.08
+    },
+    {
+     "t": "la",
+     "inicio": 2.133,
+     "fin": 2.24
+    },
+    {
+     "t": "recuperas",
+     "inicio": 2.29,
+     "fin": 2.72
+    },
+    {
+     "t": "en",
+     "inicio": 2.773,
+     "fin": 2.88
+    },
+    {
+     "t": "diez",
+     "inicio": 2.9,
+     "fin": 3.04
+    },
+    {
+     "t": "años;",
+     "inicio": 3.12,
+     "fin": 3.6
+    },
+    {
+     "t": "la",
+     "inicio": 3.653,
+     "fin": 3.76
+    },
+    {
+     "t": "otra,",
+     "inicio": 3.808,
+     "fin": 4.08
+    },
+    {
+     "t": "en",
+     "inicio": 4.107,
+     "fin": 4.16
+    },
+    {
+     "t": "treinta.",
+     "inicio": 4.2,
+     "fin": 5.28
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "La barata, ¿no? Espera.",
+   "archivo": "bucle.mp3",
+   "segundos": 2.272653,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0.145,
+     "fin": 0.16
+    },
+    {
+     "t": "barata,",
+     "inicio": 0.22,
+     "fin": 0.72
+    },
+    {
+     "t": "¿no?",
+     "inicio": 0.76,
+     "fin": 1.52
+    },
+    {
+     "t": "Espera.",
+     "inicio": 1.613,
+     "fin": 2.24
+    }
+   ]
+  },
+  {
+   "id": "crece",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "La cara está creciendo: si llega a ganar treinta mil, vuelven a ser diez años.",
+   "archivo": "crece.mp3",
+   "segundos": 4.754286,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "cara",
+     "inicio": 0.128,
+     "fin": 0.32
+    },
+    {
+     "t": "está",
+     "inicio": 0.368,
+     "fin": 0.56
+    },
+    {
+     "t": "creciendo:",
+     "inicio": 0.6,
+     "fin": 1.52
+    },
+    {
+     "t": "si",
+     "inicio": 1.573,
+     "fin": 1.68
+    },
+    {
+     "t": "llega",
+     "inicio": 1.728,
+     "fin": 2
+    },
+    {
+     "t": "a",
+     "inicio": 2.06,
+     "fin": 2.12
+    },
+    {
+     "t": "ganar",
+     "inicio": 2.15,
+     "fin": 2.32
+    },
+    {
+     "t": "treinta",
+     "inicio": 2.36,
+     "fin": 2.64
+    },
+    {
+     "t": "mil,",
+     "inicio": 2.72,
+     "fin": 3.28
+    },
+    {
+     "t": "vuelven",
+     "inicio": 3.328,
+     "fin": 3.6
+    },
+    {
+     "t": "a",
+     "inicio": 3.68,
+     "fin": 3.76
+    },
+    {
+     "t": "ser",
+     "inicio": 3.8,
+     "fin": 3.92
+    },
+    {
+     "t": "diez",
+     "inicio": 3.98,
+     "fin": 4.24
+    },
+    {
+     "t": "años.",
+     "inicio": 4.32,
+     "fin": 4.72
+    }
+   ]
+  },
+  {
+   "id": "bucle2",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Y por qué la barata costaba tan poco?",
+   "archivo": "bucle2.mp3",
+   "segundos": 1.959184,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "por",
+     "inicio": 0.12,
+     "fin": 0.24
+    },
+    {
+     "t": "qué",
+     "inicio": 0.28,
+     "fin": 0.4
+    },
+    {
+     "t": "la",
+     "inicio": 0.453,
+     "fin": 0.56
+    },
+    {
+     "t": "barata",
+     "inicio": 0.58,
+     "fin": 0.88
+    },
+    {
+     "t": "costaba",
+     "inicio": 0.928,
+     "fin": 1.28
+    },
+    {
+     "t": "tan",
+     "inicio": 1.32,
+     "fin": 1.44
+    },
+    {
+     "t": "poco?",
+     "inicio": 1.52,
+     "fin": 1.92
+    }
+   ]
+  },
+  {
+   "id": "trampa",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Su calle se está vaciando. Si gana la mitad, tus diez años se vuelven veinte.",
+   "archivo": "trampa.mp3",
+   "segundos": 4.440816,
+   "palabras": [
+    {
+     "t": "Su",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "calle",
+     "inicio": 0.133,
+     "fin": 0.4
+    },
+    {
+     "t": "se",
+     "inicio": 0.453,
+     "fin": 0.56
+    },
+    {
+     "t": "está",
+     "inicio": 0.592,
+     "fin": 0.72
+    },
+    {
+     "t": "vaciando.",
+     "inicio": 0.76,
+     "fin": 1.36
+    },
+    {
+     "t": "Si",
+     "inicio": 1.52,
+     "fin": 1.84
+    },
+    {
+     "t": "gana",
+     "inicio": 1.88,
+     "fin": 2.08
+    },
+    {
+     "t": "la",
+     "inicio": 2.107,
+     "fin": 2.16
+    },
+    {
+     "t": "mitad,",
+     "inicio": 2.22,
+     "fin": 2.64
+    },
+    {
+     "t": "tus",
+     "inicio": 2.68,
+     "fin": 2.8
+    },
+    {
+     "t": "diez",
+     "inicio": 2.86,
+     "fin": 3.2
+    },
+    {
+     "t": "años",
+     "inicio": 3.232,
+     "fin": 3.36
+    },
+    {
+     "t": "se",
+     "inicio": 3.387,
+     "fin": 3.44
+    },
+    {
+     "t": "vuelven",
+     "inicio": 3.488,
+     "fin": 3.84
+    },
+    {
+     "t": "veinte.",
+     "inicio": 3.893,
+     "fin": 4.4
+    }
+   ]
+  },
+  {
+   "id": "per",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Esos años de ganancias son el PER. Bajo puede ser ganga… o trampa.",
+   "archivo": "per.mp3",
+   "segundos": 5.32898,
+   "palabras": [
+    {
+     "t": "Esos",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "años",
+     "inicio": 0.288,
+     "fin": 0.48
+    },
+    {
+     "t": "de",
+     "inicio": 0.507,
+     "fin": 0.56
+    },
+    {
+     "t": "ganancias",
+     "inicio": 0.62,
+     "fin": 1.12
+    },
+    {
+     "t": "son",
+     "inicio": 1.16,
+     "fin": 1.28
+    },
+    {
+     "t": "el",
+     "inicio": 1.307,
+     "fin": 1.36
+    },
+    {
+     "t": "PER.",
+     "inicio": 1.44,
+     "fin": 1.76
+    },
+    {
+     "t": "Bajo",
+     "inicio": 2.12,
+     "fin": 2.72
+    },
+    {
+     "t": "puede",
+     "inicio": 2.76,
+     "fin": 2.96
+    },
+    {
+     "t": "ser",
+     "inicio": 3.02,
+     "fin": 3.2
+    },
+    {
+     "t": "ganga…",
+     "inicio": 3.264,
+     "fin": 3.92
+    },
+    {
+     "t": "o",
+     "inicio": 4.04,
+     "fin": 4.16
+    },
+    {
+     "t": "trampa.",
+     "inicio": 4.213,
+     "fin": 5.28
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Cuál compraste tú?",
+   "archivo": "cierre.mp3",
+   "segundos": 1.07102,
+   "palabras": [
+    {
+     "t": "¿Cuál",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "compraste",
+     "inicio": 0.213,
+     "fin": 0.72
+    },
+    {
+     "t": "tú?",
+     "inicio": 0.8,
+     "fin": 1.04
+    }
+   ]
+  }
+ ]
+}
