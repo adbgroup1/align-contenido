@@ -12,7 +12,8 @@ YouTube y activar el resto de redes (TikTok).»**
 |---|---|---|
 | **Instagram** | **Ningún vídeo por debajo de 1.000 vistas a los 7 días** | 11 de 47 llegan; 29 no pasan de 250; mediana, 193 |
 | **YouTube** | Que la mediana suba cada mes. Se mide aparte: lo que funciona allí puede no ser lo mismo | Mediana de unas 1.050 por vídeo |
-| **TikTok** | Publicar lo mismo que en las otras dos en cuanto esté la cuenta buena | 0 vídeos; cuenta por reconectar (ver «Publicación») |
+| **TikTok** | Publicar lo mismo que en las demás | Primer vídeo, el 26 dic |
+| **Facebook** | Publicar lo mismo que en las demás | Primer reel, el 26 dic; 0 seguidores |
 
 - **Los 1.000 son la vara para decidir, no una promesa:** ningún agente puede garantizarlos. Lo que sí hacemos es no
   producir nada que no se parezca a algo que ya llegó.
@@ -168,6 +169,8 @@ fuera) y 2 para explorar. Explorar más cuesta vídeos flojos, y la meta es que 
 - **YouTube @ALIGNbyADB:** Shorts, con título propio de 70 caracteres como máximo.
 - **TikTok @align_finance:** conectada por Andrés el 26 dic. Va en todos los reels. Si Metricool (`getBrandSettings` →
   `tiktokData`) muestra otra cuenta, no se publica en ella y se avisa.
+- **Facebook, página «ALIGN by ADB»** (`385924937945899`): Andrés la activó el 26 dic. Va en todos los reels, como Reel. Si
+  Metricool muestra otra página, igual: no se publica y se avisa.
 - **Carril exprés:** Investigación de tarde (15:00) escribe el guion de lo que caduca en 1–3 días → Producción exprés
   (17:00) → Decisiones (21:00) lo publica esa noche. Como mucho 1 al día.
 - **Metricool:** el límite del plan es el que diga su error. Si frena, un correo a Andrés al mes y se prioriza Instagram.

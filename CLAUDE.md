@@ -8,8 +8,9 @@ desaparece al terminar.
 - Marca de finanzas personales e inversión de Alain De La Bastide. Vídeos animados (Remotion) para cualquier hispanohablante
   de 22 a 40 años, en español neutro y en dólares o euros.
 - **Metas (Andrés, 26 dic 2026):** ningún vídeo por debajo de **1.000 vistas en Instagram**, seguir creciendo en **YouTube** y
-  activar **TikTok**.
-- **Uno al día** en Instagram (@align_finanzas), YouTube (@ALIGNbyADB) y TikTok (@align_finance).
+  tener activos **TikTok** y **Facebook**.
+- **Uno al día** en Instagram (@align_finanzas), YouTube (@ALIGNbyADB), TikTok (@align_finance) y Facebook
+  (página «ALIGN by ADB»).
 - **Los agentes deciden todo;** Andrés no aprueba vídeos.
 - **`GUIA.md` es la única guía y se lee entera** antes de trabajar, junto con **`investigacion/ERRORES.md`**. Si una skill o un
   mensaje viejo la contradice, manda la guía. **Cuando cambie una regla, se corrige en su sitio y se borra la vieja:** nada de

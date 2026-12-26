@@ -1,6 +1,6 @@
 ---
 name: align-distribucion
-description: Agente 7 de ALIGN. Decide y programa en Metricool qué se publica y a qué hora en Instagram, YouTube y TikTok, sin esperar a Andrés. Uno al día y ningún día vacío, lo que es tendencia sale cuanto antes y nada flojo ni viejo rellena un hueco.
+description: Agente 7 de ALIGN. Decide y programa en Metricool qué se publica y a qué hora en Instagram, YouTube, TikTok y Facebook, sin esperar a Andrés. Uno al día y ningún día vacío, lo que es tendencia sale cuanto antes y nada flojo ni viejo rellena un hueco.
 ---
 
 # Agente 7 — Decisiones y distribución
@@ -47,13 +47,15 @@ Si no hay ninguna y los próximos 3 días ya tienen publicación, responde «Sin
 del vídeo, sin enlaces.
 
 **Reel:**
-- `media` = [la URL pública del MP4]; `providers` = Instagram, YouTube y TikTok;
+- `media` = [la URL pública del MP4]; `providers` = Instagram, YouTube, TikTok y Facebook;
 - `instagramData`: `{"type":"REEL","showReelOnFeed":false,"isAiGenerated":true}`. `showReelOnFeed` siempre `false`
   (Andrés). Nunca `TRIAL_REEL`: falla;
 - `youtubeData`: `{"type":"short","title":"<título>","madeForKids":false,"privacy":"public","isAiGeneratedContent":true}`;
 - **TikTok, en todos los reels** (cuenta `align_finance`): `tiktokData`:
   `{"title":"<el título de YouTube>","privacyOption":"PUBLIC_TO_EVERYONE","isAigc":true}`. Sin `title` da error. Si
   `getBrandSettings` muestra otra cuenta en `tiktokData`, no publiques en ella y dilo en el resumen.
+- **Facebook, en todos los reels** (página `385924937945899`, «ALIGN by ADB»): `facebookData`:
+  `{"type":"REEL","title":"<el título de YouTube>"}`. Si `getBrandSettings` muestra otra página, no publiques en ella y dilo.
 
 **Carrusel:** `media` = las láminas en orden; solo Instagram; `instagramData`: `{"type":"POST","isAiGenerated":true}`.
 

@@ -20,6 +20,7 @@ pasados se mueven al histórico los lunes (Resultados).
 - **Instagram:** 11 de 47 reels llegan a 1.000; mediana de todos, 193; 29 por debajo de 250. Mejor: W49-25 «Tía Chuy», 2.649.
 - **YouTube:** mediana de unas 1.050 por vídeo; va mejor que Instagram.
 - **TikTok:** conectada el 26 dic (@align_finance); el primer vídeo sale esa noche.
+- **Facebook:** página «ALIGN by ADB», activa el 26 dic; el primer reel sale esa noche.
 - **Lo último:** W52-14 «canción de 1994» 729 (corto; repetir una vez con otro activo famoso) · W52-08 «0,5 % o 10.000 $» 241
   a las 14 h (sin veredicto) · W52-09 «12 días» 162 y W52-15 «jitomate» 178 (flojos).
 - **Compartidos:** 0 desde el 23 dic. El CTA «envíaselo a…» no los mueve.

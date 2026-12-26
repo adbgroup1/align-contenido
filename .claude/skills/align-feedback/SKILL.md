@@ -37,6 +37,8 @@ ninguna publicación con fecha pasada, responde «Sin publicaciones todavía» y
   `IGRE11`, `IGRE10`, `IGRE12`, `IGRE21` (compartidos) e `IGRE30` (% que se va). Tardan 1 o 2 días en salir.
 - **TikTok**, cuando haya vídeos: `TKPO02`, `TKPO05`, `TKPO07`, `TKPO08`, `TKPO09`, `TKPO10`, `TKPO13` y `TKPO15`; seguidores,
   `TKEV07`. Comprueba los nombres con `getAnalyticsAvailableMetrics`.
+- **Facebook** (reels): `FBRE02`, `FBRE05`, `FBRE06`, `FBRE10` (vistas), `FBRE11` (alcance), `FBRE07`, `FBRE08`, `FBRE09` y
+  `FBRE13` (tiempo medio visto).
 - **Cada red se juzga por separado.** Si un vídeo cumple en YouTube y no en Instagram, dilo: es una pista, no un empate.
 - **Cifras siempre reales.** Si Metricool no da un dato, di «sin dato» y busca
   otra métrica que lo sustituya. Nunca lo estimes.
@@ -48,7 +50,7 @@ Reescribe la sección «Estado» de `investigacion/EXPERIMENTOS.md`:
 0. **`investigacion/ERRORES.md`, lo primero:** apunta en el Diario cada publicación que a las 48 h no llegue a 250
    vistas en Instagram, con su fórmula y una causa concreta. A la segunda de la misma fórmula, pásala a «Bloqueado» con
    fecha. Arriba del Estado, siempre lo mismo: **cuántos de los 10 últimos llegan a 1.000 en Instagram** (la meta es todos), la
-   mediana y los flojos; **la mediana de YouTube frente al mes anterior**; TikTok, si ya publica; y seguidores y
+   mediana y los flojos; **la mediana de YouTube frente al mes anterior**; TikTok y Facebook; y seguidores y
    compartidos de la semana en cada red. **Cada vídeo corto (250–999) lleva una línea: qué le faltó para 1.000.** **La mediana se recalcula cada día; no hay «mediana fija».**
 1. **La mediana** de nuestras últimas 10 publicaciones por red (vistas, % que pasa de los 3 s, compartidos,
    guardados y seguidores).
