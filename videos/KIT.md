@@ -217,7 +217,7 @@ Un **estilo** es la piel entera del vídeo: fondo, tipografía, subtítulos, son
 | `collage` | `FondoCollage` (kraft con fibras y recortes de periódico), `LetrasRecortadas` (titular de nota de secuestro: fuente, fondo y giro por letra con semilla; `en` negativo = ya visible en el fotograma 0), `Recorte` (borde blanco de tijera + sombra dura; `entrada` caer/deslizar/pegar/ya, `cinta`, `papel`), `Cinta`, `TiraPapel` (ES el subtítulo: tira blanca en Space Grotesk que entra y se pega), `SelloCollage` (sello de goma con `sfx/sello.mp3`), `AvisoRecorte` (aviso legal en recorte de periódico), `useStop` (tiempo a 12 fps + temblor por recorte), `Periodico`, paleta `COLLAGE`, fuentes `FC` (DM Serif, Bebas, Archivo Black, Space Grotesk). Sonidos: `sfx/papel.mp3`, `sfx/sello.mp3` | tipos de personas, «nadie te lo dijo», opiniones con carácter, tono fanzine | `ninguno` (las `TiraPapel`) | W50-11 |
 | `blob` | lo de antes (`Personaje`, `Escenario`, `Rotulo`…) | fábulas con personaje | `karaoke` | W49-22 |
 
-**Objetos con cara** (`objetos.tsx`): `Tarjeta`, `Aguinaldo`, `Cochinito`, `Quincena`, `MamaMexicana` (chongo, aretes,
+**Objetos con cara** (`objetos.tsx`): `Tarjeta`, `Aguinaldo`, `Cochinito` (retirado: no usar en vídeos nuevos), `Quincena`, `MamaMexicana` (chongo, aretes,
 delantal que se quita con `delantal` 1→0 y `chancla` en la mano; la Bolsa en W50-05), `Chancla` (suelta, para lanzarla) y `Cara` (ponle cara a lo que
 sea). Props: `gesto` (feliz, coqueta, sorpresa, llora, enojo, triste, malvada, neutral) y `habla` (mueve la boca).
 Siempre el mismo diseño para el mismo personaje: son la serie.

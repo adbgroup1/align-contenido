@@ -49,7 +49,8 @@ Tesla–SpaceX, aprobado con 7,5, caduca el 31: solo si falla otro.
   7 días.
 - **H84 · Cifra gigante de algo famoso contra la que lo hace parecer una locura:** Marvel, 1.628. Quedan W53-02 y W53-01;
   después, medir.
-- **Personaje de familia con conflicto** (Tía Chuy, 2.649 y 1.657; la que organiza, 1.853): en neutro y con tope por serie.
+- **Personaje reconocible con conflicto de dinero** (2.649, 1.853 y 1.657): en neutro y con tope por serie. Vale el mecanismo,
+  **no la Tía Chuy**, que está retirada (Andrés, 26 dic): Alain u otro personaje.
 - **Dos personas, dos finales:** Ana y Pablo 1.209 · dos hermanas 1.242 · caso del gimnasio 1.409.
 - **Lista numerada para guardar** («4 fugas»): 1.470, con 8 guardados.
 

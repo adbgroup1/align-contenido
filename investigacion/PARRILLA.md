@@ -244,7 +244,7 @@ la canción que cobra sola), E-24 o E-30. E-31 también admite a Alain (el que p
 actualidad se cuentan con historia, personaje o una cifra que sorprende, no como noticiero. Todo en **español
 neutro**: «tasas de interés», dólares (US$) y la moneda del país con su equivalencia. Estructura de 8 piezas
 (`GUIA.md` «La estructura de todo reel»). ESCALAR: La Calcu + HUD de contador (H57, máx. 2 variaciones; ya van GTA VI y W52-05: **cerrada
-hasta medir**) y la plantilla Tía Chuy/«Nunca digas» (tope 2 por tanda, nunca dos días seguidos).
+hasta medir**) y la plantilla «Nunca digas», sin la Tía Chuy, que está retirada (tope 2 por tanda, nunca dos días seguidos).
 
 ## Esta semana
 

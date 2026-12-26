@@ -125,8 +125,9 @@ salen de una casilla pendiente:
 
 - **Contado como historia, conflicto o juego, nunca como clase.** La gracia sale de la situación y se ve en la animación.
   Nunca reírse de quien tiene poco dinero. Una comedia sin personaje conocido ni cifra es una fórmula bloqueada.
-- **Personajes de serie**, siempre con el mismo diseño, nombre y voz neutra: la Mamá, la Tía Chuy, el Primo Charly, la
-  Abuelita, el de la oficina, La Calcu y los objetos con cara (Tarjeta, Cochinito, Sueldo).
+- **El personaje de la marca es Alain animado.** **La Tía Chuy y el Cochinito ya no se usan** (Andrés, 26 dic: no le gustan).
+- **Otros personajes de serie**, siempre con el mismo diseño, nombre y voz neutra: la Mamá, el Primo Charly, la Abuelita, el
+  de la oficina, La Calcu, la Tarjeta y el Sueldo.
 - **Estilos** (la piel del vídeo) en `videos/src/estilos/`, manual en `videos/KIT.md` y catálogo en
   `investigacion/ESTILOS.md`. Si falta uno, Producción lo construye. El favorito de Andrés: **«construye desde cero»**, un
   objeto que se monta pieza a pieza en un plano fijo.
@@ -173,7 +174,7 @@ fuera) y 2 para explorar. Explorar más cuesta vídeos flojos, y la meta es que 
     hace desde el móvil.
   - **Los 3 carruseles fijados del perfil y las historias destacadas** (`videos/src/videos/PERFIL.tsx`) están hechos y **sin
     publicar**: salen solo cuando Andrés lo diga. Ningún agente los programa. En el
-    perfil no hay personajes: solo Alain en fotos reales, lo que hacemos y nuestro método.
+    perfil solo sale Alain (fotos reales y personaje animado), con lo que hacemos y nuestro método.
 - **YouTube @ALIGNbyADB:** Shorts, con título propio de 70 caracteres como máximo.
 - **TikTok @align_finance:** conectada por Andrés el 26 dic. Va en todos los reels. Si Metricool (`getBrandSettings` →
   `tiktokData`) muestra otra cuenta, no se publica en ella y se avisa.

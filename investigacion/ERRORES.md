@@ -34,7 +34,7 @@ todo el rato los mismos errores».*
 |---|---|
 | **Cifra gigante de algo que todos conocen, contra otra que la hace parecer una locura** | Marvel 1.628 · GTA VI 1.310 · canción de 1994, 729 |
 | **El que mira tiene que elegir o calcular, y se equivoca** | 1.000 dólares para todos 1.405 · bajó 50 %, subió 50 %, 658 |
-| **Personaje reconocible con un conflicto de dinero en la primera frase** | Tía Chuy 2.649 y 1.657 · la que organiza, 1.853 |
+| **Personaje reconocible con un conflicto de dinero en la primera frase** | Tía Chuy 2.649 y 1.657 (personaje retirado; vale el mecanismo) · la que organiza, 1.853 |
 | **Dos personas, la misma situación, dos finales** | Ana y Pablo 1.209 · dos hermanas y el dólar 1.242 |
 
 **Pista sobre el porqué (no es una prueba):** desde el 7 dic, los flojos pierden en los 3 primeros segundos casi
