@@ -4,13 +4,13 @@
 Creado el 26 dic 2026. Andrés: «no puede ser que la gran mayoría de los vídeos no pasen de 150 vistas… que no sean
 todo el rato los mismos errores».*
 
-**Dónde estamos (Instagram, 47 reels del 16 nov al 26 dic):** 29 no llegan a 250 vistas y 13 no pasan de 150. Mediana
-193; la de los 18 publicados desde el 17 dic, 174,5. Solo 11 pasan de 1.000. **La «mediana fija 255» del tablero ya no
-es real: hay que recalcularla cada día.**
+**La meta (Andrés, 26 dic): ningún vídeo por debajo de 1.000 vistas en Instagram.** Hoy llegan 11 de 47; 29 no pasan de 250.
 
 ## La regla
 
 - **Flojo** = menos de 250 vistas en Instagram a las 48 h. Resultados lo apunta aquí ese día, con una causa concreta.
+- **Corto** = de 250 a 999. También es un fallo: Resultados escribe qué le faltó, y solo se repite si cambia el gancho o el
+  mecanismo.
 - **Dos flojos de la misma fórmula (asunto + manera de contarlo) = fórmula BLOQUEADA 30 días.** Nadie la encarga,
   la escribe ni la aprueba. «REPETIR» no vale para una fórmula bloqueada.
 - Un solo flojo se puede reintentar **una vez**, si se escribe qué cambia en el gancho y por qué.

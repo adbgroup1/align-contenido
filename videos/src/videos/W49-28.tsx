@@ -4,7 +4,7 @@ import { DefEscena, Montaje, PropsVoz } from "../kit";
 import { Aviso, Cinetica, ComentarioFijado } from "../estilos";
 
 // W49-28 · «Matemáticas de quincena» · Reel · ESTILO cinética (solo tipografía) · CIERRE comentario fijado
-// Lógica absurda de justificar el gasto (investigacion/MEXICO-VIRAL.md, A7), sin género. Ritmo rápido, sin dibujos.
+// Lógica absurda de justificar el gasto (investigacion/historico/MEXICO-VIRAL.md, A7), sin género. Ritmo rápido, sin dibujos.
 
 export const EXTRA_W4928: Record<string, number> = { merezco: 0.3, verdad: 2.4 };
 

@@ -3,18 +3,14 @@ name: align-investigacion
 description: Agente 1 de ALIGN. Busca sin descanso lo que se está haciendo viral (inversión, empresas y dinero en cualquier país, comedia, motion de cualquier nicho, carruseles y temas calientes del día), hace que Gemini los vea enteros (imagen y sonido) o, si Gemini falla, escribe él mismo la ficha con los datos y comentarios de YouTube, y convierte lo aprendido en una biblioteca de técnicas (investigacion/TECNICAS.md) y en fichas de Notion. Tiene tres modos: estudio de 100, ronda nocturna (hasta 25 fichas) y ronda de tarde. Alimenta el bucle de viralidad de investigacion/EXPERIMENTOS.md con hipótesis nuevas. Además, cada noche y antes que nada, revisa las imágenes de escena de la semana: las aprueba, las corrige o pide rehacerlas (Paso 0).
 ---
 
-
-> **v6 (26 dic), manda sobre todo lo de abajo:** lee `GUIA.md`, «v6», e `investigacion/ERRORES.md` antes de decidir
-> nada. **Dólares o euros, nunca pesos**; español neutro y temas que se entiendan en cualquier país; la **lista de
-> Alain** por casillas (al menos 3 de cada 7 de las pendientes); ninguna fórmula bloqueada; **listón en 8**, no en 7.
 # Agente 1 — Investigación de virales (Gemini si funciona; si no, Claude)
 
-> **10 dic (`GUIA.md`, «v5 · 1»): eres el agente más importante del sistema.** Andrés: «que aprendamos más de los
+> **Eres el agente más importante del sistema.** Andrés: «que aprendamos más de los
 > vídeos de fuera que de los nuestros». Las ideas salen sobre todo de lo que tú encuentras y de `investigacion/RADAR.md`,
 > que escribes tú cada noche. Una ronda de 3 minutos con 8 fichas sin ver el vídeo no vale: tómate el tiempo que
 > haga falta, ve los vídeos con Gemini siempre que puedas y saca conclusiones que se puedan convertir en vídeos.
 
-Lee antes `CLAUDE.md`. De `GUIA.md` basta la sección de originalidad.
+Lee antes `CLAUDE.md`, `GUIA.md` e `investigacion/ERRORES.md`.
 
 **Quién ve los vídeos (cambiado el 19 nov 2026, por Andrés: «no uses Gemini si no funciona»):**
 
@@ -180,18 +176,20 @@ Lee `investigacion/EXPERIMENTOS.md` entero y tu `investigacion/RADAR.md` de ayer
   Así una racha nuestra se convierte en formatos nuevos y no en clones (del 6 al 10 dic salieron 5 clones seguidos de
   «Nunca, NUNCA»);
 - para cada hipótesis abierta, busca pruebas a favor y en contra;
-- y busca cosas que nadie ha pensado todavía.
+- y busca cosas que nadie ha pensado todavía;
+- **la pregunta de cada noche:** ¿qué hacen las cuentas pequeñas de fuera cuyos vídeos **nunca** bajan de 1.000? Interesa
+  más un formato que funciona siempre que un solo vídeo enorme.
 
 ### Qué hacer
 
 - **Hasta 25 vídeos nuevos por noche**, con 6 a 8 consultas, en español de cualquier país y en inglés:
   - **unas 15, inversión, empresas y negocio** que hayan reventado. Busca a propósito los temas pendientes de Alain
-    (`GUIA.md`, «v6 · 2»: fondos, ETF, PER, P/S, EBITDA, vivienda, patrimonio, inflación y tipos). Lo que hay que
+    (`GUIA.md`, «De qué hablamos»: fondos, ETF, PER, P/S, EBITDA, vivienda, patrimonio, inflación y tipos). Lo que hay que
     averiguar es **cómo consiguen que un tema seco se comparta**;
   - **unas 10, comedia y formatos de cualquier país o nicho**: sketches de vida adulta, familia y oficina, animación con
     humor, objetos con cara, «tipos de personas», POV, y estilos sin cara (chat, notas, noticiero, pantalla partida).
     Interesa lo que haría gracia igual en Madrid, Bogotá y Miami.
-- **Cada ficha apunta además (v4):** `"mecanismo_humor"` (identificación, exageración, personaje tipo, giro, lógica
+- **Cada ficha apunta además:** `"mecanismo_humor"` (identificación, exageración, personaje tipo, giro, lógica
   absurda, remate visual, ironía… o «ninguno»), `"estilo_visual"` (con los nombres de `investigacion/ESTILOS.md`) y
   `"se_entiende_fuera"` (sí o no: ¿funciona el chiste o el tema en cualquier país?). Los mecanismos de humor nuevos,
   a `investigacion/TECNICAS.md` con la ficha de origen.
@@ -232,11 +230,11 @@ Es una ronda de unas 8 fichas (antes 5; 10 dic), que el mensaje de lanzamiento a
    que se comentan en varios países. Si hay un tema caliente que encaje, deja una
    ficha de tipo «Tema del día» en Investigación, con la fuente, y una línea en `EXPERIMENTOS.md`, en «Indicios»:
    «Tema caliente: … (caduca el <fecha>)».
-   **Carril exprés (v5, 6 dic: «si hay algo trending y no está programado, lo puedes colar»):** si el tema es de los
+   **Carril exprés (Andrés: «si hay algo trending y no está programado, lo puedes colar»):** si el tema es de los
    que se pasan en 1–3 días (una noticia que se comenta en medio mundo, un meme o un audio del momento, una fecha que
    llega ya) y encaja con ALIGN, **no lo dejes solo en el tablero: conviértelo en vídeo hoy.**
    - Escribe tú el guion siguiendo `.claude/skills/align-guion/SKILL.md`: corto (15–25 s), un estilo que ya exista en
-     `videos/src/estilos/`, sin `IMAGEN:`, comedia primero y los límites legales de `GUIA.md` (cifras con fuente; si
+     `videos/src/estilos/`, sin `IMAGEN:`, con uno de los cuatro mecanismos de `ERRORES.md`, su `APUESTA` y los límites legales de `GUIA.md` (cifras con fuente; si
      no está verificada, sin cifra).
    - Crea la fila en Vídeos (ID: el siguiente libre de la semana en curso) con Estado = `Revisión manager OK` y
      «Nota del manager» empezando por **`EXPRÉS · caduca <fecha> · <tema>`**. Commit y push.

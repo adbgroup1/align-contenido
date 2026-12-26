@@ -48,7 +48,8 @@ export const entrada = (t: number, desde: number, dur = 0.35) => {
   return k === 0 ? 0 : 1 - (1 - k) ** 3 + Math.sin(k * Math.PI) * 0.08;
 };
 
-/** Pesos mexicanos: 12500 → «$12,500» (con decimales opcional). */
+/** Dinero en dólares: 12500 → «$12,500» (con decimales opcional). `pesos` es su nombre antiguo: solo lo usan vídeos viejos. */
+export const dolares = (n: number, dec = false) => pesos(n, dec);
 export const pesos = (n: number, dec = false) => {
   const s = Math.abs(n)
     .toFixed(dec ? 2 : 0)

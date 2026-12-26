@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// CONTROL OBLIGATORIO (26 dic, v6). Este SÍ frena: sale con código 2 y no se genera la voz ni se renderiza.
+// CONTROL OBLIGATORIO (26 dic). Este SÍ frena: sale con código 2 y no se genera la voz ni se renderiza.
 // Andrés, 26 dic: «ponlo todo en euros o dólares y déjate de los pesos, que sea más general» y «que no sean todo el
 // rato los mismos errores». La regla ya estaba escrita y no se cumplía: por eso ahora la comprueba un script.
 //
@@ -14,7 +14,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
 const PROHIBIDO = [
-  [/\bpesos\b|\bMXN\b|MX\$|\bun peso\b/i, "pesos: usa dólares o euros (convierte el dato, con su fecha)"],
+  [/\bpesos\b|\bMXN\b|MX\$|\bun peso\b/i, "pesos: usa dólares o euros (convierte el dato, con su fecha; si es la función pesos() del código, usa dolares())"],
   [/\b(INEGI|Banxico|CONDUSEF|CONSAR|CNBV|SAT|Afore|CETES|Conasami|Oxxo)\b/i, "referencia que solo se entiende en México"],
   [/\bBuen Fin\b|\bjitomates?\b|\bgod[ií]n(ez)?\b/i, "referencia que solo se entiende en México"],
   [/no manches|\bla neta\b|¿neta|\bchamba\b|un buen de lana|\bqué oso\b|\bcarnal\b|\bguay\b|\bvosotros\b/i, "jerga de un solo país"],

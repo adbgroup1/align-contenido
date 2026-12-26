@@ -1,5 +1,5 @@
 // OBJETOS CON CARA: el reparto de las series (telenovela, noticiero, juicio, entrevista a un objeto…).
-// Un objeto con cara se lee como un rostro y el conflicto se entiende en un segundo (investigacion/MEXICO-VIRAL.md,
+// Un objeto con cara se lee como un rostro y el conflicto se entiende en un segundo (investigacion/historico/MEXICO-VIRAL.md,
 // A5). Siempre el mismo diseño para cada personaje: así la gente los reconoce de un vídeo a otro.
 //   La Tarjeta (villana seductora) · El Aguinaldo (billete galán e ingenuo) · El Cochinito (alcancía dramática)
 //   · La Quincena (bolsa de dinero, celebridad que se va en 2 días)

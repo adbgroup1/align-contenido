@@ -1,35 +1,14 @@
 #!/usr/bin/env node
-// REGISTRO DE VARIEDAD. v5 (6 dic, Andrés: «quita todas las reglas, tienen vía libre»): YA NO FRENA NADA.
-// Apunta cada vídeo en registro.json para que Resultados cruce estilo/cierre/materia/CTA con las cifras, y AVISA si
-// algo se repite. Sale siempre con código 0. Lo de abajo es la historia de las reglas, que ahora son solo avisos.
+// REGISTRO DE VARIEDAD. NO FRENA: apunta cada vídeo en registro.json, para que Resultados cruce estilo, cierre, materia y CTA
+// con las cifras, y AVISA si algo se repite. Sale siempre con código 0. El que frena es control.mjs.
 //
-// CONTROL DE VARIEDAD (27 nov). Andrés: «los vídeos son todos iguales… siempre el formato y la manera es la misma,
-// y pones la misma pantalla de CTA». Este script lo impide con datos, no con buenas intenciones.
+//   node scripts/variedad.mjs W53-07 --estilo chat --formato historia --cierre remate --pista lay-back.mp3 \
+//        --materia inversion|finanzas|vida --leccion si|no --cta si|no
+//   node scripts/variedad.mjs --ver   → los últimos 10 y el reparto de estilos, cierres y materias.
 //
-//   node scripts/variedad.mjs W49-31 --estilo chat --formato historia --cierre remate --pista lay-back.mp3 --tema general
-//      → comprueba contra los últimos vídeos de registro.json y, si pasa, lo apunta. Si no pasa, sale con código 2
-//        y dice qué cambiar. Producción lo ejecuta ANTES de renderizar; el manager, al aprobar guiones.
-//   node scripts/variedad.mjs --ver   → enseña los últimos 10 y el reparto de estilos, cierres y temas.
-//
-// Reglas (se pueden cambiar aquí si los datos lo piden; apúntalo en investigacion/EXPERIMENTOS.md):
-//   (28 nov) Las reglas de repetición de estilo, cierre y pista NO se aplican a lo que está en escala.json (lo que
-//   Resultados ha marcado ESCALAR): lo que funciona se repite todo lo que haga falta; lo que no tiene datos, rota.
-//   La tarjeta de CTA (como mucho 2 de cada 7) y las cuotas de tema, materia, lección y CTA son de Andrés y se aplican
-//   siempre.
-//   · el estilo no se repite en ninguno de los 2 vídeos anteriores (salvo --escalar, para escalar a propósito);
-//   · en los últimos 7, como mucho 2 del mismo estilo;
-//   · el cierre no se repite en el vídeo anterior, y la tarjeta (cierre «tarjeta») como mucho 2 de cada 7;
-//   · la pista de música no se repite en los 2 anteriores;
-//   · (26 dic, v6) el tema es siempre «general»: se retiró la cuota de «mexico».
-//   (28 nov, Andrés: «haz más vídeos de inversión… que no siempre tenga que ser todo de aprender… prueba que algún
-//    vídeo no tenga la pantalla de los CTA»). Cuentan solo los vídeos que ya llevan el campo (desde el 28 nov):
-//   · --materia inversion|finanzas|vida: de cada 10, al menos 3 de inversión (bolsa, interés compuesto, bonos,
-//     fondos indexados, ETF, riesgo, inflación…) y como mucho 6 de finanzas del día a día;
-//   · --leccion si|no: de cada 7, al menos 2 sin lección (comedia pura de la vida con dinero, sin enseñar nada);
-//   · --cta si|no: «no» = ni tarjeta, ni personaje que lo pida, ni «síguenos»; solo el aviso legal. De cada 7, al
-//     menos 2 sin ningún CTA (hipótesis H26);
-//   · --formato se apunta pero NO se frena (28 nov, Andrés: «el formato se puede repetir; eso depende de la
-//     retroalimentación y de los agentes que analizan»): lo decide Resultados con EXPERIMENTOS.md.
+// Avisa si: el estilo está en uno de los 2 anteriores o ya van 2 en 7; el cierre es el del vídeo anterior; hay más de 2
+// tarjetas de CTA en 7; la pista sonó en los 2 anteriores; o de los últimos 7 menos de 3 son de inversión o más de 2 de finanzas
+// del día a día (reparto de Alain, GUIA.md). Lo que está en escala.json (ESCALAR) se puede repetir sin aviso.
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
@@ -73,18 +52,14 @@ if (!libre.estilo && ult(6).filter((v) => v.estilo === nuevo.estilo).length >= 2
 if (!libre.cierre && ult(1).some((v) => v.cierre === nuevo.cierre)) fallos.push(`El cierre «${nuevo.cierre}» es el mismo que el del vídeo anterior.`);
 if (nuevo.cierre === "tarjeta" && ult(6).filter((v) => v.cierre === "tarjeta").length >= 2) fallos.push("Ya hay 2 tarjetas de CTA en los últimos 7: cierra con remate, bucle, personaje, pregunta o comentario.");
 if (nuevo.pista !== "ninguna" && !libre.pista && ult(2).some((v) => v.pista === nuevo.pista)) fallos.push(`La pista «${nuevo.pista}» sonó en uno de los 2 anteriores.`);
-if (nuevo.tema !== "general") fallos.push("El tema tiene que ser «general» (v6): nada que solo se entienda en un país.");
-const conCampo = (n) => [...previos.filter((v) => v.materia).slice(-(n - 1)), nuevo]; // reglas del 28 nov
-const d = conCampo(10), s7 = conCampo(7);
-if (d.length >= 4 && d.filter((v) => v.materia === "inversion").length < Math.floor((3 * d.length) / 10))
-  fallos.push(`De los últimos ${d.length} solo ${d.filter((v) => v.materia === "inversion").length} son de inversión (mínimo 3 de cada 10): este debería ser de inversión.`);
-if (d.length >= 10 && d.filter((v) => v.materia === "finanzas").length > 6) fallos.push("Más de 6 de finanzas del día a día en los últimos 10: haz uno de inversión o de vida.");
-if (s7.length >= 4 && s7.filter((v) => v.leccion === "no").length < Math.floor((2 * s7.length) / 7))
-  fallos.push("Faltan vídeos sin lección (mínimo 2 de cada 7): este debería ser comedia pura, sin enseñar nada.");
-if (s7.length >= 4 && s7.filter((v) => v.cta === "no").length < Math.floor((2 * s7.length) / 7))
-  fallos.push("Faltan vídeos sin ningún CTA (mínimo 2 de cada 7, H26): quita la tarjeta y que nadie lo pida; solo el aviso legal.");
+if (nuevo.tema !== "general") fallos.push("El tema tiene que ser «general»: nada que solo se entienda en un país.");
+const conCampo = (n) => [...previos.filter((v) => v.materia).slice(-(n - 1)), nuevo];
+const s7 = conCampo(7);
+const de = (m) => s7.filter((v) => v.materia === m).length;
+if (s7.length >= 7 && de("inversion") < 3) fallos.push(`Solo ${de("inversion")} de los últimos 7 son de inversión (el reparto de Alain pide unos 4).`);
+if (s7.length >= 7 && de("finanzas") > 2) fallos.push("Más de 2 de finanzas del día a día en los últimos 7: haz uno de inversión o de actualidad.");
 
-if (fallos.length) console.warn(`Avisos de variedad para ${id} (v5: no frenan; decide tú si repetir a propósito):\n- ${fallos.join("\n- ")}`);
+if (fallos.length) console.warn(`Avisos de variedad para ${id} (no frenan; decide tú si repetir a propósito):\n- ${fallos.join("\n- ")}`);
 reg.videos = [...previos, nuevo];
 writeFileSync(RUTA, JSON.stringify(reg, null, 1) + "\n");
 console.log(`✓ ${id} apuntado (${nuevo.estilo} · ${nuevo.cierre} · ${nuevo.pista} · ${nuevo.tema}). Apuntado en ${RUTA}.`);

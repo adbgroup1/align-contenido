@@ -5,22 +5,16 @@ desaparece al terminar.
 
 ## Qué es ALIGN
 
-- Marca de finanzas personales de Alain De La Bastide.
-- **Público:** hispanohablantes de 22 a 40 años sin formación financiera, de cualquier país. Español latino neutro, voz
-  neutra, **siempre en dólares o euros, nunca en pesos** (v6), y temas que se entiendan en todas partes.
-- **De qué hablamos (11 dic):** el **Director de temas** (`align-temas`, cada día) encarga el tema de cada vídeo en
-  `investigacion/PARRILLA.md`: actualidad del mundo, inversión, empresas y famosos, cruzados con el dinero. Reparto
-  de Alain: ~60 % inversión, ~20 % macro y noticias, ~20 % finanzas personales. Ideas y el guionista escriben sobre el encargo.
-- **Publicamos uno al día** (reel o carrusel; el segundo, solo si es EXPRÉS o variación de algo que despega; v6), animado (Remotion), en Instagram
-  (@align_finanzas) y YouTube Shorts (@ALIGNbyADB). TikTok está conectado, pero no se publica ahí hasta que Andrés
-  lo active.
-- **La misión: ser muy virales lo antes posible** (Andrés, 24 nov 2026). **Desde el 6 dic (v5), autonomía total:** Andrés ya no
-  aprueba vídeos; los agentes deciden qué, cuánto y cuándo se publica, con el bucle de
-  `investigacion/EXPERIMENTOS.md`. Lo único fijo son los límites legales y «Qué no hacer» de `GUIA.md`.
-- El embudo irá al curso de finanzas, pero todavía no está completo: el curso, la llamada y la landing **no se
-  mencionan** y no se tocan (lo lleva Andrés).
-- **Antes de trabajar, lee `GUIA.md`, «v6»** (26 dic, manda sobre el resto), los límites legales y
-  **`investigacion/ERRORES.md`**: lo que ya ha fallado no se repite.
+- Marca de finanzas personales e inversión de Alain De La Bastide. Vídeos animados (Remotion) para cualquier hispanohablante
+  de 22 a 40 años, en español neutro y en dólares o euros.
+- **Metas (Andrés, 26 dic 2026):** ningún vídeo por debajo de **1.000 vistas en Instagram**, seguir creciendo en **YouTube** y
+  activar **TikTok**.
+- **Uno al día** en Instagram (@align_finanzas) y YouTube (@ALIGNbyADB). TikTok (@align_finanzas), en cuanto Metricool tenga
+  conectada esa cuenta.
+- **Los agentes deciden todo;** Andrés no aprueba vídeos.
+- **`GUIA.md` es la única guía y se lee entera** antes de trabajar, junto con **`investigacion/ERRORES.md`**. Si una skill o un
+  mensaje viejo la contradice, manda la guía. **Cuando cambie una regla, se corrige en su sitio y se borra la vieja:** nada de
+  añadir otra versión encima.
 
 ## Dónde está cada cosa
 
@@ -45,15 +39,13 @@ desaparece al terminar.
   son una ficha más de la bolsa. Instagram y TikTok no se abren desde la nube: esas ideas quedan
   «Sin ver» (ficha con `"visto": false`), se avisa a Andrés y se ven después en el Mac con la skill
   `align-ver-ideas` («mira las ideas»). **Toda idea de Andrés se ve de una forma u otra** (Andrés, 25 nov).
-- **«Estado»** recorre (v5, 6 dic): `Idea → Guion → Revisión manager OK → Renderizado → Aprobado →
+- **«Estado»** recorre: `Idea → Guion → Revisión manager OK → Renderizado → Aprobado →
   Programado → Publicado → Analizado`, más `Devuelto`, `Cambios pedidos` y `Descartado`. **Producción pone
-  `Aprobado`** cuando la pieza pasa su control de calidad (nota ≥ 8). `Tu revisión` ya no se usa: lo que quede ahí
-  de antes cuenta como `Aprobado`.
+  `Aprobado`** cuando la pieza pasa su control de calidad (nota ≥ 8). `Tu revisión` ya no se usa.
 - **Si Andrés veta un vídeo hablando con una sesión de Claude**, esa sesión pone «Tu decisión» = `Descartar` (o
   `Cambios` con «Tus comentarios»). Solo con una orden explícita suya.
 - **«Tu decisión» y «Tus comentarios» los rellena Andrés.** Nunca los cambies tú, salvo para vaciarlos
-  después de aplicar unos cambios. Desde el 6 dic ya no hace falta que los rellene: solo son su veto (si pone
-  «Descartar» o «Cambios», se respeta).
+  después de aplicar unos cambios. Solo son su veto: si pone «Descartar» o «Cambios», se respeta.
 
 ### Metricool (conector «Metricool»)
 
@@ -61,7 +53,7 @@ desaparece al terminar.
 |---|---|
 | Marca | ALIGN |
 | `blogId` | `5900765` |
-| Zona horaria | `Europe/Madrid` en la marca; publicaciones en `America/Mexico_City`; hora de partida 13:30 de México (20:30 de España), **libre desde el 6 dic** (la decide el bucle) |
+| Zona horaria | `Europe/Madrid` en la marca; publicaciones en `America/Mexico_City`; hora de partida 13:30 de México (20:30 de España); la decide el bucle |
 
 ### Repositorio
 
@@ -70,12 +62,12 @@ desaparece al terminar.
 | `videos/` | Proyecto Remotion (plantilla de estilo en `src/brand.ts` y `src/Scenes.tsx`) |
 | `media/<semana>/<ID>.mp4` y `.jpg` | Vídeos renderizados y miniaturas |
 | `media/<semana>/<ID>/01.jpg`, `02.jpg`… | Láminas de un carrusel (1080×1350) |
-| `investigacion/EXPERIMENTOS.md` | **El tablero del bucle de viralidad:** hipótesis, qué vídeo las prueba, resultados y veredicto. Lo leen todos |
+| `investigacion/EXPERIMENTOS.md` | **El tablero del bucle:** estado, calendario, hipótesis y veredictos. Lo leen todos. Lo viejo, en `investigacion/historico/` (no se lee en cada ejecución) |
 | `videos/voces.json` | La voz principal y las voces en prueba (IDs de ElevenLabs; no son secretos) |
 | `semanas/<semana>/` | Ideas, hooks y notas del manager |
 | `.claude/skills/` | Las instrucciones de cada agente |
 | `informes/AAAA-MM-DD.md` | Informe del workflow cada 2 días (lo escribe el Parte del manager; repo público: sin datos personales) |
-| `buzon/` | Mensajes de Andrés desde Jarvis y respuestas de los agentes (repo público: sin datos personales) |
+| `buzon/` | Mensajes de Andrés desde Jarvis y respuestas de los agentes (repo público: sin datos personales). Los ya atendidos, en `buzon/historico/` |
 
 - **URL pública de un vídeo:**
   `https://raw.githubusercontent.com/adbgroup1/align-contenido/main/media/<semana>/<ID>.mp4`.

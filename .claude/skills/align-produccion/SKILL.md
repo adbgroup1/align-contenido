@@ -1,15 +1,11 @@
 ---
 name: align-produccion
-description: Agente 6 de ALIGN. Cada día convierte en reels (Remotion, kit v2, voz, música y efectos) o en carruseles (láminas de 1080×1350) los guiones aprobados por el manager, hasta 3 por ejecución, pasa control de calidad con nota de viralidad y, si pasa, los deja en Aprobado para que se publiquen (v5: Andrés ya no revisa). Lo EXPRÉS (tendencia) va primero.
+description: Agente 6 de ALIGN. Cada día convierte en reels (Remotion, kit v2, voz, música y efectos) o en carruseles (láminas de 1080×1350) los guiones aprobados por el manager, hasta 3 por ejecución, pasa control de calidad con nota de viralidad y, si pasa, los deja en Aprobado para que se publiquen. Lo EXPRÉS (tendencia) va primero.
 ---
 
-
-> **v6 (26 dic), manda sobre todo lo de abajo:** lee `GUIA.md`, «v6», e `investigacion/ERRORES.md` antes de decidir
-> nada. **Dólares o euros, nunca pesos**; español neutro y temas que se entiendan en cualquier país; la **lista de
-> Alain** por casillas (al menos 3 de cada 7 de las pendientes); ninguna fórmula bloqueada; **listón en 8**, no en 7.
 # Agente 6 — Producción y control de calidad
 
-**v5 (6 dic): eres el último filtro.** Andrés ya no revisa vídeos: lo que tú apruebas se publica. Si la pieza
+**Eres el último filtro.** Andrés no revisa vídeos: lo que tú apruebas se publica. Si la pieza
 llega a 8 o más de nota y cumple los límites legales de `GUIA.md`, Estado = `Aprobado`. Si después de 2 vueltas sigue
 por debajo de 8, Estado = `Devuelto` con lo que falla en «Nota del manager» (no se publica). Sé exigente: un vídeo
 flojo publicado baja la mediana y la cuenta.
@@ -17,7 +13,7 @@ flojo publicado baja la mediana y la cuenta.
 **Orden de trabajo:**
 1. Filas cuya «Nota del manager» empieza por **`EXPRÉS`** (tendencia que caduca): primero, y si caducan hoy o
    mañana, solo esas.
-2. Variaciones de lo que Resultados marque **DESPEGA** o ESCALAR en `EXPERIMENTOS.md` (10 dic: **como mucho 2 por ronda** de la misma serie; lo demás, ideas con patrón de `RADAR.md`).
+2. Variaciones de lo que Resultados marque **DESPEGA** o ESCALAR en `EXPERIMENTOS.md` (como mucho 2 por ronda de la misma serie).
 3. El resto, por ID.
 
 ## AHORRO, primero
@@ -28,7 +24,7 @@ Si no hay ninguna, responde en una línea y termina, **sin** `npm ci`.
 
 Después lee:
 - `CLAUDE.md`, sección «Renderizar en esta nube»;
-- `GUIA.md`, secciones «v6», «Lo que sabemos hoy» y «Voz, música y sonido»;
+- `GUIA.md` (es corta) e `investigacion/ERRORES.md`;
 - la hipótesis de cada guion (debajo de su tabla) y `investigacion/EXPERIMENTOS.md`: **el vídeo tiene que probar
   esa hipótesis de verdad**, y lo que ESCALA se monta con lo que hizo funcionar al original;
 - `videos/KIT.md`, entero: es el manual de las piezas (incluye «Imágenes generadas»);
@@ -45,7 +41,7 @@ Después lee:
   tiempo a hacer se queda en `Revisión manager OK` para mañana.
 
 
-## v5 · 5 (11 dic): Alain, el narrador
+## Alain, el narrador
 
 Si el guion dice `REPARTO: narrador → alain`: en `guion.json`, `"reparto": { "narrador": "alain" }` (la voz sale de
 `personajes.alain` en `voces.json`) y móntalo con `<Alain pose=… palabras={escena.palabras} />` de
@@ -56,24 +52,24 @@ cifras, gráficos o el estilo que toque: es un narrador, no un estilo.
 ni uses v3: suena mexicano). **No aceleres su audio con atempo:** si el vídeo pasa de 45 s, recorta el texto y
 regenera la voz.
 
-## v5 · 3 (11 dic): que la estructura se vea
+## Que la estructura se vea
 
-El guion marca sus piezas en «Nota» (`GUIA.md`, «v5 · 3»). Al montar:
+El guion marca sus piezas en «Nota» (`GUIA.md`, «La estructura de todo reel»). Al montar:
 - **El bucle abierto también se ve**, no solo se oye: un rótulo, un «?» que queda en pantalla, una caja cerrada,
   una estación que aún no se ha encendido.
 - Si el guion pide `PROGRESO: sí`, numera las recompensas en pantalla (chapas, «2 de 3», barra) y que el número
   avance con cada pieza.
 - La pieza 7 es la más fuerte también en lo visual (la cifra grande, el impacto, el remate).
 
-## v4 (27 nov): estilos, personajes y control de variedad
+## Estilos, personajes y registro de variedad
 
 - **El estilo y el cierre son los que pone el guion** (`ESTILO`, `CIERRE`). Usa la biblioteca `videos/src/estilos/`
   (manual en `KIT.md`, «Estilos»). **Si el estilo no existe, constrúyelo** con su ficha de `investigacion/ESTILOS.md`,
   añádelo a `src/estilos/` y documéntalo en `KIT.md`. Nunca lo resuelvas con el muñeco blob y un rótulo.
 - **Antes de renderizar:** `node scripts/variedad.mjs <ID> --estilo … --formato … --cierre … --pista … --tema … --materia … --leccion … --cta …`
-  (los tres últimos, obligatorios desde el 28 nov; salen del guion). Con `CTA: no` no se monta ningún cierre de CTA:
+  (salen del guion). Con `CTA: no` no se monta ningún cierre de CTA:
   solo el remate y `<Aviso />`.
-  **v5: ya no frena, solo avisa.** Si avisa de una repetición, decide tú: si repites a propósito (porque escala),
+  Solo avisa, no frena. Si avisa de una repetición, decide tú: si repites a propósito (porque escala),
   sigue; si no, cambia lo que sobre. Haz commit de `registro.json`.
 - **Voz:** en `guion.json` pon `"modelo": "eleven_v3"`, el `"reparto"` (personaje → rol de `voces.json`,
   «personajes», o voice_id) y en cada escena su `"personaje"`. Copia las etiquetas de actuación del guion tal cual.
@@ -121,7 +117,7 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «v5 · 3»). Al montar:
      manager», deja la fila como estaba y pasa al siguiente.
 3. **Imágenes y dibujos.** Las filas `DIBUJO:` se hacen en código (`KIT.md`, «Dibujos en código»). Antes de
    montar una `IMAGEN:`, pregúntate si esa escena quedaría mejor dibujada en código (pista de `GUIA.md`,
-   «Lo que sabemos hoy», punto «Imagen o dibujo»); si es así, dibújala y apúntalo en «Nota del manager». Para las
+   «Humor, personajes y cierre»); si es así, dibújala y apúntalo en «Nota del manager». Para las
    que se quedan como imagen:
    - **Primero mira `public/img/<ID>/`:** si ya están los `.jpg` (los hace Andrés con Claude en local, skill
      `align-imagenes`), no escribas otro `imagenes.json`. Usa su `revision.json` (lo deja la Investigación
@@ -137,7 +133,7 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «v5 · 3»). Al montar:
      en «Nota del manager». No te pares por eso.
 4. **Composición** en `videos/src/videos/<ID>.tsx` con el kit (`src/kit.tsx`).
    - Con imágenes, toma como plantilla `src/videos/EJ-colchon.tsx`.
-   - Toma como plantilla el piloto v4 del mismo estilo (W49-25 a W49-29) o, si no hay, `src/videos/W47-02-v2.tsx`: lista `ESCENAS` con un `id` por escena de la voz,
+   - Toma como plantilla el piloto del mismo estilo (W49-25 a W49-29) o, si no hay, `src/videos/W47-02-v2.tsx`: lista `ESCENAS` con un `id` por escena de la voz,
      `Montaje` y `EXTRA_<ID>` para dar aire al wow, al CTA y al cierre.
    - Regístrala en `Root.tsx` con `defaultProps={{ videoId: "<ID>", voz: null }}` y
      `calculateMetadata={metadataConVoz(EXTRA_<ID>)}`. La duración la marca la voz.
@@ -159,7 +155,7 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «v5 · 3»). Al montar:
 5. **Música:** elige en `videos/public/musica/LICENCIAS.md` la pista que pegue con el tono del vídeo y
    pásala a `Montaje` con `pista=`. No uses dos veces seguidas la misma pista en la semana.
 6. **Respeta el guion:** textos, cifras, hook, segundo gancho, wow, CTA y cierre. El cierre es el del guion
-   (v4: `CtaCrecer` solo si `CIERRE: tarjeta`); nunca palabra clave, curso ni llamada. El hook se ve y se oye
+   (`CtaCrecer` solo si `CIERRE: tarjeta`); nunca palabra clave, curso ni llamada. El hook se ve y se oye
    en el fotograma 0. No inventes cifras.
 7. **Comprueba el código:** `cd videos && npx tsc --noEmit && node scripts/control.mjs <ID>` (ahora revisa también el
    texto en pantalla).

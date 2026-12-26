@@ -191,7 +191,7 @@ tarro sale igual en todas), con los mismos textos de `imagenes.json`.
   `ffmpeg -i x.png -q:v 3 x.jpg` (en Mac: `sips -s format jpeg x.png --out x.jpg`).
 - El script verá que ya existen y no las rehará.
 
-## Estilos (v4, 27 nov): que ningún vídeo se parezca al anterior
+## Estilos: que ningún vídeo se parezca al anterior
 
 Un **estilo** es la piel entera del vídeo: fondo, tipografía, subtítulos, sonido y forma de cerrar. Están en
 `src/estilos/` (se importan desde `"../estilos"`). Catálogo y fichas de diseño de todos, también los que faltan:
@@ -256,7 +256,7 @@ Siempre el mismo diseño para el mismo personaje: son la serie.
 
 `node scripts/variedad.mjs <ID> --estilo … --formato … --cierre … --pista … --tema general` antes de cada
 render; `node scripts/variedad.mjs --ver` para ver lo último. Escribe `registro.json` (haz commit). Las reglas están
-en la cabecera del script y en `GUIA.md`, «v4 · 3».
+en la cabecera del script y en `GUIA.md`, «Cómo se decide un vídeo».
 
 ## Personajes y escenarios (fábulas e historias)
 
@@ -360,10 +360,10 @@ Personaje v2 (caricatura 3D) elegido por Andrés. Componente `Alain` en `src/est
   propia cara.
 - **Voz:** clonada el 11 dic, `personajes.alain` en `voces.json` (`2MReRxwHryPADP3eO7Va`). Siempre con **su** modelo
   (`eleven_v4`, respaldo `eleven_multilingual_v2`), que `voz.mjs` coge de `voces.json`: con `eleven_v3` el clon suena
-  mexicano (W50-22). **Nunca acelerar su audio**: si el vídeo sale largo, se recorta el texto. **Activa desde el 11 dic** (Andrés la aprobó). Se pide con `REPARTO: narrador → alain` (`GUIA.md`, «v5 · 5»).
+  mexicano (W50-22). **Nunca acelerar su audio**: si el vídeo sale largo, se recorta el texto. **Activa desde el 11 dic** (Andrés la aprobó). Se pide con `REPARTO: narrador → alain` (`GUIA.md`, «Voz, música y sonido»).
 - Narra **bastante, no todos** los vídeos (Andrés, 11 dic). Venezolano con poco acento: encaja con el neutro.
 
-## Control obligatorio (v6, 26 dic)
+## Control obligatorio
 
 `node scripts/voz.mjs <ID>` pasa antes `scripts/control.mjs`: **no genera la voz** si el texto lleva pesos, jerga o
 referencias de un solo país, o si falta en `guion.json`:
