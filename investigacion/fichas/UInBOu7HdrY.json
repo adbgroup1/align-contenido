@@ -1,0 +1,50 @@
+{
+ "escenas": [],
+ "segundo_gancho": "sin dato",
+ "ritmo": "sin dato",
+ "momento_wow": "La cara del padre mirando a cámara",
+ "cierre": {
+  "tipo": "mirada a cámara",
+  "hace_bucle": "sí",
+  "cta": "ninguno"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [],
+ "fuente": "claude",
+ "visto": true,
+ "fecha": "2026-12-26",
+ "id": "UInBOu7HdrY",
+ "titulo": "El regalo más caro vs. el más barato #navidad #fails",
+ "canal": "Papá x4 | Noel Santana",
+ "vistas": 34667,
+ "suscriptores": 2220,
+ "ratio": 16,
+ "duracion_s": 9,
+ "formato": "Clip familiar real con texto, 9 s",
+ "formato_align": "A/B",
+ "estructura": "regalo caro abandonado → juega con el barato",
+ "nicho": "Familia y dinero",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto blanco centrado: «Cuando le compras a tu hija un regalo caro en la tienda… y lo deja tirado por uno más barato»; la niña de espaldas frente al árbol",
+  "tecnica": "Situación universal de padres + frustración contenida",
+  "por_que_engancha": "34,7 mil con 2,2 mil subs (r 16), 229 likes. Mecanismo conocido (la caja vale más que el juguete)."
+ },
+ "idea_para_ALIGN": "RADAR #6 (familia y dinero): el regalo caro contra el barato en 9 s, con etiqueta de precio sobre cada objeto (técnica 23). Versión animada: el niño elige la caja de cartón; contador «$2,500 vs $0». Encaja como pieza ligera de la cuesta de enero.",
+ "apto_align": true
+}

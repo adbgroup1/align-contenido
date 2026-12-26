@@ -1,0 +1,57 @@
+{
+ "escenas": [],
+ "segundo_gancho": "El reloj vuelve a marcar 23:59:58 en la otra isla: el mismo segundo dos veces",
+ "ritmo": "sin dato",
+ "momento_wow": "Máquina-ojo con contador 1.000.000.000 € y lluvia de billetes; el anciano de barba en SAMOA",
+ "cierre": {
+  "tipo": "dato real que explica el truco (Samoa se cambió de lado de la línea en 2011)",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "tipografia": {
+  "estilo": "subtítulo de una palabra con caja azul brillante arriba",
+  "animacion": "palabra a palabra",
+  "subtitulos": "sí"
+ },
+ "color_y_luz": "noche azul marino / día cian; morado con rayos en el premio",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "reloj digital HUD con glow, contador de premio",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "Reloj HUD grande centrado",
+  "Escena del premio con rayos y lluvia de billetes",
+  "Personaje flat simple que se repite (bajo coste)"
+ ],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [
+  "Reloj digital con glow (kit HUD) que se congela en 23:59:58 y salta de escenario",
+  "Lluvia de billetes con partículas sobre fondo de rayos (DIBUJO)"
+ ],
+ "fuente": "claude",
+ "visto": true,
+ "fecha": "2026-12-26",
+ "id": "6BYZGdsTzLU",
+ "titulo": "Mil millones por celebrar el Año Nuevo DOS veces 🤯 #shorts",
+ "canal": "Es Curioso",
+ "vistas": 46167,
+ "suscriptores": 374,
+ "ratio": 123,
+ "duracion_s": 55,
+ "formato": "Motion 2D flat con narrador, historia inventada + dato real",
+ "formato_align": "Historia con reto",
+ "estructura": "reto absurdo con premio → viaje → giro geográfico real",
+ "nicho": "Curiosidades · dinero como premio",
+ "hook": {
+  "texto_y_visual_0_3s": "Hoja de fotogramas: reloj grande 23:59:58 sobre una playa de noche, personaje con uvas y cartel «S. AMERICANA»; subtítulo palabra a palabra resaltado en azul",
+  "tecnica": "Reto con premio enorme («mil millones») por algo aparentemente imposible",
+  "por_que_engancha": "46 mil con 374 subs (r 123). La descripción admite que la historia es inventada pero el truco real (línea de cambio de fecha entre Samoa y Samoa Americana). La recompensa absurda (máquina que escupe 1.000.000.000 € entre billetes volando) da la tensión."
+ },
+ "idea_para_ALIGN": "RADAR #5 (Año Nuevo) + #3 (misión con HUD): «Te pagan X si recibes el Año Nuevo dos veces»: reloj HUD + viaje + remate con dato real. Versión ALIGN: el mismo reloj para el interés compuesto (cada medianoche el saldo da un salto) o «el país que se saltó un día entero: ¿quién cobró ese día?» (Samoa 2011, verificar fuente). Caduca el 1 ene.",
+ "apto_align": true
+}

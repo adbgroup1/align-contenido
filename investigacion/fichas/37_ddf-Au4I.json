@@ -1,0 +1,78 @@
+{
+ "id": "37_ddf-Au4I",
+ "url": "https://www.youtube.com/shorts/37_ddf-Au4I",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "#humor #viral #propósito #shorts",
+ "canal": "Paco Sousa",
+ "vistas": 21799,
+ "ratio": 37.1,
+ "duracion_s": 8,
+ "formato": "cara + gráficos",
+ "nicho": "Humor / Estilo de vida",
+ "hook": {
+  "texto_y_visual_0_3s": "Recorte de personaje con sombrero y texto 'YA QUIERO QUE' sobre fondo nocturno.",
+  "tecnica": "Empatía e ironía sobre propósitos de Año Nuevo.",
+  "por_que_engancha": "Genera curiosidad e identificación inmediata con promesas personales no cumplidas."
+ },
+ "segundo_gancho": "Giro cósmico/humorístico al admitir que los propósitos son mentiras.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4.5,
+   "que_se_ve": "Personaje expresando deseos de cambiar de vida el 1 de enero (gym, comer sano, ahorrar).",
+   "tecnica_visual": "Video recortado en croma sobre fondo estático con subtítulos dinámicos."
+  },
+  {
+   "desde_s": 4.5,
+   "hasta_s": 8,
+   "que_se_ve": "Personaje rematando con desdén sobre 'otras mentiras'.",
+   "tecnica_visual": "Cambio de texto destacado a amarillo para enfatizar el remate."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 1,
+  "segundos_por_plano_medio": 8,
+  "comentario": "Plano único continuo; la agilidad la aportan los subtítulos palabra a palabra."
+ },
+ "momento_wow": {
+  "segundo": 5.5,
+  "que_pasa": "Remate verbal: 'Y otras mentiras que ni me acuerdo'."
+ },
+ "cierre": {
+  "tipo": "Remate cómico",
+  "hace_bucle": false,
+  "cta": "Sin CTA"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif extra bold con trazo negro y relleno blanco/amarillo.",
+  "animacion": "Pop-in sincronizado por palabra.",
+  "subtitulos": "Subtítulos estilo TikTok en la parte superior."
+ },
+ "color_y_luz": "Fondo nocturno urbano con tonos cálidos y personaje iluminado en primer plano.",
+ "camara_y_transiciones": [
+  "Plano fijo de personaje recortado sobre fondo de paisaje urbano."
+ ],
+ "efectos": [
+  "Recorte de silueta (Green screen / cutout)"
+ ],
+ "graficos_y_datos": "Texto flotante centrado en pantalla.",
+ "sonido": {
+  "voz": "Voz masculina expresiva y pausada.",
+  "musica": "Sin música o muy tenue.",
+  "efectos_sonido": [],
+  "mezcla": "Voz limpia y destacada al frente."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización impecable de texto y voz.",
+  "Uso efectivo del formato meme hiper-compartible."
+ ],
+ "nota_calidad_visual_1_10": 6.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con timestamps y aplicar interpolación de escala (spring) en frame de inicio de cada palabra."
+  }
+ ],
+ "idea_para_ALIGN": "Versión financiera: 'Ya quiero que sea enero para ahorrar el 50%, invertir en bolsa, no pedir delivery... y otras mentiras'."
+}

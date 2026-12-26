@@ -1,0 +1,99 @@
+{
+ "id": "5JfwaMWhU6s",
+ "url": "https://www.youtube.com/shorts/5JfwaMWhU6s",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Propósitos de Año Nuevo que duran UN SEGUNDO 🎆😂 #anime #jujutsukaisen #onepiece #shorts",
+ "canal": "Baka Boom ES",
+ "vistas": 112335,
+ "ratio": 2,
+ "duracion_s": 16,
+ "formato": "motion sin cara",
+ "nicho": "entretenimiento y comedia de anime",
+ "hook": {
+  "texto_y_visual_0_3s": "Zenitsu diciendo mis propósitos de año nuevo y cagándose de miedo al ver una araña",
+  "tecnica": "Conflicto cómico inmediato y cambio rápido de estado de ánimo",
+  "por_que_engancha": "Genera empatía instantánea por lo absurdo de la situación y la exageración cómica del personaje"
+ },
+ "segundo_gancho": "Aparición de personajes populares de anime rompiendo sus propias promesas de año nuevo de manera inmediata",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Zenitsu hablando de ser valiente y asustándose por una araña",
+   "tecnica_visual": "Zoom in rápido y cambio de expresión facial exagerada"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Sanji prometiendo no enamorarse y cayendo rendido ante Robin",
+   "tecnica_visual": "Transición de corte directo con efectos de confeti y corazones"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 9,
+   "que_se_ve": "Luffy comiendo carne y Shikamaru procrastinando",
+   "tecnica_visual": "Bocadillos de diálogo dinámicos y animación de texto flotante"
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 16,
+   "que_se_ve": "Gojo explicando que su propósito es ser humilde y contradiciéndose con egolatría",
+   "tecnica_visual": "Contador regresivo en negativo y aplausos de los demás personajes"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo frenético y constante evolución de los gags visuales cada dos o tres segundos"
+ },
+ "momento_wow": {
+  "segundo": 11,
+  "que_pasa": "El temporizador entra en números negativos (-1s) mientras Gojo presume su falsa humildad"
+ },
+ "cierre": {
+  "tipo": "Remate cómico con aplausos irónicos",
+  "hace_bucle": false,
+  "cta": "Suscríbete a BakaBoom en la marca de agua superior"
+ },
+ "tipografia": {
+  "estilo": "Fuente bold estilo manga/cómic con bordes negros marcados",
+  "animacion": "Aparición tipo máquina de escribir y temblores según la emoción",
+  "subtitulos": "Bocadillos de diálogo tipo cómic occidental y japonés"
+ },
+ "color_y_luz": "Paleta de colores saturados y brillantes típica de anime con fondo estilo Minecraft animado",
+ "camara_y_transiciones": [
+  "Cortes directos sin transiciones complejas",
+  "Zooms digitales dramáticos en momentos clave",
+  "Movimiento de cámara simulando scroll vertical"
+ ],
+ "efectos": [
+  "Confeti cayendo constantemente",
+  "Líneas de velocidad y sudor anime",
+  "Contador digital con parpadeo"
+ ],
+ "graficos_y_datos": "Cartel de 'Mis Propósitos' con diseño de pergamino de papel",
+ "sonido": {
+  "voz": "Voces de doblaje originales y expresivas de los personajes de anime",
+  "musica": "Pista instrumental de comedia alegre tipo arcade",
+  "efectos_sonido": [
+   "Campanadas de inicio",
+   "Zumbidos de error",
+   "Aplausos"
+  ],
+  "mezcla": "Efectos y voces muy altos sobre música de fondo alegre"
+ },
+ "que_lo_hace_premium": [
+  "Ilustraciones personalizadas y expresivas de alta calidad",
+  "Sincronización perfecta entre gags visuales y efectos de sonido",
+  "Humor autorreferencial de la cultura otaku"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador dinámico que pasa a números negativos",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() para calcular el tiempo transcurrido y condicionales para cambiar el color del texto a rojo cuando sea menor a cero con una animación de rebote usando spring()."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta estructura de 'Propósitos de Año Nuevo que se rompen en 3 segundos' pero con metas financieras personales absurdas (ej: 'Este año ahorraré' y gastarlo todo en criptomonedas al segundo siguiente)."
+}

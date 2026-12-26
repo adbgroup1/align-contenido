@@ -1,0 +1,54 @@
+{
+ "escenas": [],
+ "segundo_gancho": "sin dato",
+ "ritmo": "sin dato",
+ "momento_wow": "Sacar la papa de la bolsa como si fuera una joya",
+ "cierre": {
+  "tipo": "reacción emocionada",
+  "hace_bucle": "sí (12 s, vuelve a la papa)",
+  "cta": "ninguno"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "12 s",
+  "Una sola idea",
+  "El dato de inflación lo pone el público, no el vídeo"
+ ],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [],
+ "fuente": "claude",
+ "visto": true,
+ "fecha": "2026-12-26",
+ "id": "k1BIjq9WoC4",
+ "titulo": "Cuando te regalan algo caro 🫪 #shorts",
+ "canal": "Hermanos Balp",
+ "vistas": 2810267,
+ "suscriptores": 6700000,
+ "ratio": 0.4,
+ "duracion_s": 12,
+ "formato": "Sketch con cara, POV, 12 s",
+ "formato_align": "POV",
+ "estructura": "POV «te regalan algo caro» → bolsa de regalo → son papas",
+ "nicho": "Comedia · precios de comida (Perú)",
+ "hook": {
+  "texto_y_visual_0_3s": "«POV: Te regalan algo caro en navidad» con gorro de Papá Noel y las manos llenas de papas",
+  "tecnica": "Inversión: el lujo es un alimento básico que subió",
+  "por_que_engancha": "2,8 M y 26,8 mil likes. Comentarios top: «Las pollerías en estos momentos» (439), contexto de que en Perú la papa está cara por el fenómeno de El Niño (216): el público completa el chiste con la noticia de precios."
+ },
+ "idea_para_ALIGN": "Refuerzo para H17/W52-15: nuestro jitomate (178, flojo) daba la cifra; aquí NO hay cifra: el alimento caro se trata como regalo de lujo y la reacción hace el chiste. Versión ALIGN (neutra o MX): «POV: en enero te regalan…» un litro de gasolina con moño (IEPS 2027) o un kilo de jitomate en estuche de joyería, 10–12 s, sin narración, cifra solo en el caption con fuente. Prueba: inflación como COMEDIA de reacción, no como dato.",
+ "apto_align": true
+}

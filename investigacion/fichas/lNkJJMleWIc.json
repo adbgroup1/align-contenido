@@ -1,0 +1,115 @@
+{
+ "id": "lNkJJMleWIc",
+ "url": "https://www.youtube.com/shorts/lNkJJMleWIc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Gastó su aguinaldo en diciembre y en enero no tenía nada (historia) #shorts",
+ "canal": "Pesos que Crecen",
+ "vistas": 1114,
+ "ratio": 557,
+ "duracion_s": 51,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Título superior LAS HISTORIAS DE PESO - EP. 1 y gran texto '$12,000 DE AGUINALDO Y ENERO... $0' sobre fondo amarillo con bombillas, banco animado y personaje triste con sobre.",
+  "tecnica": "contraste inmediato entre ingreso grande y escasez posterior",
+  "por_que_engancha": "Genera curiosidad instantánea al mostrar una paradoja económica común que afecta a muchos espectadores."
+ },
+ "segundo_gancho": "La aparición de 'Peso' con su truco de reparto en cuatro partes para solucionar la cuesta de enero.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Personaje Luis recibiendo 12,000 pesos de aguinaldo en el banco y luego quedándose sin dinero en enero.",
+   "tecnica_visual": "Ilustración vectorial 2D en estilo flat con animaciones de billetes volando."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 13,
+   "que_se_ve": "Desglose de gastos en diciembre: regalos, celular nuevo, cenas y pago mínimo de tarjeta con contador de saldo decreciente.",
+   "tecnica_visual": "Pantalla dividida con tarjetas de saldo que bajan de valor y iconos de productos."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 20,
+   "que_se_ve": "Llegada de enero con renta, deudas con intereses, cero ahorros y la cuesta de enero representada en cuesta arriba.",
+   "tecnica_visual": "Transición a escena interior con calendario de enero y burbujas de conceptos de deuda."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 35,
+   "que_se_ve": "Aparición de Peso (personaje con sombrero verde) explicando en un pizarrón el truco de repartir el aguinaldo en 4 partes.",
+   "tecnica_visual": "Pizarrón escolar animado con diagramas de flujo y desglose numérico paso a paso."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 41,
+   "que_se_ve": "Luis disfrutando diciembre con una mesa llena de comida y un enero tranquilo con hucha y calendario verde.",
+   "tecnica_visual": "Cambio de paleta a tonos más cálidos y festivos con elementos navideños."
+  },
+  {
+   "desde_s": 41,
+   "hasta_s": 51,
+   "que_se_ve": "Pregunta interactiva final con opciones A y B, llamada a comentar y seguir la página.",
+   "tecnica_visual": "Pantalla final con botones de opción múltiple interactivos y confeti cayendo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 6.3,
+  "comentario": "Ritmo dinámico guiado por la narrativa de problema, solución y resultado."
+ },
+ "momento_wow": {
+  "segundo": 24,
+  "que_pasa": "La revelación de la fórmula exacta de división del aguinaldo en cuatro categorías claras."
+ },
+ "cierre": {
+  "tipo": "interactivo con encuesta",
+  "hace_bucle": false,
+  "cta": "Comenta A o B si ya repartiste tu aguinaldo y sigue la página"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa de palo seco, muy legible en formato vertical",
+  "animacion": "aparición por bloques con ligeros rebotes",
+  "subtitulos": "totales sincronizados palabra por palabra con resaltado en color"
+ },
+ "color_y_luz": "Paleta plana con predominio de amarillos, grises corporativos y toques de verde y rojo según la emoción.",
+ "camara_y_transiciones": [
+  "Cortes directos limpios",
+  "Desplazamientos laterales de elementos gráficos",
+  "Zoom in sutil en pizarrón"
+ ],
+ "efectos": [
+  "Efecto de billetes volando",
+  "Contadores numéricos animados en tiempo real",
+  "Confeti final"
+ ],
+ "graficos_y_datos": "Diagramas de flujo estilo pizarra, contadores de saldo con decremento animado y tarjetas de desglose.",
+ "sonido": {
+  "voz": "locución masculina clara, cercana y didáctica con tono amigable",
+  "musica": "beat lo-fi alegre y optimista de fondo",
+  "efectos_sonido": [
+   "burbujas",
+   "clicks de caja registradora",
+   "campanitas de acierto"
+  ],
+  "mezcla": "voz alta y clara sobre música a volumen medio"
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes y escenarios vectoriales cohesivos",
+  "Animación fluida de datos numéricos y contadores",
+  "Estructura narrativa educativa impecable tipo storytelling"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de saldo numérico decreciente",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion combinado con useCurrentFrame() para animar la transición de valores monetarios desde 12,000 hasta 0 con formato de moneda."
+  },
+  {
+   "tecnica": "Diagrama de flujo animado en pizarrón",
+   "como_hacerlo_en_codigo": "Construir componentes SVG con rutas animadas (strokeDashoffset) sincronizadas con los tiempos de la locución para revelar las flechas y cajas de texto."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie interactiva similar donde el usuario pueda tomar decisiones financieras en pantalla mediante componentes stateful de Remotion."
+}

@@ -1,0 +1,50 @@
+{
+ "escenas": [],
+ "segundo_gancho": "sin dato",
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "remate seco",
+  "hace_bucle": "sí (7 s)",
+  "cta": "ninguno"
+ },
+ "tipografia": {
+  "estilo": "sin dato",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "color_y_luz": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "graficos_y_datos": "sin dato",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [],
+ "fuente": "claude",
+ "visto": true,
+ "fecha": "2026-12-26",
+ "id": "55s9vzg8Jho",
+ "titulo": "JAJAJAJ #amigos #humor #milodelimon #animacion #añonuevo",
+ "canal": "Milo de limón",
+ "vistas": 38407,
+ "suscriptores": 6060,
+ "ratio": 6,
+ "duracion_s": 7,
+ "formato": "Animación 2D de personaje propio, 7 s",
+ "formato_align": "Meme animado",
+ "estructura": "chiste clásico de Año Nuevo («no me baño desde el año pasado») en 7 s",
+ "nicho": "Comedia animada · Año Nuevo",
+ "hook": {
+  "texto_y_visual_0_3s": "Personajes animados (un limón) en diálogo de amigos",
+  "tecnica": "Chiste clásico de calendario contado por un personaje con marca",
+  "por_que_engancha": "38 mil con 6 mil subs (r 6), 1.563 likes (4 %). Comentarios: «es un clásico de que me bañé el año pasado» (9), debate «¿no sería en enero?» (41): el chiste del calendario provoca corrección y comentarios."
+ },
+ "idea_para_ALIGN": "Chiste de calendario en 7 s con personaje fijo: «no he gastado nada desde el año pasado» el 1 ene. Ideal para Ideas como pieza de 7–10 s del 1–2 ene (RADAR #5). El error de fecha a propósito genera comentarios de corrección.",
+ "apto_align": true
+}
