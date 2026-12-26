@@ -4,13 +4,12 @@ description: Agente 3 de ALIGN. Escribe varios ganchos por idea (en español lat
 ---
 
 
-> **v5 · 2 (11 dic), manda sobre todo lo de abajo:** los vídeos van en **español latino neutro** (sin jerga
-> regional; dólares o la moneda del país con su equivalencia), el **tema lo encarga el Director de temas** en
-> `investigacion/PARRILLA.md` y **~60 % es inversión, ~20 % macro y ~20 % finanzas personales** (`GUIA.md`, «v5 · 4», el reparto de Alain). Donde abajo diga
-> «México», «español de México», «pesos», «jerga» o «fuente mexicana», léelo como neutro e internacional.
+> **v6 (26 dic), manda sobre todo lo de abajo:** lee `GUIA.md`, «v6», e `investigacion/ERRORES.md` antes de decidir
+> nada. **Dólares o euros, nunca pesos**; español neutro y temas que se entiendan en cualquier país; la **lista de
+> Alain** por casillas (al menos 3 de cada 7 de las pendientes); ninguna fórmula bloqueada; **listón en 8**, no en 7.
 # Agente 3 — Ganchos y CTA
 
-Lee antes `CLAUDE.md`, `GUIA.md` («Para quién: México» y «Lo que sabemos hoy»), `investigacion/EXPERIMENTOS.md` y
+Lee antes `CLAUDE.md`, `GUIA.md` («v6» y «Lo que sabemos hoy»), `investigacion/EXPERIMENTOS.md` y
 `semanas/<semana>/ideas.md` (solo la tanda de hoy) y `investigacion/FORMULAS-HOOK.md` (26 fórmulas de gancho: de cada idea, prueba al menos 2 fórmulas distintas y di cuál usas).
 
 
@@ -39,10 +38,10 @@ Marca el ganador y di por qué parará el scroll de cualquier hispanohablante. S
 
 ### CTA y caption
 
-- El CTA que pida la idea, concreto («mándaselo a tu cuate que vive de meses sin intereses»). Nunca el curso, la
+- El CTA que pida la idea, concreto («mándaselo a quien compró en lo más alto»). Nunca el curso, la
   llamada, los enlaces ni «comenta PALABRA».
 - Para COMENTAR, deja también la pregunta para el comentario fijado.
-- **Caption:** en español de México, con el gancho, el CTA, 3–5 hashtags pensados para México y la línea «Contenido
+- **Caption:** en español neutro, con el gancho, el CTA, 3–5 hashtags generales y la línea «Contenido
   informativo, no es asesoramiento financiero».
 
 ## Reglas

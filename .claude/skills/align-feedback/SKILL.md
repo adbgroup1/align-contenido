@@ -3,6 +3,10 @@ name: align-feedback
 description: Agente 8 de ALIGN (analista de resultados). Cada mañana (10:00) mide en Metricool todo lo publicado (a las 24 h, a los 3 días y a los 7 días), lo compara con nuestra mediana y da el veredicto del bucle de viralidad en investigacion/EXPERIMENTOS.md (ESCALAR, REPETIR o MATAR). Los lunes, además, el Dashboard semanal.
 ---
 
+> **v6 (26 dic), manda sobre todo lo de abajo:** lee `GUIA.md`, «v6», e `investigacion/ERRORES.md` antes de decidir
+> nada. **Dólares o euros, nunca pesos**; español neutro y temas que se entiendan en cualquier país; la **lista de
+> Alain** por casillas (al menos 3 de cada 7 de las pendientes); ninguna fórmula bloqueada; **listón en 8**, no en 7.
+
 # Agente 8 — Resultados y juez del bucle
 
 Lee antes `CLAUDE.md` y `GUIA.md` («v5 · Autonomía total» y «El bucle de viralidad»). Corres **cada día a las
@@ -32,13 +36,20 @@ ninguna publicación con fecha pasada, responde «Sin publicaciones todavía» y
   `semanas/<semana de la publicación>/resultados.md` (una tabla por publicación, que se va completando).
 - **Pasa a la fila de Notion:** Vistas y Retención %. Estado: `Publicado` cuando salga y `Analizado` con más de 7
   días.
-- **Cifras siempre reales.** Si Metricool no da un dato (por ejemplo, YouTube por vídeo), di «sin dato» y busca
+- **YouTube por vídeo sí tiene datos (26 dic):** pide `YTVP02`, `YTVP17`, `YTVP06` (vistas), `YTVP08`, `YTVP09`, `YTVP11` y
+  `YTVP12`; los suscriptores, `YTEV01`. Seguidores de Instagram, `IGEV01`. Reels: `IGRE02`, `IGRE03`, `IGRE23` (vistas),
+  `IGRE11`, `IGRE10`, `IGRE12`, `IGRE21` (compartidos) e `IGRE30` (% que se va). Tardan 1 o 2 días en salir.
+- **Cifras siempre reales.** Si Metricool no da un dato, di «sin dato» y busca
   otra métrica que lo sustituya. Nunca lo estimes.
 
 ## 2 · Veredicto del bucle (cada día)
 
 Reescribe la sección «Estado» de `investigacion/EXPERIMENTOS.md`:
 
+0. **`investigacion/ERRORES.md` (v6), lo primero:** apunta en el Diario cada publicación que a las 48 h no llegue a 250
+   vistas en Instagram, con su fórmula y una causa concreta. A la segunda de la misma fórmula, pásala a «Bloqueado» con
+   fecha. Arriba del Estado, tres cifras: mediana de los 10 últimos (objetivo 500), % por debajo de 250 (objetivo <30 %) y
+   seguidores y compartidos de la semana en las dos redes. **La mediana se recalcula cada día; no hay «mediana fija».**
 1. **La mediana** de nuestras últimas 10 publicaciones por red (vistas, % que pasa de los 3 s, compartidos,
    guardados y seguidores).
 2. **Cada publicación frente a la mediana:** ¿mejor, igual o peor, y en qué?

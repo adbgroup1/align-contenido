@@ -8,7 +8,7 @@ desaparece al terminar.
 - Marca de finanzas personales de Alain De La Bastide.
 - **Público:** hispanohablantes de 22 a 40 años sin formación financiera. **El curso se venderá en México, pero los
   vídeos van en español latino neutro** (Andrés, 11 dic; `GUIA.md`, «v5 · 2»): sin jerga de un país, voz neutra,
-  dólares o la moneda del país del dato con su equivalencia.
+  **siempre en dólares o euros, nunca en pesos** (v6, 26 dic), y con temas que se entiendan en cualquier país.
 - **De qué hablamos (11 dic):** el **Director de temas** (`align-temas`, cada día) encarga el tema de cada vídeo en
   `investigacion/PARRILLA.md`: actualidad del mundo, inversión, empresas y famosos, cruzados con el dinero. Al menos
   la mitad toca inversión. Ideas y el guionista escriben sobre el encargo.
@@ -20,7 +20,8 @@ desaparece al terminar.
   `investigacion/EXPERIMENTOS.md`. Lo único fijo son los límites legales y «Qué no hacer» de `GUIA.md`.
 - El embudo irá al curso de finanzas, pero todavía no está completo: el curso, la llamada y la landing **no se
   mencionan** y no se tocan (lo lleva Andrés).
-- **Antes de trabajar, lee `GUIA.md`:** misión, México, límites legales y el bucle de viralidad.
+- **Antes de trabajar, lee `GUIA.md`, «v6»** (26 dic, manda sobre el resto), los límites legales y
+  **`investigacion/ERRORES.md`**: lo que ya ha fallado no se repite.
 
 ## Dónde está cada cosa
 
@@ -47,7 +48,7 @@ desaparece al terminar.
   `align-ver-ideas` («mira las ideas»). **Toda idea de Andrés se ve de una forma u otra** (Andrés, 25 nov).
 - **«Estado»** recorre (v5, 6 dic): `Idea → Guion → Revisión manager OK → Renderizado → Aprobado →
   Programado → Publicado → Analizado`, más `Devuelto`, `Cambios pedidos` y `Descartado`. **Producción pone
-  `Aprobado`** cuando la pieza pasa su control de calidad (nota ≥ 7). `Tu revisión` ya no se usa: lo que quede ahí
+  `Aprobado`** cuando la pieza pasa su control de calidad (nota ≥ 8). `Tu revisión` ya no se usa: lo que quede ahí
   de antes cuenta como `Aprobado`.
 - **Si Andrés veta un vídeo hablando con una sesión de Claude**, esa sesión pone «Tu decisión» = `Descartar` (o
   `Cambios` con «Tus comentarios»). Solo con una orden explícita suya.
@@ -153,7 +154,7 @@ La nube solo deja salir a los dominios permitidos en el entorno. Las claves van 
   `GUIA.md`).
 - **El bucle de viralidad:** antes de decidir nada, lee `investigacion/EXPERIMENTOS.md` (arriba: qué ESCALA, qué
   se MATA y las hipótesis abiertas). Si tu trabajo lo cambia, actualízalo en tu commit.
-- **`Aprobado` lo pone Producción** (nota ≥ 7, límites legales cumplidos). Ningún otro agente salta ese control.
+- **`Aprobado` lo pone Producción** (nota ≥ 8, límites legales cumplidos). Ningún otro agente salta ese control.
 - **Originalidad:** todo es propio; de otros creadores solo se aprenden patrones (gancho, ritmo, estructura,
   giro, cierre), nunca frases, guiones, imágenes ni música.
 

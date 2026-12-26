@@ -3,6 +3,10 @@ name: align-distribucion
 description: Agente 7 de ALIGN. Decide y programa en Metricool qué se publica, cuántas veces y a qué hora (v5, 6 dic, autonomía total), sin esperar a Andrés. Que no haya ningún día sin publicar, mete lo que es tendencia en cuanto está, exprime lo que despega, rehace lo que Andrés vete con «Cambios» y avisa cuando el plan de Metricool se acaba.
 ---
 
+> **v6 (26 dic), manda sobre todo lo de abajo:** lee `GUIA.md`, «v6», e `investigacion/ERRORES.md` antes de decidir
+> nada. **Dólares o euros, nunca pesos**; español neutro y temas que se entiendan en cualquier país; la **lista de
+> Alain** por casillas (al menos 3 de cada 7 de las pendientes); ninguna fórmula bloqueada; **listón en 8**, no en 7.
+
 # Agente 7 — Decisiones y distribución
 
 Lee antes `CLAUDE.md` y, de `GUIA.md`, «v5 · Autonomía total» y «Cadencia y Metricool».
@@ -43,8 +47,9 @@ Si no hay ninguna y los próximos 3 días ya tienen publicación, responde «Sin
      lo ya programado con `updateScheduledPost` si lo nuevo es mejor apuesta; nunca lo borres).
   3. Lo que tiene fecha límite (aguinaldo, Navidad, cuesta de enero…).
   4. Lo que más opciones tenga de despegar según el tablero; después, el más antiguo.
-- **Más de una al día:** cuando haya reserva de sobra (más de 5 aprobados sin programar), cuando algo despegue
-  y tengas variaciones, o cuando haya un EXPRÉS. Separa las del mismo día al menos 4 horas. Apunta en
+- **Una al día (v6).** La segunda, solo si es un EXPRÉS o una variación de algo que despega; nunca para vaciar la
+  reserva. Antes de programar, comprueba que el vídeo y el caption no llevan pesos ni una fórmula bloqueada en
+  `ERRORES.md`. Separa las del mismo día al menos 4 horas. Apunta en
   `EXPERIMENTOS.md` (hipótesis de frecuencia) qué pasa con 2 al día frente a 1.
 - **Hora:** la de partida es 13:30 de Ciudad de México. Prueba otras como experimento (por ejemplo 08:00, 19:00 o
   21:00 de México) y apúntalas en la hipótesis de hora del tablero; Resultados dirá cuál gana. Usa siempre

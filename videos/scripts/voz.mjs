@@ -8,7 +8,7 @@
 // Salida:   public/voz/<ID>/<escena>.mp3  y  public/voz/<ID>/voz.json
 //           voz.json = { proveedor, voz, escenas: [ { id, texto, archivo, segundos, palabras: [{ t, inicio, fin }] } ] }
 //
-// Escribe los números con letras en «texto» («cinco mil pesos», no «$5,000»): la voz los lee mejor.
+// Escribe los números con letras en «texto» («cinco mil dólares», no «$5,000»): la voz los lee mejor.
 //
 // PERSONAJES (27 nov): un vídeo puede tener varias voces. En guion.json:
 //   "reparto": { "narrador": "<voice_id>", "mama": "<voice_id>", "compa": "<voice_id>" }
@@ -21,6 +21,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { exigir } from "./control.mjs";
 
 const [id, ...flags] = process.argv.slice(2);
 if (!id) {
@@ -28,6 +29,7 @@ if (!id) {
   process.exit(1);
 }
 const usarSay = flags.includes("--say");
+exigir(id); // v6 (26 dic): sin pasar el control (moneda, neutro, apuesta) no hay voz
 const dir = join("public", "voz", id);
 const guion = JSON.parse(readFileSync(join(dir, "guion.json"), "utf8"));
 

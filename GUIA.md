@@ -1,6 +1,64 @@
 # Guía de ALIGN — la leen TODOS los agentes antes de trabajar
 
-*v5 · 2 · 11 dic 2026 · español neutro, más mundo y más inversión, director de temas (sobre v5 · 6 dic, autonomía total)*
+*v6 · 26 dic 2026 · dólares o euros, la lista de Alain y ningún error repetido (sobre v5 · 11 dic)*
+
+## v6 · 26 dic: manda sobre TODO lo de abajo
+
+Andrés, 26 dic: **«Vuelve a poner todo en euros o dólares y déjate de los pesos, que sea más general. No puede ser que
+la gran mayoría de los vídeos no pasen de 150 vistas; necesitamos tomárnoslo más en serio desde ya, y que no sean todo
+el rato los mismos errores.»** Y que nos centremos en lo que recomienda Alain.
+
+### 1 · Dólares o euros. Nunca pesos
+
+- **Dólares** por defecto; **euros** si la historia pasa en Europa. Una sola moneda por vídeo.
+- Un dato en otra moneda **se convierte** a dólares o euros con el cambio de su fecha, y solo sale la cifra convertida.
+- **Temas generales:** nada que solo le importe a un país (su inflación, su salario mínimo, el precio de su tomate,
+  sus organismos). Si no lo entiende igual alguien de Madrid, Bogotá y Miami, no se hace.
+- **Lo comprueba un script que sí frena:** `videos/scripts/control.mjs`. `voz.mjs` no genera la voz si no pasa.
+
+### 2 · La lista de Alain, tema a tema
+
+El reparto 60/20/20 se cumple en número (20 de los 29 vídeos registrados del 11 al 24 dic son de inversión), pero
+**casi nada de su lista concreta se ha hecho**. A partir de ahora se cubre por casillas:
+
+| Casilla | Estado (26 dic) | Una forma de contarlo que no sea una clase |
+|---|---|---|
+| Fondos: qué hay dentro | Pendiente | Abrir la caja: de cada 100 dólares, a dónde va cada uno |
+| ETF: cómo funcionan | Pendiente | Una cesta contra elegir una sola fruta: ¿cuál habrías cogido? |
+| PER | Devuelto (W52-06): rehacer | Dos negocios iguales, dos precios: ¿por cuál pagarías 50 años? |
+| P/S (precio/ventas) | Pendiente | Vende muchísimo y no gana nada: ¿cuánto pagarías? |
+| EBITDA | Pendiente | El negocio que «gana» dinero hasta que cuentas todo lo que no contó |
+| Analizar una empresa concreta | A medias (Tesla, YouTube) | Una empresa famosa y una sola cifra que lo cambia todo |
+| Cómo gana dinero un negocio | Funciona (GTA, Marvel, cine) | Seguir: es lo que mejor va |
+| Bonos | W52-11, 29 dic | Medir antes de repetir |
+| Interés compuesto | Hecho (1.405 y 241) | Solo con una elección delante |
+| Protección y gestión patrimonial | Pendiente | Dos familias con lo mismo; a una se le cae todo a la vez |
+| Planificar la compra de una vivienda | Pendiente | Dos amigos, la misma casa, dos entradas: lo que paga cada uno al final |
+| Inflación, tipos y productividad («superimportante») | Pendiente | Un solo tablero: se mueve una pieza y se ve qué arrastra |
+
+- **Al menos 3 de cada 7 encargos salen de una casilla «Pendiente»**, hasta acabarlas. Temas actualiza el estado aquí.
+- Finanzas personales, **como mucho 1–2 de cada 7**. Macro y noticias, 1–2 de cada 7.
+- **Ojo:** en nuestro perfil la inversión explicada como concepto va floja (mediana de unas 160 vistas) y la contada con
+  una empresa famosa y una cifra enorme va mucho mejor (mediana de unas 1.000, con solo 4 vídeos). El tema lo pone
+  Alain; **la forma, lo que funciona**: una elección, un conflicto o una cifra gigante. Nunca «hoy te explico qué es…».
+
+### 3 · Ningún error dos veces
+
+- **`investigacion/ERRORES.md` se lee antes de decidir.** Dos flojos (menos de 250 a las 48 h) de la misma fórmula:
+  bloqueada 30 días.
+- **Cada guion lleva su `APUESTA`:** a qué vídeo que funcionó se parece (con sus vistas), qué elige o calcula el que
+  mira y qué error evita. Va también en `guion.json`; sin ella, `control.mjs` no deja producir.
+- **El listón sube de 7 a 8** para el manager y para Producción. Las notas no predicen: vídeos con 7,8 y 8 se
+  quedaron en 136 y 209 vistas. Si solo 2 guiones llegan a 8, se aprueban 2. No se rellena.
+- **Uno al día, y bueno.** El segundo del día, solo si es EXPRÉS o variación de algo que despega.
+
+### 4 · Con qué nos medimos
+
+- **El vídeo típico, no solo el récord:** de una mediana de ~175 vistas en Instagram a **500 antes del 31 de enero**, y
+  que los que no llegan a 250 bajen del 62 % a **menos del 30 %**. El objetivo de 10.000 en un vídeo sigue.
+- **También seguidores y compartidos:** en 40 días, 2 seguidores más en Instagram, 23 en YouTube y 12 compartidos en
+  total. Un vídeo que nadie manda ni comenta no está funcionando, aunque retenga.
+- **YouTube también cuenta y sí tiene datos por vídeo** (mediana de unas 1.050 vistas).
 
 ## v5 · 5 · Alain narra (11 dic): manda sobre «sin cara» y sobre la voz del narrador cuando el guion lo elige
 
@@ -87,8 +145,7 @@ en el mundo de inversiones sino el mundo general.»**
 **1 · Español neutro, siempre.** Se acaba el «cada vídeo elige su público» de v5 y la jerga de v4 · 2:
 - Voz, texto y personajes en **español latino neutro**, que entienda igual alguien de México, Colombia, Argentina o
   España. Nada de «no manches», «neta», «lana», «chamba», «guay» o «pasta». Tuteo, sin «vosotros».
-- **Moneda:** dólares (US$) cuando haga falta una cifra genérica; si el dato es de un país, la moneda de ese país
-  con su equivalencia en dólares al lado. Nada de pesos o euros sin decir de dónde son.
+- **Moneda (v6):** dólares o euros, siempre. Nunca pesos.
 - **Datos:** de fuentes internacionales o del país que corresponda (Banco Mundial, FMI, OCDE, bancos centrales,
   bolsas, empresas), siempre con fuente y fecha.
 - **Voz:** narradores con acento latino neutro. Producción hace el casting neutro en su próxima ejecución (buzón del
@@ -181,7 +238,7 @@ programado, lo puedes colar. Quita todas las reglas: tienen vía libre. Haz los 
 despegar.»**
 
 - **Andrés ya no aprueba vídeos.** El filtro de calidad sois vosotros: el manager elige el guion, Producción no deja
-  salir nada por debajo de 7 de nota y, si pasa, la fila va **directa a `Aprobado`**. Decisiones lo publica sin
+  salir nada por debajo de 8 de nota (v6) y, si pasa, la fila va **directa a `Aprobado`**. Decisiones lo publica sin
   esperar a nadie. «Tu revisión» y «Tu decisión» ya no se usan (si Andrés alguna vez escribe «Descartar» o
   «Cambios» por su cuenta, se respeta: es su veto, no un paso obligatorio).
 - **Publicación libre.** Ni «1 al día a las 13:30» ni «solo los próximos 4 días»: cuántas, qué día y a qué hora lo
@@ -200,8 +257,7 @@ despegar.»**
   mexicano; si consideras que es bueno, sí, pero que no sea una regla de oro»).** México es **el mercado donde se
   venderá el curso**, así que interesa que la audiencia acabe teniendo mucho público mexicano. Pero **cada vídeo
   elige su público y su registro**: mexicano, neutro para cualquier hispano, de España, latino en general o
-  global. Pesos, euros o dólares; voz mexicana, neutra o de España; jerga o no. Lo decide lo que más opciones tenga
-  de despegar, y Resultados mide qué público y qué registro crecen más (y cuántos seguidores de México traen:
+  global. **(Sustituido por v5 · 2 y v6: siempre neutro, general y en dólares o euros.)** Resultados mide qué público y qué registro crecen más (y cuántos seguidores de México traen:
   apúntalo cuando Metricool dé el país). Todo lo de «Para quién: México» y «v4 · 2/5» es una opción que ha
   funcionado (Tía Chuy), no una obligación.
 - **Lo único que queda fijo:** los «Límites legales» (protegen a ALIGN y a Alain) y «Qué no hacer» (Atlas, curso,
@@ -237,18 +293,12 @@ subtítulo en mayúsculas abajo, tarjeta blanca «MÁNDASELO» al final, voz de 
 - **Dos o tres risas por vídeo, no una.** El guionista escribe 3 remates posibles para el final y el manager elige el
   mejor (ver `align-guion` y `align-manager`).
 
-### 2 · Voz mexicana de verdad (cuando el vídeo es mexicano; v5: opción, no regla)
+### 2 · Voces con actuación (la parte mexicana se retiró el 26 dic, v6)
 
-- **Las voces de narrador corporativo se acabaron.** `scripts/casting-voces.mjs` busca voces mexicanas jóvenes y
-  coloquiales, diseña voces a medida (chilango, chilanga, mamá, abuelita, compa) y **Gemini escucha cada muestra y
-  puntúa el acento**: entran solo las que pasan de 7 en acento. Ranking en `media/pruebas/casting/RANKING.md`.
-- **Modelo `eleven_v3`** con etiquetas de actuación (`[laughs]`, `[sarcastic]`, `[sighs]`, `[whispers]`,
-  `[excited]`, `[mischievously]`…): una o dos por frase, donde haya actuación. No salen en los subtítulos.
+- **Voces neutras y con vida**, no de narrador corporativo. Modelo `eleven_v3` con etiquetas de actuación
+  (`[laughs]`, `[sarcastic]`, `[sighs]`, `[whispers]`, `[excited]`, `[mischievously]`…): una o dos por frase, donde haya
+  actuación. No salen en los subtítulos. **Alain, siempre con su modelo** (v5 · 5).
 - **Varias voces por vídeo:** cada escena puede llevar `"personaje"` y el guion su `"reparto"` (ver `KIT.md`).
-- **El acento lo pone la voz; la gracia, el texto.** Los guiones se escriben como habla un chilango de 25 años:
-  «no manches», «neta», «ando bien bruja», «ya cayó la quincena», «nomás tantito», «está cañón», «me late», «qué oso»,
-  «un buen de lana», «el viernes sin falta, carnal»… **De 2 a 4 expresiones por vídeo, en boca de los personajes**,
-  nunca un diccionario forzado (`MEXICO-VIRAL.md`, D y F).
 
 ### 3 · Ningún vídeo igual al anterior (se comprueba con un script, no con buena voluntad)
 
@@ -274,13 +324,9 @@ subtítulo en mayúsculas abajo, tarjeta blanca «MÁNDASELO» al final, voz de 
   anterior ya lo pedía.
 - **Lo único obligatorio al final** es el aviso legal pequeño: `<Aviso />` de `estilos/cierres.tsx`.
 
-### 5 · Público (v5: sin proporciones; ver «Público abierto» arriba)
+### 5 · Público: general, siempre (v6)
 
-- **Para México** cuando el vídeo gana con lo local (todo lo de «Para quién: México»).
-- **De tema general** para cualquier hispanohablante: la misma voz mexicana, pero situaciones que
-  entiende todo el mundo (la tarjeta, los antojos, el amigo que no paga, las suscripciones) sin referencias que solo
-  pillan en México (nada de Afore, Buen Fin ni tandas ahí). Se marca `--tema general` en el control de variedad y en
-  el Patrón. Sirve para crecer fuera de México y para comparar (hipótesis H-tema).
+Cualquier hispanohablante. Nada que solo se entienda en un país.
 
 ### 6 · Investigación de comedia, no solo de finanzas
 
@@ -340,31 +386,14 @@ y mejorar de verdad con ellos.
   experimento y gana la que digan las cifras. A Andrés solo le llega lo que es suyo: pagar, claves y
   cuentas, y la buena noticia cuando algo despega. **Ya no aprueba vídeos (6 dic).**
 
-## Para quién: México (el mercado del curso; v5: una opción, no una obligación)
+## Para quién: cualquier hispanohablante (v6, 26 dic)
 
-**Público de partida: hispanohablantes de 22 a 40 años sin formación financiera; el curso se venderá en México.** Si el
-vídeo es para México, esto es lo que funciona. **El perfil mexicano:** Cobran por quincena, el dinero
-se les va en la tarjeta y los meses sin intereses, no saben por dónde empezar y desconfían de los «gurús».
-
-Si el vídeo va para México (no es obligatorio):
-
-- **Localizado a fondo en México:**
-  - pesos mexicanos («cinco mil pesos», `$5,000 MXN`);
-  - vocabulario de allí: quincena, aguinaldo, Afore, meses sin intereses, tandas, Buen Fin, SAT, lana, chamba;
-  - situaciones de allí: el Oxxo, la tanda de la oficina, la tarjeta departamental, el aguinaldo que dura una
-    semana, la renta en CDMX, el «ahorita lo hago».
-- **Datos mexicanos con fuente:** INEGI (ENIF, ENIGH), Banxico, CONDUSEF, CONSAR y CNBV.
-- **Humor mexicano:** el albur suave y la ironía cotidiana, los memes que todos entienden, la familia, la quincena
-  que se acaba el día 3. **Nunca** estereotipos ni burlas de regiones, clases o colectivos.
-- **Voz con acento mexicano** (ver «Voz, música y sonido»). Los textos y la voz se escriben en español de México,
-  no de España: «ustedes» y no «vosotros», «celular» y no «móvil», «carro» y no «coche».
-- **Hacia dónde va el embudo:** al curso de finanzas. Los temas y la audiencia que construimos tienen que ser los
-  de alguien que mañana querría ese curso: organizar la quincena, salir de deudas, el colchón y empezar a
-  invertir. **De momento el curso y la landing no se mencionan en el contenido:** el embudo todavía no está
-  completo y Andrés lo lleva por separado. No toques nada de eso.
-- **Horario:** **13:30 de Ciudad de México = 20:30 de España** (Andrés, 24 nov: una hora buena en los dos países: la
-  comida allí y la tarde-noche aquí). Se programa en `America/Mexico_City`. Si Resultados encuentra una hora mejor
-  con datos, se cambia.
+- **De 22 a 40 años, sin formación financiera**, en España, Latinoamérica o Estados Unidos. Desconfían de los «gurús» y
+  quieren entender cómo funciona el dinero y la inversión.
+- **Español neutro, en dólares o euros**, con situaciones que pasan en todas partes: el sueldo que no llega, el amigo
+  que no paga, las suscripciones, la casa, el miedo a que baje la bolsa.
+- **El curso y la landing no se mencionan.** Los lleva Andrés.
+- **Horario de partida:** 13:30 de Ciudad de México, 20:30 de España. Lo cambia Resultados si los datos lo piden.
 
 ## Marca
 
@@ -381,7 +410,7 @@ Si el vídeo va para México (no es obligatorio):
 No son reglas de viralidad: protegen a ALIGN de problemas legales y de perder credibilidad.
 
 1. **Educativo y genérico:** nunca «compra X», «este fondo es el mejor» ni nombres de productos como
-   recomendación. Se pueden nombrar instrumentos como concepto (Afore, CETES, un fondo indexado) para explicar qué
+   recomendación. Se pueden nombrar instrumentos como concepto (un bono, un ETF, un fondo indexado) para explicar qué
    son, nunca para decir que se compren.
 2. **Nada de promesas:** ni «hazte rico», ni «rentabilidad garantizada», ni «sin riesgo».
 3. **Las rentabilidades, como ejemplo hipotético** y con «Ejemplo hipotético» en pantalla mientras sale la cifra.

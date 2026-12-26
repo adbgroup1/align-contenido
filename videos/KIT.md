@@ -362,3 +362,10 @@ Personaje v2 (caricatura 3D) elegido por Andrés. Componente `Alain` en `src/est
   (`eleven_v4`, respaldo `eleven_multilingual_v2`), que `voz.mjs` coge de `voces.json`: con `eleven_v3` el clon suena
   mexicano (W50-22). **Nunca acelerar su audio**: si el vídeo sale largo, se recorta el texto. **Activa desde el 11 dic** (Andrés la aprobó). Se pide con `REPARTO: narrador → alain` (`GUIA.md`, «v5 · 5»).
 - Narra **bastante, no todos** los vídeos (Andrés, 11 dic). Venezolano con poco acento: encaja con el neutro.
+
+## Control obligatorio (v6, 26 dic)
+
+`node scripts/voz.mjs <ID>` pasa antes `scripts/control.mjs`: **no genera la voz** si el texto lleva pesos, jerga o
+referencias de un solo país, o si falta en `guion.json`:
+`"apuesta": { "patron": "W52-13, 1.628 vistas", "eleccion": "qué decide el que mira", "error_evitado": "…" }`.
+Antes de renderizar, `node scripts/control.mjs <ID>` revisa también el texto en pantalla del `.tsx`.

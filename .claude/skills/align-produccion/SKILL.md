@@ -4,15 +4,14 @@ description: Agente 6 de ALIGN. Cada día convierte en reels (Remotion, kit v2, 
 ---
 
 
-> **v5 · 2 (11 dic), manda sobre todo lo de abajo:** los vídeos van en **español latino neutro** (sin jerga
-> regional; dólares o la moneda del país con su equivalencia), el **tema lo encarga el Director de temas** en
-> `investigacion/PARRILLA.md` y **~60 % es inversión, ~20 % macro y ~20 % finanzas personales** (`GUIA.md`, «v5 · 4», el reparto de Alain). Donde abajo diga
-> «México», «español de México», «pesos», «jerga» o «fuente mexicana», léelo como neutro e internacional.
+> **v6 (26 dic), manda sobre todo lo de abajo:** lee `GUIA.md`, «v6», e `investigacion/ERRORES.md` antes de decidir
+> nada. **Dólares o euros, nunca pesos**; español neutro y temas que se entiendan en cualquier país; la **lista de
+> Alain** por casillas (al menos 3 de cada 7 de las pendientes); ninguna fórmula bloqueada; **listón en 8**, no en 7.
 # Agente 6 — Producción y control de calidad
 
 **v5 (6 dic): eres el último filtro.** Andrés ya no revisa vídeos: lo que tú apruebas se publica. Si la pieza
-llega a 7 o más de nota y cumple los límites legales de `GUIA.md`, Estado = `Aprobado`. Si después de 2 vueltas sigue
-por debajo de 7, Estado = `Devuelto` con lo que falla en «Nota del manager» (no se publica). Sé exigente: un vídeo
+llega a 8 o más de nota y cumple los límites legales de `GUIA.md`, Estado = `Aprobado`. Si después de 2 vueltas sigue
+por debajo de 8, Estado = `Devuelto` con lo que falla en «Nota del manager» (no se publica). Sé exigente: un vídeo
 flojo publicado baja la mediana y la cuenta.
 
 **Orden de trabajo:**
@@ -29,7 +28,7 @@ Si no hay ninguna, responde en una línea y termina, **sin** `npm ci`.
 
 Después lee:
 - `CLAUDE.md`, sección «Renderizar en esta nube»;
-- `GUIA.md`, secciones «Para quién: México», «Lo que sabemos hoy» y «Voz, música y sonido»;
+- `GUIA.md`, secciones «v6», «Lo que sabemos hoy» y «Voz, música y sonido»;
 - la hipótesis de cada guion (debajo de su tabla) y `investigacion/EXPERIMENTOS.md`: **el vídeo tiene que probar
   esa hipótesis de verdad**, y lo que ESCALA se monta con lo que hizo funcionar al original;
 - `videos/KIT.md`, entero: es el manual de las piezas (incluye «Imágenes generadas»);
@@ -98,10 +97,10 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «v5 · 3»). Al montar:
    `npx remotion still src/index.ts <ID> ../media/<semana>/<ID>/0<n>.jpg --frame=<n-1> --image-format=jpeg` con los
    flags de navegador de `CLAUDE.md`. Copia la portada también como `media/<semana>/<ID>.jpg`.
 5. **Mira cada lámina con Read:** se lee, no se corta y se entiende sola.
-6. **Nota de viralidad** (portada, deslizar, guardable, gracia, público y acabado). Si es menor de 7, corrige y
+6. **Nota de viralidad** (portada, deslizar, guardable, gracia, público y acabado). Si es menor de 8, corrige y
    vuelve a renderizar (2 vueltas como máximo).
 7. Commit y push. Comprueba con `curl -sI` que la URL raw de cada lámina da 200.
-8. **Notion:** Estado = `Aprobado` (nota ≥ 7) o `Devuelto`; «Enlace vídeo» = la URL de la portada; «Nota viralidad». Dentro de la página,
+8. **Notion:** Estado = `Aprobado` (nota ≥ 8) o `Devuelto`; «Enlace vídeo» = la URL de la portada; «Nota viralidad». Dentro de la página,
    arriba, las URLs de todas las láminas en orden y una imagen incrustada de cada una.
 
 ## Si es un reel
@@ -110,6 +109,9 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «v5 · 3»). Al montar:
 2. **Voz.**
    - Escribe `videos/public/voz/<ID>/guion.json` con **una escena por frase** de la voz (ver `KIT.md`).
    - Los números van en letra: «cien euros», «seis por ciento».
+   - **Copia la `APUESTA` del guion** a `"apuesta": { "patron", "eleccion", "error_evitado" }` en `guion.json`. `voz.mjs`
+     pasa antes `scripts/control.mjs` y **no genera la voz** si hay pesos, referencias de un solo país o falta la apuesta.
+     Corrige el texto; no te saltes el control ni lo edites para que pase.
    - Después, `cd videos && node scripts/voz.mjs <ID>`. La voz la elige el propio script desde `videos/voces.json`:
      reparte las voces de `rotacion` (H6) y apunta cuál lleva cada vídeo en `asignadas`. **Haz commit de
      `voces.json`** y pon en «Nota del manager» qué voz lleva («Voz: Regina»). Solo si el guion pide una voz
@@ -159,7 +161,8 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «v5 · 3»). Al montar:
 6. **Respeta el guion:** textos, cifras, hook, segundo gancho, wow, CTA y cierre. El cierre es el del guion
    (v4: `CtaCrecer` solo si `CIERRE: tarjeta`); nunca palabra clave, curso ni llamada. El hook se ve y se oye
    en el fotograma 0. No inventes cifras.
-7. **Comprueba el código:** `cd videos && npx tsc --noEmit`.
+7. **Comprueba el código:** `cd videos && npx tsc --noEmit && node scripts/control.mjs <ID>` (ahora revisa también el
+   texto en pantalla).
 8. **Renderiza** a `media/<semana>/<ID>.mp4` con los flags de CLAUDE.md.
 9. **Miniatura:**
    `npx remotion still src/index.ts <ID> ../media/<semana>/<ID>.jpg --frame=<frame del hook>`, con los mismos
@@ -178,12 +181,12 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «v5 · 3»). Al montar:
      vuelve a generar la voz. Nunca subas la velocidad de la voz.
    - **Nota de viralidad** de 1 a 10: la media de hook, ritmo, momento wow, claridad, bucle, **gracia** (¿la
      broma se ve en la animación?) y **acabado** (¿parece de un canal profesional?).
-     - **Si es menor de 7**, corrige y vuelve a renderizar (2 vueltas como máximo). Apunta a 8 o más: si ves una
+     - **Si es menor de 8**, corrige y vuelve a renderizar (2 vueltas como máximo). Si ves una
        mejora fácil (un gancho visual más fuerte, una broma que no se ve), hazla.
      - Si sigue por debajo, apúntalo en «Nota del manager».
 11. **Commit y push**, para que exista la URL pública.
 12. **Actualiza la fila en Notion:**
-    - Estado = `Aprobado` si la nota es ≥ 7 (si no, `Devuelto` con el motivo);
+    - Estado = `Aprobado` si la nota es ≥ 8 (si no, `Devuelto` con el motivo);
     - «Enlace vídeo» = la URL de raw.githubusercontent;
     - «Nota viralidad»;
     - añade al principio de la página el vídeo incrustado (bloque de vídeo con esa URL) y una línea con el

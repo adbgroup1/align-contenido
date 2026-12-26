@@ -1,5 +1,14 @@
 # Parrilla de temas · 26 dic 2026 (Director de temas)
 
+> **26 dic, v6 (Andrés): dólares o euros, nunca pesos; temas generales; y la lista de Alain por casillas (`GUIA.md`,
+> «v6 · 2»).** Cambia ya, sin esperar a la próxima parrilla:
+> - **E-34 (salario mínimo de México): RETIRADO.** Es de un solo país y en pesos. Si se quiere el ángulo «te suben el
+>   sueldo, ¿es un aumento de verdad?», con encargo nuevo, un sueldo en dólares o euros y una elección.
+> - **E-37 (propósito de ahorrar):** sin la encuesta de México ni «quincena»; se dice «el día que cobras».
+> - **E-19 (PER): sale de la reserva y va el primero** de los huecos libres. Es una casilla de Alain sin cubrir.
+> - Los demás huecos libres, primero para casillas «Pendiente»: ETF, fondos, EBITDA, P/S, vivienda, patrimonio, e
+>   inflación, tipos y productividad.
+
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
 *Decimosexta parrilla. Cubre del sáb 26 dic al mar 5 ene. Los huecos ya ocupados por vídeos programados en Metricool

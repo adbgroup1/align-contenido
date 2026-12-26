@@ -4,10 +4,9 @@ description: Agente 1 de ALIGN. Busca sin descanso lo que se está haciendo vira
 ---
 
 
-> **v5 · 2 (11 dic), manda sobre todo lo de abajo:** los vídeos van en **español latino neutro** (sin jerga
-> regional; dólares o la moneda del país con su equivalencia), el **tema lo encarga el Director de temas** en
-> `investigacion/PARRILLA.md` y **~60 % es inversión, ~20 % macro y ~20 % finanzas personales** (`GUIA.md`, «v5 · 4», el reparto de Alain). Donde abajo diga
-> «México», «español de México», «pesos», «jerga» o «fuente mexicana», léelo como neutro e internacional.
+> **v6 (26 dic), manda sobre todo lo de abajo:** lee `GUIA.md`, «v6», e `investigacion/ERRORES.md` antes de decidir
+> nada. **Dólares o euros, nunca pesos**; español neutro y temas que se entiendan en cualquier país; la **lista de
+> Alain** por casillas (al menos 3 de cada 7 de las pendientes); ninguna fórmula bloqueada; **listón en 8**, no en 7.
 # Agente 1 — Investigación de virales (Gemini si funciona; si no, Claude)
 
 > **10 dic (`GUIA.md`, «v5 · 1»): eres el agente más importante del sistema.** Andrés: «que aprendamos más de los
@@ -185,6 +184,10 @@ Lee `investigacion/EXPERIMENTOS.md` entero y tu `investigacion/RADAR.md` de ayer
 
 ### Qué hacer
 
+- **v6 (26 dic), manda sobre el reparto de abajo:** unas **15 de las 25 fichas son de inversión, empresas y negocio** que
+  hayan reventado en cualquier idioma, y dentro de ellas busca a propósito los temas pendientes de Alain (`GUIA.md`,
+  «v6 · 2»: fondos, ETF, PER, P/S, EBITDA, vivienda, patrimonio, inflación y tipos). Lo que hay que averiguar es **cómo
+  consiguen que un tema seco se comparta**. Las otras 10, comedia y formatos de cualquier país.
 - **Hasta 25 vídeos nuevos por noche** (antes 15; 10 dic), con 6 a 8 consultas. Reparto orientativo (v4, 27 nov: Andrés quiere humor y viralidad de
   verdad, no solo explicativos):
   - **8, COMEDIA sin finanzas** (mexicana sobre todo, también hispana en general): sketches de vida adulta, familia, oficina, godínez, tías, mamá mexicana,
@@ -222,6 +225,9 @@ Lee `investigacion/EXPERIMENTOS.md` entero y tu `investigacion/RADAR.md` de ayer
 - **Commit y push** de `investigacion/`.
 
 ## Modo C — Ronda de tarde (15:00): México, carruseles y lo que pasa hoy
+
+**v6 (26 dic): donde diga México, busca en todo el mundo hispano y en inglés.** El tema del día tiene que importar en
+cualquier país y contarse en dólares o euros; si solo importa en uno, no hay exprés.
 
 Es una ronda de unas 8 fichas (antes 5; 10 dic), que el mensaje de lanzamiento activa. Si algo de lo que ves entra en el top 10, actualiza `RADAR.md`. Tampoco tiene AHORRO.
 

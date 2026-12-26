@@ -4,10 +4,9 @@ description: Agente 5 (manager) de ALIGN. Elige y mejora en bucle los guiones co
 ---
 
 
-> **v5 · 2 (11 dic), manda sobre todo lo de abajo:** los vídeos van en **español latino neutro** (sin jerga
-> regional; dólares o la moneda del país con su equivalencia), el **tema lo encarga el Director de temas** en
-> `investigacion/PARRILLA.md` y **~60 % es inversión, ~20 % macro y ~20 % finanzas personales** (`GUIA.md`, «v5 · 4», el reparto de Alain). Donde abajo diga
-> «México», «español de México», «pesos», «jerga» o «fuente mexicana», léelo como neutro e internacional.
+> **v6 (26 dic), manda sobre todo lo de abajo:** lee `GUIA.md`, «v6», e `investigacion/ERRORES.md` antes de decidir
+> nada. **Dólares o euros, nunca pesos**; español neutro y temas que se entiendan en cualquier país; la **lista de
+> Alain** por casillas (al menos 3 de cada 7 de las pendientes); ninguna fórmula bloqueada; **listón en 8**, no en 7.
 # Agente 5 — Manager
 
 Lee antes `CLAUDE.md`. La tarea que te lanza dice el modo.
@@ -36,31 +35,33 @@ hispano en general, España…; v5, «Público abierto»):
 |---|---|
 | Gancho | ¿Para el scroll en 1–3 s, sin sonido? |
 | Retención | ¿Cada momento obliga a ver el siguiente? ¿Hay un wow? (Carrusel: ¿obliga a deslizar?) |
-| Compartible | ¿Lo mandaría al grupo de la familia o a un cuate? |
-| Guardable | ¿Lo guardaría para la quincena? |
+| Compartible | ¿Lo mandaría al grupo de la familia o a un amigo? |
+| Guardable | ¿Lo guardaría para volver a verlo? |
 | Gracia | ¿Hay una broma que se ve y se oye? |
-| Público | ¿Suena de verdad a su público (si es mexicano, pesos, vocabulario y situaciones de allí; si es general, que lo entienda cualquiera)? |
+| Público | ¿Lo entiende igual alguien de Madrid, Bogotá y Miami? ¿Todo en dólares o euros? |
 | Aprendizaje | ¿Prueba una hipótesis clara del tablero? |
 | **Comedia** | Si quitas la lección, ¿sigue teniendo gracia? ¿Hay 2–3 risas? (Pista fuerte, no tope.) |
-| **Voz** | ¿Los personajes suenan creíbles para su público (jerga en su boca, etiquetas de actuación)? |
+| **Voz** | ¿Los personajes suenan creíbles para su público (sin jerga, con etiquetas de actuación)? |
 | **Estructura** (v5 · 3) | ¿Están las piezas en orden (gancho, promesa antes del s 5, cuerpos, **al menos un bucle abierto**, lo mejor en la 7, cierre)? Si no hay bucle abierto o falta la promesa, **devuélvelo o arréglalo tú**: no pasa de 7. |
 | **Distinto** | ¿Aporta algo frente a los últimos vídeos? Repetir lo que despega está bien. (Sin topes desde el 6 dic.) |
 
 ### 3 · Bucle de mejora
 
-**Punch-up (v4, siempre, antes de puntuar la vuelta):** lee el guion en voz alta como si fueras un comediante
-mexicano. Escribe 3 remates nuevos para el final y 1 chiste más a mitad; quédate con lo mejor de todo (también de los
+**Punch-up (v4, siempre, antes de puntuar la vuelta):** lee el guion en voz alta como si fueras un comediante. Escribe 3 remates nuevos para el final y 1 chiste más a mitad; quédate con lo mejor de todo (también de los
 3 remates del guionista). Si el guion es lección con un chiste pegado, reescríbelo como sketch.
 
 - **Si un guion tiene menos de 8, mejóralo tú** siguiendo `align-guion`: otro gancho, quitar escenas, una broma
-  mejor, más México. Vuelve a puntuarlo.
+  mejor. Vuelve a puntuarlo.
 - **Hasta 3 vueltas por guion.** Apunta en `manager.md` la nota de cada vuelta y qué cambiaste.
 - **Pregúntate en cada vuelta:** «¿Esto lo vería entero alguien que no nos sigue?». Si la respuesta es «no», no está
   listo.
 
-### 4 · Elige 5
+### 4 · Elige (hasta 5, solo los que llegan a 8)
 
-- Los **5 con más nota** pasan a `Revisión manager OK`, con la nota, la hipótesis y el porqué en «Nota del manager».
+- **v6: solo pasa lo que llega a 8**, aunque sean 2. No se rellena hasta 5. Antes de poner la nota, compáralo con
+  `investigacion/ERRORES.md`: si usa una fórmula bloqueada o le falta la `APUESTA`, `Devuelto`. Y contesta por escrito
+  en `manager.md`: «¿por qué este haría 1.000 vistas y no 150?». Si la respuesta vale para cualquier vídeo, no pasa.
+- Hasta **5, los de más nota**, pasan a `Revisión manager OK`, con la nota, la hipótesis y el porqué en «Nota del manager».
 - **11 dic (`GUIA.md`, «v5 · 2»): encargo, neutro e inversión.** Devuelve el guion que no cite un encargo de
   `investigacion/PARRILLA.md`, que no tenga el puente al dinero antes del segundo 10 o que tenga jerga de un solo
   país (en el punch-up, cámbiala por algo neutro que sea igual de gracioso). De los 5 elegidos, **al menos 3 tocan
