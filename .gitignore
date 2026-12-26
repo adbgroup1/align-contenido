@@ -5,3 +5,6 @@ videos/out/
 # Imágenes generadas: se sube solo el JPG (el PNG pesa ~1,7 MB y solo sirve de referencia)
 videos/public/img/**/*.png
 .cache/
+
+# Fotos reales de Alain: solo en el Mac (repo publico)
+videos/public/perfil-local/

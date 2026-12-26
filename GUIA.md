@@ -172,7 +172,8 @@ fuera) y 2 para explorar. Explorar más cuesta vídeos flojos, y la meta es que 
     pesos. Metricool no puede hacerlo con un reel ya publicado: Resultados lo apunta y el Parte se lo pide a Andrés, que lo
     hace desde el móvil.
   - **Los 3 carruseles fijados del perfil y las historias destacadas** (`videos/src/videos/PERFIL.tsx`) están hechos y **sin
-    publicar**: salen solo cuando Andrés lo diga. Ningún agente los programa.
+    publicar**: salen solo cuando Andrés lo diga. Ningún agente los programa. En el
+    perfil no hay personajes: solo Alain en fotos reales, lo que hacemos y nuestro método.
 - **YouTube @ALIGNbyADB:** Shorts, con título propio de 70 caracteres como máximo.
 - **TikTok @align_finance:** conectada por Andrés el 26 dic. Va en todos los reels. Si Metricool (`getBrandSettings` →
   `tiktokData`) muestra otra cuenta, no se publica en ella y se avisa.
