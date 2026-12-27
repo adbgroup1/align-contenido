@@ -100,3 +100,101 @@ asesoramiento financiero. No es una recomendación de inversión».
 **CTA:** comentar («¿qué ritual haces tú?»).
 **Caption:** «Calzones amarillos, lentejas, la maleta… hice los 12. Solo uno movió mi dinero. ¿Qué ritual haces tú?
 #añonuevo #12uvas #finanzaspersonales #dinero · Contenido informativo, no es asesoramiento financiero».
+
+---
+
+# Hooks · 2026-W53 · Tanda 2
+
+Agente 3 · 27 dic 2026. Fórmulas de `investigacion/FORMULAS-HOOK.md`. Regla de hoy (H95 + `ERRORES.md`): **la cifra o la persona
+en la primera palabra, y el que mira tiene que contestar algo en el s 0-3**. Entre dos parecidos gana el que pone a elegir. Sin
+«mándaselo a…» (0 compartidos): cierre con pregunta binaria. La Idea 7 queda en la bolsa (sin hooks).
+
+## Idea 6 · 10 cafés o el 2 % (H75 var. 2, Alain)
+
+| | Texto en pantalla (0–3 s) | Fotograma 0 | Pregunta → se cierra |
+|---|---|---|---|
+| A · #17 cara a cara | «10 CAFÉS AL MES CONTRA UN 2 %» | Balanza: 10 tazas a un lado, un «2 %» diminuto al otro | ¿Cuál pesa más? → año 30 |
+| **B · #16 pregunta literal + #18 (GANA)** | «¿QUÉ TE QUITA MÁS: 10 CAFÉS AL MES O UN 2 %?» | Alain con la taza en una mano y el «2 %» en la otra; botones A/B | ¿Cuál? → contador, s 18 |
+| C · #3 nadie te dice | «NADIE TE DICE QUE EL CAFÉ NO ES EL PROBLEMA» | Taza con carita, inocente | ¿Cuál es? → la comisión |
+
+**Gana B:** es la misma estructura que despegó (W52-08: pregunta trampa, cifra pequeña contra grande) y obliga a votar en 1 s.
+**Promesa (s 3–5):** «En 20 segundos vas a ver cuál se lleva más en 30 años». **Bucle (mitad):** «Y el 2 % no se ve en ninguna
+factura». **Cierre:** «El café no era el problema. ¿Sabes cuánto cobra el tuyo?».
+**Caption:** «¿Qué te quita más: 10 cafés al mes o un 2 % de comisión? La respuesta casi nadie la acierta. Ejemplo hipotético.
+#finanzaspersonales #inversion #dinero #ahorro · Contenido informativo, no es asesoramiento financiero».
+**YouTube:** «¿10 cafés al mes o un 2 % de comisión? Casi nadie acierta» (55).
+
+## Idea 1 · La limonada de 65.000 $ (P/S, Alain)
+
+| | Texto (0–3 s) | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|
+| **A · #16 + #18 (GANA)** | «PIERDE DINERO. ¿CUÁNTO ME DAS POR ÉL?» | Alain tras un puesto de limonada: «SE VENDE · VENDE 1.000 $/AÑO» y tres botones: 2.000 · 10.000 · 65.000 | ¿Quién pagaría 65.000? → la empresa de IA |
+| B · #23 cifra | «VENDE 13.000 MILLONES Y VALE 852.000» | Dos cifras gigantes con un «×65» | ¿Por qué tanto? → el P/S |
+| C · #25 resultado de otro | «ALGUIEN PAGÓ 65 AÑOS DE VENTAS POR UNA EMPRESA QUE PIERDE» | Bolsa de dinero que vuela hacia una lámpara | ¿Quién? → la revelación |
+
+**Gana A:** la persona y la decisión en el s 0 (H95); la cifra gigante (B) pasa a ser la revelación. **Promesa:** «Si contestas 65.000,
+piensas como el mercado de 2026». **Bucle:** «Nadie pagaría eso por una limonada… ¿o sí?». **Cierre:** «Un P/S alto no dice que esté
+cara: dice que el precio ya cuenta con que va a ser enorme. ¿Tú cuánto habrías dado?».
+**Caption:** «¿Cuánto pagarías por un negocio que vende mucho y pierde dinero? Alguien ya pagó 65 veces sus ventas. Esto no es una
+recomendación de inversión. #inversion #bolsa #finanzaspersonales #dinero · Contenido informativo, no es asesoramiento financiero».
+**YouTube:** «Pierde dinero y vale 852.000 millones: ¿cuánto pagarías tú?» (61).
+
+## Idea 5 · Dos amigos, la misma casa (vivienda, Alain)
+
+| | Texto (0–3 s) | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|
+| **A · #17 cara a cara (GANA)** | «LA MISMA CASA: UNO COMPRA, OTRO ALQUILA. ¿QUIÉN TIENE MÁS A LOS 10 AÑOS?» | Dos amigos con dos llaves; HUD «AÑO 0» y dos saldos | ¿Quién? → año 10 |
+| B · #22 refrán al revés | «"ALQUILAR ES TIRAR EL DINERO." ¿SEGURO?» | El cuñado con el dedo levantado | ¿Lo es? → año 10 y año 20 |
+| C · #21 media frase | «…y a los 10 años el que alquilaba tenía 28.000 $ más» | HUD congelado en el año 10 | ¿Cómo? → la diferencia invertida |
+
+**Gana A:** pide la apuesta antes de dar nada; B se usa como frase del cuñado en la escena 3. **Promesa:** «Y a los 20 años la
+respuesta cambia». **Bucle:** «Entonces, ¿comprar es tirar el dinero?». **Cierre:** «Gana quien se queda más años… y quien de verdad
+invierte la diferencia. ¿Tú qué firmarías?».
+**Caption:** «Dos amigos, la misma casa: uno compra, otro alquila e invierte la diferencia. ¿Quién tiene más a los 10 años? ¿Y a los
+20? Ejemplo hipotético. #vivienda #finanzaspersonales #inversion #dinero · Contenido informativo, no es asesoramiento financiero».
+**YouTube:** «Comprar o alquilar: ¿quién tiene más a los 10 años? (y a los 20)» (63).
+
+## Idea 3 · El frutero de 500 (ETF)
+
+| | Texto (0–3 s) | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|
+| **A · #18 demostración en frío (GANA)** | «ENERO DE 2026. 10.000 $. COGE UNA.» | Mano con los ojos vendados sobre un frutero de 500 frutas | ¿Cuál coges? → contador |
+| B · #17 cara a cara | «+745 % O −63 %. TÚ ELIGES.» | Fruta dorada y fruta podrida | ¿Cuál te tocaba? → la cesta |
+| C · #23 estadística | «CASI LA MITAD LE GANÓ A LA CESTA. ¿Y TÚ?» | Cesta con 500 frutas | ¿De qué mitad eras? → cierre |
+
+**Gana A:** acción en curso y una decisión imposible en el s 0. **Promesa:** «En 25 segundos ves qué te habría pasado con cada
+mano». **Bucle:** «¿Y si cogías la podrida?». **Cierre:** «La cesta entera no te hace acertar: te quita la necesidad de acertar.
+¿Qué habrías cogido tú en enero?».
+**Caption:** «10.000 $ en enero de 2026 y los ojos vendados: ¿una fruta o la cesta entera? Lo pasado no garantiza nada.
+#inversion #bolsa #finanzaspersonales #dinero · Contenido informativo, no es asesoramiento financiero».
+**YouTube:** «10.000 $ en enero de 2026 y los ojos vendados: ¿qué fruta coges?» (63).
+
+## Idea 2 · Lucía y Marco (tipos)
+
+| | Texto (0–3 s) | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|
+| **A · #13 antes y después (GANA)** | «LA MISMA NOTICIA. A ELLA LE CUESTA 62 $ AL MES. A ÉL…» | Dos móviles con «EL BANCO CENTRAL SUBE LOS TIPOS»; ella resopla, él sonríe | ¿Y a él? → 8 $ |
+| B · #19 fecha | «EL 9 DE DICIEMBRE SUBIERON LOS TIPOS. ESTO LE PASA A TU DINERO» | Calendario con el 9 tachado | ¿Qué? → Lucía |
+| C · #16 pregunta | «¿A QUIÉN LE CAMBIA MÁS LA VIDA: AL QUE DEBE O AL QUE AHORRA?» | Dos fichas en un tablero | ¿A quién? → 62 contra 8 |
+
+**Gana A:** dos personas y una cifra en la primera frase; media frase que obliga a quedarse (#21). C entra como bucle. **Promesa:**
+«Y te digo de qué lado estás tú en 20 segundos». **Bucle:** «Marco tiene 20.000 ahorrados. ¿Se hace rico?». **Cierre:** «Subir tipos
+pega más al que debe que lo que regala al que ahorra. ¿De qué lado del tablero estás?».
+**Caption:** «La misma subida de tipos, dos teléfonos: a Lucía le cuesta 62 $ al mes y a Marco le da 8. ¿De qué lado estás? Ejemplo
+hipotético. #tiposdeinteres #finanzaspersonales #dinero #ahorro · Contenido informativo, no es asesoramiento financiero».
+**YouTube:** «Suben los tipos: a ella le cuesta 62 $ al mes, a él le da 8» (58).
+
+## Idea 4 · Don Rogelio y su EBITDA
+
+| | Texto (0–3 s) | Fotograma 0 | Pregunta → cierre |
+|---|---|---|---|
+| **A · #21 media frase (GANA)** | «"¡UN MILLÓN DE VENTAS Y 200.000 DE EBITDA!"… y en marzo cerró» | Don Rogelio brindando; en la ventana, «SE TRASPASA» | ¿Cómo? → la cascada |
+| B · #1 lo que costó | «200.000 $ DE EBITDA. −22.500 $ EN LA CUENTA» | Dos cifras, verde y roja | ¿Dónde se fue? → cascada |
+| C · #3 nadie te dice | «NADIE TE DICE LO QUE EL EBITDA NO CUENTA» | Un ticket largo con líneas tapadas | ¿Qué? → intereses, horno… |
+
+**Gana A:** personaje que se equivoca en el s 0 con el final a la vista (técnica 30). **Promesa:** «Vas a ver las 4 cifras que el
+EBITDA no cuenta». **Bucle:** «¿Cuánto le quedó de esos 200.000? Apuesta». **Cierre:** «El EBITDA no miente: solo no lo cuenta todo.
+¿Qué cifra te habrían enseñado a ti?».
+**Caption:** «Un millón de ventas, 200.000 de EBITDA… y cerró. Las 4 cifras que el EBITDA no cuenta. Ejemplo hipotético. #negocios
+#emprender #finanzas #dinero · Contenido informativo, no es asesoramiento financiero».
+**YouTube:** «Un millón de ventas, 200.000 de EBITDA… y cerró» (47).
