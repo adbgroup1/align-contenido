@@ -1,5 +1,24 @@
 # Resultados 2026-W52 (Instagram Reels, Metricool; hora de publicación en México)
 
+## Medida 27 dic 2026 (10:00 Madrid)
+| Pieza | Publicado (MX) | Edad | Vistas | Alcance | Likes | Com. | Guard. | Compart. | Tiempo medio s | % pasa 3 s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| W52-13 Marvel (H84) | 21 dic 20:00 | ≈5,4 d | 1.630 | 1.177 | 18 | 1 | 3 | 0 | 15,6 | 64,1 |
+| **W52-08 «0,5 % o 10.000 $» (H75 var. 1)** | 25 dic 19:30 | ≈1,35 d | **1.464** | 1.124 | 13 | 1 | 0 | 0 | 18,5 | 66,3 |
+| W52-05 La Calcu var. 2 (H57) | 22 dic 19:30 | ≈4,4 d | 1.408 | 1.178 | 27 | 1 | 2 | 0 | 20,2 | 75,0 |
+| W52-14 canción 1994 | 23 dic 19:30 | ≈3,4 d | 730 | 555 | 8 | 1 | 0 | 0 | 16,3 | 67,9 |
+| W51-08 montaña rusa 3D | 23 dic 13:30 | ≈3,8 d | 172 | 151 | 0 | 1 | 1 | 0 | 13,8 | 69,2 |
+| W52-15 jitomate | 24 dic 19:30 | ≈2,6 d | 179 | 157 | 2 | 1 | 0 | 0 | 8,4 | 65,2 |
+| W52-09 12 días de Navidad | 24 dic 13:30 | ≈2,7 d | 162 | 137 | 1 | 1 | 1 | 0 | 14,0 | 71,7 |
+| W52-03 regalo a 12 meses | 21 dic 13:30 | ≈5,8 d | 136 | 109 | 1 | 1 | 0 | 0 | 11,5 | 52,3 |
+| W51-10 «Esta vez es diferente» | 22 dic 13:30 | ≈4,6 d | 113 | 108 | 0 | 1 | 0 | 0 | 9,6 | 72,9 |
+| W53-02 YouTube 1.650 M (H84 var. 1) | 26 dic 19:30 | ≈0,37 d | 154 | 121 | 1 | 1 | 0 | 0 | 23,3 | 63,6 |
+
+- Mediana de los 10 últimos recalculada hoy: **175,5** (sin W53-02: 179). **W52-08 8,3× → DESPEGA** (umbral 878 y >1.000). Marvel 9,3× (plano). La Calcu 8,0×. Canción 4,2× pero corto (<1.000).
+- 3 de 10 llegan a 1.000. Compartidos: 0 en los 10.
+- YouTube (1 comentario en todo = relleno de Metricool): mediana 17–23 dic 1.046 (20 nov–9 dic: 1.210, −14 %). W52-20 La Calcu: 0 vistas = sin dato fiable. Del 24–26 dic sin fila aún.
+- TikTok W53-02: 72 vistas, 4 likes, 1 com., 9 s. Facebook W53-02: 120 vistas, 0 likes, 6 s. Seguidores 20→26 dic: IG 27→30, YT 111→117, TikTok 2.
+
 ## Medida 26 dic 2026 (10:00 Madrid)
 | Pieza | Publicado (MX) | Edad | Vistas | Alcance | Likes | Com. | Guard. | Compart. | Tiempo medio s | % pasa 3 s |
 |---|---|---|---|---|---|---|---|---|---|---|

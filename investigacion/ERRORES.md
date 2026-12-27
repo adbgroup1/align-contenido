@@ -20,7 +20,7 @@ todo el rato los mismos errores».*
 
 | Fórmula | Pruebas (vistas) | Qué hacer en su lugar |
 |---|---|---|
-| Dato suelto de inflación, precios o tasas de un país | W52-15 jitomate 178 · inflación de noviembre 130 · botón de la Fed 179 | Solo si hay un personaje o una decisión que le cambia la vida a quien mira, y en dólares o euros |
+| Dato suelto de inflación, precios o tasas de un país | W52-15 jitomate 178 · inflación de noviembre 130 · botón de la Fed 179 · 12 días de Navidad (precios) 162 | Solo si hay un personaje o una decisión que le cambia la vida a quien mira, y en dólares o euros |
 | Concepto de inversión explicado, sin nada que decidir | Cetes 143 · burbujas 113 · montaña rusa 171 | Poner al que mira a elegir o a calcular (ver abajo) |
 | Comedia suelta, sin personaje conocido ni cifra | W52-03 regalo a plazos 136 · última hora, quincena 140 · suegra 178 | Personaje de serie con un conflicto claro, o fuera |
 | Biografía o cifra antigua de un famoso | Buffett 39 · Lee Majors 142 | Una decisión suya (una compra, un error) contra la cifra de hoy |
@@ -43,3 +43,9 @@ personas en los flojos y 1,7 en los buenos. Retener no basta: el vídeo tiene qu
 se vea reflejado.
 
 ## Diario (lo rellena Resultados: fecha · ID · vistas a 48 h · fórmula · causa · qué se cambia)
+- 27 dic · W51-10 «Esta vez es diferente» (flor 1637 / puntocom 2000) · 113 a 7 d · concepto de inversión (burbujas) · causa: tres épocas y ninguna persona ni elección: el que mira solo escucha una lección · cambio: ninguno; sigue bloqueada.
+- 27 dic · W52-03 regalo a 12 meses · 136 · comedia suelta · causa: chiste de calendario sin personaje conocido ni cifra · cambio: ninguno; sigue bloqueada.
+- 27 dic · W52-09 «12 días de Navidad cuestan 52.983 $» · 162 a 1,7 d (compartidos 0 con «envíaselo») · dato suelto de precios (índice anual) · causa: es una lista de precios sin personaje ni decisión; la cifra no se contrasta con nada del que mira · cambio: añadida a la fórmula bloqueada de datos sueltos.
+- 27 dic · W51-08 montaña rusa 3D «100 $, 30 años, tres caídas» · 171 · concepto de inversión explicado · causa: el que mira solo mira caer la montaña, no elige (la versión que sí hace elegir, «bajó 50 %, subió 50 %», dio 658) · cambio: ninguno; sigue bloqueada.
+- 27 dic · W52-15 exprés jitomate · 179 a 7 d · dato suelto de inflación de un país (INEGI) · causa: precio de un solo país, sin personaje; en un exprés no hubo tiempo de buscar contraste · cambio: bloqueada ya; los exprés de precios de un país no se publican.
+- **Corto, 27 dic:** W52-14 canción de 1994 · 730 · cifra grande sin contraste ni elección; tema repetido fuera (22 canales, mediana ~1 mil). Se repite una vez con otro activo y la cifra contra un sueldo.

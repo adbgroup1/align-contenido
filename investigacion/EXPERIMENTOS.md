@@ -15,23 +15,49 @@ pasados se mueven al histórico los lunes (Resultados).
 
 ## Estado (lo reescribe Resultados cada día)
 
-*26 dic 2026 (Resultados, 10:00, y repaso de Claude con Metricool por la tarde).*
+### 27 dic 2026 (Resultados, 10:00 Madrid)
 
-- **Instagram:** 11 de 47 reels llegan a 1.000; mediana de todos, 193; 29 por debajo de 250. Mejor: W49-25 «Tía Chuy», 2.649.
-- **YouTube:** mediana de unas 1.050 por vídeo; va mejor que Instagram.
-- **TikTok:** conectada el 26 dic (@align_finance); el primer vídeo sale esa noche.
-- **Facebook:** página «ALIGN by ADB», activa el 26 dic; el primer reel sale esa noche.
-- Al feed (pedido 26 dic): W52-13 · Marvel, 4.000 millones por unos cómics · 1.628.
-- **Lo último:** W52-14 «canción de 1994» 729 (corto; repetir una vez con otro activo famoso) · W52-08 «0,5 % o 10.000 $» 241
-  a las 14 h (sin veredicto) · W52-09 «12 días» 162 y W52-15 «jitomate» 178 (flojos).
-- **Compartidos:** 0 desde el 23 dic. El CTA «envíaselo a…» no los mueve.
+**DESPEGA: W52-08 «¿0,5 % o 10.000 $?» (H75 var. 1, Alain): 1.464 vistas a 1,35 d = 8,3× la mediana recalculada (175).** Marvel a la
+misma edad: 1.626. Reproduce lo que ya hizo W52-02 (658). H75 → **ESCALAR** (dos publicaciones, las dos ≥ 3,7× la mediana). Por qué:
+pregunta trampa con cifra pequeña contra cifra grande + contador de años: el que mira elige y se equivoca (mecanismo 2), con Alain.
+Objetivo grande de 10.000: a 8,5× del mejor (Tía Chuy, 2.649).
+
+- **Instagram, 10 últimos reels (23 dic–26 dic): 3 de 10 llegan a 1.000** (W52-13 Marvel 1.630 · W52-08 1.464 · W52-05 La Calcu 1.408),
+  1 en curso (W53-02, 154 a 0,37 d), **1 corto** (canción 1994, 730) y **5 flojos** (<250). Mediana de los 10, **recalculada hoy: 175,5**
+  (sin el de 9 h, 179). Mediana de todo lo publicado el 10–26 dic (26 reels): 179 a 7 d. Meta (todos): lejos.
+- **Cada corto, qué le faltó:** W52-14 canción de 1994 (730): cifra grande (2,5–3 M al año) pero **sin contraste que la haga parecer una
+  locura ni elección para el que mira**; tema no libre (22 canales hicieron «cuánto cobra cada Navidad la canción», mediana ~1 mil).
+  Repetir una vez con **un activo que no circule** y la cifra contra un sueldo.
+- **Flojos de los últimos 4 días (todos en fórmula ya bloqueada o por bloquear, en ERRORES.md):** W51-10 «esta vez es diferente» 113 ·
+  W52-03 regalo a 12 meses 136 · W52-09 12 días de Navidad 162 · W51-08 montaña rusa 3D 172 · W52-15 jitomate 179. Los 5 son
+  **dato o concepto sin persona, sin decisión y sin cifra contra otra**; los 3 buenos (1.408–1.630) tienen **una elección o una cifra
+  gigante contra otra**. Compartidos: 0 en los 10 (el CTA «envíaselo» no mueve nada).
+- **YouTube (por vídeo, 17–23 dic, 10 vídeos): mediana 1.046** frente a **1.210 del 20 nov–9 dic: −14 %**. Casi todos entre 984 y
+  1.381; ninguno por debajo de 980 salvo el Buffett (516) y el mudo (118). Mejor: Marvel 1.381. **YouTube no discrimina**
+  (la lotería 998 y la frutinovela 1.005 llegan igual que Marvel): lo que da 1.000 allí es la distribución del Short, no el
+  mecanismo. Del 24 al 26 dic Metricool aún no da fila de YouTube (W52-14: error de cuota de subida): «sin datos aún».
+- **W52-20 La Calcu, salario mínimo 2027 (10 dic): YouTube marca 0 vistas y sin duración media**, mientras en Instagram hizo 1.572.
+  Es dato de Metricool, no de rendimiento (los otros Shorts de esos días suman ~1.000 y este 0, con 1 comentario que Metricool
+  asigna a todos). Probable: vídeo no público, bloqueado o mal enlazado en YouTube. **Sin dato fiable; Andrés o Decisiones
+  deben abrirlo en YouTube Studio.** Mientras tanto no cuenta para la mediana de YouTube.
+- **TikTok (@align_finance): 1 vídeo, W53-02, 72 vistas a 0,37 d**, 4 likes, 1 comentario, 0 compartidos, 9 s de media; 2 seguidores en
+  total. **Facebook: 1 reel, W53-02, 120 vistas**, 0 likes, 6 s de media; 0 seguidores. Sin mediana todavía (con 1 vídeo no hay
+  comparación; H94 sigue abierta).
+- **Seguidores (20→26 dic):** Instagram 27→30 (+3); YouTube 111→117 (+6; suscriptores del canal); TikTok 0→2; Facebook 0.
+  **Compartidos de la semana:** Instagram 2 (W52-02, el 19 dic), YouTube 0, TikTok 0, Facebook sin dato.
+- **W53-02 (YouTube 1.650 M, H84 var. 1): 154 a 0,37 d.** Sin veredicto: a esa edad W52-08 llevaba 241 a 0,6 d. Se vuelve a medir mañana.
+- Al feed (pedido 26 dic): W52-13 · Marvel, 4.000 millones por unos cómics · 1.630. Sin otro nuevo (≥ 1.500): **W52-08 aún 1.464; si pasa de 1.500 se apunta mañana**.
+
+### 26 dic 2026 (ayer)
+11 de 47 reels llegan a 1.000 (23 %); mediana de todos 193; 29 por debajo de 250. W52-08 a 0,6 d: 241 (sin veredicto). Marvel 1.628, La
+Calcu 1.405 y GTA 1.310 planos; W52-14 canción 729 (2,86× la mediana fija de 255).
 
 ## Calendario
 
 | Día | Vídeo | Qué prueba | Situación |
 |---|---|---|---|
-| Sáb 26 | W53-02 YouTube, 1.650 millones | H84 (Marvel, var. 1) + H61 | Programado 20:30 España |
-| Dom 27 | W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain) | H79 + H64 + H65 | Programado |
+| Sáb 26 | W53-02 YouTube, 1.650 millones | H84 (Marvel, var. 1) + H61 | Publicado: IG 154 · TikTok 72 · Facebook 120 a 0,37 d; se mide mañana |
+| Dom 27 | W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain) | H79 + H64 + H65 | Programado (sale hoy 13:30 MX) |
 | Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Programado |
 | Mar 29 | W53-07 «Tres cajas: ¿cuál abres?» (nuevo, en dólares; voz Valeria) | H16 + H38 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Mié 30 | W53-01 pizzas y bitcoins, corregido (quien las cobró las gastó; precio del 26 dic; voz Brian) | H84 (var. 2) + H64 | Programado 13:30 MX (20:30 ES), 4 redes |
@@ -45,6 +71,8 @@ Tesla–SpaceX, aprobado con 7,5, caduca el 31: solo si falla otro.
 
 ## Lo que ESCALA
 
+- **H75 · Pregunta trampa con Alain (0,5 % o 10.000 $):** 1.464 y 658 (W52-08, W52-02). ESCALAR el 27 dic: hasta 2 variaciones pedidas
+  en el buzón para la tanda del 3 ene en adelante, con otra cifra pequeña contra otra grande y contador (no el pizarrón SÍ/NO). Nunca dos días seguidos.
 - **H57 · La Calcu y el contador que cambia de unidad**, con un dato que todos conocen: 1.572, 1.405 y 1.310. Como mucho 2 en
   7 días.
 - **H84 · Cifra gigante de algo famoso contra la que lo hace parecer una locura:** Marvel, 1.628. Quedan W53-02 y W53-01;
