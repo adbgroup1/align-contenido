@@ -1,0 +1,24 @@
+{
+ "id": "uT4b_XiP29E",
+ "url": "https://www.youtube.com/shorts/uT4b_XiP29E",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas); Gemini no respondió en 20 min el 27 dic",
+ "titulo": "Why One Left Turn Costs $50,000",
+ "canal": "Vault Stake",
+ "vistas": 9450,
+ "ratio": 2348,
+ "duracion_s": 61,
+ "idioma": "en",
+ "estilo_visual": "3D cartoon (personajes bola con gorra) en una furgoneta de reparto",
+ "hook": {
+  "texto_y_visual_0_3s": "Un repartidor gira a la izquierda y el jefe le llama al instante; rótulo «NEVER GO LEFT» en el s 0"
+ },
+ "segundo_gancho": "persona que hace algo normal y un jefe que lo castiga: ¿por qué un giro cuesta 50.000 $?",
+ "momento_wow": "la cifra (50.000 $ al mes por unos segundos de espera, a escala de miles de camiones)",
+ "ritmo": "sin dato",
+ "reaccion_comentarios": "comentarios discuten si es verdad («40 segundos para dar la vuelta a la manzana») y la pregunta final «¿seguirías esta regla?»",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Un detalle diminuto de un negocio que todos ven (el giro, la cola, la caja) multiplicado por la escala = cifra gigante. Para ALIGN: «¿Por qué el súper pone la leche al fondo?» o «un minuto de cola, ¿cuánto cuesta?», con personaje de serie y la cifra contrastada (solo con fuente).",
+ "fecha_ficha": "2026-12-27",
+ "ronda": "tarde"
+}

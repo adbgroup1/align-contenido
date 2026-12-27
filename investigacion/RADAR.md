@@ -52,6 +52,7 @@ salen vídeos de 15–38 mil. En Instagram no hay ese colchón: hay que llegar p
   de antes: Anidoc Team [mjNO8_HgPP4](https://www.youtube.com/shorts/mjNO8_HgPP4) el buffet **1,56 M** · Bizruv [f_LuqH748b4](https://www.youtube.com/shorts/f_LuqH748b4)
   el gimnasio 314 mil (r 860). **Sin persona rinde menos:** Ryanair con imágenes de archivo 2,4 mil (canal 2 de 15); «¿ganan dinero las empresas de
   IA?» (`KFRkYkUAEtw`) 15 mil pero en un canal de 80 mil (r 0,2).
+- **Más evidencia (tarde 27 dic, plan B):** Vault Stake [uT4b_XiP29E](https://www.youtube.com/shorts/uT4b_XiP29E) «Why One Left Turn Costs $50,000» **9,5 mil con 4 suscriptores** (3D, «NEVER GO LEFT» en el s 0: un detalle diminuto del negocio × escala) · Toolsclips [pY6Zfx8XFLk](https://www.youtube.com/shorts/pY6Zfx8XFLk) el tendero que compra todas las palas en 1848, 10 mil (r 1,1).
 - **Gancho 0–3 s:** la persona y su acción absurda en grande, con la cifra («tiró 1 millón a la basura»), y el titular que la nombra.
 - **En ALIGN:** Alain narra (H65) o un personaje de serie; `pizarra` o 2D con personajes; la marca **solo nombrada** (sin logo ni imagen). Ideas:
   «La impresora casi gratis y la tinta más cara que el champán» (casilla **cómo gana dinero un negocio**) · «El restaurante que vende 1 millón al
@@ -97,6 +98,7 @@ salen vídeos de 15–38 mil. En Instagram no hay ese colchón: hay que llegar p
 - **Evidencia (23 cuentas):** The Small Switch [qO9xp6dG7Io](https://www.youtube.com/shorts/qO9xp6dG7Io) 2,8 M (r 1.260) · BatExplainO
   [JLzUMdQWc9k](https://www.youtube.com/shorts/JLzUMdQWc9k) r 1.166 · Amzi [CMa2AY6APCI](https://www.youtube.com/shorts/CMa2AY6APCI) r 430 (el número sobre la
   cabeza).
+- **Ronda de tarde 27 dic (Claude, plan B con fotogramas):** COTIDIAN [Rnj4Qe3Vr6c](https://www.youtube.com/shorts/Rnj4Qe3Vr6c) «El millonario y el pescador» **1,05 M en 7 días (r 105), en español**: dos visiones del dinero en 2D de palitos, el plan del rico dibujado como un anillo «AÑO 20» que vuelve al «HOY»; los comentarios se parten («ya vivía su sueño» contra «¿y cuando se rompa el bote?»). Refuerza #4 en su variante **sin cifra**: el debate lo pone la audiencia. Para ALIGN, con cifras reales y el colchón como segundo giro.
 - **En ALIGN:** «Si en la cena de fin de año se viera el patrimonio real de cada uno» (el que más gana va en rojo por la tarjeta), 2D con burbujas HUD.
 - **¿Probado?** No.
 

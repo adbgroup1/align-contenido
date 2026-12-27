@@ -1,0 +1,24 @@
+{
+ "id": "Rnj4Qe3Vr6c",
+ "url": "https://www.youtube.com/shorts/Rnj4Qe3Vr6c",
+ "fuente": "claude+fotogramas",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas); Gemini no respondió en 20 min el 27 dic",
+ "titulo": "El millonario y el pescador",
+ "canal": "COTIDIAN",
+ "vistas": 1054468,
+ "ratio": 105,
+ "duracion_s": 147,
+ "idioma": "es",
+ "estilo_visual": "2D de palitos (cabeza redonda) con subtítulos amarillos y un HUD circular «AÑO 20»",
+ "hook": {
+  "texto_y_visual_0_3s": "Un ejecutivo trajeado en el muelle le explica un plan a un pescador feliz; bocadillo de diálogo vacío que se llena"
+ },
+ "segundo_gancho": "«Después te retiras… y vas a vivir justo donde ya estaba» (el giro llega en el HUD del año 20)",
+ "momento_wow": "el círculo de 20 años que vuelve al punto de partida («llegar justo adonde ya estaba»)",
+ "ritmo": "sin dato",
+ "reaccion_comentarios": "debate partido en comentarios: «el pescador ya vivía su sueño» contra «¿y cuando se rompa el bote y no tengas un centavo?» (fondo de emergencia)",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Parábola de dinero con dos personas y dos visiones (mecanismo 4) que divide a la audiencia y por eso se comenta. Para ALIGN: la misma estructura pero con cifras reales y sin moraleja cerrada: «Dos amigos con 30 años: uno trabaja 20 años más para retirarse, otro baja el ritmo hoy… ¿quién llega antes?». Usar el debate de comentarios (colchón) como segundo giro.",
+ "fecha_ficha": "2026-12-27",
+ "ronda": "tarde"
+}

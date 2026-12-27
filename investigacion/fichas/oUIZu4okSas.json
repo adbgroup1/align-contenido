@@ -1,0 +1,24 @@
+{
+ "id": "oUIZu4okSas",
+ "url": "https://www.youtube.com/shorts/oUIZu4okSas",
+ "fuente": "claude (datos y miniatura)",
+ "modelo": "sin Gemini (plan B: datos + hoja de 4 fotogramas); Gemini no respondió en 20 min el 27 dic",
+ "titulo": "This CEO Did the Impossible…",
+ "canal": "Elite Profit",
+ "vistas": 30948,
+ "ratio": 6.1,
+ "duracion_s": 25,
+ "idioma": "en",
+ "estilo_visual": "sin hoja revisada (miniatura y datos)",
+ "hook": {
+  "texto_y_visual_0_3s": "Una empresa de mil millones con 25 empleados en 10 meses"
+ },
+ "segundo_gancho": "sin dato",
+ "momento_wow": "la cifra: 25 personas contra 1.000 M$",
+ "ritmo": "sin dato",
+ "reaccion_comentarios": "sin comentarios útiles",
+ "recetas_remotion": [],
+ "idea_para_ALIGN": "Cifra gigante contra una cifra ridículamente pequeña (mecanismo 1) en 25 s. Para ALIGN: «¿Cuánto vale cada empleado?» con una empresa conocida y fuente (ventas o valoración ÷ plantilla).",
+ "fecha_ficha": "2026-12-27",
+ "ronda": "tarde"
+}
