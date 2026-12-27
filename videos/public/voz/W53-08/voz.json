@@ -1,0 +1,596 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v4",
+ "voz": "2MReRxwHryPADP3eO7Va",
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Qué te quita más: diez cafés al mes… o un dos por ciento?",
+   "archivo": "hook.mp3",
+   "segundos": 4.440816,
+   "palabras": [
+    {
+     "t": "¿Qué",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "te",
+     "inicio": 0.2,
+     "fin": 0.24
+    },
+    {
+     "t": "quita",
+     "inicio": 0.32,
+     "fin": 0.56
+    },
+    {
+     "t": "más:",
+     "inicio": 0.6,
+     "fin": 1.36
+    },
+    {
+     "t": "diez",
+     "inicio": 1.44,
+     "fin": 1.56
+    },
+    {
+     "t": "cafés",
+     "inicio": 1.6,
+     "fin": 2
+    },
+    {
+     "t": "al",
+     "inicio": 2.08,
+     "fin": 2.16
+    },
+    {
+     "t": "mes…",
+     "inicio": 2.24,
+     "fin": 3.2
+    },
+    {
+     "t": "o",
+     "inicio": 3.24,
+     "fin": 3.28
+    },
+    {
+     "t": "un",
+     "inicio": 3.36,
+     "fin": 3.44
+    },
+    {
+     "t": "dos",
+     "inicio": 3.52,
+     "fin": 3.6
+    },
+    {
+     "t": "por",
+     "inicio": 3.68,
+     "fin": 3.76
+    },
+    {
+     "t": "ciento?",
+     "inicio": 3.84,
+     "fin": 4.48
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Elige ya. En veinte segundos sabes cuál se lleva más.",
+   "archivo": "promesa.mp3",
+   "segundos": 3.709388,
+   "palabras": [
+    {
+     "t": "Elige",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "ya.",
+     "inicio": 0.48,
+     "fin": 1.04
+    },
+    {
+     "t": "En",
+     "inicio": 1.12,
+     "fin": 1.2
+    },
+    {
+     "t": "veinte",
+     "inicio": 1.28,
+     "fin": 1.44
+    },
+    {
+     "t": "segundos",
+     "inicio": 1.52,
+     "fin": 2
+    },
+    {
+     "t": "sabes",
+     "inicio": 2.16,
+     "fin": 2.48
+    },
+    {
+     "t": "cuál",
+     "inicio": 2.56,
+     "fin": 2.72
+    },
+    {
+     "t": "se",
+     "inicio": 2.8,
+     "fin": 2.88
+    },
+    {
+     "t": "lleva",
+     "inicio": 2.92,
+     "fin": 3.12
+    },
+    {
+     "t": "más.",
+     "inicio": 3.2,
+     "fin": 3.76
+    }
+   ]
+  },
+  {
+   "id": "cafes",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Inviertes trescientos dólares al mes. Diez cafés al mes, en treinta años: diez mil ochocientos dólares.",
+   "archivo": "cafes.mp3",
+   "segundos": 6.844082,
+   "palabras": [
+    {
+     "t": "Inviertes",
+     "inicio": 0,
+     "fin": 0.56
+    },
+    {
+     "t": "trescientos",
+     "inicio": 0.64,
+     "fin": 1.2
+    },
+    {
+     "t": "dólares",
+     "inicio": 1.28,
+     "fin": 1.6
+    },
+    {
+     "t": "al",
+     "inicio": 1.64,
+     "fin": 1.68
+    },
+    {
+     "t": "mes.",
+     "inicio": 1.76,
+     "fin": 2.48
+    },
+    {
+     "t": "Diez",
+     "inicio": 2.56,
+     "fin": 2.72
+    },
+    {
+     "t": "cafés",
+     "inicio": 2.84,
+     "fin": 3.04
+    },
+    {
+     "t": "al",
+     "inicio": 3.12,
+     "fin": 3.2
+    },
+    {
+     "t": "mes,",
+     "inicio": 3.36,
+     "fin": 3.76
+    },
+    {
+     "t": "en",
+     "inicio": 3.84,
+     "fin": 3.92
+    },
+    {
+     "t": "treinta",
+     "inicio": 4,
+     "fin": 4.24
+    },
+    {
+     "t": "años:",
+     "inicio": 4.32,
+     "fin": 5.04
+    },
+    {
+     "t": "diez",
+     "inicio": 5.12,
+     "fin": 5.28
+    },
+    {
+     "t": "mil",
+     "inicio": 5.36,
+     "fin": 5.52
+    },
+    {
+     "t": "ochocientos",
+     "inicio": 5.6,
+     "fin": 6.08
+    },
+    {
+     "t": "dólares.",
+     "inicio": 6.16,
+     "fin": 6.88
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Y el dos por ciento? Parece nada.",
+   "archivo": "bucle.mp3",
+   "segundos": 2.507755,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "el",
+     "inicio": 0.2,
+     "fin": 0.24
+    },
+    {
+     "t": "dos",
+     "inicio": 0.32,
+     "fin": 0.4
+    },
+    {
+     "t": "por",
+     "inicio": 0.48,
+     "fin": 0.56
+    },
+    {
+     "t": "ciento?",
+     "inicio": 0.64,
+     "fin": 1.44
+    },
+    {
+     "t": "Parece",
+     "inicio": 1.52,
+     "fin": 1.84
+    },
+    {
+     "t": "nada.",
+     "inicio": 1.92,
+     "fin": 2.56
+    }
+   ]
+  },
+  {
+   "id": "contador",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Hay fondos que cobran el dos por ciento al año, y otros el cero coma dos. Mira el contador.",
+   "archivo": "contador.mp3",
+   "segundos": 5.955918,
+   "palabras": [
+    {
+     "t": "Hay",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "fondos",
+     "inicio": 0.24,
+     "fin": 0.56
+    },
+    {
+     "t": "que",
+     "inicio": 0.6,
+     "fin": 0.64
+    },
+    {
+     "t": "cobran",
+     "inicio": 0.72,
+     "fin": 1.04
+    },
+    {
+     "t": "el",
+     "inicio": 1.12,
+     "fin": 1.2
+    },
+    {
+     "t": "dos",
+     "inicio": 1.28,
+     "fin": 1.36
+    },
+    {
+     "t": "por",
+     "inicio": 1.52,
+     "fin": 1.6
+    },
+    {
+     "t": "ciento",
+     "inicio": 1.68,
+     "fin": 1.92
+    },
+    {
+     "t": "al",
+     "inicio": 1.96,
+     "fin": 2
+    },
+    {
+     "t": "año,",
+     "inicio": 2.08,
+     "fin": 2.4
+    },
+    {
+     "t": "y",
+     "inicio": 2.72,
+     "fin": 2.8
+    },
+    {
+     "t": "otros",
+     "inicio": 2.88,
+     "fin": 3.28
+    },
+    {
+     "t": "el",
+     "inicio": 3.36,
+     "fin": 3.6
+    },
+    {
+     "t": "cero",
+     "inicio": 3.68,
+     "fin": 3.84
+    },
+    {
+     "t": "coma",
+     "inicio": 3.92,
+     "fin": 4.08
+    },
+    {
+     "t": "dos.",
+     "inicio": 4.16,
+     "fin": 4.88
+    },
+    {
+     "t": "Mira",
+     "inicio": 4.96,
+     "fin": 5.12
+    },
+    {
+     "t": "el",
+     "inicio": 5.16,
+     "fin": 5.2
+    },
+    {
+     "t": "contador.",
+     "inicio": 5.48,
+     "fin": 6
+    }
+   ]
+  },
+  {
+   "id": "bucle2",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Y no se para ahí.",
+   "archivo": "bucle2.mp3",
+   "segundos": 1.410612,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "no",
+     "inicio": 0.24,
+     "fin": 0.32
+    },
+    {
+     "t": "se",
+     "inicio": 0.4,
+     "fin": 0.48
+    },
+    {
+     "t": "para",
+     "inicio": 0.6,
+     "fin": 0.72
+    },
+    {
+     "t": "ahí.",
+     "inicio": 0.8,
+     "fin": 1.36
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "En treinta años, esa diferencia se lleva ciento dos mil dólares. Casi todo lo que pusiste tú.",
+   "archivo": "wow.mp3",
+   "segundos": 6.269388,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "treinta",
+     "inicio": 0.24,
+     "fin": 0.48
+    },
+    {
+     "t": "años,",
+     "inicio": 0.64,
+     "fin": 1.2
+    },
+    {
+     "t": "esa",
+     "inicio": 1.32,
+     "fin": 1.44
+    },
+    {
+     "t": "diferencia",
+     "inicio": 1.52,
+     "fin": 2
+    },
+    {
+     "t": "se",
+     "inicio": 2.08,
+     "fin": 2.16
+    },
+    {
+     "t": "lleva",
+     "inicio": 2.213,
+     "fin": 2.4
+    },
+    {
+     "t": "ciento",
+     "inicio": 2.64,
+     "fin": 2.96
+    },
+    {
+     "t": "dos",
+     "inicio": 3.04,
+     "fin": 3.2
+    },
+    {
+     "t": "mil",
+     "inicio": 3.36,
+     "fin": 3.52
+    },
+    {
+     "t": "dólares.",
+     "inicio": 3.68,
+     "fin": 4.56
+    },
+    {
+     "t": "Casi",
+     "inicio": 4.667,
+     "fin": 4.88
+    },
+    {
+     "t": "todo",
+     "inicio": 4.96,
+     "fin": 5.2
+    },
+    {
+     "t": "lo",
+     "inicio": 5.28,
+     "fin": 5.32
+    },
+    {
+     "t": "que",
+     "inicio": 5.36,
+     "fin": 5.44
+    },
+    {
+     "t": "pusiste",
+     "inicio": 5.52,
+     "fin": 5.84
+    },
+    {
+     "t": "tú.",
+     "inicio": 5.92,
+     "fin": 6.32
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "El café no era el problema. ¿Sabes cuánto cobra el tuyo?",
+   "archivo": "cierre.mp3",
+   "segundos": 3.395918,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "café",
+     "inicio": 0.24,
+     "fin": 0.48
+    },
+    {
+     "t": "no",
+     "inicio": 0.56,
+     "fin": 0.64
+    },
+    {
+     "t": "era",
+     "inicio": 0.72,
+     "fin": 0.8
+    },
+    {
+     "t": "el",
+     "inicio": 0.84,
+     "fin": 0.88
+    },
+    {
+     "t": "problema.",
+     "inicio": 0.96,
+     "fin": 1.84
+    },
+    {
+     "t": "¿Sabes",
+     "inicio": 1.88,
+     "fin": 2.16
+    },
+    {
+     "t": "cuánto",
+     "inicio": 2.2,
+     "fin": 2.44
+    },
+    {
+     "t": "cobra",
+     "inicio": 2.48,
+     "fin": 2.64
+    },
+    {
+     "t": "el",
+     "inicio": 2.72,
+     "fin": 2.76
+    },
+    {
+     "t": "tuyo?",
+     "inicio": 2.8,
+     "fin": 3.36
+    }
+   ]
+  }
+ ]
+}

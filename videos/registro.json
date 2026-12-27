@@ -957,6 +957,18 @@
    "leccion": "si",
    "cta": "si",
    "fecha": "2026-12-26"
+  },
+  {
+   "id": "W53-08",
+   "estilo": "grafica",
+   "formato": "pregunta trampa con balanza y contador",
+   "cierre": "pregunta",
+   "pista": "minimal-ambient-tech.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-27"
   }
  ]
 }

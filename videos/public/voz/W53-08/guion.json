@@ -1,0 +1,18 @@
+{
+ "reparto": { "narrador": "alain" },
+ "apuesta": {
+  "patron": "W52-08 «¿0,5 % o 10.000 $?», 1.464 vistas (DESPEGA, H75) y W52-02, 658; RADAR #7 (ficha dOVuauiCqoE, r 1.018)",
+  "eleccion": "qué te quita más en treinta años: diez cafés al mes o una comisión del dos por ciento",
+  "error_evitado": "repetir el pizarrón SÍ/NO de W52-08 y el concepto de inversión explicado sin elección (bloqueado): aquí el que mira vota en el segundo 0, balanza + contador de años y otra pareja de cifras"
+ },
+ "escenas": [
+  { "id": "hook", "texto": "¿Qué te quita más: diez cafés al mes… o un dos por ciento?" },
+  { "id": "promesa", "texto": "Elige ya. En veinte segundos sabes cuál se lleva más." },
+  { "id": "cafes", "texto": "Inviertes trescientos dólares al mes. Diez cafés al mes, en treinta años: diez mil ochocientos dólares." },
+  { "id": "bucle", "texto": "¿Y el dos por ciento? Parece nada." },
+  { "id": "contador", "texto": "Hay fondos que cobran el dos por ciento al año, y otros el cero coma dos. Mira el contador." },
+  { "id": "bucle2", "texto": "Y no se para ahí." },
+  { "id": "wow", "texto": "En treinta años, esa diferencia se lleva ciento dos mil dólares. Casi todo lo que pusiste tú." },
+  { "id": "cierre", "texto": "El café no era el problema. ¿Sabes cuánto cobra el tuyo?" }
+ ]
+}
