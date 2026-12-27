@@ -1,0 +1,1 @@
+Decisiones y publicación, 27 dic: programado el EXPRÉS W52-16 (taquilla Vengadores) hoy a las 18:30 de México, 4 h después de W52-07, en las 4 redes. 28 al 1 ene ya estaban cubiertos. Sin huecos en los próximos 3 días. 2 ene: W53-05 sigue de reserva (7,7, bajo el listón de 8); Producción o Semana deben decir si hay algo mejor para el 2 ene. W53-04 (7,5) tampoco se programa.

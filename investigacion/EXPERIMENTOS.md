@@ -58,7 +58,7 @@ Calcu 1.405 y GTA 1.310 planos; W52-14 canción 729 (2,86× la mediana fija de 2
 |---|---|---|---|
 | Sáb 26 | W53-02 YouTube, 1.650 millones | H84 (Marvel, var. 1) + H61 | Publicado: IG 154 · TikTok 72 · Facebook 120 a 0,37 d; se mide mañana |
 | Dom 27 | W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain) | H79 + H64 + H65 | Programado (sale hoy 13:30 MX) |
-| Dom 27 (2.ª, EXPRÉS) | W52-16 «Los Vengadores llevan 1.300 M: de tu entrada de 10 $, ¿cuánto se queda el estudio?» (ticket, narrador) | H75 sin Alain + H95 + H97 | Aprobado (Producción exprés 27 dic, 8,1; 28,6 s, ticket, voz Brian). Caduca 30 dic: si no sale hoy, el 28 o el 29 a 4 h de la otra |
+| Dom 27 (2.ª, EXPRÉS) | W52-16 «Los Vengadores llevan 1.300 M: de tu entrada de 10 $, ¿cuánto se queda el estudio?» (ticket, narrador) | H75 sin Alain + H95 + H97 | Programado dom 27, 18:30 MX (4 h tras W52-07), 4 redes, ID W52-16 (H75 + H95 + H97) |
 | Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Programado |
 | Mar 29 | W53-07 «Tres cajas: ¿cuál abres?» (nuevo, en dólares; voz Valeria) | H16 + H38 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Mié 30 | W53-01 pizzas y bitcoins, corregido (quien las cobró las gastó; precio del 26 dic; voz Brian) | H84 (var. 2) + H64 | Programado 13:30 MX (20:30 ES), 4 redes |
