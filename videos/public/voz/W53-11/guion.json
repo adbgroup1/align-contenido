@@ -1,0 +1,47 @@
+{
+ "modelo": "eleven_v3",
+ "voz": "JddqVF50ZSIR7SRbJE6u",
+ "apuesta": {
+  "patron": "«1.000 dólares para todos», 1.405 vistas, y «bajó 50 %, subió 50 %», 658 (el que mira elige y se equivoca); RADAR #10 (ficha kMD6weHY6Ow, 2,7 M) y #7",
+  "eleccion": "con los ojos vendados, una fruta del frutero de quinientas o el frutero entero",
+  "error_evitado": "concepto de inversión explicado sin nada que decidir (bloqueado, cetes 143): el ETF solo se nombra en la pieza 7, cuando el que mira ya jugó"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[excited] Enero de dos mil veintiséis. Diez mil dólares. Quinientas frutas. Coge una."
+  },
+  {
+   "id": "promesa",
+   "texto": "Una de estas tres manos acierta. Tú eliges cuál."
+  },
+  {
+   "id": "dorada",
+   "texto": "[excited] Esta mano cogió la dorada: más setecientos cuarenta y cinco por ciento."
+  },
+  {
+   "id": "bucle",
+   "texto": "[sarcastic] Fácil, ¿no? ¿Y si cogías la podrida?"
+  },
+  {
+   "id": "podrida",
+   "texto": "Menos sesenta y tres por ciento: tres mil setecientos. Y no sabías cuál era cuál."
+  },
+  {
+   "id": "bucle2",
+   "texto": "La tercera no eligió: se llevó el frutero entero."
+  },
+  {
+   "id": "cesta",
+   "texto": "Diez mil seiscientos noventa. Aburrido. Casi la mitad de las frutas lo hizo mejor; la otra mitad, peor."
+  },
+  {
+   "id": "etf",
+   "texto": "Eso es un ETF que copia un índice: no te hace acertar; te quita la necesidad de acertar."
+  },
+  {
+   "id": "cierre",
+   "texto": "¿Qué habrías cogido tú en enero?"
+  }
+ ]
+}
