@@ -2,7 +2,7 @@
 
 *Lo leen todos los agentes antes de decidir. Arriba, lo más reciente. Limpiado el 26 dic 2026: todo lo anterior está, íntegro,
 en `investigacion/historico/EXPERIMENTOS-hasta-26-dic.md` (consúltalo solo si buscas una hipótesis vieja). **La numeración
-sigue en H94.***
+sigue en H96.***
 
 **Quién escribe qué:** Investigación, Ideas y el manager abren hipótesis · Producción y Decisiones apuntan qué publicación
 prueba cada una · **Resultados** mide y es el único que mueve a ESCALAR o MATAR, con cifras.
@@ -72,6 +72,31 @@ Las fórmulas bloqueadas están en `ERRORES.md`. Además: retos de ahorro con ca
   TikTok? Si es así, el problema de Instagram es de la cuenta (pocos seguidores), no del vídeo.
 
 ## Hipótesis de Investigación, por fecha
+
+### Abiertas el 27 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini)
+- **H95 · La fórmula de las cuentas pequeñas que nunca bajan de 1.000: cifra o marca en la primera palabra + una persona que hace algo absurdo o
+  se equivoca en el s 0 + una sola decisión concreta + pregunta binaria o bucle irónico al final.** Revisados los últimos 11–20 vídeos de 16 canales
+  pequeños (API de YouTube, 27 dic): **Dinero en 60s** (382 subs) pasa de 1.000 en **19 de 19** (mínimo 1.175, mediana 1.873; «150.000 €: hipoteca
+  fija o variable», «20.000 € que no vuelven», 14,5 mil) y **El dinero detrás de las cosas** (352 subs) en **10 de 11** (mediana 2.756; Gillette
+  37,8 mil, Ferrari 15,3 mil: «se hizo millonario tirando cuchillas», «demandó a Ferrari porque no le vendían un coche»). **Contraejemplos con la
+  misma cifra en el título pero sin persona ni decisión:** El Club del 1 % 4 de 20 (mediana 149, «tu café de 2 € invertido 20 años») y detrás del
+  MILLÓN 2 de 15 («cómo gana dinero X» con imágenes de archivo). Fichas G: ZaPh71PaSOs, KHrtXhB4BaU, gBAneHbBCAY, pWtgh1m_zcI, ic4kP4ktMSI.
+  **Probar (tanda del 3 ene en adelante):** 3 vídeos de casillas pendientes con la fórmula completa, p. ej. «La impresora casi gratis y la tinta más
+  cara que el champán» (cómo gana dinero un negocio), «El restaurante que factura 1 millón al mes y cierra» (EBITDA, cascada de cifras) y «Vende
+  muchísimo y no gana nada: ¿cuánto pagarías?» (P/S); persona animada en conflicto en el s 0, 35–55 s, sin CTA de envío. **Métrica:** cuántos de los
+  3 llegan a 1.000 en Instagram a 7 días (hoy llegan 11 de 47) y su mediana frente a las 10 últimas. RADAR #1, técnica 36.
+- **H96 · La vivienda en dos caminos («dos amigos, la misma casa: uno compra y otro alquila e invierte la diferencia»)** cumple (1.000 o más en
+  Instagram) y saca más comentarios por 1.000 vistas que la mediana, porque rompe una creencia que todos repiten («alquilar es tirar el dinero»)
+  con la cifra que nadie cuenta, y es nuestro mecanismo 4 (dos personas, dos finales: Ana y Pablo 1.209, dos hermanas 1.242). Fuera, 9 cuentas en
+  30 días: PRdecode **570 mil (r 230)** (FVSwYEkLjN0), Dinero en 60s 14,5 mil (ZaPh71PaSOs, el cuñado que sermonea y acaba de alquiler), NerdWallet
+  6 mil (TBWVNdr73eI, «14 años»), Stick Ahorro r 160 (372CHK5PkDE, voto A/B), Two Sticks r 674. Cubre la casilla **vivienda (pendiente)**.
+  **Probar:** 1 vídeo en dólares, cifras de ejemplo hipotético y gastos de compra con fuente, HUD con los dos saldos, giro honesto (a veces gana
+  comprar: depende de los años que te quedes), cierre «¿tú qué firmarías?». RADAR #2, técnica 37.
+- **Refuerzo H91 («¿y si el dinero…?»):** dos cuentas más con la variante «en este pueblo…»: Spiko Stories 22,6 mil (r 230, iVxLRi6-r_g) y Mihai Blox
+  20 mil (r 141, vx4KwlL-Hvs, «tu primer sueldo se lo lleva la familia»). 41 cuentas en total.
+- **Refuerzo H62 (inversión con enganche) y en contra del concepto explicado:** de ~80 resultados de ETF, EBITDA, PER, tipos e inflación en 30 días,
+  el techo es 1,2–2 mil (fichas KawojDwM0Z4, d4DwClGT-wc, UZoeKiL2z0o, FdOmCP3xsXI, xbbLcNOQ9ts). Lo seco que se comparte va dentro de una persona
+  y una decisión (H95, H96).
 
 ### Abiertas el 26 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini)
 - **H93 · La misión con HUD de videojuego (RADAR #3):** una escena de familia o de dinero que todos han vivido, **jugada como un nivel**
