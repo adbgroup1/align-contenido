@@ -202,6 +202,12 @@ datos de abajo salen de los extractos de WebSearch, con su enlace: el guion vuel
 
 ## Encargados
 *Lo apunta Ideas. Los anteriores al 20 dic, en `historico/PARRILLA-hasta-26-dic.md`.*
+- E-38 · P/S, la limonada · → W53 Tanda 2 (Idea 1) · 27 dic
+- E-39 · Tipos, Lucía y Marco (en dólares con la Fed) · → W53 Tanda 2 (Idea 2) · 27 dic
+- E-40 · ETF, el frutero · → W53 Tanda 2 (Idea 3) · 27 dic
+- E-41 · EBITDA, el restaurante · → W53 Tanda 2 (Idea 4) · 27 dic
+- E-42 · Vivienda, dos amigos · → W53 Tanda 2 (Idea 5) · 27 dic
+- E-X · H75 var. 2, comisión 2 % contra 10 cafés (buzón de Resultados) · → W53 Tanda 2 (Idea 6) · 27 dic
 - E-30 · Bitcoin: dos pizzas, 10.000 BTC · **W53-01** (Programado mié 30) · 23 dic
 - E-X · YouTube por 1.650 M$ contra lo que factura hoy · **W53-02** (Programado sáb 26) · 23 dic
 - E-29 · Inocentes: «10 % al mes» · **W53-03** (Programado lun 28) · 23 dic
