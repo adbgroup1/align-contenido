@@ -1,0 +1,442 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "U9TSK9KHMlMU2qkeXlQP",
+ "reparto": {
+  "narrador": "narrador"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "La nueva de los Vengadores ya pasa de mil trescientos millones. De cada entrada de diez dólares, ¿cuánto se queda el estudio?",
+   "archivo": "hook.mp3",
+   "segundos": 6.269388,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0.069,
+     "fin": 0.08
+    },
+    {
+     "t": "nueva",
+     "inicio": 0.133,
+     "fin": 0.4
+    },
+    {
+     "t": "de",
+     "inicio": 0.427,
+     "fin": 0.48
+    },
+    {
+     "t": "los",
+     "inicio": 0.52,
+     "fin": 0.64
+    },
+    {
+     "t": "Vengadores",
+     "inicio": 0.68,
+     "fin": 1.2
+    },
+    {
+     "t": "ya",
+     "inicio": 1.227,
+     "fin": 1.28
+    },
+    {
+     "t": "pasa",
+     "inicio": 1.344,
+     "fin": 1.6
+    },
+    {
+     "t": "de",
+     "inicio": 1.653,
+     "fin": 1.76
+    },
+    {
+     "t": "mil",
+     "inicio": 1.8,
+     "fin": 1.92
+    },
+    {
+     "t": "trescientos",
+     "inicio": 2,
+     "fin": 2.88
+    },
+    {
+     "t": "millones.",
+     "inicio": 2.916,
+     "fin": 3.52
+    },
+    {
+     "t": "De",
+     "inicio": 3.573,
+     "fin": 3.68
+    },
+    {
+     "t": "cada",
+     "inicio": 3.712,
+     "fin": 3.84
+    },
+    {
+     "t": "entrada",
+     "inicio": 3.89,
+     "fin": 4.24
+    },
+    {
+     "t": "de",
+     "inicio": 4.267,
+     "fin": 4.32
+    },
+    {
+     "t": "diez",
+     "inicio": 4.36,
+     "fin": 4.6
+    },
+    {
+     "t": "dólares,",
+     "inicio": 4.64,
+     "fin": 5.12
+    },
+    {
+     "t": "¿cuánto",
+     "inicio": 5.14,
+     "fin": 5.36
+    },
+    {
+     "t": "se",
+     "inicio": 5.387,
+     "fin": 5.44
+    },
+    {
+     "t": "queda",
+     "inicio": 5.48,
+     "fin": 5.68
+    },
+    {
+     "t": "el",
+     "inicio": 5.707,
+     "fin": 5.76
+    },
+    {
+     "t": "estudio?",
+     "inicio": 5.81,
+     "fin": 6.24
+    }
+   ]
+  },
+  {
+   "id": "elige",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Elige. Nueve parece lo lógico.",
+   "archivo": "elige.mp3",
+   "segundos": 2.586122,
+   "palabras": [
+    {
+     "t": "Elige.",
+     "inicio": 0.217,
+     "fin": 1
+    },
+    {
+     "t": "Nueve",
+     "inicio": 1.18,
+     "fin": 1.52
+    },
+    {
+     "t": "parece",
+     "inicio": 1.577,
+     "fin": 1.92
+    },
+    {
+     "t": "lo",
+     "inicio": 1.973,
+     "fin": 2.08
+    },
+    {
+     "t": "lógico.",
+     "inicio": 2.12,
+     "fin": 2.56
+    }
+   ]
+  },
+  {
+   "id": "mitad",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "En Estados Unidos, unos cinco. La otra mitad se la queda el cine.",
+   "archivo": "mitad.mp3",
+   "segundos": 3.970612,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "Estados",
+     "inicio": 0.12,
+     "fin": 0.4
+    },
+    {
+     "t": "Unidos,",
+     "inicio": 0.457,
+     "fin": 0.88
+    },
+    {
+     "t": "unos",
+     "inicio": 0.944,
+     "fin": 1.2
+    },
+    {
+     "t": "cinco.",
+     "inicio": 1.267,
+     "fin": 1.92
+    },
+    {
+     "t": "La",
+     "inicio": 2.027,
+     "fin": 2.24
+    },
+    {
+     "t": "otra",
+     "inicio": 2.272,
+     "fin": 2.4
+    },
+    {
+     "t": "mitad",
+     "inicio": 2.46,
+     "fin": 2.8
+    },
+    {
+     "t": "se",
+     "inicio": 2.88,
+     "fin": 3.04
+    },
+    {
+     "t": "la",
+     "inicio": 3.067,
+     "fin": 3.12
+    },
+    {
+     "t": "queda",
+     "inicio": 3.16,
+     "fin": 3.36
+    },
+    {
+     "t": "el",
+     "inicio": 3.387,
+     "fin": 3.44
+    },
+    {
+     "t": "cine.",
+     "inicio": 3.504,
+     "fin": 3.92
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Y si la compras en China?",
+   "archivo": "bucle.mp3",
+   "segundos": 2.194286,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0.07,
+     "fin": 0.16
+    },
+    {
+     "t": "si",
+     "inicio": 0.187,
+     "fin": 0.24
+    },
+    {
+     "t": "la",
+     "inicio": 0.267,
+     "fin": 0.32
+    },
+    {
+     "t": "compras",
+     "inicio": 0.373,
+     "fin": 0.72
+    },
+    {
+     "t": "en",
+     "inicio": 0.773,
+     "fin": 0.88
+    },
+    {
+     "t": "China?",
+     "inicio": 0.947,
+     "fin": 2.16
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Dos dólares y medio. Pero el cine no vive de la entrada: de cada diez dólares de palomitas, unos ocho son ganancia bruta.",
+   "archivo": "wow.mp3",
+   "segundos": 7.549388,
+   "palabras": [
+    {
+     "t": "Dos",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "dólares",
+     "inicio": 0.24,
+     "fin": 0.64
+    },
+    {
+     "t": "y",
+     "inicio": 0.68,
+     "fin": 0.72
+    },
+    {
+     "t": "medio.",
+     "inicio": 0.787,
+     "fin": 1.2
+    },
+    {
+     "t": "Pero",
+     "inicio": 1.72,
+     "fin": 1.848
+    },
+    {
+     "t": "el",
+     "inicio": 1.875,
+     "fin": 1.928
+    },
+    {
+     "t": "cine",
+     "inicio": 1.992,
+     "fin": 2.248
+    },
+    {
+     "t": "no",
+     "inicio": 2.275,
+     "fin": 2.328
+    },
+    {
+     "t": "vive",
+     "inicio": 2.376,
+     "fin": 2.568
+    },
+    {
+     "t": "de",
+     "inicio": 2.621,
+     "fin": 2.728
+    },
+    {
+     "t": "la",
+     "inicio": 2.808,
+     "fin": 2.968
+    },
+    {
+     "t": "entrada:",
+     "inicio": 2.998,
+     "fin": 3.688
+    },
+    {
+     "t": "de",
+     "inicio": 3.741,
+     "fin": 3.848
+    },
+    {
+     "t": "cada",
+     "inicio": 3.912,
+     "fin": 4.168
+    },
+    {
+     "t": "diez",
+     "inicio": 4.208,
+     "fin": 4.408
+    },
+    {
+     "t": "dólares",
+     "inicio": 4.488,
+     "fin": 4.808
+    },
+    {
+     "t": "de",
+     "inicio": 4.861,
+     "fin": 4.968
+    },
+    {
+     "t": "palomitas,",
+     "inicio": 5.008,
+     "fin": 5.688
+    },
+    {
+     "t": "unos",
+     "inicio": 5.752,
+     "fin": 6.008
+    },
+    {
+     "t": "ocho",
+     "inicio": 6.128,
+     "fin": 6.408
+    },
+    {
+     "t": "son",
+     "inicio": 6.468,
+     "fin": 6.648
+    },
+    {
+     "t": "ganancia",
+     "inicio": 6.688,
+     "fin": 7.048
+    },
+    {
+     "t": "bruta.",
+     "inicio": 7.101,
+     "fin": 7.528
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "U9TSK9KHMlMU2qkeXlQP",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Cuál habías elegido?",
+   "archivo": "cierre.mp3",
+   "segundos": 2.194286,
+   "palabras": [
+    {
+     "t": "¿Cuál",
+     "inicio": 0.072,
+     "fin": 0.24
+    },
+    {
+     "t": "habías",
+     "inicio": 0.26,
+     "fin": 0.56
+    },
+    {
+     "t": "elegido?",
+     "inicio": 0.624,
+     "fin": 2.16
+    }
+   ]
+  }
+ ]
+}

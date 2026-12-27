@@ -993,6 +993,18 @@
    "leccion": "si",
    "cta": "no",
    "fecha": "2026-12-27"
+  },
+  {
+   "id": "W52-16",
+   "estilo": "ticket",
+   "formato": "pregunta trampa A/B/C",
+   "cierre": "pregunta",
+   "pista": "tech-synthpop.mp3",
+   "tema": "general",
+   "materia": "negocio",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-27"
   }
  ]
 }

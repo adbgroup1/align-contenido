@@ -1,0 +1,17 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "narrador" },
+ "apuesta": {
+  "patron": "«1.000 dólares para todos» 1.405 y W52-08 1.464 (el que mira elige y se equivoca) + Marvel W52-13 1.628 (cifra gigante); fuera, RADAR #1 / H95 (fichas gBAneHbBCAY, pWtgh1m_zcI)",
+  "eleccion": "de una entrada de 10 $, cuánto se queda el estudio: 9, 5 o 2,50",
+  "error_evitado": "dato suelto de precios y cifra grande sin contraste (W52-14, 730): la taquilla solo abre; cuenta la elección y vale en cualquier país"
+ },
+ "escenas": [
+  { "id": "hook", "texto": "[excited] La nueva de los Vengadores ya pasa de mil trescientos millones. De cada entrada de diez dólares, ¿cuánto se queda el estudio?" },
+  { "id": "elige", "texto": "[mischievously] Elige. Nueve parece lo lógico." },
+  { "id": "mitad", "texto": "En Estados Unidos, unos cinco. La otra mitad se la queda el cine." },
+  { "id": "bucle", "texto": "[curious] ¿Y si la compras en China?" },
+  { "id": "wow", "texto": "Dos dólares y medio. [sarcastic] Pero el cine no vive de la entrada: de cada diez dólares de palomitas, unos ocho son ganancia bruta." },
+  { "id": "cierre", "texto": "[playfully] ¿Cuál habías elegido?" }
+ ]
+}
