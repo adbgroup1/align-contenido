@@ -64,6 +64,12 @@ Calcu 1.405 y GTA 1.310 planos; W52-14 canción 729 (2,86× la mediana fija de 2
 | Jue 31 | W52-06 «Dos panaderías iguales: ¿cuál compras?» (PER; voz Mario) | H62 + H75 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Vie 1 | W52-04 «Año 2000, 10.000 $: ¿oro o acciones?» (Alain, eleven_v4) | H62 + H65 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Sáb 2 | W53-05 propósito de Navidad a plazos (Alain) | H85 + H65 | Aprobado; sale solo si no hay nada mejor |
+| Dom 3 | W53-09 «Pierde dinero y vale 852.000 M: ¿cuánto pagarías por mi limonada?» (P/S, Alain) | H95 + H62 + H65 | Revisión manager OK (8,1); a Producción |
+| Lun 4 | W53-11 «Enero de 2026, 500 frutas: coge una» (ETF) | H62 + H64 | Revisión manager OK (8,1); a Producción |
+| Mar 5 | W53-10 «La misma casa: uno compra, otra alquila» (vivienda, Alain) | H96 + H64 + H65 | Revisión manager OK (8,4); a Producción |
+| Mié 6 | W53-13 «Un millón de ventas, 200.000 de EBITDA… y cerró» | H95 + H64 | Revisión manager OK (8,2); a Producción |
+| Jue 7 | W53-08 «¿10 cafés al mes o un 2 % de comisión?» (Alain) | H75 var. 2 + H64 + H65 | Revisión manager OK (8,3); a Producción |
+| Vie 8 · Sáb 9 | Libres: tanda del mié 30 (E-36, E-37; W53-12 tipos, devuelto por cartera con 8,0) | — | — |
 
 **Retirados el 26 dic** (borrador en Metricool, no se reactivan): W52-10 petróleo (sin voz), W52-04 oro (versión vieja) y
 W52-11 bono (versión vieja). **Reserva mexicana de noviembre y principios de diciembre: descartada entera.** W53-04

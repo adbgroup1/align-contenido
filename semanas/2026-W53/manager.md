@@ -121,3 +121,58 @@ cara y voz suyas, su modelo, sin acelerar.
 Remates probados: «Ninguno gana siempre. Por eso hay quien reparte» (elegido; reparto como concepto, sin producto) · «El
 refugio también se moja» · «El mejor activo es el que no vendes con pánico». **OK.** Estructura: 7 frases de voz; el cuerpo 1
 es la carrera de las dos líneas (2000 → 2026) que se dibuja durante la promesa y el bucle.
+
+---
+
+# Manager · 2026-W53 · Tanda 2 (modo A)
+
+Agente 5 · 27 dic 2026. Entrada: W53-08 a W53-13 en `Guion` (6). Salida: **5 a `Revisión manager OK`** y 1 `Devuelto` por cartera.
+
+## Filtro legal
+Los 6 pasan. Comprobado: rentabilidades futuras marcadas «Ejemplo hipotético» en pantalla (08, 10, 12, 13); lo pasado con fecha y
+«no garantiza nada» (11); W53-09 usa la **pérdida operativa** (20.920 M$), no la neta de 38.500 M$, que lleva un cargo contable de
+~30.000 M$ y habría sido engañosa; «esto no es una recomendación de inversión» en pantalla; empresa sin logo ni caras; ni «cara» ni
+«barata». Conflicto de interés (este sistema corre en Claude; OpenAI es competidor de Anthropic): solo hechos de prensa. Ningún fondo,
+ETF, banco ni gestora con nombre. Aviso legal al final y en el caption en todos. Nada de vender. WeWork, fuera de W53-13 (fuentes en
+desacuerdo sobre su EBITDA). W53-12 en dólares con la Fed (el euríbor solo es de la zona euro).
+
+## La apuesta: ¿por qué pasaría de 1.000 y no se quedaría en 200?
+- **W53-08 (cafés o 2 %):** es la variación de lo único que DESPEGA ahora (W52-08, 1.464); el que mira vota en el s 0 y falla (el café
+  es el consejo de siempre); balanza + contador en vez del pizarrón SÍ/NO, como pidió Resultados.
+- **W53-09 (limonada, P/S):** pone precio al que mira en el s 0 y la revelación es una cifra gigante de algo que todos usan
+  (mecanismos 1 y 2; H95). No explica el P/S: lo nombra cuando el que mira ya ha pujado.
+- **W53-10 (vivienda):** dos personas, dos finales en la decisión más grande, y una frase que todos repiten desmentida en el año 10 y
+  vuelta a girar en el 20: pide apuesta y comentario. Fuera, H96 (570 mil).
+- **W53-11 (frutero, ETF):** elección a ciegas con dos extremos reales de 2026 (+745 / −63); el ETF llega al final, como la cesta.
+- **W53-13 (EBITDA):** un personaje que presume en la primera frase, con el final a la vista, y una cascada que baja (H95).
+- **W53-12 (tipos):** dos personas, sí, pero en Latinoamérica pocos tienen préstamo variable y la escena roza el dato de tasas
+  bloqueado: es la respuesta que más se parece a «cualquier vídeo».
+
+## Notas (1–10) y vueltas
+
+| ID | v1 | v2 | v3 | Qué cambió | Decisión |
+|---|---|---|---|---|---|
+| W53-10 vivienda (E-42, Alain) | 7,9 | **8,4** | — | 51 → 45 s; el remate honesto pasa al cierre | **OK** · mar 5 |
+| W53-08 cafés o 2 % (H75 var. 2, Alain) | 8,0 | **8,3** | — | Rótulo-chiste de la taza «YO SOLO ERA UN CAFÉ» | **OK** · jue 7 |
+| W53-13 EBITDA (E-41) | 8,0 | **8,2** | — | Rótulo «EL EBITDA NO PAGA EL HORNO» | **OK** · mié 6 |
+| W53-09 limonada P/S (E-38, Alain) | 7,7 | **8,1** | — | Promesa «no estás loco: alguien ya pagó eso»; bucle «¿Quién pagaría eso?»; 46 → 43 s; el vaso «EL FUTURO» | **OK** · dom 3 |
+| W53-11 frutero ETF (E-40) | 7,8 | **8,1** | — | Promesa «Una de estas tres manos acierta. Tú eliges cuál»; la mosca persigue a la mano | **OK** · lun 4 |
+| W53-12 tipos (E-39) | 7,6 | 7,9 | 8,0 | Recorte; remate de Marco «ni para el café» | **Devuelto** por cartera (tope 5; apuesta más floja) |
+
+Repaso de comediante hecho en los 6 (3 remates nuevos por guion; en la tabla, el que se quedó). Duraciones contadas por palabras
+(Alain a 2,3/s): en la tanda 1, W53-03 salió de 34 s previstos a 49 s; aquí se recortó antes.
+
+## Cartera de los 5
+- **Inversión 5 de 5** (08, 09, 10, 11, 13) · **patrón de fuera 5 de 5** (RADAR #1, #2, #7, #10) · **variaciones de lo nuestro: 1**
+  (08, H75) · **fuera de los cuatro mecanismos: 0** · **casillas de Alain: 5** (fondos, P/S, vivienda, ETF, EBITDA).
+- **Alain narra 3 de 5**, en días alternos. Estilos: `pizarra` 2, `split` 1, `grafica` 1, `objetos-dibujo` 1 (ningún `documental`).
+- **Calendario (13:30 MX), sin Alain dos días seguidos y sin pegar los del mismo asunto:**
+  dom 3 **W53-09** (Alain) · lun 4 **W53-11** · mar 5 **W53-10** (Alain) · mié 6 **W53-13** · jue 7 **W53-08** (Alain).
+  (W53-08 y W53-11, ambos de fondos, a 3 días; W53-09 y W53-13, ambos de valorar empresas, a 3 días.)
+- **Ojo Decisiones:** si el sáb 2 sale W53-05 (Alain), el dom 3 tendría Alain dos días seguidos: en ese caso, cambiar dom 3 ↔ lun 4
+  (W53-11 el domingo y W53-09 el lunes) no rompe nada más.
+- **Vie 8 y sáb 9:** libres para la tanda del miércoles 30 (E-36 aranceles, E-37 propósito de ahorro, W53-12 si hace falta). La
+  variación 2 de H75 («1 % más o 5 años antes») va en otra semana (desde el lun 11), no en esta.
+
+## Hipótesis
+Prueban H75 (var. 2), H95 (2 de 3: W53-09 y W53-13), H96 (primera prueba), H62, H64 y H65. Nada nuevo en el tablero.

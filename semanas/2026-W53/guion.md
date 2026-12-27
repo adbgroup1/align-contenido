@@ -187,3 +187,87 @@ Las duraciones salen largas para Alain (2,3 palabras/s): el manager recorta.
 - **ESTILO:** `pizarra` · **FORMATO:** cascada de cifras con personaje · **CIERRE:** `pregunta` · **REPARTO:** narrador → rotación (Daniela) · rogelio → voz de hombre de la rotación (Mario) · **MATERIA:** `inversion` · **LECCION:** `si` · **CTA:** `no` · **ESTRUCTURA:** 8 · **PROGRESO:** sí (4 casillas: 1 de 4 … 4 de 4)
 - **Notas de producción:** ninguna empresa real como «la que engaña con el EBITDA»; Don Rogelio es inventado; no burlarse del dueño (la gracia es el horno). «Ejemplo hipotético» en pantalla con las cifras. No pegarlo a W53-09 (P/S).
 
+
+## Versión final tras el manager (27 dic)
+
+*Lo de arriba es la entrega del guionista; esto es lo que va a Producción (lo mismo que hay en Notion).*
+
+### W53-08 (final)
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+| --- | --- | --- | --- | --- | --- |
+| 1 | alain | ¿Qué te quita más: diez cafés al mes… o un dos por ciento? | ¿QUÉ TE QUITA MÁS? · A: 10 CAFÉS AL MES · B: UN 2 % | DIBUJO: estilo `grafica`. Alain con una taza en una mano y un «2 %» diminuto en la otra; dos botones A/B que parpadean. POSE: presenta | 1 GANCHO |
+| 2 | alain | Elige ya. En veinte segundos sabes cuál se lleva más. | ELIGE · 30 AÑOS | DIBUJO: una balanza vacía cae del techo entre los dos botones; contador «AÑO 0». POSE: senala | 2 PROMESA |
+| 3 | alain | Inviertes trescientos al mes. Diez cafés al mes, en treinta años: diez mil ochocientos dólares. | 10 CAFÉS × 3 $ = 30 $/MES · 30 AÑOS = 10.800 $ | DIBUJO: diez tazas caen una a una en el plato izquierdo, que baja. POSE: habla | 3 CUERPO |
+| 4 | alain | ¿Y el dos por ciento? Parece nada. | 2 % · ¿NADA? | DIBUJO: el «2 %» diminuto cae en el plato derecho; la balanza ni se mueve. Alain se encoge de hombros. POSE: encoge | 4 BUCLE |
+| 5 | alain | Hay fondos que cobran el dos por ciento al año, y otros el cero coma dos. Mira el contador. | COMISIÓN 2 % frente a 0,2 % · AÑO 1 → 9 · Ejemplo hipotético: 7 % bruto al año | DIBUJO: el contador de años corre; el plato derecho empieza a bajar. En el año 9 la balanza se iguala: rótulo «AÑO 9: EMPATE». POSE: sorpresa | 5 CUERPO |
+| 6 | alain | Y no se para ahí. | AÑO 10… 20… | DIBUJO: el contador acelera; el plato derecho baja tanto que las tazas salen volando del izquierdo. POSE: panico | 6 BUCLE 2 |
+| 7 | alain | En treinta años, esa diferencia se lleva ciento dos mil dólares. Casi todo lo que pusiste tú. | AÑO 30 · CAFÉS: 10.800 $ · COMISIÓN: 102.000 $ · TÚ PUSISTE: 108.000 $ · Ejemplo hipotético | DIBUJO: tres barras: la de los cafés pequeñita, la de la comisión casi tan alta como «TÚ PUSISTE». La taza mira la barra roja y levanta las manitas: rótulo «YO SOLO ERA UN CAFÉ». POSE: brazos-cruzados | 7 CUERPO FINAL · WOW |
+| 8 | alain | El café no era el problema. ¿Sabes cuánto cobra el tuyo? | ¿SABES CUÁNTO COBRA EL TUYO? · Contenido informativo, no es asesoramiento financiero | DIBUJO: Alain se toma el café tranquilo; la taza le guiña. Aviso. POSE: pulgar | 8 CIERRE |
+
+### W53-09 (final)
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+| --- | --- | --- | --- | --- | --- |
+| 1 | alain | Vende mil dólares al año y pierde dinero. ¿Cuánto me das? | SE VENDE · VENDE 1.000 $/AÑO · PIERDE DINERO · ¿2.000? ¿10.000? ¿65.000? | DIBUJO: estilo `pizarra`. Alain detrás de un puesto de limonada destartalado con el cartel; tres botones con precios. POSE: presenta | 1 GANCHO |
+| 2 | alain | Si dijiste sesenta y cinco mil, no estás loco: alguien ya pagó eso de verdad. | SI DIJISTE 65.000… | DIBUJO: los botones de 2.000 y 10.000 se iluminan (los que todos pulsan); el de 65.000 se queda solo. POSE: senala | 2 PROMESA |
+| 3 | alain | ¿Quién pagaría eso? | ¿QUIÉN? | DIBUJO: un vaso de limonada se encoge de hombros. POSE: piensa | 4 BUCLE |
+| 4 | alain | Una empresa de inteligencia artificial vendió trece mil millones… y perdió más de lo que vendió. | VENTAS 2025: 13.070 M$ · PÉRDIDA OPERATIVA: 20.920 M$ · (documentos filtrados, junio 2026) | DIBUJO: el puesto crece hasta ser un rascacielos con una lámpara encendida (sin logotipo); la limonada se derrama en rojo. POSE: sorpresa | 3 CUERPO |
+| 5 | alain | La valoraron en ochocientos cincuenta y dos mil millones. ¿Cuántas veces sus ventas? | VALORACIÓN (31 mar 2026): 852.000 M$ · ¿× CUÁNTO? | DIBUJO: bolsas de dinero caen sobre el rascacielos; un contador «× ?» gira. POSE: movil | 6 BUCLE 2 |
+| 6 | alain | Sesenta y cinco. Eso es el P/S: precio entre ventas. Sesenta y cinco años de ventas… sin ganancias. | P/S = PRECIO ÷ VENTAS = × 65 · 65 AÑOS DE VENTAS | DIBUJO: el contador frena en «× 65»; 65 vasos de limonada en fila hasta salir de pantalla; el último lleva gafas de sol y un cartel «EL FUTURO». POSE: idea | 5 CUERPO · 7 CUERPO FINAL |
+| 7 | alain | Un P/S alto no dice que esté cara. Dice que el precio ya cuenta con que será gigante. | P/S ALTO = EL PRECIO YA CUENTA CON EL FUTURO · Esto no es una recomendación de inversión | DIBUJO: el rascacielos se convierte otra vez en puesto, y otra vez en rascacielos (dos futuros). POSE: habla | 7 GIRO |
+| 8 | alain | ¿Tú cuánto habrías dado por mi limonada? | ¿CUÁNTO HABRÍAS DADO? · Contenido informativo, no es asesoramiento financiero | DIBUJO: Alain le ofrece un vaso a cámara; los tres botones vuelven. Aviso. POSE: pulgar | 8 CIERRE |
+
+### W53-10 (final)
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+| --- | --- | --- | --- | --- | --- |
+| 1 | alain | La misma casa. Uno compra; la otra alquila e invierte la diferencia. ¿Quién tiene más a los diez años? | LA MISMA CASA · COMPRA / ALQUILA · ¿QUIÉN TIENE MÁS A LOS 10 AÑOS? | DIBUJO: estilo `split`. Una casa en medio; Tomás (llave dorada) a la izquierda, Sofía (llave plateada) a la derecha; HUD «AÑO 0» con dos saldos. Alain abajo. POSE: presenta | 1 GANCHO |
+| 2 | alain | Apuesta. A los veinte, la respuesta cambia. | APUESTA · AÑO 10… Y AÑO 20 | DIBUJO: dos botones «TOMÁS» / «SOFÍA». POSE: senala | 2 PROMESA |
+| 3 | alain | Casa de trescientos mil. Tomás pone noventa mil de entrada. Sofía alquila e invierte esos noventa mil. | EJEMPLO HIPOTÉTICO · CASA 300.000 $ · TOMÁS: 90.000 $ DE ENTRADA Y GASTOS · SOFÍA: ALQUILER 1.500 $/MES + INVIERTE | DIBUJO: Tomás mete un saco de 90.000 en la puerta; Sofía lo planta en una maceta que empieza a crecer. POSE: habla | 3 CUERPO |
+| 4 | tomas | [sarcastic] Alquilar es tirar el dinero. | «ALQUILAR ES TIRAR EL DINERO» | DIBUJO: Tomás con el dedo levantado, como el cuñado en la cena | 3 CUERPO · BROMA |
+| 5 | alain | ¿Lo es? | ¿LO ES? | DIBUJO: el HUD de años empieza a correr. POSE: piensa | 4 BUCLE |
+| 6 | alain | Año diez: Sofía, doscientos cuatro mil. Tomás, ciento setenta y seis. Gana la que alquila. | AÑO 10 · SOFÍA 204.000 $ · TOMÁS 176.000 $ | DIBUJO: la maceta de Sofía es un árbol; Tomás mira su casa y el papel del préstamo. Sofía le devuelve el dedo levantado. POSE: sorpresa | 5 CUERPO |
+| 7 | alain | ¿Entonces comprar es tirar el dinero? Tampoco. | ¿Y AHORA? | DIBUJO: el contador vuelve a correr. POSE: encoge | 6 BUCLE 2 |
+| 8 | alain | En el quince se cruzan. En el veinte gana Tomás: trescientos setenta y seis contra trescientos cuarenta. | AÑO 15: EMPATE · AÑO 20 · TOMÁS 376.000 $ · SOFÍA 340.000 $ · Ejemplo hipotético | DIBUJO: las dos barras se cruzan en el 15; en el 20 Tomás le devuelve el dedo. POSE: idea | 7 CUERPO FINAL |
+| 9 | alain | Gana el que se queda años… y la que de verdad invierte. ¿Tú qué firmarías? | ¿TÚ QUÉ FIRMARÍAS? · Contenido informativo, no es asesoramiento financiero | DIBUJO: dos contratos con un bolígrafo en medio. Aviso. POSE: pulgar | 8 CIERRE |
+
+### W53-11 (final)
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+| --- | --- | --- | --- | --- | --- |
+| 1 | narrador | Enero de dos mil veintiséis. Diez mil dólares. Quinientas frutas. Coge una. | ENERO 2026 · 10.000 $ · COGE UNA | DIBUJO: estilo `objetos-dibujo`. Un frutero enorme con 500 frutas y una mano con los ojos vendados (una venda atada a la muñeca) que duda sobre él | 1 GANCHO |
+| 2 | narrador | Una de estas tres manos acierta. Tú eliges cuál. | MANO 1 · MANO 2 · MANO 3 | DIBUJO: aparecen tres manos más esperando turno | 2 PROMESA |
+| 3 | narrador | Esta mano cogió la dorada: más setecientos cuarenta y cinco por ciento. Ochenta y cuatro mil quinientos. | +745 % · 10.000 $ → 84.500 $ · (S&P 500, 31 dic 2025 – 22 dic 2026) | DIBUJO: la mano saca una manzana dorada; contador que sube; confeti | 3 CUERPO |
+| 4 | narrador | Fácil, ¿no? ¿Y si cogías la podrida? | ¿Y LA PODRIDA? | DIBUJO: la segunda mano duda; una mosca da vueltas sobre el frutero | 4 BUCLE |
+| 5 | narrador | Menos sesenta y tres por ciento: tres mil setecientos. Y no sabías cuál era cuál. | −63 % · 10.000 $ → 3.700 $ | DIBUJO: la mano saca una pera podrida; el contador baja en rojo; la mano se limpia en el pantalón y la mosca la persigue fuera de cuadro | 5 CUERPO |
+| 6 | narrador | La tercera mano no eligió. Se llevó el frutero entero. | ¿Y SI TE LLEVAS EL FRUTERO? | DIBUJO: la tercera mano levanta el frutero completo con esfuerzo | 6 BUCLE 2 |
+| 7 | narrador | Diez mil seiscientos noventa. Aburrido. Casi la mitad de las frutas lo hizo mejor, y la otra mitad, peor. Eso es un ETF que copia un índice: no te hace acertar; te quita la necesidad de acertar. | +6,9 % · 10.000 $ → 10.690 $ · 47 % LE GANÓ A LA CESTA · 53 % NO · ETF = LA CESTA ENTERA · Lo pasado no garantiza nada | DIBUJO: el frutero se parte en dos mitades de colores; la cesta queda en medio, tranquila, con unas gafas de sol | 7 CUERPO FINAL |
+| 8 | narrador | ¿Qué habrías cogido tú en enero? | ¿QUÉ HABRÍAS COGIDO TÚ? · Contenido informativo, no es asesoramiento financiero | DIBUJO: la venda cae; las tres opciones (dorada, podrida, cesta) como botones. Aviso | 8 CIERRE |
+
+### W53-12 (final)
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+| --- | --- | --- | --- | --- | --- |
+| 1 | narrador | La misma noticia en dos teléfonos. A ella le cuesta sesenta y dos dólares al mes. A él… | «EL BANCO CENTRAL SUBE LOS TIPOS» · LUCÍA: −62 $/MES · MARCO: ¿? | DIBUJO: estilo `split`. Dos móviles con la misma notificación; Lucía (izquierda) resopla, Marco (derecha) sonríe | 1 GANCHO |
+| 2 | narrador | Ahora sabes de qué lado estás tú. | ¿DE QUÉ LADO ESTÁS? | DIBUJO: un tablero entre los dos con tres fichas: PRÉSTAMO, AHORRO, BOLSA | 2 PROMESA |
+| 3 | narrador | El nueve de diciembre, el banco central de Estados Unidos volvió a subir los tipos. | 9 DIC 2026 · TIPOS: 4,00–4,25 % · 2.ª SUBIDA EN 3 MESES | DIBUJO: una pieza grande «TIPOS» cae en el centro del tablero y las fichas tiemblan | 3 CUERPO |
+| 4 | lucia | [sighs] Mi préstamo es variable. | PRÉSTAMO VARIABLE · 200.000 $ · 25 AÑOS | DIBUJO: Lucía con la carta del banco; su ficha PRÉSTAMO se desliza hacia ella | 3 CUERPO |
+| 5 | narrador | Si su interés pasa del seis al seis y medio, paga sesenta y dos más cada mes. ¿Y Marco, con veinte mil ahorrados? ¿Se hace rico? | 6 % → 6,5 % · +62 $/MES · +742 $/AÑO · Ejemplo hipotético · MARCO: 20.000 $ AHORRADOS → ¿? | DIBUJO: la mochila de Lucía se llena de piedras; Marco se frota las manos | 4 BUCLE |
+| 6 | marco | [laughs] Por fin me pagan algo. | | DIBUJO: Marco abre su hucha, que suena | 5 CUERPO |
+| 7 | narrador | Ocho dólares al mes. Lo que a Lucía le quita sesenta y dos, a Marco le da ocho. | +0,5 % SOBRE 20.000 $ = +8 $/MES · −62 contra +8 | DIBUJO: Marco recibe una moneda pequeñita; se le borra la sonrisa. Lucía y él se miran | 6 BUCLE 2 · 7 CUERPO FINAL |
+| 8 | marco / narrador | [sighs] Ocho dólares… ni para el café. · Subir tipos pega más al que debe que lo que regala al que ahorra. ¿De qué lado del tablero estás tú? | ¿DE QUÉ LADO ESTÁS TÚ? · Contenido informativo, no es asesoramiento financiero | DIBUJO: el tablero visto desde arriba con las dos fichas; aviso | 8 CIERRE |
+
+### W53-13 (final)
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+| --- | --- | --- | --- | --- | --- |
+| 1 | rogelio | [excited] ¡Un millón de ventas y doscientos mil de EBITDA! | «¡1.000.000 $ DE VENTAS Y 200.000 $ DE EBITDA!» … y en marzo cerró | DIBUJO: estilo `pizarra`. Don Rogelio (bigote, delantal de chef) brinda en una cena; detrás, por la ventana, su restaurante con un cartel «SE TRASPASA» | 1 GANCHO |
+| 2 | narrador | Doscientos mil… y cerró. Estas son las cuatro cifras que el EBITDA no cuenta. | LAS 4 CIFRAS QUE EL EBITDA NO CUENTA · Ejemplo hipotético | DIBUJO: cuatro casillas vacías en la libreta | 2 PROMESA |
+| 3 | narrador | El EBITDA es lo que gana antes de intereses, impuestos y desgaste. No es lo que te queda. | EBITDA = GANANCIA ANTES DE INTERESES, IMPUESTOS Y DESGASTE | DIBUJO: una caja fuerte con 200.000 en verde y una lupa | 3 CUERPO |
+| 4 | narrador | Apuesta: de esos doscientos mil, ¿cuánto le quedó? | ¿CUÁNTO LE QUEDÓ? · ¿100.000? ¿50.000? ¿0? | DIBUJO: tres botones; Don Rogelio sigue brindando | 4 BUCLE |
+| 5 | narrador | Uno: sesenta mil de intereses. Dos: ochenta mil para devolver el préstamo. Tres: setenta mil del horno nuevo. | −60.000 INTERESES · −80.000 DEVOLVER EL PRÉSTAMO · −70.000 HORNO NUEVO | DIBUJO: cascada: cada cifra cae como un plato roto y la caja fuerte baja; el horno viejo echa humo y se desmaya | 5 CUERPO |
+| 6 | rogelio | [nervous] ¿Y todavía falta una? | | DIBUJO: Don Rogelio deja la copa | 6 BUCLE 2 |
+| 7 | narrador | Cuatro: doce mil quinientos de impuestos. Menos veintidós mil quinientos. El EBITDA era verdad. La caja, no. | −12.500 IMPUESTOS · CAJA: −22.500 $ | DIBUJO: la caja fuerte llega a rojo; el cartel «SE TRASPASA» se pega solo en la puerta; rótulo «EL EBITDA NO PAGA EL HORNO» | 7 CUERPO FINAL |
+| 8 | narrador | Si alguien te enseña solo el EBITDA, pregunta por lo de debajo. ¿Qué cifra te habrían enseñado a ti? | ¿QUÉ CIFRA TE HABRÍAN ENSEÑADO? · Contenido informativo, no es asesoramiento financiero | DIBUJO: Don Rogelio guarda la tarjeta del EBITDA en el bolsillo; aviso | 8 CIERRE |
+
