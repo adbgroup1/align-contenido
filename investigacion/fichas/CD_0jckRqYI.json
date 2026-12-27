@@ -1,0 +1,99 @@
+{
+ "id": "CD_0jckRqYI",
+ "url": "https://www.youtube.com/shorts/CD_0jckRqYI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "POV: Mom Found GTA Money on the Bank Statement 💸 #gta6 #shorts",
+ "canal": "Before the Checklist",
+ "vistas": 31279,
+ "ratio": 782,
+ "duracion_s": 15,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto superior POV: mom found GTA money on the bank statement. Madre enfadada con mando en mano.",
+  "tecnica": "POV y revelación de un gasto secreto escandaloso",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el uso del dinero familiar en videojuegos"
+ },
+ "segundo_gancho": "Cuestionar al hijo sobre 'Big Doug' y sus 40 deportivos",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Madre con gafas rojas y scrubs mirando fijamente con mando de consola, pantalla al fondo con concesionario virtual GTA.",
+   "tecnica_visual": "Plano medio con pantalla integrada y texto superior estático"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Hijo adolescente rubio con sudadera gris en el pasillo, actitud despreocupada.",
+   "tecnica_visual": "Corte rápido a plano del hijo negando"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 11,
+   "que_se_ve": "Vuelta a la madre interrogando sobre los coches deportivos.",
+   "tecnica_visual": "Plano contraplano de conversación"
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 15,
+   "que_se_ve": "Hijo revelando que es el padre para su crisis de mediana edad.",
+   "tecnica_visual": "Cierre con expresión cómplice del hijo"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 3.75,
+  "comentario": "Dinámica ágil de tira y afloja entre personajes con pausas cómicas exactas"
+ },
+ "momento_wow": {
+  "segundo": 11,
+  "que_pasa": "El hijo culpa al padre y justifica el gasto como alternativa a una crisis de mediana edad"
+ },
+ "cierre": {
+  "tipo": "remate humorístico",
+  "hace_bucle": false,
+  "cta": "ninguna"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold blanca con fondo negro/oscuro",
+  "animacion": "Texto palabra por palabra sincronizado con la voz",
+  "subtitulos": "Dinámicos y centrados arriba o abajo"
+ },
+ "color_y_luz": "Iluminación cálida de interior doméstico con contraste en pantallas",
+ "camara_y_transiciones": [
+  "Cortes directos entre personajes",
+  "Plano fijo con ligera profundidad de campo"
+ ],
+ "efectos": [
+  "Zooms sutiles",
+  "Sincronización de subtítulos tipo karaoke"
+ ],
+ "graficos_y_datos": "Pantalla simulada de garaje de GTA V con múltiples superdeportivos",
+ "sonido": {
+  "voz": "Diálogo natural doblado o actuado con tono cómico e indignado",
+  "musica": "Leve música de fondo cómica",
+  "efectos_sonido": [
+   "Clicks de menú"
+  ],
+  "mezcla": "Voces nítidas sobre ambiente"
+ },
+ "que_lo_hace_premium": [
+  "Actuación convincente y natural",
+  "Guion con giro final inesperado",
+  "Edición limpia y rítmica"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar Remotion con un array de palabras con marcas de tiempo (timestamps) y aplicar opacidad o escala interpolada según currentTime."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en Remotion donde una pareja analice gráficos de gastos reales en microtransacciones de videojuegos frente a gastos de adultos reales.",
+ "mecanismo_humor": "identificación + excusa absurda",
+ "estilo_visual": "con cara (sketch)",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2026-12-27"
+}

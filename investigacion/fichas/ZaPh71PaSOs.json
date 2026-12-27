@@ -1,0 +1,131 @@
+{
+ "id": "ZaPh71PaSOs",
+ "url": "https://www.youtube.com/shorts/ZaPh71PaSOs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "20.000 € que no vuelven: ¿comprar o alquilar casa? 🏠 #shorts",
+ "canal": "Dinero en 60s",
+ "vistas": 14455,
+ "ratio": 37.8,
+ "duracion_s": 58,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Bienes raíces",
+ "hook": {
+  "texto_y_visual_0_3s": "Él pagó 400€ más al mes por alquilar a propósito.",
+  "tecnica": "Afirmación contraintuitiva",
+  "por_que_engancha": "Reta la creencia común de que alquilar es siempre tirar el dinero."
+ },
+ "segundo_gancho": "En España la hipoteca promedia 400€ menos que el alquiler, pero hay trampa.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Entrega de alquiler con dinero volando y guiño del protagonista.",
+   "tecnica_visual": "Animación de personajes 2D y partículas de dinero."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Balanza comparando costo de hipoteca vs alquiler frente a edificios.",
+   "tecnica_visual": "Metáfora visual con balanza interactiva."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 16,
+   "que_se_ve": "Cena navideña donde el cuñado critica alquilar por 'tirar el dinero'.",
+   "tecnica_visual": "Escena narrativa con expresiones exageradas."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 27,
+   "que_se_ve": "Cuñado compra piso y paga ventanillas de impuestos, notario y registro.",
+   "tecnica_visual": "Transición rápida de mostradores y contador de -20.000€."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 35,
+   "que_se_ve": "Gastos extra (IBI, derramas) vs inquilino llamando al casero por goteras.",
+   "tecnica_visual": "Pantalla partida implícita / comparación directa."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 45,
+   "que_se_ve": "Metáfora del gimnasio con cuota vs matrícula y cinta de correr.",
+   "tecnica_visual": "Analogía gráfica animada."
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 53,
+   "que_se_ve": "Traslado laboral a los 2 años y pérdida económica al vender.",
+   "tecnica_visual": "Balanza cambiante y camión de mudanzas."
+  },
+  {
+   "desde_s": 53,
+   "hasta_s": 58,
+   "que_se_ve": "Cuñado de nuevo alquilado repitiendo el mismo discurso.",
+   "tecnica_visual": "Bucle narrativo e irónico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "Rápido y constante, sincronizado con cada argumento de la locución."
+ },
+ "momento_wow": {
+  "segundo": 23,
+  "que_pasa": "Secuencia rápida de cobro en ventanillas de Notario/Registro con cartel de -20.000€."
+ },
+ "cierre": {
+  "tipo": "Bucle narrativo irónico",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con borde negro",
+  "animacion": "Aparición palabra por palabra sincronizada con voz",
+  "subtitulos": "Texto inferior en amarillo y blanco"
+ },
+ "color_y_luz": "Estilo cartoon saturado, alto contraste y fondos temáticos coloridos.",
+ "camara_y_transiciones": [
+  "Zoom in en momentos clave de personajes",
+  "Panorámica lateral en transiciones de fondo",
+  "Cortes directos entre escenas"
+ ],
+ "efectos": [
+  "Partículas de billetes flotantes",
+  "Iconos Floting (-400€, -20.000€)",
+  "Destellos de brillo (sparkles)"
+ ],
+ "graficos_y_datos": "Balanza de pesos comparativa y visualización de costos de compraventa.",
+ "sonido": {
+  "voz": "Locución masculina dinámica, clara y expresiva en español.",
+  "musica": "Track instrumental alegre de fondo a volumen moderado.",
+  "efectos_sonido": [
+   "Sonido de caja registradora",
+   "Pops de aparición de texto",
+   "Llanto de personaje"
+  ],
+  "mezcla": "Voz destacada en primer plano con SFX puntuales."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes y animaciones consistentes",
+  "Uso efectivo de metáforas visuales (gimnasio y balanza)",
+  "Guion estructurado con toque humorístico"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Balanza interactiva",
+   "como_hacerlo_en_codigo": "Usar `interpolate` en Remotion asignando rotación al brazo central según un valor de peso de 0 a 100."
+  },
+  {
+   "tecnica": "Lluvia de billetes",
+   "como_hacerlo_en_codigo": "Mapear un array de partículas con posiciones Y animadas usando `spring` y desfases aleatorios en `delay`."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar 'Comprar vs Alquilar' usando personajes animados 2D y balanzas financieras en código.",
+ "mecanismo_humor": "personaje tipo (el cuñado) + ironía de bucle",
+ "estilo_visual": "2d-personajes",
+ "se_entiende_fuera": "sí (cifras de España; se convierte a dólares)",
+ "fecha_ficha": "2026-12-27"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "ShSk9yhHXZY",
+ "url": "https://www.youtube.com/shorts/ShSk9yhHXZY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "How my December is going 😭💳 #shorts #relatable #christmas",
+ "canal": "Elwen Abrraham",
+ "vistas": 29322,
+ "ratio": 12.8,
+ "duracion_s": 8,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto superior con pregunta sobre diciembre y un datáfono azul gigante en primer plano",
+  "tecnica": "Pregunta identificativa de temporada + sticker dinámico + elemento 3D gigante en primer plano",
+  "por_que_engancha": "Conecta con el gasto masivo de las fiestas y el humor autocrítico financiero"
+ },
+ "segundo_gancho": "La transición del pesimismo del personaje al datáfono implacable cobrando constantemente",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "Un joven con camiseta de tirantes blanca en su habitación, triste, intentando pagar sin éxito repetidamente con tarjeta en un datáfono azul gigante colocado en primer plano.",
+   "tecnica_visual": "Plano medio vertical con superposición de elemento 3D interactivo (datáfono) en la parte inferior."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 8,
+  "comentario": "Plano único continuo sostenido por efectos de sonido repetitivos y rítmicos."
+ },
+ "momento_wow": {
+  "segundo": 2,
+  "que_pasa": "El sonido del datáfono repitiéndose rápidamente mientras el personaje intenta pasar la tarjeta desesperado."
+ },
+ "cierre": {
+  "tipo": "humorístico / abrupto",
+  "hace_bucle": true,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa blanca con borde negro",
+  "animacion": "Estática con emojis animados integrados",
+  "subtitulos": "No usa subtítulos de voz, solo texto contextual superior"
+ },
+ "color_y_luz": "Luz interior cálida de habitación, contraste fuerte con el datáfono azul vibrante digital.",
+ "camara_y_transiciones": [
+  "plano fijo vertical"
+ ],
+ "efectos": [
+  "superposición de objeto 3D",
+  "efecto de sonido rítmico en bucle"
+ ],
+ "graficos_y_datos": "Datáfono virtual interactivo superpuesto",
+ "sonido": {
+  "voz": "sin voz hablada",
+  "musica": "ninguna",
+  "efectos_sonido": [
+   "pitido de datáfono repetitivo"
+  ],
+  "mezcla": "efecto de sonido principal fuerte y protagonista"
+ },
+ "que_lo_hace_premium": [
+  "Integración limpia del datáfono virtual sobre el vídeo real",
+  "Sincronización perfecta del gag visual con el efecto de sonido"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Superposición de elemento UI 3D gigante",
+   "como_hacerlo_en_codigo": "Usar contenedor absoluto con absoluteFill, posicionando una imagen o modelo 3D de datáfono en la parte inferior con sombra paralela fuerte."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un short animado donde un datáfono virtual persiga al avatar de ALIGN cada vez que intente comprar un café en diciembre.",
+ "mecanismo_humor": "identificación + repetición sonora",
+ "estilo_visual": "2d-meme",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2026-12-27"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "ic4kP4ktMSI",
+ "url": "https://www.youtube.com/shorts/ic4kP4ktMSI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "duracion_s": 57,
+ "formato": "motion sin cara",
+ "nicho": "Historias de Empresas / IA / Finanzas",
+ "hook": {
+  "texto_y_visual_0_3s": "El CEO de Nvidia mete un motor carísimo en tarjetas de vídeo que nadie pidió.",
+  "tecnica": "Curiosidad por decisión arriesgada + metáfora de dinero cayendo.",
+  "por_que_engancha": "Genera intriga sobre una decisión millonaria aparentemente absurda."
+ },
+ "segundo_gancho": "Burlas de Wall Street ante la idea de usar tarjetas de juego para ciencia.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Jensen Huang integrando un motor de cálculo carísimo en tarjetas de juego.",
+   "tecnica_visual": "Animación 2D vector con partículas de dinero."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 11,
+   "que_se_ve": "Pizarra con fórmulas científicas y chips brillando en taller.",
+   "tecnica_visual": "Iconografía de bombilla y destellos de poder."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 15,
+   "que_se_ve": "Inversores de bolsa riéndose del enfoque científico de Nvidia.",
+   "tecnica_visual": "Gráfica bursátil de fondo con personajes en burla."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 21,
+   "que_se_ve": "Gigante informático rechazando la compra de Nvidia por 20.000 millones.",
+   "tecnica_visual": "Plano medio con expresión facial exagerada."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 25,
+   "que_se_ve": "Caída en bolsa, caja fuerte vacía y crisis de la empresa.",
+   "tecnica_visual": "Transición descendente con gráfica en rojo."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 34,
+   "que_se_ve": "Estudiante entrenando IA en su cuarto con dos GPUs y ganando un trofeo.",
+   "tecnica_visual": "Zoom a la torre de PC con tarjetas iluminadas."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 45,
+   "que_se_ve": "Metáfora del chef (CPU) frente a mil ayudantes pelando patatas (GPU).",
+   "tecnica_visual": "Split screen conceptual y cuadrícula masiva de personajes."
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 51,
+   "que_se_ve": "Servidores llenos de chips e historia de la fiebre del oro con palas.",
+   "tecnica_visual": "Ilustración temática del lejano oeste."
+  },
+  {
+   "desde_s": 52,
+   "hasta_s": 57,
+   "que_se_ve": "El competidor triste vendiendo activos a Nvidia.",
+   "tecnica_visual": "Gag visual final con pastel de cumpleaños y llanto."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 17,
+  "segundos_por_plano_medio": 3.3,
+  "comentario": "Dinámico y constante, guiado por una narración sin pausas."
+ },
+ "momento_wow": {
+  "segundo": 35,
+  "que_pasa": "Explicación visual de CPU vs GPU mediante la analogía de la cocina masiva."
+ },
+ "cierre": {
+  "tipo": "Irónico / Giro de guión narrative",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa, texto amarillo/blanco con borde negro.",
+  "animacion": "Aparición palabra por palabra sincronizada con el habla.",
+  "subtitulos": "Ubicados en zona central inferior."
+ },
+ "color_y_luz": "Colores planos tipo cartoon con acentos en verde neón para Nvidia.",
+ "camara_y_transiciones": [
+  "Zoom-in rápido",
+  "Cortes directos por escena",
+  "Movimiento de cámara vertical estilo pan"
+ ],
+ "efectos": [
+  "Destellos de luz",
+  "Llama animada en sartén",
+  "Lluvia de billetes",
+  "Pop-in de iconos"
+ ],
+ "graficos_y_datos": "Gráficas de bolsa animadas, fórmulas matemáticas y comandas de cocina.",
+ "sonido": {
+  "voz": "Español de España, narración limpia, rápida y enérgica.",
+  "musica": "Base rítmica electrónica de fondo a volumen moderado.",
+  "efectos_sonido": [
+   "Sonido de dinero",
+   "Caja registradora",
+   "Murmullo de gente",
+   "Fuego de cocina"
+  ],
+  "mezcla": "Voz prominente con SFX puntuales en momentos clave."
+ },
+ "que_lo_hace_premium": [
+  "Excelente uso de analogías visuales simples para conceptos complejos.",
+  "Ritmo de animación ajustado perfectamente a la locución.",
+  "Diseño de personajes caricaturescos muy expresivo."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos resaltados sincronizados",
+   "como_hacerlo_en_codigo": "Usar timestamps de audio para mapear `useCurrentFrame()` con texto activo y aplicar escala o cambio de color."
+  },
+  {
+   "tecnica": "Matriz masiva de elementos (Cocineros pelando patatas)",
+   "como_hacerlo_en_codigo": "Renderizar un `.map()` en React creando un Grid 2D con animaciones en bucle usando `spring()` desfasados con `delay`."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar la diferencia entre Interés Compuesto e Interés Simple usando una fábrica donde los trabajadores clonan nuevos trabajadores.",
+ "mecanismo_humor": "giro (la apuesta de la que se burlaron)",
+ "estilo_visual": "2d-personajes",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2026-12-27"
+}

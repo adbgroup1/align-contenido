@@ -1,0 +1,86 @@
+{
+ "id": "9ny2mqbteL8",
+ "url": "https://www.youtube.com/shorts/9ny2mqbteL8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Checking My Bank Account in Public Be Like 💀",
+ "canal": "Caleb Wade",
+ "vistas": 28786,
+ "ratio": 269,
+ "duracion_s": 7,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "POV: Me checking my bank account in public con expresión de shock.",
+  "tecnica": "POV situacional y expresión exagerada",
+  "por_que_engancha": "Genera identificación inmediata con una situación universal y estresante."
+ },
+ "segundo_gancho": "Corte rápido al primer plano de las manos interactuando con la pantalla del móvil mostrando saldo bajo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Joven en supermercado con cara de asombro mirando el móvil.",
+   "tecnica_visual": "Plano medio con texto centrado en pantalla."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 7,
+   "que_se_ve": "Primer plano cenital de las manos tecleando en el smartphone.",
+   "tecnica_visual": "POV cenital de interacción con pantalla y música dramática en crescendo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 1,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Ritmo rápido y dinámico apoyado por el cambio de plano en el momento clave."
+ },
+ "momento_wow": {
+  "segundo": 4,
+  "que_pasa": "El cambio brusco a plano cenital de las manos con música dramática acentuando el drama financiero."
+ },
+ "cierre": {
+  "tipo": "corte en seco con música dramática",
+  "hace_bucle": true,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa con borde negro para máxima legibilidad",
+  "animacion": "aparición estática central",
+  "subtitulos": "texto tipo meme centrado"
+ },
+ "color_y_luz": "iluminación natural de tienda de conveniencia con predominio de tonos fríos en las neveras.",
+ "camara_y_transiciones": [
+  "corte directo",
+  "movimiento de cámara en mano"
+ ],
+ "efectos": [
+  "música dramática melancólica",
+  "cambio de enfoque cenital"
+ ],
+ "graficos_y_datos": "interfaz simulada de aplicación bancaria en smartphone",
+ "sonido": {
+  "voz": "sin voz hablada",
+  "musica": "melodía vocal dramática y emocional",
+  "efectos_sonido": [
+   "clics de interfaz"
+  ],
+  "mezcla": "música alta y protagonista sobre efectos sutiles"
+ },
+ "que_lo_hace_premium": [
+  "transición fluida entre plano subjetivo y plano detalle",
+  "sincronización perfecta de la música con el giro dramático"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "POV text overlay con blur de fondo",
+   "como_hacerlo_en_codigo": "Usar un AbsoluteFill con backdropFilter blur y tipografía centrada con interpolación de opacidad."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un short animado en Remotion donde una barra de saldo pase de verde a rojo vivo con efectos de glitch al superar un umbral de gasto.",
+ "mecanismo_humor": "identificación",
+ "estilo_visual": "con cara (POV)",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2026-12-27"
+}

@@ -1,0 +1,113 @@
+{
+ "id": "FdOmCP3xsXI",
+ "url": "https://www.youtube.com/shorts/FdOmCP3xsXI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "EBITDA vs PAT Explained 🍔 | Difference Between EBITDA & Net Profit #shorts",
+ "canal": "Ankit Micha",
+ "vistas": 1610,
+ "ratio": 2.2,
+ "duracion_s": 71,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas y Negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano rápido de tiburones de Shark Tank discutiendo sobre EBITDA alto, seguido de un presentador que plantea la diferencia con el beneficio real.",
+  "tecnica": "Intercut de famosos (Shark Tank) seguido de pregunta intrigante con texto resaltado y corte rápido.",
+  "por_que_engancha": "Utiliza figuras conocidas para generar autoridad inmediata y plantea un contraste directo entre la percepción pública de riqueza y la realidad bancaria."
+ },
+ "secondo_gancho": "La diferencia entre el EBITDA y el dinero real que entra en tu cuenta bancaria explicada con un ejemplo sencillo de hamburguesas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Fragmentos de Shark Tank hablando de EBITDA y un presentador en su estudio.",
+   "tecnica_visual": "Cortes dinámicos de archivo y plano medio con subtítulos coloridos."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 15,
+   "que_se_ve": "Captura de pantalla de aplicación bancaria mostrando 120 rupias frente a una venta teórica de 1000.",
+   "tecnica_visual": "Mockup de smartphone animado con elementos flotantes."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 35,
+   "que_se_ve": "Desglose financiero paso a paso de una hamburguesería (Costos, Margen de contribución, EBITDA).",
+   "tecnica_visual": "Tablas flotantes estilo terminal o Excel oscuro con resaltes de color verde y rojo."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 56,
+   "que_se_ve": "Significado de cada letra de EBITDA y cálculo de deducciones hasta llegar al PAT.",
+   "tecnica_visual": "Tarjetas desplegables con iconos y desglose secuencial."
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 71,
+   "que_se_ve": "Conclusión del presentador invitando a comentar y compartir.",
+   "tecnica_visual": "Plano medio con llamadas a la acción animados en la parte inferior."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.9,
+  "comentario": "Ritmo muy ágil apoyado por constantes cambios visuales, gráficos animados y transiciones de texto."
+ },
+ "momento_wow": {
+  "segundo": 10,
+  "que_pasa": "La transición visual desde el beneficio anunciado de 1000 rupias a la notificación real de 120 rupias en el banco."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción interactiva y de comunidad",
+  "hace_bucle": false,
+  "cta": "Comentar 'PAT' y compartir el vídeo con amigos y familiares."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de alto impacto (estilo Montserrat o Roboto Black)",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz, con colores dinámicos (verde para ganancias, rojo para costos).",
+  "subtitulos": "Dinámicos, centrados, de tamaño grande con bordes o fondos contrastados."
+ },
+ "color_y_luz": "Iluminación de estudio limpia, fondo blanco minimalista con planta ornamental para dar profundidad, paleta de gráficos basada en verde corporativo, rojo y azul oscuro.",
+ "camara_y_transiciones": [
+  "Cortes directos (hard cuts)",
+  "Zoom in y zoom out sutiles en la cámara",
+  "Transiciones de texto deslizantes"
+ ],
+ "efectos": [
+  "Sonidos de UI tipo pop/whoosh",
+  "Efectos de glitch sutiles",
+  "Zoom dinámicos en gráficos"
+ ],
+ "graficos_y_datos": "Tablas financieras simplificadas, iconos vectoriales representativos (hamburguesa, banco, impuestos, ads), mockups de móviles y tarjetas de desglose de acrónimos.",
+ "sonido": {
+  "voz": "Voz en off masculina enérgica, clara y con excelente dicción en hindi.",
+  "musica": "Pista de fondo corporativa/lo-fi con ritmo constante que mantiene la atención sin distraer.",
+  "efectos_sonido": [
+   "Whooshes en transiciones",
+   "Clicks digitales",
+   "Sonidos de notificación"
+  ],
+  "mezcla": "Voz alta y clara, efectos de sonido nítidos en primer plano y música a un volumen moderado."
+ },
+ "que_lo_hace_premium": [
+  "Uso de clips virales de conocidos programas de televisión al inicio como gancho de autoridad",
+  "Calidad impecable en la sincronización de los gráficos animados con la voz",
+  "Estructura narrativa clara que toma un concepto complejo y lo vuelve accesible mediante una analogía cotidiana"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Desglose contable animado fila por fila",
+   "como_hacerlo_en_codigo": "Crear un componente en Remotion utilizando interpolate para revelar cada fila de un array de datos financieros con un retraso basado en su índice, combinando efectos de escala y opacidad."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con color condicional",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo (timestamps) y usar spring() para animar la aparición de cada una, aplicando estilos CSS condicionales si la palabra es clave (ej. verde para ganancias)."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una plantilla en Remotion automatizada donde, a partir de un archivo JSON con ingresos, costos fijos y variables, genere un desglose animado estilo 'barra de progreso financiera' para explicar conceptos complejos de negocios en segundos.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "con cara + recortes",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2026-12-27"
+}

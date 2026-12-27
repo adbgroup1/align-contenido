@@ -1,0 +1,81 @@
+{
+ "id": "9W-ZyUavnpM",
+ "url": "https://www.youtube.com/shorts/9W-ZyUavnpM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "How's Your December Going? 💳🎄 #Shorts",
+ "canal": "Pencilvania",
+ "vistas": 1535,
+ "ratio": 30.7,
+ "duracion_s": 8,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta de texto superior 'How's your December going?' con perro animado triste pagando con tarjeta",
+  "tecnica": "Pregunta abierta de contexto emocional + identificación inmediata con fecha estresante",
+  "por_que_engancha": "Genera empatía instantánea sobre el gasto navideño usando un animal antropomórfico adorable"
+ },
+ "segundo_gancho": "La etiqueta 'Me:' y el sonido de fallo de tarjeta que refleja la bancarrota estacional",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "Perro animado rubio con lazo rosa sosteniendo una tarjeta frente a un datáfono que emite pitidos de error repetitivos",
+   "tecnica_visual": "Bucle fluido de animación 2D vectorial con elementos de interfaz estáticos y texto flotante"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 8,
+  "comentario": "Plano fijo continuo sustentado por el ritmo del pitido del datáfono y micro-animación en bucle"
+ },
+ "momento_wow": {
+  "segundo": 2,
+  "que_pasa": "El sonido constante de error del datáfono sincronizado con la cara de resignación del personaje"
+ },
+ "cierre": {
+  "tipo": "bucle natural",
+  "hace_bucle": true,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa y redondeada estilo moderno tipo font de redes sociales",
+  "animacion": "estática en pantalla con ligero contraste de color",
+  "subtitulos": "no usa subtítulos de voz, solo textos fijos de contexto"
+ },
+ "color_y_luz": "Paleta pastel cálida (beiges, marrones suaves, toque rosa) que transmite suavidad y cercanía",
+ "camara_y_transiciones": [
+  "plano fijo general centrado",
+  "sin transiciones por ser plano único en bucle"
+ ],
+ "efectos": [
+  "pitido electrónico repetitivo de datáfono",
+  "animación vectorial fluida"
+ ],
+ "graficos_y_datos": "Tarjeta de crédito realista simplificada y datáfono POS genérico",
+ "sonido": {
+  "voz": "sin voz en off",
+  "musica": "sin música de fondo, solo efecto de sonido diegético",
+  "efectos_sonido": [
+   "pitido agudo repetitivo de terminal de pago fallido"
+  ],
+  "mezcla": "efecto de sonido limpio en primer plano absoluto"
+ },
+ "que_lo_hace_premium": [
+  "animación vectorial 2D limpia y expresiva",
+  "diseño de personaje con carisma",
+  "humor financiero muy sutil y universal"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de bucle con audio sincronizado",
+   "como_hacerlo_en_codigo": "Utilizar useAudioData o un loop de audio con setInterval junto con useCurrentFrame() para animar el parpadeo del datáfono cada N frames."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un short en Remotion donde un personaje intente pagar el café matutino con saldo negativo y el datáfono impruebe un recibo gigante con todos sus gastos hormiga del mes.",
+ "mecanismo_humor": "identificación + repetición sonora",
+ "estilo_visual": "2d-meme",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2026-12-27"
+}

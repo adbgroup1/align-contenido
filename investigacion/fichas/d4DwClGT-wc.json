@@ -1,0 +1,125 @@
+{
+ "id": "d4DwClGT-wc",
+ "url": "https://www.youtube.com/shorts/d4DwClGT-wc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "¿Qué es un ETF? Explicado con frutas 🧺🍎 (Parte 1)",
+ "canal": "Código Abierto",
+ "vistas": 1385,
+ "ratio": 7.3,
+ "duracion_s": 55,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Inversiones",
+ "hook": {
+  "texto_y_visual_0_3s": "Frutas cayendo en una canasta con el texto '¿Qué es un ETF?' y badge 'PARTE 1'.",
+  "tecnica": "Metáfora visual inmediata y pregunta directa.",
+  "por_que_engancha": "Simplifica un concepto financiero complejo con una analogía visual accesible."
+ },
+ "segundo_gancho": "¿Cómo te haces dueño de cientos de empresas con una sola compra?",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Frutas cayendo en la canasta representando empresas.",
+   "tecnica_visual": "Animación de caída con física suave y texto destacado."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 12,
+   "que_se_ve": "Una sola fruta se pudre y las monedas desaparecen.",
+   "tecnica_visual": "Transformación de color y efecto de pérdida visual."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 24,
+   "que_se_ve": "Explicación del ETF como canasta entera donde se compra un pedacito.",
+   "tecnica_visual": "UI simulada de broker con precios dinámicos."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 31,
+   "que_se_ve": "Lista de las 500 empresas más grandes llenando la canasta.",
+   "tecnica_visual": "Animación de checklist interactivo."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 44,
+   "que_se_ve": "Comportamiento del valor si sube, baja o si una empresa quiebra.",
+   "tecnica_visual": "Indicadores numéricos verdes/rojos y sustitución de elementos."
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 49,
+   "que_se_ve": "Nube de tormenta cubriendo la canasta para crear suspense.",
+   "tecnica_visual": "Transición atmosférica de clima/nieve."
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 55,
+   "que_se_ve": "Personaje animado invitando a compartir el vídeo.",
+   "tecnica_visual": "Ilustración de personaje con bocadillo de texto."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 7.8,
+  "comentario": "Ritmo fluido y didáctico, guiado por la narración y cambios visuales continuos."
+ },
+ "momento_wow": {
+  "segundo": 11,
+  "que_pasa": "La fruta se pudre instantáneamente y el dinero se desvanece con el cartel 'SIN NADA'."
+ },
+ "cierre": {
+  "tipo": "Cliffhanger con llamado a la acción social.",
+  "hace_bucle": false,
+  "cta": "Envíaselo a ese amigo que asiente cuando dicen 'ETF'."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con bordes redondeados y fondos de alto contraste.",
+  "animacion": "Aparición tipo pop con escala ligera.",
+  "subtitulos": "Texto dinámico resaltado en cajas de color."
+ },
+ "color_y_luz": "Fondo oscuro acogedor con luces cálidas en contraste con elementos multicolores brillantes.",
+ "camara_y_transiciones": [
+  "Zooms suaves de aproximación",
+  "Desplazamiento de UI vertical",
+  "Transición de clima (sol a nieve/nube)"
+ ],
+ "efectos": [
+  "Partículas de brillo al caer monedas",
+  "Efecto de descomposición visual",
+  "Sombra paralela en tarjetas"
+ ],
+ "graficos_y_datos": "Simulación de tabla de cotización bursátil con porcentajes y flechas de tendencia.",
+ "sonido": {
+  "voz": "Locución masculina en español, tono explicativo y cercano.",
+  "musica": "Pista lo-fi/acústica suave en segundo plano.",
+  "efectos_sonido": [
+   "Pop de caída de elementos",
+   "Sonido de monedas",
+   "Efecto de desintegración"
+  ],
+  "mezcla": "Voz prominente con efectos puntuales sincronizados."
+ },
+ "que_lo_hace_premium": [
+  "Estética de ilustración 2D/3D muy cuidada",
+  "Físicas de movimiento orgánicas",
+  "Diseño sonoro bien integrado con la animación"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Caída y rebote de elementos en contenedor",
+   "como_hacerlo_en_codigo": "Utilizar spring() de Remotion combinando translateY y scale para simular impacto."
+  },
+  {
+   "tecnica": "Variación dinámica de precios e indicadores",
+   "como_hacerlo_en_codigo": "Usar interpolate() para el conteo numérico junto con condicionales para cambiar el color de verde a rojo según el valor."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar la diversificación de un portafolio o fondo de emergencia usando cajas de ahorro animadas que reciben monedas.",
+ "mecanismo_humor": "remate visual (la fruta se pudre: SIN NADA)",
+ "estilo_visual": "objetos",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2026-12-27"
+}

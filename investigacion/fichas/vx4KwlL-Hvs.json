@@ -1,0 +1,105 @@
+{
+ "id": "vx4KwlL-Hvs",
+ "url": "https://www.youtube.com/shorts/vx4KwlL-Hvs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Someone Takes Your First Paycheck 💸 #shorts #funny #animation #money #relatable",
+ "canal": "Mihai Blox",
+ "vistas": 20083,
+ "ratio": 141.4,
+ "duracion_s": 19,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "En este town, cuando consigues tu primer paycheck, alguien lo toma",
+  "tecnica": "promesa de misterio + animación dinámica de personajes",
+  "por_que_engancha": "Introduce inmediatamente un conflicto y un misterio cotidiano con el que el espectador se identifica"
+ },
+ "segundo_gancho": "Aparece la abuela reclamando 18 años de sopa",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Personaje corriendo por la calle feliz con su primer sueldo",
+   "tecnica_visual": "Cámara en movimiento lateral con personajes 3D estilo Roblox"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 6,
+   "que_se_ve": "Recibiendo el pago y la reacción del padre",
+   "tecnica_visual": "Plano medio en habitación estática"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 10,
+   "que_se_ve": "Diálogo con el primo traumatizado",
+   "tecnica_visual": "Zoom in rápido a cara del primo"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 19,
+   "que_se_ve": "La abuela irrumpe en la habitación cobrando los gastos acumulados",
+   "tecnica_visual": "Plano general de dormitorio y primeros planos de la lista de deudas"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 1.5,
+  "comentario": "Ritmo muy ágil, cortes cada 1-2 segundos para evitar la fatiga visual"
+ },
+ "momento_wow": {
+  "segundo": 15,
+  "que_pasa": "La abuela aparece con la lista de deudas incluyendo 18 años de sopa"
+ },
+ "cierre": {
+  "tipo": "abrupto con remate humorístico",
+  "hace_bucle": false,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif estilo meme con bordes negros",
+  "animacion": "Pop-in palabra por palabra con sincronización de voz",
+  "subtitulos": "Centrales, mayúsculas, resaltando palabras clave"
+ },
+ "color_y_luz": "Paleta brillante, colores pastel suaves (celeste, rosa, blanco)",
+ "camara_y_transiciones": [
+  "Cámara móvil lateral",
+  "Zoom in agresivos en expresiones",
+  "Cortes directos sin transiciones complejas"
+ ],
+ "efectos": [
+  "Sonidos de golpes en la puerta",
+  "Efectos de texto flotante"
+ ],
+ "graficos_y_datos": "Listas de deudas flotantes con viñetas claras",
+ "sonido": {
+  "voz": "Narración enérgica, voz en off masculina juvenil",
+  "musica": "Beat de fondo alegre y urbano",
+  "efectos_sonido": [
+   "Knock knock",
+   "Whoosh"
+  ],
+  "mezcla": "Voz alta y clara por encima de la música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Modelos 3D y escenarios limpios estilo Roblox muy pulidos",
+  "Sincronización perfecta de subtítulos cinéticos con la voz",
+  "Storytelling con giro humorístico inesperado"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos cinéticos palabra por palabra",
+   "comentario": "Usar Sequence y useCurrentFrame para cambiar la opacidad y escala de cada palabra según el timestamp del audio"
+  },
+  {
+   "tecnica": "Zoom in dramático en expresiones",
+   "comentario": "Aplicar scale interpolado en el componente principal con easing de rebote"
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video similar explicando cómo los gastos fantasma (suscripciones, café diario) se comen el primer sueldo, usando el mismo formato de humor 3D.",
+ "mecanismo_humor": "lógica absurda (regla del pueblo) + exageración (18 años de sopa)",
+ "estilo_visual": "3d-cartoon",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2026-12-27"
+}

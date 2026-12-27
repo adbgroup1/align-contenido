@@ -1,0 +1,123 @@
+{
+ "id": "xbbLcNOQ9ts",
+ "url": "https://www.youtube.com/shorts/xbbLcNOQ9ts",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "¿Por qué tu hipoteca sube 98 € al mes? El euríbor explicado #Shorts",
+ "canal": "La Azotea Económica",
+ "vistas": 1282,
+ "ratio": 256.4,
+ "duracion_s": 46,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas personales e hipotecas",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje 3D expresando conmoción junto al texto '+98 € al mes. ¿Por qué?'",
+  "tecnica": "Pregunta directa sobre impacto económico personal.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el encarecimiento de la vivienda."
+ },
+ "segundo_gancho": "Explicación gráfica del cálculo e incremento del Euríbor.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Personaje 3D sorprendido preguntando por el aumento de su cuota.",
+   "tecnica_visual": "Plano medio con texto flotante en contraste rojo/blanco."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 7,
+   "que_se_ve": "Personaje cúbico introduce el concepto del Euríbor.",
+   "tecnica_visual": "Corte a nuevo personaje 3D en primer plano."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 11,
+   "que_se_ve": "Tarjeta gráfica mostrando la suma del Euríbor más diferencial fijo.",
+   "tecnica_visual": "UI limpia animada con suma de porcentajes."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 16,
+   "que_se_ve": "Gráfico de línea roja mostrando la subida del 2,2% al 3,3%.",
+   "tecnica_visual": "Animación de línea de tendencia sobre tarjeta."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 21,
+   "que_se_ve": "Cálculo del sobrecoste anual llegando a +1.180 €.",
+   "tecnica_visual": "Contador numérico ascendente rápido."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 30,
+   "que_se_ve": "Desglose entre pago de intereses y amortización de vivienda.",
+   "tecnica_visual": "Barra dividida en color rojo (intereses) y verde (casa)."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 39,
+   "que_se_ve": "Diálogo entre personajes sobre el origen de la carta recibida.",
+   "tecnica_visual": "Cortes alternando planos de personajes 3D."
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 46,
+   "que_se_ve": "Revelación de que la carta pertenece al piso 3.º B.",
+   "tecnica_visual": "Tarjeta final de sobre de carta con remate cómico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 9,
+  "segundos_por_plano_medio": 5.1,
+  "comentario": "Dinámico, alternando animación 3D narrativa con tarjetas UI informativas."
+ },
+ "momento_wow": {
+  "segundo": 39,
+  "que_pasa": "Giro de guion: la carta no era suya sino del vecino del 3.º B."
+ },
+ "cierre": {
+  "tipo": "Remate cómico",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en negrita.",
+  "animacion": "Aparición mediante escala sutil y transiciones numéricas.",
+  "subtitulos": "Texto dinámico centrado superior e inferior."
+ },
+ "color_y_luz": "Fondo azul noche con personajes cálidos y tarjetas de alto contraste.",
+ "camara_y_transiciones": [
+  "Cortes directos entre plano de animación y tarjetas Full-Screen",
+  "Ligero movimiento de cámara en los personajes 3D"
+ ],
+ "efectos": [
+  "Contadores numéricos animados",
+  "Transición de barras de progreso proporcional"
+ ],
+ "graficos_y_datos": "Tarjetas estilo UI de app bancaria con datos de interés y gráficas simplificadas.",
+ "sonido": {
+  "voz": "Locución de dos voces en español con tono conversacional y didáctico.",
+  "musica": "Pista instrumental de fondo a volumen bajo.",
+  "efectos_sonido": [
+   "Efecto de pop en la aparición de elementos UI"
+  ],
+  "mezcla": "Voz prioritaria en primer plano sobre la música."
+ },
+ "que_lo_hace_premium": [
+  "Estética de personajes 3D estilo Low-poly profesional.",
+  "Diseño de interfaz gráfica limpio y legible.",
+  "Integración perfecta entre comedia y divulgación financiera."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador numérico animado en tarjeta UI",
+   "como_hacerlo_en_codigo": "Utilizar la función `interpolate` de Remotion vinculada a `useCurrentFrame()` para mapear los fotogramas al valor monetario creciente."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar conceptos financieros complejos combinando un personaje 3D expresivo con tarjetas UI de datos animados.",
+ "mecanismo_humor": "giro (la carta era del vecino)",
+ "estilo_visual": "3d-personaje + tarjetas",
+ "se_entiende_fuera": "sí (euríbor; vale como «tipo variable»)",
+ "fecha_ficha": "2026-12-27"
+}

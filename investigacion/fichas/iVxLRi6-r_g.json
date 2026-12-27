@@ -1,0 +1,121 @@
+{
+ "id": "iVxLRi6-r_g",
+ "url": "https://www.youtube.com/shorts/iVxLRi6-r_g",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "In This Town, Your Grades Are Money… Except Mine 😳",
+ "canal": "Spiko Stories",
+ "vistas": 22565,
+ "ratio": 230.3,
+ "duracion_s": 52,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y gaming",
+ "hook": {
+  "texto_y_visual_0_3s": "En este pueblo, todo el mundo paga con sus notas, excepto yo.",
+  "tecnica": "Planteamiento de regla absurda + exclusión del protagonista desde el segundo 0.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre por qué el personaje principal es diferente y qué consecuencias tiene."
+ },
+ "secondo_gancho": "La amenaza constante de Kevin de quitarles la casa si no aprueban el examen final.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Personajes caminando con calificaciones sobre sus cabezas",
+   "tecnica_visual": "Personajes Roblox 3D, iconos flotantes A/F"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 10,
+   "que_se_ve": "Kevin rico con mansión y corona, el padre en 3er grado",
+   "tecnica_visual": "Zoom rápidos, billetes cayendo en loop"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 18,
+   "que_se_ve": "El protagonista sin notas y la profesora con bolígrafo explosivo",
+   "tecnica_visual": "Efectos de explosión estilo cartoon (BOOM!)"
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 35,
+   "que_se_ve": "Kevin compra la calle, estudio nocturno bajo la lluvia, la pluma mágica",
+   "tecnica_visual": "Cambio de iluminación a noche lluviosa, pluma brillante"
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 44,
+   "que_se_ve": "El protagonista saca A, la casa vuelve en oro, el padre gradúa",
+   "tecnica_visual": "Confeti dorado, escalada de estatus"
+  },
+  {
+   "desde_s": 44,
+   "hasta_s": 52,
+   "que_se_ve": "Kevin cae en quiebra (F), el protagonista con la corona",
+   "tecnica_visual": "Inversión total de roles, lluvia de billetes final"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 1.8,
+  "comentario": "Ritmo frenético típico de MrBeast aplicado a narración animada, con cambios de plano constantes para evitar el abandono."
+ },
+ "momento_wow": {
+  "segundo": 34,
+  "que_se_ve": "La pluma del profesor deja de explotar y empieza a brillar intensamente en la mano del protagonista."
+ },
+ "cierre": {
+  "tipo": "Giro de trama y triunfo final",
+  "hace_bucle": true,
+  "cta": "Implícita (el protagonista se convierte en el ricachón al inicio del ciclo)"
+ },
+ "tipografia": {
+  "estilo": "Bold sans-serif redondeada (estilo Roblox)",
+  "animacion": "Texto flotante grande con rebote (pop-in)",
+  "subtitulos": "Una o dos palabras por pantalla, centradas, con cambio de color según el tono"
+ },
+ "color_y_luz": "Colores saturados, primarios y brillantes (azul, naranja, rosa), con iluminación nocturna dramática en escenas de estudio.",
+ "camara_y_transiciones": [
+  "Zoom in agresivos en momentos clave",
+  "Cortes directos sin transiciones suaves",
+  "Movimiento de cámara orbital alrededor de personajes principales"
+ ],
+ "efectos": [
+  "Billetes cayendo (partículas 3D)",
+  "Explosiones de cómic",
+  "Confeti",
+  "Corona dorada flotante"
+ ],
+ "graficos_y_datos": "Letras gigantes de calificaciones (A+, F) sobre las cabezas que actúan como barras de salud o estatus social.",
+ "sonido": {
+  "voz": "Narración en off masculina, enérgica, rápida y expresiva",
+  "musica": "Beats de fondo estilo trap/gaming con tensión ascendente",
+  "efectos_sonido": [
+   "Whooshes en cada corte",
+   "Sonido de caja registradora o dinero",
+   "Explosiones",
+   "Truenos"
+  ],
+  "mezcla": "Efectos y voz muy por encima de la música para máxima inteligibilidad"
+ },
+ "que_lo_hace_premium": [
+  "Narrativa estilo cuento con moraleja financiera simplificada",
+  "Modelos 3D consistentes y reconocibles",
+  "Sincronización perfecta entre los cambios de plano y los efectos de sonido"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto flotante con rebote tipo pop-in",
+   "como_hacerlo_en_codigo": "Usar spring() de Remotion combinando scale y opacity para animar cada palabra de los subtítulos al aparecer."
+  },
+  {
+   "tecnica": "Sistema de partículas de dinero cayendo",
+   "como_hacerlo_en_codigo": "Crear un componente con random() de Remotion que genere divs con iconos de billetes cayendo con diferentes velocidades y rotaciones en el eje Y."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo donde los ahorros de los usuarios se representen como edificios que crecen o se derrumban según sus decisiones de gasto diario.",
+ "mecanismo_humor": "lógica absurda (regla del pueblo) + giro",
+ "estilo_visual": "3d-cartoon",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2026-12-27"
+}

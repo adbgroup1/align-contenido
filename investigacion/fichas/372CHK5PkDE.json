@@ -1,0 +1,124 @@
+{
+ "id": "372CHK5PkDE",
+ "url": "https://www.youtube.com/shorts/372CHK5PkDE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Alquilar es tirar el dinero? Vota: A alquilar o B comprar 🏠 #comprarpiso #hipoteca",
+ "canal": "Stick Ahorro",
+ "vistas": 1277,
+ "ratio": 159.6,
+ "duracion_s": 44,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Una figura animada tira dinero a la basura con billetes volando y el texto 'Alquilar es tirar el dinero' tachado.",
+  "tecnica": "Desafío a una creencia popular muy extendida usando elementos visuales exagerados y directos.",
+  "por_que_engancha": "Genera curiosidad inmediata y confrontación directa con la idea preconcebida del espectador."
+ },
+ "segundo_gancho": "A los 3 segundos aparece en grande y rojo '¿SEGURO?' seguido de 'Vamos a verlo' para retener tras el título.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Monigote tirando dinero a la papelera con la frase inicial.",
+   "tecnica_visual": "Animación 2D sencilla estilo whiteboard/stickman con iconos."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Opción A ALQUILAR: maleta, llave, flexibilidad y reparaciones a cargo del dueño.",
+   "tecnica_visual": "Iconos dinámicos que entran por los laterales con textos resaltados."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 17,
+   "que_se_ve": "Opción B COMPRAR: casa, banco, cuota dividida en amortización e intereses.",
+   "tecnica_visual": "Monedas cayendo en casa y banco de forma esquemática."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 21,
+   "que_se_ve": "Facturas acumuladas: comunidad, seguro, IBI y arreglos.",
+   "tecnica_visual": "Aparición secuencial de facturas flotantes desde el suelo."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 27,
+   "que_se_ve": "Hucha de cerdo rosa gigante y cálculo del 30% de ahorros necesarios.",
+   "tecnica_visual": "Zoom a hucha y aparición de cifra porcentual grande en rojo."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 33,
+   "que_se_ve": "Conclusión según años: comprar si es largo plazo, alquilar si hay dudas.",
+   "tecnica_visual": "Pulsadores estilo selector A/B con transiciones limpias."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 44,
+   "que_se_ve": "Llamada a la acción para comentar y pedir calculadora de compra.",
+   "tecnica_visual": "Simulación visual de interfaz de comentarios y calculadora interactiva."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.6,
+  "comentario": "Ritmo ágil y constante, apoyado en la aparición sincronizada de palabras clave y elementos gráficos."
+ },
+ "momento_wow": {
+  "segundo": 18,
+  "que_pasa": "Aparición en cascada de múltiples facturas (comunidad, seguro, IBI) agobiando visualmente al espectador."
+ },
+ "cierre": {
+  "tipo": "interactivo con CTA doble",
+  "hace_bucle": false,
+  "cta": "Comenta A o B, o comenta CASA para recibir la calculadora."
+ },
+ "tipografia": {
+  "estilo": "Palo seco bold en mayúsculas con fondos de colores sólidos contrastados",
+  "animacion": "Entrada rápida con ligera escala o desplazamiento vertical",
+  "subtitulos": "Dinámicos palabra por palabra con resaltado en color vivo"
+ },
+ "color_y_luz": "Fondo crema claro minimalista con elementos en rojo, verde y negro para destacar información.",
+ "camara_y_transiciones": [
+  "Cortes directos con cambio de posición de elementos",
+  "Desplazamientos laterales de cajas de texto y gráficos"
+ ],
+ "efectos": [
+  "Efectos de sonido de monedas",
+  "Sonidos de papel",
+  "Campanillas y clics de interfaz"
+ ],
+ "graficos_y_datos": "Uso de iconos claros (casa, banco, hucha, maleta, facturas) y porcentajes destacados (~30%).",
+ "sonido": {
+  "voz": "Locución masculina neutra, rápida y muy enérgica",
+  "musica": "Beats rítmicos de fondo estilo lo-fi corporativo o podcast moderno",
+  "efectos_sonido": [
+   "Monedas",
+   "Papel arrugado",
+   "Clics"
+  ],
+  "mezcla": "Voz muy alta y nítida sobre música y efectos a volumen moderado"
+ },
+ "que_lo_hace_premium": [
+  "Animaciones vectoriales perfectamente sincronizadas con el ritmo de la voz",
+  "Claridad absoluta en la simplificación de conceptos financieros complejos",
+  "Diseño de interfaz simulada de comentarios muy realista"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición en cascada de elementos de lista (facturas)",
+   "como_hacerlo_en_codigo": "Usar interpolate y spring en Remotion para animar la opacidad y translateY de cada factura con un desfase (delay) basado en su índice."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos resaltados palabra por palabra",
+   "como_hacerlo_en_codigo": "Sincronizar un array de palabras con timestamps de audio y aplicar un cambio de color condicional cuando el frame actual coincida con el rango de la palabra."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado con el mismo estilo minimalista de monigote y gráficos vectoriales comparando el coste real de invertir en bolsa vs comprar un coche nuevo a plazos.",
+ "mecanismo_humor": "ninguno (voto A/B)",
+ "estilo_visual": "pizarra / palitos",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2026-12-27"
+}

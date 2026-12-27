@@ -1,0 +1,109 @@
+{
+ "id": "nJScPemtUKM",
+ "url": "https://www.youtube.com/shorts/nJScPemtUKM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "She Left Her Fiancé for a Prisoner's Cash 😂💸 #shorts #funny #animation",
+ "canal": "StickTale LOL",
+ "vistas": 47548,
+ "ratio": 1219.2,
+ "duracion_s": 15,
+ "formato": "motion sin cara",
+ "nicho": "entretenimiento financiero humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Un preso en una celda intentando besar a los policías que pasan por enfrente.",
+  "tecnica": "conflicto y comedia visual inmediata",
+  "por_que_engancha": "Genera curiosidad absurda sobre cómo va a reaccionar la autoridad ante el acoso del prisionero."
+ },
+ "segundo_gancho": "El preso ofrece dinero a cambio de su libertad y los policías caen en la tentación por codicia.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Preso en celda lanzando besos a dos policías.",
+   "tecnica_visual": "Plano general estático, personajes animados 2D estilo sketch."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Policía mujer acepta un anillo de compromiso del preso mientras el otro policía queda relegado.",
+   "tecnica_visual": "Zoom sutil de enfoque cómico."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 11,
+   "que_se_ve": "El preso muestra fajos de billetes, los ojos de la policía se convierten en signos de dólar y abre la celda.",
+   "tecnica_visual": "Efectos de partículas de dinero y ojos animados con iconos de dólares."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 15,
+   "que_se_ve": "La policía y el preso escapan juntos corriendo, dejando al otro policía confundido en el suelo.",
+   "tecnica_visual": "Efecto de velocidad de dibujo animado con nube de polvo y billetes cayendo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 3.75,
+  "comentario": "Ritmo rápido y dinámico que acelera conforme entra el dinero en juego."
+ },
+ "momento_wow": {
+  "segundo": 7,
+  "que_pasa": "Los ojos de la policía se transforman en símbolos de dinero con un brillo estelar."
+ },
+ "cierre": {
+  "tipo": "comedia final abierta sin llamada a la acción explícita",
+  "hace_bucle": false,
+  "cta": "ninguna"
+ },
+ "tipografia": {
+  "estilo": "no aplica texto escrito en pantalla",
+  "animacion": "sin texto",
+  "subtitulos": "ausentes"
+ },
+ "color_y_luz": "Gris oscuro de prisión contrastado con el brillo dorado de los objetos de valor y el verde de los billetes.",
+ "camara_y_transiciones": [
+  "plano fijo general",
+  "cortes directos",
+  "movimientos internos de personajes estilo 2D vector"
+ ],
+ "efectos": [
+  "ojos de dólar",
+  "brillos estelares",
+  "nubes de humo de carrera",
+  "billetes volando"
+ ],
+ "graficos_y_datos": "iconos vectoriales de dinero y anillos de compromiso",
+ "sonido": {
+  "voz": "efectos vocales y risas de dibujos animados",
+  "musica": "pista de comedia estilo slapstick animado",
+  "efectos_sonido": [
+   "besos",
+   "campanillas de brillo",
+   "efecto de dinero",
+   "golpes caricaturescos"
+  ],
+  "mezcla": "efectos de sonido muy presentes sincronizados exactamente con cada gag visual"
+ },
+ "que_lo_hace_premium": [
+  "animación vectorial fluida",
+  "sincronización perfecta entre gags visuales y efectos de sonido",
+  "expresiones faciales exageradas y efectivas"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Transformación de ojos en iconos de dólar",
+   "como_hacerlo_en_codigo": "Usar interpolate y spring en Remotion para escalar un icono SVG de dólar sobre los ojos del personaje usando coordenadas absolutas."
+  },
+  {
+   "tecnica": "Lluvia de billetes animados",
+   "como_hacerlo_en_codigo": "Crear un componente con un array de elementos de billetes que usen useCurrentFrame() para caer con distintas velocidades y rotaciones aleatorias."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una animación similar en Remotion donde un personaje financiero pase de estar arruinado a rico mediante una inversión inteligente, usando los mismos códigos visuales de ojos de dólar y billetes cayendo.",
+ "mecanismo_humor": "exageración + remate visual (ojos de dólar)",
+ "estilo_visual": "stickman",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2026-12-27"
+}

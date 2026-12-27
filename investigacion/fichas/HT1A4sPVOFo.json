@@ -1,0 +1,105 @@
+{
+ "id": "HT1A4sPVOFo",
+ "url": "https://www.youtube.com/shorts/HT1A4sPVOFo",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Cashier's $40 Mistake! 😂 #Shorts #Funny #Animation #3D #Voxel #Comedy #Money #Karma #Meme #LOL",
+ "canal": "hjhhn",
+ "vistas": 35713,
+ "ratio": 20.1,
+ "duracion_s": 30,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Un personaje con gorra y cheetos en la mano pregunta directamente el precio con una sonrisa.",
+  "tecnica": "Pregunta directa inmediata con primer plano de producto reconocible y expresión amigable.",
+  "por_que_engancha": "Genera curiosidad instantánea sobre una interacción cotidiana absurda en entorno de animación voxel/minecraft."
+ },
+ "segundo_gancho": "El giro inesperado donde el cajero intenta engañar al ciego con billetes falsos o confusos y sale estafado.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Cliente comprando cheetos y pagando 10 dólares.",
+   "tecnica_visual": "Plano medio corto frontal, estética voxel."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 8,
+   "que_se_ve": "Segundo personaje ciego intenta comprar otros cheetos y el cajero lo reconoce como baneado.",
+   "tecnica_visual": "Cambio de plano, cartel de 'banned'."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 17,
+   "que_se_ve": "Discusión sobre si es ciego y cobro de los 10 dólares con billetes de 20.",
+   "tecnica_visual": "Primeros planos alternados de rostros expresivos."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 30,
+   "que_se_ve": "El ciego pregunta cuáles son de 10 y 50, el cajero miente y termina dando 40 de cambio de dos billetes de 20.",
+   "tecnica_visual": "Plano cenital de billetes y plano contra plano final con grito de frustración."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo dinámico basado en diálogos rápidos y giros cómicos."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "El cajero se da cuenta de que cayó en su propia trampa matemática y grita desesperado."
+ },
+ "cierre": {
+  "tipo": "gag cómico final",
+  "hace_bucle": false,
+  "cta": "ninguna"
+ },
+ "tipografia": {
+  "estilo": "fuente tipo arcade o sans-serif gruesa",
+  "animacion": "carteles flotantes con rebote",
+  "subtitulos": "sin subtítulos de texto fijo, se basa en voz y expresiones"
+ },
+ "color_y_luz": "Colores saturados, iluminación brillante de supermercado estilo cartoon 3D.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in dramático a rostros",
+  "Plano cenital cenital para mostrar dinero"
+ ],
+ "efectos": [
+  "Grito final amplificado",
+  "Sonidos de caja registradora"
+ ],
+ "graficos_y_datos": "Billetes con número '20' estilo pixel art y cartel de 'BANNED' con icono de prohibido.",
+ "sonido": {
+  "voz": "Voces dobladas con tono cómico y expresivo",
+  "musica": "Música de fondo ligera y juguetona de tienda",
+  "efectos_sonido": [
+   "bip de caja",
+   "grito exagerado"
+  ],
+  "mezcla": "Voces claras sobre música suave y efectos puntuales"
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D estilo voxel de alta calidad",
+  "Expresiones faciales muy cuidadas y exageradas",
+  "Guion humorístico con trampa financiera irónica"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Zoom in dramático a expresiones faciales",
+   "como_hacerlo_en_codigo": "Usar interpolate en Remotion para escalar el contenedor de la escena con un muelle (spring) cuando ocurra un gag."
+  },
+  {
+   "tecnica": "Mostrar billetes o elementos flotantes en plano cenital",
+   "como_hacerlo_en_codigo": "Posicionar componentes SVG o PNG con coordenadas absolutas y animar su opacidad y rotación usando useCurrentFrame."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en Remotion donde un personaje intente estafar con matemáticas financieras básicas y termine perdiendo más dinero.",
+ "mecanismo_humor": "giro (el estafador estafado)",
+ "estilo_visual": "3d-voxel",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2026-12-27"
+}
