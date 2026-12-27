@@ -1,0 +1,611 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v4",
+ "voz": "2MReRxwHryPADP3eO7Va",
+ "reparto": {
+  "narrador": "alain"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Vende mil dólares al año y pierde dinero. ¿Cuánto me das?",
+   "archivo": "hook.mp3",
+   "segundos": 3.866122,
+   "palabras": [
+    {
+     "t": "Vende",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "mil",
+     "inicio": 0.48,
+     "fin": 0.64
+    },
+    {
+     "t": "dólares",
+     "inicio": 0.72,
+     "fin": 1.04
+    },
+    {
+     "t": "al",
+     "inicio": 1.12,
+     "fin": 1.2
+    },
+    {
+     "t": "año",
+     "inicio": 1.28,
+     "fin": 1.52
+    },
+    {
+     "t": "y",
+     "inicio": 1.68,
+     "fin": 1.76
+    },
+    {
+     "t": "pierde",
+     "inicio": 1.84,
+     "fin": 2.16
+    },
+    {
+     "t": "dinero.",
+     "inicio": 2.24,
+     "fin": 2.96
+    },
+    {
+     "t": "¿Cuánto",
+     "inicio": 3.04,
+     "fin": 3.28
+    },
+    {
+     "t": "me",
+     "inicio": 3.32,
+     "fin": 3.36
+    },
+    {
+     "t": "das?",
+     "inicio": 3.44,
+     "fin": 3.92
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Si dijiste sesenta y cinco mil, no estás loco: alguien ya pagó eso de verdad.",
+   "archivo": "promesa.mp3",
+   "segundos": 5.32898,
+   "palabras": [
+    {
+     "t": "Si",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "dijiste",
+     "inicio": 0.2,
+     "fin": 0.56
+    },
+    {
+     "t": "sesenta",
+     "inicio": 0.64,
+     "fin": 0.96
+    },
+    {
+     "t": "y",
+     "inicio": 1,
+     "fin": 1.04
+    },
+    {
+     "t": "cinco",
+     "inicio": 1.12,
+     "fin": 1.28
+    },
+    {
+     "t": "mil,",
+     "inicio": 1.44,
+     "fin": 1.92
+    },
+    {
+     "t": "no",
+     "inicio": 2.08,
+     "fin": 2.16
+    },
+    {
+     "t": "estás",
+     "inicio": 2.24,
+     "fin": 2.48
+    },
+    {
+     "t": "loco:",
+     "inicio": 2.56,
+     "fin": 3.28
+    },
+    {
+     "t": "alguien",
+     "inicio": 3.36,
+     "fin": 3.76
+    },
+    {
+     "t": "ya",
+     "inicio": 3.84,
+     "fin": 4
+    },
+    {
+     "t": "pagó",
+     "inicio": 4.12,
+     "fin": 4.32
+    },
+    {
+     "t": "eso",
+     "inicio": 4.44,
+     "fin": 4.56
+    },
+    {
+     "t": "de",
+     "inicio": 4.6,
+     "fin": 4.64
+    },
+    {
+     "t": "verdad.",
+     "inicio": 4.72,
+     "fin": 5.28
+    }
+   ]
+  },
+  {
+   "id": "quien",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Quién pagaría eso?",
+   "archivo": "quien.mp3",
+   "segundos": 1.410612,
+   "palabras": [
+    {
+     "t": "¿Quién",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "pagaría",
+     "inicio": 0.32,
+     "fin": 0.8
+    },
+    {
+     "t": "eso?",
+     "inicio": 1,
+     "fin": 1.44
+    }
+   ]
+  },
+  {
+   "id": "empresa",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Una empresa de inteligencia artificial vendió trece mil millones… y perdió más de lo que vendió.",
+   "archivo": "empresa.mp3",
+   "segundos": 6.112653,
+   "palabras": [
+    {
+     "t": "Una",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "empresa",
+     "inicio": 0.36,
+     "fin": 0.56
+    },
+    {
+     "t": "de",
+     "inicio": 0.6,
+     "fin": 0.64
+    },
+    {
+     "t": "inteligencia",
+     "inicio": 0.72,
+     "fin": 1.2
+    },
+    {
+     "t": "artificial",
+     "inicio": 1.28,
+     "fin": 1.92
+    },
+    {
+     "t": "vendió",
+     "inicio": 2,
+     "fin": 2.4
+    },
+    {
+     "t": "trece",
+     "inicio": 2.48,
+     "fin": 2.72
+    },
+    {
+     "t": "mil",
+     "inicio": 2.88,
+     "fin": 3.04
+    },
+    {
+     "t": "millones…",
+     "inicio": 3.12,
+     "fin": 4.32
+    },
+    {
+     "t": "y",
+     "inicio": 4.36,
+     "fin": 4.4
+    },
+    {
+     "t": "perdió",
+     "inicio": 4.48,
+     "fin": 4.88
+    },
+    {
+     "t": "más",
+     "inicio": 4.96,
+     "fin": 5.12
+    },
+    {
+     "t": "de",
+     "inicio": 5.16,
+     "fin": 5.2
+    },
+    {
+     "t": "lo",
+     "inicio": 5.28,
+     "fin": 5.32
+    },
+    {
+     "t": "que",
+     "inicio": 5.36,
+     "fin": 5.44
+    },
+    {
+     "t": "vendió.",
+     "inicio": 5.493,
+     "fin": 6.16
+    }
+   ]
+  },
+  {
+   "id": "valor",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "La valoraron en ochocientos cincuenta y dos mil millones. ¿Cuántas veces sus ventas?",
+   "archivo": "valor.mp3",
+   "segundos": 4.91102,
+   "palabras": [
+    {
+     "t": "La",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "valoraron",
+     "inicio": 0.28,
+     "fin": 0.64
+    },
+    {
+     "t": "en",
+     "inicio": 0.68,
+     "fin": 0.72
+    },
+    {
+     "t": "ochocientos",
+     "inicio": 0.8,
+     "fin": 1.44
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 1.48,
+     "fin": 1.84
+    },
+    {
+     "t": "y",
+     "inicio": 1.88,
+     "fin": 1.92
+    },
+    {
+     "t": "dos",
+     "inicio": 1.96,
+     "fin": 2
+    },
+    {
+     "t": "mil",
+     "inicio": 2.24,
+     "fin": 2.32
+    },
+    {
+     "t": "millones.",
+     "inicio": 2.4,
+     "fin": 3.44
+    },
+    {
+     "t": "¿Cuántas",
+     "inicio": 3.467,
+     "fin": 3.76
+    },
+    {
+     "t": "veces",
+     "inicio": 3.84,
+     "fin": 4.08
+    },
+    {
+     "t": "sus",
+     "inicio": 4.16,
+     "fin": 4.24
+    },
+    {
+     "t": "ventas?",
+     "inicio": 4.48,
+     "fin": 4.96
+    }
+   ]
+  },
+  {
+   "id": "ps",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Sesenta y cinco. Eso es el pe-ese: precio entre ventas. Sesenta y cinco años de ventas… sin ganancias.",
+   "archivo": "ps.mp3",
+   "segundos": 7.627755,
+   "palabras": [
+    {
+     "t": "Sesenta",
+     "inicio": 0,
+     "fin": 0.34
+    },
+    {
+     "t": "y",
+     "inicio": 0.4,
+     "fin": 0.44
+    },
+    {
+     "t": "cinco.",
+     "inicio": 0.48,
+     "fin": 0.88
+    },
+    {
+     "t": "Eso",
+     "inicio": 1.4,
+     "fin": 1.6
+    },
+    {
+     "t": "es",
+     "inicio": 1.64,
+     "fin": 1.68
+    },
+    {
+     "t": "el",
+     "inicio": 1.72,
+     "fin": 1.76
+    },
+    {
+     "t": "pe-ese:",
+     "inicio": 1.84,
+     "fin": 2.64
+    },
+    {
+     "t": "precio",
+     "inicio": 2.8,
+     "fin": 2.96
+    },
+    {
+     "t": "entre",
+     "inicio": 3.08,
+     "fin": 3.2
+    },
+    {
+     "t": "ventas.",
+     "inicio": 3.44,
+     "fin": 4.16
+    },
+    {
+     "t": "Sesenta",
+     "inicio": 4.2,
+     "fin": 4.48
+    },
+    {
+     "t": "y",
+     "inicio": 4.56,
+     "fin": 4.64
+    },
+    {
+     "t": "cinco",
+     "inicio": 4.72,
+     "fin": 4.88
+    },
+    {
+     "t": "años",
+     "inicio": 5.04,
+     "fin": 5.28
+    },
+    {
+     "t": "de",
+     "inicio": 5.32,
+     "fin": 5.36
+    },
+    {
+     "t": "ventas…",
+     "inicio": 5.44,
+     "fin": 6.48
+    },
+    {
+     "t": "sin",
+     "inicio": 6.56,
+     "fin": 6.64
+    },
+    {
+     "t": "ganancias.",
+     "inicio": 6.72,
+     "fin": 7.68
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "Un pe-ese alto no dice que esté cara. Dice que el precio ya cuenta con que será gigante.",
+   "archivo": "giro.mp3",
+   "segundos": 5.955918,
+   "palabras": [
+    {
+     "t": "Un",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "pe-ese",
+     "inicio": 0.2,
+     "fin": 0.72
+    },
+    {
+     "t": "alto",
+     "inicio": 0.8,
+     "fin": 1.12
+    },
+    {
+     "t": "no",
+     "inicio": 1.28,
+     "fin": 1.36
+    },
+    {
+     "t": "dice",
+     "inicio": 1.44,
+     "fin": 1.68
+    },
+    {
+     "t": "que",
+     "inicio": 1.72,
+     "fin": 1.76
+    },
+    {
+     "t": "esté",
+     "inicio": 1.84,
+     "fin": 2
+    },
+    {
+     "t": "cara.",
+     "inicio": 2.04,
+     "fin": 2.4
+    },
+    {
+     "t": "Dice",
+     "inicio": 2.8,
+     "fin": 3.04
+    },
+    {
+     "t": "que",
+     "inicio": 3.08,
+     "fin": 3.12
+    },
+    {
+     "t": "el",
+     "inicio": 3.2,
+     "fin": 3.28
+    },
+    {
+     "t": "precio",
+     "inicio": 3.52,
+     "fin": 3.76
+    },
+    {
+     "t": "ya",
+     "inicio": 3.92,
+     "fin": 4.08
+    },
+    {
+     "t": "cuenta",
+     "inicio": 4.16,
+     "fin": 4.48
+    },
+    {
+     "t": "con",
+     "inicio": 4.56,
+     "fin": 4.64
+    },
+    {
+     "t": "que",
+     "inicio": 4.72,
+     "fin": 4.8
+    },
+    {
+     "t": "será",
+     "inicio": 4.88,
+     "fin": 5.04
+    },
+    {
+     "t": "gigante.",
+     "inicio": 5.12,
+     "fin": 6
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs",
+   "texto": "¿Tú cuánto habrías dado por mi limonada?",
+   "archivo": "cierre.mp3",
+   "segundos": 2.429388,
+   "palabras": [
+    {
+     "t": "¿Tú",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "cuánto",
+     "inicio": 0.4,
+     "fin": 0.693
+    },
+    {
+     "t": "habrías",
+     "inicio": 0.747,
+     "fin": 1.04
+    },
+    {
+     "t": "dado",
+     "inicio": 1.08,
+     "fin": 1.36
+    },
+    {
+     "t": "por",
+     "inicio": 1.44,
+     "fin": 1.52
+    },
+    {
+     "t": "mi",
+     "inicio": 1.6,
+     "fin": 1.68
+    },
+    {
+     "t": "limonada?",
+     "inicio": 1.76,
+     "fin": 2.48
+    }
+   ]
+  }
+ ]
+}

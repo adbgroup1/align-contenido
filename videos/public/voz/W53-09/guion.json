@@ -1,0 +1,18 @@
+{
+ "reparto": { "narrador": "alain" },
+ "apuesta": {
+  "patron": "«1.000 dólares para todos», 1.405 vistas, y W52-08, 1.464 (el que mira elige) + W52-13 Marvel, 1.628 (cifra gigante de algo que todos usan); RADAR #1 / H95 (fichas gBAneHbBCAY, pWtgh1m_zcI)",
+  "eleccion": "cuánto pagarías por un puesto que vende mil dólares al año y pierde dinero: dos mil, diez mil o sesenta y cinco mil",
+  "error_evitado": "concepto de inversión explicado sin nada que decidir (bloqueado): el P/S solo se nombra cuando el que mira ya puso precio"
+ },
+ "escenas": [
+  { "id": "hook", "texto": "Vende mil dólares al año y pierde dinero. ¿Cuánto me das?" },
+  { "id": "promesa", "texto": "Si dijiste sesenta y cinco mil, no estás loco: alguien ya pagó eso de verdad." },
+  { "id": "quien", "texto": "¿Quién pagaría eso?" },
+  { "id": "empresa", "texto": "Una empresa de inteligencia artificial vendió trece mil millones… y perdió más de lo que vendió." },
+  { "id": "valor", "texto": "La valoraron en ochocientos cincuenta y dos mil millones. ¿Cuántas veces sus ventas?" },
+  { "id": "ps", "texto": "Sesenta y cinco. Eso es el pe-ese: precio entre ventas. Sesenta y cinco años de ventas… sin ganancias." },
+  { "id": "giro", "texto": "Un pe-ese alto no dice que esté cara. Dice que el precio ya cuenta con que será gigante." },
+  { "id": "cierre", "texto": "¿Tú cuánto habrías dado por mi limonada?" }
+ ]
+}
