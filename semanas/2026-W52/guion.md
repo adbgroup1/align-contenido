@@ -210,3 +210,27 @@ descontado al 3 % = 82,9).
 - **REPARTO:** narrador → rotación (voz mexicana de `rotacion_mexico` si está: público MX) · Mamá → `mama` · Jitomate → `villano`
 - **3 remates alternativos:** (a) Jitomate: «Nos vemos en el recalentado.» (elegido) · (b) La Mamá sirve bacalao «a la vizcaína sin vizcaína»: un plato de aceite y aceitunas. · (c) La Mamá: «El año que viene, tú pagas la cena.» y el Jitomate se quita los lentes, ofendido.
 - **Notas de producción:** el 58 % es **quincenal**, nunca «al año»; el 4,68 % sí es anual. «Ejemplo hipotético» en pantalla mientras corre el HUD del sueldo. Sin marcas, supermercados ni políticos. No usar La Calcu (tope de su serie). Si sale de 32 s, quitar «¿Con pura fe?» y la segunda frase de la fila 2.
+
+## W52-16 · EXPRÉS · Los Vengadores llevan 1.300 millones: de tu entrada de 10 $, ¿cuánto se queda el estudio?
+
+*Escrito por Investigación (ronda de tarde, 27 dic). Caduca el 30 dic: la taquilla del segundo fin de semana es la noticia de hoy y mañana.*
+
+| # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
+| --- | --- | --- | --- | --- | --- |
+| 1 | narrador | La nueva de los Vengadores ya pasa de mil trescientos millones. De cada entrada de diez dólares, ¿cuánto se queda el estudio? | +1.300 M$ EN CINES · TU ENTRADA: 10 $ · ¿CUÁNTO SE QUEDA EL ESTUDIO? · A: 9 $ · B: 5 $ · C: 2,50 $ | DIBUJO: estilo `ticket`. Una entrada de cine gigante (sin logotipo ni personajes) entra en la impresora térmica; tres botones A/B/C parpadean debajo | 1 GANCHO |
+| 2 | narrador | Elige. Casi todo el mundo dice nueve. | ELIGE · CASI TODOS: A | DIBUJO: el botón A se llena de manitas que lo pulsan; los otros dos, vacíos | 2 PROMESA |
+| 3 | narrador | En Estados Unidos, unos cinco. La otra mitad se la queda el cine. | ENTRADA 10,00 $ · CINE −5,00 · ESTUDIO 5,00 | DIBUJO: la impresora escupe el ticket línea a línea; una tijera corta la entrada por la mitad | 3 CUERPO |
+| 4 | narrador | ¿Y si la compras en China? | ¿Y EN CHINA? | DIBUJO: la entrada se recompone; el ticket se queda a medio imprimir, la línea «ESTUDIO» en blanco con «?» | 4 BUCLE |
+| 5 | narrador | Dos cincuenta. Pero el cine no vive de la entrada: de cada diez dólares de palomitas, unos ocho son ganancia bruta. | CHINA: ESTUDIO 2,50 $ · PALOMITAS 10 $ → ~8 $ DE MARGEN BRUTO | DIBUJO: la entrada se corta en cuatro y solo un trozo va al estudio; un cubo de palomitas aterriza encima del ticket y el TOTAL se imprime a doble altura | 5 CUERPO FINAL · WOW |
+| 6 | narrador | ¿Cuál habías elegido? | ¿A, B O C? · Contenido informativo, no es asesoramiento financiero | DIBUJO: el ticket se arranca y sale volando; vuelven los tres botones. `<Aviso />` | 8 CIERRE |
+
+- **ENCARGO:** EXPRÉS (fuera de parrilla; tema caliente del 27 dic) · casilla **cómo gana dinero un negocio** (la que funciona).
+- **APUESTA:** `patron` «1.000 dólares para todos» 1.405 y W52-08 «0,5 % o 10.000 $» 1.464 (el que mira elige y se equivoca) + W52-13 Marvel 1.628 (cifra gigante de algo que todos conocen); fuera, RADAR #1 / H95 («cómo gana dinero [marca que todos conocen]», El dinero detrás de las cosas 10 de 11 ≥ 1.000; fichas gBAneHbBCAY, pWtgh1m_zcI) · `eleccion` 9, 5 o 2,50 $ de cada entrada (casi todos dicen 9) · `error_evitado` «dato suelto de precios» y «cifra grande sin contraste» (W52-14, 730): la cifra de taquilla solo abre; lo que cuenta es la elección del que mira, y vale en cualquier país.
+- **Hipótesis:** H75 (pregunta trampa, sin Alain) + H95 (cómo gana dinero algo conocido). Métrica: vistas a 48 h en Instagram (≥ 1.000) y comentarios por 1.000 (cuántos dicen su letra).
+- **Fuentes:** más de 1.320 M$ en todo el mundo hasta el 25 dic [The Numbers, «Avengers: Doomsday (2026)»; Deadline, 26–27 dic 2026] (se dice «más de 1.300»); el estudio se lleva en EE. UU. alrededor de la mitad (40–45 % de media, ~55 % en un gran éxito) [Backstage, citado por GeekVibesNation; Cinemark, 10-K 2025: 58 % de las entradas para el distribuidor]; en China, ~25 % para las películas extranjeras [Fortune, 6 ene 2017; Quartz; Slashfilm]; margen bruto de AMC en comida y bebida ~80 % en los nueve primeros meses de 2025 [The Motley Fool, 3 dic 2025]. Ninguna cifra de lo que gana esta película en concreto (no es pública).
+- **Remates alternativos:** (a) «¿Cuál habías elegido?» (elegido) · (b) «La película la paga la entrada. El cine lo pagan tus palomitas.» · (c) «La próxima vez que compres palomitas, ya sabes a quién mantienes.»
+- **Caption:** «La nueva de los Vengadores ya pasa de 1.300 millones. De tu entrada de 10 $, ¿cuánto se queda el estudio? A) 9 B) 5 C) 2,50. Cifras públicas aproximadas; dependen del país y la película. #dinero #negocios #cine #finanzaspersonales · Contenido informativo, no es asesoramiento financiero.»
+- **Título de YouTube:** «Tu entrada de cine de 10 $: ¿cuánto se queda el estudio?» (56)
+- **Duración:** ~23 s · 63 palabras (narrador de rotación, 2,7 palabras/s).
+- **ESTILO:** `ticket` · **FORMATO:** pregunta trampa A/B/C con ticket que se imprime · **CIERRE:** `pregunta` · **REPARTO:** narrador → rotación · **MATERIA:** `negocio` · **LECCION:** `si` · **CTA:** `no` · **ESTRUCTURA:** 6 · **PROGRESO:** sí (el ticket se imprime línea a línea)
+- **Notas de producción:** ni póster, ni personajes, ni logotipo de Marvel, Disney o ningún cine; la película solo nombrada («la nueva de los Vengadores»). Una sola metáfora: la entrada que se corta. «~» o «unos» delante de cada reparto: son medias del sector, no de esta película. Si sale el mismo día que otro vídeo, 4 horas de separación.

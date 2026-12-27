@@ -58,6 +58,7 @@ Calcu 1.405 y GTA 1.310 planos; W52-14 canción 729 (2,86× la mediana fija de 2
 |---|---|---|---|
 | Sáb 26 | W53-02 YouTube, 1.650 millones | H84 (Marvel, var. 1) + H61 | Publicado: IG 154 · TikTok 72 · Facebook 120 a 0,37 d; se mide mañana |
 | Dom 27 | W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain) | H79 + H64 + H65 | Programado (sale hoy 13:30 MX) |
+| Dom 27 (2.ª, EXPRÉS) | W52-16 «Los Vengadores llevan 1.300 M: de tu entrada de 10 $, ¿cuánto se queda el estudio?» (ticket, narrador) | H75 sin Alain + H95 | Revisión manager OK (Investigación, tarde); a Producción exprés 17:00. Caduca 30 dic: si no sale hoy, el 28 o el 29 a 4 h de la otra |
 | Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Programado |
 | Mar 29 | W53-07 «Tres cajas: ¿cuál abres?» (nuevo, en dólares; voz Valeria) | H16 + H38 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Mié 30 | W53-01 pizzas y bitcoins, corregido (quien las cobró las gastó; precio del 26 dic; voz Brian) | H84 (var. 2) + H64 | Programado 13:30 MX (20:30 ES), 4 redes |
@@ -106,6 +107,10 @@ Las fórmulas bloqueadas están en `ERRORES.md`. Además: retos de ahorro con ca
   TikTok? Si es así, el problema de Instagram es de la cuenta (pocos seguidores), no del vídeo.
 
 ## Hipótesis de Investigación, por fecha
+
+### Abiertas el 27 dic (Investigación, ronda de tarde)
+- **Tema caliente: la taquilla de «Avengers: Doomsday», más de 1.320 M$ en el mundo hasta el 25 dic y segundo fin de semana de ~120–125 M$ en EE. UU. (The Numbers; Deadline, 26–27 dic) (caduca el 30 dic).** Otros del día, descartados para exprés: tregua comercial EE. UU.–China (sin persona ni decisión), «rally de Santa Claus» (concepto de bolsa sin elección; ya sale W52-07 hoy), robo de 100.000 $ en joyas de una caja fuerte de hotel (sin dinero que aprender).
+- **H97 · El mismo tema caliente, otro mecanismo:** W52-13 (Doomsday con cifra contra cifra, exprés del 21 dic) hizo 1.628. Si el mismo tema contado como **pregunta trampa** (¿cuánto de tu entrada de 10 $ se queda el estudio? 9, 5 o 2,50) también pasa de 1.000, un tema caliente que ya funcionó admite una segunda vuelta con otro mecanismo dentro de la semana. Prueba: **W52-16** (exprés). Métrica: vistas a 48 h en Instagram frente a W52-13 a la misma edad y comentarios por 1.000 (cuántos dicen su letra). RADAR #1 (cómo gana dinero algo que todos conocen) + H75.
 
 ### Abiertas el 27 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini)
 - **H95 · La fórmula de las cuentas pequeñas que nunca bajan de 1.000: cifra o marca en la primera palabra + una persona que hace algo absurdo o
