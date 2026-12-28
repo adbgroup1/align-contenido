@@ -1017,6 +1017,18 @@
    "leccion": "si",
    "cta": "no",
    "fecha": "2026-12-28"
+  },
+  {
+   "id": "W53-13",
+   "estilo": "libreta",
+   "formato": "cascada de cifras con personaje",
+   "cierre": "pregunta",
+   "pista": "quiet-courtyard.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-28"
   }
  ]
 }

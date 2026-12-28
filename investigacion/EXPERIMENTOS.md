@@ -60,8 +60,8 @@ pasados se mueven al histórico los lunes (Resultados).
 | Sáb 2 | W53-05 propósito de Navidad a plazos (Alain) | H85 + H65 | Aprobado; sale solo si no hay nada mejor |
 | Dom 3 | W53-09 «Pierde dinero y vale 852.000 M: ¿cuánto pagarías por mi limonada?» (P/S, Alain) | H95 + H62 + H65 | Aprobado (Producción 27 dic, 8,1; 44 s, pizarrón) |
 | Lun 4 | W53-11 «Enero de 2026, 500 frutas: coge una» (ETF) | H62 + H64 | Aprobado (Producción 27 dic, 8,1; 48 s, Valeria, estilo objetos-dibujo) |
-| Mar 5 | W53-10 «La misma casa: uno compra, otra alquila» (vivienda, Alain) | H96 + H64 + H65 | Revisión manager OK (8,4); a Producción |
-| Mié 6 | W53-13 «Un millón de ventas, 200.000 de EBITDA… y cerró» | H95 + H64 | Revisión manager OK (8,2); a Producción |
+| Mar 5 | W53-10 «La misma casa: uno compra, otra alquila» (vivienda, Alain) | H96 + H64 + H65 | Aprobado (Producción 28 dic, 8,2; 50 s, split, Alain + Tomás con Mario) |
+| Mié 6 | W53-13 «Un millón de ventas, 200.000 de EBITDA… y cerró» | H95 + H64 | Aprobado (Producción 28 dic, 8,1; 46 s, pizarrón, Valeria + Don Rogelio con Mario) |
 | Jue 7 | W53-08 «¿10 cafés al mes o un 2 % de comisión?» (Alain) | H75 var. 2 + H64 + H65 | Aprobado (Producción 27 dic, 8,1; 43 s, balanza) |
 | Vie 8 · Sáb 9 | Libres: tanda del mié 30 (E-36, E-37; W53-12 tipos, devuelto por cartera con 8,0) | — | — |
 

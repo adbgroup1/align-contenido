@@ -1,8 +1,8 @@
 {
  "modelo": "eleven_v3",
- "voz": "ajOR9IDAaubDK5qtLUqQ",
+ "voz": "JddqVF50ZSIR7SRbJE6u",
  "reparto": {
-  "narrador": "ajOR9IDAaubDK5qtLUqQ",
+  "narrador": "JddqVF50ZSIR7SRbJE6u",
   "rogelio": "tomkxGQGz4b1kE0EM722"
  },
  "apuesta": {
@@ -18,19 +18,19 @@
   },
   {
    "id": "promesa",
-   "texto": "Doscientos mil… y cerró. Cuatro cifras que el EBITDA no cuenta."
+   "texto": "Doscientos mil, y cerró. Cuatro cifras que el EBITDA no cuenta."
   },
   {
    "id": "definicion",
-   "texto": "EBITDA: lo que gana antes de intereses, impuestos y desgaste. No lo que te queda."
+   "texto": "El EBITDA es lo que gana antes de intereses, impuestos y desgaste. No lo que te queda."
   },
   {
    "id": "bucle",
-   "texto": "Apuesta: ¿cuánto le quedó?"
+   "texto": "Apuesta, ¿cuánto le quedó?"
   },
   {
    "id": "cascada",
-   "texto": "Uno: sesenta mil de intereses. Dos: ochenta mil del préstamo. Tres: setenta mil del horno nuevo."
+   "texto": "Uno, sesenta mil de intereses. Dos, ochenta mil del préstamo. Tres, setenta mil del horno nuevo."
   },
   {
    "id": "bucle2",
@@ -39,7 +39,11 @@
   },
   {
    "id": "wow",
-   "texto": "Cuatro: doce mil quinientos de impuestos. Caja: menos veintidós mil quinientos. El EBITDA era verdad; la caja, no."
+   "texto": "Cuatro, doce mil quinientos de impuestos. En caja, menos veintidós mil quinientos."
+  },
+  {
+   "id": "remate",
+   "texto": "El EBITDA era verdad. La caja, no."
   },
   {
    "id": "cierre",
