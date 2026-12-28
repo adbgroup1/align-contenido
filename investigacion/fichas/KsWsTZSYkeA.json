@@ -1,0 +1,108 @@
+{
+ "id": "KsWsTZSYkeA",
+ "url": "https://www.youtube.com/shorts/KsWsTZSYkeA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "A company that sells colours without actually making them? Meet Pantone. #tanveervision_01 #shorts",
+ "canal": "Tanveer vision",
+ "vistas": 17439,
+ "ratio": 47.4,
+ "duracion_s": 76,
+ "formato": "cara + gráficos",
+ "nicho": "Branding y Negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Empresa que no fabrica pintura pero gana millones vendiendo colores a marcas famosas.",
+  "tecnica": "Curiosidad por modelo de negocio contraintuitivo.",
+  "por_que_engancha": "Genera intriga sobre cómo se monetizan los códigos de color."
+ },
+ "segundo_gancho": "El problema de Kodak con los tonos de amarillo en sus cajas impresas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Presentador introduce el concepto con logos de Coca-Cola, Starbucks y Cadbury.",
+   "tecnica_visual": "Pantalla dividida con B-roll de tinta y overlays de logos."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 26,
+   "que_se_ve": "Historia de Pantone y la inconsistencia de impresión en Kodak.",
+   "tecnica_visual": "Recortes de imágenes históricas y animación de paquetes."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 52,
+   "que_se_ve": "Creación del sistema PMS por Lawrence Herbert y adopción por 20 empresas.",
+   "tecnica_visual": "Ilustración vectorial del edificio Pantone y muestras de color."
+  },
+  {
+   "desde_s": 52,
+   "hasta_s": 68,
+   "que_se_ve": "El caso de Tiffany & Co. registrando el color Pantone 1837.",
+   "tecnica_visual": "Muestra del producto Tiffany y documento de patente/registro."
+  },
+  {
+   "desde_s": 68,
+   "hasta_s": 76,
+   "que_se_ve": "Pregunta final al espectador sobre el creador de Pantone y llamado a la acción.",
+   "tecnica_visual": "Bucle gráfico con dólares cayendo y cierre del presentador."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 35,
+  "segundos_por_plano_medio": 2.1,
+  "comentario": "Dinámico con formato de pantalla dividida constante."
+ },
+ "momento_wow": {
+  "segundo": 57,
+  "que_pasa": "Exclusividad del color Tiffany Blue (Pantone 1837) que nadie más puede usar comercialmente."
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta + CTA",
+  "hace_bucle": false,
+  "cta": "Comentar y seguir la cuenta."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif moderna en negrita con borde blanco.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Dinámicos en la parte inferior de la mitad superior/inferior."
+ },
+ "color_y_luz": "Fondo de ladrillo cálido con luz de acento azul/magenta; gráficos en alta saturación.",
+ "camara_y_transiciones": [
+  "Cortes rápidos de salto (jump cuts)",
+  "Zooms in/out en el sujeto",
+  "Desplazamientos verticales de tarjetas de color"
+ ],
+ "efectos": [
+  "Overlays de billetes cayendo",
+  "Máscaras de recorte en productos",
+  "Destellos de escáner/enfoque"
+ ],
+ "graficos_y_datos": "Paletas Pantone, logotipos corporativos, fechas clave (1950, 1962, 1963, 2001) y códigos de color.",
+ "sonido": {
+  "voz": "Voz en off frontal, rápida y entusiasmada en hindi.",
+  "musica": "Pista de fondo hip-hop/upbeat tenue.",
+  "efectos_sonido": [
+   "Swoosh de transiciones",
+   "Sonido de caja registradora / dinero"
+  ],
+  "mezcla": "Voz predominante con música de fondo muy baja."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de pantalla dividida optimizado para retención",
+  "Uso efectivo de storytelling empresarial",
+  "Animación fluida de elementos gráficos sobre vídeo"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Pantalla dividida con animación síncrona",
+   "como_hacerlo_en_codigo": "Usar dos componentes <AbsoluteFill> con height: '50%' y posicionamiento top/bottom, controlando visibilidad con interpolate() según frame."
+  },
+  {
+   "tecnica": "Subtítulos resaltados palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con timestamps usando useCurrentFrame() para aplicar clases de color amarillo/blanco al coincidir la palabra actual."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el modelo de negocio del monopolio de la tipografía (como Monotype/Helvetica) usando pantalla dividida y muestras de fuentes animadas."
+}

@@ -1,0 +1,62 @@
+{
+ "id": "wfm17ex776U",
+ "url": "https://www.youtube.com/shorts/wfm17ex776U",
+ "fuente": "claude+fotogramas",
+ "titulo": "Cuando tu abuela te da dinero a escondidas",
+ "canal": "Mi Vida en Sketches",
+ "vistas": 18231,
+ "suscriptores": 866,
+ "ratio": 21.1,
+ "duracion_s": "sin dato",
+ "formato": "sketch 2D de personajes",
+ "nicho": "Comedia (abuela y dinero)",
+ "hook": {
+  "texto_y_visual_0_3s": "Rótulo «CÓMPRATE UN PISO» y la abuela en primer plano: «Calla y guárdalo. Son cinco euros. Cómprate un piso.»",
+  "tecnica": "Exageración de abuela + cifra ridícula",
+  "por_que_engancha": "Todos tienen una abuela así; 5 € contra un piso es el chiste en una línea"
+ },
+ "segundo_gancho": "«LA MEJOR ESPÍA»: el nieto explica cómo la abuela lo pasa sin que nadie vea",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Abuela: «Son cinco euros. Cómprate un piso»"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Mismo plano"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "Mismo plano"
+  },
+  {
+   "momento": "portada",
+   "que_se_ve": "Nieto: «Mi abuela es la mejor espía del mundo»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "remate",
+  "hace_bucle": "sin dato",
+  "cta": "sin CTA"
+ },
+ "tipografia": {
+  "estilo": "rótulo de capítulo en caja blanca arriba + subtítulo pequeño",
+  "animacion": "sin dato",
+  "subtitulos": "rótulo de capítulo en caja blanca arriba + subtítulo pequeño"
+ },
+ "color_y_luz": "pastel suave",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "2D plano de cabezas grandes (estilo plano)",
+ "por_que_engancha": "Contraste de cifra (5 € contra un piso) dentro del chiste de familia; capítulos con rótulo. Pocos comentarios: identificación pura, no debate.",
+ "que_lo_hace_premium": "Caras grandes y rótulo por capítulo: se sigue sin sonido",
+ "idea_para_ALIGN": "La Abuelita de serie: «Toma, 20 dólares, cómprate una casa»… y la cuenta real: cuántos regalos de 20 $ de la abuela hacen falta para la entrada de una casa (La Calcu). Comedia con cifra que hace calcular (mecanismo 2).",
+ "mecanismo_humor": "exageración + contraste de cifra",
+ "se_entiende_fuera": "sí (en euros)",
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_nota": "por la hoja de fotogramas",
+ "fecha_ficha": "2026-12-28"
+}

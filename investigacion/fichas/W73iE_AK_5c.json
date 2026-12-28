@@ -1,0 +1,95 @@
+{
+ "id": "W73iE_AK_5c",
+ "url": "https://www.youtube.com/shorts/W73iE_AK_5c",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Warren Buffett vs The Market: $1 Over 60 Years 💰 (Then He Says THIS)",
+ "canal": "Stickman Works",
+ "vistas": 1270,
+ "ratio": 423.3,
+ "duracion_s": 25,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas e inversiones",
+ "hook": {
+  "texto_y_visual_0_3s": "Warren Buffett vs. El Mercado ($1 en 1965)",
+  "tecnica": "Pregunta con gráfico animado de monedas y personajes.",
+  "por_que_engancha": "Genera curiosidad inmediata mediante un contraste visual accesible entre dos opciones."
+ },
+ "segundo_gancho": "La diferencia exponencial en 2024 alcanzando 140x más ganancia.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 11,
+   "que_se_ve": "Evolución histórica (1965-2024) comparando pilas de monedas de Berkshire vs S&P 500.",
+   "tecnica_visual": "Animación de gráficos de barras hechos con pilas de monedas y contador numérico ascendente."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 18,
+   "que_se_ve": "Tarjeta con la apuesta de $1M de Buffett contra los Hedge Funds.",
+   "tecnica_visual": "Despliegue de panel inferior con barras estáticas y porcentajes."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 25,
+   "que_se_ve": "Bocadillo de diálogo con recomendación final sobre fondear índices.",
+   "tecnica_visual": "Texto destacado en amarillo sobre fondo oscuro y transición en bucle."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2,
+  "comentario": "Ritmo constante marcado por incrementos de años y sonidos de monedas."
+ },
+ "momento_wow": {
+  "segundo": 11,
+  "que_pasa": "La pila de monedas de Buffett explota visualmente a $55,024 resaltando el banner '140x MORE'."
+ },
+ "cierre": {
+  "tipo": "Conclusión con lección clave",
+  "hace_bucle": true,
+  "cta": "Buy the index"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold moderna",
+  "animacion": "Conteo rápido de números y aparición de banners con pop",
+  "subtitulos": "Texto limpio integrado en la composición visual"
+ },
+ "color_y_luz": "Fondo azul oscuro con contraste alto en amarillo (Buffett) y azul claro (S&P 500).",
+ "camara_y_transiciones": [
+  "Plano fijo con escalado progresivo de elementos gráficos",
+  "Transición suave de aparición de banners inferiores"
+ ],
+ "efectos": [
+  "Animación de personajes stickman subiendo la pila",
+  "Efecto de brillo y recuento numérico exponencial"
+ ],
+ "graficos_y_datos": "Evolución logarítmica de inversión de $1 a $55K vs $392, con retornos promedio del 19.9% vs 10.4%.",
+ "sonido": {
+  "voz": "Sin voz en off",
+  "musica": "Música orquestal/epica en in crescendo",
+  "efectos_sonido": [
+   "Clink de monedas continuo",
+   "Pop de elementos emergentes",
+   "Sonido de caja registradora o recompensa"
+  ],
+  "mezcla": "Música de fondo en volumen constante con SFX acentuando cada cambio de año."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de datos minimalista y claro",
+  "Ilustraciones simples de stickmans que añaden dinamismo",
+  "Excelente uso de jerarquía de color para facilitar la lectura rápida"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Pila de monedas creciente",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion mapeando la frame actual a la altura del div de las monedas y el valor numérico."
+  },
+  {
+   "tecnica": "Bucle de animación continuo",
+   "como_hacerlo_en_codigo": "Ajustar la composición para que la última frame conecte perfectamente en posición y color con la frame 0 usando Loop."
+  }
+ ],
+ "idea_para_ALIGN": "Comparativa visual de crecimiento compuesto entre ahorrar en efectivo vs. invertir en un fondo indexado desde los 20 años."
+}

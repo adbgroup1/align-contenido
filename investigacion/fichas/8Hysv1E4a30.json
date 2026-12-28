@@ -1,0 +1,133 @@
+{
+ "id": "8Hysv1E4a30",
+ "url": "https://www.youtube.com/shorts/8Hysv1E4a30",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "The Greatest Stock Picker Ever Told His Family NOT to Pick Stocks 🤯 #shorts #warrenbuffett",
+ "canal": "The Financial Freedom ",
+ "vistas": 1896,
+ "ratio": 17.1,
+ "duracion_s": 218,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas personales / Inversión",
+ "hook": {
+  "texto_y_visual_0_3s": "WHAT BUFFETT TOLD HIS OWN FAMILY NOT TO PICK STOCKS con un presentador gesticulando sorprendido y texto grande en la parte superior.",
+  "tecnica": "Autoridad de Warren Buffett + intriga familiar + prohibición sorprendente",
+  "por_que_engancha": "Genera curiosidad inmediata al revelar que el mejor inversor prohíbe algo obvio a su familia."
+ },
+ "segundo_gancho": "La apuesta de 1 millón de dólares entre Buffett y los hedge funds que demuestra cómo el inversor medio pierde por las comisiones.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Presentador con corbata y gafas hablando a cámara.",
+   "tecnica_visual": "Texto en primer plano con colores destacados."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 14,
+   "que_se_ve": "Foto de Warren Buffett sonriendo y gráfico de su apuesta.",
+   "tecnica_visual": "Zoom lento en la foto de Buffett."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 22,
+   "que_se_ve": "Captura de pantalla de artículo financiero FT Adviser.",
+   "tecnica_visual": "Highlight de texto sobre fondo oscuro."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 30,
+   "que_se_ve": "Presentador gesticulando explicando las matemáticas simples.",
+   "tecnica_visual": "Esquemas coloridos con etiquetas flotantes."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 42,
+   "que_se_ve": "Imagen histórica de la bolsa de Nueva York.",
+   "tecnica_visual": "Filtro en blanco y negro con texto superpuesto en color."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 57,
+   "que_se_ve": "Artículo académico de William Sharpe y su retrato.",
+   "tecnica_visual": "Gráfico de campana de Gauss dibujado encima."
+  },
+  {
+   "desde_s": 57,
+   "hasta_s": 102,
+   "que_se_ve": "Gráficas de barras comparando S&P 500 frente a fond of funds.",
+   "tecnica_visual": "Gráficas animadas con barras verdes y rojas."
+  },
+  {
+   "desde_s": 102,
+   "hasta_s": 128,
+   "que_se_ve": "Texto del testamento de Warren Buffett sobre el S&P 500.",
+   "tecnica_visual": "Documento escaneado con gráficos circulares superpuestos."
+  },
+  {
+   "desde_s": 128,
+   "hasta_s": 218,
+   "que_se_ve": "Gráficos de donaciones de sus hijos y comparativa con Andrew Carnegie.",
+   "tecnica_visual": "Split screen de fotos antiguas con datos económicos actualizados."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 34,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "Ritmo muy dinámico con cambios constantes entre el presentador y recursos gráficos visuales de apoyo."
+ },
+ "momento_wow": {
+  "segundo": 109,
+  "que_pasa": "La gráfica de barras muestra cómo el fondo indexado del S&P 500 da un 8.5% frente a menos del 3% del fondo de fondos."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción en comentarios",
+  "hace_bucle": true,
+  "cta": "Comenta sí o no y síguenos para más historias."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa en mayúsculas (estilo Montserrat o Proxima Nova)",
+  "animacion": "Pop-in palabra por palabra con sincronización de audio (Karaoke style)",
+  "subtitulos": "Palabras clave destacadas en verde o amarillo, resto en blanco con fondo oscuro"
+ },
+ "color_y_luz": "Contraste fuerte, tonos azules y blancos en el presentador, acentos verdes para ganancias y rojos para pérdidas",
+ "camara_y_transiciones": [
+  "Zoom in / Zoom out digitales rápidos",
+  "Cortes directos sin transiciones complejas",
+  "Panorámicas sutiles sobre documentos"
+ ],
+ "efectos": [
+  "Efecto Ken Burns en fotos estáticas",
+  "Destellos de luz sutiles",
+  "Íconos animados flotantes"
+ ],
+ "graficos_y_datos": "Gráficas de barras con porcentajes claros, diagramas circulares y recortes de artículos de prensa con lupa.",
+ "sonido": {
+  "voz": "Narración profesional en inglés, tono cercano y autoritario",
+  "musica": "Música corporativa / lo-fi de fondo con tensión creciente",
+  "efectos_sonido": [
+   "Whooshes en cada cambio de plano",
+   "Clicks sutiles en texto",
+   "Sonidos de caja registradora en datos de dinero"
+  ],
+  "mezcla": "Voz muy clara por encima de la música, efectos de sonido nivelados para no saturar"
+ },
+ "que_lo_hace_premium": [
+  "Edición milimétrica sincronizada con el habla",
+  "Uso de fuentes originales de periódicos y documentos reales",
+  "Ilustraciones y gráficos hechos a medida muy limpios"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico estilo karaoke con resaltado de color por palabra",
+   "como_hacerlo_en_codigo": "Usa useCurrentFrame y una estructura de array con marcas de tiempo para calcular qué palabra mostrar en verde según el audio."
+  },
+  {
+   "tecnica": "Gráfico de barras comparativo animado con porcentaje",
+   "como_hacerlo_en_codigo": "Usa interpolate() para animar la altura de las barras y el conteo numérico de 0% al valor final en frames específicos."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una plantilla en Remotion donde un documento financiero escaneado haga zoom automático a los párrafos clave mientras se leen en voz alta."
+}

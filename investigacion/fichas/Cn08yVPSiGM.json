@@ -1,0 +1,107 @@
+{
+ "id": "Cn08yVPSiGM",
+ "url": "https://www.youtube.com/shorts/Cn08yVPSiGM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "$483/Mo for a $30K Car — Costs $40,544?! #shorts",
+ "canal": "Bidless",
+ "vistas": 1026,
+ "ratio": 342,
+ "duracion_s": 32,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Compra de vehículos",
+ "hook": {
+  "texto_y_visual_0_3s": "El cliente celebra reducir su cuota mensual a $483.",
+  "tecnica": "Falsa victoria inicial e interrupción de expectativa.",
+  "por_que_engancha": "Genera curiosidad al mostrar una emoción extrema antes de revelar el engaño."
+ },
+ "segundo_gancho": "En el segundo 13, una transición roja revela la 'Trampa de los 7 años' e intereses desproporcionados.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Cliente festejando pago mensual reducido a $483.",
+   "tecnica_visual": "Personaje 2D con pose de victoria y cartel flotante."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 13,
+   "que_se_ve": "Vendedor revela precio total de $40,544 y cliente descubre $10,544 en intereses.",
+   "tecnica_visual": "Bocadillos de texto y cambio de expresión del personaje."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 21,
+   "que_se_ve": "Explicación gráfica del plazo de 3 vs 7 años a la misma tasa del 9%.",
+   "tecnica_visual": "Transición de fondo rojo y tarjetas de datos comparativas."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 28,
+   "que_se_ve": "Gráfico de amortización y barra mostrando que el interés es el 35.1% del valor del coche.",
+   "tecnica_visual": "Gráfico de líneas animado y despiece de barras porcentuales."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 32,
+   "que_se_ve": "Vendedor ofrece garantía extendida volviendo a usar la frase '$483 al mes'.",
+   "tecnica_visual": "Foco de luz superior y contrato animado."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 4,
+  "comentario": "Dinámico y estructurado en pasos visuales claros sin pausas muertas."
+ },
+ "momento_wow": {
+  "segundo": 13,
+  "que_pasa": "Efecto de grieta roja que rompe la pantalla e introduce el panel de la 'Trampa de 7 años'."
+ },
+ "cierre": {
+  "tipo": "Bucle cómico e irónico.",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito, enfocado en retención y compartibilidad."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa tipo bloque en cajas de contraste.",
+  "animacion": "Pop de entrada sincronizado palabra por palabra.",
+  "subtitulos": "Identificador de hablante ('YOU' / 'DEALER') en la parte inferior."
+ },
+ "color_y_luz": "Fondo beige neutral que cambia a rojo oscuro en el clímax para denotar peligro financiero.",
+ "camara_y_transiciones": [
+  "Zooms rápidos hacia los cuadros de texto.",
+  "Transición de impacto rojo estilo alerta."
+ ],
+ "efectos": [
+  "Resaltado de cajas de texto.",
+  "Gráficos de barras que se llenan progresivamente.",
+  "Líneas de gráfica con trazado animado."
+ ],
+ "graficos_y_datos": "Comparativa de plazos (36 vs 84 meses), gráfica de saldo vs tiempo y desglose de interés del 35.1%.",
+ "sonido": {
+  "voz": "Dos actores de voz expresivos (cliente eufórico/indignado y vendedor sereno/manipulador).",
+  "musica": "Pista sintética rítmica de fondo a bajo volumen.",
+  "efectos_sonido": [
+   "Pops de texto",
+   "Wooshes de transición",
+   "Sonido de alerta/impacto"
+  ],
+  "mezcla": "Voz prominente con efectos marcando cada aparición visual."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes y gráficos extremadamente limpio.",
+  "Explicación visual impecable de conceptos financieros complejos."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico de línea animado",
+   "como_hacerlo_en_codigo": "Usar SVG con `strokeDashoffset` interpolado mediante `interpolate()` y `useCurrentFrame()`."
+  },
+  {
+   "tecnica": "Transición de pantalla quebrada/roja",
+   "como_hacerlo_en_codigo": "Superponer un div rojo con `opacity` y `scale` controlados por `spring()` en el frame del clímax."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar la trampa del pago mínimo en tarjetas de crédito mostrando cómo el interés extendido triplica la deuda original."
+}

@@ -1,0 +1,123 @@
+{
+ "id": "HcOM5_0MTG8",
+ "url": "https://www.youtube.com/shorts/HcOM5_0MTG8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Por qué el oro vale tanto si solo es un metal?",
+ "canal": "El dinero detrás de las cosas",
+ "vistas": 3239,
+ "ratio": 8.8,
+ "duracion_s": 58,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales e historia económica",
+ "hook": {
+  "texto_y_visual_0_3s": "Rey con corona y túnica verde repartiendo sacos de oro bajo una lluvia de monedas doradas y un gráfico descendente.",
+  "tecnica": "Impacto visual inmediato con lluvia de dinero y promesa de colapso económico.",
+  "por_que_engancha": "Genera curiosidad instantánea al mostrar a un gobernante arruinándose por regalar demasiado oro."
+ },
+ "segundo_gancho": "Minuto 0:21 - La crisis de los cambistas que ya no saben dónde meter tanto oro y empiezan a dar menos plata.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Rey repartiendo oro en el Cairo con un gráfico cayendo de fondo.",
+   "tecnica_visual": "Personajes estilo monigote animados con expresiones exageradas y elementos flotantes."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 13,
+   "que_se_ve": "El rey de Mali viaja a La Meca cargado de oro y regala sacos a los nobles.",
+   "tecnica_visual": "Transición lateral de escenarios con caravana de camellos."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 21,
+   "que_se_ve": "Comerciantes en el zoco recibiendo puñados de oro por simples túnicas.",
+   "tecnica_visual": "Zoom in a expresiones de incredulidad y abundancia de monedas."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 28,
+   "que_se_ve": "Cambistas agobiados por tanto oro y pesando menos plata por cada moneda.",
+   "tecnica_visual": "Uso de balanza analógica y acumulación de cofres."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 37,
+   "que_se_ve": "El rey vuelve a pedir prestado a los mismos comerciantes porque se quedó sin dinero.",
+   "tecnica_visual": "Gráfico explicativo gigante con monedas doradas relucientes."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 49,
+   "que_se_ve": "Explicación de la escasez comparándolo con cromos repetidos.",
+   "tecnica_visual": "Metáfora visual con cromos de fútbol y cubo gigante de oro."
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 58,
+   "que_se_ve": "Crónica histórica de 12 años después con el oro de nuevo barato y conclusión.",
+   "tecnica_visual": "Cierre cíclico con personajes riendo y balanza equilibrada."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 24,
+  "segundos_por_plano_medio": 2.4,
+  "comentario": "Ritmo muy dinámico con cambios de plano constantes, apoyados en subtítulos grandes y efectos de sonido en cada acción."
+ },
+ "momento_wow": {
+  "segundo": 38,
+  "que_pasa": "La revelación visual de que todo el oro de la historia cabe en un cubo de 23 metros."
+ },
+ "cierre": {
+  "tipo": "moraleja final eironica",
+  "hace_bucle": true,
+  "cta": "ninguna explícita, pensado para retención y repetición"
+ },
+ "tipografia": {
+  "estilo": "palo seco gruesa y redondeada, fácil lectura en móvil",
+  "animacion": "aparición palabra por palabra con rebote y cambio de color en palabras clave",
+  "subtitulos": "centrados, con fondo o borde de contraste alto y emojis incrustados"
+ },
+ "color_y_luz": "paleta vibrante y cálida con predominio de dorados, rojos y azules estilo historieta moderna",
+ "camara_y_transiciones": [
+  "paneos laterales rápidos",
+  "zoom in y zoom out dramáticos",
+  "cortes directos sincronizados con el beat de la voz"
+ ],
+ "efectos": [
+  "lluvia de monedas doradas",
+  "brillos tipo star flash",
+  "flechas rojas animadas en pizarras",
+  "dinero cayendo en bucle"
+ ],
+ "graficos_y_datos": "Pizarra explicativa con tendencia a la baja, balanzas comerciales y comparativa visual de volumen de oro en cubos.",
+ "sonido": {
+  "voz": "narración masculina enérgica, cómica y profesional con acento neutro/español",
+  "musica": "beat instrumental alegre de fondo con percusión ligera estilo aventura",
+  "efectos_sonido": [
+   "clics de monedas",
+   "whooshes de transición",
+   "campanillas de logro",
+   "zumbidos cómicos"
+  ],
+  "mezcla": "voz muy alta y clara, efectos de sonido resaltados en los momentos clave"
+ },
+ "que_lo_hace_premium": [
+  "animación vectorial fluida y limpia estilo Kurzgesagt simplificado",
+  "uso constante de metáforas visuales sencillas para explicar conceptos económicos complejos",
+  "sincronización milimétrica entre locución, gráficos y efectos de sonido"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado de color",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() junto con un array de tiempos por palabra para calcular qué palabra mostrar y aplicar una escala con spring() al aparecer."
+  },
+  {
+   "tecnica": "Lluvia de monedas procedural",
+   "como_hacerlo_en_codigo": "Generar un array de elementos con posiciones X aleatorias y animación vertical usando interpolación lineal con bucle modular repeat() de Remotion."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de vídeos cortos en Remotion explicando la inflación y deflación usando avatares históricos que arruinan economías enteras por regalar dinero."
+}

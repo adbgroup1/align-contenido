@@ -1,0 +1,62 @@
+{
+ "id": "lY2ivYpQaRk",
+ "url": "https://www.youtube.com/shorts/lY2ivYpQaRk",
+ "fuente": "claude+fotogramas",
+ "titulo": "Your Money, My Money, OUR Money, Boo!",
+ "canal": "Little Mischief Studios",
+ "vistas": 138417,
+ "suscriptores": 2330,
+ "ratio": 59.4,
+ "duracion_s": "sin dato",
+ "formato": "sketch animado de pareja",
+ "nicho": "Comedia (pareja y dinero)",
+ "hook": {
+  "texto_y_visual_0_3s": "Pareja animada en el sofá frente a un regalo de Navidad; ella explica alegre, él sonríe",
+  "tecnica": "Personaje tipo en situación de dinero de pareja",
+  "por_que_engancha": "Identificación: «cuentas compartidas» que siempre las paga uno"
+ },
+ "segundo_gancho": "Él descubre que el regalo lo pagó él mismo",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Ella habla y señala el regalo"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Los dos ríen"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "Él se ríe sin entender"
+  },
+  {
+   "momento": "portada",
+   "que_se_ve": "Él serio, ella guiña: se da cuenta de que se regaló a sí mismo"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "giro final (remate)",
+  "hace_bucle": "sin dato",
+  "cta": "sin CTA"
+ },
+ "tipografia": {
+  "estilo": "sin texto en pantalla",
+  "animacion": "sin dato",
+  "subtitulos": "sin texto en pantalla"
+ },
+ "color_y_luz": "cálido navideño, árbol iluminado",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "2D/3D ilustrado de personajes con escenario fijo",
+ "por_que_engancha": "Giro de dinero que todo el que tiene pareja reconoce; plano fijo, solo cambian las caras. Comentarios: solo risas, poca discusión (r 59 por la temporada).",
+ "que_lo_hace_premium": "Un solo plano muy cuidado con expresiones claras",
+ "idea_para_ALIGN": "Mecanismo «personaje con conflicto de dinero en la primera frase»: «Abrimos una cuenta común… y adivina quién la llena» con el saldo de cada uno en un HUD (cifras de ejemplo). Personaje de serie, no Tía Chuy.",
+ "mecanismo_humor": "giro",
+ "se_entiende_fuera": "sí",
+ "nota_calidad_visual_1_10": 8,
+ "nota_calidad_nota": "por la hoja de fotogramas",
+ "fecha_ficha": "2026-12-28"
+}

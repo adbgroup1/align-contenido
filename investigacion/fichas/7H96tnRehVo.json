@@ -1,0 +1,114 @@
+{
+ "id": "7H96tnRehVo",
+ "url": "https://www.youtube.com/shorts/7H96tnRehVo",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Why McDonald's isn't Actually a Burger Company     | #shorts #mcdonalds",
+ "canal": "Bloxonomics",
+ "vistas": 3789,
+ "ratio": 421,
+ "duracion_s": 36,
+ "formato": "animación 3D avatar + gráficos",
+ "nicho": "Finanzas y Negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Cliente pide hamburguesa de $2 en Roblox y la cajera responde que no les importa si la compra.",
+  "tecnica": "Paradoja inicial e incomprensión cómica.",
+  "por_que_engancha": "Rompe la expectativa lógica sobre el objetivo de una hamburguesería."
+ },
+ "segundo_gancho": "Revelación a los 0:08 de que McDonald's no es una empresa de hamburguesas con datos de 45,000 tiendas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Cliente pidiendo hamburguesa en mostrador Roblox y reacción de confusión.",
+   "tecnica_visual": "Plano medio con bocadillos de texto tipo historieta."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Narrador en traje explicando que el 95% de tiendas son franquicias.",
+   "tecnica_visual": "Tarjetas estadísticas flotantes con animación pop-in."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 23,
+   "que_se_ve": "Narrador sosteniendo llave dorada frente a la ciudad y alquilando el local.",
+   "tecnica_visual": "Fondo de ciudad 3D con superposición de personaje y objetos."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 29,
+   "que_se_ve": "Comparativa de ingresos: $10.4B en alquiler vs $9.7B en hamburguesas.",
+   "tecnica_visual": "Gráfico de barras vertical animado en tiempo real."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 34,
+   "que_se_ve": "Lluvia de monedas y cartel de 'World's Biggest Landlord'.",
+   "tecnica_visual": "Efecto de partículas de monedas cayendo en bucle."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 36,
+   "que_se_ve": "Retorno al restaurante con el cliente sosteniendo la hamburguesa.",
+   "tecnica_visual": "Corte rápido al encuadre inicial."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 6,
+  "comentario": "Transición fluida entre sketch humorístico y desglose de datos financieros."
+ },
+ "momento_wow": {
+  "segundo": 24,
+  "que_pasa": "Gráfico que demuestra que McDonald's gana más por alquileres que por hamburguesas."
+ },
+ "cierre": {
+  "tipo": "Remate humorístico",
+  "hace_bucle": true,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde negro estilo UI de juego.",
+  "animacion": "Pop-in palabra por palabra.",
+  "subtitulos": "Destacados en amarillo y verde para cifras clave."
+ },
+ "color_y_luz": "Estética Roblox brillante con contraste de verdes (dinero) y rojos corporativos.",
+ "camara_y_transiciones": [
+  "Cortes directos de plano",
+  "Movimiento de cámara frontal fijo con overlays animados"
+ ],
+ "efectos": [
+  "Partículas de monedas",
+  "Barras de gráfico creciendo",
+  "Tarjetas de datos emergentes"
+ ],
+ "graficos_y_datos": "Comparación cuantitativa ($10.4B vs $9.7B y 84% vs 15%) en gráficos de barras y badges.",
+ "sonido": {
+  "voz": "Doblaje actuado en diálogo y narración informativa en off.",
+  "musica": "Tema instrumental rítmico y dinámico de fondo.",
+  "efectos_sonido": [
+   "Pop de texto",
+   "Sonido de monedas",
+   "Whoosh de transición"
+  ],
+  "mezcla": "Voces prominentes y efectos de sonido ajustados a las acciones."
+ },
+ "que_lo_hace_premium": [
+  "Integración perfecta de narrativa Roblox con finanzas reales",
+  "Visualización de datos clara e interactiva",
+  "Excelente ritmo entre comedia e información"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico de barras en crecimiento",
+   "como_hacerlo_en_codigo": "Usar `interpolate` con `spring` en Remotion para animar la propiedad `height` de un `div` según el frame."
+  },
+  {
+   "tecnica": "Pop-up de tarjetas informativas",
+   "como_hacerlo_en_codigo": "Aplicar `spring(frame, fps, { config: { damping: 12 } })` en la escala del componente."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el negocio real de Apple (Servicios vs Hardware) usando personajes animados 3D y gráficos comparativos."
+}

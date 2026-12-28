@@ -1,0 +1,62 @@
+{
+ "id": "Ha40Z3HBUFA",
+ "url": "https://www.youtube.com/shorts/Ha40Z3HBUFA",
+ "fuente": "claude+fotogramas",
+ "titulo": "If somebody sent you this, you OWE them money",
+ "canal": "ChileClips",
+ "vistas": 65981,
+ "suscriptores": 416,
+ "ratio": 158.6,
+ "duracion_s": "sin dato",
+ "formato": "3D estilo Roblox con letra cantada",
+ "nicho": "Comedia (deudas entre amigos)",
+ "hook": {
+  "texto_y_visual_0_3s": "Título «si alguien te mandó esto, le debes dinero» + personaje con bolso nuevo de 900 $",
+  "tecnica": "Título que manda compartir: el vídeo ES el mensaje",
+  "por_que_engancha": "El que lo recibe entiende el recado: se comparte para cobrar"
+ },
+ "segundo_gancho": "Cartel «I OWE U $20 signed, YOU»",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Personaje con bolso nuevo (etiqueta 900 $): «with a brand new PURSE on her arm!»"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Cartel «I OWE U $20, signed YOU»"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "Repite el bolso"
+  },
+  {
+   "momento": "portada",
+   "que_se_ve": "Dos personajes: la acreedora enfadada"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "canción en bucle",
+  "hace_bucle": "probablemente sí (letra cantada)",
+  "cta": "«Send this to who owe you»"
+ },
+ "tipografia": {
+  "estilo": "palabra a palabra, amarilla con borde negro, centrada",
+  "animacion": "sin dato",
+  "subtitulos": "palabra a palabra, amarilla con borde negro, centrada"
+ },
+ "color_y_luz": "pastel saturado",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "3D tipo Roblox, tendencia de audio «in my hood»",
+ "por_que_engancha": "El título convierte el vídeo en un mensaje para mandar: el compartido es la acción natural, no una petición. Contraste 900 $ de bolso contra 20 $ de deuda. Ojo: es una plantilla de tendencia copiada (los comentarios lo dicen).",
+ "que_lo_hace_premium": "Palabra clave enorme y un objeto con su precio en cada plano",
+ "idea_para_ALIGN": "Compartido con motivo: «Si te mandaron esto, alguien cree que gastas como…» (el que gasta 900 $ en un bolso y debe 20). Que el vídeo sea el recado. Contraste de cifras dentro del chiste; sin pedir «envíaselo».",
+ "mecanismo_humor": "identificación + contraste de cifras",
+ "se_entiende_fuera": "sí",
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_nota": "por la hoja de fotogramas",
+ "fecha_ficha": "2026-12-28"
+}

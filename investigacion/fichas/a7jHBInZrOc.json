@@ -1,0 +1,127 @@
+{
+ "id": "a7jHBInZrOc",
+ "url": "https://www.youtube.com/shorts/a7jHBInZrOc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Cómo gana dinero un gimnasio con la gente que no va",
+ "canal": "Nadie Te Lo Explicó",
+ "vistas": 1232,
+ "ratio": 12,
+ "duracion_s": 57,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Caminadoras en 3D con texto: '¿Cómo gana dinero un gimnasio con la gente que no va?'",
+  "tecnica": "Pregunta contraintuitiva",
+  "por_que_engancha": "Expone una contradicción cotidiana sobre dinero malgastado."
+ },
+ "segundo_gancho": "Estudio real de 3 años comparando cuota mensual vs. pago por visita.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Personaje caminando en cinta entre filas de máquinas.",
+   "tecnica_visual": "Perspectiva 2.5D con scroll vertical"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Muros de tarjetas de membresía cayendo y apilándose.",
+   "tecnica_visual": "Animación de física y caída escalonada"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 13,
+   "que_se_ve": "Tres gimnasios y calendario de estudio de 3 años.",
+   "tecnica_visual": "Iconografía vectorial limpia"
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 22,
+   "que_se_ve": "Comparación de costo por visita: $17+ vs $10 con bono.",
+   "tecnica_visual": "Contadores numéricos animados"
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 33,
+   "que_se_ve": "Nube de pensamiento: 'Yo ideal' atlético vs 'Yo real' en el sofá.",
+   "tecnica_visual": "Transición de estado por opacidad y escala"
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 40,
+   "que_se_ve": "Calendario llenándose de cruces rojas de inasistencia.",
+   "tecnica_visual": "Aparición progresiva sincronizada"
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 51,
+   "que_se_ve": "Lluvia de monedas y trofeo dorado en la cinta de correr.",
+   "tecnica_visual": "Partículas y resplandor"
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 57,
+   "que_se_ve": "Calendario tachado de enero y maleta de gimnasio.",
+   "tecnica_visual": "Composición de cierre con CTA"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 7.1,
+  "comentario": "Ritmo fluido, dinamizado por micro-animaciones continuas dentro de cada plano."
+ },
+ "momento_wow": {
+  "segundo": 46,
+  "que_pasa": "Aparece un trofeo de 'Socio más rentable' para la persona que nunca asiste."
+ },
+ "cierre": {
+  "tipo": "CTA de compartir",
+  "hace_bucle": false,
+  "cta": "Envíaselo a ese amigo que paga el gimnasio y no va."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica moderna",
+  "animacion": "Resaltado de palabras clave con cajas contenedoras",
+  "subtitulos": "Palabra por palabra al centro de pantalla"
+ },
+ "color_y_luz": "Fondo marrón oscuro degradado con acentos contrastantes en naranja, verde y amarillo.",
+ "camara_y_transiciones": [
+  "Desplazamiento vertical fluido",
+  "Zoons de énfasis en texto",
+  "Transición por caída de elementos"
+ ],
+ "efectos": [
+  "Partículas brillantes",
+  "Lluvia de monedas",
+  "Resplandor de luz en trofeo"
+ ],
+ "graficos_y_datos": "Tarjetas vectoriales, tickets con precios y calendarios animados.",
+ "sonido": {
+  "voz": "Locución en español neutro, pausada y clara.",
+  "musica": "Synth/Lo-fi sutil de fondo.",
+  "efectos_sonido": [
+   "Pop al salir texto",
+   "Sonido de caja registradora/monedas",
+   "Golpe suave en transiciones"
+  ],
+  "mezcla": "Voz prominente con efectos secundarios a nivel medio."
+ },
+ "que_lo_hace_premium": [
+  "Paleta de colores elegante",
+  "Animaciones fluidas tipo vector",
+  "Excelente diseño de metáforas visuales"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Caída escalonada de tarjetas (Stagger Grid)",
+   "como_hacerlo_en_codigo": "Calcular delay por índice `i * 2` y aplicar `spring({ frame: frame - delay })` en propiedades `translateY` y `rotate`."
+  },
+  {
+   "tecnica": "Marcado automático de calendarios",
+   "como_hacerlo_en_codigo": "Map de días renderizando iconos SVG con opacidad gatillada por `interpolate` según el frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo sobre el coste oculto de las suscripciones SaaS no utilizadas usando visualización de goteo de dinero en Remotion."
+}

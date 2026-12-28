@@ -1,0 +1,121 @@
+{
+ "id": "EM-C-opZOoU",
+ "url": "https://www.youtube.com/shorts/EM-C-opZOoU",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "¿Cómo gana dinero Amazon? ¡No solo vende productos! 🤯📦",
+ "canal": "El dinero detrás de las cosas",
+ "vistas": 3792,
+ "ratio": 10.3,
+ "duracion_s": 59,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas corporativas y negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta sobre el modelo de negocio de Amazon con personaje animado en almacén de 3D.",
+  "tecnica": "Desmitificación con contraste numérico ($100 a $7).",
+  "por_que_engancha": "Rompe la creencia común sobre las ganancias reales del comercio electrónico."
+ },
+ "segundo_gancho": "En el segundo 14 introduce el giro histórico de 2006 (creación de AWS).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Almacén 3D, lluvia de monedas, personaje triste mostrando margen neto de $7.",
+   "tecnica_visual": "Cámara en tercera persona con lluvia de partículas 2D sobre fondo 3D."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 14,
+   "que_se_ve": "Entrega de paquete a domicilio, furgonetas y pérdida masiva por envíos.",
+   "tecnica_visual": "Animación de personajes 2D sobre escenarios cel-shading."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 27,
+   "que_se_ve": "Línea temporal 2006, servidores de AWS, portada de revista crítica y caída bursátil.",
+   "tecnica_visual": "Zoom in a panel de servidores y gráfico de línea descendente."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 37,
+   "que_se_ve": "Vendedores externos, comisiones por almacenamiento y ranking publicitario.",
+   "tecnica_visual": "UI simulada de tienda móvil con dinero cayendo."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 43,
+   "que_se_ve": "Netflix alquilando servidores a Amazon, balanza comparativa.",
+   "tecnica_visual": "Metáfora visual con balanza 3D animada."
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 52,
+   "que_se_ve": "Metáfora de la lavadora doméstica vs lavandería industrial.",
+   "tecnica_visual": "Comparación en pantalla dividida/transición de escenario."
+  },
+  {
+   "desde_s": 52,
+   "hasta_s": 59,
+   "que_se_ve": "Gráficos de tarta de ventas vs beneficios y portada enmarcada.",
+   "tecnica_visual": "Animación de gráficos 3D interactivos con remate cómico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 2.68,
+  "comentario": "Ritmo ágil apoyado en transiciones continuas sin pausas de voz."
+ },
+ "momento_wow": {
+  "segundo": 44,
+  "que_pasa": "Explicación conceptual con la metáfora visual de la lavandería."
+ },
+ "cierre": {
+  "tipo": "Remate narrativo irónico con marco de la revista.",
+  "hace_bucle": false,
+  "cta": "Ninguno explicito."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold en caja baja/alta con sombra y borde.",
+  "animacion": "Pop-in palabra por palabra en sincronía con el locutor.",
+  "subtitulos": "Ubicación inferior fija, resaltando amarillo y blanco."
+ },
+ "color_y_luz": "Paleta saturada estilo cartoon (azules, amarillos y rosas) sobre entornos 3D renderizados en estilo cel-shading.",
+ "camara_y_transiciones": [
+  "Zooms rápidos hacia el frente",
+  "Desplazamiento lateral (pan horizontal)",
+  "Transición de corte directo por ritmo de voz"
+ ],
+ "efectos": [
+  "Lluvia de billetes y monedas",
+  "Partículas de brillo",
+  "Efecto gráfico de caída de bolsa (flecha 3D rota)"
+ ],
+ "graficos_y_datos": "Gráficos de tarta 3D interactivos y cartel flotante de precio ($10c/hora).",
+ "sonido": {
+  "voz": "Locución en español de España, tono dinámico, explicativo y expresivo.",
+  "musica": "Fondo instrumental alegre y constante en volumen bajo.",
+  "efectos_sonido": [
+   "Coins drop",
+   "Cash register sound",
+   "Whoosh de transición",
+   "Shatter glass/break sound"
+  ],
+  "mezcla": "Voz prominente al frente con compresión clara; SFX marcando cada elemento gráfico."
+ },
+ "que_lo_hace_premium": [
+  "Híbrido impecable de personajes 2D vectoriales sobre entornos 3D cel-shaded.",
+  "Uso inteligente de metáforas visuales sencillas para explicar conceptos de negocio abstractos."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Lluvia de Monedas/Billetes",
+   "como_hacerlo_en_codigo": "Uso de un loop con `useCurrentFrame()` calculando posiciones `Y` mediante `interpolate` con variación aleatoria en `X` para cada moneda."
+  },
+  {
+   "tecnica": "Gráfico de Tarta 3D / Proporciones",
+   "como_hacerlo_en_codigo": "Renderizado de SVG/Three.js usando `<Canvas>` de `@remotion/three` animando el ángulo de los sectores según el frame."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar cómo Apple gana dinero no solo vendiendo iPhones, sino mediante servicios y comisiones de la App Store usando la metáfora de un peaje digital."
+}

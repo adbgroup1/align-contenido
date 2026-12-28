@@ -1,0 +1,62 @@
+{
+ "id": "UwjZf3_U-fE",
+ "url": "https://www.youtube.com/shorts/UwjZf3_U-fE",
+ "fuente": "claude+fotogramas",
+ "titulo": "POV: Dad When His Son Asks for Money vs His Daughter",
+ "canal": "Jimmy Dollars",
+ "vistas": 150333,
+ "suscriptores": 8020,
+ "ratio": 18.7,
+ "duracion_s": "sin dato",
+ "formato": "POV 2D, casa en corte",
+ "nicho": "Comedia (familia y dinero)",
+ "hook": {
+  "texto_y_visual_0_3s": "Rótulo fijo arriba «POV: dad when his son asks for money vs his daughter» + casa en corte con los dos hijos",
+  "tecnica": "Contraste injusto en la misma escena (dos personas, dos finales)",
+  "por_que_engancha": "Se entiende en 1 s y todos tienen el hermano favorito"
+ },
+ "segundo_gancho": "Bocadillos del padre: «When I was your age, I worked in the FIELDS!», «UPHILL. BOTH WAYS!»",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Padre sermonea al hijo: «UPHILL. BOTH WAYS!»"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "«When I was your age, I worked in the FIELDS!»"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "El sermón se repite"
+  },
+  {
+   "momento": "portada",
+   "que_se_ve": "El padre sube a darle la tarjeta a la hija; el hijo, solo"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "remate visual",
+  "hace_bucle": "sin dato",
+  "cta": "«Tag someone whose dad is exactly like this»"
+ },
+ "tipografia": {
+  "estilo": "rótulo blanco fijo arriba en caja negra + bocadillos",
+  "animacion": "sin dato",
+  "subtitulos": "rótulo blanco fijo arriba en caja negra + bocadillos"
+ },
+ "color_y_luz": "colores pastel, cada habitación de un color",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "2D plano, casa en sección (dollhouse)",
+ "por_que_engancha": "Dos personas, la misma petición (20 $), dos finales: nuestro mecanismo 4 en comedia. Los comentarios se ponen de parte del hijo («this ain't fair»): indignación = comentarios.",
+ "que_lo_hace_premium": "La casa en corte deja ver las dos escenas a la vez: no hay que explicar nada",
+ "idea_para_ALIGN": "«Pides 20 $ a tu papá en 1995 y en 2026» o «el hermano mayor y el menor piden lo mismo»: el contraste en la misma casa en corte, con la cifra en bocadillo. Mecanismo 4 en comedia con cifra (no es comedia suelta).",
+ "mecanismo_humor": "personaje tipo + contraste injusto",
+ "se_entiende_fuera": "sí",
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_nota": "por la hoja de fotogramas",
+ "fecha_ficha": "2026-12-28"
+}

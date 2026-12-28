@@ -1,0 +1,62 @@
+{
+ "id": "L5jcEuKlKHk",
+ "url": "https://www.youtube.com/shorts/L5jcEuKlKHk",
+ "fuente": "claude+fotogramas",
+ "titulo": "Mom: \"MONEY doesn't grow on trees.\"",
+ "canal": "Stick POV",
+ "vistas": 33646,
+ "suscriptores": 1450,
+ "ratio": 23.2,
+ "duracion_s": "sin dato",
+ "formato": "POV con HUD de videojuego",
+ "nicho": "Comedia (mamá y ahorro)",
+ "hook": {
+  "texto_y_visual_0_3s": "«Me: Can I have $2? Mom: MONEY doesn't grow on trees» + HUD «MOM SAVED: $0.04 · LVL 1: THE LIGHTS»",
+  "tecnica": "HUD de videojuego con contador de ahorro y niveles",
+  "por_que_engancha": "Progreso visible desde el s 0: el que mira quiere ver el último nivel"
+ },
+ "segundo_gancho": "Nivel 2: lava las bolsas de sándwich «desde 2019»",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "LVL 2 sandwich bags, MOM SAVED $0.11, bolsas tendidas con años 2019–2023"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "LVL 1 the lights: «use the MOON, it's FREE»"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "LVL 2 repetido"
+  },
+  {
+   "momento": "portada",
+   "que_se_ve": "THE CLOSET: el contador salta a −$847.00 y el armario lleno de velas y cojines «SALE»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "giro con cifra (el contador se va a negativo)",
+  "hace_bucle": "sin dato",
+  "cta": "«What did YOUR mom hide in the closet?»"
+ },
+ "tipografia": {
+  "estilo": "bocadillos negros sobre blanco + rótulo LEVEL N amarillo abajo",
+  "animacion": "sin dato",
+  "subtitulos": "bocadillos negros sobre blanco + rótulo LEVEL N amarillo abajo"
+ },
+ "color_y_luz": "plano, cielo azul, cada nivel un fondo",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "palitos (stickman) + HUD de videojuego",
+ "por_que_engancha": "Escalada por niveles con un contador que sube céntimo a céntimo y se hunde en el último: la cifra ES el chiste. Pregunta final que llena comentarios (cada uno cuenta lo de su madre).",
+ "que_lo_hace_premium": "HUD limpio arriba (cifra + niveles con bolitas) que no se va en todo el vídeo",
+ "idea_para_ALIGN": "RADAR #5 (misión con HUD): «Ahorra en enero: nivel 1, apagar luces (+0,04 $)… nivel 5, las rebajas (−847 $)». La Mamá de serie, contador de ahorro y cierre «¿qué escondía la tuya?». Casilla finanzas personales; mecanismo personaje + cifra.",
+ "mecanismo_humor": "escalada + giro con cifra",
+ "se_entiende_fuera": "sí",
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_nota": "por la hoja de fotogramas",
+ "fecha_ficha": "2026-12-28"
+}

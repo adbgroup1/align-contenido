@@ -1,0 +1,87 @@
+{
+ "id": "AjqFUuSWmXA",
+ "url": "https://www.youtube.com/shorts/AjqFUuSWmXA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Paga 3.500€ de alquiler… y NO compra casa 🏠💸 #shorts",
+ "canal": "Socio Clips",
+ "vistas": 1169,
+ "ratio": 106.3,
+ "duracion_s": 47,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales e inversión inmobiliaria",
+ "hook": {
+  "texto_y_visual_0_3s": "Titular grande superior 'PAGO 3.500€ DE ALQUILER… Y NO COMPRO' con primer plano del orador tocándose el pecho.",
+  "tecnica": "Curiosidad por contradicción financiera y cifra alta de alquiler.",
+  "por_que_engancha": "Genera disonancia cognitiva: alguien con dinero prefiere alquilar en vez de comprar."
+ },
+ "segundo_gancho": "A los 19 segundos replantea con lógica matemática rápida: 'A nada que haces unas cuentas rápidas...'",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Presentador hablando a cámara en habitación con estanterías y lámpara vintage.",
+   "tecnica_visual": "Plano medio con subtítulos animados palabra por palabra inferior."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 29,
+   "que_se_ve": "Mismo plano con énfasis gestual en los precios y porcentajes.",
+   "tecnica_visual": "Subtitulado automático centrado en color amarillo para palabras clave."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 47,
+   "que_se_ve": "Cierre reflexivo sobre diversificación de capital.",
+   "tecnica_visual": "Cortes limpios sin transiciones complejas, manteniendo la atención en la oratoria."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 1,
+  "segundos_por_plano_medio": 47,
+  "comentario": "Plano secuencia casi continuo con un único plano principal y pocas interrupciones visuales, apoyado fuertemente por subtitulación."
+ },
+ "momento_wow": {
+  "segundo": 15,
+  "que_pasa": "Mención del valor de la vivienda (1.100.000 a 1.200.000 euros) contrastado con el alquiler."
+ },
+ "cierre": {
+  "tipo": "reflexión final sin CTA explícito",
+  "hace_bucle": false,
+  "cta": "ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de alto impacto tipo Montserrat o Proxima Nova",
+  "animacion": "Pop-in vertical de palabras individuales",
+  "subtitulos": "Una o dos líneas centradas, resaltando la palabra clave en color amarillo brillante"
+ },
+ "color_y_luz": "Iluminación cálida de estudio con fondo oscuro, separando al sujeto con luz de recorte lateral.",
+ "camara_y_transiciones": [
+  "Plano medio estático",
+  "Sin zoom-ins automáticos bruscos, corte directo limpio"
+ ],
+ "efectos": [
+  "Subtítulos dinámicos",
+  "Corrección de color cinematográfica con tonos madera y sombras profundas"
+ ],
+ "graficos_y_datos": "Ninguno superpuesto, todo apoyado en la palabra hablada y texto tipográfico dinámico.",
+ "sonido": {
+  "voz": "Voz en off cercana, limpia, sin ruido de fondo",
+  "musica": "Fondo instrumental inspirador/corporativo muy sutil",
+  "efectos_sonido": [],
+  "mezcla": "Voz muy presente y por encima de la música"
+ },
+ "que_lo_hace_premium": [
+  "Iluminación de estudio profesional con lámpara de ambiente desenfocada",
+  "Interpretación natural y segura a cámara",
+  "Sincronización milimétrica de subtítulos con el ritmo de habla"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado de color",
+   "como_hacerlo_en_codigo": "Usa useCurrentFrame y un array de palabras con timestamps para cambiar el color de fill y aplicar un scale up de 1.1 a 1 en el frame exacto."
+  }
+ ],
+ "idea_para_ALIGN": "Generar un vídeo automatizado en Remotion donde una infografía interactiva de rentabilidad inmobiliaria (Alquiler vs Compra) aparezca flotando al lado del presentador."
+}

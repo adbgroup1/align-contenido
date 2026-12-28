@@ -108,6 +108,30 @@ Las fórmulas bloqueadas están en `ERRORES.md`. Además: retos de ahorro con ca
 
 ## Hipótesis de Investigación, por fecha
 
+### Abiertas el 28 dic (Investigación, ronda nocturna: 25 fichas, 17 de Gemini y 8 de Claude con fotogramas)
+- **H98 · El concepto seco (inflación, tipos) contado como la pregunta del súper con UN objeto de la compra pasa de 1.000, aunque el concepto
+  explicado esté bloqueado.** Nadie Te Lo Explicó (103 subs) hizo **13,8 mil con «la inflación explicada con pan»** (RUDJeL8Jxlw, r 156: el panadero
+  y sus costes +$ volando a la etiqueta), 5,5 mil con «por qué un auto nuevo pierde valor» y 4,4 mil con «por qué no imprimen más billetes»;
+  Termómetro Bursátil (38 subs, 18 de 20 ≥ 1.000) pasa con «tus ahorros se encogen, explicado con una pizza». **En contra, en los mismos canales:**
+  la definición sin pregunta («qué es el Ibex 35» 229, MSCI 936) y el dato de un solo país (Colombia 504–670; Hacienda 1–125). La diferencia no es
+  el tema, es la forma: pregunta universal + un objeto que todos compran. **Probar (tanda del 3 ene en adelante, casilla inflación y
+  productividad, pendiente):** 1 vídeo «¿Por qué tu café cuesta 1 dólar más que hace 5 años?» con la cadena de costes del café y el giro (tu sueldo
+  también es el coste de otro), en dólares, cifras de ejemplo o con fuente internacional, sin datos de un país. **Métrica:** ≥ 1.000 en Instagram a
+  7 días y comentarios por 1.000 vistas frente a la mediana. RADAR #3.
+- **H99 · El vídeo como recado: si el título dice a quién se le manda («si alguien te mandó esto…»), sale compartido sin pedirlo.** ChileClips
+  (416 subs) 66 mil (Ha40Z3HBUFA, r 159), con la deuda de 20 $ contra el bolso de 900 $. Nuestro CTA final «envíaselo» lleva 0 compartidos desde el
+  23 dic: la diferencia es que el recado va en el gancho y es el chiste, no una petición al final. **Probar:** 1 vídeo del mecanismo 3 (personaje con
+  conflicto de dinero) con el recado en el título y en el s 0 (p. ej. «Si te mandaron esto, alguien cree que le debes 20 dólares desde marzo»),
+  sin CTA final. **Métrica:** compartidos en Instagram por 1.000 vistas frente a 0 de las 10 últimas. RADAR #7.
+- **Refuerzo H95 (cuentas pequeñas que nunca bajan):** 3 canales más con 17–18 de 20 ≥ 1.000: Termómetro Bursátil (38 subs, «Airbnb no tiene ni
+  una casa. ¿Cómo gana?»), The Revenue Flip (14 subs, «Same $300K House. One Man Saved $210,000») y Dinero en Limpio (63 subs, «por qué la leche
+  está al fondo del súper»); El dinero detrás de las cosas sube a 17 de 18 y mediana 3.652. Lo común: **la pregunta que el que mira ya se ha hecho
+  o la misma cifra para dos personas**; lo que falla: definición, un solo país, biografía. **Ojo para Ideas:** la impresora (idea de H95) ya la hizo
+  El dinero detrás de las cosas (fUWyL60XwBs, 1,7 mil): buscar otra paradoja.
+- **Refuerzo H96 y del mecanismo 4 para tipos de interés:** DAILY Unfolded (5 subs) «Same House. $1,100 More Every Month», r 250 (LUkBMelRS7k,
+  G): la casilla **tipos** cabe en «la misma casa, dos vecinos, dos cuotas (2021 y hoy)». Y la trampa de la cuota baja (Cn08yVPSiGM r 342,
+  Bm-mx03kJCI r 88) es el mecanismo 2 para la misma casilla. RADAR #2 y #4.
+
 ### Abiertas el 27 dic (Investigación, ronda de tarde)
 - **Tema caliente: la taquilla de «Avengers: Doomsday», más de 1.320 M$ en el mundo hasta el 25 dic y segundo fin de semana de ~120–125 M$ en EE. UU. (The Numbers; Deadline, 26–27 dic) (caduca el 30 dic).** Otros del día, descartados para exprés: tregua comercial EE. UU.–China (sin persona ni decisión), «rally de Santa Claus» (concepto de bolsa sin elección; ya sale W52-07 hoy), robo de 100.000 $ en joyas de una caja fuerte de hotel (sin dinero que aprender).
 - **H97 · El mismo tema caliente, otro mecanismo:** W52-13 (Doomsday con cifra contra cifra, exprés del 21 dic) hizo 1.628. Si el mismo tema contado como **pregunta trampa** (¿cuánto de tu entrada de 10 $ se queda el estudio? 9, 5 o 2,50) también pasa de 1.000, un tema caliente que ya funcionó admite una segunda vuelta con otro mecanismo dentro de la semana. Prueba: **W52-16** (exprés). Métrica: vistas a 48 h en Instagram frente a W52-13 a la misma edad y comentarios por 1.000 (cuántos dicen su letra). RADAR #1 (cómo gana dinero algo que todos conocen) + H75.

@@ -1,0 +1,133 @@
+{
+ "id": "qWWBzTNjrGM",
+ "url": "https://www.youtube.com/shorts/qWWBzTNjrGM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "📦 ¿Cómo gana dinero Temu si vende tan barato? 😳 #Temu #Negocios #Shorts",
+ "canal": "El Negocio de Todo",
+ "vistas": 1436,
+ "ratio": 130.5,
+ "duracion_s": 97,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Audífonos a 40 pesos y reloj a 90 con envío gratis, mostrando precios atractivos en pantalla y animación de personaje sorprendido.",
+  "tecnica": "Curiosidad por oferta extrema y contraste visual de precios bajos.",
+  "por_que_engancha": "Ataca directo al bolsillo y al deseo de comprar barato, generando la duda inmediata de cómo es posible."
+ },
+ "segundo_gancho": "¿Cómo le hace Temu para vender tan barato y aún así ganar lana?",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Personaje mostrando precios ridículamente bajos de audífonos y reloj con envío gratis.",
+   "tecnica_visual": "Texto flotante con precios destacados y zoom in rápido en el personaje."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 15,
+   "que_se_ve": "Explicación de que Temu pertenece a PDD Holdings, dueña de Pinduoduo, llegando a México en 2023.",
+   "tecnica_visual": "Cambio de personaje a uno con gabardina y bigote, estilo empresario, fondo de estanterías."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 24,
+   "que_se_ve": "Truco 1: Venta directa de fábrica sin intermediarios (importador, distribuidor, tienda).",
+   "tecnica_visual": "Animación de fábrica y personajes celebrando saltando."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 35,
+   "que_se_ve": "Truco 2: Aprieta a los fabricantes fijando precios y exprimiéndolos.",
+   "tecnica_visual": "Líneas de energía alrededor del empresario y fábrica triste."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 47,
+   "que_se_ve": "Truco 3: Envío masivo en avión y exención de impuestos que terminó en 2025.",
+   "tecnica_visual": "Avión despegando al atardecer y textos de advertencia."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 59,
+   "que_se_ve": "Pérdida inicial de hasta 30 dólares por orden y millones gastados en anuncios en el Super Bowl.",
+   "tecnica_visual": "Estadio lleno, animación de monedas cayendo y rostros sorprendidos."
+  },
+  {
+   "desde_s": 59,
+   "hasta_s": 73,
+   "que_se_ve": "La app parece un juego: ruletas, cupones que caducan y regalos por invitar amigos.",
+   "tecnica_visual": "Móviles en mano con elementos de gamificación flotando."
+  },
+  {
+   "desde_s": 73,
+   "hasta_s": 85,
+   "que_se_ve": "Modelo de negocio de volumen masivo que superó a Alibaba.",
+   "tecnica_visual": "Monedas acumulándose y animación de crecimiento."
+  },
+  {
+   "desde_s": 85,
+   "hasta_s": 97,
+   "que_se_ve": "El precio real: productos sin pruebas de seguridad, fábricas exprimidas y robo de datos. Cierre con reflexión.",
+   "tecnica_visual": "Personaje serio, iluminación tenue y llamada a la acción final."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 3,
+  "comentario": "Ritmo hiperactivo con cortes cada 2 o 3 segundos, ideal para mantener la retención alta en plataformas verticales."
+ },
+ "momento_wow": {
+  "segundo": 54,
+  "que_pasa": "Revelación de que Temu perdía hasta 30 dólares por orden al principio y gastaba millones en el Super Bowl."
+ },
+ "cierre": {
+  "tipo": "pregunta abierta de reflexión",
+  "hace_bucle": false,
+  "cta": "¿Tú qué has comprado en Temu?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con trazo grueso y colores contrastantes (amarillo y blanco sobre negro/azul)",
+  "animacion": "Pop-in dinámico con ligera escala al aparecer cada palabra clave",
+  "subtitulos": "Sincronizados palabra por palabra, centrados en pantalla con resaltado de color"
+ },
+ "color_y_luz": "Paleta nocturna y corporativa con tonos azules oscuros y acentos dorados/amarillos brillantes en personajes y textos clave.",
+ "camara_y_transiciones": [
+  "Zoom in y zoom out automáticos",
+  "Paneos laterales rápidos",
+  "Cortes directos sin transiciones suaves para mantener el dinamismo"
+ ],
+ "efectos": [
+  "Líneas de velocidad anime (speed lines)",
+  "Partículas de brillo y monedas flotantes",
+  "Efecto de impacto con destellos blancos en momentos clave"
+ ],
+ "graficos_y_datos": "Uso de números grandes en rojo y amarillo para precios, pérdidas y datos clave ($40, $90, -$30 dólares).",
+ "sonido": {
+  "voz": "Locución masculina enérgica, clara y con tono de misterio y revelación",
+  "musica": "Beats electrónicos de tensión y misterio con subidas de intensidad en los trucos",
+  "efectos_sonido": [
+   "Whooshes en cada corte",
+   "Sonido de caja registradora o monedas",
+   "Impactos de bajo (sub bass drops)"
+  ],
+  "mezcla": "Voz alta y clara por encima de la música, efectos de sonido sincronizados exactamente con la aparición de textos y gráficos"
+ },
+ "que_lo_hace_premium": [
+  "Personajes vectoriales personalizados con expresiones faciales dinámicas",
+  "Sincronización milimétrica entre voz, efectos de sonido y aparición de textos",
+  "Estructura narrativa de misterio y revelación empresarial con alta densidad de información"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado de color",
+   "como_hacerlo_en_codigo": "Usar `useCurrentFrame()` junto con un array de tiempos de inicio y duración para cada palabra, aplicando `interpolate()` para escalar el tamaño de la palabra activa y cambiar su color a amarillo brillante."
+  },
+  {
+   "tecnica": "Líneas de velocidad de impacto estilo anime (speed lines)",
+   "como_hacerlo_en_codigo": "Crear un componente con SVG o Canvas que dibuje líneas radiales desde el centro de la pantalla, animando su opacidad y escala con una función de muelle (`spring()`) en el frame exacto del golpe de voz."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo similar explicando cómo operan los centros logísticos ocultos detrás de las aplicaciones de entrega rápida en Latinoamérica usando gráficos 3D isométricos generados por código."
+}

@@ -1,0 +1,62 @@
+{
+ "id": "RUDJeL8Jxlw",
+ "url": "https://www.youtube.com/shorts/RUDJeL8Jxlw",
+ "fuente": "claude+fotogramas",
+ "titulo": "Por qué todo sube cada año: la inflación explicada con pan",
+ "canal": "Nadie Te Lo Explicó",
+ "vistas": 13765,
+ "suscriptores": 88,
+ "ratio": 156.4,
+ "duracion_s": "sin dato",
+ "formato": "explicativo 2D",
+ "nicho": "Finanzas (inflación)",
+ "hook": {
+  "texto_y_visual_0_3s": "Título-pregunta que todos se han hecho («por qué todo sube cada año») + panadero 2D detrás de una barra de pan con etiqueta $$",
+  "tecnica": "Pregunta cotidiana universal + un solo objeto físico (pan)",
+  "por_que_engancha": "Todos han notado que el pan sube; promete la respuesta con algo que se ve en 1 s"
+ },
+ "segundo_gancho": "Monedas +$ que saltan desde la harina y el sueldo del panadero hacia el precio del pan",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Panadero con saco de HARINA (+$) y monedas que vuelan hacia la etiqueta $$"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "«cuesta más hacer»: el mismo panadero sin costes alrededor"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "Repetición del plano de costes (harina, sueldo) con +$ en los dos lados"
+  },
+  {
+   "momento": "portada",
+   "que_se_ve": "Cartel SUELDO verde y cesta de panes con «+1 año»: el sueldo sube al mismo ritmo cada año"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "explicación con remate",
+  "hace_bucle": "sin dato",
+  "cta": "sin CTA en la descripción"
+ },
+ "tipografia": {
+  "estilo": "subtítulo pequeño de una línea arriba, palabra clave en blanco",
+  "animacion": "sin dato",
+  "subtitulos": "subtítulo pequeño de una línea arriba, palabra clave en blanco"
+ },
+ "color_y_luz": "fondo marrón oscuro con luz cálida sobre el pan",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "2D plano tipo `objetos-dibujo` con personaje",
+ "por_que_engancha": "Es el concepto seco más bloqueado en casa (inflación) y aquí hace 13,8 mil (r 156) en un canal de 88: la diferencia es la pregunta de la vida diaria en el título y UNA metáfora física (el pan) con su cadena de costes visible. Los comentarios discuten la causa («¿y por qué sube la harina?»): debate = reacción.",
+ "que_lo_hace_premium": "Un solo objeto en el centro y las causas como +$ que vuelan hacia la etiqueta: se entiende sin sonido",
+ "idea_para_ALIGN": "Casilla inflación y tipos: «¿Por qué tu café cuesta 1 dólar más que hace 5 años?» con la cadena de costes del café (grano, leche, sueldo, alquiler) volando hacia la etiqueta, y el giro: tu sueldo también es un coste de otro. Cifras con fuente; sin dato de un solo país.",
+ "mecanismo_humor": "ninguno",
+ "se_entiende_fuera": "sí",
+ "nota_calidad_visual_1_10": 7,
+ "nota_calidad_nota": "por la hoja de fotogramas",
+ "fecha_ficha": "2026-12-28"
+}

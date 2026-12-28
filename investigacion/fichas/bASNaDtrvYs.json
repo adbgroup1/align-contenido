@@ -1,0 +1,62 @@
+{
+ "id": "bASNaDtrvYs",
+ "url": "https://www.youtube.com/shorts/bASNaDtrvYs",
+ "fuente": "claude+fotogramas",
+ "titulo": "Los números no mienten: comprar es más barato que alquilar",
+ "canal": "Javier Quesada",
+ "vistas": 1352,
+ "suscriptores": 10,
+ "ratio": 135.2,
+ "duracion_s": "sin dato",
+ "formato": "cara a cámara con cuaderno",
+ "nicho": "Finanzas (vivienda)",
+ "hook": {
+  "texto_y_visual_0_3s": "Hombre escribiendo cuentas en un cuaderno, subtítulo rojo «NÚMEROS»",
+  "tecnica": "Afirmación tajante sobre un debate («comprar es más barato»)",
+  "por_que_engancha": "Toma partido en el debate más repetido"
+ },
+ "segundo_gancho": "«45.000 € de alquiler en 5 años contra 36.000 € de hipoteca» (descripción y comentario fijado)",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Escribe en el cuaderno, subtítulo «NÚMEROS»"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Primer plano «ALQUILAR»"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "Cuaderno"
+  },
+  {
+   "momento": "portada",
+   "que_se_ve": "Habla a cámara «MEJOR DE»"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "pregunta",
+  "hace_bucle": "sin dato",
+  "cta": "«¿Qué te frena?» (comentario fijado del autor)"
+ },
+ "tipografia": {
+  "estilo": "subtítulo rojo pequeño centrado",
+  "animacion": "sin dato",
+  "subtitulos": "subtítulo rojo pequeño centrado"
+ },
+ "color_y_luz": "luz natural, interior",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "cara a cámara (no aplicable al kit)",
+ "por_que_engancha": "En una cuenta de 10 suscriptores pasa de 1.000 tomando partido con una cifra contra otra (9.000 € de diferencia). Pero es comercial (agente inmobiliario) y sin persona en conflicto: se queda en el colchón de YouTube.",
+ "que_lo_hace_premium": "nada especial",
+ "idea_para_ALIGN": "Refuerza RADAR #2 (vivienda): la cifra contra cifra sola llega al colchón; para pasar de ahí hace falta la historia de dos personas (Dinero en 60s 14,5 mil). Usar el contraste 45.000 contra 36.000 como cifra de ejemplo hipotético, en dólares.",
+ "mecanismo_humor": "ninguno",
+ "se_entiende_fuera": "sí (euros, España)",
+ "nota_calidad_visual_1_10": 4,
+ "nota_calidad_nota": "por la hoja de fotogramas",
+ "fecha_ficha": "2026-12-28"
+}

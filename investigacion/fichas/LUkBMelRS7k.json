@@ -1,0 +1,96 @@
+{
+ "id": "LUkBMelRS7k",
+ "url": "https://www.youtube.com/shorts/LUkBMelRS7k",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Same House. $1,100 More Every Month. #shorts",
+ "canal": "DAILY Unfolded",
+ "vistas": 1248,
+ "ratio": 249.6,
+ "duracion_s": 23,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas e Inmobiliario",
+ "hook": {
+  "texto_y_visual_0_3s": "Dos casas iguales con mensualidades de $1,700 y $2,800.",
+  "tecnica": "Comparación directa de contraste de valor.",
+  "por_que_engancha": "Genera curiosidad sobre la diferencia de precio."
+ },
+ "segundo_gancho": "La diferencia del tipo de interés entre 2021 y hoy.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Comparativa de costo mensual entre dos viviendas idénticas.",
+   "tecnica_visual": "Panorámica horizontal y pop de carteles de precios."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 14,
+   "que_se_ve": "Comprador de 2021 con tasa del 3%.",
+   "tecnica_visual": "Aparición de calendario y tarjeta de interés."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 16,
+   "que_se_ve": "Pantalla de contraste mostrando tasa actual del 7%+.",
+   "tecnica_visual": "Gráfico de texto tipográfico de alto impacto."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 23,
+   "que_se_ve": "El vecindario se congela representando el mercado congelado.",
+   "tecnica_visual": "Overlay de hielo y nieve animada."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 4.6,
+  "comentario": "Dinámico con transiciones fluidas de elementos 2D."
+ },
+ "momento_wow": {
+  "segundo": 21,
+  "que_pasa": "Efecto congelado cubriendo toda la escena."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción",
+  "hace_bucle": false,
+  "cta": "Ver video completo en el canal."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold y limpia.",
+  "animacion": "Aparición palabra por palabra.",
+  "subtitulos": "Texto inferior dinámico en amarillo/blanco."
+ },
+ "color_y_luz": "Colores planos 2D saturados con transición a tonos fríos.",
+ "camara_y_transiciones": [
+  "Desplazamiento horizontal",
+  "Transición de overlay congelado"
+ ],
+ "efectos": [
+  "Efecto de congelación",
+  "Partículas de nieve",
+  "Carteles emergentes"
+ ],
+ "graficos_y_datos": "Carteles de pago mensual, tasa 3% vs 7% y calendario.",
+ "sonido": {
+  "voz": "Locución masculina profesional.",
+  "musica": "Pista instrumental de fondo suave.",
+  "efectos_sonido": [
+   "Pops de interfaz",
+   "Sonido de congelación"
+  ],
+  "mezcla": "Voz prominente con efectos puntuales."
+ },
+ "que_lo_hace_premium": [
+  "Ilustración vectorial coherente",
+  "Metáfora visual del mercado congelado"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto congelado progresivo",
+   "como_hacerlo_en_codigo": "Interpolar la opacidad de un PNG de hielo usando la función interpolate() sobre el frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar diferencias de cuotas hipotecarias usando personajes 2D y animación de tasas."
+}

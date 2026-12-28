@@ -1,0 +1,117 @@
+{
+ "id": "Bm-mx03kJCI",
+ "url": "https://www.youtube.com/shorts/Bm-mx03kJCI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "The “0% Interest” Trap: This Laptop Deal Costs $325 More! 💻#shorts",
+ "canal": "The Revenue Flip",
+ "vistas": 1236,
+ "ratio": 88.3,
+ "duracion_s": 67,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Educación financiera",
+ "hook": {
+  "texto_y_visual_0_3s": "Jake ve laptop de $1500 a 0% de interés.",
+  "tecnica": "Oferta tentadora que oculta una trampa.",
+  "por_que_engancha": "Genera curiosidad sobre si realmente existe el crédito 100% gratis."
+ },
+ "segundo_gancho": "Llegada de la primera factura con cargos inesperados.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "Jake en la tienda viendo la laptop a $1,500 y el cartel del 0%.",
+   "tecnica_visual": "Plano fijo con cartel destacado en amarillo."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 21,
+   "que_se_ve": "El vendedor ofrece $125/mes. Jake paga feliz con tarjeta.",
+   "tecnica_visual": "Zoom a la cara con gafas de sol y destellos de victoria."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 27,
+   "que_se_ve": "Jake en casa recibiendo su primer extracto bancario con cara de shock.",
+   "tecnica_visual": "Zoom in dramático a la expresión del personaje."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 40,
+   "que_se_ve": "Desglose bancario: cargo de apertura ($40) e intereses ocultos + impuestos ($85).",
+   "tecnica_visual": "Pantalla tipo 'Ledger' con filas que aparecen secuencialmente."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 52,
+   "que_se_ve": "Su amigo le enseña que al contado costaba $1,300 ($200 de descuento perdido).",
+   "tecnica_visual": "Pop-up emergente mostrando el precio tachado."
+  },
+  {
+   "desde_s": 52,
+   "hasta_s": 58,
+   "que_se_ve": "Suma total del sobrecoste: $325 extra.",
+   "tecnica_visual": "Texto en rojo resaltado en el ledger."
+  },
+  {
+   "desde_s": 58,
+   "hasta_s": 67,
+   "que_se_ve": "Personajes frente a la ciudad de noche con el cartel del coste oculto y CTA.",
+   "tecnica_visual": "Iluminación nocturna con letrero brillante flotante."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 9.5,
+  "comentario": "Ritmo narrativo fluido guiado por la voz en off y desgloses de datos."
+ },
+ "momento_wow": {
+  "segundo": 43,
+  "que_pasa": "Aparición del descuento oculto al contado de $1,300 en un cuadro flotante."
+ },
+ "cierre": {
+  "tipo": "Pregunta a la audiencia",
+  "hace_bucle": false,
+  "cta": "¿Has caído alguna vez en una oferta del 0%? Cuéntanos en los comentarios."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold enmarcada en rectángulos dorados y negros.",
+  "animacion": "Aparición por pasos y texto tachado.",
+  "subtitulos": "Sin subtítulos en pantalla, solo cifras e hitos de texto visuales."
+ },
+ "color_y_luz": "Fondo verde oscuro con contrastes en amarillo/dorado (oferta), verde/rojo (desglose financiero) y rojo (sobrecostes).",
+ "camara_y_transiciones": [
+  "Zoom in rápido a la cara del personaje para expresar sorpresa",
+  "Desplazamiento horizontal de cámara entre la tienda y el banco",
+  "Transición por superposición de carteles"
+ ],
+ "efectos": [
+  "Destellos de estrellas al comprar",
+  "Efecto de texto tachado animado",
+  "Brillo de letreros neón"
+ ],
+ "graficos_y_datos": "Pizarra/LED interactiva que añade partidas financieras con números en verde y rojo.",
+ "sonido": {
+  "voz": "Narración masculina en inglés, clara, expresiva y didáctica.",
+  "musica": "Pista instrumental suave y moderna en segundo plano.",
+  "efectos_sonido": [
+   "Sonido de tarjeta de crédito / caja registradora",
+   "Efecto de golpe dramático al ver la factura",
+   "Pop al aparecer textos"
+  ],
+  "mezcla": "Voz prioritaria con volumen constante; FX puntuales que acentúan la comedia y los datos."
+ },
+ "que_lo_hace_premium": [
+  "Estilo gráfico de monigotes vectoriales con acabado limpio y profesional",
+  "Excelente síntesis de conceptos de educación financiera",
+  "Claridad visual en la presentación del desglose del dinero"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Tabla de desglose estilo Ledger animada",
+   "como_hacerlo_en_codigo": "Usar componentes intercalados en el timeline con `interpolate` en opacidad y translateY para revelar cada cobro según los marcas de tiempo del audio."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar 'costes ocultos en suscripciones' usando animación 2D con monigotes y un marcador dinámico de gasto acumulado anual."
+}

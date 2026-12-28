@@ -1,0 +1,113 @@
+{
+ "id": "cOV84FuZ9bM",
+ "url": "https://www.youtube.com/shorts/cOV84FuZ9bM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Why Japanese Wagyu Beef Costs $500 Per Kilo #shorts #usabusiness #usa #businessidea",
+ "canal": "Hidden Earn",
+ "vistas": 43376,
+ "ratio": 4.4,
+ "duracion_s": 27,
+ "formato": "otro",
+ "nicho": "Gastronomía de lujo y curiosidades",
+ "hook": {
+  "texto_y_visual_0_3s": "Carnicero cortando una pieza masiva de carne con el texto 'WHY WAGYU'",
+  "tecnica": "Curiosidad inmediata y acción física impactante",
+  "por_que_engancha": "Muestra un corte preciso y visceral junto a la premisa de un producto extremadamente caro."
+ },
+ "segundo_gancho": "A los 5-8s contrasta la comida estándar de vacas con vacas Wagyu comiendo frutas frescas y verduras exóticas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Cortes transversales de carne Wagyu cruda y limpia en carnicería.",
+   "tecnica_visual": "Primeros planos de texturas y cortes dinámicos"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Alimentación convencional en granjas industriales con heno seco.",
+   "tecnica_visual": "Plano general de maquinaria y ganado"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 14,
+   "que_se_ve": "Vacas comiendo sandías, duraznos y pepinos frescos en comederos limpios.",
+   "tecnica_visual": "Contraste visual de abundancia y colores vivos"
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 17,
+   "que_se_ve": "Vaca blanca corriendo en campo verde y carnicero preparando canal entera.",
+   "tecnica_visual": "Cámara lenta y planos de escala humana"
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 22,
+   "que_se_ve": "Filetes con marmoleado perfecto, cuchillo dorado y costillares.",
+   "tecnica_visual": "Bodegón de producto premium y exhibición estética"
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 27,
+   "que_se_ve": "Carne asándose en parrilla japonesa y emplatada lista para comer con palillos.",
+   "tecnica_visual": "Planos gastronómicos apetitosos ('food porn')"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 17,
+  "segundos_por_plano_medio": 1.58,
+  "comentario": "Montaje muy ágil con cambios cada 1-2 segundos manteniendo alta retención visual."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "Primer plano de vacas comiendo una mezcla colorida de sandías y frutas enteras."
+ },
+ "cierre": {
+  "tipo": "Plato final terminado",
+  "hace_bucle": false,
+  "cta": "Sin llamada a la acción explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif condensada, mayúsculas, negrita con contorno negro",
+  "animacion": "Pop-up palabra por palabra",
+  "subtitulos": "Una o dos palabras centrales destacando en amarillo/blanco"
+ },
+ "color_y_luz": "Colores saturados, rojos vivos de la carne y verdes intensos de frutas y pasto.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Zoom in sutil digital",
+  "Planos macro y detalle"
+ ],
+ "efectos": [
+  "Subtítulos sincronizados palabra por palabra",
+  "Rampas de velocidad ligeras"
+ ],
+ "graficos_y_datos": "Cifra destacada en subtítulo: '$500 per kilogram'.",
+ "sonido": {
+  "voz": "Narrador masculino en inglés claro, tono documental enérgico",
+  "musica": "Pista rítmica moderna de fondo a volumen moderado",
+  "efectos_sonido": [
+   "Sonido ambiente de corte",
+   "Ruido de ganado y parrilla sutil"
+  ],
+  "mezcla": "Voz prominente al frente con música ambiental de apoyo"
+ },
+ "que_lo_hace_premium": [
+  "Metraje de alta resolución con excelente iluminación",
+  "Presentación impecable de los cortes de carne",
+  "Narrativa visual de contraste claro entre estándar y lujo"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos sincronizados palabra a palabra con rebote",
+   "como_hacerlo_en_codigo": "Usar spring() de Remotion sobre el fontSize o scale del término activo basado en timestamps de transcripción."
+  },
+  {
+   "tecnica": "Contraste dinámico 'A vs B'",
+   "como_hacerlo_en_codigo": "Estructurar secuencias Sequence continuas de 1.5s alternando paletas de color desaturadas (caso común) y ultrasaturadas (caso premium)."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar por qué los fondos indexados superan a los fondos de inversión tradicionales mostrando el contraste de comisiones ocultas vs rendimiento limpio a largo plazo."
+}

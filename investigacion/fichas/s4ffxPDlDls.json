@@ -1,0 +1,121 @@
+{
+ "id": "s4ffxPDlDls",
+ "url": "https://www.youtube.com/shorts/s4ffxPDlDls",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Who Does America Owe $40 Trillion To? Not China. #shorts #animation #nationaldebt #economy",
+ "canal": "MoneyMinds",
+ "vistas": 1220,
+ "ratio": 87.1,
+ "duracion_s": 40,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y deuda nacional",
+ "hook": {
+  "texto_y_visual_0_3s": "Meet the person America owes the most money to. It's you.",
+  "tecnica": "Ataque directo al espectador personalizando la deuda pública macroeconómica",
+  "por_que_engancha": "Genera curiosidad inmediata al revelar que el mayor acreedor de una superpotencia es un individuo común (el espectador)"
+ },
+ "segundo_gancho": "Most of it isn't owed to China (rompiendo mitos populares)",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Tabla de U.S. National Debt Ledger y personaje stickman sorprendido con flecha apuntándole",
+   "tecnica_visual": "UI animada de tabla de contabilidad con gráficos 2D estilo maniquí"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Mapa 3D simplificado de EE.UU. y China con líneas de flujo",
+   "tecnica_visual": "Gráfico isométrico 3D con bloques de países en colores azul y rojo"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Tres cajas transparentes que representan Pensiones, Bancos y Trust Funds recibiendo monedas",
+   "tecnica_visual": "Simulación 3D de contenedores llenándose con monedas doradas"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 19,
+   "que_se_ve": "Stickman sosteniendo un cheque de Social Security frente al panel de deuda",
+   "tecnica_visual": "Combinación de UI 2D y personaje animado con props interactivos"
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 24,
+   "que_se_ve": "Pilas de monedas con banderas de Japón, UK y China",
+   "tecnica_visual": "Gráfico de barras apiladas 3D con textura de monedas y banderas nacionales"
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 31,
+   "que_se_ve": "Columna gigante dorada frente a columnas de banco estilo neoclásico y el edificio de la Federal Reserve",
+   "tecnica_visual": "Escena arquitectónica 3D rotatoria con iluminación volumétrica"
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 40,
+   "que_se_ve": "Stickman con carta de impuestos y cierre reflexivo en círculo dorado",
+   "tecnica_visual": "Animación 2D minimalista con fondo oscuro y viñeta circular"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.3,
+  "comentario": "Ritmo muy dinámico apoyado por transiciones de cámara fluidas y aparición constante de elementos visuales"
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "La columna gigante de monedas se dobla formando un círculo perfecto ('So the biggest lender to America is America')"
+ },
+ "cierre": {
+  "tipo": "Pregunta retórica abierta",
+  "hace_bucle": false,
+  "cta": "Ninguna llamada a la acción explícita de suscripción, enfocado en retención y reflexión"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en mayúsculas y negrita para títulos, con números tabulares",
+  "animacion": "Pop-in y sincronización de palabras clave con el audio",
+  "subtitulos": "Centrados abajo, blancos con resaltes amarillos en palabras clave"
+ },
+ "color_y_luz": "Paleta oscura elegante (azul noche, negro) con acentos dorados para dinero y rojo/azul para entidades geopolíticas",
+ "camara_y_transiciones": [
+  "Zooms hacia adelante en revelaciones clave",
+  "Pannings horizontales sobre mapas 3D",
+  "Rotaciones orbitales alrededor de objetos 3D"
+ ],
+ "efectos": [
+  "Partículas de luz ambiental",
+  "Sonidos de monedas cayendo",
+  "Whooshes en transiciones de cámara"
+ ],
+ "graficos_y_datos": "Tablas de contabilidad UI minimalistas, gráficos de barras de monedas 3D, mapas isométricos simplificados",
+ "sonido": {
+  "voz": "Voz en off masculina con tono narrativo claro, dinámico y amigable",
+  "musica": "Beat lo-fi/corporate sutil de fondo que mantiene el interés sin distraer",
+  "efectos_sonido": [
+   "Monedas",
+   "Whooshes",
+   "Clics de UI"
+  ],
+  "mezcla": "Voz muy nítida al frente, efectos de sonido sincronizados exactamente con la animación"
+ },
+ "que_lo_hace_premium": [
+  "Modelos 3D limpios y estilizados con estilo low-poly/clay",
+  "Sincronización milimétrica entre la voz, los gráficos y los efectos de sonido",
+  "Metáforas visuales claras para conceptos económicos abstractos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contenedores 3D llenándose de monedas procedurales",
+   "como_hacerlo_en_codigo": "Usar Three.js con React Three Fiber para renderizar cubos semitransparentes y generar un loop con múltiples instancias de cilindros dorados (monedas) cayendo usando interpolaciones de posición basadas en frame."
+  },
+  {
+   "tecnica": "Transformación de barra 3D en anillo giratorio",
+   "como_hacerlo_en_codigo": "Animar las propiedades de rotación y curvatura de un grupo de meshes en Three.js utilizando interpolaciones spring de Remotion para un movimiento físico y orgánico."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo similar explicando a dónde va realmente el dinero de los impuestos personales usando gráficos 3D interactivos de flujo de dinero."
+}

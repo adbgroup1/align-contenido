@@ -1,0 +1,62 @@
+{
+ "id": "sUNwZzib06o",
+ "url": "https://www.youtube.com/shorts/sUNwZzib06o",
+ "fuente": "claude+fotogramas",
+ "titulo": "What If Dad Tried to Save Money on Everything?",
+ "canal": "What If Family Show",
+ "vistas": 1404,
+ "suscriptores": 14,
+ "ratio": 100.3,
+ "duracion_s": "sin dato",
+ "formato": "«¿y si…?» con HUD de ahorro",
+ "nicho": "Comedia (papá y ahorro)",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje con rótulo enorme «THE BILL» y barra SAVINGS arriba",
+  "tecnica": "«What if…» + barra de ahorro",
+  "por_que_engancha": "Promesa de escalada absurda con contador"
+ },
+ "segundo_gancho": "La abuela con la cabeza de espuma («HAIR.»: duchas de 2 minutos)",
+ "escenas": [
+  {
+   "momento": "~25 %",
+   "que_se_ve": "Niño con «THE BILL» en la camiseta, barra SAVINGS casi llena"
+  },
+  {
+   "momento": "~50 %",
+   "que_se_ve": "Abuela con champú, «HAIR.»"
+  },
+  {
+   "momento": "~75 %",
+   "que_se_ve": "«THE BILL» otra vez"
+  },
+  {
+   "momento": "portada",
+   "que_se_ve": "«THE NEIGHBOR'S»: el aire acondicionado del vecino"
+  }
+ ],
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "cierre": {
+  "tipo": "giro (la factura más grande)",
+  "hace_bucle": "sin dato",
+  "cta": "«Comment BILL if your dad turns off every light too»"
+ },
+ "tipografia": {
+  "estilo": "palabra clave gigante con borde, 2 colores",
+  "animacion": "sin dato",
+  "subtitulos": "palabra clave gigante con borde, 2 colores"
+ },
+ "color_y_luz": "colores saturados, rayos de fondo",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "sonido": "sin dato",
+ "estilo_visual": "2D plano de personajes + HUD de barra",
+ "por_que_engancha": "Lo mismo que Stick POV (contador de ahorro que acaba en la factura más grande) pero en un canal de 14 suscriptores: r 100. El formato funciona solo, sin audiencia.",
+ "que_lo_hace_premium": "HUD de barra fijo arriba a la derecha",
+ "idea_para_ALIGN": "Igual que L5jcEuKlKHk: misión de ahorro con barra que se llena y giro final de factura. Confirma RADAR #5 en una cuenta diminuta.",
+ "mecanismo_humor": "escalada + giro",
+ "se_entiende_fuera": "sí",
+ "nota_calidad_visual_1_10": 6,
+ "nota_calidad_nota": "por la hoja de fotogramas",
+ "fecha_ficha": "2026-12-28"
+}
