@@ -165,13 +165,14 @@
   "alain": {
    "id": "2MReRxwHryPADP3eO7Va",
    "nombre": "Alain (ALIGN narrador) · clon instantáneo de su voz, 11 dic",
-   "nota": "Voz real de Alain De La Bastide (clon instantáneo, con su permiso), aprobada por Andrés el 11 dic. SIEMPRE esta voz cuando sale Alain, y con SU modelo (eleven_v4; si falla, eleven_multilingual_v2): voz.mjs lo coge de aquí y no hace caso del «modelo» del guion. Con eleven_v3 el clon pierde su acento y suena mexicano (W50-22, 11 dic): nunca v3 para Alain. No acelerar su audio con atempo: si el vídeo sale largo, se recorta el texto.",
+   "nota": "Voz real de Alain De La Bastide (clon instantáneo, con su permiso), aprobada por Andrés el 11 dic. SIEMPRE esta voz cuando sale Alain, y con SU modelo (eleven_v4; si falla, eleven_multilingual_v2): voz.mjs lo coge de aquí y no hace caso del «modelo» del guion. Con eleven_v3 el clon pierde su acento y suena mexicano (W50-22, 11 dic): nunca v3 para Alain. No acelerar su audio con atempo: si el vídeo sale largo, se recorta el texto. Forma de hablar elegida de oído por Andrés el 28 dic: de una tirada, estabilidad 0,35 y etiquetas de actuación.",
    "modelo": "eleven_v4",
    "respaldo": "eleven_multilingual_v2",
    "ajustes": {
-    "stability": 0.55,
+    "stability": 0.35,
     "similarity_boost": 0.95
-   }
+   },
+   "tirada": true
   }
  },
  "modelo": "eleven_v3",

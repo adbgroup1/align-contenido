@@ -49,7 +49,8 @@ Si el guion dice `REPARTO: narrador → alain`: en `guion.json`, `"reparto": { "
 pose `habla` (la boca sigue a la voz); para reaccionar, la pose que pida el guion. Puede compartir pantalla con
 cifras, gráficos o el estilo que toque: es un narrador, no un estilo.
 **Su voz, siempre la clonada y con su modelo** (`voz.mjs` coge `eleven_v4` de `voces.json`; no pongas `"modelo"` para él
-ni uses v3: suena mexicano). **No aceleres su audio con atempo:** si el vídeo pasa de 45 s, recorta el texto y
+ni uses v3: suena mexicano). Se graba **de una tirada** y sus etiquetas de actuación son obligatorias: si el guion no las trae,
+ponlas tú donde cambie la emoción. Si `voz.mjs` avisa de «TIRADA FALLIDA», repítelo una vez. **No aceleres su audio con atempo:** si el vídeo pasa de 45 s, recorta el texto y
 regenera la voz.
 
 ## Que la estructura se vea

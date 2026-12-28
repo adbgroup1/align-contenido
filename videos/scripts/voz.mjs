@@ -16,10 +16,13 @@
 //   Los nombres del reparto también pueden ser claves de "personajes" en voces.json (voces fijas de la serie).
 // ACTUACIÓN: con el modelo eleven_v3 el texto admite etiquetas entre corchetes ([laughs], [sarcastic], [sighs],
 //   [whispers], [excited]…). Se envían a ElevenLabs pero NO salen en los subtítulos. Con otro modelo se quitan.
+// DE UNA TIRADA (28 dic): un personaje con "tirada": true en voces.json (Alain) graba todas sus escenas seguidas, en una sola
+//   petición, y el audio se corta después por escenas en los silencios. Así la entonación fluye; escena a escena suena apagado.
+//   Sus mp3 no se suben al repo (público): se crea un .gitignore en la carpeta.
 // MODELO: "modelo" en guion.json → "modelo" en voces.json → ELEVENLABS_MODEL_ID → eleven_multilingual_v2.
 
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { exigir } from "./control.mjs";
 
@@ -195,6 +198,79 @@ const elevenlabs = async (texto, anterior, siguiente, voiceId = VOICE_ID, modelo
 };
 
 mkdirSync(dir, { recursive: true });
+
+const ffmpeg = (args) => {
+  try {
+    execFileSync("ffmpeg", args, { stdio: "pipe" });
+  } catch (err) {
+    if (err.code !== "ENOENT") throw err;
+    execFileSync("npx", ["remotion", "ffmpeg", ...args], { stdio: "pipe" });
+  }
+};
+
+// Etiquetas que suenan (una risa, un suspiro): si abren una escena, el corte va antes de ellas
+const SUENA = /^\s*(\[[^\]]*\]\s*)*\[[^\]]*(laugh|chuckl|giggl|sigh|gasp|scoff|exhal|inhal|snort|clear)/i;
+
+// Graba seguidas las escenas de un rol y las corta. Devuelve { índice de escena → { palabras, modelo } } o lanza un error.
+const grabarTirada = async (rol, indices) => {
+  const textos = indices.map((i) => guion.escenas[i].texto.trim());
+  const personaje = guion.escenas[indices[0]].personaje ?? "narrador";
+  if (!/\[[^\]]+\]/.test(textos.join(" "))) console.warn(`«${rol}» sin etiquetas de actuación: sonará más plano. Pon una cuando cambie la emoción.`);
+  let r;
+  let modelo;
+  for (const m of modelosDe(personaje)) {
+    try {
+      r = await elevenlabs(textos.join(" "), "", "", vozDe(personaje), m, ajustesDe(personaje));
+      modelo = m;
+      break;
+    } catch (err) {
+      console.warn(`${m} falló en la tirada de «${rol}» (${err.message.slice(0, 120)})`);
+    }
+  }
+  if (!r) throw new Error("ningún modelo ha respondido");
+  const cuantas = textos.map((x) => sinEtiquetas(x).split(" ").filter(Boolean).length);
+  const total = cuantas.reduce((a, b) => a + b, 0);
+  if (r.palabras?.length !== total) throw new Error(`tiempos de ${r.palabras?.length ?? 0} palabras y el texto tiene ${total}`);
+  const entera = join(dir, `_tirada-${rol}.mp3`);
+  writeFileSync(entera, r.audio);
+  const fin = duracion(entera);
+  let n = 0;
+  const grupos = cuantas.map((c) => r.palabras.slice(n, (n += c)));
+  const cortes = [0];
+  for (let k = 1; k < grupos.length; k++) {
+    const antes = grupos[k - 1].at(-1).fin;
+    const hueco = Math.max(0, grupos[k][0].inicio - antes);
+    cortes.push(SUENA.test(textos[k]) ? antes + Math.min(0.12, hueco / 2) : antes + hueco - Math.min(0.08, hueco / 2));
+  }
+  cortes.push(fin);
+  const out = {};
+  indices.forEach((i, k) => {
+    const [a, b] = [cortes[k], cortes[k + 1]];
+    ffmpeg(["-v", "error", "-y", "-i", entera, "-af", `atrim=${a.toFixed(3)}:${b.toFixed(3)},asetpts=PTS-STARTPTS`, "-b:a", "160k", join(dir, `${guion.escenas[i].id}.mp3`)]);
+    out[i] = { modelo, tiempos: `${r.tiempos}, de una tirada`, palabras: grupos[k].map((p) => ({ t: p.t, inicio: Math.max(0, p.inicio - a), fin: p.fin - a })) };
+  });
+  unlinkSync(entera);
+  return out;
+};
+
+const deTirada = {};
+if (!usarSay) {
+  const porRol = {};
+  guion.escenas.forEach((e, i) => {
+    const rol = rolDe(e.personaje);
+    if (rol && voces.personajes[rol].tirada) (porRol[rol] ??= []).push(i);
+  });
+  for (const [rol, indices] of Object.entries(porRol)) {
+    if (rol === "alain") writeFileSync(join(dir, ".gitignore"), "# Los audios de Alain no se suben al repo (público)\n*.mp3\n");
+    try {
+      Object.assign(deTirada, await grabarTirada(rol, indices));
+      console.log(`«${rol}»: ${indices.length} escenas grabadas de una tirada`);
+    } catch (err) {
+      console.warn(`TIRADA FALLIDA de «${rol}» (${err.message.slice(0, 160)}): va escena a escena. Apúntalo en «Nota del manager».`);
+    }
+  }
+}
+
 const escenas = [];
 for (const [i, e] of guion.escenas.entries()) {
   const archivo = `${e.id}.${usarSay ? "wav" : "mp3"}`;
@@ -210,6 +286,8 @@ for (const [i, e] of guion.escenas.entries()) {
     const reparto = ["narrador", ...Object.keys(guion.reparto ?? {}).filter((k) => k !== "narrador")];
     const vs = VOCES_SAY[Math.max(0, reparto.indexOf(personaje)) % VOCES_SAY.length];
     execFileSync("say", ["-v", vs, "-r", "195", "--file-format=WAVE", "--data-format=LEI16@44100", "-o", ruta, limpio]);
+  } else if (deTirada[i]) {
+    ({ palabras, tiempos, modelo: modeloUsado } = deTirada[i]);
   } else {
     let r;
     const modelos = modelosDe(personaje);

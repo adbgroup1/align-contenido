@@ -59,7 +59,8 @@ recompensa con el aviso legal.
 - **Personajes:** Alain o alguien creado para esta historia, que se entiende desde su primera frase. Nadie de otros vídeos.
 - **Empieza por lo que le pasa a alguien**; el concepto llega solo. El puente al dinero, antes del segundo 10.
 - **Cada escena se gana su sitio:** si se quita y se entiende igual, fuera.
-- **Etiquetas de actuación** (`[laughs]`, `[sarcastic]`, `[whispers]`, `[nervous]`…), una o dos por frase como mucho.
+- **Etiquetas de actuación** (`[laughs]`, `[sarcastic]`, `[whispers]`, `[nervous]`…), una o dos por frase como mucho. En Alain, una cada vez que
+  cambia la emoción (`GUIA.md`, «Voz, música y sonido»).
 - **Ritmo de voz:** unas 2,7 palabras por segundo; con Alain, 2,3.
 - **Alain, en unos 3 de cada 7:** `REPARTO: narrador → alain`, `alain` en «Quién» y su pose en «Animación / visual»
   (`POSE: idea`; lista en `videos/KIT.md`). Primera persona; explica y opina, nunca dice qué comprar.

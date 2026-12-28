@@ -188,9 +188,11 @@ salen de una casilla pendiente:
   **nunca dice qué comprar**.
   - **Siempre su voz clonada con su modelo** (`personajes.alain`: `eleven_v4`). **Nunca `eleven_v3`** (suena mexicano) y
     **nunca se acelera**: si sale largo, se recorta el texto. Habla más despacio: unas 2,3 palabras por segundo.
+  - **Cómo habla (elegido de oído por Andrés, 28 dic):** `voz.mjs` graba todas sus escenas de una tirada, con la voz más suelta, y
+    las corta después. El guion pone una etiqueta cada vez que cambia la emoción (`[mischievously]`, `[amused]`, `[curious]`,
+    `[laughs]`, `[conspiratorial]`, `[excited]`, `[warm]`…), y sus frases se leen seguidas como una sola historia.
   - Su cara solo con su voz, y su voz solo con su cara. Sus audios no se suben nunca al repo.
-- **En estudio (28 dic):** Andrés está comparando audios para que las voces suenen menos apagadas. Hasta que elija, no se cambian
-  los ajustes de `voces.json` ni el modelo.
+- **En estudio (28 dic):** la forma de hablar de las demás voces. Hasta que Andrés elija, no se cambian sus ajustes ni su modelo.
 - **Los demás:** voces neutras de `videos/voces.json` con `eleven_v3` y una o dos etiquetas de actuación por frase
   (`[laughs]`, `[sarcastic]`, `[sighs]`…). La del narrador la eligen los datos (H68).
 - **Música** con licencia de `videos/public/musica/LICENCIAS.md`; efectos de `videos/public/sfx/`. La voz se entiende
