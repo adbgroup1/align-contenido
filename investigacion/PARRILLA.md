@@ -1,83 +1,46 @@
-# Parrilla de temas · dom 27 dic 2026 (Director de temas)
+# Parrilla de temas · lun 28 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Decimoséptima parrilla, rehecha entera por el buzón del 26 dic («rehaz los huecos libres con casillas pendientes; cada
-encargo, con su mecanismo»). Solo encargos vivos: la parrilla larga hasta hoy está en
-`historico/PARRILLA-hasta-26-dic.md`. Del sáb 26 dic al sáb 2 ene todo está programado o aprobado (calendario de
-`EXPERIMENTOS.md`): los huecos libres son del **dom 3 al sáb 9 ene**. Todo en dólares o euros, nunca pesos.*
+*Decimoctava parrilla. Del lun 28 dic al jue 7 ene todo está programado, aprobado o en Producción (calendario de
+`EXPERIMENTOS.md`; Notion, 28 dic: W53-08, 09, 11 Aprobado; W53-10 y W53-13 Revisión manager OK). E-38 a E-42 ya los
+cogió Ideas (abajo, en «Encargados»). **Los huecos libres son del vie 8 al jue 14 ene**: es lo que tiene que llenar la
+tanda del mié 30. Todo en dólares o euros, nunca pesos.*
 
-**Casillas de Alain que cubre esta semana:** P/S (E-38), inflación y tipos (E-39), ETF (E-40), EBITDA (E-41) y
-vivienda (E-42): **5 de 7**. Fondos por dentro queda en la reserva (E-33). **Reparto:** 4 de inversión (E-38, 40, 41,
-42), 2 de macro y noticias (E-39, E-36) y 1 de vida con dinero (E-37). **Actualidad:** E-38, E-39 y E-40.
+**Casillas de Alain que cubre esta semana:** fondos por dentro (E-43), analizar una empresa concreta (E-44),
+productividad (E-45) y bonos (E-46): **4 de 7**, todas «Pendiente», «A medias» o «Rehacer». **Reparto:** 4 de inversión
+(E-43, 44, 46, 47), 2 de macro y noticias (E-36, E-45) y 1 de vida con dinero (E-37). **Actualidad:** E-36 (tregua
+comercial), E-44 (Netflix presenta resultados hacia el 20 ene), E-47 (Super Bowl, 14 feb).
 
-**Cambios de hoy:** E-38 a E-42 nuevos. E-35 (oro y bitcoin, balance) **retirado**: W52-04 (oro, vie 1) y W53-01
-(bitcoin, mié 30) salen esa misma semana y W53-07 ya usa «cajas»; sería el tercer vídeo del mismo asunto en 4 días.
-E-33 pasa a reserva (lo sustituye E-40, que cubre otra casilla con más mecanismo). E-37 sin «quincena».
-Investigación: WebFetch no llega a casi nada desde esta nube (morningstar.com y cryptobriefing.com sin resolver); los
-datos de abajo salen de los extractos de WebSearch, con su enlace: el guion vuelve a comprobar la cifra que use.
+**Cambios de hoy:** E-43 a E-47 nuevos. **E-33 retirado** (la entrada de Anthropic al Nasdaq-100 caduca el 10 ene y W53-09
+ya habla de IA y salidas a bolsa): su casilla pasa a E-43, sin Anthropic. E-39 (tipos) a reserva: su hueco del lun 4 lo
+ocupa W53-11 y W53-12 fue devuelto con 8,0. Investigación: solo WebSearch (extractos); el guion vuelve a comprobar cada
+cifra que use en la fuente enlazada.
 
 ## Esta semana
 
-### Dom 3 ene
-- **E-38 · Vende 13.000 millones al año, pierde 38.000… y vale 852.000: ¿cuánto pagarías tú por un negocio así? (el P/S)** · `P1` · inversión: sí · caduca: 31 ene (la salida a bolsa de 2027 es la noticia; la idea no caduca) · candidato para Alain · **casilla P/S** · nuevo el 27 dic
-  - **Por qué ahora:** 2026 fue el año de las salidas a bolsa gigantes (SpaceX en junio, la mayor de la historia; ella
-    y Anthropic fueron el 88 % de las de más de 1.000 M$ en EE. UU., según Morningstar citado por
-    [Fast Company](https://fastcompany.com/91663110/openai-kalshi-stripe-stock-listings-could-top-2027-ipo-news)), y la
-    gran candidata de 2027 es OpenAI. Al empezar el año, todos los balances la nombran.
-  - **Puente al dinero:** el P/S (precio entre ventas) dice cuántos años de **ventas** —no de ganancias— pagas al comprar
-    una empresa entera. Cuando no hay ganancias, el PER no sirve y todo el mundo mira esto. Cuanto más alto, más futuro
-    está pagando ya el precio.
-  - **Dato:** OpenAI, ingresos 2025 ≈ **13.070 M$** y pérdida neta 2025 ≈ **38.500 M$** (documentos filtrados, según
-    [Xataka](https://www.xataka.com/robotica-e-ia/openai-perdio-38-500-millones-dolares-2025-casi-ocho-veces-que-2024-asi-saldra-a-bolsa)
-    y [elDiario.es](https://www.eldiario.es/tecnologia/openai-perdio-34-000-millones-euros-2025_1_13309102.html));
-    valoración de su última ronda, **852.000 M$** ([OpenAI](https://openai.com/es-ES/index/accelerating-the-next-phase-ai/)):
-    ≈ **65 veces** sus ventas de 2025. Comparación: SpaceX salió a bolsa el 12 jun 2026 a ≈ **94 veces** sus ventas de
-    2025 (18.700 M$; [Crunchbase News](https://news.crunchbase.com/public/spacex-record-breaking-ipo-spcx/),
-    [NPR](https://www.npr.org/2026/06/12/nx-s1-5855004/stock-ai-spacex-ipo-elon-musk)). Todo «según…», con su fecha.
-    Valoración de salida a bolsa de 2027: **sin dato** (solo rumores: no se usa).
-  - **Ángulo:** un puesto de limonada que vende 1.000 $ al año y pierde dinero: «¿cuánto pagarías por él?» (el que mira
-    elige: 2.000, 10.000 o 65.000). Quien dice 65.000 está pagando lo que el mercado paga por la empresa más famosa de la
-    IA. Remate: un P/S alto no dice «está cara», dice «el precio ya cuenta con que esto va a ser enorme».
-  - **Mecanismo:** **elegir o calcular** (¿cuánto pagarías?), con la **cifra gigante de algo que todos conocen** como
-    revelación. Patrón: «1.000 dólares para todos» 1.405 y Marvel 1.628; fuera, H95 («Vende muchísimo y no gana nada:
-    ¿cuánto pagarías?»).
-  - **Cuidado legal:** ni «está cara» ni «está barata», ni «compra cuando salga»; OpenAI aún no cotiza: nada de
-    «invierte en la salida». Concepto + cifras públicas con fecha + «esto no es una recomendación de inversión».
-    Sin logotipos ni caras. **Conflicto de interés:** este sistema funciona con Claude (Anthropic, competidor): hechos
-    de prensa, sin elogio ni crítica. No es el gancho de W53-04 (Tesla–SpaceX, «cuánto vale una empresa»): aquí manda el
-    P/S y la elección del que mira.
+### Vie 8 ene
+- **E-36 · Un arancel del 145 % no lo paga China: ¿quién pone el dinero de verdad?** · `P2` · inversión: no (macro; puente a bolsa) · caduca: 15 ene (el ancla; la idea no caduca) · nuevo el 25 dic
+  - **Por qué ahora:** el 23 dic EE. UU. y China prorrogaron hasta el **10 de julio de 2027** la tregua comercial que
+    vencía en enero; en lo peor de la guerra comercial los aranceles de represalia llegaron al **145 %**
+    (EFE vía [Prensa Libre](https://www.prensalibre.com/ahora/internacional/estados-unidos-y-china-acuerdan-seis-meses-de-tregua-comercial/);
+    [Univision](https://www.univision.com/noticias/politica/la-administracion-trump-afirma-que-estados-unidos-y-china-han-acordado-extender-su-tregua-comercial-por-6-meses);
+    confirmado el 24 dic por [DF](https://www.df.cl/primer-click/el-mercado-busca-el-rally-navideno-tras-buenas-noticias-de-eeuu-y-china)).
+  - **Puente al dinero:** un arancel es un impuesto que paga **quien importa** al cruzar la aduana, y casi siempre acaba
+    en el precio que pagas tú; por eso una tregua mueve la bolsa y lo que cuestan teléfonos, juguetes o piezas de auto,
+    vivas donde vivas.
+  - **Dato:** 145 % y 10 jul 2027 (EFE, 23 dic 2026). Cuánto subieron los precios por los aranceles: **sin dato**; el
+    guion usa un ejemplo redondo **marcado como ejemplo** («un juguete de 10 dólares…»).
+  - **Ángulo:** La Calcu (H57) o HUD: «un juguete de 10 dólares sale de China; en la aduana le ponen el 145 %: ¿quién pone
+    los 14,50?». Tres sospechosos (la fábrica, la tienda, tú): el que mira apuesta y la cuenta acaba en su carrito.
+  - **Mecanismo:** **el que mira elige o calcula, y se equivoca** (casi todos dicen «la fábrica china»).
+  - **Cuidado legal:** política solo como hechos publicados, sin opinar de gobiernos ni personas; nada de «compra
+    acciones de… por la tregua»; ninguna predicción de precios. No es «dato suelto de precios» (fórmula bloqueada): hay
+    elección y un giro.
 
-### Lun 4 ene
-- **E-39 · La Fed y el BCE subieron los tipos en diciembre: a Lucía le sube la hipoteca 87 € al mes y a Marco le pagan más por su ahorro** · `P2` · inversión: no (macro, actualidad) · caduca: 31 ene (primeras revisiones de enero) · **casilla inflación, tipos y productividad** · nuevo el 27 dic
-  - **Por qué ahora:** la Fed subió el 9 dic a **4,00–4,25 %**, segunda subida en tres meses, y sus proyecciones apuntan
-    a más en 2027 ([La República](https://www.larepublica.co/globoeconomia/fed-ajusta-la-tasa-de-interes-en-25-pbs-y-cerrara-2026-en-rango-4-4-25-4543383);
-    [Central Banking](https://www.centralbanking.com/es-la/central-banks/monetary-policy/monetary-policy-decisions/7978186/fed-delivers-25bp-hike-at-final-meeting-of-2026)).
-    El BCE subió el 17 dic el tipo de depósito del **2,50 % al 2,75 %** ([Finect](https://finect.com/usuario/davidcarmona/articulos/reunion-bce-diciembre-2026-tipos-de-interes);
-    [investingLive](https://investinglive.com/es/bancos-centrales/el-bce-sube-los-tipos-de-interes-clave-en-25-pb-en-la-reunion-de-politica-monetaria-de-diciembre-como-se-esperaba/)).
-    Los dos, por la inflación (la OCDE habla de un choque energético que «erosiona» la resistencia,
-    [crhoy, dic 2026](https://crhoy.com/economia/ocde-sube-a-32-prevision-del-crecimiento-mundial/)).
-  - **Puente al dinero:** el tipo de interés es la pieza del tablero que arrastra a todas las demás: lo que pagas por lo
-    que debes, lo que cobras por lo que ahorras y lo que vale la bolsa. La misma noticia es mala para uno y buena para
-    otro, según de qué lado del tablero estés.
-  - **Dato:** el euríbor (el índice de las hipotecas variables en euros) cierra diciembre con una media de **3,339 %**;
-    para una hipoteca media de **150.000 € a 25 años**, la cuota sube **≈ 86,76 € al mes** en la revisión de enero
-    ([euribor.com.es, 18 dic 2026](https://www.euribor.com.es/2026/12/18/el-euribor-encarece-86-euros-al-mes-las-hipotecas-de-enero/)).
-    Lo que cobra Marco por su ahorro: **sin dato** de un producto concreto (no se nombra ninguno): el guion usa un ejemplo
-    redondo marcado «Ejemplo hipotético».
-  - **Ángulo:** la misma notificación en dos teléfonos («El banco central sube los tipos»): Lucía resopla, Marco sonríe.
-    Un tablero con tres fichas (hipoteca, ahorro, bolsa) que se mueven cuando cae la pieza grande. Pregunta final:
-    «¿tú de qué lado del tablero estás?».
-  - **Mecanismo:** **dos personas, la misma situación, dos finales** (Ana y Pablo 1.209; dos hermanas 1.242). Evita la
-    fórmula bloqueada «dato suelto de tasas» (botón de la Fed 179) porque la cifra le pasa a alguien y obliga a elegir
-    lado.
-  - **Cuidado legal:** sin bancos ni productos con nombre; nada de «es buen momento para…»; ninguna predicción de
-    tipos. En euros (la historia del euríbor pasa en Europa) y una sola moneda; la Fed solo como «el banco central de
-    EE. UU. también subió», sin mezclar dólares. Política solo como hechos.
-
-### Mar 5 ene
+### Sáb 9 ene
 - **E-37 · El propósito número 1 de cada año es «ahorrar»… y el que lo cumple no tiene más fuerza de voluntad** · `P4` · inversión: no (vida con dinero; puente a «págate primero») · caduca: 20 ene (temporada de propósitos; la idea no caduca) · candidato para Alain · nuevo el 26 dic
-  - **Por qué ahora:** primera semana de 2027, cuando los propósitos se empiezan a caer. Según los estudios del psicólogo
+  - **Por qué ahora:** segunda semana de 2027, cuando los propósitos se empiezan a caer. Según los estudios del psicólogo
     John Norcross, ≈ **40 %** sigue con su propósito a los 6 meses y ≈ **19 %** a los 2 años
     ([CORDIS, Comisión Europea](https://cordis.europa.eu/article/id/442773-trending-science-what-does-science-say-about-all-the-failed-new-year-s-resolutions/es)).
   - **Puente al dinero:** el ahorro que dura no depende de acordarte cada mes: sale solo el día que cobras (transferencia
@@ -92,122 +55,147 @@ datos de abajo salen de los extractos de WebSearch, con su enlace: el guion vuel
   - **Mecanismo:** **personaje reconocible con un conflicto de dinero** en la primera frase (Alain u otro de la serie;
     la que organiza, 1.853), con progreso visible (los cinco eneros).
   - **Cuidado legal:** sin bancos, apps ni cuentas con nombre; no prometer cuánto se acumula; no decir dónde invertir lo
-    ahorrado. Nada de «quincena»: «el día que cobras». **No pegarlo a W53-05** (propósito de pagar la Navidad, sáb 2 si
-    sale): ese es de deudas, este de ahorro.
+    ahorrado. Nada de «quincena»: «el día que cobras». W53-05 (sáb 2, si sale) es de deudas; este, de ahorro, una
+    semana después.
 
-### Mié 6 ene
-- **E-40 · En 2026, una acción subió 716 % y otra perdió el 63 %: ¿cuál habrías elegido tú? (qué es un ETF)** · `P1` · inversión: sí · caduca: 15 ene (balance del año; la idea no caduca) · candidato para Alain · **casilla ETF** · nuevo el 27 dic
-  - **Por qué ahora:** primera semana del año, todos los medios publican las mejores y peores acciones de 2026.
-  - **Puente al dinero:** un ETF que copia un índice es la cesta entera de fruta: no necesitas acertar cuál será la
-    mejor, y tampoco te toca entera la peor. Casi la mitad de las acciones lo hizo mejor que la cesta… y la otra mitad,
-    peor: ¿sabías de qué mitad iba a ser la tuya?
-  - **Dato:** S&P 500 ≈ **+6,7 %** en 2026 hasta el 18 dic; **17** empresas del índice suben un 100 % o más y **10** han
-    perdido al menos la mitad; la que más sube, ≈ **+716 %** hasta el 18 dic
-    ([SimianX](https://www.simianx.ai/es/stories/best-worst-performing-sp-500-stocks-2026)); hasta el 22 dic, la mejor
-    ≈ +745 % y la peor ≈ **−63 %** ([Inc.](https://inc.com/phil-rosen/stock-market-outlook-sp-500-moderna-745-percent/91459412));
-    el 47,3 % de las acciones bate al índice en el año
-    ([Finect](https://www.finect.com/usuario/avillanuevae/articulos/algo-esta-cambiando-en-el-sp-500-en-2026-casi-la-mitad-de-sus-empresas-ya-baten-al-indice)).
-    Si el guion se escribe después del 31 dic, Investigación busca el cierre del año con fuente; si no, «hasta el 22 de
-    diciembre».
-  - **Ángulo:** enero de 2026, 500 frutas en un frutero y los ojos vendados: «coge una». Un contador muestra lo que le
-    pasó a cada mano (+716 %, −63 %, la mayoría en medio); la última mano coge la cesta entera: +6,7 %, aburrida y sin
-    sustos. Pregunta final: «¿qué habrías cogido tú en enero?».
-  - **Mecanismo:** **el que mira elige, y se equivoca** («1.000 dólares para todos» 1.405; «bajó 50 %, subió 50 %», 658).
-    Fuera: H62 (inversión con enganche contada con una elección).
-  - **Cuidado legal:** las empresas solo como hecho («la que más subió»; si se nombran, con fuente y fecha, sin logotipos
-    ni «la próxima Moderna»); ningún ETF, fondo, gestora ni ticker con nombre; lo pasado con fecha y «no garantiza nada»;
-    sin prometer que la cesta gana siempre (en 2026 casi la mitad la batió). No va pegado a E-38.
+### Dom 10 ene
+- **E-43 · De cada 100 dólares que metes en un fondo del S&P 500, ¿cuántos van a solo 10 empresas? (qué hay dentro de un fondo)** · `P1` · inversión: sí · caduca: no · candidato para Alain · **casilla fondos por dentro** · nuevo el 28 dic
+  - **Por qué ahora:** la concentración de los índices en las grandes tecnológicas es uno de los temas del balance de
+    2026 ([Motley Fool, 13 oct 2026](https://www.fool.com/investing/2026/10/13/tech-stocks-are-crushing-the-market-adding-risk/)):
+    «compré 500 empresas» no significa lo que la gente cree.
+  - **Puente al dinero:** un fondo indexado no reparte tu dinero a partes iguales: lo reparte según lo que vale cada
+    empresa. Saber qué hay dentro de la caja es saber de qué depende tu dinero.
+  - **Dato:** las 10 mayores pesan ≈ **36–37 %** del índice (36,00 % según las posiciones de un fondo que lo copia al
+    9 dic, [InsiderFinance](https://www.insiderfinance.io/sp-500-companies); 36,9 % hacia el 21 dic,
+    [aktiencheck](https://aktiencheck.de/en/artikel/sp-500-zusammensetzung)); 39,1 % al 30 sep con 503 empresas, según
+    S&P Dow Jones Indices (citado en las mismas búsquedas; el guion comprueba). La mayor, ≈ **8 %** por sí sola. Usar
+    «unos 37 de cada 100» con fecha; si el guion se escribe en enero, Investigación busca el dato del cierre de 2026.
+  - **Ángulo:** abrir la caja: 100 billetes de un dólar y 500 casillas. «¿Cuántos van a las 10 más grandes? ¿2, 10 o
+    37?» (si fueran iguales, serían 2). El que mira dice 2 o 10; caen 37 billetes en 10 casillas y los otros 63 se
+    reparten entre 493. Remate: no es bueno ni malo, es **saber qué compraste**.
+  - **Mecanismo:** **el que mira elige o calcula, y se equivoca** («1.000 dólares para todos» 1.405; W52-08 «¿0,5 % o
+    10.000 $?» 1.464, H75 ESCALAR), con progreso visible (los billetes cayendo).
+  - **Cuidado legal:** ningún fondo, gestora ni ticker con nombre; las empresas, solo si se nombran como hecho y sin
+    logotipos; ni «es peligroso» ni «está bien diversificado» como consejo; concepto y «esto no es una recomendación de
+    inversión». No va pegado a W53-11 (ETF, lun 4): seis días de separación y otra pregunta (no «¿qué fruta coges?»,
+    sino «¿qué hay dentro de la cesta?»).
 
-### Jue 7 ene
-- **E-41 · El restaurante que factura un millón al año… y cierra: el EBITDA y lo que no cuenta** · `P1` · inversión: sí · caduca: no · **casilla EBITDA** · nuevo el 27 dic
-  - **Por qué ahora:** no es noticia: es la casilla de Alain sin cubrir que H95 marca con fórmula probada («El
-    restaurante que factura 1 millón al mes y cierra», RADAR #1). Ancla real opcional: WeWork, que en 2019 presentó a la
-    bolsa su propio «EBITDA ajustado por comunidad», llegó a valorarse en 47.000 M$, perdió 2.160 M$ en los nueve primeros
-    meses de 2019 y retiró la salida a bolsa
-    ([Axios, 13 nov 2019](https://www.axios.com/2019/11/13/wework-125-billion-net-loss-q3);
-    [CBS News](https://www.cbsnews.com/newyork/news/wework-suspends-ipo)).
-  - **Puente al dinero:** el EBITDA es lo que gana un negocio **antes** de restar los intereses de sus deudas, los
-    impuestos y el desgaste de lo que compró (los hornos, el local). Sirve para comparar negocios, pero un negocio puede
-    tener un EBITDA precioso y no dejar ni un dólar. Si alguien te enseña solo esa cifra, pregunta por las otras.
-  - **Dato:** el restaurante, **Ejemplo hipotético** en pantalla, con cifras redondas en dólares; las de WeWork, las de
-    arriba, «según…» y con fecha. El resto: sin dato.
-  - **Ángulo:** el dueño presume en la cena: «¡un millón de ventas, 200.000 de EBITDA!». Cascada de cifras que van
-    cayendo (intereses del préstamo, el horno que hay que cambiar, impuestos) hasta el número en rojo; el cartel de «Se
-    traspasa» al final. Pregunta: «¿cuál de esas cifras te habría enseñado a ti?».
-  - **Mecanismo:** **personaje reconocible con un conflicto de dinero** en la primera frase, con progreso visible (la
-    cascada que baja). Fuera: H95, «persona que se equivoca en el s 0 + una sola decisión» (Dinero en 60 s, 19 de 19).
-  - **Cuidado legal:** WeWork solo con hechos publicados y su fecha, sin burlas ni nombres de personas; ninguna empresa
-    actual como «la que engaña con el EBITDA». Concepto, no recomendación.
+### Lun 11 ene
+- **E-44 · Disney tiene Marvel, Star Wars y sus parques… y Netflix vale más: ¿cómo puede ser?** · `P3` · inversión: sí (cómo gana dinero un negocio) · caduca: 20 ene (Netflix presenta sus resultados de 2026 hacia esa fecha; la idea no caduca) · **casilla analizar una empresa concreta** · nuevo el 28 dic
+  - **Por qué ahora:** a 10 dic, Netflix valía en bolsa ≈ **246.000 M$** y Disney ≈ **226.000 M$**
+    ([TIKR, 11 dic 2026](https://www.tikr.com/es/blog/netflix-vs-disney-market-cap-gap-valuation);
+    [Bloomberg Línea](https://bloomberglinea.com/estilo-de-vida/netflix-supera-a-disney-y-lidera-el-top-10-de-las-companias-de-entretenimiento-mas-valiosas-del-mundo/)),
+    y Netflix da sus cuentas del año en la tercera semana de enero.
+  - **Puente al dinero:** cuando compras una acción no compras personajes famosos, compras **cómo entra el dinero**: un
+    cobro que se repite cada mes a cientos de millones de personas vale para el mercado más que taquillas que hay que
+    volver a ganar con cada película.
+  - **Dato:** Netflix superó **325 millones** de suscriptores al cierre de 2025 y prevé ingresos de **50.700–51.700 M$**
+    en 2026 ([La República](https://www.larepublica.co/globoeconomia/netflix-supera-las-estimaciones-de-ingresos-y-alcanza-los-325-millones-de-suscriptores-4308775);
+    [Valora Analitik](https://www.valoraanalitik.com/ganancias-de-netflix-crecieron-26-en-2025/)). Ingreso medio por
+    suscriptor oficial: **sin dato** (≈ 12 $ al mes es una cuenta propia: solo como «más o menos», marcada así, o no se
+    usa). Capitalización: la de TIKR al 10 dic, «según…», con fecha; si cambia mucho, Investigación busca la del día.
+  - **Ángulo:** dos cofres en la mesa: uno con castillos, superhéroes y naves; otro con una sola cosa, un recibo que
+    llega el día 1 de cada mes. «¿Cuál vale más?». Casi todos eligen el de los castillos. Remate: «el mercado no paga
+    por lo que tienes; paga por lo seguro que es lo que vas a cobrar».
+  - **Mecanismo:** **el que mira elige, y se equivoca**, con la **cifra gigante de algo que todos conocen** (Marvel 1.628:
+    aquí, Marvel pierde). Patrón: RADAR «cifra contra cifra» y H84.
+  - **Cuidado legal:** solo hechos publicados con fecha; **nunca logotipos, personajes ni imágenes de Disney o Netflix**
+    (se dibujan cofres y objetos genéricos); ni «Netflix está cara» ni «Disney está barata»; «esto no es una
+    recomendación de inversión». **Saturación:** valorar empresas lleva 3 en los 15 (PER, P/S, EBITDA); este encargo es
+    de **modelo de negocio** (suscripción contra taquilla), sin PER, P/S ni EBITDA, y va 5 días después de W53-13. Si
+    Ideas solo encuentra el ángulo «múltiplo», que coja otro encargo.
 
-### Vie 8 ene
-- **E-36 · Un arancel del 145 % no lo paga China: ¿quién pone el dinero de verdad?** · `P2` · inversión: no (macro; puente a bolsa) · caduca: 15 ene (el ancla; la idea no caduca) · nuevo el 25 dic
-  - **Por qué ahora:** el 23 dic EE. UU. y China prorrogaron hasta el **10 de julio de 2027** la tregua comercial que
-    vencía en enero; en lo peor de la guerra comercial los aranceles de represalia llegaron al **145 %**
-    (EFE vía [Prensa Libre](https://www.prensalibre.com/ahora/internacional/estados-unidos-y-china-acuerdan-seis-meses-de-tregua-comercial/);
-    [Univision](https://www.univision.com/noticias/politica/la-administracion-trump-afirma-que-estados-unidos-y-china-han-acordado-extender-su-tregua-comercial-por-6-meses)).
-  - **Puente al dinero:** un arancel es un impuesto que paga **quien importa** al cruzar la aduana, y casi siempre acaba
-    en el precio que pagas tú; por eso una tregua mueve la bolsa y lo que cuestan teléfonos, juguetes o piezas de auto,
-    vivas donde vivas.
-  - **Dato:** 145 % y 10 jul 2027 (EFE, 23 dic 2026). Cuánto subieron los precios por los aranceles: **sin dato**; el
-    guion usa un ejemplo redondo **marcado como ejemplo** («un juguete de 10 dólares…»).
-  - **Ángulo:** La Calcu (H57) o HUD: «un juguete de 10 dólares sale de China; en la aduana le ponen el 145 %: ¿quién pone
-    los 14,50?». Tres sospechosos (la fábrica, la tienda, tú): el que mira apuesta y la cuenta acaba en su carrito.
-  - **Mecanismo:** **el que mira elige o calcula, y se equivoca** (casi todos dicen «la fábrica china»).
-  - **Cuidado legal:** política solo como hechos publicados, sin opinar de gobiernos ni personas; nada de «compra
-    acciones de… por la tregua»; ninguna predicción de precios. No es «dato suelto de precios» (fórmula bloqueada): hay
-    elección y un giro.
+### Mar 12 ene
+- **E-45 · La IA ya le ahorra 3 horas a la semana a quien la usa cada día… ¿por qué no ha subido su sueldo?** · `P2` · inversión: no (macro: productividad) · caduca: no · **casilla inflación, tipos y productividad (productividad)** · nuevo el 28 dic
+  - **Por qué ahora:** la IA en el trabajo es el tema del año. Un estudio del **BCE** cuenta que quien usa IA a diario
+    ahorra **unas 3 horas por semana**, y que el uso diario en la zona euro pasó del **26 % en 2024 al 52 % en 2026**
+    ([Récord, 29 ago 2026](https://www.record.com.mx/historia/la-ia-hara-que-trabajemos-menos-empleados-ya-ahorran-hasta-3-horas-por-semana-2026082920184593568)).
+    Pero un trabajo de la Universidad de Chicago con ≈ 25.000 trabajadores daneses **no encontró cambios** en ingresos
+    ni horas ([TechRadar](https://global.techradar.com/es-mx/pro/la-ia-generativa-no-esta-reduciendo-los-salarios-ni-reemplazando-a-los-trabajadores-ni-ahorrando-tiempo-afirman-los-economistas)).
+  - **Puente al dinero:** la productividad es lo que produce una hora de trabajo, y a la larga es lo único que sube los
+    sueldos de verdad (más que la inflación). Pero el tiempo ahorrado solo vale dinero si se convierte en algo más: el
+    propio BCE dice que el efecto aparece solo cuando ese tiempo se usa en producir.
+  - **Dato:** los de arriba, «según…» con fecha. El sueldo de los personajes: **Ejemplo hipotético**, en dólares.
+  - **Ángulo:** dos compañeros con la misma IA y las mismas 3 horas libres a la semana (156 al año, una cuenta que se
+    ve): uno las usa para hacer más del mismo trabajo y nadie se entera; el otro aprende algo que su empresa paga
+    mejor. Contador de horas lado a lado. Pregunta: «¿tus 3 horas, a dónde se van?».
+  - **Mecanismo:** **dos personas, la misma situación, dos finales** (Ana y Pablo 1.209; dos hermanas 1.242). No es
+    «concepto explicado» (bloqueado): hay personas y una decisión.
+  - **Cuidado legal:** sin herramientas ni empresas de IA con nombre (conflicto de interés: el sistema funciona con
+    Claude); no prometer subidas de sueldo; los estudios con su fuente y como «según…»; sin «te van a quitar el trabajo».
 
-### Sáb 9 ene
-- **E-42 · Dos amigos, la misma casa: uno compra y el otro alquila e invierte la diferencia. ¿Quién tiene más a los 10 años?** · `P1` · inversión: sí · caduca: no · candidato para Alain · **casilla vivienda** · nuevo el 27 dic
-  - **Por qué ahora:** enero es el mes de los planes grandes («este año me compro casa»), y es H96 de Investigación:
-    9 cuentas en 30 días con este formato, una con 570.000 vistas.
-  - **Puente al dinero:** comprar no es solo la cuota contra el alquiler: hay una entrada y unos gastos que dejan de
-    estar invertidos, y unos gastos de dueño que el inquilino no paga. Quién gana depende sobre todo de cuántos años te
-    quedes y de lo que hagas con la diferencia.
-  - **Dato:** comprar con hipoteca exige de ahorro previo, entre entrada y gastos, en torno al **30 % del precio**
-    (en España, según [HelpMyCash](https://www.helpmycash.com/hipotecas/comprar-o-alquilar/); idealista cifra 51.410 € de
-    media para un piso de dos dormitorios). Las cuentas de los dos amigos: **Ejemplo hipotético** en pantalla, en dólares
-    o en euros (una sola moneda), con rentabilidad realista y marcada como hipotética.
-  - **Ángulo:** HUD con los dos saldos creciendo lado a lado; a los 5 años gana el que alquila, a los 15 el que compró (o
-    al revés, según las cifras de ejemplo): el giro honesto es que **depende de los años**. Cierre: «¿tú qué firmarías?».
-  - **Mecanismo:** **dos personas, la misma situación, dos finales** (Ana y Pablo 1.209; dos hermanas 1.242). H96.
-  - **Cuidado legal:** ni «comprar es tirar el dinero» ni «alquilar es tirar el dinero»; sin bancos, hipotecas ni
-    inmobiliarias con nombre; nada de «invierte la diferencia en X». No pegarlo a E-39 (hipoteca variable): van separados
-    por 4 días.
+### Mié 13 ene
+- **E-46 · Dos bonos en la mesa: uno paga 5 % y el otro 12 %. ¿Cuál compras?** · `P1` · inversión: sí · caduca: no · candidato para Alain · **casilla bonos (rehacer W52-11)** · nuevo el 28 dic
+  - **Por qué ahora:** en 2026 el bono a 10 años de EE. UU. volvió a pagar en torno al **5 %**, con un máximo de
+    **5,041 %** en septiembre, el más alto desde julio de 2007 (Reuters, vía
+    [GBM](https://gbm.com/media/noticia/rendimiento-bono-tesoro-eeuu-a-10-anos-toca-maximo-de-19-anos-a-la-espera-de-decision-de-la-fed/);
+    [Bloomberg Línea](https://www.bloomberglinea.com/mercados/los-bonos-de-eeuu-ya-pagan-5-que-esta-pasando-y-que-significa-para-los-inversionistas/)).
+    Si el guion lo usa, Investigación busca el dato del día.
+  - **Puente al dinero:** un bono es un préstamo que haces tú. Lo que te paga no es un regalo: es el precio del riesgo de
+    que no te devuelvan. Cuanto más paga, más miedo da quien lo pide.
+  - **Dato:** el 5 % (bono de EE. UU., con fecha y fuente). El bono del 12 %: **Ejemplo hipotético** de una empresa
+    inventada muy endeudada, sin nombre real. Ninguna cifra de impagos sin fuente.
+  - **Ángulo:** Alain pone dos sobres en la mesa: «presta 1.000 $ al gobierno de EE. UU. por 5 % al año, o a la empresa
+    del vecino por 12 %». El que mira elige el 12 %. Se abre el sobre del año 3: la empresa no paga. Remate: «el
+    interés alto no es un premio, es una advertencia».
+  - **Mecanismo:** **el que mira elige, y se equivoca** (H75 ESCALAR: «¿0,5 % o 10.000 $?» 1.464). Evita el error de
+    W52-11 («Japón tardó 31 años», devuelto): nada de historia de un país; una decisión en la mesa.
+  - **Cuidado legal:** ni «compra bonos del Tesoro» ni «son seguros»: «el riesgo es menor, no cero»; ningún fondo ni
+    producto con nombre; lo pasado, con fecha; rentabilidades como ejemplo. No pegarlo a E-43 (dos días después; otro
+    instrumento).
+
+### Jue 14 ene
+- **E-47 · 30 segundos de anuncio en el Super Bowl cuestan ~10 millones de dólares: ¿cuánto tiene que vender una marca para recuperarlos?** · `P3` · inversión: sí (cómo gana dinero un negocio) · caduca: 14 feb (Super Bowl LXI) · nuevo el 28 dic
+  - **Por qué ahora:** el Super Bowl LXI es el **14 de febrero de 2027** y la cadena que lo emite ya vendió todos sus
+    espacios ([Bloomberg Línea](https://www.bloomberglinea.com/linea-deportiva/super-bowl-2027-disney-confirma-que-ya-vendio-todos-sus-espacios-comerciales-para-el-evento/));
+    pedía **10 M$** por 30 segundos ([WDWNT, abr 2026](https://wdwnt.com/2026/04/advertisers-push-back-on-disney-seeking-10-million-for-30-second-super-bowl-commercial/));
+    en 2026 el promedio fue de unos **8 M$** ([CNN Chile](https://www.cnnchile.com/mundo/publicidad-super-bowl-8-millones-dolares-30-segundos/)).
+    Precio final de 2027: **sin dato oficial** («se pedían 10 millones»).
+  - **Puente al dinero:** una marca no gasta 10 millones por capricho: hace una cuenta de cuánto tiene que vender para
+    recuperarlos. Es la misma cuenta que hace cualquier negocio con cualquier gasto: cuánto margen deja cada venta.
+  - **Dato:** 10 M$ / 30 s ≈ **333.000 $ por segundo** (cuenta propia sobre la cifra pedida). El margen por producto:
+    **Ejemplo hipotético** (p. ej., «una bebida que deja 0,50 $»).
+  - **Ángulo:** La Calcu: «10 millones por 30 segundos. Si cada lata te deja 50 centavos, ¿cuántas latas tienes que
+    vender?». El que mira apuesta; el contador sube hasta **20 millones de latas**. Giro: y eso, solo para quedar igual.
+  - **Mecanismo:** **cifra gigante de algo que todos conocen** contra otra que la hace parecer una locura + **el que
+    mira calcula** (H57 La Calcu, 1.572 · 1.405 · 1.310; como mucho 2 en 7 días).
+  - **Cuidado legal:** ninguna marca, equipo, liga ni logotipo (ni el de la NFL ni el de la cadena: «el partido más visto
+    de EE. UU.»); sin jugadores ni cantantes del medio tiempo; la cifra, «se pedían» con fuente y fecha.
 
 ## Reserva (3)
-- **E-33 · Los fondos indexados no eligieron comprar Anthropic: estaban obligados. Qué hay dentro de un fondo** · `P1` · inversión: sí · caduca: 10 ene · **casilla fondos por dentro** · a reserva el 27 dic
-  - Anthropic entró en el Nasdaq-100 el lun 21 dic; JPMorgan estimó ≈ 12.700 M$ de compras de los fondos que copian el
-    índice, y la acción cayó ≈ 10 % ese día ([Diario Bitcoin](https://www.diariobitcoin.com/mercados/anthropic-entrara-al-nasdaq-100-y-podria-atraer-mas-de-usd-12-000-millones/);
-    [Yahoo Finanzas](https://es-us.finanzas.yahoo.com/noticias/anthropic-cae-ma-s-8-170700540.html)). Ángulo: «de cada
-    100 dólares de tu fondo, ¿a dónde va cada uno?» y el portero que deja pasar al nuevo. Mecanismo: cifra gigante
-    (miles de millones que nadie decidió) + elegir. Conflicto de interés (Claude): solo hechos. **No el mismo ni el día
-    siguiente que E-40.** Pasada la fecha, se rehace como «fondos por dentro» sin Anthropic.
+- **E-39 · Tipos: Lucía y Marco, la misma noticia, dos finales** · `P2` · caduca: 31 ene · casilla inflación y tipos ·
+  a reserva el 28 dic. W53-12 fue **devuelto con 8,0** (cartera). Si un hueco del 8 al 14 queda libre, se rehace con
+  el euríbor de enero en euros y una sola moneda (datos y cuidado legal, en `historico/PARRILLA-hasta-26-dic.md` y en
+  la parrilla del 27 dic, en git).
 - **E-7 · La FIFA ingresó 15.000 millones con el Mundial 2026: el que más ganó no jugó** · `P3` · inversión: no · caduca: no
   - Ingresos ≈ 15.000 M$ frente a 11.000 M$ previstos; campeón, 50 M$ ([Ámbito, 29 oct 2026](https://www.ambito.com/fifa-multiplico-cinco-la-recaudacion-entradas-del-mundial-2026-us5100-millones-y-un-negocio-record-us15000-millones-n6339245)).
     Mecanismo: cifra gigante contra otra que la hace parecer una locura (300 veces el premio del campeón). Sin escudos,
-    jugadores ni logotipos.
+    jugadores ni logotipos. No en la misma semana que E-47.
 - **E-4 · La empresa de robots que subió 460 % el primer día: qué pasa después de salir a bolsa** · `P1` · inversión: sí · caduca: no
   - Unitree, debut en Shanghái en agosto de 2026: +460 % al cierre, demanda 8.000 veces la oferta, 904 M$ recaudados
     ([Euronews, 19 ago 2026](https://es.euronews.com/2026/08/19/los-robots-bailarines-y-patinadores-de-unitree-debutan-en-bolsa-con-una-subida-del-600)).
-    Mecanismo: elegir («¿entrarías el primer día?»). **No en la misma semana que E-38.**
+    Mecanismo: elegir («¿entrarías el primer día?»). Lejos de W53-09 (salidas a bolsa, dom 3).
 
 ## Saturados (no encargar salvo ESCALAR)
-*27 dic, ventana de los 15 (W53-01, 02, 03, 04, 05, 07 y W52-04, 05, 06, 07, 08, 09, 13, 14, 15):*
-- **Compra histórica famosa contra lo que vale hoy · 3** (Marvel W52-13, YouTube W53-02, pizzas W53-01): **saturado**.
-  H84 dice «después, medir»: nada más de esta fórmula hasta ver W53-02 y W53-01.
-- Valorar una empresa · 2 (PER W52-06; W53-04 Tesla–SpaceX, de reserva) + E-38: al límite; E-41 va 4 días después.
-- Interés compuesto · 2 (W52-05, W52-08). Navidad · 3 (W52-09, 14, 15): temporada cerrada.
-- Deudas y compras a plazos · 1 (W53-05). Cripto · 1, oro · 1, estafas · 1, bolsa que cae · 1.
+*28 dic, ventana de los 15 que salen del 25 dic al 7 ene (W53-02, W52-07, W52-16, W53-03, W53-07, W53-01, W52-06, W52-04,
+W53-05, W53-09, W53-11, W53-10, W53-13, W53-08 y W52-14):*
+- **Valorar una empresa · 3** (PER W52-06, P/S W53-09, EBITDA W53-13; más W53-04 de reserva): **saturado**. E-44 va como
+  modelo de negocio, sin múltiplos.
+- **Compra histórica famosa contra lo que vale hoy · 2** (YouTube W53-02, pizzas W53-01; Marvel ya fuera de la ventana):
+  al límite. H84 dice «después, medir».
+- Comisiones (H75) · 2 (W52-08, W53-08): al límite de la serie; E-46 usa el mecanismo con otro asunto (bonos).
+- Taquilla y cine · 1 (W52-16) + E-44 (sin taquilla como asunto: la suscripción). Navidad · temporada cerrada.
+- Deudas · 1 (W53-05). Cripto · 1, oro · 1, estafas · 1, bolsa que cae · 1, ETF · 1, vivienda · 1, tipos · 0 (W53-12 devuelto).
 
 ## Encargados
 *Lo apunta Ideas. Los anteriores al 20 dic, en `historico/PARRILLA-hasta-26-dic.md`.*
-- E-38 · P/S, la limonada · → W53 Tanda 2 (Idea 1) · 27 dic
-- E-39 · Tipos, Lucía y Marco (en dólares con la Fed) · → W53 Tanda 2 (Idea 2) · 27 dic
-- E-40 · ETF, el frutero · → W53 Tanda 2 (Idea 3) · 27 dic
-- E-41 · EBITDA, el restaurante · → W53 Tanda 2 (Idea 4) · 27 dic
-- E-42 · Vivienda, dos amigos · → W53 Tanda 2 (Idea 5) · 27 dic
-- E-X · H75 var. 2, comisión 2 % contra 10 cafés (buzón de Resultados) · → W53 Tanda 2 (Idea 6) · 27 dic
+- E-38 · P/S, la limonada · **W53-09** (Aprobado, dom 3) · 27 dic
+- E-39 · Tipos, Lucía y Marco · W53-12 **Devuelto** (8,0); a reserva el 28 dic · 27 dic
+- E-40 · ETF, el frutero · **W53-11** (Aprobado, lun 4) · 27 dic
+- E-41 · EBITDA, el restaurante · **W53-13** (Revisión manager OK, mié 6) · 27 dic
+- E-42 · Vivienda, dos amigos · **W53-10** (Revisión manager OK, mar 5) · 27 dic
+- E-X · H75 var. 2, comisión 2 % contra 10 cafés (buzón de Resultados) · **W53-08** (Aprobado, jue 7) · 27 dic
+- E-X · Taquilla de los Vengadores (exprés de Investigación) · **W52-16** (Programado dom 27) · 27 dic
 - E-30 · Bitcoin: dos pizzas, 10.000 BTC · **W53-01** (Programado mié 30) · 23 dic
 - E-X · YouTube por 1.650 M$ contra lo que factura hoy · **W53-02** (Programado sáb 26) · 23 dic
 - E-29 · Inocentes: «10 % al mes» · **W53-03** (Programado lun 28) · 23 dic
@@ -222,4 +210,4 @@ datos de abajo salen de los extractos de WebSearch, con su enlace: el guion vuel
 - E-X · Marvel por 4.000 M$ · **W52-13** (Publicado, 1.626) · 21 dic
 - E-17 · La comisión del 0,5 % · **W52-08** (Programado) · 20 dic
 - E-25 · Los doce días de Navidad · **W52-09** (Programado) · 20 dic
-- **Retirados:** E-34 (salario mínimo de un país, 26 dic) · E-35 (oro y bitcoin, 27 dic: mismo asunto que W52-04 y W53-01 esa semana).
+- **Retirados:** E-34 (salario mínimo de un país, 26 dic) · E-35 (oro y bitcoin, 27 dic: mismo asunto que W52-04 y W53-01 esa semana) · E-33 (fondos con Anthropic, 28 dic: caduca el 10 ene; su casilla pasa a E-43).

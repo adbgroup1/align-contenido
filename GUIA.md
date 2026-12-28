@@ -56,20 +56,20 @@ cómo contarlo y no cambian de tema. El puente al dinero llega antes del segundo
 **La lista de Alain, por casillas** (el Director de temas actualiza el estado aquí). Al menos **3 de cada 7 encargos**
 salen de una casilla pendiente:
 
-| Casilla | Estado (27 dic) | Una forma de contarlo que no sea una clase |
+| Casilla | Estado (28 dic) | Una forma de contarlo que no sea una clase |
 |---|---|---|
-| Fondos: qué hay dentro | Pendiente (E-33, en reserva) | Abrir la caja: de cada 100 dólares, a dónde va cada uno |
-| ETF: cómo funcionan | Encargado: E-40, mié 6 ene | Una cesta contra elegir una sola fruta: ¿cuál habrías cogido? |
+| Fondos: qué hay dentro | Encargado: E-43, dom 10 ene (de cada 100 $, ¿cuántos van a 10 empresas?) | Abrir la caja: de cada 100 dólares, a dónde va cada uno |
+| ETF: cómo funcionan | Hecho: W53-11, lun 4 ene (el frutero; Aprobado) | Una cesta contra elegir una sola fruta: ¿cuál habrías cogido? |
 | PER | Hecho: W52-06, jue 31 dic (dos panaderías) | Dos negocios iguales, dos precios: ¿por cuál pagarías 50 años? |
-| P/S (precio/ventas) | Encargado: E-38, dom 3 ene | Vende muchísimo y no gana nada: ¿cuánto pagarías? |
-| EBITDA | Encargado: E-41, jue 7 ene | El negocio que «gana» dinero hasta que cuentas todo lo que no contó |
-| Analizar una empresa concreta | A medias (YouTube, Tesla) | Una empresa famosa y una sola cifra que lo cambia todo |
+| P/S (precio/ventas) | Hecho: W53-09, dom 3 ene (la limonada; Aprobado) | Vende muchísimo y no gana nada: ¿cuánto pagarías? |
+| EBITDA | En Producción: W53-13, mié 6 ene (el restaurante) | El negocio que «gana» dinero hasta que cuentas todo lo que no contó |
+| Analizar una empresa concreta | Encargado: E-44, lun 11 ene (Netflix vale más que Disney) | Una empresa famosa y una sola cifra que lo cambia todo |
 | Cómo gana dinero un negocio | Funciona (GTA, Marvel) | Seguir: es lo que mejor va |
-| Bonos | Rehacer (W52-11) | Dos bonos en la mesa: ¿cuál compras tú? |
+| Bonos | Encargado: E-46, mié 13 ene (5 % o 12 %: ¿cuál compras?; rehace W52-11) | Dos bonos en la mesa: ¿cuál compras tú? |
 | Interés compuesto | Hecho (1.405 y 241) | Solo con una elección delante |
 | Protección y gestión patrimonial | Hecho: W52-04, vie 1 ene (oro o acciones) | Dos familias con lo mismo; a una se le cae todo a la vez |
-| Planificar la compra de una vivienda | Encargado: E-42, sáb 9 ene | Dos amigos, la misma casa, dos entradas: lo que paga cada uno al final |
-| Inflación, tipos y productividad («superimportante») | Encargado: E-39, lun 4 ene (tipos; productividad, pendiente) | Un solo tablero: se mueve una pieza y se ve qué arrastra |
+| Planificar la compra de una vivienda | En Producción: W53-10, mar 5 ene (comprar o alquilar) | Dos amigos, la misma casa, dos entradas: lo que paga cada uno al final |
+| Inflación, tipos y productividad («superimportante») | Productividad: E-45, mar 12 ene · tipos: W53-12 devuelto, E-39 en reserva | Un solo tablero: se mueve una pieza y se ve qué arrastra |
 
 **El tema lo pone Alain; la forma, lo que funciona.** Nunca «hoy te explico qué es…».
 
