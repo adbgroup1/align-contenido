@@ -2,7 +2,7 @@
 
 *Lo leen todos los agentes antes de decidir. Arriba, lo más reciente. Limpiado el 26 dic 2026: todo lo anterior está, íntegro,
 en `investigacion/historico/EXPERIMENTOS-hasta-26-dic.md` (consúltalo solo si buscas una hipótesis vieja). **La numeración
-sigue en H96.***
+sigue en H101.***
 
 **Quién escribe qué:** Investigación, Ideas y el manager abren hipótesis · Producción y Decisiones apuntan qué publicación
 prueba cada una · **Resultados** mide y es el único que mueve a ESCALAR o MATAR, con cifras.
@@ -53,6 +53,7 @@ pasados se mueven al histórico los lunes (Resultados).
 | Dom 27 | W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain) | H79 + H64 + H65 | Publicado: IG 143 a 0,6 d (0,6× de W52-08 a la misma edad) · TikTok 66 · Facebook 195 |
 | Dom 27 (2.ª, EXPRÉS) | W52-16 «Los Vengadores llevan 1.300 M: de tu entrada de 10 $, ¿cuánto se queda el estudio?» (ticket, narrador) | H75 sin Alain + H95 + H97 | Publicado 27 dic 18:30 MX: IG 69 a 0,4 d (0,45× de W53-02) · TikTok 69; se mide mañana |
 | Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Programado |
+| Lun 28 (2.ª, EXPRÉS) | W53-14 «Mil dólares, la misma acción: uno vendió al doblar, el otro aguantó» (Moderna, +745 % en 2026; narrador, split) | H96 + H100 | Revisión manager OK (Investigación, tarde 28 dic); caduca el 31 dic → Producción exprés 17:00 · Decisiones 21:00 |
 | Mar 29 | W53-07 «Tres cajas: ¿cuál abres?» (nuevo, en dólares; voz Valeria) | H16 + H38 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Mié 30 | W53-01 pizzas y bitcoins, corregido (quien las cobró las gastó; precio del 26 dic; voz Brian) | H84 (var. 2) + H64 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Jue 31 | W52-06 «Dos panaderías iguales: ¿cuál compras?» (PER; voz Mario) | H62 + H75 | Programado 13:30 MX (20:30 ES), 4 redes |
@@ -100,6 +101,10 @@ Las fórmulas bloqueadas están en `ERRORES.md`. Además: retos de ahorro con ca
   TikTok? Si es así, el problema de Instagram es de la cuenta (pocos seguidores), no del vídeo.
 
 ## Hipótesis de Investigación, por fecha
+
+### Abiertas el 28 dic (Investigación, ronda de tarde)
+- **Tema caliente: Moderna, la acción que más sube del S&P 500 en 2026 (+745 % al 22 dic: de 29,49 $ a 249,31 $; +177 % en un solo día, el 19 ago; aún −48 % desde su máximo de 2021) (caduca el 31 dic).** Fuentes: Yahoo Finance/Barchart, 247wallst (25 dic), Axios (19 ago), Macrotrends. Otros del día, descartados para exprés: M2 récord de EE. UU. (dato suelto de un país, bloqueado), deuda global récord (concepto sin elección), taquilla de Navidad (sin cifras finales; Vengadores ya usado dos veces), compra de XPLR por Ares (nadie la conoce).
+- **H100 · Un tema caliente de bolsa contado como «mismo dinero, dos personas, dos finales» con la elección a mitad (¿vendes al doblar?) pasa de 1.000, aunque «cifra de empresa sin elección» vaya camino del bloqueo.** W53-02 (cifra de YouTube sola) hizo 169; nuestros «dos personas, dos finales» hicieron 1.209 y 1.242, y fuera The Revenue Flip lleva 17 de 20 ≥ 1.000 con «misma cifra, dos personas». Prueba: **W53-14** (exprés). Métrica: vistas a 48 h en Instagram y comentarios por 1.000 que dicen «vendía» o «aguantaba».
 
 ### Abiertas el 28 dic (Investigación, ronda nocturna: 25 fichas, 17 de Gemini y 8 de Claude con fotogramas)
 - **H98 · El concepto seco (inflación, tipos) contado como la pregunta del súper con UN objeto de la compra pasa de 1.000, aunque el concepto

@@ -1,0 +1,134 @@
+{
+ "id": "JrzDV8iS8-U",
+ "url": "https://www.youtube.com/shorts/JrzDV8iS8-U",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "¿Por qué este cajero gana dinero teniendo cinco bancos al lado? 💸",
+ "canal": "Economia animada",
+ "vistas": 33353,
+ "ratio": 323.8,
+ "duracion_s": 58,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y trucos de comisiones bancarias",
+ "hook": {
+  "texto_y_visual_0_3s": "Stickman con ojos de dólar junto a cajero; frase: 'Puse un cajero en una calle con cinco bancos y cobra más que todos'.",
+  "tecnica": "Paradoja contraintuitiva inicial",
+  "por_que_engancha": "Genera curiosidad sobre cómo un cajero independiente supera a bancos establecidos."
+ },
+ "segundo_gancho": "El director del banco tradicional se burla prediciendo el fracaso del negocio.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Stickman millonario presenta su cajero junto a 5 bancos.",
+   "tecnica_visual": "Plano general 3D/2D con cámara alejándose."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 9,
+   "que_se_ve": "Muestra que el cajero no ofrece cuentas ni hipotecas, solo retiro.",
+   "tecnica_visual": "Paneo lateral horizontal conectando el cajero con la tienda."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 16,
+   "que_se_ve": "Banquero tradicional se ríe señalando su cajero gratuito.",
+   "tecnica_visual": "Transición de personaje con animación de burla y zoom en cajero 'Gratis'."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 20,
+   "que_se_ve": "Expansión a nuevos cajeros 24h en aeropuerto y playa.",
+   "tecnica_visual": "Cambio rápido de escenario (día a noche)."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 26,
+   "que_se_ve": "Larga cola de turistas en el cajero independiente en agosto.",
+   "tecnica_visual": "Vista aérea cenital mostrando la fila doblando la esquina."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 36,
+   "que_se_ve": "Turistas usan tarjetas extranjeras y pagan comisiones por cercanía.",
+   "tecnica_visual": "Primer plano de tarjeta de crédito y analogía con chiringuito."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 47,
+   "que_se_ve": "Explicación del truco del tipo de cambio (DCC) con recargo del +10%.",
+   "tecnica_visual": "UI de pantalla de ATM interactiva con efectos de brillo y dinero."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 51,
+   "que_se_ve": "Consejo de elegir siempre la moneda local del país.",
+   "tecnica_visual": "Resaltado de texto con animación de aprobación."
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 58,
+   "que_se_ve": "El director del banco cae en la misma trampa estando en Praga.",
+   "tecnica_visual": "Giro narrativo final con interfaz en euros y recargo flotante."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "Dinámico y constante, alternando explicaciones conceptuales con remates visuales."
+ },
+ "momento_wow": {
+  "segundo": 37,
+  "que_pasa": "Primer plano a la pantalla del ATM mostrando la trampa del recargo del +10% en el cambio de moneda."
+ },
+ "cierre": {
+  "tipo": "Ironía narrativa / Giro final",
+  "hace_bucle": false,
+  "cta": "Botón flotante de 'Suscríbete'"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa y limpia",
+  "animacion": "Pop-in palabra por palabra en la parte inferior",
+  "subtitulos": "Texto amarillo/blanco resaltado sobre fondo oscuro o contenedor semi-transparente"
+ },
+ "color_y_luz": "Paleta saturada estilo cartoon. Tonos verdes para el dinero/cajero y azules para el banco tradicional.",
+ "camara_y_transiciones": [
+  "Zooms rápidos a pantallas e interfaces",
+  "Desplazamientos laterales horizontales",
+  "Cambios de ángulo de vista cenital a frontal"
+ ],
+ "efectos": [
+  "Partículas de monedas cayendo",
+  "Brillos en tarjetas y textos de interfaz",
+  "Vibración/Shake en elementos de pantalla"
+ ],
+ "graficos_y_datos": "Pantalla interactiva de cajero con botones SÍ/NO y porcentaje de recargo (+10%) destacado.",
+ "sonido": {
+  "voz": "Locución en español neutro/español de España, tono didáctico, claro y expresivo.",
+  "musica": "Fondo instrumental rítmico ligero, constante sin opacar la voz.",
+  "efectos_sonido": [
+   "Pop al aparecer elementos",
+   "Caja registradora / Monedas",
+   "Risa de personaje",
+   "Click de botón"
+  ],
+  "mezcla": "Voz prominente en primer plano con efectos de sonido puntuales bien nivelados."
+ },
+ "que_lo_hace_premium": [
+  "Animación de personajes stickman consistente y expresiva.",
+  "Diseño de escenarios 3D cel-shaded muy pulido.",
+  "Excelente ritmo entre la narración y los apoyos visuales."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "UI de Pantalla ATM interactiva",
+   "como_hacerlo_en_codigo": "Usar `AbsoluteFill` con estado de frame condicional para alternar entre pantalla principal, selección de moneda y pantalla de recargo con `spring()` en la escala de botones."
+  },
+  {
+   "tecnica": "Lluvia de monedas",
+   "como_hacerlo_en_codigo": "Generar un array de monedas mapeadas con posiciones X aleatorias y animación Y controlada por `interpolate(frame, [0, 30], [top, bottom])` con rotación en el eje Z."
+  }
+ ],
+ "idea_para_ALIGN": "Combinar escenarios 3D simplificados con personajes 2D expresivos para hacer accesibles explicaciones de finanzas complejas."
+}

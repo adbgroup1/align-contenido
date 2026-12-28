@@ -1,0 +1,117 @@
+{
+ "0": {
+  "duracion_s": 55,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas y negocios",
+  "hook": {
+   "texto_y_visual_0_3s": "4 amigos ven un cartel de buffet ilimitado por ₹499.",
+   "tecnica": "Curiosidad por oferta o truco comercial.",
+   "por_que_engancha": "Promesa de comer ilimitado a bajo costo genera interés inmediato."
+  },
+  "segundo_gancho": "La intención explícita de los personajes de 'quebrar' el restaurante comiendo en exceso.",
+  "escenas": [
+   {
+    "desde_s": 0,
+    "hasta_s": 8,
+    "que_se_ve": "Amigos frente al cartel de buffet planeando comer de más.",
+    "tecnica_visual": "Zoom in a cartel y animaciones de personajes emocionados."
+   },
+   {
+    "desde_s": 8,
+    "hasta_s": 18,
+    "que_se_ve": "El gerente sonríe, los recibe y les sirve entradas gratis.",
+    "tecnica_visual": "Corte de plano a gerente y mesa con bebidas/sopas."
+   },
+   {
+    "desde_s": 18,
+    "hasta_s": 26,
+    "que_se_ve": "Los amigos comen naan, puris y arroz hasta llenarse.",
+    "tecnica_visual": "Pan horizontal mostrando variedad de carbohidratos."
+   },
+   {
+    "desde_s": 26,
+    "hasta_s": 35,
+    "que_se_ve": "Descubren el mostrador premium al final estando ya llenos.",
+    "tecnica_visual": "Zoom dramático al mostrador 'Especial' y cara de arrepentimiento."
+   },
+   {
+    "desde_s": 35,
+    "hasta_s": 49,
+    "que_se_ve": "Explicación gráfica del modelo de negocio del buffet.",
+    "tecnica_visual": "Iconos flotantes, etiquetas de precio y compras al por mayor."
+   },
+   {
+    "desde_s": 49,
+    "hasta_s": 55,
+    "que_se_ve": "Gerente celebrando ganancias mientras los clientes salen satisfechos.",
+    "tecnica_visual": "Plano general de cierre con texto de modelo de negocio."
+   }
+  ],
+  "ritmo": {
+   "cortes_totales": 18,
+   "segundos_por_plano_medio": 3,
+   "comentario": "Ágil, dinámico y secuenciado según la estructura narrativa del cuento."
+  },
+  "momento_wow": {
+   "segundo": 27,
+   "que_pasa": "Revelación de la comida premium (mariscos, carne, postres) cuando el estómago ya está lleno."
+  },
+  "cierre": {
+   "tipo": "Explicativo / Moraleja",
+   "hace_bucle": false,
+   "cta": "Sin CTA explícito"
+  },
+  "tipografia": {
+   "estilo": "Sans-serif gruesa con borde negro y sombra.",
+   "animacion": "Pop-in por palabra sincronizada con la voz.",
+   "subtitulos": "Color amarillo y blanco destacado en la parte inferior."
+  },
+  "color_y_luz": "Estilo cartoon plano, paleta cálida y saturada.",
+  "camara_y_transiciones": [
+   "Zoom digital a rostros",
+   "Pan lateral continuo",
+   "Cortes directos entre escenas"
+  ],
+  "efectos": [
+   "Efecto de sudor/llanto en personajes",
+   "Pop-ups de texto flotante",
+   "Gráficos de cálculo de ingresos"
+  ],
+  "graficos_y_datos": "Cálculo en pantalla de 4 x ₹499 = ₹1,996 y etiquetas de 'Sasta + Bhari' vs 'Mahanga'.",
+  "sonido": {
+   "voz": "Locución masculina narrativa en Hindi, expresiva y cómica.",
+   "musica": "Pista instrumental animada de fondo.",
+   "efectos_sonido": [
+    "Woosh",
+    "Pop",
+    "Sonido de masticar"
+   ],
+   "mezcla": "Voz principal predominante con música baja."
+  },
+  "que_lo_hace_premium": [
+   "Animación fluida de personajes y expresiones",
+   "Narrativa visual clara del concepto de negocio",
+   "Diseño de sonido complementario a los chistes visuales"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+   {
+    "tecnica": "Platos desplazándose en buffet",
+    "como_hacerlo_en_codigo": "Usar interpolate(frame, [0, 30], [100, 0]) aplicado a la propiedad transform: translateX."
+   },
+   {
+    "tecnica": "Aparición tipo Pop-in de etiquetas",
+    "como_hacerlo_en_codigo": "Implementar spring({frame, fps}) en la propiedad scale del elemento."
+   }
+  ],
+  "idea_para_ALIGN": "Crear un vídeo animado explicando la psicología detrás de las ofertas 'Compra 1 y llévate 2' en supermercados."
+ },
+ "id": "NpaQ3FbAa8I",
+ "url": "https://www.youtube.com/shorts/NpaQ3FbAa8I",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "How Unlimited Food Restaurants Make Money! 🤔😮 #FoodBusiness #businesssecrets",
+ "canal": "Outlastted",
+ "vistas": 101961,
+ "ratio": 248.7
+}
