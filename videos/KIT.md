@@ -7,7 +7,7 @@
 ## Cómo funciona un vídeo
 
 1. **La voz manda.** Hay un archivo de audio por cada escena y la escena dura lo que dura su frase, más
-   0,35 s de aire. Si una escena necesita más tiempo (wow, CTA, cierre), se añade en `EXTRA_<ID>`.
+   una pausa mínima que `voz.mjs` apunta en `voz.json` («aire»). Si una escena necesita más tiempo (wow, CTA, cierre), se añade en `EXTRA_<ID>`.
 2. **Los subtítulos salen solos** de los tiempos de cada palabra: de 3 en 3, en mayúsculas, y la palabra
    que suena en dorado.
 3. **La música** suena baja todo el vídeo y baja más cuando habla la voz (atenuación automática).
@@ -243,15 +243,15 @@ diseño y sin nombre heredado.
  "modelo": "eleven_v3",
  "reparto": { "narrador": "narrador", "mama": "mama", "primo": "compa" },
  "escenas": [
-  { "id": "hook", "texto": "[sarcastic] Error número uno: avisar en el grupo que ya te pagaron el bono." },
-  { "id": "mama", "personaje": "mama", "texto": "[excited] ¡Ay, mijo! ¿Entonces ahora sí me pagas lo de la luz?" }
+  { "id": "hook", "texto": "Error número uno: avisar en el grupo que ya te pagaron el bono." },
+  { "id": "mama", "personaje": "mama", "texto": "¡Ay, mijo! ¿Entonces ahora sí me pagas lo de la luz?" }
  ]
 }
 ```
 
 - El reparto apunta a roles de `voces.json` → «personajes» (los rellena `scripts/casting-voces.mjs --aplicar`) o a
   un voice_id. Sin voz fija, `voz.mjs` usa una de la rotación distinta de la del narrador.
-- Las etiquetas `[…]` se mandan a ElevenLabs y no salen en los subtítulos. Si v3 falla, `voz.mjs` repite con v2.
+- Las etiquetas `[…]` solo valen para Alain; a las demás voces se les quitan. Nunca salen en los subtítulos. Si v3 falla, `voz.mjs` repite con v2.
 - Prueba local sin gastar créditos: `node scripts/voz.mjs <ID> --say` (voces de macOS de México, una por personaje).
 
 ### Control de variedad

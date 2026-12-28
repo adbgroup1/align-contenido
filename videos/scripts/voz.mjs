@@ -14,8 +14,9 @@
 //   "reparto": { "narrador": "<voice_id>", "mama": "<voice_id>", "compa": "<voice_id>" }
 //   y en cada escena "personaje": "mama" (sin personaje = "narrador", que usa la voz de la rotación).
 //   Los nombres del reparto también pueden ser claves de "personajes" en voces.json (voces fijas de la serie).
-// ACTUACIÓN: con el modelo eleven_v3 el texto admite etiquetas entre corchetes ([laughs], [sarcastic], [sighs],
-//   [whispers], [excited]…). Se envían a ElevenLabs pero NO salen en los subtítulos. Con otro modelo se quitan.
+// ACTUACIÓN: las etiquetas entre corchetes ([laughs], [curious]…) solo se envían para quien graba «de una tirada» (Alain).
+//   A las demás voces se les quitan (Andrés eligió de oído la versión sin etiquetas, 28 dic). Nunca salen en los subtítulos.
+// AIRE: cada escena guarda en voz.json su pausa final («aire»): casi nada entre frases, 0,35 s tras la última.
 // DE UNA TIRADA (28 dic): un personaje con "tirada": true en voces.json (Alain) graba todas sus escenas seguidas, en una sola
 //   petición, y el audio se corta después por escenas en los silencios. Así la entonación fluye; escena a escena suena apagado.
 //   Sus mp3 no se suben al repo (público): se crea un .gitignore en la carpeta.
@@ -293,7 +294,7 @@ for (const [i, e] of guion.escenas.entries()) {
     const modelos = modelosDe(personaje);
     for (const [k, m] of modelos.entries()) {
       try {
-        r = await elevenlabs(e.texto, guion.escenas[i - 1]?.texto, guion.escenas[i + 1]?.texto, vozDe(personaje), m, ajustesDe(personaje));
+        r = await elevenlabs(voces.personajes?.[rolDe(personaje)]?.tirada ? e.texto : limpio, guion.escenas[i - 1]?.texto, guion.escenas[i + 1]?.texto, vozDe(personaje), m, ajustesDe(personaje));
         modeloUsado = m;
         if (k) console.warn(`${e.id}: hecho con ${m}`);
         break;
@@ -307,7 +308,9 @@ for (const [i, e] of guion.escenas.entries()) {
     tiempos = r.tiempos;
   }
   const segundos = duracion(ruta);
-  escenas.push({ id: e.id, personaje, voz: usarSay ? "say" : vozDe(personaje), modelo: modeloUsado, tiempos, texto: limpio, archivo, segundos, palabras: palabras ?? palabrasEstimadas(limpio, segundos) });
+  // la tirada ya trae sus pausas; las demás suman ~0,15 s con los 3 fotogramas de entrada del kit
+  const aire = i === guion.escenas.length - 1 ? 0.35 : deTirada[i] && deTirada[i + 1] ? 0 : 0.05;
+  escenas.push({ id: e.id, personaje, voz: usarSay ? "say" : vozDe(personaje), modelo: modeloUsado, tiempos, texto: limpio, archivo, segundos, aire, palabras: palabras ?? palabrasEstimadas(limpio, segundos) });
   console.log(`${e.id} (${personaje}): ${segundos.toFixed(2)} s · ${modeloUsado} · tiempos ${tiempos}`);
 }
 

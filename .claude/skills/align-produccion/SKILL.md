@@ -72,7 +72,7 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «La estructura de todo reel»
   Solo avisa, no frena. Si avisa de una repetición, decide tú: si repites a propósito (porque escala),
   sigue; si no, cambia lo que sobre. Haz commit de `registro.json`.
 - **Voz:** en `guion.json` pon `"modelo": "eleven_v3"`, el `"reparto"` (personaje → rol de `voces.json`,
-  «personajes», o voice_id) y en cada escena su `"personaje"`. Copia las etiquetas de actuación del guion tal cual.
+  «personajes», o voice_id) y en cada escena su `"personaje"`. Etiquetas de actuación, solo en Alain.
   Si `voz.mjs` avisa de que v3 falló o de que no hay tiempos («tiempos estimados»), apúntalo en «Nota del manager».
 - **Subtítulos:** elige el estilo con `subtitulos=` en `Montaje` (`karaoke`, `caja`, `limpio` o `ninguno`); en
   estilos donde el texto ya está en pantalla (chat, notas, cinética), `ninguno`.

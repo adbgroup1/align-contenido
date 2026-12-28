@@ -30,7 +30,7 @@ cambios antes que nada.
 |---|---|---|---|---|---|
 | 1 | narrador | Lo que diría un amigo desde el segundo 0 (números en letra) | Lo que la voz **no** dice | `DIBUJO: …` | 1 GANCHO |
 | 2 | narrador | Qué se llevan si se quedan | … | … | 2 PROMESA |
-| … | sofia | `[laughs] Yo mejor me quedo de alquiler.` | … | … | 3 CUERPO · SORPRESA |
+| … | sofia | `Yo mejor me quedo de alquiler.` | … | … | 3 CUERPO · SORPRESA |
 | … | narrador | Una pregunta que queda colgando (frase propia) | … | … | 4 BUCLE |
 | n | … | Remate o cierre | … + aviso legal | … | 8 CIERRE |
 
@@ -59,8 +59,8 @@ recompensa con el aviso legal.
 - **Personajes:** Alain o alguien creado para esta historia, que se entiende desde su primera frase. Nadie de otros vídeos.
 - **Empieza por lo que le pasa a alguien**; el concepto llega solo. El puente al dinero, antes del segundo 10.
 - **Cada escena se gana su sitio:** si se quita y se entiende igual, fuera.
-- **Etiquetas de actuación** (`[laughs]`, `[sarcastic]`, `[whispers]`, `[nervous]`…), una o dos por frase como mucho. En Alain, una cada vez que
-  cambia la emoción (`GUIA.md`, «Voz, música y sonido»).
+- **Etiquetas de actuación** (`[laughs]`, `[curious]`…): solo en Alain, una cada vez que cambia la emoción. Las demás voces, sin
+  ninguna (`GUIA.md`, «Voz, música y sonido»).
 - **Ritmo de voz:** unas 2,7 palabras por segundo; con Alain, 2,3.
 - **Alain, en unos 3 de cada 7:** `REPARTO: narrador → alain`, `alain` en «Quién» y su pose en «Animación / visual»
   (`POSE: idea`; lista en `videos/KIT.md`). Primera persona; explica y opina, nunca dice qué comprar.

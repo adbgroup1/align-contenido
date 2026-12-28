@@ -28,17 +28,17 @@ import { COLORS, SAFE, fontFamily } from "./brand";
 
 /* ---------- Voz ---------- */
 export type Palabra = { t: string; inicio: number; fin: number };
-export type EscenaVoz = { id: string; texto: string; archivo: string; segundos: number; palabras: Palabra[] };
+export type EscenaVoz = { id: string; texto: string; archivo: string; segundos: number; aire?: number; palabras: Palabra[] };
 export type Voz = { proveedor: string; voz: string; escenas: EscenaVoz[] };
 export type PropsVoz = { voz: Voz | null; videoId: string };
 
-export const PAD = 0.35; // aire tras cada frase (s)
+export const PAD = 0.35; // aire tras cada frase (s) si voz.json no trae el suyo (vídeos anteriores al 28 dic)
 export const ENTRADA_VOZ = 3; // frames que espera la voz al empezar una escena (el hook empieza en 0)
 export const FPS = 30;
 
 /** Frames de cada escena a partir de su voz. `extra` da segundos de más a escenas concretas. */
 export const framesEscena = (e: EscenaVoz, i: number, extra: Record<string, number> = {}) =>
-  Math.ceil((e.segundos + PAD + (extra[e.id] ?? 0)) * FPS) + (i === 0 ? 0 : ENTRADA_VOZ);
+  Math.ceil((e.segundos + (e.aire ?? PAD) + (extra[e.id] ?? 0)) * FPS) + (i === 0 ? 0 : ENTRADA_VOZ);
 
 /** calculateMetadata: carga voz.json y fija la duración total. */
 export const metadataConVoz =
