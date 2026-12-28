@@ -1,0 +1,103 @@
+{
+ "id": "M1aViONT-tk",
+ "url": "https://www.youtube.com/shorts/M1aViONT-tk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "You finally learn how banksactually make money.#POV #Comedy #Cartoon #Animation #shorts",
+ "canal": "Nagisa Canz",
+ "vistas": 212661,
+ "ratio": 8.3,
+ "duracion_s": 63,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "POV: You finally learn how banks actually make money con un cliente ingresando dinero en ventanilla.",
+  "tecnica": "Texto POV de revelación + situación cotidiana relatable de banco",
+  "por_que_engancha": "Genera curiosidad sobre un secreto del sistema financiero usando una plantilla muy conocida en redes (POV)."
+ },
+ "segundo_gancho": "La simetría entre el primer cliente que deposita y el segundo que pide un préstamo de la misma cantidad.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 12,
+   "que_se_ve": "Cliente 1 deposita 1000$ y recibe un interés bajísimo.",
+   "tecnica_visual": "Plano medio estático con subtítulos centrados con resaltes."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 31,
+   "que_se_ve": "Cliente 2 pide prestados 1000$ y paga un 7% de interés.",
+   "tecnica_visual": "Corte de personaje, manteniendo el mismo fondo y banquero."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 39,
+   "que_se_ve": "Transición de 6 meses después y devolución del préstamo con intereses.",
+   "tecnica_visual": "Pantalla de transición morada estilo meme de Bob Esponja."
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 63,
+   "que_se_ve": "Cliente 1 retira su dinero y se da cuenta del margen que hizo el banco.",
+   "tecnica_visual": "Plano medio con gesticulación exagerada de asombro y frustración."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 8.5,
+  "comentario": "Ritmo conversacional pausado que prioriza la claridad del chiste y la explicación financiera."
+ },
+ "momento_wow": {
+  "segundo": 53,
+  "que_pasa": "El cliente 1 hace cuentas en voz alta y descubre que el banco usó su dinero para ganar 70$ pagándole a él solo 30 céntimos."
+ },
+ "cierre": {
+  "tipo": "Punchline irónico de confirmación del sistema",
+  "hace_bucle": false,
+  "cta": "ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de impacto estilo meme",
+  "animacion": "Texto palabra por palabra sincronizado con la voz",
+  "subtitulos": "Inferiores, centrados, resaltando palabras clave en amarillo"
+ },
+ "color_y_luz": "Paleta plana de animación 2D tradicional, tonos beige de oficina de banco y azul suave.",
+ "camara_y_transiciones": [
+  "Plano general/medio fijo",
+  "Corte directo entre personajes",
+  "Transición temporal con rótulo de 6 months later"
+ ],
+ "efectos": [
+  "Sonidos de monedas",
+  "Efecto de transición meme",
+  "Crujidos de billetes"
+ ],
+ "graficos_y_datos": "Sin gráficos estadísticos complejos, todo explicado mediante atrezo de billetes en las manos.",
+ "sonido": {
+  "voz": "Doblaje exagerado y cómico con dos tonos diferentes para cliente 1 y cliente 2",
+  "musica": "Fondo instrumental suave de comedia de dibujos animados",
+  "efectos_sonido": [
+   "bip de caja",
+   "sonido de monedas",
+   "transición de tiempo"
+  ],
+  "mezcla": "Voces muy altas y claras sobre música baja"
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes expresivos y consistentes",
+  "Guion didáctico con estructura narrativa clara de causa y efecto",
+  "Sincronización perfecta de subtítulos dinámicos"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltes de color",
+   "como_hacerlo_en_codigo": "Usar useVideoConfig y interpolate para calcular el tiempo exacto de cada palabra obtenida de un JSON de transcripción Whisper, renderizando componentes Text con color condicional."
+  },
+  {
+   "tecnica": "Transición de tiempo animada (6 months later)",
+   "como_hacerlo_en_codigo": "Crear un componente con AbsoluteFill, fondo animado CSS o SVG y texto con escala interpolada usando spring()."
+  }
+ ],
+ "idea_para_ALIGN": "Hacer un vídeo interactivo en Remotion donde el espectador elija si quiere ser el que deposita o el que pide el préstamo."
+}

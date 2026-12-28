@@ -1,0 +1,114 @@
+{
+ "id": "5zpJWHYb3bM",
+ "url": "https://www.youtube.com/shorts/5zpJWHYb3bM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Why Golf is So Expensive!",
+ "canal": "DatoRayo",
+ "vistas": 24250,
+ "ratio": 0.1,
+ "duracion_s": 35,
+ "formato": "otro",
+ "nicho": "Deportes y Curiosidades",
+ "hook": {
+  "texto_y_visual_0_3s": "Imagen panorámica de golf con texto grande 'GOLF' y 'RICH'.",
+  "tecnica": "Afirmación intrigante sobre un mito popular.",
+  "por_que_engancha": "Genera curiosidad sobre el costo real tras el mantenimiento del deporte."
+ },
+ "segundo_gancho": "La transformación rápida visual de técnicas de cuidado del césped a los 6 segundos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Vistas aéreas de campos de golf y jugadores.",
+   "tecnica_visual": "Cortes rápidos con texto en mayúsculas animado."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 8,
+   "que_se_ve": "Trabajadores cuidando el césped y cortadora de césped.",
+   "tecnica_visual": "Corte de pantalla dividida al inicio y b-roll acelerado."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 13,
+   "que_se_ve": "Remoción de césped muerto y siembra de semillas.",
+   "tecnica_visual": "Primer plano de herramientas mecánicas y de esparcido."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 21,
+   "que_se_ve": "Lluvia intensa y drenaje manual del agua acumulada.",
+   "tecnica_visual": "Planos en movimiento de limpieza de agua."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 27,
+   "que_se_ve": "Maquinaria de aireación haciendo agujeros y retiro de rocío.",
+   "tecnica_visual": "Macro de cuchillas y barrido de cable en la mañana."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 35,
+   "que_se_ve": "Reparación de marcas de bola y reemplazo de rollos de césped.",
+   "tecnica_visual": "Primer plano de reparación manual y colocación de tepe."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 1.9,
+  "comentario": "Ritmo ágil y constante para mantener la atención sin saturar."
+ },
+ "momento_wow": {
+  "segundo": 23,
+  "que_pasa": "La máquina de aireación expulsa fragmentos de tierra a gran velocidad."
+ },
+ "cierre": {
+  "tipo": "Demostración visual final",
+  "hace_bucle": false,
+  "cta": "Ninguno implícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif en mayúsculas, negrita y borde negro.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Texto central en amarillo/blanco resaltado."
+ },
+ "color_y_luz": "Colores saturados, primando verdes intensos del césped y alto contraste.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Transición por pantalla dividida al inicio",
+  "Planos macro y tomas aéreas"
+ ],
+ "efectos": [
+  "Resaltado con círculos rojos",
+  "Iconos overlays (like)",
+  "Subtítulos dinámicos"
+ ],
+ "graficos_y_datos": "Círculos rojos flotantes para señalar detalles clave.",
+ "sonido": {
+  "voz": "Locución masculina clara, dinámica y pausada.",
+  "musica": "Fondo instrumental suave de ritmo constante.",
+  "efectos_sonido": [
+   "Efecto de agua",
+   "Sonido de impacto de maquinaria"
+  ],
+  "mezcla": "Voz prominente con música y sfx de fondo sutiles."
+ },
+ "que_lo_hace_premium": [
+  "B-roll de muy alta resolución",
+  "Sincronización perfecta entre voz e imagen",
+  "Diseño de subtítulos limpio y profesional"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Calcular los tiempos con 'useCurrentFrame()' y renderizar componentes <Text> animados según marcas de tiempo del audio."
+  },
+  {
+   "tecnica": "Efecto de pantalla dividida (Split Screen)",
+   "como_hacerlo_en_codigo": "Usar dos componentes <OffthreadVideo> envueltos en contenedores con 'clipPath' o 'overflow: hidden' y ancho de 50%."
+  }
+ ],
+ "idea_para_ALIGN": "Mostrar el costo oculto de mantener servidores o infraestructura financiera con B-roll dinámico de centros de datos."
+}

@@ -1,0 +1,101 @@
+{
+ "id": "hx1NpM6S_nI",
+ "url": "https://www.youtube.com/shorts/hx1NpM6S_nI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "¿Preferirías ganar dinero mientras duermes o mientras estás despierto? #shorts",
+ "canal": "JAY 2.0",
+ "vistas": 377638,
+ "ratio": 3.7,
+ "duracion_s": 21,
+ "formato": "otro",
+ "nicho": "Finanzas personales y dilemas hipotéticos",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta dilema con personaje cayendo a la cama y cifras $1,000 vs $500.",
+  "tecnica": "Dilema monetario de alto impacto visual.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre qué opción financiera es más rentable."
+ },
+ "segundo_gancho": "Cálculo de ganancias potenciales de $8,000 al día por dormir.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Introducción del dilema entre ganar durmiendo o despierto.",
+   "tecnica_visual": "Animación 3D de personajes y texto flotante."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 8,
+   "que_se_ve": "Anciano durmiendo con peluche y acumulando $8,000.",
+   "tecnica_visual": "Plano medio con indicador monetario brillante."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 12,
+   "que_se_ve": "Anciano con insomnio perdiendo ganancias ($0).",
+   "tecnica_visual": "Expresión facial exagerada y cambio de cifra."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 16,
+   "que_se_ve": "Joven jugando videojuegos y acumulando $12,000 despierto.",
+   "tecnica_visual": "Plano dinámico con texto verde neón."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 21,
+   "que_se_ve": "Joven hospitalizado por no dormir recibiendo factura de $15,000.",
+   "tecnica_visual": "Giro narrativo cómico con utilería 3D."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 4.2,
+  "comentario": "Rápido y constante, alternando comparaciones para mantener atención."
+ },
+ "momento_wow": {
+  "segundo": 19,
+  "que_pasa": "Aparición de la factura médica de $15,000 anulando las ganancias."
+ },
+ "cierre": {
+  "tipo": "Remate humorístico",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde",
+  "animacion": "Aparición palabra por palabra",
+  "subtitulos": "Ubicación inferior en amarillo y blanco"
+ },
+ "color_y_luz": "Fondo azul saturado, iluminación de estudio 3D y acentos neón.",
+ "camara_y_transiciones": [
+  "Cortes directos entre escenas",
+  "Acercamiento progresivo de cámara 3D"
+ ],
+ "efectos": [
+  "Brillo neón en cifras de dinero",
+  "Expresiones faciales rigging 3D"
+ ],
+ "graficos_y_datos": "Indicadores de dinero superpuestos sobre los personajes.",
+ "sonido": {
+  "voz": "Voz en off doblada y expresiva",
+  "musica": "Fondo dinámico instrumental",
+  "efectos_sonido": [
+   "Efectos de texto",
+   "Sonido de caja registradora"
+  ],
+  "mezcla": "Voz prominente sobre música tenue"
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D fluida",
+  "Narrativa clara con dilema enganchante"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Cifras flotantes animadas con brillo",
+   "como_hacerlo_en_codigo": "Usar spring() para escala y drop-shadow CSS con interpolación de color para el brillo neón."
+  }
+ ],
+ "idea_para_ALIGN": "Dilema animado: ¿Ganar $100/hora trabajando o $10/hora en ingresos pasivos de por vida?"
+}
