@@ -26,5 +26,4 @@ ideas nuevas y pasan por ganchos, guion y manager como los demás. Ninguno está
   340.000 en el 20, «Ejemplo hipotético» mientras salen las cifras y «no garantiza nada».
 - **LE PASA A:** cualquiera a quien un familiar le ha dicho que alquilar es tirar el dinero.
 - **La sorpresa, por inventar:** la casa de Tomás tiene que *hacer* algo cuando «dice la última palabra».
-- Lo narra Alain. Sofía y Tomás no hablan: reaccionan. Andrés está comparando audios de este texto: antes de generar la voz, mirar en
-  `GUIA.md` («Voz, música y sonido») si ya ha elegido.
+- Lo narra Alain. Sofía y Tomás no hablan: reaccionan. Alain, con etiquetas de actuación y de una tirada (`GUIA.md`, «Voz, música y sonido»).
