@@ -1029,6 +1029,18 @@
    "leccion": "si",
    "cta": "no",
    "fecha": "2026-12-28"
+  },
+  {
+   "id": "W53-14",
+   "estilo": "grafica",
+   "formato": "dos personas dos finales con eleccion a mitad",
+   "cierre": "pregunta",
+   "pista": "long-day.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-28"
   }
  ]
 }

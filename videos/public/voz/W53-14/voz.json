@@ -1,0 +1,452 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "tomkxGQGz4b1kE0EM722",
+ "reparto": null,
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Mil dólares cada uno, la misma acción. Hoy uno tiene dos mil. El otro, más de ocho mil.",
+   "archivo": "hook.mp3",
+   "segundos": 5.799184,
+   "palabras": [
+    {
+     "t": "Mil",
+     "inicio": 0.275,
+     "fin": 0.32
+    },
+    {
+     "t": "dólares",
+     "inicio": 0.4,
+     "fin": 0.8
+    },
+    {
+     "t": "cada",
+     "inicio": 0.848,
+     "fin": 1.04
+    },
+    {
+     "t": "uno,",
+     "inicio": 1.12,
+     "fin": 1.52
+    },
+    {
+     "t": "la",
+     "inicio": 1.547,
+     "fin": 1.6
+    },
+    {
+     "t": "misma",
+     "inicio": 1.653,
+     "fin": 1.92
+    },
+    {
+     "t": "acción.",
+     "inicio": 1.989,
+     "fin": 2.48
+    },
+    {
+     "t": "Hoy",
+     "inicio": 2.68,
+     "fin": 3.28
+    },
+    {
+     "t": "uno",
+     "inicio": 3.32,
+     "fin": 3.44
+    },
+    {
+     "t": "tiene",
+     "inicio": 3.48,
+     "fin": 3.68
+    },
+    {
+     "t": "dos",
+     "inicio": 3.72,
+     "fin": 3.84
+    },
+    {
+     "t": "mil.",
+     "inicio": 3.94,
+     "fin": 4.4
+    },
+    {
+     "t": "El",
+     "inicio": 4.453,
+     "fin": 4.56
+    },
+    {
+     "t": "otro,",
+     "inicio": 4.608,
+     "fin": 4.88
+    },
+    {
+     "t": "más",
+     "inicio": 4.92,
+     "fin": 5.04
+    },
+    {
+     "t": "de",
+     "inicio": 5.067,
+     "fin": 5.12
+    },
+    {
+     "t": "ocho",
+     "inicio": 5.16,
+     "fin": 5.28
+    },
+    {
+     "t": "mil.",
+     "inicio": 5.38,
+     "fin": 5.76
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Los separa una sola decisión.",
+   "archivo": "promesa.mp3",
+   "segundos": 1.959184,
+   "palabras": [
+    {
+     "t": "Los",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "separa",
+     "inicio": 0.213,
+     "fin": 0.56
+    },
+    {
+     "t": "una",
+     "inicio": 0.64,
+     "fin": 0.88
+    },
+    {
+     "t": "sola",
+     "inicio": 0.944,
+     "fin": 1.2
+    },
+    {
+     "t": "decisión.",
+     "inicio": 1.267,
+     "fin": 1.92
+    }
+   ]
+  },
+  {
+   "id": "eleccion",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "En agosto ya había doblado. Uno vendió. ¿Tú también?",
+   "archivo": "eleccion.mp3",
+   "segundos": 3.552653,
+   "palabras": [
+    {
+     "t": "En",
+     "inicio": 0,
+     "fin": 0.08
+    },
+    {
+     "t": "agosto",
+     "inicio": 0.137,
+     "fin": 0.48
+    },
+    {
+     "t": "ya",
+     "inicio": 0.533,
+     "fin": 0.64
+    },
+    {
+     "t": "había",
+     "inicio": 0.693,
+     "fin": 0.96
+    },
+    {
+     "t": "doblado.",
+     "inicio": 1.013,
+     "fin": 1.52
+    },
+    {
+     "t": "Uno",
+     "inicio": 1.72,
+     "fin": 2.32
+    },
+    {
+     "t": "vendió.",
+     "inicio": 2.368,
+     "fin": 2.84
+    },
+    {
+     "t": "¿Tú",
+     "inicio": 2.9,
+     "fin": 3.24
+    },
+    {
+     "t": "también?",
+     "inicio": 3.265,
+     "fin": 3.52
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Al día siguiente, pasó esto.",
+   "archivo": "bucle.mp3",
+   "segundos": 2.35102,
+   "palabras": [
+    {
+     "t": "Al",
+     "inicio": 0.139,
+     "fin": 0.16
+    },
+    {
+     "t": "día",
+     "inicio": 0.22,
+     "fin": 0.4
+    },
+    {
+     "t": "siguiente,",
+     "inicio": 0.456,
+     "fin": 1.2
+    },
+    {
+     "t": "pasó",
+     "inicio": 1.26,
+     "fin": 1.6
+    },
+    {
+     "t": "esto.",
+     "inicio": 1.664,
+     "fin": 2.32
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Más del ciento cuarenta por ciento en un día. Es Moderna, la que más sube del año.",
+   "archivo": "wow.mp3",
+   "segundos": 4.91102,
+   "palabras": [
+    {
+     "t": "Más",
+     "inicio": 0.145,
+     "fin": 0.16
+    },
+    {
+     "t": "del",
+     "inicio": 0.22,
+     "fin": 0.4
+    },
+    {
+     "t": "ciento",
+     "inicio": 0.48,
+     "fin": 0.8
+    },
+    {
+     "t": "cuarenta",
+     "inicio": 0.853,
+     "fin": 1.32
+    },
+    {
+     "t": "por",
+     "inicio": 1.35,
+     "fin": 1.44
+    },
+    {
+     "t": "ciento",
+     "inicio": 1.48,
+     "fin": 1.68
+    },
+    {
+     "t": "en",
+     "inicio": 1.707,
+     "fin": 1.76
+    },
+    {
+     "t": "un",
+     "inicio": 1.813,
+     "fin": 1.92
+    },
+    {
+     "t": "día.",
+     "inicio": 2,
+     "fin": 2.56
+    },
+    {
+     "t": "Es",
+     "inicio": 2.667,
+     "fin": 2.88
+    },
+    {
+     "t": "Moderna,",
+     "inicio": 2.937,
+     "fin": 3.52
+    },
+    {
+     "t": "la",
+     "inicio": 3.547,
+     "fin": 3.6
+    },
+    {
+     "t": "que",
+     "inicio": 3.64,
+     "fin": 3.76
+    },
+    {
+     "t": "más",
+     "inicio": 3.82,
+     "fin": 4
+    },
+    {
+     "t": "sube",
+     "inicio": 4.06,
+     "fin": 4.32
+    },
+    {
+     "t": "del",
+     "inicio": 4.36,
+     "fin": 4.48
+    },
+    {
+     "t": "año.",
+     "inicio": 4.56,
+     "fin": 4.88
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Y quien compró en su máximo de dos mil veintiuno aún pierde casi la mitad.",
+   "archivo": "giro.mp3",
+   "segundos": 4.754286,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.52,
+     "fin": 0.72
+    },
+    {
+     "t": "quien",
+     "inicio": 0.76,
+     "fin": 0.96
+    },
+    {
+     "t": "compró",
+     "inicio": 1.013,
+     "fin": 1.36
+    },
+    {
+     "t": "en",
+     "inicio": 1.387,
+     "fin": 1.44
+    },
+    {
+     "t": "su",
+     "inicio": 1.467,
+     "fin": 1.52
+    },
+    {
+     "t": "máximo",
+     "inicio": 1.589,
+     "fin": 2
+    },
+    {
+     "t": "de",
+     "inicio": 2.027,
+     "fin": 2.08
+    },
+    {
+     "t": "dos",
+     "inicio": 2.12,
+     "fin": 2.24
+    },
+    {
+     "t": "mil",
+     "inicio": 2.3,
+     "fin": 2.48
+    },
+    {
+     "t": "veintiuno",
+     "inicio": 2.533,
+     "fin": 3.04
+    },
+    {
+     "t": "aún",
+     "inicio": 3.14,
+     "fin": 3.44
+    },
+    {
+     "t": "pierde",
+     "inicio": 3.488,
+     "fin": 3.76
+    },
+    {
+     "t": "casi",
+     "inicio": 3.84,
+     "fin": 4.16
+    },
+    {
+     "t": "la",
+     "inicio": 4.187,
+     "fin": 4.24
+    },
+    {
+     "t": "mitad.",
+     "inicio": 4.3,
+     "fin": 4.72
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Tú habrías vendido?",
+   "archivo": "cierre.mp3",
+   "segundos": 1.07102,
+   "palabras": [
+    {
+     "t": "¿Tú",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "habrías",
+     "inicio": 0.18,
+     "fin": 0.48
+    },
+    {
+     "t": "vendido?",
+     "inicio": 0.528,
+     "fin": 1.04
+    }
+   ]
+  }
+ ]
+}

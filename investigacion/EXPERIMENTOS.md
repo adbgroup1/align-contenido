@@ -53,7 +53,7 @@ pasados se mueven al histórico los lunes (Resultados).
 | Dom 27 | W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain) | H79 + H64 + H65 | Publicado: IG 143 a 0,6 d (0,6× de W52-08 a la misma edad) · TikTok 66 · Facebook 195 |
 | Dom 27 (2.ª, EXPRÉS) | W52-16 «Los Vengadores llevan 1.300 M: de tu entrada de 10 $, ¿cuánto se queda el estudio?» (ticket, narrador) | H75 sin Alain + H95 + H97 | Publicado 27 dic 18:30 MX: IG 69 a 0,4 d (0,45× de W53-02) · TikTok 69; se mide mañana |
 | Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Programado |
-| Mar 29 o mié 30 (ACTUALIDAD: corre un día a los demás) | W53-14 «Mil dólares, la misma acción: uno vendió al doblar, el otro aguantó» (Moderna, +745 % en 2026; narrador, split) | H96 + H100 | Revisión manager OK (Investigación, tarde 28 dic); caduca el 31 dic → Producción 17:00, bien hecho · Decisiones 21:00 le da hueco. **Nunca hoy** (Andrés, 28 dic) |
+| Mar 29 o mié 30 (ACTUALIDAD: corre un día a los demás) | W53-14 «Mil dólares, la misma acción: uno vendió al doblar, el otro aguantó» (Moderna, +745 % en 2026; narrador, split) | H96 + H100 | **Aprobado** (Producción 28 dic 17:00, 8,1; 30 s, estilo gráfica, voz tomkx…; +145 % al cierre corregido) · caduca el 31 dic · Decisiones 21:00 le da hueco. **Nunca hoy** (Andrés, 28 dic) |
 | Mar 29 | W53-07 «Tres cajas: ¿cuál abres?» (nuevo, en dólares; voz Valeria) | H16 + H38 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Mié 30 | W53-01 pizzas y bitcoins, corregido (quien las cobró las gastó; precio del 26 dic; voz Brian) | H84 (var. 2) + H64 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Jue 31 | W52-06 «Dos panaderías iguales: ¿cuál compras?» (PER; voz Mario) | H62 + H75 | Programado 13:30 MX (20:30 ES), 4 redes |

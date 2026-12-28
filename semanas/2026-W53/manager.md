@@ -176,3 +176,14 @@ Repaso de comediante hecho en los 6 (3 remates nuevos por guion; en la tabla, el
 
 ## Hipótesis
 Prueban H75 (var. 2), H95 (2 de 3: W53-09 y W53-13), H96 (primera prueba), H62, H64 y H65. Nada nuevo en el tablero.
+
+## W53-14 · ACTUALIDAD (Moderna) · repaso de Producción con el Modo A, 28 dic 17:00
+
+- **¿Por qué pasaría de 1.000 y no se quedaría en 200?** Es el mecanismo «dos personas, la misma situación, dos finales» (1.209 y
+  1.242), con la elección a mitad como W52-08 (1.467), sobre el tema de bolsa de la semana en medio mundo (la mayor subida del
+  S&P 500 en 2026). El que mira vota «vendía» o «aguantaba» antes de ver el salto, y casi todos habrían vendido: eso pide
+  comentario. El tercer amigo (−48 % desde 2021) rompe la moraleja fácil de «aguanta siempre».
+- **Vuelta 1 (7,6):** 32 s (más de 30), sin `SE LO MANDA A`, y el «+177 % en un día» era el máximo dentro del día, no el cierre.
+- **Vuelta 2 (8,1):** recortado a 30 s, cifra corregida (+145 % al cierre), `SE LO MANDA A` añadido, cifras al 24 dic.
+- **Legal:** cifras pasadas con fecha y fuente; «rentabilidad pasada, no garantiza nada» fijo en pantalla; cierre con «esto no es
+  una recomendación de inversión»; sin logotipos ni imagen de la empresa. Pasa.

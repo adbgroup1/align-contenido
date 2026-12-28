@@ -6,3 +6,4 @@ medidos se compara con decir siempre «no», que acertaría unas 3 de cada 4 vec
 
 | Sale | Vídeo | Producción (sí/no · por qué) | Resultados (sí/no · por qué) | Vistas a 7 días | ¿Acertó? (P · R) |
 |---|---|---|---|---|---|
+| Mar 29 o mié 30 | W53-14 «Mil dólares, la misma acción» (Moderna, actualidad) | no · buen mecanismo, pero la cuenta lleva mediana 177 | | | |

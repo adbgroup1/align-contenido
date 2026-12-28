@@ -1,0 +1,39 @@
+{
+ "modelo": "eleven_v3",
+ "apuesta": {
+  "patron": "Ana y Pablo, 1.209 vistas, y dos hermanas y el dólar, 1.242 (dos personas, la misma situación, dos finales) + W52-08, 1.467 (el que mira elige); fuera, RADAR #2 «mismo dinero, dos personas» (The Revenue Flip, 17 de 20 por encima de 1.000; ficha LUkBMelRS7k)",
+  "eleccion": "la acción ya ha doblado en agosto: ¿vendes o aguantas? El que mira decide antes de ver el salto del día siguiente",
+  "error_evitado": "cifra de una empresa famosa sin contraste ni elección (W53-02, 169): aquí la cifra es de esta semana, el que mira elige a mitad y hay contraste visible entre tres amigos (2.135, 8.500 y 518 dólares)"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[excited] Mil dólares cada uno, la misma acción. Hoy uno tiene dos mil. El otro, más de ocho mil."
+  },
+  {
+   "id": "promesa",
+   "texto": "Los separa una sola decisión."
+  },
+  {
+   "id": "eleccion",
+   "texto": "En agosto ya había doblado. Uno vendió. ¿Tú también?"
+  },
+  {
+   "id": "bucle",
+   "texto": "[whispers] Al día siguiente, pasó esto."
+  },
+  {
+   "id": "wow",
+   "texto": "[excited] Más del ciento cuarenta por ciento en un día. Es Moderna, la que más sube del año."
+  },
+  {
+   "id": "giro",
+   "texto": "[sighs] Y quien compró en su máximo de dos mil veintiuno aún pierde casi la mitad."
+  },
+  {
+   "id": "cierre",
+   "texto": "¿Tú habrías vendido?"
+  }
+ ],
+ "voz": "tomkxGQGz4b1kE0EM722"
+}

@@ -274,6 +274,22 @@ Las duraciones salen largas para Alain (2,3 palabras/s): el manager recorta.
 
 ## W53-14 · EXPRÉS · Mil dólares, la misma acción: uno vendió al doblar, el otro aguantó
 
+> **Revisión de Producción (Modo A del manager, 28 dic, 17:00 Madrid) — versión que se monta:**
+> - **Recortado a 30 s** (tenía ~32 s y 86 palabras; regla de 30 s del 28 dic): voz final de 7 frases, 30,0 s con aire.
+> - **Cifra corregida:** el 19 ago Moderna cerró +145 % (62,96 → 154,48 $, CBS/AP); el +177 % fue el máximo dentro del día (Axios/Bloomberg).
+>   La voz dice «más del ciento cuarenta por ciento en un día». Cifras de hoy, al cierre del 24 dic (250,86 $, +751 % en el año):
+>   Sara 8.507 $, Leo 2.135 $, Nico (máximo de 2021) 518 $, −48 %. La voz dice «más de ocho mil» y «casi la mitad» (aguanta si se mueve).
+> - **Añadido `SE LO MANDA A`:** al amigo que vendió algo demasiado pronto (acciones, cripto, su casa), con «este eras tú en agosto».
+> - **Personajes:** Leo (vendió), Sara (aguantó) y Nico (compró en el máximo de 2021), dibujados en código; montados en la punta de la
+>   línea del precio (una sola metáfora: la atracción de la que Leo se baja al doblar). Estilo `grafica` con contadores partidos arriba.
+> - Voz final: hook «Mil dólares cada uno, la misma acción. Hoy uno tiene dos mil. El otro, más de ocho mil.» · «Los separa una sola
+>   decisión.» · «En agosto ya había doblado. Uno vendió. ¿Tú también?» · «Al día siguiente, pasó esto.» · «Más del ciento cuarenta por
+>   ciento en un día. Es Moderna, la que más sube del año.» · «Y quien compró en su máximo de dos mil veintiuno aún pierde casi la mitad.»
+>   · «¿Tú habrías vendido?» (el «lo pasado no garantiza nada» va en pantalla, fijo, y en el cierre).
+> - **Caption (cambia la cifra):** «Mil dólares en la misma acción el 1 de enero: uno vendió al doblar y el otro aguantó. ¿Tú qué habrías
+>   hecho? Cifras públicas al cierre del 24 dic 2026; lo pasado no garantiza nada y esto no es una recomendación de inversión.
+>   #inversión #bolsa #acciones #finanzaspersonales · Contenido informativo, no es asesoramiento financiero.»
+
 *Escrito por Investigación (ronda de tarde, 28 dic). Caduca el 31 dic: «la mejor acción del año» se decide al cierre del 31 y es la conversación de esta semana en medios de bolsa de medio mundo.*
 
 | # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
@@ -288,7 +304,7 @@ Las duraciones salen largas para Alain (2,3 palabras/s): el manager recorta.
 - **ENCARGO:** EXPRÉS (fuera de parrilla; tema caliente del 28 dic) · casilla **analizar una empresa concreta** (cifras públicas con fecha y fuente, sin opinar si está cara o barata).
 - **APUESTA:** `patron` nuestros «Ana y Pablo» 1.209 y «dos hermanas y el dólar» 1.242 (dos personas, la misma situación, dos finales) + W52-08 «¿0,5 % o 10.000 $?» 1.467 (el que mira elige); fuera, **RADAR #2** «mismo dinero, dos personas, N años después» (The Revenue Flip, 17 de 20 ≥ 1.000; ficha LUkBMelRS7k) · `eleccion` ¿vendes cuando ya has doblado? (casi todos dicen que sí) · `error_evitado` «cifra de ingresos de una empresa famosa sin contraste ni elección» (W53-02, 169) y «biografía o cifra antigua»: aquí la cifra es de esta semana, el que mira decide antes de ver el final y hay contraste visible (2.135 contra 8.454 contra 515).
 - **Hipótesis:** H96 (mismo dinero, dos personas) aplicada a un tema caliente + H100 (abierta hoy, ronda de tarde). Métrica: vistas a 48 h en Instagram (≥ 1.000) y comentarios por 1.000 (cuántos dicen «vendía» o «aguantaba»).
-- **Fuentes:** cierre de 2025, 29,49 $ [247wallst, 25 dic 2026; Trefis]; cierre del 22 dic 2026, 249,31 $, +745 % en el año, la mayor subida del S&P 500 en 2026 [Yahoo Finance / Barchart, «2026's Best Stock Returned 744%»; COINOTAG; Kalkine cita +755 % al 23 dic] → 1.000 $ = 8.454 $ (1.000 × 249,31 / 29,49); +177 % al cierre del 19 ago 2026 tras el ensayo de fase avanzada de su vacuna personalizada contra el melanoma con Merck [Axios, 19 ago 2026; AP/PBS; CBS] ; cierre del 18 ago ≈ 62,96 $ (CBS: subió 91,52 $ hasta 154,48 $) → 1.000 $ = 2.135 $; máximo de cierre, 484,47 $ el 9 ago 2021 [Macrotrends; StatMuse] → 1.000 $ = 515 $ (−48 %); su valor había caído más de un 90 % tras la pandemia [Axios]. **Producción:** si el día de render la acción se ha movido más de un 3 %, decir «más de ocho mil» y «casi la mitad» sin decimales en pantalla y poner «a 22 dic» bajo las cifras.
+- **Fuentes:** cierre de 2025, 29,49 $ [247wallst, 25 dic 2026; Trefis]; cierre del 22 dic 2026, 249,31 $, +745 % en el año, la mayor subida del S&P 500 en 2026 [Yahoo Finance / Barchart, «2026's Best Stock Returned 744%»; COINOTAG; Kalkine cita +755 % al 23 dic] → 1.000 $ = 8.454 $ (1.000 × 249,31 / 29,49); +177 % (máximo del día; al cierre, +145 %) el 19 ago 2026 tras el ensayo de fase avanzada de su vacuna personalizada contra el melanoma con Merck [Axios, 19 ago 2026; AP/PBS; CBS] ; cierre del 18 ago ≈ 62,96 $ (CBS: subió 91,52 $ hasta 154,48 $) → 1.000 $ = 2.135 $; máximo de cierre, 484,47 $ el 9 ago 2021 [Macrotrends; StatMuse] → 1.000 $ = 515 $ (−48 %); su valor había caído más de un 90 % tras la pandemia [Axios]. **Producción:** si el día de render la acción se ha movido más de un 3 %, decir «más de ocho mil» y «casi la mitad» sin decimales en pantalla y poner «a 22 dic» bajo las cifras.
 - **Remates alternativos:** (a) «¿Habrías vendido al doblar?» (elegido) · (b) «Vender bien también es vender demasiado pronto.» · (c) «La misma acción hizo rico a uno y aún le debe a otro.»
 - **Caption:** «Mil dólares en la misma acción el 1 de enero: uno vendió al doblar y el otro aguantó. ¿Tú qué habrías hecho? Cifras públicas al 22 dic 2026; lo pasado no garantiza nada y esto no es una recomendación de inversión. #inversión #bolsa #acciones #finanzaspersonales · Contenido informativo, no es asesoramiento financiero.»
 - **Título de YouTube:** «1.000 $ en la misma acción: uno vendió al doblar, el otro aguantó» (65)
