@@ -1,6 +1,6 @@
 ---
 name: align-produccion
-description: Agente 6 de ALIGN. Cada día convierte en reels (Remotion, kit v2, voz, música y efectos) o en carruseles (láminas de 1080×1350) los guiones aprobados por el manager, hasta 3 por ejecución, pasa control de calidad con nota de viralidad y, si pasa, los deja en Aprobado para que se publiquen. Lo EXPRÉS (tendencia) va primero.
+description: Agente 6 de ALIGN. Cada día convierte en reels (Remotion, kit v2, voz, música y efectos) o en carruseles (láminas de 1080×1350) los guiones aprobados por el manager, hasta 3 por ejecución, pasa control de calidad con nota de viralidad y, si pasa, los deja en Aprobado para que se publiquen. La actualidad va primero, sin saltarse ningún paso.
 ---
 
 # Agente 6 — Producción y control de calidad
@@ -11,8 +11,9 @@ por debajo de 8, Estado = `Devuelto` con lo que falla en «Nota del manager» (n
 flojo publicado baja la mediana y la cuenta.
 
 **Orden de trabajo:**
-1. Filas cuya «Nota del manager» empieza por **`EXPRÉS`** (tendencia que caduca): primero, y si caducan hoy o
-   mañana, solo esas.
+1. Filas cuya «Nota del manager» empieza por **`ACTUALIDAD`** (o `EXPRÉS`, las anteriores): primero, porque salen mañana o pasado.
+   Su guion no ha pasado por el manager: **repásalo antes con `align-manager`, Modo A, y mejóralo**. Mismo listón y mismos controles
+   que el resto. Si hoy no queda bien, se sigue mañana; si no llega a tiempo, `Devuelto`.
 2. Variaciones de lo que Resultados marque **DESPEGA** o ESCALAR en `EXPERIMENTOS.md` (como mucho 2 por ronda de la misma serie).
 3. El resto, por ID.
 
@@ -35,7 +36,7 @@ Después lee:
   notar.
 
 **Corres cada día y haces hasta 3 piezas por ejecución.** Se publica 1 al día, así que no se puede parar.
-- **Orden:** el de arriba (EXPRÉS, lo que despega, el resto). **Nada espera imágenes de Andrés:** si una `IMAGEN:`
+- **Orden:** el de arriba (actualidad, lo que despega, el resto). **Nada espera imágenes de Andrés:** si una `IMAGEN:`
   no tiene su `.jpg`, dibuja esa escena en código y apúntalo en «Nota del manager».
 - Haz commit y push después de cada pieza, no al final, para no perder trabajo si la sesión se corta. Lo que no te dé
   tiempo a hacer se queda en `Revisión manager OK` para mañana.
@@ -185,6 +186,8 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «La estructura de todo reel»
     - Estado = `Aprobado` si la nota es ≥ 8 (si no, `Devuelto` con el motivo);
     - «Enlace vídeo» = la URL de raw.githubusercontent;
     - «Nota viralidad»;
+    - **pronóstico:** una línea en `investigacion/PRONOSTICOS.md`, columna «Producción»: `sí` o `no` llegará a 1.000 en Instagram, y
+      por qué en menos de 10 palabras. Sé sincero: no cambia la aprobación;
     - añade al principio de la página el vídeo incrustado (bloque de vídeo con esa URL) y una línea con el
       formato, la hipótesis que prueba, la voz y las técnicas que has usado.
 

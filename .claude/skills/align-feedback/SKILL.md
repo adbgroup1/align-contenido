@@ -56,8 +56,8 @@ Reescribe la sección «Estado» de `investigacion/EXPERIMENTOS.md`:
    guardados y seguidores).
 2. **Cada publicación frente a la mediana:** ¿mejor, igual o peor, y en qué?
 3. **Cada hipótesis abierta** con publicaciones medidas:
-   - **ESCALAR:** gana a la mediana con claridad (con 3 o más publicaciones, o el doble con 1 o 2). Di qué
-     variaciones probar ya.
+   - **ESCALAR:** gana a la mediana con claridad **con 3 o más publicaciones medidas** (Andrés, 28 dic). Con 1 o 2,
+     por bien que vayan, es un **indicio**: di qué variación falta probar.
    - **REPETIR:** no hay datos suficientes o el resultado es mixto. Di qué cambiar en la siguiente prueba.
    - **MATAR:** pierde con claridad. Pasa al histórico con la evidencia.
    - **`videos/escala.json` lo llevas tú (28 nov):** cuando des ESCALAR a un estilo, cierre, pista o formato,
@@ -78,16 +78,17 @@ Reescribe la sección «Estado» de `investigacion/EXPERIMENTOS.md`:
    `"ganadora": true` (y `rotacion` se queda en esa sola). Si no gana ninguna, quita la peor y mete otra
    (`descartadas`, o nuevas con `node scripts/probar-voces.mjs`). Ojo: el tema y el formato también cuentan;
    compara vídeos parecidos cuando puedas. Commit de `voces.json`.
-6. **Hora y frecuencia:** Decisiones ya prueba otras horas y días con 2 publicaciones. Compara por hora de
-   publicación (México) y por días con 1 frente a 2 publicaciones; cuando haya 3 o más de cada, da el veredicto y
-   apúntalo arriba del tablero para que Decisiones lo use.
+6. **Hora:** compara por hora de publicación (México); cuando haya 3 o más de cada, da el veredicto y apúntalo arriba del tablero
+   para que Decisiones lo use. La frecuencia no se prueba: es uno al día.
 7. **Abre hipótesis nuevas** si los datos sugieren algo que nadie ha probado.
 8. **Fuera frente a dentro:** cruza con `investigacion/RADAR.md`. En el Estado di qué patrones del radar
    hemos probado y cómo han ido. Un patrón que funciona en muchas cuentas de fuera y nos sale flojo una vez es
-   REPETIR (otra ejecución mejor), no MATAR. Nunca des ESCALAR a una serie nuestra con una sola publicación.
+   REPETIR (otra ejecución mejor), no MATAR. Nunca des ESCALAR con menos de 3 publicaciones medidas.
 
 9. **Al feed:** si un reel llega a **1.500 vistas** en Instagram y cumple la guía de hoy (neutro, sin pesos), apúntalo en «Estado» del
    tablero: `Al feed: <ID> · <título> · <vistas> · <enlace>`. Una sola vez por vídeo.
+10. **Pronósticos** (`investigacion/PRONOSTICOS.md`): antes de que salga el reel de hoy, escribe tu `sí` o `no` en la columna
+   «Resultados», **sin mirar el de Producción**. A los 7 días, pon las vistas y si acertó cada uno.
 
 Cada punto, con su evidencia (IDs y cifras). **Sé brutal:** si algo no funciona, dilo y mátalo.
 

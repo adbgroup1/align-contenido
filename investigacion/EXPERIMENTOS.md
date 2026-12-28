@@ -53,12 +53,12 @@ pasados se mueven al histórico los lunes (Resultados).
 | Dom 27 | W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain) | H79 + H64 + H65 | Publicado: IG 143 a 0,6 d (0,6× de W52-08 a la misma edad) · TikTok 66 · Facebook 195 |
 | Dom 27 (2.ª, EXPRÉS) | W52-16 «Los Vengadores llevan 1.300 M: de tu entrada de 10 $, ¿cuánto se queda el estudio?» (ticket, narrador) | H75 sin Alain + H95 + H97 | Publicado 27 dic 18:30 MX: IG 69 a 0,4 d (0,45× de W53-02) · TikTok 69; se mide mañana |
 | Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Programado |
-| Lun 28 (2.ª, EXPRÉS) | W53-14 «Mil dólares, la misma acción: uno vendió al doblar, el otro aguantó» (Moderna, +745 % en 2026; narrador, split) | H96 + H100 | Revisión manager OK (Investigación, tarde 28 dic); caduca el 31 dic → Producción exprés 17:00 · Decisiones 21:00 |
+| Mar 29 o mié 30 (ACTUALIDAD: corre un día a los demás) | W53-14 «Mil dólares, la misma acción: uno vendió al doblar, el otro aguantó» (Moderna, +745 % en 2026; narrador, split) | H96 + H100 | Revisión manager OK (Investigación, tarde 28 dic); caduca el 31 dic → Producción 17:00, bien hecho · Decisiones 21:00 le da hueco. **Nunca hoy** (Andrés, 28 dic) |
 | Mar 29 | W53-07 «Tres cajas: ¿cuál abres?» (nuevo, en dólares; voz Valeria) | H16 + H38 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Mié 30 | W53-01 pizzas y bitcoins, corregido (quien las cobró las gastó; precio del 26 dic; voz Brian) | H84 (var. 2) + H64 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Jue 31 | W52-06 «Dos panaderías iguales: ¿cuál compras?» (PER; voz Mario) | H62 + H75 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Vie 1 | W52-04 «Año 2000, 10.000 $: ¿oro o acciones?» (Alain, eleven_v4) | H62 + H65 | Programado 13:30 MX (20:30 ES), 4 redes |
-| Sáb 2 | W53-05 propósito de Navidad a plazos (Alain) | H85 + H65 | Aprobado; sale solo si no hay nada mejor |
+| Sáb 2 | W53-05 propósito de Navidad a plazos (Alain) | H85 + H65 | **No sale:** 7,7, bajo el listón. Si no hay nada mejor, ese día queda vacío (Andrés, 28 dic) |
 | Dom 3 | W53-09 «Pierde dinero y vale 852.000 M: ¿cuánto pagarías por mi limonada?» (P/S, Alain) | H95 + H62 + H65 | Aprobado (Producción 27 dic, 8,1; 44 s, pizarrón) |
 | Lun 4 | W53-11 «Enero de 2026, 500 frutas: coge una» (ETF) | H62 + H64 | Aprobado (Producción 27 dic, 8,1; 48 s, Valeria, estilo objetos-dibujo) |
 | Mar 5 | W53-10 «La misma casa: uno compra, otra alquila» (vivienda, Alain) | H96 + H64 + H65 | Aprobado (Producción 28 dic, 8,2; 50 s, split, Alain + Tomás con Mario) |
@@ -72,12 +72,14 @@ Tesla–SpaceX, aprobado con 7,5, caduca el 31: solo si falla otro.
 
 ## Lo que ESCALA
 
-- **H75 · Pregunta trampa con Alain (0,5 % o 10.000 $):** 1.464 y 658 (W52-08, W52-02). ESCALAR el 27 dic: hasta 2 variaciones pedidas
+*Desde el 28 dic, nada ESCALA con menos de 3 vídeos medidos (`GUIA.md`). H75 y H84 vuelven a **indicio** hasta tener el tercero.*
+
+- **H75 · Pregunta trampa con Alain (0,5 % o 10.000 $):** 1.464 y 658 (W52-08, W52-02). **Indicio** (2 vídeos): hasta 2 variaciones pedidas
   en el buzón para la tanda del 3 ene en adelante, con otra cifra pequeña contra otra grande y contador (no el pizarrón SÍ/NO). Nunca dos días seguidos.
 - **H57 · La Calcu y el contador que cambia de unidad**, con un dato que todos conocen: 1.572, 1.405 y 1.310. Como mucho 2 en
   7 días.
-- **H84 · Cifra gigante de algo famoso contra la que lo hace parecer una locura:** Marvel, 1.628. Quedan W53-02 y W53-01;
-  después, medir.
+- **H84 · Cifra gigante de algo famoso contra la que lo hace parecer una locura:** **indicio**, mixto: Marvel 1.628 y YouTube 169.
+  Queda W53-01; después, veredicto.
 - **Personaje reconocible con conflicto de dinero** (2.649, 1.853 y 1.657): en neutro y con tope por serie. Vale el mecanismo,
   **no la Tía Chuy**, que está retirada (Andrés, 26 dic): Alain u otro personaje.
 - **Dos personas, dos finales:** Ana y Pablo 1.209 · dos hermanas 1.242 · caso del gimnasio 1.409.

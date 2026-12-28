@@ -26,6 +26,8 @@ con el motivo.
 
 Contesta por escrito en `manager.md`, para cada guion: **«¿por qué este pasaría de 1.000 y no se quedaría en 200?»**. Si la
 respuesta vale para cualquier vídeo, no pasa. `Devuelto` directo si:
+- le falta `SE LO MANDA A`, o la frase no se la escribiría nadie a un amigo;
+- dura más de 30 s;
 - le falta la `APUESTA`, o su `patron` no es un vídeo nuestro de 1.000 o más ni un patrón repetido del RADAR;
 - usa una fórmula bloqueada de `investigacion/ERRORES.md`;
 - no pone al que mira a elegir, calcular, discutir o reconocerse;
@@ -36,7 +38,7 @@ respuesta vale para cualquier vídeo, no pasa. `Devuelto` directo si:
 | Criterio | Pregunta |
 |---|---|
 | Gancho | ¿Frena el pulgar en 1–3 s, sin sonido? |
-| Estructura | ¿Las 8 piezas en orden, con promesa antes del segundo 5 y un bucle abierto? Si falta una, no pasa de 7 |
+| Estructura | ¿Las piezas de `GUIA.md` en orden (6 en la versión corta), con promesa antes del segundo 5 y un bucle abierto? Si falta una, no pasa de 7 |
 | Reacción | ¿Qué escribiría alguien en los comentarios? ¿A quién se lo mandaría? |
 | Retención | ¿Cada momento obliga a ver el siguiente? (Carrusel: ¿obliga a deslizar?) |
 | Gracia | ¿Hay algo divertido que se ve en la animación, no solo que se dice? |
@@ -67,7 +69,7 @@ respuesta vale para cualquier vídeo, no pasa. `Devuelto` directo si:
 ### ¿Se va a parar la máquina?
 
 Cuenta los **días de publicación cubiertos**: días desde hoy con algo ya programado en Metricool o en `Aprobado`.
-- **Menos de 3 días cubiertos:** no es cosa de Andrés: arréglalo tú. Los borradores de Metricool no cuentan. Si hay guiones en `Revisión manager OK`,
+- **Menos de 3 días cubiertos:** no es cosa de Andrés: arréglalo tú, sin pedir relleno (un día vacío es mejor que un vídeo flojo). Los borradores de Metricool no cuentan. Si hay guiones en `Revisión manager OK`,
   lanza tú la producción dejando un mensaje en `buzon/` para Producción; si no hay guiones, pide a la Semana una
   tanda extra por el buzón. Solo si el freno es Metricool (límite del plan), va a «Necesito de ti:».
 - **Menos de 5 días entre todo** (incluidos los que se están produciendo): pon en el resumen que la Semana tiene que
@@ -131,6 +133,8 @@ bien**. Va aparte de «Necesito de ti:» y se hace después del parte, en la mis
 - **Notion, una consulta:** cuántas filas hay en cada Estado y cuáles cambiaron desde el último informe.
 - **Metricool:** `getScheduledPosts` desde el último informe hasta dentro de 14 días: qué se publicó, qué está en
   cola y cuántas publicaciones del plan van este mes.
+- **`investigacion/PRONOSTICOS.md`:** aciertos de cada uno en los vídeos con 7 días. Con 14 medidos, compáralos con decir siempre
+  «no»; el que no lo supere, dilo en el informe.
 - **`investigacion/EXPERIMENTOS.md`:** qué ESCALA, qué se mató y las hipótesis nuevas.
 - **El buzón:** mensajes de Andrés sin respuesta.
 - **Los fallos:** lo que hayan escrito en «Nota del manager» y los commits con «error», «503», «falla» o «sin».
@@ -145,10 +149,10 @@ bien**. Va aparte de «Necesito de ti:» y se hace después del parte, en la mis
 - **El propio parte**, cada día a las 10:45.
 - **Semana**, miércoles y domingo a las 11:00: commits `ideas:`, `hooks:`, `guion:` y `manager:`. **Corre después que
   tú:** en el informe de esos días va como «toca hoy a las 11:00», no como «no corrió».
-- **Producción**, cada día a las 13:00, y la **exprés**, a las 17:00: commits `produccion:` solo si había guiones.
-- **Decisiones**, cada día a las 21:00: los próximos 3 días programados, si hay reserva.
+- **Producción**, cada día a las 13:00, y la de **actualidad**, a las 17:00: commits `produccion:` solo si había guiones.
+- **Decisiones**, cada día a las 21:00: los próximos 3 días programados, si hay vídeos buenos. Un día vacío por falta de algo bueno no es un fallo.
 
-Para lo que corre después de las 10:45 (Investigación de tarde, Producción, exprés, Decisiones), mira **ayer**, no hoy.
+Para lo que corre después de las 10:45 (Investigación de tarde, Producción, actualidad, Decisiones), mira **ayer**, no hoy.
 Si falta el rastro de un agente que tocaba, ponlo como **«no corrió o no dejó rastro»**. No digas «falló» sin
 pruebas: no ves las ejecuciones de las rutinas.
 

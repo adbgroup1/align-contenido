@@ -24,7 +24,7 @@ cambios antes que nada.
 
 ## Guion de un reel
 
-Las 8 piezas de `GUIA.md`, en ese orden, con la pieza en «Nota».
+**30 s como máximo:** normalmente la versión corta de `GUIA.md` (6 piezas), en ese orden, con la pieza en «Nota».
 
 | # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
 |---|---|---|---|---|---|
@@ -42,6 +42,8 @@ recompensa con el aviso legal.
   `LECCION` · `CTA` · `ESTRUCTURA` (8 o 6) · `PROGRESO` (sí o no);
 - **APUESTA** (obligatoria): `patron`, `eleccion` y `error_evitado`. Producción la copia a `guion.json`; sin ella no se
   puede producir;
+- **SE LO MANDA A** (obligatoria): a quién se lo mandaría el que mira y la frase exacta que le escribiría. Si la frase no es creíble,
+  el guion se rehace;
 - **Hipótesis** y con qué métrica se sabrá;
 - **Fuentes**, entre corchetes, una por cifra o afirmación;
 - **3 remates alternativos** (el manager elige);

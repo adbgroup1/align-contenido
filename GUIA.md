@@ -1,6 +1,6 @@
 # Guía de ALIGN — la leen TODOS los agentes antes de trabajar
 
-*Reescrita entera el 26 de diciembre de 2026. Es la única versión vigente: no hay capas ni «versión anterior». Cuando
+*Reescrita entera el 26 de diciembre de 2026; al día con las decisiones de Andrés del 28. Es la única versión vigente: no hay capas ni «versión anterior». Cuando
 una regla cambie, se corrige aquí y se borra la vieja; no se añade otra encima.*
 
 ## Metas
@@ -115,10 +115,11 @@ salen de una casilla pendiente:
 | 7 | **Cuerpo 3** | Lo mejor del vídeo: la cifra, el giro o el remate |
 | 8 | **Cierre** | Remate, pregunta o petición concreta, con el aviso legal |
 
-- **Versión corta (15–25 s), 6 piezas:** gancho, promesa, cuerpo, bucle, cuerpo final y cierre.
+- **Versión corta (15–30 s), 6 piezas:** gancho, promesa, cuerpo, bucle, cuerpo final y cierre.
 - **Sin bucle abierto o sin promesa, el guion no está terminado.** Cada fila lleva su pieza en «Nota».
 - **Progreso visible** cuando se pueda (contador, chapas, «2 de 3») y **una sola metáfora física** para todo el vídeo.
-- **Duración:** la que pida la idea; lo corto suele retener más. Por encima de 45 s, solo con un motivo escrito.
+- **Duración: 30 s como máximo** en los guiones nuevos (28 dic, en prueba): normalmente, la versión corta, sin segundo bucle ni
+  relleno. Los que ya estaban hechos salen como están.
 - **Algo cambia en pantalla cada 2–3 s.** El conflicto va en la primera frase; se encadena con «pero» y «así que».
 
 ## Humor, personajes y cierre
@@ -157,16 +158,18 @@ Tablero: **`investigacion/EXPERIMENTOS.md`**.
 1. **Hipótesis** (Investigación, Ideas, manager): «si hacemos X, ganamos más Y», con un dato detrás.
 2. **Prueba** (Guion, Producción, Decisiones): cada publicación dice cuál prueba.
 3. **Medida** (Resultados, cada día y por red): a las 48 h, a los 3 días y a los 7.
-4. **Veredicto:** **ESCALAR**, **REPETIR** (cambiando algo) o **MATAR**, siempre con cifras.
+4. **Veredicto:** **ESCALAR**, **REPETIR** (cambiando algo) o **MATAR**, siempre con cifras. **Nada ESCALA con menos de 3 vídeos
+   medidos** (Andrés, 28 dic): hasta entonces es un **indicio** y se sigue probando.
+5. **Pronóstico:** antes de publicarse, cada reel lleva escrito si llegará a 1.000 (`investigacion/PRONOSTICOS.md`). No aprueba ni
+   frena nada: sirve para saber si acertamos al elegir.
 
 **Reparto de cada tanda de 7:** unos 5 sobre lo que ya ha pasado de 1.000 (nuestro mecanismo o un patrón muy repetido
 fuera) y 2 para explorar. Explorar más cuesta vídeos flojos, y la meta es que no los haya.
 
 ## Publicación
 
-- **Uno al día y ningún día vacío.** Un segundo, solo si es EXPRÉS o variación de algo que despega, con 4 horas de
-  separación. **Si no hay nada que llegue a 8, el hueco lo arregla Producción o la Semana**; no se rellena con reserva
-  floja ni vieja.
+- **Un reel al día, nunca dos** (Andrés, 28 dic). **Si no hay nada bueno, ese día no se publica nada:** un hueco no se rellena
+  con algo flojo ni viejo.
 - **Hora:** de partida, 13:30 de Ciudad de México (20:30 de España). La hora es un experimento. `America/Mexico_City`.
 - **Instagram @align_finanzas:** los reels salen solo en la pestaña Reels; nunca Trial Reel. Carruseles, solo aquí.
   - **Los que van muy bien se añaden después a la cuadrícula** (Andrés, 26 dic): **1.500 vistas o más**, en neutro y sin
@@ -181,8 +184,9 @@ fuera) y 2 para explorar. Explorar más cuesta vídeos flojos, y la meta es que 
   `tiktokData`) muestra otra cuenta, no se publica en ella y se avisa.
 - **Facebook, página «ALIGN by ADB»** (`385924937945899`): Andrés la activó el 26 dic. Va en todos los reels, como Reel. Si
   Metricool muestra otra página, igual: no se publica y se avisa.
-- **Carril exprés:** Investigación de tarde (15:00) escribe el guion de lo que caduca en 1–3 días → Producción exprés
-  (17:00) → Decisiones (21:00) lo publica esa noche. Como mucho 1 al día.
+- **Actualidad bien hecha, sin prisas** (Andrés, 28 dic): si algo se está haciendo viral, se prepara un buen vídeo que sale **al día
+  siguiente o a los dos días**, en el hueco normal, y **los demás se corren un día**. Nunca el mismo día ni como segundo vídeo. Pasa
+  los mismos filtros que el resto; si no queda bien a tiempo, no sale.
 - **Metricool:** el límite del plan es el que diga su error. Si frena, un correo a Andrés al mes y se prioriza Instagram.
 
 ## Límites legales (no se tocan)

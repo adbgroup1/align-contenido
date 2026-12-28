@@ -218,7 +218,7 @@ Lee `investigacion/EXPERIMENTOS.md` entero y tu `investigacion/RADAR.md` de ayer
 ## Modo C — Ronda de tarde (15:00): carruseles y lo que pasa hoy en el mundo
 
 El tema del día tiene que importar en
-cualquier país y contarse en dólares o euros; si solo importa en uno, no hay exprés.
+cualquier país y contarse en dólares o euros; si solo importa en uno, no hay vídeo.
 
 Es una ronda de unas 8 fichas (antes 5; 10 dic), que el mensaje de lanzamiento activa. Si algo de lo que ves entra en el top 10, actualiza `RADAR.md`. Tampoco tiene AHORRO.
 
@@ -230,16 +230,18 @@ Es una ronda de unas 8 fichas (antes 5; 10 dic), que el mensaje de lanzamiento a
    que se comentan en varios países. Si hay un tema caliente que encaje, deja una
    ficha de tipo «Tema del día» en Investigación, con la fuente, y una línea en `EXPERIMENTOS.md`, en «Indicios»:
    «Tema caliente: … (caduca el <fecha>)».
-   **Carril exprés (Andrés: «si hay algo trending y no está programado, lo puedes colar»):** si el tema es de los
-   que se pasan en 1–3 días (una noticia que se comenta en medio mundo, un meme o un audio del momento, una fecha que
-   llega ya) y encaja con ALIGN, **no lo dejes solo en el tablero: conviértelo en vídeo hoy.**
-   - Escribe tú el guion siguiendo `.claude/skills/align-guion/SKILL.md`: corto (15–25 s), un estilo que ya exista en
+   **Actualidad (Andrés, 28 dic: «preparar un buen vídeo que se suba al día siguiente… o en dos días, pero todo haciendo las cosas
+   bien»):** si el tema es de los que se pasan en pocos días (una noticia que se comenta en medio mundo, un meme o un audio del momento, una fecha que
+   llega ya) y encaja con ALIGN, **y seguirá vivo dentro de 2 días, escribe su guion hoy.** Sale mañana o
+   pasado, nunca hoy.
+   - Escribe tú el guion siguiendo `.claude/skills/align-guion/SKILL.md`: 30 s como máximo, un estilo que ya exista en
      `videos/src/estilos/`, sin `IMAGEN:`, con uno de los cuatro mecanismos de `ERRORES.md`, su `APUESTA` y los límites legales de `GUIA.md` (cifras con fuente; si
      no está verificada, sin cifra).
    - Crea la fila en Vídeos (ID: el siguiente libre de la semana en curso) con Estado = `Revisión manager OK` y
-     «Nota del manager» empezando por **`EXPRÉS · caduca <fecha> · <tema>`**. Commit y push.
-   - La **Producción exprés de las 17:00** la renderiza y **Decisiones (21:00)** la publica esa misma noche.
-   - Como mucho 1 exprés al día, y solo si de verdad caduca: lo atemporal va al banco de temas, no aquí.
+     «Nota del manager» empezando por **`ACTUALIDAD · caduca <fecha> · <tema>`**. Commit y push.
+   - La **Producción de las 17:00** repasa el guion y lo monta con calma (si no queda bien, sigue mañana a las 13:00), y
+     **Decisiones (21:00)** le da el hueco de mañana o pasado y corre los demás un día.
+   - Como mucho 1 cada dos días, y solo si de verdad caduca: lo atemporal va al banco de temas, no aquí.
 3. **Creadores:** 5–8 Shorts de creadores de finanzas y de comedia (`buscar-shorts.mjs … --dias 14`), de inversión, empresas y negocio sobre todo, con su ficha.
 4. Commit y push.
 

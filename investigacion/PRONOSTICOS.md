@@ -1,0 +1,8 @@
+# Pronósticos: ¿llegará a 1.000 en Instagram?
+
+*Andrés, 28 dic 2026. Se escribe **antes** de publicar y no aprueba ni frena nada: mide si sabemos elegir. Producción lo rellena al
+aprobar; Resultados, la mañana del día en que sale, sin mirar el de Producción. A los 7 días, Resultados pone las vistas. Con 14
+medidos se compara con decir siempre «no», que acertaría unas 3 de cada 4 veces. Quien no lo supere, no sirve para elegir.*
+
+| Sale | Vídeo | Producción (sí/no · por qué) | Resultados (sí/no · por qué) | Vistas a 7 días | ¿Acertó? (P · R) |
+|---|---|---|---|---|---|

@@ -45,7 +45,7 @@ Si una veta no da nada bueno ese día, dilo en el resumen; no la rellenes con te
 ## Paso 3. La parrilla: `investigacion/PARRILLA.md` (el encargo)
 
 Reescríbela entera cada día, conservando la sección «Encargados». Un encargo por hueco de publicación de los
-**próximos 7 días** (si se publican 2 al día, 2 encargos ese día) y **3 de reserva**. Estructura:
+**próximos 7 días** (uno al día) y **3 de reserva**. Estructura:
 
 ```
 # Parrilla de temas · <fecha> (Director de temas)
@@ -59,6 +59,7 @@ Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no 
   - **Puente al dinero:** <una frase: qué tiene que ver con tu dinero o con invertir>.
   - **Dato:** <cifra con fuente y fecha> (o «sin dato»: el guion no inventa).
   - **Ángulo:** <la tensión o la pregunta que lo hace compartible, una línea; no el guion>.
+  - **Prueba:** <enlace y vistas de un vídeo que demuestre que la gente ya se hace esta pregunta>.
   - **Mecanismo:** <cuál de los cuatro de `ERRORES.md` le va: cifra gigante · elegir o calcular · personaje con conflicto · dos finales>.
   - **Cuidado legal:** <si toca un instrumento, una empresa o una persona: qué no decir>.
 
@@ -75,10 +76,13 @@ Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no 
   cómo analizarlas con PER, P/S o EBITDA, bonos, interés compuesto, protección y gestión patrimonial, comprar vivienda,
   negocios), 1–2 de **macro y noticias** (inflación, tipos de interés y productividad; noticias con su lado de dinero) y
   1–2 de **finanzas personales / vida con dinero**. Varía los subtemas de inversión: no dos ETF seguidos.
-- **De esos, al menos 1 de cada 7 es de actualidad del mundo** (veta A o B), con fecha de caducidad. Si algo caduca en horas,
-  márcalo `exprés` y ponlo el primero: lo recoge la Investigación de tarde.
+- **De esos, al menos 1 de cada 7 es de actualidad del mundo** (veta A o B), con fecha de caducidad. Si algo
+  caduca en pocos días, márcalo `actualidad` y ponlo el primero: lo recoge la Investigación de tarde y sale al día siguiente o a los
+  dos días. Lo que caduca en horas no se hace.
 - **Neutro e internacional:** que lo entienda cualquier hispanohablante. Nada de noticias que solo importan en un país.
   **Todas las cifras del encargo, ya convertidas a dólares o euros.**
+- **Un encargo sin prueba no entra** (28 dic): añade la línea **Prueba:** un enlace, con sus vistas, a un vídeo de fuera o nuestro que
+  demuestre que la gente ya se hace esa pregunta. Sin ella, el encargo no se escribe y su casilla se queda pendiente.
 - **Un encargo sin mecanismo no entra:** si no se puede contar con uno de los cuatro, busca otro ángulo u otro tema.
 - **Nada de un asunto saturado**, ni dos encargos seguidos del mismo asunto.
 - Sigue la numeración E-n (no reutilices números). Los encargos libres de la parrilla anterior que sigan vivos se
