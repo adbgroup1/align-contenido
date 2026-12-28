@@ -181,8 +181,9 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «La estructura de todo reel»
    - **Alguien ajeno lo ve entero.** `cd videos && node scripts/revisar-video.mjs ../media/<semana>/<ID>.mp4`: Gemini lo ve y lo oye sin
      saber nada del guion y dice qué ha entendido, quién es cada personaje, si la voz lee la pantalla o suena apagada y dónde se
      aburriría. **No aprueba ni tumba por sí solo:** compara lo que dice con lo que querías contar. Si no entendió la historia, no
-     reconoció a un personaje o la voz lee rótulos, es un «no» y se arregla. Si Gemini no responde (código 3), lanza un subagente que
-     solo reciba 8 fotogramas y el texto de la voz, sin el guion ni tus notas, y hazle las mismas preguntas.
+     reconoció a un personaje o la voz lee rótulos, es un «no» y se arregla. Si Gemini no responde (código 3), inténtalo otra
+     vez al acabar la siguiente pieza; si sigue sin responder, contesta tú las mismas preguntas mirando 8 fotogramas y el texto de la voz, y
+     apunta «sin espectador ajeno» en «Nota del manager».
 11. **Commit y push**, para que exista la URL pública.
 12. **Actualiza la fila en Notion:**
     - Estado = `Aprobado` si no queda ningún «no» (si no, `Devuelto` con el motivo), y «Nota del manager» empezando por
