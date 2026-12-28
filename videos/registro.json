@@ -1005,6 +1005,18 @@
    "leccion": "si",
    "cta": "no",
    "fecha": "2026-12-27"
+  },
+  {
+   "id": "W53-10",
+   "estilo": "split",
+   "formato": "dos vidas con HUD de saldos",
+   "cierre": "pregunta",
+   "pista": "lofi-polaroids.mp3",
+   "tema": "general",
+   "materia": "inversion",
+   "leccion": "si",
+   "cta": "no",
+   "fecha": "2026-12-28"
   }
  ]
 }

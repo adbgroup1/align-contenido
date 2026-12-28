@@ -1,0 +1,49 @@
+{
+ "modelo": "eleven_v3",
+ "voz": "ajOR9IDAaubDK5qtLUqQ",
+ "reparto": {
+  "narrador": "ajOR9IDAaubDK5qtLUqQ",
+  "rogelio": "tomkxGQGz4b1kE0EM722"
+ },
+ "apuesta": {
+  "patron": "la que organiza, 1.853 vistas (personaje con conflicto de dinero en la primera frase); fuera, RADAR #1 / H95 (ZaPh71PaSOs; Dinero en 60s, 19 de 19 vídeos por encima de mil)",
+  "eleccion": "apostar cuánto le quedó de los doscientos mil: cien mil, cincuenta mil o cero",
+  "error_evitado": "concepto de inversión explicado sin nada que decidir (bloqueado): la definición dura seis segundos entre un brindis y una apuesta, y la cascada la cuenta un personaje que se equivoca"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "rogelio",
+   "texto": "[excited] ¡Un millón de ventas y doscientos mil de EBITDA!"
+  },
+  {
+   "id": "promesa",
+   "texto": "Doscientos mil… y cerró. Cuatro cifras que el EBITDA no cuenta."
+  },
+  {
+   "id": "definicion",
+   "texto": "EBITDA: lo que gana antes de intereses, impuestos y desgaste. No lo que te queda."
+  },
+  {
+   "id": "bucle",
+   "texto": "Apuesta: ¿cuánto le quedó?"
+  },
+  {
+   "id": "cascada",
+   "texto": "Uno: sesenta mil de intereses. Dos: ochenta mil del préstamo. Tres: setenta mil del horno nuevo."
+  },
+  {
+   "id": "bucle2",
+   "personaje": "rogelio",
+   "texto": "[nervous] ¿Y todavía falta una?"
+  },
+  {
+   "id": "wow",
+   "texto": "Cuatro: doce mil quinientos de impuestos. Caja: menos veintidós mil quinientos. El EBITDA era verdad; la caja, no."
+  },
+  {
+   "id": "cierre",
+   "texto": "Si solo te enseñan el EBITDA, pregunta qué hay debajo. ¿Qué cifra te habrían enseñado a ti?"
+  }
+ ]
+}

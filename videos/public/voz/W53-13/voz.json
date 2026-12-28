@@ -1,0 +1,577 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v3",
+ "voz": "tomkxGQGz4b1kE0EM722 + ajOR9IDAaubDK5qtLUqQ",
+ "reparto": {
+  "narrador": "ajOR9IDAaubDK5qtLUqQ",
+  "rogelio": "tomkxGQGz4b1kE0EM722"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "rogelio",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Un millón de ventas y doscientos mil de EBITDA!",
+   "archivo": "hook.mp3",
+   "segundos": 2.76898,
+   "palabras": [
+    {
+     "t": "¡Un",
+     "inicio": 0.072,
+     "fin": 0.16
+    },
+    {
+     "t": "millón",
+     "inicio": 0.224,
+     "fin": 0.56
+    },
+    {
+     "t": "de",
+     "inicio": 0.587,
+     "fin": 0.64
+    },
+    {
+     "t": "ventas",
+     "inicio": 0.709,
+     "fin": 1.12
+    },
+    {
+     "t": "y",
+     "inicio": 1.16,
+     "fin": 1.2
+    },
+    {
+     "t": "doscientos",
+     "inicio": 1.26,
+     "fin": 1.76
+    },
+    {
+     "t": "mil",
+     "inicio": 1.82,
+     "fin": 2
+    },
+    {
+     "t": "de",
+     "inicio": 2.053,
+     "fin": 2.16
+    },
+    {
+     "t": "EBITDA!",
+     "inicio": 2.24,
+     "fin": 2.72
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Doscientos mil… y cerró. Cuatro cifras que el EBITDA no cuenta.",
+   "archivo": "promesa.mp3",
+   "segundos": 6.269388,
+   "palabras": [
+    {
+     "t": "Doscientos",
+     "inicio": 0,
+     "fin": 0.64
+    },
+    {
+     "t": "mil…",
+     "inicio": 0.8,
+     "fin": 1.72
+    },
+    {
+     "t": "y",
+     "inicio": 1.94,
+     "fin": 2.16
+    },
+    {
+     "t": "cerró.",
+     "inicio": 2.24,
+     "fin": 3.12
+    },
+    {
+     "t": "Cuatro",
+     "inicio": 3.253,
+     "fin": 3.76
+    },
+    {
+     "t": "cifras",
+     "inicio": 3.84,
+     "fin": 4.24
+    },
+    {
+     "t": "que",
+     "inicio": 4.28,
+     "fin": 4.4
+    },
+    {
+     "t": "el",
+     "inicio": 4.453,
+     "fin": 4.56
+    },
+    {
+     "t": "EBITDA",
+     "inicio": 4.6,
+     "fin": 5.28
+    },
+    {
+     "t": "no",
+     "inicio": 5.36,
+     "fin": 5.52
+    },
+    {
+     "t": "cuenta.",
+     "inicio": 5.623,
+     "fin": 6.24
+    }
+   ]
+  },
+  {
+   "id": "definicion",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "EBITDA: lo que gana antes de intereses, impuestos y desgaste. No lo que te queda.",
+   "archivo": "definicion.mp3",
+   "segundos": 6.765714,
+   "palabras": [
+    {
+     "t": "EBITDA:",
+     "inicio": 0,
+     "fin": 1.04
+    },
+    {
+     "t": "lo",
+     "inicio": 1.147,
+     "fin": 1.36
+    },
+    {
+     "t": "que",
+     "inicio": 1.4,
+     "fin": 1.52
+    },
+    {
+     "t": "gana",
+     "inicio": 1.6,
+     "fin": 1.92
+    },
+    {
+     "t": "antes",
+     "inicio": 2.013,
+     "fin": 2.48
+    },
+    {
+     "t": "de",
+     "inicio": 2.587,
+     "fin": 2.8
+    },
+    {
+     "t": "intereses,",
+     "inicio": 2.84,
+     "fin": 3.281
+    },
+    {
+     "t": "impuestos",
+     "inicio": 3.38,
+     "fin": 4.08
+    },
+    {
+     "t": "y",
+     "inicio": 4.12,
+     "fin": 4.16
+    },
+    {
+     "t": "desgaste.",
+     "inicio": 4.24,
+     "fin": 5.4
+    },
+    {
+     "t": "No",
+     "inicio": 5.52,
+     "fin": 5.76
+    },
+    {
+     "t": "lo",
+     "inicio": 5.813,
+     "fin": 5.92
+    },
+    {
+     "t": "que",
+     "inicio": 5.94,
+     "fin": 6
+    },
+    {
+     "t": "te",
+     "inicio": 6.08,
+     "fin": 6.24
+    },
+    {
+     "t": "queda.",
+     "inicio": 6.32,
+     "fin": 6.72
+    }
+   ]
+  },
+  {
+   "id": "bucle",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Apuesta: ¿cuánto le quedó?",
+   "archivo": "bucle.mp3",
+   "segundos": 2.272653,
+   "palabras": [
+    {
+     "t": "Apuesta:",
+     "inicio": 0,
+     "fin": 0.96
+    },
+    {
+     "t": "¿cuánto",
+     "inicio": 1.12,
+     "fin": 1.6
+    },
+    {
+     "t": "le",
+     "inicio": 1.653,
+     "fin": 1.76
+    },
+    {
+     "t": "quedó?",
+     "inicio": 1.808,
+     "fin": 2.24
+    }
+   ]
+  },
+  {
+   "id": "cascada",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Uno: sesenta mil de intereses. Dos: ochenta mil del préstamo. Tres: setenta mil del horno nuevo.",
+   "archivo": "cascada.mp3",
+   "segundos": 9.874286,
+   "palabras": [
+    {
+     "t": "Uno:",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "sesenta",
+     "inicio": 0.6,
+     "fin": 1.44
+    },
+    {
+     "t": "mil",
+     "inicio": 1.52,
+     "fin": 1.76
+    },
+    {
+     "t": "de",
+     "inicio": 1.813,
+     "fin": 1.92
+    },
+    {
+     "t": "intereses.",
+     "inicio": 1.99,
+     "fin": 3.36
+    },
+    {
+     "t": "Dos:",
+     "inicio": 3.52,
+     "fin": 4.28
+    },
+    {
+     "t": "ochenta",
+     "inicio": 4.35,
+     "fin": 4.8
+    },
+    {
+     "t": "mil",
+     "inicio": 4.88,
+     "fin": 5.12
+    },
+    {
+     "t": "del",
+     "inicio": 5.16,
+     "fin": 5.28
+    },
+    {
+     "t": "préstamo.",
+     "inicio": 5.34,
+     "fin": 6.52
+    },
+    {
+     "t": "Tres:",
+     "inicio": 6.78,
+     "fin": 7.76
+    },
+    {
+     "t": "setenta",
+     "inicio": 7.84,
+     "fin": 8.32
+    },
+    {
+     "t": "mil",
+     "inicio": 8.4,
+     "fin": 8.64
+    },
+    {
+     "t": "del",
+     "inicio": 8.7,
+     "fin": 8.88
+    },
+    {
+     "t": "horno",
+     "inicio": 8.92,
+     "fin": 9.2
+    },
+    {
+     "t": "nuevo.",
+     "inicio": 9.28,
+     "fin": 9.84
+    }
+   ]
+  },
+  {
+   "id": "bucle2",
+   "personaje": "rogelio",
+   "voz": "tomkxGQGz4b1kE0EM722",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Y todavía falta una?",
+   "archivo": "bucle2.mp3",
+   "segundos": 1.959184,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0.06,
+     "fin": 0.08
+    },
+    {
+     "t": "todavía",
+     "inicio": 0.12,
+     "fin": 0.56
+    },
+    {
+     "t": "falta",
+     "inicio": 0.613,
+     "fin": 0.88
+    },
+    {
+     "t": "una?",
+     "inicio": 0.96,
+     "fin": 1.92
+    }
+   ]
+  },
+  {
+   "id": "wow",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Cuatro: doce mil quinientos de impuestos. Caja: menos veintidós mil quinientos. El EBITDA era verdad; la caja, no.",
+   "archivo": "wow.mp3",
+   "segundos": 12.355918,
+   "palabras": [
+    {
+     "t": "Cuatro:",
+     "inicio": 0,
+     "fin": 1.04
+    },
+    {
+     "t": "doce",
+     "inicio": 1.067,
+     "fin": 1.2
+    },
+    {
+     "t": "mil",
+     "inicio": 1.28,
+     "fin": 1.52
+    },
+    {
+     "t": "quinientos",
+     "inicio": 1.573,
+     "fin": 2.16
+    },
+    {
+     "t": "de",
+     "inicio": 2.2,
+     "fin": 2.28
+    },
+    {
+     "t": "impuestos.",
+     "inicio": 2.31,
+     "fin": 3.04
+    },
+    {
+     "t": "Caja:",
+     "inicio": 3.44,
+     "fin": 4.68
+    },
+    {
+     "t": "menos",
+     "inicio": 4.753,
+     "fin": 5.12
+    },
+    {
+     "t": "veintidós",
+     "inicio": 5.173,
+     "fin": 5.68
+    },
+    {
+     "t": "mil",
+     "inicio": 5.74,
+     "fin": 5.92
+    },
+    {
+     "t": "quinientos.",
+     "inicio": 5.973,
+     "fin": 6.96
+    },
+    {
+     "t": "El",
+     "inicio": 7.36,
+     "fin": 8.16
+    },
+    {
+     "t": "EBITDA",
+     "inicio": 8.24,
+     "fin": 8.88
+    },
+    {
+     "t": "era",
+     "inicio": 8.94,
+     "fin": 9.12
+    },
+    {
+     "t": "verdad;",
+     "inicio": 9.189,
+     "fin": 9.92
+    },
+    {
+     "t": "la",
+     "inicio": 10.027,
+     "fin": 10.24
+    },
+    {
+     "t": "caja,",
+     "inicio": 10.32,
+     "fin": 11.12
+    },
+    {
+     "t": "no.",
+     "inicio": 11.253,
+     "fin": 11.52
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "ajOR9IDAaubDK5qtLUqQ",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Si solo te enseñan el EBITDA, pregunta qué hay debajo. ¿Qué cifra te habrían enseñado a ti?",
+   "archivo": "cierre.mp3",
+   "segundos": 6.347755,
+   "palabras": [
+    {
+     "t": "Si",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "solo",
+     "inicio": 0.208,
+     "fin": 0.4
+    },
+    {
+     "t": "te",
+     "inicio": 0.453,
+     "fin": 0.56
+    },
+    {
+     "t": "enseñan",
+     "inicio": 0.624,
+     "fin": 1.04
+    },
+    {
+     "t": "el",
+     "inicio": 1.067,
+     "fin": 1.12
+    },
+    {
+     "t": "EBITDA,",
+     "inicio": 1.2,
+     "fin": 2.08
+    },
+    {
+     "t": "pregunta",
+     "inicio": 2.124,
+     "fin": 2.48
+    },
+    {
+     "t": "qué",
+     "inicio": 2.54,
+     "fin": 2.72
+    },
+    {
+     "t": "hay",
+     "inicio": 2.76,
+     "fin": 2.88
+    },
+    {
+     "t": "debajo.",
+     "inicio": 2.96,
+     "fin": 4
+    },
+    {
+     "t": "¿Qué",
+     "inicio": 4.2,
+     "fin": 4.48
+    },
+    {
+     "t": "cifra",
+     "inicio": 4.56,
+     "fin": 4.96
+    },
+    {
+     "t": "te",
+     "inicio": 4.987,
+     "fin": 5.04
+    },
+    {
+     "t": "habrían",
+     "inicio": 5.08,
+     "fin": 5.36
+    },
+    {
+     "t": "enseñado",
+     "inicio": 5.424,
+     "fin": 5.84
+    },
+    {
+     "t": "a",
+     "inicio": 5.92,
+     "fin": 6
+    },
+    {
+     "t": "ti?",
+     "inicio": 6.107,
+     "fin": 6.32
+    }
+   ]
+  }
+ ]
+}

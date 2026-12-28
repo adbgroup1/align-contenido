@@ -1,0 +1,51 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "alain",
+  "tomas": "tomkxGQGz4b1kE0EM722"
+ },
+ "apuesta": {
+  "patron": "Ana y Pablo, 1.209 vistas, y dos hermanas y el dólar, 1.242 (dos personas, la misma situación, dos finales); fuera, RADAR #2 / H96 (FVSwYEkLjN0, 570 mil; ZaPh71PaSOs, 14,5 mil)",
+  "eleccion": "quién tiene más a los diez años: el que compra o la que alquila e invierte",
+  "error_evitado": "dos personas sin decisión: el que mira apuesta en el segundo cero y la frase del cuñado («alquilar es tirar el dinero») provoca comentario"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "La misma casa. Uno compra; la otra alquila e invierte la diferencia. ¿Quién tiene más a los diez años?"
+  },
+  {
+   "id": "promesa",
+   "texto": "Apuesta. A los veinte, la respuesta cambia."
+  },
+  {
+   "id": "cuerpo",
+   "texto": "Casa de trescientos mil. Tomás pone noventa mil de entrada. Sofía alquila e invierte esos noventa mil."
+  },
+  {
+   "id": "tomas",
+   "personaje": "tomas",
+   "texto": "[sarcastic] Alquilar es tirar el dinero."
+  },
+  {
+   "id": "bucle",
+   "texto": "¿Lo es?"
+  },
+  {
+   "id": "anio10",
+   "texto": "Año diez: Sofía, doscientos cuatro mil. Tomás, ciento setenta y seis. Gana la que alquila."
+  },
+  {
+   "id": "bucle2",
+   "texto": "¿Entonces comprar es tirar el dinero? Tampoco."
+  },
+  {
+   "id": "wow",
+   "texto": "Hacia el año quince, empatan. En el veinte gana Tomás: trescientos setenta y seis contra trescientos cuarenta."
+  },
+  {
+   "id": "cierre",
+   "texto": "Depende de los años que te quedes. ¿Tú qué firmarías?"
+  }
+ ]
+}
