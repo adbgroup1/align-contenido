@@ -108,3 +108,6 @@
 
 - Mediana fija 255 a 48 h. **GTA 5,12× → DESPEGA (umbral 1.275).** W52-02 2,58×; cine 1,47×; Lee Majors 0,55×; cofres 0,59×; W52-03 0,53× (a menor edad).
 - YouTube por vídeo y seguidores ganados: sin dato.
+
+## Medida 28 dic 2026 (10:00 Madrid), solo cambios
+W52-08 «0,5 % o 10.000 $» 1.467 (2,6 d) · W52-15 jitomate 179 · W52-09 12 días 166 · W52-14 canción 732 · W51-08 montaña rusa 175 · W52-05 La Calcu 1.408 · W52-13 Marvel 1.635 · W51-10 114 · W52-03 137. YouTube: W52-08 1.241, jitomate 610, 12 días 946, montaña 1.059, W52-05 1.050. Sin cambios de veredicto.
