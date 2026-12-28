@@ -22,10 +22,11 @@ Si un guion rompe un **límite legal** de `GUIA.md` (promesas, recomendar produc
 no marcada como hipotética, falta el aviso o vende el curso), corrígelo tú. Si no tiene arreglo, va a `Descartado`
 con el motivo.
 
-### 2 · La apuesta, antes que la nota
+### 2 · La apuesta
 
 Contesta por escrito en `manager.md`, para cada guion: **«¿por qué este pasaría de 1.000 y no se quedaría en 200?»**. Si la
 respuesta vale para cualquier vídeo, no pasa. `Devuelto` directo si:
+- le falta `LE PASA A`, o lo que dice no le pasa a nadie;
 - le falta `SE LO MANDA A`, o la frase no se la escribiría nadie a un amigo;
 - dura más de 30 s;
 - le falta la `APUESTA`, o su `patron` no es un vídeo nuestro de 1.000 o más ni un patrón repetido del RADAR;
@@ -33,34 +34,30 @@ respuesta vale para cualquier vídeo, no pasa. `Devuelto` directo si:
 - no pone al que mira a elegir, calcular, discutir o reconocerse;
 - no cita un encargo de la parrilla, o el puente al dinero llega después del segundo 10.
 
-### 3 · Nota (1–10)
+### 3 · Revisión de fallos (sí o no, sin nota)
 
-| Criterio | Pregunta |
-|---|---|
-| Gancho | ¿Frena el pulgar en 1–3 s, sin sonido? |
-| Estructura | ¿Las piezas de `GUIA.md` en orden (6 en la versión corta), con promesa antes del segundo 5 y un bucle abierto? Si falta una, no pasa de 7 |
-| Reacción | ¿Qué escribiría alguien en los comentarios? ¿A quién se lo mandaría? |
-| Retención | ¿Cada momento obliga a ver el siguiente? (Carrusel: ¿obliga a deslizar?) |
-| Gracia | ¿Hay algo divertido que se ve en la animación, no solo que se dice? |
-| Público | ¿Se entiende igual en Madrid, Bogotá y Miami, en dólares o euros? |
-| Distinto | ¿Se distingue de los últimos vídeos? |
+Contesta las 8 preguntas de «La revisión de fallos» de `GUIA.md` con sí o no y la prueba en una línea (la frase, la escena). La 5,
+mirando las miniaturas de los 5 últimos vídeos (`media/`). **Si dudas, es «no».** No pongas ninguna nota, tampoco en Notion.
 
 ### 4 · Bucle de mejora (hasta 3 vueltas por guion)
 
-- **Antes de puntuar, un repaso de comediante:** léelo en voz alta, escribe 3 remates nuevos y quédate con el mejor (también
-  de los 3 del guionista). Cambia la jerga de un solo país por algo neutro igual de gracioso.
-- **Si no llega a 8, mejóralo tú** siguiendo `align-guion` y vuelve a puntuarlo. Apunta cada vuelta en `manager.md`.
+- **Antes, un repaso de comediante:** lee la voz de corrido, en voz alta, y reescribe lo que no diría una persona. Escribe 3 remates
+  nuevos y quédate con el mejor.
+- **Ayuda, no juez:** compáralo con nuestros 3 mejores y 3 peores (`ERRORES.md`): ¿a cuáles se parece y qué le falta? Úsalo para mejorarlo.
+- **Con algún «no», arréglalo tú** siguiendo `align-guion` y repite la revisión. Apunta cada vuelta en `manager.md`.
 - **Comprueba tú las afirmaciones llamativas**, no solo las cifras. En las empresas (PER, P/S, EBITDA), fecha y fuente, y
   que no se insinúe «compra» ni «está barata».
 
-### 5 · Elige (hasta 5, solo los que llegan a 8)
+### 5 · Elige (hasta 5, solo los que no tienen ningún «no»)
 
-- Pasan a `Revisión manager OK`, con la nota, la hipótesis y el porqué en «Nota del manager». Si son 2, son 2.
+- Pasan a `Revisión manager OK`, con la hipótesis y el porqué en «Nota del manager», que empieza por `REVISIÓN 28 DIC: sin fallos`
+  (así se sabe que pasó por estas reglas). Si son 2, son 2.
 - **La tanda:** al menos 3 de inversión, al menos 4 con un patrón de fuera, como mucho 2 variaciones de algo nuestro y como
-  mucho 1 fuera de los cuatro mecanismos. Si la tanda de Ideas no da para eso, devuélvela y pide otra por el buzón.
-- **Una fecha para cada uno** en `EXPERIMENTOS.md`, sin repetir serie, estilo ni narrador dos días seguidos.
+  mucho 1 fuera de los cuatro mecanismos. Si la tanda de Ideas no da para eso, devuélvela y pide otra por el buzón. Los que se
+  rehacen no cuentan para estos topes.
+- **Una fecha para cada uno** en `EXPERIMENTOS.md`, sin repetir estilo, composición ni narrador dos días seguidos.
 - Los demás, `Devuelto` (con lo que les falta) o `Descartado`.
-- `semanas/<semana>/manager.md` con la tabla de notas. Commit y push.
+- `semanas/<semana>/manager.md` con la revisión de cada guion. Commit y push.
 
 ## Modo B · Parte diario (cada mañana)
 

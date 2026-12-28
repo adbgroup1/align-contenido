@@ -67,7 +67,7 @@ Reescribe la sección «Estado» de `investigacion/EXPERIMENTOS.md`:
 4. **Despega:** si una publicación consigue más de 5 veces la mediana de vistas y de 1.000, márcala arriba del todo como
    **DESPEGA** (no lo llames viral; Andrés, 2 dic), explica por qué crees que ha funcionado y propón **como mucho 2 variaciones** (una muestra nuestra pesa poco). Escríbelas en `buzon/` para `semana` y
    `produccion`, y **en el mismo mensaje, para `investigacion`**, pide que busque fuera quién hace ese mecanismo a lo
-   grande y qué variantes le funcionan. Si la serie ya lleva 2 publicaciones en los últimos 7 días, no pidas más:
+   grande y qué variantes le funcionan. Si la fórmula ya lleva 2 publicaciones en los últimos 7 días, no pidas más:
    pide solo la búsqueda fuera. **Manda un correo a Andrés** esa misma
    mañana (regla «Avisar a Andrés»): «ALIGN: ¡<ID> está despegando! <vistas> vistas en <horas> h».
    **Objetivos en escalera** (`GUIA.md`, «Metas»): si una publicación pasa del objetivo actual de vistas, márcalo

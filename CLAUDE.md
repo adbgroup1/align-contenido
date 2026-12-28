@@ -41,7 +41,7 @@ desaparece al terminar.
   `align-ver-ideas` («mira las ideas»). **Toda idea de Andrés se ve de una forma u otra** (Andrés, 25 nov).
 - **«Estado»** recorre: `Idea → Guion → Revisión manager OK → Renderizado → Aprobado →
   Programado → Publicado → Analizado`, más `Devuelto`, `Cambios pedidos` y `Descartado`. **Producción pone
-  `Aprobado`** cuando la pieza pasa su control de calidad (nota ≥ 8). `Tu revisión` ya no se usa.
+  `Aprobado`** cuando la pieza pasa la revisión de fallos de `GUIA.md`. `Tu revisión` ya no se usa.
 - **Si Andrés veta un vídeo hablando con una sesión de Claude**, esa sesión pone «Tu decisión» = `Descartar` (o
   `Cambios` con «Tus comentarios»). Solo con una orden explícita suya.
 - **«Tu decisión» y «Tus comentarios» los rellena Andrés.** Nunca los cambies tú, salvo para vaciarlos
@@ -145,7 +145,7 @@ La nube solo deja salir a los dominios permitidos en el entorno. Las claves van 
   `GUIA.md`).
 - **El bucle de viralidad:** antes de decidir nada, lee `investigacion/EXPERIMENTOS.md` (arriba: qué ESCALA, qué
   se MATA y las hipótesis abiertas). Si tu trabajo lo cambia, actualízalo en tu commit.
-- **`Aprobado` lo pone Producción** (nota ≥ 8, límites legales cumplidos). Ningún otro agente salta ese control.
+- **`Aprobado` lo pone Producción** (revisión de fallos de `GUIA.md` sin ningún «no»; ya no hay nota). Ningún otro agente salta ese control.
 - **Originalidad:** todo es propio; de otros creadores solo se aprenden patrones (gancho, ritmo, estructura,
   giro, cierre), nunca frases, guiones, imágenes ni música.
 

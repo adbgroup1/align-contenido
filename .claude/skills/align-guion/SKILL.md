@@ -28,9 +28,9 @@ cambios antes que nada.
 
 | # | Quién | Voz en off | Texto en pantalla | Animación / visual | Nota |
 |---|---|---|---|---|---|
-| 1 | narrador | Lo que se oye desde el segundo 0 (números en letra) | … | `DIBUJO: …` | 1 GANCHO |
+| 1 | narrador | Lo que diría un amigo desde el segundo 0 (números en letra) | Lo que la voz **no** dice | `DIBUJO: …` | 1 GANCHO |
 | 2 | narrador | Qué se llevan si se quedan | … | … | 2 PROMESA |
-| … | mama | `[sighs] Yo le dije que no saliera sola.` | … | … | 3 CUERPO |
+| … | sofia | `[laughs] Yo mejor me quedo de alquiler.` | … | … | 3 CUERPO · SORPRESA |
 | … | narrador | Una pregunta que queda colgando (frase propia) | … | … | 4 BUCLE |
 | n | … | Remate o cierre | … + aviso legal | … | 8 CIERRE |
 
@@ -39,9 +39,11 @@ recompensa con el aviso legal.
 
 **Debajo de la tabla:**
 - `ENCARGO` · `ESTILO` · `FORMATO` · `CIERRE` · `REPARTO` (personaje → rol de `videos/voces.json`) · `MATERIA` ·
-  `LECCION` · `CTA` · `ESTRUCTURA` (8 o 6) · `PROGRESO` (sí o no);
-- **APUESTA** (obligatoria): `patron`, `eleccion` y `error_evitado`. Producción la copia a `guion.json`; sin ella no se
+  `LECCION` · `CTA` · `ESTRUCTURA` (6 u 8);
+- **APUESTA** (obligatoria): `patron`, `eleccion`, `error_evitado`, `sorpresa` (qué cambia la escena y en qué segundo) y `distinto` (en qué
+  se diferencia su composición de los 5 vídeos anteriores). Producción la copia a `guion.json`; sin ella no se
   puede producir;
+- **LE PASA A** (obligatoria): qué situación de su vida reconoce el que mira, en una frase. Si es «quiere saber qué es el PER», no vale;
 - **SE LO MANDA A** (obligatoria): a quién se lo mandaría el que mira y la frase exacta que le escribiría. Si la frase no es creíble,
   el guion se rehace;
 - **Hipótesis** y con qué métrica se sabrá;
@@ -51,9 +53,11 @@ recompensa con el aviso legal.
 
 ## Cómo escribir
 
-- **Como lo cuenta un amigo que sabe del tema**, en neutro. La gracia sale de la situación, no del vocabulario. Cada
-  personaje habla a su manera.
-- **Empieza por la elección, el conflicto o la cifra**; el concepto llega solo. El puente al dinero, antes del segundo 10.
+- **La voz, según «Cómo habla la voz» de `GUIA.md`:** dos cifras como máximo, ningún rótulo leído y frases de persona. Escribe
+  primero la voz entera, de corrido, como un audio a un amigo; **después** pártela en escenas y decide qué enseña la pantalla.
+- **Léela en voz alta sin mirar la tabla.** Si no se entiende o suena a informe, se reescribe.
+- **Personajes:** Alain o alguien creado para esta historia, que se entiende desde su primera frase. Nadie de otros vídeos.
+- **Empieza por lo que le pasa a alguien**; el concepto llega solo. El puente al dinero, antes del segundo 10.
 - **Cada escena se gana su sitio:** si se quita y se entiende igual, fuera.
 - **Etiquetas de actuación** (`[laughs]`, `[sarcastic]`, `[whispers]`, `[nervous]`…), una o dos por frase como mucho.
 - **Ritmo de voz:** unas 2,7 palabras por segundo; con Alain, 2,3.

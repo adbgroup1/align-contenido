@@ -221,7 +221,8 @@ Un **estilo** es la piel entera del vídeo: fondo, tipografía, subtítulos, son
 **Objetos con cara** (`objetos.tsx`): `Tarjeta`, `Aguinaldo`, `Cochinito` (retirado: no usar en vídeos nuevos), `Quincena`, `MamaMexicana` (chongo, aretes,
 delantal que se quita con `delantal` 1→0 y `chancla` en la mano; la Bolsa en W50-05), `Chancla` (suelta, para lanzarla) y `Cara` (ponle cara a lo que
 sea). Props: `gesto` (feliz, coqueta, sorpresa, llora, enojo, triste, malvada, neutral) y `habla` (mueve la boca).
-Siempre el mismo diseño para el mismo personaje: son la serie.
+**Ya no son personajes de serie** (28 dic): solo Alain se repite. Sirven como piezas para dibujar a alguien nuevo de esa historia, con otro
+diseño y sin nombre heredado.
 
 **Cierres** (`cierres.tsx`): `Aviso` (obligatorio, pequeño; `caja` para fondos claros o con lista), `ComentarioFijado`,
 `PreguntaFinal`. La tarjeta `CtaCrecer` del kit es un cierre más, no el de siempre.

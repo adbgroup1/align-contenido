@@ -12,7 +12,7 @@ Escribe (o amplía con «Tanda N») `semanas/<semana>/hooks.md`. Por cada idea:
 
 1. **Al menos 3 ganchos de tipos distintos**, con 2 o más fórmulas de `FORMULAS-HOOK.md` (di cuáles). Cada uno con:
    - el texto en pantalla de los 3 primeros segundos (o el título de la portada);
-   - lo que se ve desde el fotograma 0;
+   - lo que se ve desde el fotograma 0 y **lo que dice la voz, que no es lo mismo que el texto** (`GUIA.md`, «Cómo habla la voz»);
    - la **promesa** (antes del segundo 5: qué se llevan si se quedan);
    - la pregunta que deja abierta y cuándo se cierra.
 2. **El ganador**, y por qué. Entre dos parecidos gana el que **pone a elegir, a calcular o a discutir**: retener no basta,
@@ -27,4 +27,5 @@ Escribe (o amplía con «Tanda N») `semanas/<semana>/hooks.md`. Por cada idea:
 ## Reglas
 
 - Que se entienda **sin sonido**. Nunca prometas lo que el vídeo no da, ni rentabilidades.
+- El gancho es algo que le pasa a una persona; el dato llega después. Sin personajes que haya que conocer de antes.
 - Nada de «hoy te explico qué es…» ni de «el dato de este mes».

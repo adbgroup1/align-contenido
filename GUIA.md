@@ -59,16 +59,16 @@ salen de una casilla pendiente:
 | Casilla | Estado (28 dic) | Una forma de contarlo que no sea una clase |
 |---|---|---|
 | Fondos: qué hay dentro | Encargado: E-43, dom 10 ene (de cada 100 $, ¿cuántos van a 10 empresas?) | Abrir la caja: de cada 100 dólares, a dónde va cada uno |
-| ETF: cómo funcionan | Hecho: W53-11, lun 4 ene (el frutero; Aprobado) | Una cesta contra elegir una sola fruta: ¿cuál habrías cogido? |
+| ETF: cómo funcionan | **Rehacer con las reglas del 28 dic:** W53-11 (el frutero) | Una cesta contra elegir una sola fruta: ¿cuál habrías cogido? |
 | PER | Hecho: W52-06, jue 31 dic (dos panaderías) | Dos negocios iguales, dos precios: ¿por cuál pagarías 50 años? |
-| P/S (precio/ventas) | Hecho: W53-09, dom 3 ene (la limonada; Aprobado) | Vende muchísimo y no gana nada: ¿cuánto pagarías? |
-| EBITDA | En Producción: W53-13, mié 6 ene (el restaurante) | El negocio que «gana» dinero hasta que cuentas todo lo que no contó |
+| P/S (precio/ventas) | **Rehacer con las reglas del 28 dic:** W53-09 (la limonada) | Vende muchísimo y no gana nada: ¿cuánto pagarías? |
+| EBITDA | **Rehacer con las reglas del 28 dic:** W53-13 (el restaurante) | El negocio que «gana» dinero hasta que cuentas todo lo que no contó |
 | Analizar una empresa concreta | Encargado: E-44, lun 11 ene (Netflix vale más que Disney) | Una empresa famosa y una sola cifra que lo cambia todo |
 | Cómo gana dinero un negocio | Funciona (GTA, Marvel) | Seguir: es lo que mejor va |
 | Bonos | Encargado: E-46, mié 13 ene (5 % o 12 %: ¿cuál compras?; rehace W52-11) | Dos bonos en la mesa: ¿cuál compras tú? |
 | Interés compuesto | Hecho (1.405 y 241) | Solo con una elección delante |
-| Protección y gestión patrimonial | Hecho: W52-04, vie 1 ene (oro o acciones) | Dos familias con lo mismo; a una se le cae todo a la vez |
-| Planificar la compra de una vivienda | En Producción: W53-10, mar 5 ene (comprar o alquilar) | Dos amigos, la misma casa, dos entradas: lo que paga cada uno al final |
+| Protección y gestión patrimonial | **Rehacer con las reglas del 28 dic:** W52-04 (oro o acciones) | Dos familias con lo mismo; a una se le cae todo a la vez |
+| Planificar la compra de una vivienda | **Rehacer con las reglas del 28 dic:** W53-10 (comprar o alquilar; guion de ejemplo en `semanas/2026-W53/reescrituras.md`) | Dos amigos, la misma casa, dos entradas: lo que paga cada uno al final |
 | Inflación, tipos y productividad («superimportante») | Productividad: E-45, mar 12 ene · tipos: W53-12 devuelto, E-39 en reserva | Un solo tablero: se mueve una pieza y se ve qué arrastra |
 
 **El tema lo pone Alain; la forma, lo que funciona.** Nunca «hoy te explico qué es…».
@@ -83,16 +83,31 @@ salen de una casilla pendiente:
 2. **Uno de estos cuatro mecanismos** (los únicos que en nuestra cuenta han pasado de 1.000; cifras en `ERRORES.md`):
    - una **cifra gigante de algo que todos conocen**, contra otra que la hace parecer una locura;
    - **el que mira elige o calcula**, y se equivoca;
-   - un **personaje reconocible con un conflicto de dinero** en la primera frase;
+   - una **persona con un conflicto de dinero** que cualquiera reconoce, en la primera frase;
    - **dos personas, la misma situación, dos finales**.
 
    Fuera de estos cuatro, **como mucho 1 de cada 7**, y solo con un patrón de fuera muy probado.
 3. **Ninguna fórmula bloqueada.** Dos flojos de la misma fórmula: bloqueada 30 días. Un vídeo **corto** (250–999) se
    puede repetir una vez si cambia el gancho o el mecanismo, no solo el tema.
-4. **Listón en 8**, para el manager y para Producción. Si solo 2 llegan, se aprueban 2. No se rellena. Las notas solas
-   no predicen (vídeos con 7,8 y 8 se quedaron en 136 y 209): la `APUESTA` pesa más que la nota.
-5. **Variedad:** de la misma serie o fórmula, como mucho 2 por tanda y 2 de cada 7 publicaciones, y nunca dos días
-   seguidos, aunque despegue.
+4. **Sin nota** (Andrés, 28 dic: el criterio era erróneo). La nota no distinguía los vídeos que llegaban a 1.000 de los que no.
+   Ahora hay una **revisión de fallos, de sí o no**: con un solo «no», el vídeo no sale hasta arreglarlo. Si solo 2 pasan, son 2.
+5. **Se revisa dos veces:** el manager, el guion; y alguien que no ha escrito ni montado el vídeo, el vídeo entero. **Compararlo con
+   nuestros 3 mejores y 3 peores ayuda a mejorarlo**, pero no aprueba ni tumba nada.
+6. **Variedad:** de la misma fórmula, como mucho 2 por tanda y 2 de cada 7 publicaciones, y nunca dos días seguidos, aunque
+   despegue.
+
+### La revisión de fallos
+
+| # | Pregunta | Si es «no» |
+|---|---|---|
+| 1 | ¿Arranca con algo que le pasa a una persona, no con un dato ni un concepto? | Rehacer el gancho |
+| 2 | ¿Lo diría así un amigo en voz alta? ¿Dice **dos cifras como máximo** y no lee ningún rótulo? | Reescribir la voz |
+| 3 | ¿Alguien que nunca ha visto un vídeo nuestro sabe quién es cada personaje desde su primera frase? | Presentarlo o quitarlo |
+| 4 | ¿Hay una sorpresa que **cambia la escena** y que nadie espera? | Inventarla antes de seguir |
+| 5 | ¿Se distingue de los 5 vídeos anteriores con el sonido quitado? | Otra composición |
+| 6 | ¿Hay al menos una broma que se ve, no solo que se dice? | Buscarla en la situación |
+| 7 | ¿El que mira elige, calcula o apuesta, y se lo mandaría a alguien concreto? | Rehacer la apuesta |
+| 8 | ¿Cumple los límites legales, la moneda, el neutro y los 30 s? | Corregir |
 
 ## Se aprende de fuera
 
@@ -106,10 +121,10 @@ salen de una casilla pendiente:
 
 | # | Pieza | Qué hace |
 |---|---|---|
-| 1 | **Gancho** | Frena el pulgar en el segundo 0: se ve y se lee lo mismo, en mitad de la acción |
+| 1 | **Gancho** | Frena el pulgar en el segundo 0, en mitad de la acción. La imagen enseña una parte y la voz cuenta otra |
 | 2 | **Promesa** | Antes del segundo 5: qué se llevan si se quedan |
 | 3 | **Cuerpo 1** | Algo útil o sorprendente que se entiende solo |
-| 4 | **Bucle abierto** | **La más importante:** una pregunta colgando, que se oye y se ve; se responde después |
+| 4 | **Bucle abierto** | **La más importante:** una pregunta colgando; se responde después |
 | 5 | **Cuerpo 2** | Cierra ese bucle y da la siguiente recompensa |
 | 6 | **Bucle 2** | Otra pregunta, más fuerte |
 | 7 | **Cuerpo 3** | Lo mejor del vídeo: la cifra, el giro o el remate |
@@ -117,18 +132,45 @@ salen de una casilla pendiente:
 
 - **Versión corta (15–30 s), 6 piezas:** gancho, promesa, cuerpo, bucle, cuerpo final y cierre.
 - **Sin bucle abierto o sin promesa, el guion no está terminado.** Cada fila lleva su pieza en «Nota».
-- **Progreso visible** cuando se pueda (contador, chapas, «2 de 3») y **una sola metáfora física** para todo el vídeo.
+- **Las piezas son el esqueleto, no el dibujo:** dos vídeos con las mismas piezas no pueden parecerse. Contadores, chapas y «2 de 3»,
+  solo si la historia los pide.
 - **Duración: 30 s como máximo** en los guiones nuevos (28 dic, en prueba): normalmente, la versión corta, sin segundo bucle ni
   relleno. Los que ya estaban hechos salen como están.
 - **Algo cambia en pantalla cada 2–3 s.** El conflicto va en la primera frase; se encadena con «pero» y «así que».
 
-## Humor, personajes y cierre
+## La historia: por qué le importa a quien mira
 
-- **Contado como historia, conflicto o juego, nunca como clase.** La gracia sale de la situación y se ve en la animación.
-  Nunca reírse de quien tiene poco dinero. Una comedia sin personaje conocido ni cifra es una fórmula bloqueada.
-- **El personaje de la marca es Alain animado.** **La Tía Chuy y el Cochinito ya no se usan** (Andrés, 26 dic: no le gustan).
-- **Otros personajes de serie**, siempre con el mismo diseño, nombre y voz neutra: la Mamá, el Primo Charly, la Abuelita, el
-  de la oficina, La Calcu, la Tarjeta y el Sueldo.
+- **Se parte de algo que le pasa a la gente** (una discusión, una vergüenza, una tentación, una duda), y el dinero sale de ahí.
+  Nunca se da por hecho que el tema interesa. Contado como historia, conflicto o juego, nunca como clase.
+- **Humor de situación, que se ve en la animación.** Nunca reírse de quien tiene poco dinero.
+- **Una sorpresa por vídeo que cambia la escena:** se rompe el decorado, entra quien no debía, lo pequeño resulta enorme, la
+  historia se da la vuelta. Un destello, un zoom o un número grande no son una sorpresa.
+
+## Cómo habla la voz
+
+*Andrés, 28 dic: la voz «dice todos los datos que están en pantalla» y nadie habla así.*
+
+- **La voz cuenta; la pantalla enseña.** La voz no lee rótulos ni repite cifras que ya se ven: reacciona, exagera, duda, bromea.
+- **Dos cifras como máximo en toda la voz.** Las demás, solo en pantalla. Los plazos («diez años después») no cuentan.
+- **Frases de persona, no de tabla.** Se lee en voz alta: si suena a gráfico o a noticia, se reescribe.
+
+| No | Sí |
+|---|---|
+| «Año 1: perdiste 5 dólares» | «El primer año solo pierdes 5 dólares» |
+| «Año diez: Sofía, doscientos cuatro mil. Tomás, ciento setenta y seis» | «Diez años después, ¿quién va ganando? Ella. Por bastante. Tomás, calladito» |
+| «Casa de trescientos mil. Tomás pone noventa mil de entrada» | «Tomás jura que alquilar es tirar el dinero. Así que compró» |
+
+- **Las frases se encadenan** («pero», «así que», «y entonces»): es alguien contando algo de principio a fin, no rótulos sueltos.
+
+## Personajes, imagen y cierre
+
+- **Solo se repite un personaje: Alain animado.** No hay más personajes de serie, ni animales ni objetos con cara fijos (Andrés,
+  28 dic). La Tía Chuy, el Cochinito, la liebre, la tortuga, La Calcu y los demás, fuera. El **contador que cambia de unidad**
+  sigue valiendo, sin nombre ni cara.
+- **Si no es Alain, alguien creado para esa historia**, y ahí va la creatividad. **Se entiende quién es y qué quiere desde su primera
+  frase.** Nada que solo pille quien vio otro vídeo.
+- **Ningún vídeo comparte composición con el anterior**, ni se parece a los 5 últimos: cambian el sitio, el encuadre, lo que se
+  mueve y los colores, no solo el tema. Un estilo es un punto de partida, no una plantilla.
 - **Estilos** (la piel del vídeo) en `videos/src/estilos/`, manual en `videos/KIT.md` y catálogo en
   `investigacion/ESTILOS.md`. Si falta uno, Producción lo construye. El favorito de Andrés: **«construye desde cero»**, un
   objeto que se monta pieza a pieza en un plano fijo.
@@ -147,6 +189,8 @@ salen de una casilla pendiente:
   - **Siempre su voz clonada con su modelo** (`personajes.alain`: `eleven_v4`). **Nunca `eleven_v3`** (suena mexicano) y
     **nunca se acelera**: si sale largo, se recorta el texto. Habla más despacio: unas 2,3 palabras por segundo.
   - Su cara solo con su voz, y su voz solo con su cara. Sus audios no se suben nunca al repo.
+- **En estudio (28 dic):** Andrés está comparando audios para que las voces suenen menos apagadas. Hasta que elija, no se cambian
+  los ajustes de `voces.json` ni el modelo.
 - **Los demás:** voces neutras de `videos/voces.json` con `eleven_v3` y una o dos etiquetas de actuación por frase
   (`[laughs]`, `[sarcastic]`, `[sighs]`…). La del narrador la eligen los datos (H68).
 - **Música** con licencia de `videos/public/musica/LICENCIAS.md`; efectos de `videos/public/sfx/`. La voz se entiende

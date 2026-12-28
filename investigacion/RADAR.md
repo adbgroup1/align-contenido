@@ -48,7 +48,7 @@ El dinero detrás de las cosas (mediana 3,7 mil) es la persona con un acto absur
   [cOV84FuZ9bM](https://www.youtube.com/shorts/cOV84FuZ9bM) Wagyu **43 mil**, 1,6 s por plano.
 - **Ronda de tarde 28 dic (G, 14 días):** Economia animada [JrzDV8iS8-U](https://www.youtube.com/shorts/JrzDV8iS8-U) «¿Por qué este cajero gana dinero con cinco bancos al lado?» **33 mil (r 324)**, en español: paradoja + rival que se burla + giro en la pantalla del cajero · Outlastted [NpaQ3FbAa8I](https://www.youtube.com/shorts/NpaQ3FbAa8I) buffet ilimitado **102 mil (r 249)**: los clientes quieren arruinarlo y el negocio gana igual · Nagisa Canz [M1aViONT-tk](https://www.youtube.com/shorts/M1aViONT-tk) cómo gana el banco **213 mil en 1 día (r 8,3)**, con dos clientes simétricos (#2 dentro de #1) · Nika KPOP [_0z2BewDZeQ](https://www.youtube.com/shorts/_0z2BewDZeQ) «por esto X es tan caro» **705 mil en 21 s**.
 - **Gancho 0–3 s:** la paradoja en una línea («no tiene ni una casa», «vende colores sin fabricarlos») y la persona haciendo lo absurdo.
-- **En ALIGN:** Alain narra (H65) o personaje de serie; `pizarra` o 2D; la marca **solo nombrada**. Una metáfora física por vídeo (la balanza,
+- **En ALIGN:** Alain narra (H65) o alguien creado para la historia; `pizarra` o 2D; la marca **solo nombrada**. Una metáfora física por vídeo (la balanza,
   el cubo). Casillas: **cómo gana dinero un negocio**, **P/S** (W53-09 ya en cola), **EBITDA**. Cifras públicas con fecha y fuente.
 - **No hacer:** McDonald's inmobiliaria (10+ canales en 30 días, todos 1,2 mil) ni la impresora (ya la hizo El dinero detrás, 1,7 mil).
 - **¿Probado?** Afín: W52-13 Marvel 1.628 · W51-09 GTA VI 1.310. W52-01 el cine, 368 (sin persona).
@@ -114,7 +114,7 @@ El dinero detrás de las cosas (mediana 3,7 mil) es la persona con un acto absur
 - **Evidencia:** ChileClips [Ha40Z3HBUFA](https://www.youtube.com/shorts/Ha40Z3HBUFA) «If somebody sent you this, you OWE them money» **66 mil (r 159)** (C; bolso de 900 $ contra
   deuda de 20 $) · Mi Vida en Sketches [wfm17ex776U](https://www.youtube.com/shorts/wfm17ex776U) «Son cinco euros. Cómprate un piso», 18 mil (r 21) · Little Mischief
   [lY2ivYpQaRk](https://www.youtube.com/shorts/lY2ivYpQaRk) se pagó su propio regalo, 138 mil · Before the Checklist [CD_0jckRqYI](https://www.youtube.com/shorts/CD_0jckRqYI) 31 mil.
-- **En ALIGN:** la Abuelita y sus 20 $ «para la casa» + La Calcu: cuántos hacen falta para la entrada. Recado: «Si alguien te mandó esto, cree que
+- **En ALIGN:** una abuela creada para la historia y sus 20 $ «para la casa» + un contador: cuántos hacen falta para la entrada. Recado: «Si alguien te mandó esto, cree que
   gastas así» (con cifras). Nunca reírse de quien tiene poco.
 - **¿Probado?** Mecanismo: la que organiza 1.853. El recado, no (CTA «envíaselo» = 0 compartidos: el recado tiene que estar en el título, no al final).
 

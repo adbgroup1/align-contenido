@@ -22,7 +22,7 @@ todo el rato los mismos errores».*
 |---|---|---|
 | Dato suelto de inflación, precios o tasas de un país | W52-15 jitomate 178 · inflación de noviembre 130 · botón de la Fed 179 · 12 días de Navidad (precios) 162 | Solo si hay un personaje o una decisión que le cambia la vida a quien mira, y en dólares o euros |
 | Concepto de inversión explicado, sin nada que decidir | Cetes 143 · burbujas 113 · montaña rusa 171 | Poner al que mira a elegir o a calcular (ver abajo) |
-| Comedia suelta, sin personaje conocido ni cifra | W52-03 regalo a plazos 136 · última hora, quincena 140 · suegra 178 | Personaje de serie con un conflicto claro, o fuera |
+| Comedia suelta, sin conflicto de dinero ni cifra | W52-03 regalo a plazos 136 · última hora, quincena 140 · suegra 178 | Alguien creado para esa historia, con un conflicto claro, o fuera |
 | Biografía o cifra antigua de un famoso | Buffett 39 · Lee Majors 142 | Una decisión suya (una compra, un error) contra la cifra de hoy |
 | Lotería, concursos y premios | El Gordo 149 · 12 cofres 150 | Nada por ahora |
 
@@ -34,7 +34,7 @@ todo el rato los mismos errores».*
 |---|---|
 | **Cifra gigante de algo que todos conocen, contra otra que la hace parecer una locura** | Marvel 1.628 · GTA VI 1.310 · canción de 1994, 729 |
 | **El que mira tiene que elegir o calcular, y se equivoca** | 1.000 dólares para todos 1.405 · bajó 50 %, subió 50 %, 658 |
-| **Personaje reconocible con un conflicto de dinero en la primera frase** | Tía Chuy 2.649 y 1.657 (personaje retirado; vale el mecanismo) · la que organiza, 1.853 |
+| **Persona con un conflicto de dinero que cualquiera reconoce, en la primera frase** | Tía Chuy 2.649 y 1.657 (personaje retirado; vale el mecanismo) · la que organiza, 1.853 |
 | **Dos personas, la misma situación, dos finales** | Ana y Pablo 1.209 · dos hermanas y el dólar 1.242 |
 
 **Pista sobre el porqué (no es una prueba):** desde el 7 dic, los flojos pierden en los 3 primeros segundos casi

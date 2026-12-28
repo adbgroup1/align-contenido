@@ -31,7 +31,7 @@ cifra que use en la fuente enlazada.
     vivas donde vivas.
   - **Dato:** 145 % y 10 jul 2027 (EFE, 23 dic 2026). Cuánto subieron los precios por los aranceles: **sin dato**; el
     guion usa un ejemplo redondo **marcado como ejemplo** («un juguete de 10 dólares…»).
-  - **Ángulo:** La Calcu (H57) o HUD: «un juguete de 10 dólares sale de China; en la aduana le ponen el 145 %: ¿quién pone
+  - **Ángulo:** contador que cambia de unidad (H57, sin personaje): «un juguete de 10 dólares sale de China; en la aduana le ponen el 145 %: ¿quién pone
     los 14,50?». Tres sospechosos (la fábrica, la tienda, tú): el que mira apuesta y la cuenta acaba en su carrito.
   - **Mecanismo:** **el que mira elige o calcula, y se equivoca** (casi todos dicen «la fábrica china»).
   - **Cuidado legal:** política solo como hechos publicados, sin opinar de gobiernos ni personas; nada de «compra
@@ -52,7 +52,7 @@ cifra que use en la fuente enlazada.
   - **Ángulo:** «Este año sí voy a ahorrar», dicho por la misma persona en cinco eneros seguidos (2023 a 2027), con la
     alcancía siempre vacía; el sexto enero no promete nada: programa el ahorro y se olvida. Remate: «no te faltó fuerza
     de voluntad, te sobró la decisión de cada mes».
-  - **Mecanismo:** **personaje reconocible con un conflicto de dinero** en la primera frase (Alain u otro de la serie;
+  - **Mecanismo:** **personaje reconocible con un conflicto de dinero** en la primera frase (Alain u otro creado para esta historia;
     la que organiza, 1.853), con progreso visible (los cinco eneros).
   - **Cuidado legal:** sin bancos, apps ni cuentas con nombre; no prometer cuánto se acumula; no decir dónde invertir lo
     ahorrado. Nada de «quincena»: «el día que cobras». W53-05 (sáb 2, si sale) es de deudas; este, de ahorro, una
@@ -155,10 +155,10 @@ cifra que use en la fuente enlazada.
     recuperarlos. Es la misma cuenta que hace cualquier negocio con cualquier gasto: cuánto margen deja cada venta.
   - **Dato:** 10 M$ / 30 s ≈ **333.000 $ por segundo** (cuenta propia sobre la cifra pedida). El margen por producto:
     **Ejemplo hipotético** (p. ej., «una bebida que deja 0,50 $»).
-  - **Ángulo:** La Calcu: «10 millones por 30 segundos. Si cada lata te deja 50 centavos, ¿cuántas latas tienes que
+  - **Ángulo:** contador que cambia de unidad: «10 millones por 30 segundos. Si cada lata te deja 50 centavos, ¿cuántas latas tienes que
     vender?». El que mira apuesta; el contador sube hasta **20 millones de latas**. Giro: y eso, solo para quedar igual.
   - **Mecanismo:** **cifra gigante de algo que todos conocen** contra otra que la hace parecer una locura + **el que
-    mira calcula** (H57 La Calcu, 1.572 · 1.405 · 1.310; como mucho 2 en 7 días).
+    mira calcula** (H57, 1.572 · 1.405 · 1.310; como mucho 2 en 7 días).
   - **Cuidado legal:** ninguna marca, equipo, liga ni logotipo (ni el de la NFL ni el de la cadena: «el partido más visto
     de EE. UU.»); sin jugadores ni cantantes del medio tiempo; la cifra, «se pedían» con fuente y fecha.
 

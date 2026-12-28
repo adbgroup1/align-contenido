@@ -27,12 +27,15 @@ el manager elige hasta 5. Cada idea lleva:
 - **ENCARGO** y **casilla** de la lista de Alain, si la cubre.
 - **APUESTA:** `patron` (vídeo nuestro de 1.000 o más, o patrón del RADAR, con vistas), `eleccion` (qué elige, calcula o
   apuesta el que mira) y `error_evitado`.
-- **MECANISMO:** cifra gigante · elegir o calcular · personaje con conflicto · dos personas, dos finales. Si es otro, por qué.
+- **MECANISMO:** cifra gigante · elegir o calcular · persona con un conflicto · dos personas, dos finales. Si es otro, por qué.
 - **Hipótesis** del tablero (`H3`) o una nueva, que añades a `EXPERIMENTOS.md` con el siguiente número.
+- **LE PASA A:** qué situación de su vida reconoce el que mira. Si no hay ninguna, no es una idea.
+- **LA SORPRESA:** qué pasa en pantalla que nadie espera y que cambia la escena.
+- **LA IMAGEN:** dónde ocurre y qué se mueve, distinto de los 5 últimos vídeos (mira sus miniaturas en `media/`).
 - **El gancho**, en una frase, y por qué frena el pulgar.
 - **Las recompensas:** al menos dos, con un bucle abierto entre ellas. Si solo hay un dato, no es una idea: es una frase.
 - **A quién se lo mandaría el que mira y qué le diría.** Si no sabes contestar, fuera.
-- `PIEZA` (reel o carrusel) · `FORMATO` · `ESTILO` · `CIERRE` · `PERSONAJES` · `DURACION` · `CTA` (sí o no) ·
+- `PIEZA` (reel o carrusel) · `FORMATO` · `ESTILO` · `CIERRE` · `PERSONAJES` (Alain o alguien creado para esta historia; nadie de otros vídeos) · `DURACION` · `CTA` (sí o no) ·
   `MATERIA` (inversion, finanzas o vida) · `LECCION` (sí o no). Se apuntan para que Resultados los cruce.
 - **Los datos** que hacen falta y su fuente prevista.
 

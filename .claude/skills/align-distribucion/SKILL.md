@@ -35,13 +35,12 @@ Si no hay ninguna, responde «Sin nada que programar» y termina.
   si chocan, la actualidad va al otro día. Corrige también la fecha en Notion y en el Calendario. Si ha caducado, `Descartado`.
 - **Orden del resto:** 1) lo que tiene fecha límite · 2) variaciones de lo que DESPEGA o ESCALA · 3) lo que más se parezca a algo
   que pasó de 1.000 (mira su `APUESTA`).
-- **Antes de programar cada uno**, comprueba: sin pesos ni referencias de un solo país, sin fórmula bloqueada, nota de 8 o
-  más, y nada retirado en «Nota del manager». Si falla, `Devuelto` con el motivo.
-- **Los hechos antes del 26 dic** pasaron con el listón viejo: solo se programan si tienen fecha asignada en
-  `EXPERIMENTOS.md`.
+- **Antes de programar cada uno**, comprueba: sin pesos ni referencias de un solo país, sin fórmula bloqueada, con
+  `REVISIÓN 28 DIC: sin fallos` en «Nota del manager» y nada retirado en ella. Los que no la llevan no se programan. Si falla, `Devuelto` con el motivo.
+- **Los que ya estaban programados el 28 dic** (del 29 al 31: W53-07, W53-01 y W52-06) salen como están, aunque se corran un día.
 - **Si no hay nada bueno para un día, no se publica nada** (Andrés, 28 dic). Dilo en el resumen y deja un mensaje en `buzon/` para
   `produccion` y `semana` con la fecha, sin pedir relleno.
-- **Tope por serie:** 2 de cada 7 y nunca dos días seguidos. Tampoco tres de Alain seguidos.
+- **Tope por fórmula:** 2 de cada 7 y nunca dos días seguidos. Tampoco tres de Alain seguidos.
 - **Hora:** de partida, 13:30 de México. Prueba otras como experimento y apúntalas (H41). `America/Mexico_City`.
 
 ## 3. Crea la publicación
