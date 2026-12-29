@@ -26,6 +26,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { exigir } from "./control.mjs";
+import { buscarCorte, leerWav, niveles } from "./cortes.mjs";
 
 const [id, ...flags] = process.argv.slice(2);
 if (!id) {
@@ -237,20 +238,25 @@ const grabarTirada = async (rol, indices) => {
   const fin = duracion(entera);
   let n = 0;
   const grupos = cuantas.map((c) => r.palabras.slice(n, (n += c)));
+  const plano = join(dir, `_tirada-${rol}.wav`);
+  ffmpeg(["-v", "error", "-y", "-i", entera, "-ac", "1", "-ar", "44100", "-c:a", "pcm_s16le", plano]);
+  const { pcm, hz } = leerWav(readFileSync(plano));
+  const db = niveles(pcm, hz);
   const cortes = [0];
   for (let k = 1; k < grupos.length; k++) {
-    const antes = grupos[k - 1].at(-1).fin;
-    const hueco = Math.max(0, grupos[k][0].inicio - antes);
-    cortes.push(SUENA.test(textos[k]) ? antes + Math.min(0.12, hueco / 2) : antes + hueco - Math.min(0.08, hueco / 2));
+    const { corte, silencio } = buscarCorte(db, grupos[k - 1].at(-1).fin, grupos[k][0].inicio, SUENA.test(textos[k]));
+    cortes.push(corte);
+    if (silencio < 0.05) console.warn(`CORTE DUDOSO antes de «${guion.escenas[indices[k]].id}»: no hay silencio entre las dos frases. Vuelve a grabar (o acaba la anterior con «…»).`);
   }
   cortes.push(fin);
   const out = {};
   indices.forEach((i, k) => {
     const [a, b] = [cortes[k], cortes[k + 1]];
-    ffmpeg(["-v", "error", "-y", "-i", entera, "-af", `atrim=${a.toFixed(3)}:${b.toFixed(3)},asetpts=PTS-STARTPTS`, "-b:a", "160k", join(dir, `${guion.escenas[i].id}.mp3`)]);
+    ffmpeg(["-v", "error", "-y", "-i", plano, "-af", `atrim=${a.toFixed(3)}:${b.toFixed(3)},asetpts=PTS-STARTPTS,afade=t=in:d=0.008,afade=t=out:st=${(b - a - 0.03).toFixed(3)}:d=0.03`, "-ar", "44100", "-b:a", "160k", join(dir, `${guion.escenas[i].id}.mp3`)]);
     out[i] = { modelo, tiempos: `${r.tiempos}, de una tirada`, palabras: grupos[k].map((p) => ({ t: p.t, inicio: Math.max(0, p.inicio - a), fin: p.fin - a })) };
   });
   unlinkSync(entera);
+  unlinkSync(plano);
   return out;
 };
 
