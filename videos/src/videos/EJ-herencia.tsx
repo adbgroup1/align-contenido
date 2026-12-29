@@ -152,7 +152,7 @@ const pintaMovil = (x: CanvasRenderingContext2D, hablando: boolean, t: number) =
   });
 };
 const usarTexturas = () => {
-  const [madera, ciudad, retrato, na, nb, foto] = useLoader(THREE.TextureLoader, ["madera.jpg", "ciudad.jpg", "retrato.jpg", "notario-a.png", "notario-b.png", "foto.jpg"].map((n) => staticFile(DIR + n)));
+  const [madera, ciudad, retrato, na, nb, foto] = useLoader(THREE.TextureLoader, ["madera.jpg", "ciudad.jpg", "retrato.jpg", "notario-a.webp", "notario-b.webp", "foto.jpg"].map((n) => staticFile(DIR + n)));
   return useMemo(() => {
     for (const x of [madera, ciudad, retrato, na, nb, foto]) {
       x.colorSpace = THREE.SRGBColorSpace;
