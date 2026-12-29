@@ -2,10 +2,12 @@
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Decimonovena parrilla. Del mar 29 dic al jue 7 ene: programados W53-07 (29), W53-14 Moderna o W53-01 (30), W53-01 o W52-06
-(31) y W52-06 o nada (vie 1); del sáb 2 en adelante, **las reescrituras** de los parados del 28 dic (W52-04, W53-08, W53-09,
-W53-10, W53-11, W53-13; Notion, 29 dic: todos en `Devuelto`), según salgan, y si no hay nada bueno, el día queda vacío.
-**Los huecos libres siguen siendo del vie 8 al jue 14 ene**: los llena la tanda del mié 30. Todo en dólares o euros.*
+*Al día con el formato del 29 dic (historias y básicos, `GUIA.md`, «La idea de la cuenta»). **«La herencia» y su básico ya están escritos** (W01-01 a W01-04), y se montan del 30 dic al 1 ene.
+**Todos los encargos de abajo valen como básicos;** sus días ya no cuentan, solo su caducidad. Todo en dólares o euros.*
+
+**Falta, y es lo primero (Temas, mié 30 a las 09:30):** 3 parejas nuevas de historia y básico con el formato de `align-temas`, Paso 3. Pistas para la próxima serie, sin escribir: te ofrecen
+trabajar un año cobrando el triple si no preguntas a qué se dedica la empresa (E-44, analizar una empresa) · encuentras en tu cuenta un dinero que no es tuyo y nadie lo reclama
+(E-46, prestar y que te paguen intereses) · tu jefe te vende el negocio por un euro, con una condición (E-48, de qué vive un negocio).
 
 **Casillas de Alain que cubre esta semana:** fondos por dentro (E-43), analizar una empresa concreta (E-44),
 productividad (E-45) y bonos (E-46): **4 de 7**. Las de ETF, P/S, EBITDA, protección y vivienda van por las reescrituras
@@ -20,7 +22,7 @@ pasan de 1.400 vistas; sin prueba no entra) y vuelve al banco (`TEMAS.md`, T-1);
 Anthropic entra en el Nasdaq-100 (ya retirado como E-33) y petróleo por encima de 90 $ ([Valora Analitik](https://www.valoraanalitik.com/premercado-bolsas-arrancan-semana-en-positivo-asia-sube-futuros-de-wall-street-avanzan-y-petroleo-supera-los-us90/)):
 nada que pase los filtros (oro y bitcoin, ya esta semana; precios sueltos, bloqueado). No se rellena con temas flojos.
 
-## Esta semana
+## Básicos libres
 
 ### Vie 8 ene
 - **E-36 · Un arancel del 145 % no lo paga China: ¿quién pone el dinero de verdad?** · `P2` · inversión: no (macro; puente a bolsa) · caduca: 15 ene (el ancla; la idea no caduca) · nuevo el 25 dic

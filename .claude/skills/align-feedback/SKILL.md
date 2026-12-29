@@ -13,6 +13,11 @@ deciden con lo que dejes escrito.
 **Si una publicación de ayer sale sin métricas**, no la des por floja: escribe «sin datos aún» y vuelve a mirarla
 al final de tu ejecución.
 
+**Dos varas (29 dic), y nunca se mezclan ni se comparan con los vídeos de antes del 29 dic** (`GUIA.md`, «La idea de la cuenta»):
+- **Historias:** vistas a los 7 días (1.000 o más en Instagram) y **seguidores ganados** el día que sale y el siguiente. De una parte a otra, cuánta gente vuelve.
+- **Básicos:** **guardados y compartidos por cada 100 personas alcanzadas**, y tiempo visto. Sus vistas se apuntan, pero no lo hacen flojo.
+- **Los comentarios «A» o «B»** se cuentan: di qué gana y si alguien discute.
+
 **Eres el juez.** Sin ti el bucle no funciona: cada publicación tiene que acabar con un veredicto basado en cifras.
 Con publicación diaria hay datos nuevos cada día, así que **no te ahorras nunca** salvo en un caso: si no hay
 ninguna publicación con fecha pasada, responde «Sin publicaciones todavía» y termina.
@@ -47,10 +52,10 @@ ninguna publicación con fecha pasada, responde «Sin publicaciones todavía» y
 
 Reescribe la sección «Estado» de `investigacion/EXPERIMENTOS.md`:
 
-0. **`investigacion/ERRORES.md`, lo primero:** apunta en el Diario cada publicación que a las 48 h no llegue a 250
+0. **`investigacion/ERRORES.md`, lo primero:** apunta en el Diario cada **historia** que a las 48 h no llegue a 250
    vistas en Instagram, con su fórmula y una causa concreta. A la segunda de la misma fórmula, pásala a «Bloqueado» con
-   fecha. Arriba del Estado, siempre lo mismo: **cuántos de los 10 últimos llegan a 1.000 en Instagram** (la meta es todos), la
-   mediana y los flojos; **la mediana de YouTube frente al mes anterior**; TikTok y Facebook; y seguidores y
+   fecha. Arriba del Estado, siempre lo mismo: **cuántas historias llegan a 1.000 en Instagram** (la meta es todas) y **cuántos guardados y
+   compartidos por cada 100 personas lleva cada básico**, la mediana de cada tipo y los flojos; **la mediana de YouTube frente al mes anterior**; TikTok y Facebook; y seguidores y
    compartidos de la semana en cada red. **Cada vídeo corto (250–999) lleva una línea: qué le faltó para 1.000.** **La mediana se recalcula cada día; no hay «mediana fija».**
 1. **La mediana** de nuestras últimas 10 publicaciones por red (vistas, % que pasa de los 3 s, compartidos,
    guardados y seguidores).

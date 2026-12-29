@@ -122,21 +122,22 @@ búscalo en Openverse y bájalo de Freesound. Los dos dominios ya están permiti
 - **Míralo antes de dar el vídeo por bueno:** saca un `remotion still` de cada escena dibujada. Si parece
   casero o de presentación de clase, simplifícalo o cambia la escena a cifras y texto del kit.
 
-## Cine: películas de animación 3D (el método de los reels desde el 29 dic 2026)
+## Escenario: el formato de los vídeos desde el 29 dic 2026
 
-Modelo: `src/videos/EJ-puerta.tsx`. Piezas en `src/estilos/cine.tsx`. Las escenas (`public/img/<ID>/e1.jpg`, `e1b.jpg`…) las dibuja ChatGPT en su nube
-(`investigacion/ESCENAS.md`). **No se usan modelos de vídeo.**
+Un sitio 3D con luz de cine que recorre la cámara. **Modelo: `src/videos/EJ-herencia.tsx`** (unas 280 líneas; cópialo y cambia planos, escena y efectos).
 
-| Pieza | Para qué |
+| Archivo | Qué trae |
 |---|---|
-| `PlanoCine` | Un plano. `poses` = qué imagen entra en qué segundo; `desde` y `hasta` = encuadre (`x`, `y` = punto de la imagen en el centro, 0–1; `z` = acercamiento); `ritmo="latigazo"` + `enLatigazo` = acercamiento seco en una palabra; `golpes` = temblores de cámara. Ya trae polvo, luz y viñeta |
-| `alternar(a, b, desde, hasta, cada)` | Alterna las dos poses mientras alguien habla |
-| `Son` | Cualquier sonido de `public/sfx/` en su segundo. Nuevos: `toc-toc.wav`, `lluvia.wav`, `ronquido.wav` |
+| `src/estilos/serie.tsx` | `<Reel>` (lienzo 3D, cámara, subtítulos, tarjetas A/B, línea legal, voz, música y efectos), `usarImagenes` (las `…-verde.jpg` llegan recortadas), `usarBase` (maderas, papeles pintados, billete, sobre), `usarLienzo`, `nota` y `papel` (documentos escritos), `Fajo`, `Lampara`, `Lluvia`, `Ventana`, `Libreria`, `Movil`, `hablando` |
+| `src/estilos/sets.tsx` | **Los sitios enteros.** `Despacho` (`quien` = dibujo de quien está al otro lado de la mesa) y `Casa` (cocina de noche con cajón, móvil y puerta; `puerta` de 0 a 1 la abre hacia dentro y detrás está el rellano: quien llama, de pie en `[0.2, 0, −3.35]`). **Cada serie añade uno** |
+| `src/estilos/escenario.tsx` | Piezas sueltas en metros: `Caja`, `Cil`, `Bola`, `Cap`, `Lamina` (dibujo plano), `Mano`, `Halo`, `Camara`, `Ambiente`; y `paso`, `mezcla`, `lim` para mover |
 
-- **De una escena salen dos o tres planos** (`z` hasta 2,1; más se ve borroso). Así hay un cambio cada 1–2,5 s con 7 escenas.
-- **El cambio de pose cae en la palabra que lo provoca** (`v.palabras[n].inicio`), no cuando toca.
-- **Sonido de verdad en cada escena:** lo que pasa se oye (la puerta, la lluvia, la cama).
-- Subtítulos `limpio`, `subY={450}`. Ningún rótulo más, salvo `<Aviso />`.
+- **`planos(T)`** es la lista de planos: `en` (segundo), `set`, `de` y `a` (`p` posición, `m` a dónde mira, `f` lente), `modo` y `mano` (temblor de cámara en mano). Los segundos salen de `T`: el
+  comienzo de una escena o de una palabra.
+- **`Escena`** dibuja el sitio que toca y mueve las cosas según `t`. **`efectos(T)`**, los sonidos. **`capas(T)`**, las tarjetas A y B, los cortes, los fundidos y la línea legal.
+- **Medidas reales:** la mesa a 0,75 m, una persona de 1,75 m, los ojos a 1,6 m. Lente 35–50; más de 60 deforma.
+- **Un personaje dibujado** es una `Lamina` de pie: la cámara no puede girar más de 25° a su alrededor, o se ve plano. Si está a contraluz, `tinte` más oscuro.
+- **Las cifras y nombres solo van en papeles y pantallas de la historia.** Encima del vídeo, los subtítulos y las tarjetas.
 
 ## Estilos: que ningún vídeo se parezca al anterior
 

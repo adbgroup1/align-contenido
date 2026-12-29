@@ -1,0 +1,71 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "alain",
+  "primo": "compa"
+ },
+ "apuesta": {
+  "patron": "Oferta de dinero con una condición, en segunda persona, con votación A/B y continuación (patrón de fuera, análisis del 29 dic; historia propia)",
+  "eleccion": "Contarle la verdad a tu pareja y perder el dinero, o mentir y arriesgarte a acabar como tu primo",
+  "error_evitado": "Que haga falta haber visto la parte 1: la primera frase lo cuenta todo",
+  "sorpresa": "Tu primo trae un sobre igual que el tuyo (segundo 9) y, al final, se enciende la luz del pasillo: tu pareja lo ha oído",
+  "distinto": "La puerta se abre y por primera vez hay alguien contigo; la acción pasa en la entrada y en la mesa, no en el despacho"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[conspiratorial] Heredas cincuenta mil euros en secreto. Y esa noche, alguien gira tu picaporte."
+  },
+  {
+   "id": "abre",
+   "texto": "[tense] Abres. Es tu primo. Seis años sin verlo."
+  },
+  {
+   "id": "sobre",
+   "texto": "[whispers] Y trae un sobre… igual que el tuyo."
+  },
+  {
+   "id": "tio",
+   "personaje": "primo",
+   "texto": "¿A ti también te ha salido un tío de la nada?"
+  },
+  {
+   "id": "vacio",
+   "texto": "[curious] Abre el suyo. Vacío."
+  },
+  {
+   "id": "callo",
+   "personaje": "primo",
+   "texto": "Me callé, como me dijeron. Y me lo gasté todo."
+  },
+  {
+   "id": "foto",
+   "texto": "[mysterious] Entonces saca una foto. Es él. Firmando. Y detrás, la misma frase que en la tuya."
+  },
+  {
+   "id": "caso",
+   "personaje": "primo",
+   "texto": "No hice caso. Y al año vinieron a cobrármelo."
+  },
+  {
+   "id": "deuda",
+   "texto": "[serious] Por eso te pedía dinero. No era un favor. Era una deuda… que no le había contado a nadie."
+  },
+  {
+   "id": "luz",
+   "texto": "[nervous] Y en ese momento, se enciende la luz del pasillo."
+  },
+  {
+   "id": "pareja",
+   "texto": "[whispers] Es tu pareja. [tense] «¿Qué sobre?»"
+  },
+  {
+   "id": "eliges",
+   "texto": "[serious] ¿Qué haces? La A: le cuentas la verdad, y pierdes el dinero. O la B: le dices que no es nada, y te queda un año entero mintiendo."
+  },
+  {
+   "id": "sigue",
+   "texto": "[conspiratorial] Sígueme: en la última parte descubres quién hizo las fotos."
+  }
+ ]
+}

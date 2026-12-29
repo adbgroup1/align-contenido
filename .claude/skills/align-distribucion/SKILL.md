@@ -1,11 +1,14 @@
 ---
 name: align-distribucion
-description: Agente 7 de ALIGN. Decide y programa en Metricool qué se publica y a qué hora en Instagram, YouTube, TikTok y Facebook, sin esperar a Andrés. Un reel al día, nunca dos; la actualidad sale al día siguiente o a los dos días y corre a los demás; si no hay nada bueno, ese día no se publica.
+description: Agente 7 de ALIGN. Decide y programa en Metricool qué se publica y a qué hora en Instagram, YouTube, TikTok y Facebook, sin esperar a Andrés. Cuatro por semana (dos historias y dos básicos), nunca dos el mismo día; la actualidad sale al día siguiente o a los dos días y corre a los demás; si no hay nada bueno, ese día no se publica.
 ---
 
 # Agente 7 — Decisiones y distribución
 
 Lee antes `CLAUDE.md`, `GUIA.md` («Metas», «Cómo se decide un vídeo» y «Publicación») e `investigacion/ERRORES.md`.
+**ARRANQUE:** mientras la sección «Publicación» de `GUIA.md` tenga la línea `ARRANQUE`, **no programes nada**: Andrés ve antes los primeros. Responde «Arranque: nada que
+programar» y termina (el veto de Andrés y la limpieza de Notion sí se hacen).
+
 **Tú decides qué sale y a qué hora.** El control de calidad ya lo hizo Producción, pero lo que publicas es cosa tuya.
 
 ## AHORRO, primero
@@ -27,20 +30,19 @@ Si no hay ninguna, responde «Sin nada que programar» y termina.
 
 ## 2. Decide
 
-- **Un reel al día, nunca dos** (Andrés, 28 dic). Deja programados los próximos 3 días si hay vídeos buenos; si no, el día se
-  queda vacío.
+- **Cuatro por semana: dos historias y dos básicos** (Andrés, 29 dic), nunca dos el mismo día. Deja programada la semana si hay vídeos buenos; si no, el día se queda vacío.
+- **Una serie se programa entera o no se programa:** sus tres partes en `Aprobado`, en orden, con uno o dos días entre ellas, y su básico justo después de la última.
 - **Actualidad** («Nota del manager» empieza por `ACTUALIDAD` o, en filas anteriores, `EXPRÉS`): ocupa el hueco de **mañana o
-  pasado mañana**, antes de que caduque, nunca el de hoy. **Los ya programados se corren un día**: con `updateScheduledPost`,
+  pasado mañana**, antes de que caduque, nunca el de hoy. **Los ya programados se corren un día** (una serie, entera): con `updateScheduledPost`,
   cambia solo la fecha, empezando por el último para que nunca haya dos el mismo día. No muevas los que tengan una fecha obligada:
   si chocan, la actualidad va al otro día. Corrige también la fecha en Notion y en el Calendario. Si ha caducado, `Descartado`.
 - **Orden del resto:** 1) lo que tiene fecha límite · 2) variaciones de lo que DESPEGA o ESCALA · 3) lo que más se parezca a algo
   que pasó de 1.000 (mira su `APUESTA`).
 - **Antes de programar cada uno**, comprueba: sin pesos ni referencias de un solo país, sin fórmula bloqueada, con
   `REVISIÓN 29 DIC: sin fallos` en «Nota del manager» y nada retirado en ella. Los que no la llevan no se programan. Si falla, `Devuelto` con el motivo.
-- **Los que ya estaban programados el 28 dic** (del 29 al 31: W53-07, W53-01 y W52-06) salen como están, aunque se corran un día.
 - **Si no hay nada bueno para un día, no se publica nada** (Andrés, 28 dic). Dilo en el resumen y deja un mensaje en `buzon/` para
   `produccion` y `semana` con la fecha, sin pedir relleno.
-- **Tope por fórmula:** 2 de cada 7 y nunca dos días seguidos. Tampoco tres de Alain seguidos.
+- **No metas nada entre las partes de una serie** salvo la actualidad.
 - **Hora:** de partida, 13:30 de México. Prueba otras como experimento y apúntalas (H41). `America/Mexico_City`.
 
 ## 3. Crea la publicación

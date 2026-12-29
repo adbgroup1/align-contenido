@@ -2,7 +2,7 @@
 
 *Lo leen todos los agentes antes de decidir. Arriba, lo más reciente. Limpiado el 26 dic 2026: todo lo anterior está, íntegro,
 en `investigacion/historico/EXPERIMENTOS-hasta-26-dic.md` (consúltalo solo si buscas una hipótesis vieja). **La numeración
-sigue en H105.***
+sigue en H107.***
 
 **Quién escribe qué:** Investigación, Ideas y el manager abren hipótesis · Producción y Decisiones apuntan qué publicación
 prueba cada una · **Resultados** mide y es el único que mueve a ESCALAR o MATAR, con cifras.
@@ -54,14 +54,19 @@ Sin DESPEGA. 3 de 10 llegaban a 1.000; mediana 177; YouTube 1.051 (−13 %). W53
 | Dom 27 | W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain) | H79 + H64 + H65 | Medido 29 dic: IG **161 a 1,6 d (flojo confirmado)** · TikTok 76 · Facebook 215 · YT sin datos aún |
 | Dom 27 (2.ª, EXPRÉS) | W52-16 «Los Vengadores llevan 1.300 M: de tu entrada de 10 $, ¿cuánto se queda el estudio?» (ticket, narrador) | H75 sin Alain + H95 + H97 | Medido 29 dic: IG **499 a 1,4 d** (corto en marcha, 2,8× la mediana) · TikTok 82 · Facebook 197 · YT sin datos aún; 48 h mañana |
 | Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Publicado 28 dic: IG **38 a 0,6 d** (alcance 29, rumbo a flojo) · TikTok **263** · Facebook 205 · YT sin datos aún; 48 h mañana |
-| Mar 29 en adelante | **Vacío.** Vuelve a publicarse con el primer reel de cine (`EJ-puerta`, piloto) cuando Andrés dé el visto bueno al piloto | H104 | `GUIA.md`, primera sección |
+| Mié 30 | **Se monta** W01-02 «La herencia», parte 2 (sin publicar; dirección en `semanas/2027-W01/guiones.md`) | H105 | Guion hecho; ChatGPT dibuja la noche del 29 |
+| Jue 31 | **Se monta** W01-03 «La herencia», parte 3 (sin publicar) | H105 | Guion hecho; dibujo, noche del 30 |
+| Vie 1 | **Se monta** W01-04 «Qué hacer si te caen 50.000 €», básico (sin publicar) | H106 | Guion hecho; dibujo, noche del 31 |
+| Después | Se publican W01-01 (parte 1), 02, 03 y 04, con uno o dos días entre ellos, **cuando Andrés diga «publicad»** | H105 + H106 | `GUIA.md`, «Publicación», ARRANQUE |
 
 **Parados el 29 dic por orden de Andrés** (borrador en Metricool, `Devuelto` en Notion; **no se reactivan ni se programan**): W53-07 cajas, W53-01 pizzas, W52-06 panaderías
 y W53-14 Moderna. Son del estilo antiguo. Tampoco sale ningún otro vídeo hecho antes del 29 dic.
 
-**H104 (29 dic, abierta):** si el reel es una película 3D con Alain metido en un lío, diálogo y remate, sin paneles ni cifras, más de la mitad de los 6 primeros llegan
-a 1.000 vistas en Instagram a los 7 días (antes, 12 de 51). Se mide con los 6 primeros; con menos, no hay veredicto.
+**H105 (29 dic, abierta) · Historias:** una serie de 3 partes en segunda persona, con una oferta de dinero, una condición y final A/B, llega a 1.000 vistas en Instagram a los 7 días en
+al menos 2 de sus 3 partes y deja más seguidores por vídeo que lo anterior (unos 0,9 al día). Se mide con «La herencia» y la serie siguiente (6 vídeos); con menos, indicio.
 
+**H106 (29 dic, abierta) · Básicos:** un básico de Alain que contesta la pregunta que deja la historia consigue 2 o más guardados y compartidos por cada 100 personas alcanzadas
+(los 10 últimos reels: 0 compartidos). Se mide con los 3 primeros.
 **Parados el 28 dic por orden de Andrés** (`Devuelto`; ya no valen su «Aprobado» ni su nota): W52-04, W53-08, W53-09, W53-10, W53-11 y
 W53-13 se rehacen con las reglas nuevas. **W53-05** (Navidad a plazos) y **W53-04** (Tesla–SpaceX) no salen.
 

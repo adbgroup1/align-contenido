@@ -16,6 +16,9 @@ Ideas y el guionista escriben sobre tus encargos y no cambian de tema; el manage
 
 Lee antes `CLAUDE.md` (BUZÓN y AHORRO; tu nombre de agente es «Temas») `GUIA.md` e `investigacion/ERRORES.md`. Después, de `investigacion/EXPERIMENTOS.md`, solo el bloque «Estado» y el último veredicto.
 
+**Qué encargas (Andrés, 29 dic):** **parejas.** Un tema da una **historia** de 3 partes que te pasa a ti y un **básico** que contesta la pregunta de dinero que deja en el aire
+(`GUIA.md`, «La idea de la cuenta»).
+
 **AHORRO:** si `PARRILLA.md` es de hoy, termina en una línea. Si la parrilla tiene 5 o más encargos libres para los
 próximos días, no rehagas todo: actualiza solo la actualidad (Paso 2, vetas A y B) y rellena los huecos.
 
@@ -44,47 +47,48 @@ Si una veta no da nada bueno ese día, dilo en el resumen; no la rellenes con te
 
 ## Paso 3. La parrilla: `investigacion/PARRILLA.md` (el encargo)
 
-Reescríbela entera cada día, conservando la sección «Encargados». Un encargo por hueco de publicación de los
-**próximos 7 días** (uno al día) y **3 de reserva**. Estructura:
+Conserva la sección «Encargados». Ten siempre **3 parejas libres** y **6 básicos sueltos** en reserva (también sirven de semilla para la próxima historia). Con eso cubierto,
+solo actualiza lo que caduca. Estructura:
 
 ```
 # Parrilla de temas · <fecha> (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-## Esta semana
-### <día> <fecha>
+## Parejas (3)
 - **E-<n> · <tema en una frase>** · `P1|P2|P3|P4` · inversión: sí/no · caduca: <fecha o «no»>
+  - **HISTORIA · la oferta y la condición:** <en segunda persona, una frase; nada de estafas paso a paso>.
+  - **HISTORIA · lo que hay debajo:** <el secreto, la presión o la tentación de la vida real que se reconoce>.
+  - **BÁSICO · la pregunta que contesta:** <y la casilla de Alain que cubre>.
   - **Por qué ahora:** <la noticia o el momento>, con fuente y fecha (enlace).
   - **Puente al dinero:** <una frase: qué tiene que ver con tu dinero o con invertir>.
-  - **El lío:** <qué le pasa a Alain, en una frase, y por qué da risa> (29 dic: son películas 3D; si no hay lío, no hay encargo).
   - **Dato:** <cifra con fuente y fecha> (o «sin dato»: el guion no inventa).
   - **Ángulo:** <la tensión o la pregunta que lo hace compartible, una línea; no el guion>.
   - **Prueba:** <enlace y vistas de un vídeo que demuestre que la gente ya se hace esta pregunta>.
   - **Mecanismo:** <cuál de los cuatro de `ERRORES.md` le va: cifra gigante · elegir o calcular · personaje con conflicto · dos finales>.
   - **Cuidado legal:** <si toca un instrumento, una empresa o una persona: qué no decir>.
 
-## Reserva (3)
+## Básicos en reserva (6)
 ## Saturados (no encargar salvo ESCALAR)   ← asunto · veces en los últimos 15
 ## Encargados                             ← E-n · tema · vídeo que lo usó · fecha (lo apunta Ideas)
 ```
 
 **Reglas de la parrilla:**
-- **La lista de Alain, por casillas (`GUIA.md`, «De qué hablamos»):** al menos 3 de cada 7 encargos salen de una casilla
+- **La lista de Alain, por casillas (`GUIA.md`, «De qué hablamos»):** al menos la mitad de los básicos salen de una casilla
   «Pendiente». Cuando un encargo la cubra, actualiza su estado en esa tabla. **Esto va antes que la regla de AHORRO:** si
   la parrilla no lo cumple, se rehace.
 - **El reparto de Alain, por cada 7 encargos:** ~4 de **inversión** (fondos, ETF, empresas y
   cómo analizarlas con PER, P/S o EBITDA, bonos, interés compuesto, protección y gestión patrimonial, comprar vivienda,
   negocios), 1–2 de **macro y noticias** (inflación, tipos de interés y productividad; noticias con su lado de dinero) y
   1–2 de **finanzas personales / vida con dinero**. Varía los subtemas de inversión: no dos ETF seguidos.
-- **De esos, al menos 1 de cada 7 es de actualidad del mundo** (veta A o B), con fecha de caducidad. Si algo
+- **Actualidad del mundo** (veta A o B), solo si da para un básico bueno, con fecha de caducidad. Si algo
   caduca en pocos días, márcalo `actualidad` y ponlo el primero: lo recoge la Investigación de tarde y sale al día siguiente o a los
   dos días. Lo que caduca en horas no se hace.
 - **Neutro e internacional:** que lo entienda cualquier hispanohablante. Nada de noticias que solo importan en un país.
   **Todas las cifras del encargo, ya convertidas a dólares o euros.**
 - **Un encargo sin prueba no entra** (28 dic): añade la línea **Prueba:** un enlace, con sus vistas, a un vídeo de fuera o nuestro que
   demuestre que la gente ya se hace esa pregunta. Sin ella, el encargo no se escribe y su casilla se queda pendiente.
-- **Un encargo sin mecanismo no entra:** si no se puede contar con uno de los cuatro, busca otro ángulo u otro tema.
+- **Una pareja sin oferta con condición no entra**, y un básico sin mecanismo de los cuatro, tampoco: busca otro ángulo u otro tema.
 - **Nada de un asunto saturado**, ni dos encargos seguidos del mismo asunto.
 - Sigue la numeración E-n (no reutilices números). Los encargos libres de la parrilla anterior que sigan vivos se
   quedan con su número.

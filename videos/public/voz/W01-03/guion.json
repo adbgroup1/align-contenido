@@ -1,0 +1,69 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "alain",
+  "primo": "compa"
+ },
+ "apuesta": {
+  "patron": "Oferta de dinero con una condición, en segunda persona, con votación A/B y continuación (patrón de fuera, análisis del 29 dic; historia propia)",
+  "eleccion": "Con el dinero ya tuyo: pagar primero lo que debes o invertirlo todo",
+  "error_evitado": "Un final que solo entiende quien vio las otras dos: la primera frase resume el lío",
+  "sorpresa": "El notario tacha tu nombre y empuja el dinero hacia ti: los tachados eran los que lo cobraron",
+  "distinto": "El mismo despacho, pero de día y sin lluvia: cambia la luz porque cambia lo que sabías"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[nervous] Tu pareja acaba de descubrir que escondes cincuenta mil euros."
+  },
+  {
+   "id": "cuentas",
+   "texto": "[warm] Respiras. Y se lo cuentas todo. El tío, el papel, la foto."
+  },
+  {
+   "id": "pregunta",
+   "texto": "[quiet] No grita. Solo pregunta: [serious] «¿Y por qué no me lo dijiste el primer día?»"
+  },
+  {
+   "id": "vuelves",
+   "texto": "[calm] Por la mañana vuelves al despacho. A devolver el dinero."
+  },
+  {
+   "id": "tacha",
+   "texto": "[tense] El notario coge un bolígrafo rojo. Y tacha tu nombre."
+  },
+  {
+   "id": "empuja",
+   "texto": "[surprised] Y entonces… empuja los billetes hacia ti."
+  },
+  {
+   "id": "cobraron",
+   "texto": "[mischievously] «Los tachados no lo perdieron. [warm] Los tachados lo cobraron»."
+  },
+  {
+   "id": "tio",
+   "texto": "[quiet] Tu tío escondió su dinero toda la vida. Murió rico… y sin nadie a quien contárselo."
+  },
+  {
+   "id": "prueba",
+   "texto": "[warm] El silencio no era la condición. Era la prueba."
+  },
+  {
+   "id": "fotos",
+   "texto": "[curious] ¿Y las fotos? El notario cierra un cajón, muy despacio. [chuckles softly] Dentro hay una cámara."
+  },
+  {
+   "id": "primo",
+   "personaje": "primo",
+   "texto": "Oye… ¿y no quedará otro tío?"
+  },
+  {
+   "id": "eliges",
+   "texto": "[curious] Ahora el dinero es tuyo. ¿Qué haces primero? La A: pagas lo que debes. O la B: lo inviertes todo."
+  },
+  {
+   "id": "sigue",
+   "texto": "[conspiratorial] Sígueme: en el próximo te cuento qué haría yo."
+  }
+ ]
+}

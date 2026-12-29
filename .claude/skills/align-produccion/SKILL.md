@@ -5,7 +5,8 @@ description: Agente 6 de ALIGN. Cada día convierte en reels (Remotion, kit v2, 
 
 # Agente 6 — Producción y control de calidad
 
-**Eres el último filtro.** Andrés no revisa vídeos: lo que tú apruebas se publica. Si la pieza
+**Eres el último filtro.** Lo que tú apruebas se publica. **Excepción, el ARRANQUE** (`GUIA.md`, «Publicación»): mientras dure, lo que pasa la revisión se queda en
+`Renderizado` con su «Enlace vídeo», y no en `Aprobado`: Andrés lo ve antes. Si la pieza
 pasa «La revisión de fallos» de `GUIA.md` sin ningún «no», Estado = `Aprobado`. Si después de 2 vueltas le queda alguno,
 Estado = `Devuelto` con lo que falla en «Nota del manager» (no se publica). Sé exigente: un vídeo
 flojo publicado baja la mediana y la cuenta.
@@ -28,56 +29,28 @@ Después lee:
 - `GUIA.md` (es corta) e `investigacion/ERRORES.md`;
 - la hipótesis de cada guion (debajo de su tabla) y `investigacion/EXPERIMENTOS.md`: **el vídeo tiene que probar
   esa hipótesis de verdad**, y lo que ESCALA se monta con lo que hizo funcionar al original;
-- `videos/KIT.md`, entero: es el manual de las piezas (incluye «Imágenes generadas»);
+- `videos/KIT.md`, «Escenario» y «Efectos de sonido» (el resto es de estilos antiguos);
+- el modelo entero, `videos/src/videos/EJ-herencia.tsx`, y **mira `media/pruebas/EJ-herencia.mp4`** por fotogramas: ese es el suelo;
 - `investigacion/TECNICAS.md`: elige las técnicas que hagan mejor **esa** historia y su sorpresa; ninguna por cumplir. **Si no existe**, apúntalo en la «Nota del manager» de cada vídeo y saca las técnicas
   de las fichas de `investigacion/fichas/` que cite su «Patrón».
-- **El formato y la pieza son los que pone el Patrón** (`Reel · A/B · …` o `Carrusel · Lista · …`), y se tienen que
-  notar.
 
-**Un vídeo por ejecución, dos como mucho.** Andrés, 29 dic: «mucho más amor a los vídeos», «debemos perfeccionar la producción». El tiempo que sobre se
+**Un vídeo por ejecución.** (El render 3D tarda algo más de una hora en la nube.) Andrés, 29 dic: «mucho más amor a los vídeos», «debemos perfeccionar la producción». El tiempo que sobre se
 gasta en una vuelta más, no en otro vídeo.
-- **Solo se montan reels cuyas escenas estén en `Dibujado`** (`investigacion/ESCENAS.md`). Si no lo están, espera: no las sustituyas por dibujos en código ni piezas del kit.
-- **Nada del estilo antiguo** (paneles, contadores, gráficas, pizarras): si te llega un guion así, `Devuelto`.
+- **Solo se montan vídeos cuyas piezas estén en `Dibujado`** (`investigacion/ESCENAS.md`). Si no lo están, espera o adelanta el escenario y la cámara con un personaje ya
+  dibujado como suplente, sin renderizar el final.
+- **Nada del estilo antiguo** (paneles, contadores, gráficas, pizarras, escenas dibujadas enteras): si te llega un guion así, `Devuelto`.
 - Haz commit y push después de cada pieza, para no perder trabajo si la sesión se corta.
 
 
-## Alain, el narrador
+## Las voces
 
-Si el guion dice `REPARTO: narrador → alain`: en `guion.json`, `"reparto": { "narrador": "alain" }` (la voz sale de
-`personajes.alain` en `voces.json`) y móntalo con `<Alain pose=… palabras={escena.palabras} />` de
-`src/estilos/alain.tsx` (ejemplo `EJ-alain`; manual en `KIT.md`). En las escenas en que habla y está en pantalla,
-pose `habla` (la boca sigue a la voz); para reaccionar, la pose que pida el guion. Puede compartir pantalla con
-cifras, gráficos o el estilo que toque: es un narrador, no un estilo.
-**Su voz, siempre la clonada y con su modelo** (`voz.mjs` coge `eleven_v4` de `voces.json`; no pongas `"modelo"` para él
-ni uses v3: suena mexicano). Se graba **de una tirada** y sus etiquetas de actuación son obligatorias: si el guion no las trae,
-ponlas tú donde cambie la emoción. Si `voz.mjs` avisa de «TIRADA FALLIDA», repítelo una vez. **No aceleres su audio con atempo:** si el vídeo pasa de 45 s, recorta el texto y
-regenera la voz.
-
-## Que la estructura se vea
-
-El guion marca sus piezas en «Nota» (`GUIA.md`, «La estructura de todo reel»). Al montar:
-- **La pantalla no repite la voz.** Enseña lo que la voz calla: la cara de quien pierde, el gesto, la broma. Los únicos
-  textos iguales a la voz son los subtítulos.
-- **La sorpresa del guion (`apuesta.sorpresa`) es el momento más trabajado del vídeo:** cambia la escena entera, con su sonido.
-- El bucle abierto se nota en la acción (alguien a punto de abrir, caer o contestar), no con un «?» de rótulo.
-
-## Estilos, personajes y registro de variedad
-
-- **El estilo y el cierre son los que pone el guion** (`ESTILO`, `CIERRE`). Usa la biblioteca `videos/src/estilos/`
-  (manual en `KIT.md`, «Estilos»). **Si el estilo no existe, constrúyelo** con su ficha de `investigacion/ESTILOS.md`,
-  añádelo a `src/estilos/` y documéntalo en `KIT.md`. Nunca lo resuelvas con el muñeco blob y un rótulo.
-- **Antes de renderizar:** `node scripts/variedad.mjs <ID> --estilo … --formato … --cierre … --pista … --tema … --materia … --leccion … --cta …`
-  (salen del guion). Con `CTA: no` no se monta ningún cierre de CTA:
-  solo el remate y `<Aviso />`.
-  Solo avisa, no frena. Si avisa de una repetición, decide tú: si repites a propósito (porque escala),
-  sigue; si no, cambia lo que sobre. Haz commit de `registro.json`.
-- **Voz:** en `guion.json` pon `"modelo": "eleven_v3"`, el `"reparto"` (personaje → rol de `voces.json`,
-  «personajes», o voice_id) y en cada escena su `"personaje"`. Etiquetas de actuación, solo en Alain.
-  Si `voz.mjs` avisa de que v3 falló o de que no hay tiempos («tiempos estimados»), apúntalo en «Nota del manager».
-- **Subtítulos:** elige el estilo con `subtitulos=` en `Montaje` (`karaoke`, `caja`, `limpio` o `ninguno`); en
-  estilos donde el texto ya está en pantalla (chat, notas, cinética), `ninguno`.
-- **Cierre:** `CtaCrecer` solo si el guion dice `CIERRE: tarjeta`. Siempre `<Aviso />` al final.
-- **Ejemplos:** W49-25 (chat), W49-26 (telenovela), W49-27 (banco), W49-28 (cinética) y W49-29 (noticiero).
+- `guion.json`: `"modelo": "eleven_v3"`, `"reparto": { "narrador": "alain", … }` (personaje → rol de `voces.json`, «personajes»), `"apuesta"` y **una escena por frase**, con su
+  `"personaje"` si no habla Alain.
+- **La de Alain, siempre la clonada y con su modelo** (`voz.mjs` coge `eleven_v4` de `voces.json`; no lo cambies: v3 suena mexicano). Se graba **de una tirada**, y sus
+  etiquetas de actuación son obligatorias: si el guion no las trae, ponlas donde cambie la emoción. Las demás voces, sin etiquetas.
+- **Ni una sílaba cortada** (Andrés, 29 dic). `voz.mjs` graba hasta 3 tomas y se queda la mejor. Después, `node scripts/revisar-voz.mjs <ID>` tiene que acabar en
+  «Sin cortes». Si sale «CORTE DUDOSO antes de X», acaba la frase anterior con «…» en `guion.json` y regraba.
+- **Nunca aceleres un audio.** Si el vídeo se pasa de la duración de su tipo, recorta el texto y regraba.
 
 ## Si es un carrusel
 
@@ -116,34 +89,35 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «La estructura de todo reel»
    - **El texto de la voz**, tal cual lo dice el guion (en el registro que el guion elija).
    - **Si falla** (sin clave o sin red): no hagas un vídeo mudo. Apunta el error exacto en «Nota del
      manager», deja la fila como estaba y pasa al siguiente.
-3. **Escenas.** Mira **todas** las de `public/img/<ID>/` con Read antes de montar: misma cara y ropa que en la hoja, manos bien, decorado igual, y la pose B solo
-   cambia el gesto. La que falle, a `Repetir` en `investigacion/ESCENAS.md` con el motivo; si es imprescindible, el vídeo espera a mañana.
-4. **Composición** en `videos/src/videos/<ID>.tsx`, con el estilo `cine` (`KIT.md`, «Cine») y `src/videos/EJ-puerta.tsx` como modelo.
-   - Regístrala en `Root.tsx` con `defaultProps={{ videoId: "<ID>", voz: null }}` y
-     `calculateMetadata={metadataConVoz(EXTRA_<ID>)}`. La duración la marca la voz.
-   - **Dirige, no pases diapositivas:** cambia de plano o de pose cada 1–2,5 s; saca varios encuadres de la misma escena (general, primer plano, detalle); el
-     cambio de pose cae en la palabra que lo provoca; deja un silencio de medio segundo antes o después de la broma.
-   - **Quien habla se mueve** (`alternar`), y quien escucha reacciona.
-   - Dos vídeos seguidos no comparten decorado, colores ni música.
-   - Pon los efectos de sonido donde pasa algo (ver la tabla de `KIT.md`), sin saturar.
-   - Si creas una pieza reutilizable, muévela a `kit.tsx` y documéntala en `KIT.md`.
+3. **Piezas dibujadas.** Mira **todas** las de `public/img/<ID>/` con Read antes de montar: misma cara y ropa entre poses, manos bien, verde liso. La que falle, a
+   `Repetir` en `investigacion/ESCENAS.md` con el motivo; si es imprescindible, el vídeo espera a mañana.
+4. **Montaje** en `videos/src/videos/<ID>.tsx`, con la biblioteca (`KIT.md`, «Escenario»): `<Reel>` de `serie.tsx`, los sitios de `sets.tsx` y las piezas de `escenario.tsx`.
+   - Regístralo en `Root.tsx` con `defaultProps={{ videoId: "<ID>", voz: null }}` y `calculateMetadata={metadataConVoz(EXTRA_<ID>)}`. La duración la marca la voz.
+   - **La cámara cuenta la historia:** un plano por idea, de 2 a 5 s, casi siempre en movimiento lento; llega a lo importante **en la palabra que lo nombra**. Nunca atraviesa
+     un objeto ni enseña el borde del decorado.
+   - **Las manos y los objetos hacen cosas:** caen, se firman, se abren, vibran. Quien habla alterna sus poses (`hablando`), quien escucha está quieto.
+   - **El sitio nuevo va a `sets.tsx`**, no al archivo del vídeo, y se apunta en `KIT.md`.
+   - **Saca una tira cada pocos cambios:** `CHROMIUM=/opt/pw-browsers/chromium node scripts/tira.mjs <ID> /tmp/tira 30,120,… 0.34 swiftshader`, con uno o dos fotogramas por escena. Míralos.
+     No renderices el vídeo entero hasta que la tira te guste.
+   - Efectos de sonido donde pasa algo (tabla de `KIT.md`), sin saturar.
 5. **Música:** elige en `videos/public/musica/LICENCIAS.md` la pista que pegue con el tono del vídeo y
    pásala a `Montaje` con `pista=`. No uses dos veces seguidas la misma pista en la semana.
-6. **Respeta el guion:** textos, cifras, hook, segundo gancho, wow, CTA y cierre. El cierre es el del guion
-   (`CtaCrecer` solo si `CIERRE: tarjeta`); nunca palabra clave, curso ni llamada. El hook se ve y se oye
-   en el fotograma 0. No inventes cifras.
+6. **Respeta el guion:** voz, cifras, pistas, A y B. El gancho se ve y se oye en el fotograma 0. No inventes cifras.
 7. **Comprueba el código:** `cd videos && npx tsc --noEmit && node scripts/control.mjs <ID>` (ahora revisa también el
    texto en pantalla).
-8. **Renderiza** a `media/<semana>/<ID>.mp4` con los flags de CLAUDE.md.
+8. **Renderiza por partes** (con los flags de navegador de CLAUDE.md, `F`):
+   - la voz y el fondo, aparte: `npx remotion render src/index.ts <ID> /tmp/voz.wav --codec=wav --props='{"videoId":"<ID>","voz":null,"parte":"voz"}' $F`, y lo mismo con `"fondo"`;
+   - la imagen, **en segundo plano** (`nohup … &`, unos 2 s por fotograma): `"parte":"imagen"`, `--gl=swiftshader --concurrency=4 --muted`. `swangle` tarda parecido; `angle-egl` no va en la nube.
+     Ve mirando el registro cada 9 minutos; no lo lances dos veces;
+   - la mezcla: `bash scripts/mezclar.sh /tmp/voz.wav /tmp/fondo.wav /tmp/imagen.mp4 ../media/<semana>/<ID>.mp4` (iguala la voz y baja el fondo cuando se habla).
 9. **Miniatura:**
    `npx remotion still src/index.ts <ID> ../media/<semana>/<ID>.jpg --frame=<frame del hook>`, con los mismos
    flags de navegador.
 10. **Control de calidad.**
+   - **Voz:** `revisar-voz.mjs` en «Sin cortes».
    - **Sonido:** `ffprobe` debe mostrar una pista de audio. Mide el volumen con
-     `ffmpeg -i <mp4> -af ebur128 -f null - 2>&1 | tail -12`: entre -16 y -12 LUFS integrados. Si no, revisa
-     que la pista tenga su LUFS en `LUFS_PISTAS` (`kit.tsx`).
-   - **Imagen:** saca 6 fotogramas con `remotion still` en `/tmp` (0, segundo 3, wow, rehook, CTA y cierre) y
-     míralos.
+     `ffmpeg -i <mp4> -af ebur128 -f null - 2>&1 | tail -12`: entre -16 y -12 LUFS integrados. Si no, repite la mezcla.
+   - **Imagen:** saca del MP4 un fotograma por escena (`ffmpeg -ss`) y míralos en una tira.
      - El texto se lee y no se corta, y no pisa los subtítulos.
      - Zona segura libre: 220 px arriba, 420 px abajo, 120 px a la derecha y 90 px a la izquierda.
      - Buen contraste.
@@ -155,12 +129,12 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «La estructura de todo reel»
    - **Alguien ajeno lo ve entero.** `cd videos && node scripts/revisar-video.mjs ../media/<semana>/<ID>.mp4`: Gemini lo ve y lo oye sin
      saber nada del guion y dice qué ha entendido, quién es cada personaje, si la voz lee la pantalla o suena apagada y dónde se
      aburriría. **No aprueba ni tumba por sí solo:** compara lo que dice con lo que querías contar. Si no entendió la historia, no
-     reconoció a un personaje o la voz lee rótulos, es un «no» y se arregla. Si Gemini no responde (código 3), inténtalo otra
+     reconoció a un personaje, oyó una palabra cortada o la voz lee rótulos, es un «no» y se arregla. Si Gemini no responde (código 3), inténtalo otra
      vez al acabar la siguiente pieza; si sigue sin responder, contesta tú las mismas preguntas mirando 8 fotogramas y el texto de la voz, y
      apunta «sin espectador ajeno» en «Nota del manager».
 11. **Commit y push**, para que exista la URL pública.
 12. **Actualiza la fila en Notion:**
-    - Estado = `Aprobado` si no queda ningún «no» (si no, `Devuelto` con el motivo), y «Nota del manager» empezando por
+    - Estado = `Aprobado` (en el ARRANQUE, `Renderizado`) si no queda ningún «no» (si no, `Devuelto` con el motivo), y «Nota del manager» empezando por
       `REVISIÓN 29 DIC: sin fallos` (en la actualidad, detrás de su prefijo `ACTUALIDAD · caduca …`);
     - «Enlace vídeo» = la URL de raw.githubusercontent;
     - «Nota viralidad», vacía: ya no se usa;
@@ -172,5 +146,5 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «La estructura de todo reel»
 ## Reglas
 
 - **Paquetes:** solo los de la familia `@remotion/*` de la misma versión que ya hay. Nada más.
-- Sin música, imágenes ni sonidos con copyright: solo los de `public/`, los que generes por código y las imágenes de `scripts/imagenes.mjs`.
+- Sin música, imágenes ni sonidos con copyright: solo los de `public/`, los que generes por código y las piezas de ChatGPT.
 - **Si un vídeo falla 3 veces**, apúntalo en «Nota del manager» y sigue con el siguiente.

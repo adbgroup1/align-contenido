@@ -1,0 +1,51 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "alain"
+ },
+ "apuesta": {
+  "patron": "«Qué hacer si te cae dinero»: el que mira se imagina la situación y ordena los pasos (nuestro «1.000 dólares para todos», 1.405 vistas, y el final de «La herencia»)",
+  "eleccion": "Qué harías tú el primer día, antes de oír el orden",
+  "error_evitado": "Concepto de inversión explicado sin nada que decidir (fórmula bloqueada): aquí hay un orden y una tarea para hoy",
+  "sorpresa": "La primera respuesta es «nada»; y el dinero de la mesa se va repartiendo en montones hasta que queda uno pequeño",
+  "distinto": "Alain habla a cámara en el despacho, y los pasos son montones de billetes que se mueven, no una lista"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[curious] Te caen cincuenta mil euros. ¿Qué haces el primer día?"
+  },
+  {
+   "id": "nada",
+   "texto": "[amused] Nada. En serio: nada."
+  },
+  {
+   "id": "ideas",
+   "texto": "[laughs] El primer mes, todos tienen una idea para tu dinero. Tu primo, dos."
+  },
+  {
+   "id": "impuestos",
+   "texto": "[calm] Luego, separa los impuestos. Ese montón nunca fue tuyo."
+  },
+  {
+   "id": "deuda",
+   "texto": "[serious] Después, la deuda cara. La tarjeta. Cada mes que la dejas, te cobra por respirar."
+  },
+  {
+   "id": "colchon",
+   "texto": "[warm] Después, tu colchón: lo que gastas en seis meses, guardado donde puedas cogerlo mañana."
+  },
+  {
+   "id": "resto",
+   "texto": "[curious] Y solo lo que quede, lo que no vas a tocar en años, se invierte. Poco a poco, y entendiendo en qué."
+  },
+  {
+   "id": "hoy",
+   "texto": "[warm] ¿No tienes cincuenta mil? Apunta hoy lo que gastas en un mes. Por ahí se empieza."
+  },
+  {
+   "id": "cierre",
+   "texto": "[mischievously] Y guarda este vídeo. Por si te sale un tío."
+  }
+ ]
+}

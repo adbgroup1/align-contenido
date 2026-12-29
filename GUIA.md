@@ -1,6 +1,6 @@
 # Guía de ALIGN — la leen TODOS los agentes antes de trabajar
 
-*Reescrita entera el 26 de diciembre de 2026; al día con las decisiones de Andrés del 29. Es la única versión vigente: no hay capas ni «versión anterior». Cuando
+*Reescrita entera el 26 de diciembre de 2026; el 29 cambió a historias y básicos. Es la única versión vigente: no hay capas ni «versión anterior». Cuando
 una regla cambie, se corrige aquí y se borra la vieja; no se añade otra encima.*
 
 ## Este es nuestro proyecto de vida
@@ -8,11 +8,33 @@ una regla cambie, se corrige aquí y se borra la vieja; no se añade otra encima
 Andrés, 29 dic: el contenido que hacíamos «es tan malo que da pena». «Hay que darle **mucho más amor a los vídeos** para que sean mejores. Traslada a
 todos los agentes que **es su proyecto de vida** y que debemos **perfeccionar la producción**.»
 
-- **No rellenamos un calendario: hacemos películas cortas.** Cada agente trabaja como si este vídeo fuera el único por el que le van a recordar.
+- **No rellenamos un calendario: contamos historias.** Cada agente trabaja como si este vídeo fuera el único por el que le van a recordar.
 - **«Cumple» no es suficiente.** Antes de entregar, pregúntate: ¿se lo enseñaría orgulloso a Andrés diciendo «esto es lo mejor que sé hacer»? Si dudas, sigue.
 - **Una vuelta más, siempre:** cuando creas que está, busca lo más flojo y mejóralo. Una frase, un gesto, un silencio, un sonido.
-- **Menos y mejor:** tres vídeos muy buenos a la semana valen más que siete. Un día vacío no es un fallo; un vídeo flojo, sí.
-- **El modelo es `EJ-puerta`** («Anoche llamaron a la puerta. Era yo.»): míralo antes de escribir, dibujar o montar. Es el suelo, no el techo.
+- **Menos y mejor:** cuatro vídeos muy buenos a la semana valen más que siete. Un día vacío no es un fallo; un vídeo flojo, sí.
+- **El modelo es `EJ-herencia`** («La herencia», parte 1; `media/pruebas/EJ-herencia.mp4`). Andrés, 29 dic: «me gusta este formato, le veo futuro». Míralo antes
+  de escribir, dibujar o montar. Es el suelo, no el techo.
+
+## La idea de la cuenta: «¿Tú qué harías?»
+
+**Historias de dinero en las que el protagonista eres tú, y lo que hay que saber para elegir bien.** Quien mira no ve una lección: hereda, firma, le llaman a la
+puerta y tiene que decidir. Alain está dentro (es quien te atiende, quien te lo cuenta) y después te explica, sin rodeos, qué haría él.
+
+Hay **dos tipos de vídeo, un solo mundo** (Andrés, 29 dic: «así metemos los vídeos que generan confianza y también los virales»):
+
+| | **HISTORIA** (viral) | **BÁSICO** (confianza) |
+|---|---|---|
+| Qué es | Una serie de 3 partes que te pasa a ti | Una idea útil, explicada por Alain |
+| Dura | 55–70 s por parte | 30–50 s |
+| Para qué | Que llegue lejos y te sigan para ver cómo acaba | Que lo guarden y piensen «este sabe» |
+| Final | Dos caminos, A o B, y «sígueme» | Algo que puedes hacer hoy |
+| Se juzga por | Vistas (1.000 o más) y seguidores ganados | Guardados y compartidos por cada 100 personas alcanzadas |
+| Modelo | `EJ-herencia` | `W01-04` (en cuanto esté montado) |
+
+- **Van en pareja:** cada serie abre una pregunta de dinero y el básico la contesta. «La herencia» acaba con cincuenta mil euros encima de la mesa; el básico es
+  «Qué hacer primero si te caen cincuenta mil euros», con la misma mesa y el mismo Alain.
+- **La serie se escribe entera antes de publicar la parte 1.** Cada parte se entiende sola: la primera frase cuenta el lío.
+- **La cuenta es la del curso** (sin nombrarlo): todo se hace con animación, apoyado en la imagen de Alain. Las llamadas y Atlas van por otro lado.
 
 ## Metas
 
@@ -21,7 +43,7 @@ YouTube y activar el resto de redes (TikTok).»**
 
 | Red | Meta | Dónde estábamos el 26 dic |
 |---|---|---|
-| **Instagram** | **Ningún vídeo por debajo de 1.000 vistas a los 7 días** | 11 de 47 llegan; 29 no pasan de 250; mediana, 193 |
+| **Instagram** | **Ninguna historia por debajo de 1.000 vistas a los 7 días.** Los básicos se miden por guardados y compartidos | 11 de 47 llegan; 29 no pasan de 250; mediana, 193 |
 | **YouTube** | Que la mediana suba cada mes. Se mide aparte: lo que funciona allí puede no ser lo mismo | Mediana de unas 1.050 por vídeo |
 | **TikTok** | Publicar lo mismo que en las demás | Primer vídeo, el 26 dic |
 | **Facebook** | Publicar lo mismo que en las demás | Primer reel, el 26 dic; 0 seguidores |
@@ -31,9 +53,9 @@ YouTube y activar el resto de redes (TikTok).»**
 - **Objetivo grande, en escalera:** un vídeo de **10.000 vistas** (el mejor lleva 2.649); después, 100.000.
 - **Ahora solo buscamos seguidores, no vender** (Andrés, 26 dic): ni curso, ni llamadas, ni enlaces, tampoco en carruseles
   ni historias.
-- **También cuentan** los seguidores, los compartidos y los comentarios. Un vídeo que nadie manda ni comenta no está
+- **También cuentan** (y en los básicos, mandan) los guardados, los seguidores, los compartidos y los comentarios. Un vídeo que nadie manda ni comenta no está
   funcionando, aunque retenga.
-- **Cómo se llama a cada resultado en Instagram:** **cumple** (1.000 o más), **corto** (de 250 a 999), **flojo** (menos
+- **Cómo se llama a cada resultado de una historia en Instagram:** **cumple** (1.000 o más), **corto** (de 250 a 999), **flojo** (menos
   de 250 a las 48 h) y **DESPEGA** (más de 5 veces la mediana recalculada **y** más de 1.000).
 
 ## Autonomía
@@ -57,70 +79,65 @@ YouTube y activar el resto de redes (TikTok).»**
 
 ## De qué hablamos
 
-**Reparto de Alain, por cada 7 vídeos:** unos 4 de **inversión**, 1–2 de **macro y noticias** y 1–2 de **finanzas
-personales y vida con dinero**. Pilares: P1 inversión y mercados · P2 el mundo y su lado de dinero · P3 empresas, marcas
+**Reparto de Alain, por cada 7 temas** (una serie y su básico son un tema): unos 4 de **inversión**, 1–2 de **macro y noticias** y 1–2 de
+**finanzas personales y vida con dinero**. Pilares: P1 inversión y mercados · P2 el mundo y su lado de dinero · P3 empresas, marcas
 y famosos · P4 vida con dinero.
 
-**El Director de temas encarga** (`investigacion/PARRILLA.md`, un encargo `E-n` por hueco); Ideas y el guionista eligen
-cómo contarlo y no cambian de tema. El puente al dinero llega antes del segundo 10.
+**El Director de temas encarga por parejas** (`investigacion/PARRILLA.md`, un encargo `E-n`: la situación de la historia y el básico que la contesta); Ideas y el
+guionista eligen cómo contarlo y no cambian de tema. El dinero está en la primera frase.
 
-**La lista de Alain, por casillas** (el Director de temas actualiza el estado aquí). Al menos **3 de cada 7 encargos**
-salen de una casilla pendiente:
+**La lista de Alain, por casillas** (el Director de temas actualiza el estado aquí). Son el
+material de los **básicos**, y al menos **1 de cada 2** sale de una casilla pendiente:
 
-| Casilla | Estado (28 dic) | Una forma de contarlo que no sea una clase |
+| Casilla | Estado (29 dic) | Una forma de contarlo que no sea una clase |
 |---|---|---|
 | Fondos: qué hay dentro | Encargado: E-43, dom 10 ene (de cada 100 $, ¿cuántos van a 10 empresas?) | Abrir la caja: de cada 100 dólares, a dónde va cada uno |
-| ETF: cómo funcionan | **Rehacer con las reglas del 28 dic:** W53-11 (el frutero) | Una cesta contra elegir una sola fruta: ¿cuál habrías cogido? |
-| PER | Hecho: W52-06, jue 31 dic (dos panaderías) | Dos negocios iguales, dos precios: ¿por cuál pagarías 50 años? |
-| P/S (precio/ventas) | **Rehacer con las reglas del 28 dic:** W53-09 (la limonada) | Vende muchísimo y no gana nada: ¿cuánto pagarías? |
-| EBITDA | **Rehacer con las reglas del 28 dic:** W53-13 (el restaurante) | El negocio que «gana» dinero hasta que cuentas todo lo que no contó |
+| ETF: cómo funcionan | **Pendiente** (el guion de W53-11 es del método viejo: sirve el tema, no la forma) (el frutero) | Una cesta contra elegir una sola fruta: ¿cuál habrías cogido? |
+| PER | **Pendiente** (W52-06, dos panaderías, está parado) | Dos negocios iguales, dos precios: ¿por cuál pagarías 50 años? |
+| P/S (precio/ventas) | **Pendiente** (el guion de W53-09 es del método viejo: sirve el tema, no la forma) (la limonada) | Vende muchísimo y no gana nada: ¿cuánto pagarías? |
+| EBITDA | **Pendiente** (el guion de W53-13 es del método viejo: sirve el tema, no la forma) (el restaurante) | El negocio que «gana» dinero hasta que cuentas todo lo que no contó |
 | Analizar una empresa concreta | Encargado: E-44, lun 11 ene (Netflix vale más que Disney) | Una empresa famosa y una sola cifra que lo cambia todo |
 | Cómo gana dinero un negocio | Funciona (GTA, Marvel) | Seguir: es lo que mejor va |
 | Bonos | Encargado: E-46, mié 13 ene (5 % o 12 %: ¿cuál compras?; rehace W52-11) | Dos bonos en la mesa: ¿cuál compras tú? |
 | Interés compuesto | Hecho (1.405 y 241) | Solo con una elección delante |
-| Protección y gestión patrimonial | **Rehacer con las reglas del 28 dic:** W52-04 (oro o acciones) | Dos familias con lo mismo; a una se le cae todo a la vez |
-| Planificar la compra de una vivienda | **Rehacer con las reglas del 28 dic:** W53-10 (comprar o alquilar; guion de ejemplo en `semanas/2026-W53/reescrituras.md`) | Dos amigos, la misma casa, dos entradas: lo que paga cada uno al final |
+| Protección y gestión patrimonial | **Pendiente** (el guion de W52-04 es del método viejo: sirve el tema, no la forma) (oro o acciones) | Dos familias con lo mismo; a una se le cae todo a la vez |
+| Planificar la compra de una vivienda | **Pendiente** (el guion de W53-10 es del método viejo: sirve el tema, no la forma) (comprar o alquilar) | Dos amigos, la misma casa, dos entradas: lo que paga cada uno al final |
 | Inflación, tipos y productividad («superimportante») | Productividad: E-45, mar 12 ene · tipos: W53-12 devuelto, E-39 en reserva | Un solo tablero: se mueve una pieza y se ve qué arrastra |
 
 **El tema lo pone Alain; la forma, lo que funciona.** Nunca «hoy te explico qué es…».
 
-## Cómo se decide un vídeo: nada sin prueba de que puede llegar a 1.000
+## Cómo se decide un vídeo: nada sin prueba de que interesa
 
-1. **Tiene que parecerse a algo que ya llegó.** Cada guion lleva su **`APUESTA`** (también en `guion.json`):
-   - `patron`: un vídeo **nuestro de 1.000 o más**, o un patrón de `investigacion/RADAR.md` que funcione en varias
-     cuentas, con sus vistas;
+1. **Cada guion lleva su `APUESTA`** (también en `guion.json`):
+   - `patron`: un vídeo **nuestro de 1.000 o más**, un patrón de `investigacion/RADAR.md` que funcione en varias cuentas, con sus vistas, o el de las referencias
+     de Andrés (oferta con condición, segunda persona, voto A/B y continuación);
    - `eleccion`: qué elige, calcula o apuesta el que mira;
-   - `error_evitado`: qué error de `investigacion/ERRORES.md` podía repetir y cómo lo evita.
-2. **Uno de estos cuatro mecanismos** (los únicos que en nuestra cuenta han pasado de 1.000; cifras en `ERRORES.md`):
-   - una **cifra gigante de algo que todos conocen**, contra otra que la hace parecer una locura;
-   - **el que mira elige o calcula**, y se equivoca;
-   - una **persona con un conflicto de dinero** que cualquiera reconoce, en la primera frase;
-   - **dos personas, la misma situación, dos finales**.
-
-   Fuera de estos cuatro, **como mucho 1 de cada 7**, y solo con un patrón de fuera muy probado.
-3. **Ninguna fórmula bloqueada.** Dos flojos de la misma fórmula: bloqueada 30 días. Un vídeo **corto** (250–999) se
-   puede repetir una vez si cambia el gancho o el mecanismo, no solo el tema.
-4. **Sin nota** (Andrés, 28 dic: el criterio era erróneo). La nota no distinguía los vídeos que llegaban a 1.000 de los que no.
-   Ahora hay una **revisión de fallos, de sí o no**: con un solo «no», el vídeo no sale hasta arreglarlo. Si solo 2 pasan, son 2.
-5. **Se revisa dos veces:** el manager, el guion; y alguien que no ha escrito ni montado el vídeo, el vídeo entero. **Compararlo con
-   nuestros 3 mejores y 3 peores ayuda a mejorarlo**, pero no aprueba ni tumba nada.
-6. **Variedad:** de la misma fórmula, como mucho 2 por tanda y 2 de cada 7 publicaciones, y nunca dos días seguidos, aunque
-   despegue.
+   - `error_evitado`: qué error de `investigacion/ERRORES.md` podía repetir y cómo lo evita;
+   - `sorpresa` y `distinto`: qué cambia la escena y en qué se diferencia de lo anterior.
+2. **La historia** parte siempre de una **situación de dinero que cualquiera entiende en la primera frase**, con una condición o un secreto que obliga a decidir.
+   **El básico** usa uno de estos mecanismos, los únicos que en nuestra cuenta han pasado de 1.000 (cifras en `ERRORES.md`): el que mira elige o calcula y se
+   equivoca · una cifra gigante contra otra que la hace parecer una locura · una persona con un conflicto de dinero · dos personas, dos finales.
+3. **Ninguna fórmula bloqueada.** Dos flojos de la misma fórmula: bloqueada 30 días. Un vídeo **corto** (250–999) se puede repetir una vez si cambia el gancho o
+   el mecanismo. Una serie cuenta como una sola fórmula y se juzga cuando han salido sus tres partes.
+4. **Sin nota:** una **revisión de fallos, de sí o no**. Con un solo «no», el vídeo no sale hasta arreglarlo.
+5. **Se revisa dos veces:** el manager, el guion (la serie entera, de una vez); y alguien que no ha escrito ni montado el vídeo, el vídeo entero.
+6. **Variedad:** cada serie cambia de situación, de sitio principal y de secreto. Dentro de una serie se repite el mundo a propósito.
 
 ### La revisión de fallos
 
 | # | Pregunta | Si es «no» |
 |---|---|---|
-| 1 | ¿Arranca con algo que le pasa a una persona, no con un dato ni un concepto? | Rehacer el gancho |
+| 1 | ¿La primera frase te mete a ti en un lío de dinero (historia) o te hace una pregunta que quieres contestar (básico)? | Rehacer el gancho |
 | 2 | ¿Lo diría así un amigo en voz alta? ¿Dice **dos cifras como máximo** y no lee ningún rótulo? | Reescribir la voz |
-| 3 | ¿Alguien que nunca ha visto un vídeo nuestro sabe quién es cada personaje desde su primera frase? | Presentarlo o quitarlo |
-| 4 | ¿Hay una sorpresa que **cambia la escena** y que nadie espera? | Inventarla antes de seguir |
-| 5 | ¿Se distingue de los 5 vídeos anteriores con el sonido quitado? | Otra composición |
-| 6 | ¿Hay al menos una broma que se ve, no solo que se dice? | Buscarla en la situación |
-| 7 | ¿El que mira elige, calcula o apuesta, y se lo mandaría a alguien concreto? | Rehacer la apuesta |
-| 8 | ¿Cumple los límites legales, la moneda, el neutro y los 30 s? | Corregir |
-| 9 | ¿Parece una película y no una presentación? (sin paneles, contadores, gráficas, pizarras, chapas ni fondos oscuros con texto) | Otra puesta en escena |
-| 10 | ¿Se lo enseñarías orgulloso a Andrés como lo mejor que sabes hacer? | Una vuelta más, o no sale |
+| 3 | ¿Lo entiende alguien que no ha visto las otras partes ni ningún vídeo nuestro? | Contarlo en la primera frase |
+| 4 | ¿Pasa algo nuevo cada 5–10 s, y hay una sorpresa que **cambia lo que creías**? | Inventarla antes de seguir |
+| 5 | ¿Todo encaja con las otras partes, y lo que se prometió se resuelve? | Arreglar la serie entera |
+| 6 | ¿El final obliga a elegir entre dos cosas que **duelen las dos** (historia), o deja algo que hacer hoy (básico)? | Rehacer el final |
+| 7 | ¿Se lo mandaría a alguien concreto, y sabes qué le diría? | Rehacer la apuesta |
+| 8 | ¿Cumple los límites legales, la moneda, el neutro y la duración de su tipo? | Corregir |
+| 9 | ¿La cámara se mueve por un sitio de verdad, con objetos y manos, sin paneles, contadores, gráficas ni fondos con texto? | Otra puesta en escena |
+| 10 | ¿La voz entra y sale limpia, sin sílabas cortadas ni frases pegadas (`revisar-voz.mjs`)? | Volver a grabar |
+| 11 | ¿Se lo enseñarías orgulloso a Andrés como lo mejor que sabes hacer? | Una vuelta más, o no sale |
 
 ## Se aprende de fuera
 
@@ -130,34 +147,33 @@ salen de una casilla pendiente:
   mecanismo a lo grande.
 - **De cada vídeo se aprende también la estructura**, no solo la idea. Nunca se copian frases, guiones, imágenes ni música.
 
-## La estructura de todo reel: 8 piezas, siempre en este orden
+## La estructura
 
-| # | Pieza | Qué hace |
+**Historia (cada parte, 55–70 s, de 12 a 16 frases):**
+
+| Tramo | Qué pasa | «La herencia» |
 |---|---|---|
-| 1 | **Gancho** | Frena el pulgar en el segundo 0, en mitad de la acción. La imagen enseña una parte y la voz cuenta otra |
-| 2 | **Promesa** | Antes del segundo 5: qué se llevan si se quedan |
-| 3 | **Cuerpo 1** | Algo útil o sorprendente que se entiende solo |
-| 4 | **Bucle abierto** | **La más importante:** una pregunta colgando; se responde después |
-| 5 | **Cuerpo 2** | Cierra ese bucle y da la siguiente recompensa |
-| 6 | **Bucle 2** | Otra pregunta, más fuerte |
-| 7 | **Cuerpo 3** | Lo mejor del vídeo: la cifra, el giro o el remate |
-| 8 | **Cierre** | Remate, pregunta o petición concreta, con el aviso legal |
+| 0–6 s | **La oferta y la condición**, en segunda persona y presente | «Heredas cincuenta mil euros. Con una condición: no puedes contárselo a nadie» |
+| 6–25 s | **Pistas:** cada 5–10 s, algo que no cuadra | Un tío que no sabías que tenías; cuatro nombres tachados |
+| 25–50 s | **El lío entra en tu casa** y aprieta, con alguien que habla | Tu primo pide justo esa cantidad |
+| 50–60 s | **La sorpresa** que da la vuelta a lo anterior | La foto por debajo de la puerta: eres tú, firmando |
+| Final | **¿Qué haces? A o B**, y «sígueme para ver cómo sigue» | Lo cuentas y lo pierdes, o te callas |
 
-- **Versión corta (15–30 s), 6 piezas:** gancho, promesa, cuerpo, bucle, cuerpo final y cierre.
-- **Sin bucle abierto o sin promesa, el guion no está terminado.** Cada fila lleva su pieza en «Nota».
-- **Las piezas son el esqueleto, no el dibujo:** dos vídeos con las mismas piezas no pueden parecerse. Nada de contadores, chapas ni
-  «2 de 3».
-- **Duración: 30 s como máximo** en los guiones nuevos (28 dic, en prueba): normalmente, la versión corta, sin segundo bucle ni
-  relleno. Los que ya estaban hechos salen como están.
-- **Algo cambia en pantalla cada 2–3 s.** El conflicto va en la primera frase; se encadena con «pero» y «así que».
+- **Parte 2:** abre con un resumen de una frase y responde a la pregunta de la parte 1 **con otra peor**. **Parte 3:** lo explica todo, enseña algo de dinero o de
+  personas sin sermón, y su A/B lleva al básico.
+- Todas las pistas se resuelven. Si una pista no tiene respuesta escrita, no se pone.
 
-## La historia: por qué le importa a quien mira
+**Básico (30–50 s, de 8 a 11 frases):** pregunta que te pone en la situación → la respuesta que no esperas → 3 o 4 pasos, cada uno con algo que se mueve en la mesa →
+qué hacer **hoy** con lo que tienes → una broma que lo une con la historia. Sin «hoy te explico qué es».
 
-- **Se parte de algo que le pasa a la gente** (una discusión, una vergüenza, una tentación, una duda), y el dinero sale de ahí.
-  Nunca se da por hecho que el tema interesa. Contado como historia, conflicto o juego, nunca como clase.
-- **Humor de situación, que se ve en la animación.** Nunca reírse de quien tiene poco dinero.
-- **Una sorpresa por vídeo que cambia la escena:** se rompe el decorado, entra quien no debía, lo pequeño resulta enorme, la
-  historia se da la vuelta. Un destello, un zoom o un número grande no son una sorpresa.
+- **Algo cambia en pantalla cada 2–4 s** (un plano, un objeto, una mano). Se encadena con «pero», «así que» y «entonces».
+
+## Por qué le importa a quien mira
+
+- **Se parte de algo que le pasa a la gente** (un secreto con la pareja, un primo que pide, una firma sin leer, una tentación), y el dinero sale de ahí.
+- **Tensión primero, humor después:** el humor sale de la situación y suele estar en una sola frase. Nunca reírse de quien tiene poco dinero.
+- **Es ficción y se dice** («Historia inventada», pequeño, al final). Nada de estafas explicadas paso a paso ni de asustar sin dar salida.
+- **Alain nunca es el malo ni el tonto:** es quien sabe más de lo que cuenta. La cuenta se apoya en su imagen.
 
 ## Cómo habla la voz
 
@@ -177,41 +193,32 @@ salen de una casilla pendiente:
 
 ## Personajes, imagen y cierre
 
-- **Solo se repite un personaje: Alain animado.** No hay más personajes de serie, ni animales ni objetos con cara fijos (Andrés,
-  28 dic). La Tía Chuy, el Cochinito, la liebre, la tortuga, La Calcu y los demás, fuera. También el
-  contador que cambia de unidad (29 dic).
-- **Si no es Alain, alguien creado para esa historia**, y ahí va la creatividad. **Se entiende quién es y qué quiere desde su primera
-  frase.** Nada que solo pille quien vio otro vídeo.
-- **Ningún vídeo comparte composición con el anterior**, ni se parece a los 5 últimos: cambian el sitio, el encuadre, lo que se
-  mueve y los colores, no solo el tema. Un estilo es un punto de partida, no una plantilla.
-- **Estilos** (la piel del vídeo) en `videos/src/estilos/`, manual en `videos/KIT.md` y catálogo en
-  `investigacion/ESTILOS.md`. Si falta uno, Producción lo construye. El favorito de Andrés: **«construye desde cero»**, un
-  objeto que se monta pieza a pieza en un plano fijo.
-- **CTA solo si suma**, concreto y mejor dicho por un personaje que en una tarjeta. La petición genérica de envío no
-  mueve compartidos (W52-09, 0). Lo único obligatorio al final es `<Aviso />`.
-- **Los reels son películas de animación 3D (Andrés, 29 dic).** Las escenas las dibuja ChatGPT en su nube cada noche a las 22:30, sin nadie delante; Producción
-  las anima con el estilo `cine` (`videos/KIT.md`, «Cine») al día siguiente. Circuito: guion → `videos/public/img/<ID>/escenas.md` y fila en
-  `investigacion/ESCENAS.md` → ChatGPT dibuja → Producción monta. **Un reel sin sus escenas dibujadas no se monta:** espera, no se sustituye por dibujos en código.
-- **Las cifras se vuelven cosas y gestos**, no números en pantalla: un bolsillo vacío, una maleta, una cama para tres. Como mucho, una cifra escrita en todo el
-  vídeo, y solo si sin ella no se entiende o la ley la pide.
-- **Subtítulos grandes**: tiene que entenderse sin sonido. **Zona segura (1080×1920):** nada importante en los 220 px de
-  arriba, los 420 de abajo, los 120 de la derecha ni los 90 de la izquierda.
+- **El protagonista eres tú:** se ven tus manos, nunca tu cara. **Alain** está en las historias con un papel (quien te atiende en el despacho) y en los básicos a cámara.
+- **Los demás personajes se crean para su serie** y se entiende quiénes son desde su primera frase. Fuera de su serie no se repiten. Ni animales ni objetos con cara.
+- **Escenario 3D recorrido por la cámara** (`videos/KIT.md`, «Escenario»): sitios enteros con luz de cine, objetos que caen, papeles que se firman, un móvil que vibra.
+  Cada serie añade **un** sitio nuevo a `videos/src/estilos/sets.tsx` y reutiliza los que hay.
+- **ChatGPT dibuja de noche lo que el 3D no hace bien:** personajes recortados con varias poses, fotos y texturas (22:30, `investigacion/ESCENAS.md`). No dibuja escenas enteras.
+- **Las cifras se vuelven cosas y gestos:** un fajo que cae, un sobre vacío, un montón que se aparta. Escrita, solo la que está en un papel de la historia.
+- **Lo único escrito encima** son los subtítulos (arriba, blancos, la palabra que suena en dorado), las tarjetas A y B y la línea legal.
+- **La petición es «sígueme para ver cómo sigue»** en las historias y «guarda este vídeo» en los básicos. Nada de «mándaselo a…» (dio 0 compartidos).
+- **Zona segura (1080×1920):** nada importante en los 220 px de arriba, los 420 de abajo, los 120 de la derecha ni los 90 de la izquierda.
 
 ## Voz, música y sonido
 
 - **Nunca un vídeo sin voz** (la prueba muda hizo 19 vistas).
-- **Alain es el protagonista de casi todos:** la cuenta se apoya en su imagen (Andrés, 29 dic). Le pasan cosas y las cuenta él: `REPARTO: narrador → alain`, con su
-  personaje 3D de las hojas de `videos/public/personaje/hojas/`. Cercano, en primera persona y con gracia; explica y opina,
-  **nunca dice qué comprar**.
+- **Alain narra** historias y básicos: `REPARTO: narrador → alain`. En las historias te habla a ti, en presente y casi en confidencia; en los básicos, cercano y con
+  gracia. Explica y opina, **nunca dice qué comprar**.
   - **Siempre su voz clonada con su modelo** (`personajes.alain`: `eleven_v4`). **Nunca `eleven_v3`** (suena mexicano) y
     **nunca se acelera**: si sale largo, se recorta el texto. Habla más despacio: unas 2,3 palabras por segundo.
   - **Cómo habla (elegido de oído por Andrés, 28 dic):** `voz.mjs` graba todas sus escenas de una tirada, con la voz más suelta, y
     las corta después. El guion pone una etiqueta cada vez que cambia la emoción (`[mischievously]`, `[amused]`, `[curious]`,
     `[laughs]`, `[conspiratorial]`, `[excited]`, `[warm]`…), y sus frases se leen seguidas como una sola historia.
-  - Su cara solo con su voz, y su voz solo con su cara. Sus audios no se suben nunca al repo.
+  - Su cara habla solo con su voz. Sus audios no se suben nunca al repo.
 - **Los demás (elegido de oído por Andrés, 28 dic):** voces neutras de `videos/voces.json` con `eleven_v3`, **sin etiquetas de
   actuación** (`voz.mjs` las quita) y con las frases casi pegadas. La emoción sale del texto: frases enteras, de persona, con su
   puntuación. La del narrador la eligen los datos (H68).
+- **Cortes limpios:** `voz.mjs` corta en silencios reales y repite las tomas malas; `node scripts/revisar-voz.mjs <ID>` tiene que dar «Sin cortes» antes de renderizar.
+- **Sonido de verdad:** lo que pasa se oye (la pluma, el cajón, los pasos). El fondo baja cuando alguien habla (`mezclar.sh`).
 - **Música** con licencia de `videos/public/musica/LICENCIAS.md`; efectos de `videos/public/sfx/`. La voz se entiende
   siempre; mezcla entre -16 y -12 LUFS.
 
@@ -226,14 +233,16 @@ Tablero: **`investigacion/EXPERIMENTOS.md`**.
 5. **Pronóstico:** antes de publicarse, cada reel lleva escrito si llegará a 1.000 (`investigacion/PRONOSTICOS.md`). No aprueba ni
    frena nada: sirve para saber si acertamos al elegir.
 
-**Reparto de cada tanda de 7:** unos 5 sobre lo que ya ha pasado de 1.000 (nuestro mecanismo o un patrón muy repetido
-fuera) y 2 para explorar. Explorar más cuesta vídeos flojos, y la meta es que no los haya.
+**Cada tipo se compara con los suyos:** historias con historias y básicos con básicos, nunca entre ellos ni con los vídeos de antes del 29 dic.
 
 ## Publicación
 
-- **Un reel al día como máximo, nunca dos** (Andrés, 28 dic), y lo normal son 3 o 4 a la semana mientras subimos el nivel (29 dic).
-- **Nada del estilo antiguo se publica ni se produce,** aunque en Notion ponga «Aprobado». **Si no hay nada bueno, ese día no se publica nada:** un hueco no se rellena
-  con algo flojo ni viejo.
+- **Cuatro vídeos por semana: dos historias y dos básicos** (Andrés, 29 dic). Nunca dos el mismo día. Las partes de una serie salen con uno o dos días entre ellas, en
+  orden, y su básico justo después de la última.
+- **Una serie no empieza a publicarse hasta que sus tres partes están montadas y revisadas.**
+- **Nada hecho antes del 29 dic se publica ni se produce,** aunque en Notion ponga «Aprobado». **Si no hay nada bueno, ese día no se publica nada.**
+- **ARRANQUE (hasta que Andrés diga «publicad»):** ve él los primeros. Producción deja «La herencia» y su básico (W01-01 a W01-04) en `Renderizado`, no en `Aprobado`, y
+  Decisiones no programa nada.
 - **Hora:** de partida, 13:30 de Ciudad de México (20:30 de España). La hora es un experimento. `America/Mexico_City`.
 - **Instagram @align_finanzas:** los reels salen solo en la pestaña Reels; nunca Trial Reel. Carruseles, solo aquí.
   - **Los que van muy bien se añaden después a la cuadrícula** (Andrés, 26 dic): **1.500 vistas o más**, en neutro y sin
@@ -249,8 +258,8 @@ fuera) y 2 para explorar. Explorar más cuesta vídeos flojos, y la meta es que 
 - **Facebook, página «ALIGN by ADB»** (`385924937945899`): Andrés la activó el 26 dic. Va en todos los reels, como Reel. Si
   Metricool muestra otra página, igual: no se publica y se avisa.
 - **Actualidad bien hecha, sin prisas** (Andrés, 28 dic): si algo se está haciendo viral, se prepara un buen vídeo que sale **al día
-  siguiente o a los dos días**, en el hueco normal, y **los demás se corren un día**. Nunca el mismo día ni como segundo vídeo. Pasa
-  los mismos filtros que el resto; si no queda bien a tiempo, no sale.
+  siguiente o a los dos días**, en el hueco normal, y **los demás se corren un día**. Nunca el mismo día ni como segundo vídeo. Se cuenta
+  como un básico, pasa los mismos filtros y, si no queda bien a tiempo, no sale.
 - **Metricool:** el límite del plan es el que diga su error. Si frena, un correo a Andrés al mes y se prioriza Instagram.
 
 ## Límites legales (no se tocan)

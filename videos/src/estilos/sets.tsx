@@ -48,12 +48,27 @@ export const Despacho: React.FC<{ t: number; tex: Base; k?: number; quien?: THRE
 );
 
 export const PUERTA_Z = -3;
+/** El rellano que se ve al abrir: pared cálida, aplique, felpudo y la puerta de enfrente. */
+const Rellano: React.FC = () => (
+  <group position={[0.2, 0, PUERTA_Z]}>
+    <pointLight position={[0.35, 1.95, -0.7]} intensity={2.4} color="#FFC58A" distance={4} />
+    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.002, -1]} receiveShadow><planeGeometry args={[2.6, 2]} /><M c="#8C7B6A" ru={0.6} /></mesh>
+    <mesh position={[0, 1.4, -1.9]} receiveShadow><planeGeometry args={[2.6, 2.8]} /><M c="#C98F63" ru={0.95} /></mesh>
+    {[-1.3, 1.3].map((x) => <mesh key={x} position={[x, 1.4, -1]} rotation={[0, x < 0 ? Math.PI / 2 : -Math.PI / 2, 0]}><planeGeometry args={[2, 2.8]} /><M c="#B97F55" ru={0.95} /></mesh>)}
+    <mesh position={[0, 2.75, -1]} rotation={[Math.PI / 2, 0, 0]}><planeGeometry args={[2.6, 2]} /><M c="#E7DCC6" ru={0.95} /></mesh>
+    <Caja p={[-0.55, 1.02, -1.87]} s={[0.8, 2.0, 0.05]} c="#6B3F2A" ru={0.5} />
+    <Bola p={[-0.24, 1.0, -1.82]} a={0.03} c="#C99B3B" me={0.95} ru={0.2} />
+    <Cil p={[0.5, 1.8, -1.84]} a={0.07} b={0.05} h={0.16} c="#FFF1CF" em="#FFD48A" ei={2.4} sombra={false} />
+    <Halo p={[0.5, 1.8, -1.75]} a={0.9} op={0.45} />
+    <Caja p={[0, 0.012, -0.42]} s={[0.75, 0.02, 0.42]} b={0.006} c="#7A5A3A" ru={1} />
+  </group>
+);
 /**
  * CASA de noche: mesa a y=0,763, puerta en z=−3 (x=0,2), aparador con cajón en [1.55, 0, −2.62].
  * `cajon`: metros que está abierto (0 a 0,3) y `enCajon`, lo que hay dentro · `pies`: dónde está quien espera tras la puerta (null = nadie; 0 = delante)
- * · `picaporte`: giro en radianes · `movil`: si alumbra una pantalla en la mesa.
+ * · `picaporte`: giro en radianes · `puerta`: 0 cerrada, 1 abierta hacia dentro (quien entra, de pie en [0.2, 0, −3.35]) · `movil`: si alumbra una pantalla en la mesa.
  */
-export const Casa: React.FC<{ t: number; tex: Base; cajon?: number; enCajon?: React.ReactNode; pies?: number | null; picaporte?: number; movil?: boolean; children?: React.ReactNode }> = ({ t, tex, cajon = 0, enCajon, pies = null, picaporte = 0, movil, children }) => {
+export const Casa: React.FC<{ t: number; tex: Base; cajon?: number; enCajon?: React.ReactNode; pies?: number | null; picaporte?: number; puerta?: number; movil?: boolean; children?: React.ReactNode }> = ({ t, tex, cajon = 0, enCajon, pies = null, picaporte = 0, puerta = 0, movil, children }) => {
   const rendija = usarLienzo(416, 256, (x) => {
     const X = (m: number) => (m / 1.3 + 0.5) * 416;
     x.globalCompositeOperation = "source-over";
@@ -97,18 +112,22 @@ export const Casa: React.FC<{ t: number; tex: Base; cajon?: number; enCajon?: Re
       <mesh position={[2.6, 1.5, 0]} rotation={[0, -Math.PI / 2, 0]} receiveShadow><planeGeometry args={[8, 3]} /><M map={tex.pCa} ru={0.95} /></mesh>
       <Caja p={[-1.55, 0.07, PUERTA_Z + 0.02]} s={[2.3, 0.14, 0.03]} c="#E7DCC6" />
       <Caja p={[1.75, 0.07, PUERTA_Z + 0.02]} s={[2.0, 0.14, 0.03]} c="#E7DCC6" />
-      {/* puerta */}
-      <mesh position={[0.2, 0.05, PUERTA_Z - 0.16]}><planeGeometry args={[1.0, 0.16]} /><meshBasicMaterial color={new THREE.Color("#FFD58A").multiplyScalar(1.6)} toneMapped={false} /></mesh>
-      {pies !== null ? [-0.1, 0.1].map((dx) => <Caja key={dx} p={[0.2 + pies + dx, 0.05, PUERTA_Z - 0.1]} s={[0.1, 0.14, 0.05]} b={0.02} c="#000000" sombra={false} />) : null}
-      <Caja p={[0.2, 1.085, PUERTA_Z]} s={[0.96, 2.09, 0.05]} b={0.004} c="#4F8C98" ru={0.45} />
-      {[[1.62, 0.62], [0.62, 0.72]].map(([y, h]) => <Caja key={y} p={[0.2, y, PUERTA_Z + 0.025]} s={[0.66, h, 0.02]} b={0.008} c="#3B7480" ru={0.45} />)}
+      {/* puerta (gira sobre el lado izquierdo) y rellano */}
+      {puerta > 0.01 ? <Rellano /> : <mesh position={[0.2, 0.05, PUERTA_Z - 0.16]}><planeGeometry args={[1.0, 0.16]} /><meshBasicMaterial color={new THREE.Color("#FFD58A").multiplyScalar(1.6)} toneMapped={false} /></mesh>}
+      {pies !== null && puerta < 0.02 ? [-0.1, 0.1].map((dx) => <Caja key={dx} p={[0.2 + pies + dx, 0.05, PUERTA_Z - 0.1]} s={[0.1, 0.14, 0.05]} b={0.02} c="#000000" sombra={false} />) : null}
       {[-0.31, 0.71].map((x) => <Caja key={x} p={[x, 1.08, PUERTA_Z + 0.02]} s={[0.09, 2.18, 0.1]} c="#E7DCC6" />)}
       <Caja p={[0.2, 2.17, PUERTA_Z + 0.02]} s={[1.11, 0.09, 0.1]} c="#E7DCC6" />
-      <Cil p={[0.56, 1.03, PUERTA_Z + 0.05]} a={0.026} h={0.03} r={[Math.PI / 2, 0, 0]} c="#C99B3B" me={0.95} ru={0.2} />
-      <group position={[0.56, 1.03, PUERTA_Z + 0.085]} rotation={[0, 0, picaporte]}>
-        <Cap p={[-0.05, 0, 0]} a={0.011} l={0.1} r={[0, 0, Math.PI / 2]} c="#C99B3B" me={0.95} ru={0.2} />
+      <group position={[-0.28, 0, PUERTA_Z]} rotation={[0, -1.75 * puerta, 0]}>
+        <group position={[0.28, 0, -PUERTA_Z]}>
+          <Caja p={[0.2, 1.085, PUERTA_Z]} s={[0.96, 2.09, 0.05]} b={0.004} c="#4F8C98" ru={0.45} />
+          {[[1.62, 0.62], [0.62, 0.72]].map(([y, h]) => <Caja key={y} p={[0.2, y, PUERTA_Z + 0.025]} s={[0.66, h, 0.02]} b={0.008} c="#3B7480" ru={0.45} />)}
+          <Cil p={[0.56, 1.03, PUERTA_Z + 0.05]} a={0.026} h={0.03} r={[Math.PI / 2, 0, 0]} c="#C99B3B" me={0.95} ru={0.2} />
+          <group position={[0.56, 1.03, PUERTA_Z + 0.085]} rotation={[0, 0, picaporte]}>
+            <Cap p={[-0.05, 0, 0]} a={0.011} l={0.1} r={[0, 0, Math.PI / 2]} c="#C99B3B" me={0.95} ru={0.2} />
+          </group>
+          <Cil p={[0.2, 1.5, PUERTA_Z + 0.032]} a={0.014} h={0.02} r={[Math.PI / 2, 0, 0]} c="#C99B3B" me={0.95} ru={0.2} />
+        </group>
       </group>
-      <Cil p={[0.2, 1.5, PUERTA_Z + 0.032]} a={0.014} h={0.02} r={[Math.PI / 2, 0, 0]} c="#C99B3B" me={0.95} ru={0.2} />
       {/* luz del rellano en el suelo, cortada por los pies */}
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0.2, 0.004, PUERTA_Z + 0.43]}>
         <planeGeometry args={[1.3, 0.8]} />

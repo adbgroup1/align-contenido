@@ -3,14 +3,22 @@
 // Es una ayuda para la revisión de fallos de GUIA.md: NO pone nota ni aprueba. Lo compara quien ha hecho el vídeo.
 //   node scripts/revisar-video.mjs ../media/2026-W53/W53-14.mp4
 // Salida: el informe por pantalla. Código 3 = Gemini no disponible (sigue el plan B de align-produccion).
-import { readFileSync, statSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { mkdtempSync, readFileSync, statSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 
-const ruta = process.argv[2];
+let ruta = process.argv[2];
 if (!ruta) { console.error("Uso: node scripts/revisar-video.mjs <ruta del mp4>"); process.exit(1); }
 const KEY = process.env.GEMINI_API_KEY;
 if (!KEY) { console.log("GEMINI NO DISPONIBLE: falta GEMINI_API_KEY"); process.exit(3); }
-const MB = statSync(ruta).size / 1048576;
-if (MB > 14) { console.log(`GEMINI NO DISPONIBLE: el vídeo pesa ${MB.toFixed(1)} MB y el máximo por esta vía son 14`); process.exit(3); }
+const pesa = (r) => statSync(r).size / 1048576;
+if (pesa(ruta) > 14) { // por esta vía Gemini admite 14 MB: se le manda una copia ligera del mismo vídeo
+  const ligero = join(mkdtempSync(join(tmpdir(), "rev-")), "ligero.mp4");
+  execFileSync("npx", ["remotion", "ffmpeg", "-y", "-i", ruta, "-vf", "scale=540:-2", "-c:v", "libx264", "-crf", "30", "-c:a", "aac", "-b:a", "128k", ligero], { stdio: "ignore" });
+  ruta = ligero;
+}
+if (pesa(ruta) > 14) { console.log(`GEMINI NO DISPONIBLE: el vídeo pesa ${pesa(ruta).toFixed(1)} MB y el máximo por esta vía son 14`); process.exit(3); }
 
 const PROMPT = `Eres una persona de 28 años que ve vídeos en el móvil. No sabes de finanzas ni conoces este canal. Mira y escucha
 este vídeo entero UNA vez y contesta con sinceridad, sin halagos. Si algo no lo sabes, dilo. Responde SOLO un JSON en español:

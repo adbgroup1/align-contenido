@@ -95,14 +95,35 @@ export const usarLienzo = (w: number, h: number, pinta: (x: CanvasRenderingConte
 };
 /** Imágenes del vídeo, en el orden pedido (rutas dentro de public/). */
 export const usarImagenes = (rutas: string[]) => {
-  const xs = useLoader(THREE.TextureLoader, rutas.map((n) => staticFile(n)));
+  const ys = useLoader(THREE.TextureLoader, rutas.map((n) => staticFile(n)));
+  const clave = rutas.join("|");
   return useMemo(() => {
+    const xs = ys.map((y, i) => (/-verde\.(jpe?g|png|webp)$/.test(clave.split("|")[i]) ? sinVerde(y) : y));
     xs.forEach((x) => {
       x.colorSpace = THREE.SRGBColorSpace;
       x.anisotropy = 16;
     });
     return xs;
-  }, [xs]);
+  }, [ys, clave]);
+};
+/** Los personajes llegan sobre verde (#00FF00) en un archivo «…-verde.jpg»: aquí se recortan solos y se les quita el reflejo verde. */
+const sinVerde = (t: THREE.Texture): THREE.Texture => {
+  const im = t.image as HTMLImageElement;
+  const c = document.createElement("canvas");
+  c.width = im.width;
+  c.height = im.height;
+  const x = c.getContext("2d", { willReadFrequently: true })!;
+  x.drawImage(im, 0, 0);
+  const d = x.getImageData(0, 0, c.width, c.height);
+  for (let i = 0; i < d.data.length; i += 4) {
+    const mx = Math.max(d.data[i], d.data[i + 2]);
+    const sobra = d.data[i + 1] - mx;
+    if (sobra <= 0) continue;
+    d.data[i + 1] = mx;
+    if (sobra >= 18) d.data[i + 3] = sobra > 150 ? 0 : Math.round((255 * (150 - sobra)) / 132);
+  }
+  x.putImageData(d, 0, 0);
+  return new THREE.CanvasTexture(c);
 };
 /** Texturas comunes: maderas, papeles pintados, ciudad de noche, billete y sobre. */
 export const usarBase = () => {

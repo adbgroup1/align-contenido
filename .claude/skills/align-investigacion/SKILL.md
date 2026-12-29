@@ -67,19 +67,19 @@ Por cada `investigacion/datos/<id>.json`:
 `"fuente": "gemini"`. Las de `"fuente": "claude"` cuentan para hooks, temas, formato y lo que pide el público, y las de
 `"fuente": "claude+fotogramas"` también para el estilo visual, la composición y las capas.
 
-## Paso 0 — Revisión de las escenas (cada noche, antes de investigar)
+## Paso 0 — Revisión de las piezas dibujadas (cada noche, antes de investigar)
 
 ChatGPT dibuja a las 22:30; tú las miras a las 03:00, antes de que Producción las monte a las 13:00. Mira en `investigacion/ESCENAS.md` lo que haya pasado a `Dibujado`
 desde ayer; si no hay nada, sigue con la investigación.
 
-Lee `videos/public/img/<ID>/escenas.md` y **mira cada `.jpg` con Read**, de sí o no:
-1. ¿Se entiende lo que pasa en medio segundo y sin sonido, y la broma se ve?
-2. ¿Es la misma cara, ropa y decorado que en la hoja y en las demás escenas? ¿Manos y ojos bien?
-3. ¿La pose B solo cambia el gesto? (se alternan como fotogramas: si salta la cámara, no sirve)
-4. ¿Sin letras, logos, rayas de movimiento ni nada importante arriba (12 %) o abajo (22 %)?
-5. ¿Parece un fotograma de una película que irías a ver?
+Lee `videos/public/img/<ID>/piezas.md` y **mira cada `.jpg` con Read**, de sí o no:
+1. ¿Están todas, con el nombre exacto de la tabla?
+2. ¿Es la misma cara, ropa y tamaño entre poses y que en la referencia? ¿Manos y ojos bien?
+3. ¿La pose nueva solo cambia el gesto? (se alternan mientras habla: si el cuerpo salta, no sirve)
+4. En los personajes, ¿el verde es liso, sin sombras ni restos, y no hay verde en la ropa? ¿Sin letras ni logos?
+5. ¿Se entiende lo que siente en medio segundo, y está al nivel de `videos/public/img/EJ-herencia/notario-a.webp`?
 
-Con un «no»: la fila pasa a `Repetir`, y en `escenas.md` pones qué escena y qué cambiar, en una frase. Commit.
+Con un «no»: la fila pasa a `Repetir`, y en `piezas.md` pones qué pieza y qué cambiar, en una frase. Commit.
 
 ## Modo A — Estudio de 100 (una vez, o cuando el mensaje de lanzamiento lo pida)
 
@@ -185,8 +185,8 @@ Es una ronda de unas 8 fichas (antes 5; 10 dic), que el mensaje de lanzamiento a
    bien»):** si el tema es de los que se pasan en pocos días (una noticia que se comenta en medio mundo, un meme o un audio del momento, una fecha que
    llega ya) y encaja con ALIGN, **y seguirá vivo dentro de 2 días, escribe su guion hoy.** Sale mañana o
    pasado, nunca hoy.
-   - Escribe tú el guion siguiendo `.claude/skills/align-guion/SKILL.md`: 30 s como máximo, estilo `cine`, con su
-     encargo de escenas en `investigacion/ESCENAS.md`, con uno de los cuatro mecanismos de `ERRORES.md`, su `APUESTA` y los límites legales de `GUIA.md` (cifras con fuente; si
+   - Escribe tú el guion siguiendo `.claude/skills/align-guion/SKILL.md`: un **básico** (30–50 s, Alain en un sitio que ya exista en `sets.tsx`), con su
+     encargo de piezas en `investigacion/ESCENAS.md` si hace falta alguna, con uno de los cuatro mecanismos de `ERRORES.md`, su `APUESTA` y los límites legales de `GUIA.md` (cifras con fuente; si
      no está verificada, sin cifra).
    - Crea la fila en Vídeos (ID: el siguiente libre de la semana en curso) con Estado = `Revisión manager OK` y
      «Nota del manager» empezando por **`ACTUALIDAD · caduca <fecha> · <tema>`**. Commit y push.

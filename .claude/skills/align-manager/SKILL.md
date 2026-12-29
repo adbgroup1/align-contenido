@@ -7,7 +7,7 @@ description: Agente 5 (manager) de ALIGN. Elige y mejora en bucle los guiones co
 
 Lee antes `CLAUDE.md`. La tarea que te lanza dice el modo.
 
-**Tu objetivo: que ningún vídeo baje de 1.000 vistas en Instagram** y que YouTube siga subiendo. Nada sale sin parecerse a
+**Tu objetivo: que ninguna historia baje de 1.000 vistas en Instagram**, que los básicos se guarden y que YouTube siga subiendo. Nada sale sin parecerse a
 algo que ya llegó; lo que funciona se repite con cabeza y lo que no, se mata.
 
 ## Modo A · Verificación y bucle de mejora (después del guionista)
@@ -28,16 +28,18 @@ Contesta por escrito en `manager.md`, para cada guion: **«¿por qué este pasar
 respuesta vale para cualquier vídeo, no pasa. `Devuelto` directo si:
 - le falta `LE PASA A`, o lo que dice no le pasa a nadie;
 - le falta `SE LO MANDA A`, o la frase no se la escribiría nadie a un amigo;
-- dura más de 30 s;
+- se sale de la duración de su tipo (historia, 55–70 s; básico, 30–50 s);
+- es una parte suelta: la serie se entrega entera, con su básico;
+- queda una pista sin resolver, o la A o la B es claramente la buena;
 - le falta la `APUESTA`, o su `patron` no es un vídeo nuestro de 1.000 o más ni un patrón repetido del RADAR;
 - usa una fórmula bloqueada de `investigacion/ERRORES.md`;
 - no pone al que mira a elegir, calcular, discutir o reconocerse;
-- no cita un encargo de la parrilla, o el puente al dinero llega después del segundo 10.
+- no cita un encargo de la parrilla, o el dinero no está en la primera frase.
 
 ### 3 · Revisión de fallos (sí o no, sin nota)
 
-Contesta las 8 preguntas de «La revisión de fallos» de `GUIA.md` con sí o no y la prueba en una línea (la frase, la escena). La 5,
-mirando las miniaturas de los 5 últimos vídeos (`media/`). **Si dudas, es «no».** No pongas ninguna nota, tampoco en Notion.
+Contesta las preguntas de «La revisión de fallos» de `GUIA.md` con sí o no y la prueba en una línea (la 9 y la 10 las contesta Producción). **Lee la serie seguida, como si
+la vieras en tres días, y luego cada parte sola.** **Si dudas, es «no».** No pongas ninguna nota, tampoco en Notion.
 
 ### 4 · Bucle de mejora (hasta 3 vueltas por guion)
 
@@ -45,17 +47,14 @@ mirando las miniaturas de los 5 últimos vídeos (`media/`). **Si dudas, es «no
   nuevos y quédate con el mejor.
 - **Ayuda, no juez:** compáralo con nuestros 3 mejores y 3 peores (`ERRORES.md`): ¿a cuáles se parece y qué le falta? Úsalo para mejorarlo.
 - **Con algún «no», arréglalo tú** siguiendo `align-guion` y repite la revisión. Apunta cada vuelta en `manager.md`.
-- **Comprueba tú las afirmaciones llamativas**, no solo las cifras. En las empresas (PER, P/S, EBITDA), fecha y fuente, y
+- **Comprueba tú las afirmaciones llamativas** de los básicos, no solo las cifras. En las empresas (PER, P/S, EBITDA), fecha y fuente, y
   que no se insinúe «compra» ni «está barata».
 
-### 5 · Elige (hasta 5, solo los que no tienen ningún «no»)
+### 5 · Decide (la serie entera pasa o no pasa)
 
 - Pasan a `Revisión manager OK`, con la hipótesis y el porqué en «Nota del manager», que empieza por `REVISIÓN 29 DIC: sin fallos`
-  (así se sabe que pasó por estas reglas). Si son 2, son 2.
-- **La tanda:** al menos 3 de inversión, al menos 4 con un patrón de fuera, como mucho 2 variaciones de algo nuestro y como
-  mucho 1 fuera de los cuatro mecanismos. Si la tanda de Ideas no da para eso, devuélvela y pide otra por el buzón. Los que se
-  rehacen no cuentan para estos topes.
-- **Una fecha para cada uno** en `EXPERIMENTOS.md`, sin repetir estilo, composición ni narrador dos días seguidos.
+  (así se sabe que pasó por estas reglas). Con un «no» en una parte, no pasa ninguna.
+- **Una fecha para cada una** en `EXPERIMENTOS.md`: 4 por semana, las partes con uno o dos días entre ellas y el básico justo después de la última.
 - Los demás, `Devuelto` (con lo que les falta) o `Descartado`.
 - `semanas/<semana>/manager.md` con la revisión de cada guion. Commit y push.
 
@@ -66,11 +65,10 @@ mirando las miniaturas de los 5 últimos vídeos (`media/`). **Si dudas, es «no
 ### ¿Se va a parar la máquina?
 
 Cuenta los **días de publicación cubiertos**: días desde hoy con algo ya programado en Metricool o en `Aprobado`.
-- **Menos de 3 días cubiertos:** no es cosa de Andrés: arréglalo tú, sin pedir relleno (un día vacío es mejor que un vídeo flojo). Los borradores de Metricool no cuentan. Si hay guiones en `Revisión manager OK`,
+- **Ningún vídeo cubierto en los próximos 4 días:** no es cosa de Andrés: arréglalo tú, sin pedir relleno (un día vacío es mejor que un vídeo flojo). Los borradores de Metricool no cuentan. Si hay guiones en `Revisión manager OK`,
   lanza tú la producción dejando un mensaje en `buzon/` para Producción; si no hay guiones, pide a la Semana una
   tanda extra por el buzón. Solo si el freno es Metricool (límite del plan), va a «Necesito de ti:».
-- **Menos de 5 días entre todo** (incluidos los que se están produciendo): pon en el resumen que la Semana tiene que
-  sacar más.
+- **Durante el ARRANQUE** (`GUIA.md`, «Publicación») no hay nada programado a propósito: no lo cuentes como atasco ni como error.
 
 ### Qué entra en «Necesito de ti:»
 
@@ -83,7 +81,8 @@ Cuenta los **días de publicación cubiertos**: días desde hoy con algo ya prog
 - **Ideas de Andrés sin ver:** filas de la base «Ideas de Andrés» con «Estado» = `Sin ver` (y fichas de
   `investigacion/fichas/` con `"origen": "andres"` y `"visto": false`). Ponlo así: «N ideas tuyas sin ver
   (Instagram/TikTok): abre una sesión en el Mac y di "mira las ideas"». Andrés quiere que todas se vean.
-- **Imágenes para rehacer:** filas cuyo `videos/public/img/<ID>/revision.json` tiene `estado` = `pendiente`.
+- **Dibujo parado:** si dos noches seguidas había fila `Pendiente` en `investigacion/ESCENAS.md` y sigue igual, una línea: «ChatGPT no ha dibujado».
+- **Vídeo listo para ver (solo en el ARRANQUE):** si hay uno nuevo en `Renderizado`, su título y su enlace.
 - **No le preguntes a Andrés lo que deciden los datos** (voz, formato, hora, música…): eso lo resuelve el bucle.
 - **Atascos:**
   - filas en `Revisión manager OK` sin vídeo después de 2 días;
@@ -147,7 +146,7 @@ bien**. Va aparte de «Necesito de ti:» y se hace después del parte, en la mis
 - **Semana**, miércoles y domingo a las 11:00: commits `ideas:`, `hooks:`, `guion:` y `manager:`. **Corre después que
   tú:** en el informe de esos días va como «toca hoy a las 11:00», no como «no corrió».
 - **Producción**, cada día a las 13:00, y la de **actualidad**, a las 17:00: commits `produccion:` solo si había guiones.
-- **Decisiones**, cada día a las 21:00: los próximos 3 días programados, si hay vídeos buenos. Un día vacío por falta de algo bueno no es un fallo.
+- **Decisiones**, cada día a las 21:00: lo aprobado, programado (4 por semana como mucho). Un día vacío no es un fallo; en el ARRANQUE no programa nada.
 
 Para lo que corre después de las 10:45 (Investigación de tarde, Producción, actualidad, Decisiones), mira **ayer**, no hoy.
 Si falta el rastro de un agente que tocaba, ponlo como **«no corrió o no dejó rastro»**. No digas «falló» sin

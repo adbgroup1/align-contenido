@@ -7,9 +7,9 @@ desaparece al terminar.
 
 - Marca de finanzas personales e inversión de Alain De La Bastide. Vídeos animados (Remotion) para cualquier hispanohablante
   de 22 a 40 años, en español neutro y en dólares o euros.
-- **Metas (Andrés, 26 dic 2026):** ningún vídeo por debajo de **1.000 vistas en Instagram**, seguir creciendo en **YouTube** y
+- **Metas (Andrés, 26 dic 2026):** ninguna historia por debajo de **1.000 vistas en Instagram**, seguir creciendo en **YouTube** y
   tener activos **TikTok** y **Facebook**.
-- **Uno al día** en Instagram (@align_finanzas), YouTube (@ALIGNbyADB), TikTok (@align_finance) y Facebook
+- **Dos tipos de vídeo (Andrés, 29 dic): historias en 3 partes y básicos con Alain, 4 por semana** (`GUIA.md`, «La idea de la cuenta»), en Instagram (@align_finanzas), YouTube (@ALIGNbyADB), TikTok (@align_finance) y Facebook
   (página «ALIGN by ADB»).
 - **Los agentes deciden todo;** Andrés no aprueba vídeos. **Es nuestro proyecto de vida: mucho más amor a cada vídeo** (Andrés, 29 dic; `GUIA.md`, primera sección).
 - **`GUIA.md` es la única guía y se lee entera** antes de trabajar, junto con **`investigacion/ERRORES.md`**. Si una skill o un
@@ -67,7 +67,7 @@ desaparece al terminar.
 | `semanas/<semana>/` | Ideas, hooks y notas del manager |
 | `.claude/skills/` | Las instrucciones de cada agente |
 | `informes/AAAA-MM-DD.md` | Informe del workflow cada 2 días (lo escribe el Parte del manager; repo público: sin datos personales) |
-| `investigacion/ESCENAS.md` | Cola de escenas que dibuja ChatGPT cada noche; el encargo de cada vídeo, en `videos/public/img/<ID>/escenas.md` |
+| `investigacion/ESCENAS.md` | Cola de piezas (personajes, fotos, texturas) que dibuja ChatGPT cada noche; el encargo de cada vídeo, en `videos/public/img/<ID>/piezas.md` |
 | `buzon/` | Mensajes de Andrés desde Jarvis y respuestas de los agentes (repo público: sin datos personales). Los ya atendidos, en `buzon/historico/` |
 
 - **URL pública de un vídeo:**
@@ -88,10 +88,10 @@ npx remotion render src/index.ts <ID> ../media/<semana>/<ID>.mp4 \
   --browser-executable=/opt/pw-browsers/chromium --chrome-mode=chrome-for-testing
 ```
 
-- **Kit v2:** los vídeos se montan con `videos/src/kit.tsx` (manual en `videos/KIT.md`). La voz se genera
-  antes del render con `node scripts/voz.mjs <ID>`.
-- **Escenas:** los reels se montan con las escenas 3D que dibuja ChatGPT en su nube cada noche a las 22:30 (`investigacion/ESCENAS.md` y
-  `.claude/skills/align-imagenes/CHATGPT.md`), con el estilo `cine` (`videos/KIT.md`, «Cine»). Sin escenas dibujadas, el vídeo espera.
+- **Los vídeos** se montan en un escenario 3D con `videos/src/estilos/serie.tsx` y `sets.tsx` (manual en `videos/KIT.md`, «Escenario»; modelo, `EJ-herencia`). La voz se genera antes con
+  `node scripts/voz.mjs <ID>`. Con 3D hacen falta `--gl=swiftshader --concurrency=4` y algo más de una hora, en segundo plano (`align-produccion`, paso 8).
+- **Personajes, fotos y texturas** los dibuja ChatGPT en su nube cada noche a las 22:30 (`investigacion/ESCENAS.md` y `.claude/skills/align-imagenes/CHATGPT.md`). Sin
+  ellos, el vídeo espera.
 - **Carruseles:** cada lámina es un fotograma de una composición de Remotion de 1080×1350 renderizado con
   `npx remotion still … --frame=<n>` (mismos flags de navegador), en `media/<semana>/<ID>/01.jpg`, `02.jpg`…
 - **Si la fuente Inter no carga** (Google Fonts bloqueado), sigue con la fuente del sistema y apúntalo en la
