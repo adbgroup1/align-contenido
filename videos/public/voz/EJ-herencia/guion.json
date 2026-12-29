@@ -23,7 +23,7 @@
   { "id": "puerta", "texto": "[tense] Entonces, algo pasa por debajo de la puerta." },
   { "id": "foto", "texto": "Es una foto. [nervous] Eres tú. Firmando." },
   { "id": "detras", "texto": "[mysterious] Y detrás pone: «Díselo a tu pareja, o se lo digo yo»." },
-  { "id": "eliges", "texto": "[serious] ¿Qué haces? La A: se lo cuentas, y pierdes el dinero. O la B: te callas, y esperas a ver quién es." },
+  { "id": "eliges", "texto": "[serious] ¿Qué haces? La A: se lo cuentas, y pierdes el dinero. O la B: te callas, y esperas a ver quién es…" },
   { "id": "sigue", "texto": "[conspiratorial] Sígueme para ver cómo sigue." }
  ]
 }
