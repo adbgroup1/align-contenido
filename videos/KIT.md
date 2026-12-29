@@ -129,7 +129,7 @@ Un sitio 3D con luz de cine que recorre la cámara. **Modelo: `src/videos/EJ-her
 | Archivo | Qué trae |
 |---|---|
 | `src/estilos/serie.tsx` | `<Reel>` (lienzo 3D, cámara, subtítulos, tarjetas A/B, línea legal, voz, música y efectos), `usarImagenes` (las `…-verde.jpg` llegan recortadas), `usarBase` (maderas, papeles pintados, billete, sobre), `usarLienzo`, `nota` y `papel` (documentos escritos), `Fajo`, `Lampara`, `Lluvia`, `Ventana`, `Libreria`, `Movil`, `hablando` |
-| `src/estilos/sets.tsx` | **Los sitios enteros.** `Despacho` (`quien` = dibujo de quien está al otro lado de la mesa) y `Casa` (cocina de noche con cajón, móvil y puerta; `puerta` de 0 a 1 la abre hacia dentro y detrás está el rellano: quien llama, de pie en `[0.2, 0, −3.35]`). **Cada serie añade uno** |
+| `src/estilos/sets.tsx` | **Los sitios enteros.** `Despacho` (`quien` = dibujo de quien está al otro lado de la mesa) y `Casa` (cocina de noche con cajón, móvil y puerta; `puerta` de 0 a 1 la abre hacia dentro y detrás está el rellano: quien llama, de pie en `[0.2, 0, −3.35]`; `luces` de 1 a 0 apaga la sala menos la mesa; `pasillo` de 0 a 1 enciende el pasillo del hueco de la pared derecha, con quien sale de pie en `[2.86, 0, 0.9]` y la `Lamina` girada `−π/2`; W01-02). **Cada serie añade uno** |
 | `src/estilos/escenario.tsx` | Piezas sueltas en metros: `Caja`, `Cil`, `Bola`, `Cap`, `Lamina` (dibujo plano), `Mano`, `Halo`, `Camara`, `Ambiente`; y `paso`, `mezcla`, `lim` para mover |
 
 - **`planos(T)`** es la lista de planos: `en` (segundo), `set`, `de` y `a` (`p` posición, `m` a dónde mira, `f` lente), `modo` y `mano` (temblor de cámara en mano). Los segundos salen de `T`: el
@@ -137,6 +137,7 @@ Un sitio 3D con luz de cine que recorre la cámara. **Modelo: `src/videos/EJ-her
 - **`Escena`** dibuja el sitio que toca y mueve las cosas según `t`. **`efectos(T)`**, los sonidos. **`capas(T)`**, las tarjetas A y B, los cortes, los fundidos y la línea legal.
 - **Medidas reales:** la mesa a 0,75 m, una persona de 1,75 m, los ojos a 1,6 m. Lente 35–50; más de 60 deforma.
 - **Un personaje dibujado** es una `Lamina` de pie: la cámara no puede girar más de 25° a su alrededor, o se ve plano. Si está a contraluz, `tinte` más oscuro.
+- **Tarjetas A y B:** entran cuando la voz dice «la A» y «la B» (`opcionEn`), aunque haya otro «la» por medio.
 - **Las cifras y nombres solo van en papeles y pantallas de la historia.** Encima del vídeo, los subtítulos y las tarjetas.
 
 ## Estilos: que ningún vídeo se parezca al anterior

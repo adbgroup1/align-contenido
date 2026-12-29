@@ -8,3 +8,4 @@ medidos se compara con decir siempre «no», que acertaría unas 3 de cada 4 vec
 |---|---|---|---|---|---|
 | Mié 30 | W53-14 «Mil dólares, la misma acción» (Moderna, actualidad; voz rehecha 29 dic) | no · historia clara, pero Instagram reparte poco (mediana 177) (29 dic, versión nueva) | no · misma familia que W52-07 (bolsa, «¿vendes?», 161 a 1,6 d); solo sube si la persona con su cifra está en el gancho. (Leí antes la columna de Producción; el juicio es mío) | | |
 | Mar 29 dic | W01-01 «La herencia», parte 1 (historia, formato nuevo) | no · gancho fuerte, pero formato sin datos y mediana de 177 | | | |
+| Jue 31 dic | W01-02 «La herencia», parte 2 (historia) | no · la parte 2 suele alcanzar menos que la 1 | | | |
