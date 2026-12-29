@@ -1,0 +1,121 @@
+{
+ "id": "CjtqnhGKff4",
+ "url": "https://www.youtube.com/shorts/CjtqnhGKff4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Why gyms want absent members? #shorts #economics #fitness #money #bussiness",
+ "canal": "Vault Stake",
+ "vistas": 5892,
+ "ratio": 1178.4,
+ "duracion_s": 71,
+ "formato": "motion sin cara",
+ "nicho": "Negocios y Finanzas Personales",
+ "hook": {
+  "texto_y_visual_0_3s": "El dueño sella 400 pases para un gimnasio con capacidad de 40 personas.",
+  "tecnica": "Paradoja de escala",
+  "por_que_engancha": "Genera curiosidad inmediata sobre cómo funcionará un negocio sobrevendido al 1000%."
+ },
+ "segundo_gancho": "Minuto 0:37: El gimnasio se queda vacío y el dueño lanza 100 membresías más.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Ventas de pases masivas y gimnasio abarrotado.",
+   "tecnica_visual": "Corte rápido y zoom in a pases de gym."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 17,
+   "que_se_ve": "Origen del negocio y conteo de personas en la puerta.",
+   "tecnica_visual": "Transición de plano general a recepción."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 27,
+   "que_se_ve": "Fila enorme el primer día y clientes esperando.",
+   "tecnica_visual": "Panorámica de cámara exterior 3D."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 39,
+   "que_se_ve": "El gimnasio se vacía semanas después; el entrenador busca empleo.",
+   "tecnica_visual": "Efecto de planta rodadora y scroll en documento."
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 56,
+   "que_se_ve": "Explicación del modelo de suscripción recurrente no usada.",
+   "tecnica_visual": "Animación de interfaz móvil de pago y cuadrícula de tarjetas."
+  },
+  {
+   "desde_s": 56,
+   "hasta_s": 71,
+   "que_se_ve": "Desglose de ingresos ($10k) vs gastos ($7k) y remate del cliente en el sofá.",
+   "tecnica_visual": "Apilamiento dinámico de billetes y caja fuerte."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 2.2,
+  "comentario": "Ritmo ágil y constante sincronizado con los giros de la historia."
+ },
+ "momento_wow": {
+  "segundo": 58,
+  "que_pasa": "Desglose visual con pilas de billetes mostrando el beneficio neto (+3.000$) y el salto a la caja fuerte llena."
+ },
+ "cierre": {
+  "tipo": "Punchline irónico",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif moderna en mayúsculas, negrita y con sombra",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz",
+  "subtitulos": "Amarillo para palabras clave, blanco para el texto base"
+ },
+ "color_y_luz": "Paleta saturada y limpia con estilo cel-shading en 3D. Predominio de tonos verde/naranja corporativos.",
+ "camara_y_transiciones": [
+  "Zooms in/out rápidos",
+  "Whip pans horizontales y verticales",
+  "Transiciones de corte directo entre exterior e interior"
+ ],
+ "efectos": [
+  "Monedas/Billetes lloviendo",
+  "Notificación de pago exitoso en pantalla de móvil",
+  "Planta rodadora cruzando la escena",
+  "Contador digital incrementando"
+ ],
+ "graficos_y_datos": "Stacks de billetes interactivos, calendarios animadas, matriz de membresías pagadas vs inactivas.",
+ "sonido": {
+  "voz": "Narración masculina en inglés estilo storytelling, tono dinámico",
+  "musica": "Track instrumental upbeat de bajo y ritmo alegre constante",
+  "efectos_sonido": [
+   "Sello de papel",
+   "Click de contador",
+   "Notificación de pago",
+   "Puerta abriéndose",
+   "Caja fuerte"
+  ],
+  "mezcla": "Voz prominente al frente con SFX marcados en cada acción clave"
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D estilo cel-shading fluida",
+  "Representación gráfica impecable de conceptos financieros abstractos",
+  "Uso de SFX preciso para acentuar chistes y datos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de billetes/stacks",
+   "como_hacerlo_en_codigo": "Usar spring() de Remotion para animar la propiedad translateY y opacity de componentes de billetes en un array iterado según el valor actual."
+  },
+  {
+   "tecnica": "Subtítulos estilo palabra clave",
+   "como_hacerlo_en_codigo": "Parsear script con tiempos por palabra. Renderizar un componente <Text> comparando frame actual con tiempo de inicio para aplicar estilo highlight (color amarillo y scale boost)."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el modelo de negocio de las Apps de Meditación o Streaming donde la mayoría paga pero no consume el servicio diario.",
+ "mecanismo_humor": "ironía (el negocio gana si no vas)",
+ "estilo_visual": "documental 3D con personaje",
+ "se_entiende_fuera": "sí"
+}

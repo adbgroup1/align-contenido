@@ -1,0 +1,130 @@
+{
+ "id": "U21aeF2dsGk",
+ "url": "https://www.youtube.com/shorts/U21aeF2dsGk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Why This Millionaire Digs Through Trash? #shorts #money #animation #bussiness",
+ "canal": "Vault Stake",
+ "vistas": 2884,
+ "ratio": 576.8,
+ "duracion_s": 67,
+ "formato": "motion sin cara",
+ "nicho": "Historias de negocios y finanzas",
+ "hook": {
+  "texto_y_visual_0_3s": "Un millonario rebusca en la basura de sus empleados buscando vasos de café.",
+  "tecnica": "Curiosidad por comportamiento inusual y contradicción de riqueza.",
+  "por_que_engancha": "Genera intriga inmediata sobre por qué un millonario haría algo tan extraño."
+ },
+ "segundo_gancho": "La revelación de que una regla absurda desencadenó una pérdida masiva e inesperada.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "El dueño dentro del contenedor encontrando un vaso específico.",
+   "tecnica_visual": "Animación de personaje 2.5D con zoom in progresivo al logo."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 16,
+   "que_se_ve": "Mapa de EE. UU. con 200 sucursales y camión de reparto.",
+   "tecnica_visual": "Gráfico de mapa con marcadores emergentes y vehículo en 3D cel-shaded."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 22,
+   "que_se_ve": "El dueño explicando la regla estricta sobre los vasos a sus empleados.",
+   "tecnica_visual": "Bocadillo de texto animado sobre personajes."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 30,
+   "que_se_ve": "Barista tira pila entera de 50 vasos por una abolladura.",
+   "tecnica_visual": "Enfoque en el detalle del vaso y caída al cubo de basura."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 40,
+   "que_se_ve": "Efecto dominó: todas las tiendas tirando pilas de vasos.",
+   "tecnica_visual": "Transición de capas transparentes y acumulación masiva en basura."
+  },
+  {
+   "desde_s": 41,
+   "hasta_s": 48,
+   "que_se_ve": "Balance financiero en rojo mostrando pérdida de $350,000.",
+   "tecnica_visual": "Animación de estado financiero con texto en rojo resaltado."
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 62,
+   "que_se_ve": "Cálculo matemático animado multiplicando costo por tiendas y días.",
+   "tecnica_visual": "Desglose numérico interactivo sobre la mesa de trabajo."
+  },
+  {
+   "desde_s": 63,
+   "hasta_s": 67,
+   "que_se_ve": "El dueño vuelve a saltar al contenedor cerrando el ciclo.",
+   "tecnica_visual": "Bucle narrativo y visual perfecto."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 3,
+  "comentario": "Ritmo ágil y constante sincronizado con la voz en off."
+ },
+ "momento_wow": {
+  "segundo": 58,
+  "que_pasa": "Aparición de la fórmula matemática overlay que suma $357,700/año en tiempo real."
+ },
+ "cierre": {
+  "tipo": "Bucle perfecto",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito, enfocado en retención."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa y moderna (caja baja).",
+  "animacion": "Palabra por palabra al centro abajo.",
+  "subtitulos": "Fondo negro con texto blanco/amarillo."
+ },
+ "color_y_luz": "Paleta vibrante con estética cel-shading 3D/2D; iluminación cálida nocturna.",
+ "camara_y_transiciones": [
+  "Zooms rápidos hacia elementos clave",
+  "Transiciones por superposición de capas",
+  "Movimientos de cámara vertical y horizontal"
+ ],
+ "efectos": [
+  "Pop-in de marcadores en mapa",
+  "Partículas de brillo al mostrar el vaso",
+  "Resaltado de números rojos"
+ ],
+ "graficos_y_datos": "Mapa interactivo, balance de pérdidas y multiplicación visual de costos.",
+ "sonido": {
+  "voz": "Narrador profesional en inglés con entonación enérgica.",
+  "musica": "Tema instrumental intrigante y de ritmo medio.",
+  "efectos_sonido": [
+   "Foley de basura y platos",
+   "Pop al aparecer texto",
+   "Caja registradora/dinero"
+  ],
+  "mezcla": "Voz limpia en primer plano con efectos equilibrados."
+ },
+ "que_lo_hace_premium": [
+  "Estilo artístico 3D cel-shaded uniforme.",
+  "Excelente sincronización de audio-animación.",
+  "Narrativa financiera compleja explicada de forma ultravisual."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar `@remotion/captions` con interpolación de opacidad y escala según timestamp de audio."
+  },
+  {
+   "tecnica": "Contador matemático emergente",
+   "como_hacerlo_en_codigo": "Uso de `interpolate()` de Remotion para calcular valores numéricos progresivos según `frame` actual."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el impacto de los microgastos hormiga en finanzas personales comparando un café diario acumulado en 10 años.",
+ "mecanismo_humor": "lógica absurda (millonario en la basura)",
+ "estilo_visual": "documental 3D con personaje",
+ "se_entiende_fuera": "sí"
+}

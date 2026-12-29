@@ -1,0 +1,112 @@
+{
+ "id": "EBap3sEQayI",
+ "url": "https://www.youtube.com/shorts/EBap3sEQayI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Same Salary. Same Laziness. Opposite Results #shorts #money #moneypsychology",
+ "canal": "The Spendulum",
+ "vistas": 1518,
+ "ratio": 52.3,
+ "duracion_s": 52,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y economía conductual",
+ "hook": {
+  "texto_y_visual_0_3s": "Dos personajes de oficina idénticos en puesto y salario con un letrero de 'RETIREMENT PLAN' arriba.",
+  "tecnica": "contraste inicial y promesa de estudio de caso",
+  "por_que_engancha": "plantea un misterio cotidiano simple que intriga al espectador sobre cómo una pequeña decisión cambia vidas"
+ },
+ "segundo_gancho": "La introducción de la regla automática de la empresa en el segundo 19 que cambia totalmente el resultado de los trabajadores.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Dos trabajadores sentados en escritorios idénticos con carteles de 'LATER'",
+   "tecnica_visual": "animación vectorial 2.5D plana con iluminación suave de oficina"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 17,
+   "que_se_ve": "Acercamiento a un formulario de jubilación que nunca se marca",
+   "tecnica_visual": "transición de plano general a plano detalle cenital del papel"
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 32,
+   "que_se_ve": "Cambio de política de la empresa a 'AUTO-JOINED' y la inacción de ambos empleados",
+   "tecnica_visual": "animación de interfaz simulada de cambio de reglas y pantalla verde corporativa"
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 43,
+   "que_se_ve": "Gráficos de barras que muestran cómo se duplica el ahorro con la opción por defecto",
+   "tecnica_visual": "pantalla informativa estilo infografía animada con barras de porcentaje crecientes"
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 52,
+   "que_se_ve": "Salto temporal de 10 años: ancianos almorzando, ella sonriente con su app y él arrepentido",
+   "tecnica_visual": "elipse temporal con envejecimiento de personajes y contraste final de emociones"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 3.7,
+  "comentario": "El ritmo combina la comedia visual de la pereza con pausas narrativas precisas para asimilar los datos económicos."
+ },
+ "momento_wow": {
+  "segundo": 39,
+  "que_pasa": "La gráfica de barras muestra que el ahorro más que se duplica (del 37% al 86%) simplemente cambiando la opción por defecto."
+ },
+ "cierre": {
+  "tipo": "conclusión emocional con moraleja",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, centrado puramente en la retención y la reflexión del espectador"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa y geométrica estilo Montserrat Bold",
+  "animacion": "aparición palabra por palabra con resaltes de color amarillo brillante en keywords",
+  "subtitulos": "centrados en la parte inferior, dinámicos con trazo negro para contraste"
+ },
+ "color_y_luz": "paleta corporativa suave con tonos beige, azul oficina, verde para el éxito y acentos amarillos de atención",
+ "camara_y_transiciones": [
+  "zoom in rápido a formularios",
+  "panorámicas laterales sincronizadas",
+  "cortes directos al ritmo de la locución"
+ ],
+ "efectos": [
+  "animaciones de calendario desprendiéndose",
+  "efecto de brillo en la pantalla del móvil al consultar saldo positivo",
+  "letreros flotantes de estado ('NOT SAVING', 'SAVING')"
+ ],
+ "graficos_y_datos": "infografías limpias y minimalistas sobre barras de porcentaje de ahorro real en estudios corporativos",
+ "sonido": {
+  "voz": "narración en inglés masculina, rápida, expresiva, con tono de storytelling dinámico",
+  "musica": "fondo instrumental de oficina con pizzicato de cuerdas alegre y ligero",
+  "efectos_sonido": [
+   "clics de bolígrafo",
+   "zumbidos de sueño",
+   "campanillas de éxito"
+  ],
+  "mezcla": "voces limpias y nítidas sobre la música con efectos de sonido perfectamente sincronizados con las acciones visuales"
+ },
+ "que_lo_hace_premium": [
+  "consistencia total de estilo de arte vectorial",
+  "expresiones faciales muy cuidadas que transmiten emociones complejas (pereza, éxito, arrepentimiento)",
+  "transiciones fluidas entre el plano macro de oficina y los documentos en primer plano"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de texto palabra por palabra con resaltado automático en color",
+   "como_hacerlo_en_codigo": "Usar un componente de React que mapee un array de palabras con un índice activo interpolado mediante `useCurrentFrame()` y `spring()`, cambiando el color de fill según el tiempo."
+  },
+  {
+   "tecnica": "Transición de plano general de oficina a plano detalle cenital de documento",
+   "como_hacerlo_en_codigo": "Utilizar `AbsoluteFill` con transformaciones CSS `scale` y `translate` interpoladas con `interpolate()` para simular una cámara virtual que se acerca al papel sobre el escritorio."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en Remotion donde se compare cómo los sesgos cognitivos en finanzas personales (como la inercia) afectan las inversiones a 20 años vista usando dos avatares personalizables.",
+ "mecanismo_humor": "ironía (misma pereza, resultado opuesto)",
+ "estilo_visual": "split (dos personajes iguales)",
+ "se_entiende_fuera": "sí"
+}

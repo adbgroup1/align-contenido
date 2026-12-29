@@ -1,0 +1,108 @@
+{
+ "id": "lRZX9jNf2Wk",
+ "url": "https://www.youtube.com/shorts/lRZX9jNf2Wk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Lottery vs Index Fund for 30 Years. The Result Shocked Me",
+ "canal": "ArkiveStories",
+ "vistas": 1771,
+ "ratio": 177.1,
+ "duracion_s": 120,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y comparación de inversiones",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta retórica sobre gastar el 5% del salario en la lotería para siempre ante un jackpot de más de 400 millones.",
+  "tecnica": "planteamiento de un dilema extremo con números grandes y llamada a la curiosidad inmediata",
+  "por_que_engancha": "cuestiona una mala decisión financiera común y presenta una cifra exagerada que activa el sesgo de novedad."
+ },
+ "segundo_gancho": "La simulación paso a paso de los años con gráficos de evolución de pérdidas y comparación con el fondo de inversión.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Personaje en una tienda comprando boletos mientras el marcador del jackpot sube hasta mil millones.",
+   "tecnica_visual": "animación estilo 2D plano con contador numérico animado en grande"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 50,
+   "que_se_ve": "Desglose año a año del dinero gastado frente al ganado, culminando en el casi acierto de un número.",
+   "tecnica_visual": "pantallas de calendario, contadores en rojo y verde, y animación de tensión en el sorteo"
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 110,
+   "que_se_ve": "Comparativa de 30 años entre el jugador de lotería y el compañero invirtiendo en el fondo índice.",
+   "tecnica_visual": "pantalla dividida en dos columnas con crecimiento de pilas de monedas"
+  },
+  {
+   "desde_s": 110,
+   "hasta_s": 120,
+   "que_se_ve": "Giro de trama donde se descubre que son la misma persona en el futuro, CTA final.",
+   "tecnica_visual": "transición de personajes y plano final estático con texto de llamada a la acción"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 42,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Ritmo muy ágil apoyado en transiciones de datos y efectos de sonido constantes para mantener la atención en bucle."
+ },
+ "momento_wow": {
+  "segundo": 51,
+  "que_pasa": "El protagonista casi acierta todos los números del Powerball pero falla el último dígito por uno."
+ },
+ "cierre": {
+  "tipo": "pregunta interactiva al espectador",
+  "hace_bucle": false,
+  "cta": "Comenta si eres LEFT (Lotería) o RIGHT (Index Fund)"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo cómic/animación moderna con trazo negro y colores vivos",
+  "animacion": "aparición palabra por palabra con escala y rebote sutil",
+  "subtitulos": "centrados, resaltando palabras clave en amarillo"
+ },
+ "color_y_luz": "paleta vibrante con fondos cambiantes según el estado de ánimo (azul, morado, verde turquesa)",
+ "camara_y_transiciones": [
+  "zoom in rápido en contadores",
+  "panorámicas laterales para comparativas",
+  "cortes secos sincronizados con efectos de sonido"
+ ],
+ "efectos": [
+  "lluvia de billetes",
+  "estrellas de suerte",
+  "vibración de pantalla en momentos de tensión",
+  "destellos de luz"
+ ],
+ "graficos_y_datos": "contadores numéricos animados en tiempo real, gráficos de barras simplificados y comparación visual de pilas de monedas.",
+ "sonido": {
+  "voz": "narrador masculino con tono dinámico, cercano y narrativo",
+  "musica": "beat de lo-fi / misterio que evoluciona a tensión y luego a revelación tranquila",
+  "efectos_sonido": [
+   "whooshes en cada cambio de texto",
+   "clics de calculadora",
+   "monedas cayendo",
+   "tambores de tensión"
+  ],
+  "mezcla": "voces muy nítidas al frente, efectos de sonido con volumen alto para dinamizar la escucha"
+ },
+ "que_lo_hace_premium": [
+  "animación de personajes fluida y expresiva",
+  "sincronización milimétrica entre voz, texto y efectos de sonido",
+  "storytelling con giro de guion final muy potente"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contadores numéricos animados con interpolación",
+   "como_hacerlo_en_codigo": "Usar useSpring de Remotion para animar el valor de un número desde 0 hasta el objetivo, aplicando formato de moneda con Intl.NumberFormat."
+  },
+  {
+   "tecnica": "Texto dinámico palabra por palabra sincronizado con la voz",
+   "como_hacerlo_en_codigo": "Dividir el string en array de palabras y usar el frame actual frente a la duración de cada palabra para aplicar transformaciones CSS de escala y opacidad."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo similar en Remotion comparando el coste de un hábito diario (como café o tabaco) invertido en Bitcoin o S&P 500 durante 20 años con gráficos interactivos generados por código.",
+ "mecanismo_humor": "ironía (casi acierta por un número)",
+ "estilo_visual": "grafica + personaje",
+ "se_entiende_fuera": "sí"
+}

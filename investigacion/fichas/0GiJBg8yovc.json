@@ -1,0 +1,125 @@
+{
+ "id": "0GiJBg8yovc",
+ "url": "https://www.youtube.com/shorts/0GiJBg8yovc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "You Bought a Stock. Who Got Your Money?",
+ "canal": "Profucro",
+ "vistas": 1504,
+ "ratio": 88.5,
+ "duracion_s": 122,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / bolsa",
+ "hook": {
+  "texto_y_visual_0_3s": "El comprador sostiene una moneda dorada bajo el letrero 'STOCK MARKET' con personajes 3D tipo Lego.",
+  "tecnica": "contraste de conceptos y revelación contraintuitiva",
+  "por_que_engancha": "Desafía una creencia generalizada (crees que tu dinero va a la empresa al comprar acciones, pero no es así) generando curiosidad inmediata."
+ },
+ "segundo_gancho": "A los 17 segundos se introduce la metáfora visual de cortar una panadería en 100 piezas de pan para explicar las acciones.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Dos personajes frente al mercado de valores y transición a una panadería.",
+   "tecnica_visual": "Zoom in y paneo lateral con escenarios 3D voxel/Lego."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 17,
+   "que_se_ve": "El panadero necesita dinero, se plantea pedir un préstamo pero prefiere vender partes.",
+   "tecnica_visual": "Iconografía de tienda 1 y tienda 2, aparición de banquero con moneda."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 32,
+   "que_se_ve": "La panadería se corta en 100 piezas (60 para el panadero, 40 vendidas).",
+   "tecnica_visual": "Corte volumétrico en 3D de la fachada del edificio."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 43,
+   "que_se_ve": "El comprador da su moneda al panadero y recibe una rebanada de pan (acción).",
+   "tecnica_visual": "Transición de plano exterior y primer plano de entrega de moneda y acción."
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 57,
+   "que_se_ve": "Pago de dividendos y imposibilidad de devolver la acción directamente.",
+   "tecnica_visual": "Pilas de monedas doradas saliendo bajo el cartel 'DIVIDEND'."
+  },
+  {
+   "desde_s": 57,
+   "hasta_s": 106,
+   "que_se_ve": "Funcionamiento de la bolsa: venta entre vecinos, fluctuación de precios según demanda.",
+   "tecnica_visual": "Señales móviles de 'PRICE UP' y 'PRICE DOWN', filas de clientes."
+  },
+  {
+   "desde_s": 106,
+   "hasta_s": 122,
+   "que_se_ve": "Resumen final del riesgo en la bolsa y cierre.",
+   "tecnica_visual": "Panorámica final con personajes mostrando acciones y monedas."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 4.3,
+  "comentario": "Ritmo dinámico constante apoyado en la metáfora visual y aparición dinámica de elementos gráficos flotantes."
+ },
+ "momento_wow": {
+  "segundo": 19,
+  "que_pasa": "La panadería entera se corta físicamente en 100 finas rebanadas tridimensionales en pantalla."
+ },
+ "cierre": {
+  "tipo": "reflexión final sobre el riesgo y la naturaleza del precio",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, formato de divulgación pura"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo arcade/comic 3D",
+  "animacion": "pop-in con ligera escala y rebote",
+  "subtitulos": "palabra por palabra con resaltado en amarillo brillante en el centro inferior"
+ },
+ "color_y_luz": "Paleta cálida y saturada (tonos madera, rojo ladrillo, azul turquesa) con iluminación cenital suave tipo diorama.",
+ "camara_y_transiciones": [
+  "paneos laterales fluidos",
+  "zoom in y zoom out continuos",
+  "transiciones de corte y barrido de decorados"
+ ],
+ "efectos": [
+  "pops al aparecer texto",
+  "sonidos de monedas",
+  "crujidos de madera",
+  "efectos de caja registradora"
+ ],
+ "graficos_y_datos": "Uso de carteles físicos en 3D ('STOCK MARKET', 'DIVIDEND', 'PRICE UP', 'PRICE DOWN') integrados en el escenario.",
+ "sonido": {
+  "voz": "narrador masculino con tono amigable, pausado y didáctico",
+  "musica": "ukulele y percusión ligera de fondo con estilo alegre y educativo",
+  "efectos_sonido": [
+   "clics",
+   "monedas tintineando",
+   "corte de cuchillo"
+  ],
+  "mezcla": "voz muy clara al frente, efectos de sonido nítidos sincronizados con la acción visual y música en segundo plano a volumen moderado"
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D estilo diorama de alta cohesión estética",
+  "Metáfora visual perfecta y sostenida (la panadería y las rebanadas como acciones)",
+  "Sincronización impecable entre locución, subtítulos cinéticos y eventos visuales"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Corte volumétrico de un objeto 3D en múltiples piezas",
+   "como_hacerlo_en_codigo": "Usar Three.js / @react-three/fiber dentro de Remotion para fragmentar una geometría en mallas independientes y animar sus posiciones con interpolate."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con color de énfasis",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo (timestamps), calculando el frame actual con `useCurrentFrame()` para cambiar el color de la palabra activa a amarillo."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar cómo funciona la inflación usando la misma estética de panadería 3D: cada día el panadero puede comprar menos ingredientes con la misma moneda.",
+ "mecanismo_humor": "ninguno (revelación contraintuitiva)",
+ "estilo_visual": "3D tipo bloques + metáfora física",
+ "se_entiende_fuera": "sí"
+}

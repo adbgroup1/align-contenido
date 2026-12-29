@@ -1,0 +1,131 @@
+{
+ "id": "wERksc2RM2o",
+ "url": "https://www.youtube.com/shorts/wERksc2RM2o",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Cómo invertir en bolsa explicado como si tuvieras 2 años 👶📈",
+ "canal": "El Arte Del Dinero",
+ "vistas": 113799,
+ "ratio": 18.1,
+ "duracion_s": 76,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales e inversión",
+ "hook": {
+  "texto_y_visual_0_3s": "Cómo se invierte en bolsa explicado como si tuvieras 2 años.",
+  "tecnica": "Simplificación extrema (ELI5)",
+  "por_que_engancha": "Elimina la complejidad percibida de la inversión en bolsa."
+ },
+ "segundo_gancho": "Paso 1: Bajarte la app y superar lo más difícil, que es empezar.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Personajes ilustrados y gráfico de bolsa creciendo.",
+   "tecnica_visual": "Animación de curva con iconos de acciones subiendo."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 12,
+   "que_se_ve": "Paso 1: Descarga e instalación de MyInvestor.",
+   "tecnica_visual": "Barra de progreso de carga e interfaz mock de app."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 22,
+   "que_se_ve": "Paso 2: Registro con DNI y detalle de comisiones.",
+   "tecnica_visual": "Aparición de DNI verificado e infografía de comisiones."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 34,
+   "que_se_ve": "Paso 3: Búsqueda de McDonald's (MCD) y compra de acciones.",
+   "tecnica_visual": "Teclado interactivo y calendario de dividendos activándose."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 42,
+   "que_se_ve": "Búsqueda de Colgate (CL) y calendario de dividendos.",
+   "tecnica_visual": "Slot machine / ticker typing visual."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 55,
+   "que_se_ve": "Búsqueda de Mondelez (MDLZ) y completado de los 12 meses.",
+   "tecnica_visual": "Lluvia de monedas e iluminación total del calendario anual."
+  },
+  {
+   "desde_s": 55,
+   "hasta_s": 70,
+   "que_se_ve": "Explicación de propiedad y reparto de ganancias.",
+   "tecnica_visual": "Iconos de marcas marcados como vendidos y gráfico de pastel de ganancias."
+  },
+  {
+   "desde_s": 70,
+   "hasta_s": 76,
+   "que_se_ve": "Llamada a la acción para conseguir el eBook.",
+   "tecnica_visual": "Ebook flotante e inserción de texto en casilla de comentarios."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 35,
+  "segundos_por_plano_medio": 2.1,
+  "comentario": "Dinámico con cambios de texto por palabra e iconografía rápida."
+ },
+ "momento_wow": {
+  "segundo": 50,
+  "que_pasa": "Completado del calendario 12/12 meses con lluvia de monedas doradas."
+ },
+ "cierre": {
+  "tipo": "CTA directo",
+  "hace_bucle": false,
+  "cta": "Comenta DINERO para recibir el ebook."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold y geométrica",
+  "animacion": "Pop-in por palabra con resaltado en amarillo",
+  "subtitulos": "Grandes en la parte inferior, centrados"
+ },
+ "color_y_luz": "Fondo oscuro nocturno con contraste alto en amarillo, verde y naranja.",
+ "camara_y_transiciones": [
+  "Plano fijo con elementos emergentes",
+  "Transiciones rápidas por escala",
+  "Desplazamiento horizontal de elementos UI"
+ ],
+ "efectos": [
+  "Partículas/confeti",
+  "Lluvia de monedas en 2D",
+  "Iconos en Pop-up"
+ ],
+ "graficos_y_datos": "Mockups de apps, barras de progreso, tickers de bolsa y calendarios interactivos.",
+ "sonido": {
+  "voz": "Locución masculina clara, dinámica y sintetizada/profesional",
+  "musica": "Lofi / chill uptempo de fondo",
+  "efectos_sonido": [
+   "Click de teclado",
+   "Pop de elementos",
+   "Chime de dinero/monedas",
+   "Checkmark sound"
+  ],
+  "mezcla": "Voz prominente sobre música tenue y efectos sutiles."
+ },
+ "que_lo_hace_premium": [
+  "Diseño vectorial limpio estilo Flat Art",
+  "Sincronización impecable de audio y animación",
+  "Uso efectivo de la narrativa visual estilo videojuego/UI"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Calendario de dividendos encendido gradualmente",
+   "como_hacerlo_en_codigo": "Mapear array de meses y activar clase iluminada según tiempo de la composición con interpolate()."
+  },
+  {
+   "tecnica": "Animación del Ticker/Teclado",
+   "como_hacerlo_en_codigo": "Usar spring() para que cada letra del ticker aparezca secuencialmente al coincidir con los frames clave."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar interés compuesto animando una bola de nieve vectorizada que crece paso a paso.",
+ "mecanismo_humor": "ninguno (simplificación «como si tuvieras 2 años»)",
+ "estilo_visual": "pizarra / 2D plano",
+ "se_entiende_fuera": "sí"
+}

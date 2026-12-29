@@ -1,0 +1,109 @@
+{
+ "id": "sNqgxApJobs",
+ "url": "https://www.youtube.com/shorts/sNqgxApJobs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "With a $10M Company You Can Do Whatever You Want.. @firstpress-povc #business #freedom #shorts",
+ "canal": "RyanCooperClips",
+ "vistas": 2380,
+ "ratio": 79.3,
+ "duracion_s": 16,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas personales y emprendimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande en pantalla: \"YOU CAN DO WHATEVER YOU WANT\" sobre el rostro del orador.",
+  "tecnica": "Promesa de libertad financiera extrema y autoridad.",
+  "por_que_engancha": "Apela al deseo universal de autonomía total y riqueza, estableciendo una regla clara y ambiciosa desde el primer segundo."
+ },
+ "segundo_gancho": "La mención de una cifra específica ($10M) y el beneficio directo (control total de tu vida) mantiene la atención tras el hook inicial.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 1,
+   "que_se_ve": "Orador hablando, texto en pantalla.",
+   "tecnica_visual": "Corte directo a B-roll de yate."
+  },
+  {
+   "desde_s": 1,
+   "hasta_s": 3,
+   "que_se_ve": "Yate navegando, texto \"CONTROL\".",
+   "tecnica_visual": "Corte a orador."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Dinero, calculadora, orador.",
+   "tecnica_visual": "Cortes rápidos sincronizados con el audio."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 9,
+   "que_se_ve": "Coche deportivo, reunión de negocios.",
+   "tecnica_visual": "Cortes rápidos."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 16,
+   "que_se_ve": "Montaña, gráfico de trading, ciudad de noche.",
+   "tecnica_visual": "Transiciones rápidas y cierre con orador."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 1.3,
+  "comentario": "Ritmo frenético, cortes constantes cada 1-2 segundos para evitar la fatiga visual."
+ },
+ "momento_wow": {
+  "segundo": 7,
+  "que_se_ve": "La transición rápida entre el coche de lujo y la reunión de negocios enfatiza la libertad de estilo de vida."
+ },
+ "cierre": {
+  "tipo": "Abierto",
+  "hace_bucle": true,
+  "cta": "No tiene CTA explícito, busca la retención mediante el bucle."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif negrita, mayúsculas, alto contraste (amarillo/blanco).",
+  "animacion": "Aparición tipo 'pop' o 'slide' sincronizada con las palabras clave.",
+  "subtitulos": "Estilo Alex Hormozi: palabras clave resaltadas en color."
+ },
+ "color_y_luz": "Saturación alta en B-roll, luz natural en el orador.",
+ "camara_y_transiciones": [
+  "Cortes directos (jump cuts)",
+  "Zoom in sutil en el orador para enfatizar puntos"
+ ],
+ "efectos": [
+  "Sonidos de 'whoosh' en transiciones",
+  "Sonido de caja registradora al mencionar dinero"
+ ],
+ "graficos_y_datos": "Uso de texto superpuesto como elemento gráfico principal.",
+ "sonido": {
+  "voz": "Enérgica, directa, tono de autoridad.",
+  "musica": "Beat de fondo motivacional con ritmo marcado.",
+  "efectos_sonido": [
+   "Whooshes",
+   "Sonidos de dinero"
+  ],
+  "mezcla": "Voz clara sobre música con volumen dinámico."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta de cortes con el ritmo de la voz",
+  "Uso de B-roll de alta calidad",
+  "Tipografía dinámica que guía la lectura"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico con resaltado",
+   "como_hacerlo_en_codigo": "Usar <Sequence> para controlar la aparición de palabras y aplicar un 'spring' para el efecto de escala."
+  },
+  {
+   "tecnica": "Cortes rápidos con transiciones",
+   "como_hacerlo_en_codigo": "Utilizar 'interpolate' para cambiar la opacidad o escala entre clips de video en el VideoConfig."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una plantilla de Remotion donde el texto se genere automáticamente a partir de un archivo SRT, aplicando un estilo de resaltado aleatorio en palabras clave para mantener el dinamismo visual.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "tipografia sobre cara",
+ "se_entiende_fuera": "sí"
+}

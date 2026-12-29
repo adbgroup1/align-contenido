@@ -1,0 +1,102 @@
+{
+ "id": "ueqyQDjB09c",
+ "url": "https://www.youtube.com/shorts/ueqyQDjB09c",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "How All-You-Can-Eat Buffets Actually Make Money #Buffet #MoneyTraps #shorts",
+ "canal": "It's A Trap · Money Traps Explained",
+ "vistas": 1640,
+ "ratio": 820,
+ "duracion_s": 161,
+ "formato": "motion sin cara",
+ "nicho": "Economía y Negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Gus comiendo su quinto plato de carne por $20.",
+  "tecnica": "Curiosidad e ironía visual sobre vencer al sistema.",
+  "por_que_engancha": "Plantea una victoria del cliente frente al negocio que genera duda inmediata."
+ },
+ "segundo_gancho": "Revelación del origen histórico del buffet en Las Vegas (1946).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 14,
+   "que_se_ve": "Gus comiendo en el buffet y la pregunta de cómo gana el restaurante.",
+   "tecnica_visual": "Zooms rápidos y texto emergente."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 58,
+   "que_se_ve": "Historia de 1946: el buffet como cebo para jugadores en casinos.",
+   "tecnica_visual": "Transición de época y personajes estilo recortado."
+  },
+  {
+   "desde_s": 58,
+   "hasta_s": 124,
+   "que_se_ve": "Explicación del diseño del buffet (carbohidratos primero, pinzas pequeñas).",
+   "tecnica_visual": "Diagramas animados y metáfora de balanza."
+  },
+  {
+   "desde_s": 124,
+   "hasta_s": 161,
+   "que_se_ve": "Desglose financiero en ticket y conclusión sobre quién paga la cuenta de Gus.",
+   "tecnica_visual": "Animación de recibo y bucle de guion."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 42,
+  "segundos_por_plano_medio": 3.8,
+  "comentario": "Ágil, con cambios visuales coordinados con el ritmo narrativo."
+ },
+ "momento_wow": {
+  "segundo": 128,
+  "que_pasa": "Balanza animada comparando el coste real de las patatas vs la carne."
+ },
+ "cierre": {
+  "tipo": "Reflexión circular",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde negro",
+  "animacion": "Aparición tipo Pop/Scale por palabra",
+  "subtitulos": "Texto amarillo/blanco centrado de alto impacto"
+ },
+ "color_y_luz": "Paleta retro ilustrada con tonos cálidos y sombras planas.",
+ "camara_y_transiciones": [
+  "Zooms in/out dinámicos",
+  "Panorámicas verticales",
+  "Wipes por elementos ilustrados"
+ ],
+ "efectos": [
+  "Texturas estilo papel vintage",
+  "Líneas de movimiento",
+  "Destellos en items de valor"
+ ],
+ "graficos_y_datos": "Comparativas financieras mediante recibos, billetes y balanzas animadas.",
+ "sonido": {
+  "voz": "Voz en off narrativa masculina, clara y pausada.",
+  "musica": "Jazz suave de fondo tipo casino/lo-fi.",
+  "efectos_sonido": [
+   "Foley de platos y cubiertos",
+   "Caja registradora",
+   "Pinchazos de texto (Pops)"
+  ],
+  "mezcla": "Voz prominente con música y SFX sutiles."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes e ilustración 2D coherente",
+  "Storytelling de economía conductual impecable",
+  "Transiciones fluidas entre metáforas visuales"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Ticket financiero desglosado",
+   "como_hacerlo_en_codigo": "Usar spring/interpolate para animar la altura del SVG del ticket e ir revelando líneas de texto consecutivas."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el modelo 'Freemium' en apps mostrando cómo el 1% de usuarios de pago subsidia al 99% gratuito con un flujo narrativo similar.",
+ "mecanismo_humor": "ironía (crees que vences al buffet)",
+ "estilo_visual": "documental 2D con personaje",
+ "se_entiende_fuera": "sí"
+}

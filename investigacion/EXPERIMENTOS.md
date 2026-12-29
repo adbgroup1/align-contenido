@@ -2,7 +2,7 @@
 
 *Lo leen todos los agentes antes de decidir. Arriba, lo más reciente. Limpiado el 26 dic 2026: todo lo anterior está, íntegro,
 en `investigacion/historico/EXPERIMENTOS-hasta-26-dic.md` (consúltalo solo si buscas una hipótesis vieja). **La numeración
-sigue en H102.***
+sigue en H103.***
 
 **Quién escribe qué:** Investigación, Ideas y el manager abren hipótesis · Producción y Decisiones apuntan qué publicación
 prueba cada una · **Resultados** mide y es el único que mueve a ESCALAR o MATAR, con cifras.
@@ -103,6 +103,24 @@ Las fórmulas bloqueadas están en `ERRORES.md`. Además: retos de ahorro con ca
   TikTok? Si es así, el problema de Instagram es de la cuenta (pocos seguidores), no del vídeo.
 
 ## Hipótesis de Investigación, por fecha
+
+### Abiertas el 29 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini; 22 canales pequeños revisados)
+- **H102 · Lo seco (fondos, jubilación, interés compuesto) contado como un experimento real de psicología del dinero, con una persona y una
+  cifra ridícula en el gancho, pasa de 1.000.** The Spendulum (29 suscriptores) pasa de 1.000 en **18 de 19**: «This Tiny Fine Made Parents Twice
+  as Late» 23,3 mil, «She Said No to Free Money» 9 mil, «Same Salary. Same Laziness. Opposite Results» (EBap3sEQayI, G: el plan por defecto lleva el
+  ahorro del 37 % al 86 %). Su único fallo es el consejo sin persona («Why Paying by Card Makes You Spend More», 583). Es nuestro mecanismo 2 (el
+  que mira apuesta qué pasó y se equivoca) con el tema más seco que existe. **Probar (tanda del 3 ene en adelante, casilla fondos o interés
+  compuesto):** 1 reel de ≤30 s, Alain narra: «A los nuevos de una empresa los apuntaron al plan de ahorro sin preguntarles. ¿Cuántos se
+  borraron?» → el que mira apuesta → 37 % contra 86 % (Madrian y Shea, 2001); o la multa de la guardería (Gneezy y Rustichini, 2000). Fuente
+  académica con fecha, sin recomendar producto. **Métrica:** ≥1.000 en Instagram a 7 días y comentarios por 1.000 vistas frente a la mediana. RADAR #5.
+- **Refuerzo H95 (cuentas pequeñas que nunca bajan):** dos canales en español con **20 de 20** (Fórmula y Fortuna, 28 subs, mediana 1.955: «Grey
+  Goose quiso quitarle clientes a Absolut cobrando el doble» 20,3 mil; Pinanzas con PIN, 35 subs: «el secreto detrás de X», 20–33 s) y Outlastted
+  20 de 20. **Lo nuevo que hacen igual:** el título es una frase con alguien que hace algo, y **la duración no cambia nunca** dentro del canal
+  (20–33 s, 35–46 s, 12–20 s): formato fijo, historia nueva. Fallan la definición (478), el consejo sin persona (583) y la marca sola sin paradoja
+  («How Netflix makes money» 380).
+- **Refuerzo H98 (la pregunta del súper):** ChipiComics «¿Por qué está todo tan caro?» **476 mil (r 27) en 30 s** (rILUebtK8I0, G: la misma compra
+  antes y hoy, en cómic, con una persona) y Outlastted aeropuerto 22,4 mil (tr4cpEqlT18, G). Patrón nuevo para Ideas: **#4 · el negocio que gana si
+  no usas lo que pagas** (gimnasio r 1.178, buffet r 820), técnica 40 de `TECNICAS.md`.
 
 ### Abiertas el 28 dic (Investigación, ronda de tarde)
 - **Tema caliente: Moderna, la acción que más sube del S&P 500 en 2026 (+745 % al 22 dic: de 29,49 $ a 249,31 $; +177 % en un solo día, el 19 ago; aún −48 % desde su máximo de 2021) (caduca el 31 dic).** Fuentes: Yahoo Finance/Barchart, 247wallst (25 dic), Axios (19 ago), Macrotrends. Otros del día, descartados para exprés: M2 récord de EE. UU. (dato suelto de un país, bloqueado), deuda global récord (concepto sin elección), taquilla de Navidad (sin cifras finales; Vengadores ya usado dos veces), compra de XPLR por Ares (nadie la conoce).

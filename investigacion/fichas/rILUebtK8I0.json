@@ -1,0 +1,103 @@
+{
+ "id": "rILUebtK8I0",
+ "url": "https://www.youtube.com/shorts/rILUebtK8I0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "¿Por qué está todo tan caro? 🛒 #shorts",
+ "canal": "ChipiComics",
+ "vistas": 475712,
+ "ratio": 27.3,
+ "duracion_s": 30,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Inflación",
+ "hook": {
+  "texto_y_visual_0_3s": "Cómic 'Haciendo la compra hace unos años' con chica alegre viendo precios bajos.",
+  "tecnica": "Nostalgia y contraste directo sobre fondo dinámico.",
+  "por_que_engancha": "Genera empatía inmediata con la subida del coste de la vida."
+ },
+ "segundo_gancho": "Giro narrativo en el segundo 13 pasando al escenario actual de la compra.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Chica alegre comprando productos baratos en el supermercado hace años.",
+   "tecnica_visual": "Ilustración tipo cómic con bocadillos de texto animados."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 12,
+   "que_se_ve": "Chica en casa con muchas bolsas llenas tras gastar 100€.",
+   "tecnica_visual": "Panel estático con revelación progresiva de texto."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 22,
+   "que_se_ve": "Chica en el supermercado actual sorprendida por el alto precio de productos básicos.",
+   "tecnica_visual": "Expresión exagerada de personaje y zoom en etiqueta de precio."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 30,
+   "que_se_ve": "Chica triste en casa con solo una bolsa escasa tras gastar los mismos 100€.",
+   "tecnica_visual": "Contraste visual de volumen de compra vs coste."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 7.5,
+  "comentario": "Pausado pero dinámico gracias al fondo 3D continuo de Minecraft."
+ },
+ "momento_wow": {
+  "segundo": 23,
+  "que_pasa": "Revelación del tique de 100€ comparado con apenas una bolsa de comida."
+ },
+ "cierre": {
+  "tipo": "Final reflexivo / dramático",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Fuente de cómic manuscrita en bocadillos blancos.",
+  "animacion": "Aparición de bocadillos sincronizada con la locución.",
+  "subtitulos": "Integrados en las viñetas del cómic."
+ },
+ "color_y_luz": "Ilustración 2D de tonos cálidos sobre fondo de videojuego en alta saturación.",
+ "camara_y_transiciones": [
+  "Corte simple entre paneles de cómic",
+  "Fondo 3D en movimiento constante"
+ ],
+ "efectos": [
+  "Overlays de bocadillos de texto",
+  "Fondo de gameplay para mantener la atención visual"
+ ],
+ "graficos_y_datos": "Comparativa de poder adquisitivo expresada en cantidades de bolsas de compra.",
+ "sonido": {
+  "voz": "Doblaje actuado con voces masculina (narrador) y femenina (personaje).",
+  "musica": "Tema acústico suave de fondo.",
+  "efectos_sonido": [
+   "Pop de texto",
+   "Suspiro de decepción"
+  ],
+  "mezcla": "Voces prominentes con música y efectos sutiles."
+ },
+ "que_lo_hace_premium": [
+  "Ilustraciones personalizadas de alta calidad",
+  "Doblaje de voz profesional con interpretación emotiva",
+  "Uso inteligente de fondos estimulantes para retención"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Bocadillos de cómic animados",
+   "como_hacerlo_en_codigo": "Usar spring() de Remotion para escalar los SVG de los bocadillos de 0 a 1 coordinado con el frame de la voz."
+  },
+  {
+   "tecnica": "Fondo de vídeo con superposición de imagen",
+   "como_hacerlo_en_codigo": "Componente <OffthreadVideo> en capa inferior y <Img> de viñetas con sombra paralela en capa superior."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo comparativo de poder adquisitivo o ahorro donde los gráficos aparezcan en formato cómic animado mediante código.",
+ "mecanismo_humor": "identificación + contraste antes/hoy",
+ "estilo_visual": "collage (cómic 2D)",
+ "se_entiende_fuera": "sí"
+}

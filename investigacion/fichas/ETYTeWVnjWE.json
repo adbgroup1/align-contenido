@@ -1,0 +1,97 @@
+{
+ "id": "ETYTeWVnjWE",
+ "url": "https://www.youtube.com/shorts/ETYTeWVnjWE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "When Money Is Your Only Love! 😂💰 #stickmancomedy #funnyreels #animation #usa #comedy #shorts",
+ "canal": "FUNZU AI",
+ "vistas": 24791,
+ "ratio": 11.5,
+ "duracion_s": 10,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Reportera entrevistando a hombre calvo en la calle con subtítulos grandes de color blanco.",
+  "tecnica": "Pregunta directa de alto impacto",
+  "por_que_engancha": "Plantea una cuestión universal (la felicidad) con una respuesta inmediata y cínica que capta la atención del espectador."
+ },
+ "second_gancho": "La segunda pregunta '¿Qué quieres en la vida?' y la respuesta inesperada que subvierte las expectativas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Reportera pregunta qué hace feliz al entrevistado y él responde 'Dinero'.",
+   "tecnica_visual": "Plano medio estático con subtítulos centrados"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 7,
+   "que_se_ve": "El entrevistado apunta con el dedo hacia el bolso de la reportera diciendo 'El dinero que acabas de poner ahí'.",
+   "tecnica_visual": "Zoom sutil con reacción exagerada en la cara de la reportera"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 10,
+   "que_se_ve": "Corte a vídeo real de un hombre riendo a carcajadas con una taza.",
+   "tecnica_visual": "Transición de animación 2D a vídeo real de humor"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 3.3,
+  "comentario": "Ritmo rápido marcado por los cortes de diálogo y el remate cómico final."
+ },
+ "momento_wow": {
+  "segundo": 5,
+  "que_pasa": "El personaje roba la atención pidiendo el dinero del bolso, seguido de la reacción de shock de la reportera."
+ },
+ "cierre": {
+  "tipo": "Remate humorístico con vídeo real",
+  "hace_bucle": false,
+  "cta": "Botones de 'Subscribe' y 'Follow Now' superpuestos en la esquina inferior."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con bordes negros marcados estilo meme",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz",
+  "subtitulos": "Dinámicos y centrados en la parte inferior de la pantalla"
+ },
+ "color_y_luz": "Paleta de colores saturados estilo cartoon con luz diurna brillante",
+ "camara_y_transiciones": [
+  "Plano medio fijo",
+  "Corte directo al vídeo real final"
+ ],
+ "efectos": [
+  "Efecto de expresión de shock en los ojos",
+  "Subtítulos dinámicos con zoom de texto"
+ ],
+ "graficos_y_datos": "Ninguno, puramente narrativo y humorístico",
+ "sonido": {
+  "voz": "Doblaje con voces sintéticas o de IA con buena modulación",
+  "musica": "Música alegre de fondo estilo sitcom animada",
+  "efectos_sonido": [
+   "Sonido de sorpresa",
+   "Risa al final"
+  ],
+  "mezcla": "Voces claras por encima de los efectos de sonido y música"
+ },
+ "que_lo_hace_premium": [
+  "Animación fluida de personajes 2D estilo serie web",
+  "Transición limpia entre animación y meme de vídeo real",
+  "Sincronización perfecta de subtítulos palabra por palabra"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con escala",
+   "comohacerlo_en_codigo": "Usar useCurrentFrame() para calcular el índice activo del array de palabras y aplicar transform: scale() en CSS."
+  },
+  {
+   "tecnica": "Efecto de zoom in/out en personajes",
+   "comohacerlo_en_codigo": "Aplicar interpolación de interpol() de Remotion sobre la propiedad scale del contenedor del personaje basada en el tiempo."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo donde un personaje animado en Remotion dé un consejo financiero absurdo pero con lógica aplastante sobre el ahorro.",
+ "mecanismo_humor": "giro (pide el dinero del bolso)",
+ "estilo_visual": "stickman sobre fondo real",
+ "se_entiende_fuera": "sí"
+}

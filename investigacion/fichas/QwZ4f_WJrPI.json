@@ -1,0 +1,126 @@
+{
+ "id": "QwZ4f_WJrPI",
+ "url": "https://www.youtube.com/shorts/QwZ4f_WJrPI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "El Secreto Para Ganar Dinero Cortando Rosas! #shorts #viral",
+ "canal": "KeremBreve",
+ "vistas": 76889,
+ "ratio": 545.3,
+ "duracion_s": 47,
+ "formato": "otro",
+ "nicho": "Jardinería y técnicas agrícolas",
+ "hook": {
+  "texto_y_visual_0_3s": "Flecha roja gigante señalando tallos. 'Este hombre puede ser el más inteligente del mundo...'",
+  "tecnica": "Afirmación hiperbólica + elemento gráfico focal (flecha)",
+  "por_que_engancha": "Genera curiosidad sobre un método simple para ganar dinero."
+ },
+ "segundo_gancho": "Revela que una rama cortada no es pérdida sino un clon con potencial económico.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Inserción de esquejes en sustrato con flecha roja resaltada.",
+   "tecnica_visual": "Overlay gráfico llamativo + zoom dinámico"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 9,
+   "que_se_ve": "Jardín de rosas y preparación de esquejes.",
+   "tecnica_visual": "Corte rápido de apoyo"
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 17,
+   "que_se_ve": "Poda de ramas sanas e inmersión en hormona enraizante.",
+   "tecnica_visual": "Plano detalle de acción"
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 22,
+   "que_se_ve": "Bandejas con brotes y brote de raíces.",
+   "tecnica_visual": "Transición rápida de desarrollo"
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 29,
+   "que_se_ve": "Manipulación y doblado de tallos en invernadero.",
+   "tecnica_visual": "Plano medio con seguimiento de manos"
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 36,
+   "que_se_ve": "Corte de capullos tempranos en invernadero masivo.",
+   "tecnica_visual": "Plano general de cultivo masivo"
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 41,
+   "que_se_ve": "Poda de flores en maceta individual.",
+   "tecnica_visual": "Primer plano de poda técnica"
+  },
+  {
+   "desde_s": 41,
+   "hasta_s": 47,
+   "que_se_ve": "Rosas en máxima floración y empaquetado final.",
+   "tecnica_visual": "Planos de resultado de alto contraste visual"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 2.6,
+  "comentario": "Cambios de plano continuos coordinados con la narración para mantener atención constante."
+ },
+ "momento_wow": {
+  "segundo": 25,
+  "que_pasa": "Muestran el truco de doblar tallos para alterar la dirección de crecimiento."
+ },
+ "cierre": {
+  "tipo": "Demostración de resultado",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa con borde negro y sombra corta",
+  "animacion": "Aparición palabra por palabra sincronizada con voz",
+  "subtitulos": "Texto inferior centrado en blanco/amarillo de alto contraste"
+ },
+ "color_y_luz": "Colores saturados, especial énfasis en rojos y verdes vivos para impacto visual.",
+ "camara_y_transiciones": [
+  "Cortes directos sin transición suave",
+  "Planos detalle en mano de obra",
+  "Zoom digital sutil en arranques"
+ ],
+ "efectos": [
+  "Superposición de flecha roja animada en tracking",
+  "Highlight de texto dinámico"
+ ],
+ "graficos_y_datos": "Indicadores visuales mínimos; uso de flechas de atención.",
+ "sonido": {
+  "voz": "Voz en off masculina con tono entusiasta e informativo",
+  "musica": "Fondo instrumental rítmico de volumen moderado",
+  "efectos_sonido": [
+   "No destacan efectos SFX punteros"
+  ],
+  "mezcla": "Voz prioritaria en primer plano sobre fondo musical tenue"
+ },
+ "que_lo_hace_premium": [
+  "Excelente calidad de colorimetría en tomas naturales",
+  "Edición ágil que elimina tiempos muertos"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos sincronizados palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() mapeado a un array de timestamps generado por Whisper API para renderizar cada palabra dinámicamente con interpolación de escala."
+  },
+  {
+   "tecnica": "Flecha de atención con pulso",
+   "como_hacerlo_en_codigo": "Crear un SVG de flecha y animar su propiedad transform: scale() usando Math.sin(frame / 5) para un efecto constante de latido."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el efecto del 'interés compuesto' mostrando cómo reinvestir pequeños retornos genera crecimiento exponencial, ilustrado con gráficos animados en React.",
+ "mecanismo_humor": "exageración («el más inteligente del mundo»)",
+ "estilo_visual": "vídeo real con flecha gráfica",
+ "se_entiende_fuera": "sí"
+}

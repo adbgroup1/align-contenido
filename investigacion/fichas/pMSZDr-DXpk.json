@@ -1,0 +1,97 @@
+{
+ "id": "pMSZDr-DXpk",
+ "url": "https://www.youtube.com/shorts/pMSZDr-DXpk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Cuando le pides dinero a tu padre 💶😂 #shorts",
+ "canal": "LinesDoodlelab",
+ "vistas": 1505,
+ "ratio": 5.2,
+ "duracion_s": 13,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta directa '¿Me das veinte?' con texto grande arriba y un personaje saludando",
+  "tecnica": "Curiosidad inmediata y pregunta directa",
+  "por_que_engancha": "Genera intriga sobre la negociación familiar y el uso del dinero"
+ },
+ "segundo_gancho": "La confusión graciosa de las cantidades en cadena (20 -> 15 -> 10 -> 5)",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Hijo pidiendo 20 euros a su padre",
+   "tecnica_visual": "Personaje animado vector con texto superior parpadeante"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 5,
+   "que_se_ve": "Padre sorprendido cuestionando la cantidad bajándola a 10",
+   "tecnica_visual": "Cambio de plano al padre con expresión de sorpresa"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 7,
+   "que_se_ve": "Hijo corrigiendo firmemente",
+   "tecnica_visual": "Plano del hijo con texto superior ¡VEINTE!"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 13,
+   "que_se_ve": "Padre cediendo y dando 5 euros con sarcasmo",
+   "tecnica_visual": "Plano del padre estirando el brazo y texto de cierre"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 1.8,
+  "comentario": "Dinámico, cortes rápidos que acompañan la conversación humorística"
+ },
+ "momento_wow": {
+  "segundo": 3,
+  "que_pasa": "El chiste numérico donde el padre reduce drásticamente la cantidad pedida"
+ },
+ "cierre": {
+  "tipo": "humorístico / corte seco",
+  "hace_bucle": false,
+  "cta": "ninguna"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo meme/cómic",
+  "animacion": "aparición por salto con cambio de color",
+  "subtitulos": "karaoke inferior en blanco y amarillo"
+ },
+ "color_y_luz": "Fondo verde pastel claro, personajes con colores planos y limpios",
+ "camara_y_transiciones": [
+  "plano medio fijo",
+  "cortes directos alternando entre padre e hijo"
+ ],
+ "efectos": [
+  "sonido de bocina o error al final"
+ ],
+ "graficos_y_datos": "textos cortos de apoyo en la parte superior tipo cartel",
+ "sonido": {
+  "voz": "doblaje dinámico con tonos humorísticos de voz",
+  "musica": "ninguna predominante, prioridad en diálogos",
+  "efectos_sonido": [
+   "efecto de error/bocina al final"
+  ],
+  "mezcla": "voces muy claras al frente"
+ },
+ "que_lo_hace_premium": [
+  "animación vectorial fluida y expresiva de los personajes",
+  "sincronización perfecta entre texto superior y diálogo",
+  "humor financiero efectivo y rápido"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Cambio dinámico de texto superior según el diálogo",
+   "como_hacerlo_en_codigo": "Usar un array de subtítulos sincronizados con useCurrentFrame() para renderizar cajas de texto con background en la parte superior."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de diálogo cómico entre dos personajes animados para explicar conceptos complejos de presupuesto y ahorro diario en Remotion.",
+ "mecanismo_humor": "lógica absurda (la cifra baja al pedir)",
+ "estilo_visual": "pizarra / garabato 2D",
+ "se_entiende_fuera": "sí"
+}

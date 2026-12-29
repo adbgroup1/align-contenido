@@ -1,0 +1,110 @@
+{
+ "id": "QhFyEV9lRr0",
+ "url": "https://www.youtube.com/shorts/QhFyEV9lRr0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¡Qué lugar tan caro! ⛽#HumorMexicano #Parejas #Shorts #ChistesDeAbuelos",
+ "canal": "La Abuela Valentina",
+ "vistas": 14224,
+ "ratio": 1.3,
+ "duracion_s": 20,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Una anciana con sombrero de Halloween dice 'Viejo, hoy quiero que me consientas'.",
+  "tecnica": "Inmediato conflicto de pareja y contraste de expectativas.",
+  "por_que_engancha": "Genera curiosidad instantánea sobre la petición de la señora."
+ },
+ "segundo_gancho": "La promesa del viejo de llevarla a un lugar bonito y muy caro.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Anciana pidiendo un capricho a su esposo junto a una camioneta vieja.",
+   "tecnica_visual": "Plano medio con subtítulos grandes."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 4,
+   "que_se_ve": "El hombre con sombrero responde limpiándose las manos.",
+   "tecnica_visual": "Plano medio frontal."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 6,
+   "que_se_ve": "La señora pide un lugar bonito y caro.",
+   "tecnica_visual": "Plano contraplano."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 10,
+   "que_se_ve": "Se suben a la camioneta con humor.",
+   "tecnica_visual": "Plano general."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 14,
+   "que_se_ve": "Llegan a una gasolinera y la señora se sorprende.",
+   "tecnica_visual": "Primer plano de desconcierto."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 20,
+   "que_se_ve": "Remate del chiste: la gasolina es lo único caro hoy.",
+   "tecnica_visual": "Plano medio con cierre humorístico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 3.3,
+  "comentario": "Dinámico, ajustado a las líneas de diálogo."
+ },
+ "momento_wow": {
+  "segundo": 17,
+  "que_pasa": "El esposo le dice que 'abraza la bomba' porque cada minuto sale carísimo."
+ },
+ "cierre": {
+  "tipo": "Remate humorístico",
+  "hace_bucle": false,
+  "cta": "Suscríbete"
+ },
+ "tipografia": {
+  "estilo": "Paloseca gruesa con borde o sombra para legibilidad rápida",
+  "animacion": "Texto palabra por palabra sincronizado con la voz",
+  "subtitulos": "Dinámicos centrados abajo"
+ },
+ "color_y_luz": "Tonos cálidos y naturales de exteriores rurales",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Planos estáticos con ligera variación de ángulo"
+ ],
+ "efectos": [
+  "Boton de like animado",
+  "Boton de suscribete"
+ ],
+ "graficos_y_datos": "Ninguno, es un vídeo de humor actuado",
+ "sonido": {
+  "voz": "Diálogos claros en español con acento mexicano",
+  "musica": "Música ligera de fondo tipo comedia",
+  "efectos_sonido": [
+   "Portazo",
+   "Sonidos de ambiente"
+  ],
+  "mezcla": "Voces limpias sobre música a volumen moderado"
+ },
+ "que_lo_hace_premium": [
+  "Actuación natural de los actores",
+  "Guion corto y efectivo con giro final financiero/actual"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos animados por palabra",
+   "como_hacerlo_en_codigo": "Usar un array de palabras con marcas de tiempo (timestamps) y animar la opacidad y escala en Remotion usando interpolate."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el chiste de la gasolina cara a una animación 2D de finanzas personales que compare presupuestos de pareja.",
+ "mecanismo_humor": "giro (el lugar caro es la gasolinera)",
+ "estilo_visual": "2D pareja de abuelos",
+ "se_entiende_fuera": "sí"
+}

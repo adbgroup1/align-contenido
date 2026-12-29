@@ -1,0 +1,112 @@
+{
+ "id": "K6pOutTkDf4",
+ "url": "https://www.youtube.com/shorts/K6pOutTkDf4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Pagarías por usar Instagram?",
+ "canal": "Cómo Ganan Dinero",
+ "vistas": 2095,
+ "ratio": 161.2,
+ "duracion_s": 77,
+ "formato": "otro",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta directa en texto superior sobre si pagarías por Instagram con personaje animado en 3D.",
+  "tecnica": "Pregunta retórica provocadora combinada con avatar 3D expresivo.",
+  "por_que_engancha": "Genera curiosidad inmediata al cuestionar un servicio gratuito habitual."
+ },
+ "segundo_gancho": "Revelación del coste real oculto en tiempo y anuncios a los 0:28s.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Avatar 3D hablando sobre coste de Instagram y visualización de anuncio de 7,99€.",
+   "tecnica_visual": "Personaje 3D rigged, fondo degradado morado, aparición de UI simulada de Instagram."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 27,
+   "que_se_ve": "Simulación de scroll en pantalla de móvil mostrando posts y anuncios alternados.",
+   "tecnica_visual": "Mockup 3D de smartphone con animaciones de desplazamiento vertical de tarjetas."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 36,
+   "que_se_ve": "Moneda dorada flotando y reloj indicando cobro en tiempo, con llamada a elegir entre pago o anuncios.",
+   "tecnica_visual": "Objeto 3D (moneda, reloj) con rotación y partículas de monedas cayendo."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 58,
+   "que_se_ve": "Caja de Meta recibiendo iconos de apps y lluvia masiva de monedas doradas.",
+   "tecnica_visual": "Gráfico de datos visual con monedas apiladas y bloques de colores."
+  },
+  {
+   "desde_s": 58,
+   "hasta_s": 77,
+   "que_se_ve": "Avatar en tienda con estanterías de lámparas, hamburguesa y llamada final a comentar.",
+   "tecnica_visual": "Cambio de escenario 3D a tienda y hamburguesa flotante, gráficos de opciones de voto."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 4.2,
+  "comentario": "Ritmo muy dinámico con cambios constantes de escenario 3D y elementos flotantes."
+ },
+ "momento_wow": {
+  "segundo": 43,
+  "que_pasa": "Lluvia masiva de monedas y visualización de más de 196.000 millones de dólares en ingresos de publicidad."
+ },
+ "cierre": {
+  "tipo": "Pregunta interactiva y llamada a comentarios",
+  "hace_bucle": false,
+  "cta": "Comenta: 1 o 2"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con rotulación dinámica tipo TikTok",
+  "animacion": "Texto flotante palabra por palabra sincronizado con la voz",
+  "subtitulos": "Dinámicos, centrados, resaltando palabras clave en negrita y color"
+ },
+ "color_y_luz": "Fondo degradado magenta/morado, iluminación cenital brillante, colores corporativos llamativos.",
+ "camara_y_transiciones": [
+  "Zoom in gradual",
+  "Paneo lateral de escenarios 3D",
+  "Transiciones fluidas entre mockup de móvil y plano general"
+ ],
+ "efectos": [
+  "Partículas de monedas doradas cayendo",
+  "Objetos 3D flotantes (reloj, moneda, zapatilla, hamburguesa)",
+  "Efectos de brillo y profundidad de campo"
+ ],
+ "graficos_y_datos": "Visualización en cuadrícula de 100 dólares (98 de anuncios) y bloques 3D de ingresos.",
+ "sonido": {
+  "voz": "Locución femenina con tono enérgico, cercano y profesional",
+  "musica": "Beat de fondo motivacional y corporativo con ritmo constante",
+  "efectos_sonido": [
+   "Whooshes en transiciones",
+   "Sonido de monedas tintineando",
+   "Ticks de reloj"
+  ],
+  "mezcla": "Voz alta y clara sobre música equilibrada con efectos puntuales sincronizados"
+ },
+ "que_lo_hace_premium": [
+  "Uso de avatares 3D personalizados de alta calidad",
+  "Modelos 3D interactivos y mockups de UI muy pulidos",
+  "Sincronización perfecta entre datos financieros complejos y visualizaciones simples"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Lluvia de partículas 3D (monedas)",
+   "como_hacerlo_en_codigo": "Usar @react-three/fiber con instancias de geometrías cilíndricas doradas aplicando gravedad y fuerzas aleatorias en useFrame."
+  },
+  {
+   "tecnica": "Cuadrícula interactiva de datos (puntos de anuncios)",
+   "como_hacerlo_en_codigo": "Mapear un array de 100 elementos en React con animaciones stagger CSS o interpolaciones con spring de Remotion para cambiar color al llegar al segundo 50."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo similar en Remotion mostrando cómo una suscripción a una app SaaS de finanzas ahorra tiempo y dinero frente a la alternativa gratuita con anuncios.",
+ "mecanismo_humor": "ninguno (pregunta provocadora)",
+ "estilo_visual": "3D con personaje + chat de votación",
+ "se_entiende_fuera": "sí"
+}

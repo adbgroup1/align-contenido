@@ -1,0 +1,113 @@
+{
+ "id": "AagEiWOdteg",
+ "url": "https://www.youtube.com/shorts/AagEiWOdteg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "How a Parking Spot Becomes an Apartment Tower",
+ "canal": "Who Let Him Dig",
+ "vistas": 3003,
+ "ratio": 60.1,
+ "duracion_s": 44,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y vivienda",
+ "hook": {
+  "texto_y_visual_0_3s": "Un personaje sentado en una silla de oficina con volante en un parking caro ($900)",
+  "tecnica": "planteamiento de situación absurda y costosa",
+  "por_que_engancha": "genera curiosidad inmediata por lo ridículo de la premisa de vivir en un parking"
+ },
+ "segundo_gancho": "Aparece un cartel de alquiler a $1,200 y el personaje empieza a cavar para construir otro piso",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Personaje con volante en parking caro",
+   "tecnica_visual": "animación 3D estilo claymation digital"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Empieza a llover, cava y monta su casa debajo",
+   "tecnica_visual": "transición de excavación y cambio de plano en sección"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 21,
+   "que_se_ve": "Alquila pisos hacia abajo, añade inquilinos y ventanas con espejos",
+   "tecnica_visual": "animación en corte transversal tipo casa de muñecas"
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 33,
+   "que_se_ve": "Se forma una torre de 10 pisos, el personaje vive en el penthouse",
+   "tecnica_visual": "zoom out general mostrando el edificio subterráneo completo"
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 44,
+   "que_se_ve": "Sube a arreglar el sol parpadeante y resulta ser el intermitente de un coche",
+   "tecnica_visual": "giro narrativo final (plot twist) y cierre circular"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.6,
+  "comentario": "Ritmo muy ágil basado en el avance de la construcción y el caos acumulativo"
+ },
+ "momento_wow": {
+  "segundo": 21,
+  "que_se_ve": "El zoom out masivo que revela la torre de 10 pisos construida bajo tierra junto al agua"
+ },
+ "cierre": {
+  "tipo": "bucle narrativo",
+  "hace_bucle": true,
+  "cta": "ninguna explícita, se enlaza con el inicio"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo meme o subtítulo de TikTok",
+  "animacion": "aparición palabra por palabra con rebote",
+  "subtitulos": "sí, subtítulos automáticos dinámicos en la parte inferior"
+ },
+ "color_y_luz": "paleta pastel apagada para el entorno urbano, naranja brillante para la sudadera del protagonista",
+ "camara_y_transiciones": [
+  "paneos verticales siguiendo la pala",
+  "zoom out estilo sección transversal de arquitectura",
+  "cortes directos sincrónicos con la música"
+ ],
+ "efectos": [
+  "partículas de tierra volando",
+  "efectos de lluvia",
+  "movimientos de cámara con inercia"
+ ],
+ "graficos_y_datos": "precios de alquiler ficticios en carteles ($900, $950, $1,200)",
+ "sonido": {
+  "voz": "narrador dinámico y humorístico en inglés",
+  "musica": "pista instrumental rítmica estilo comedia ligera",
+  "efectos_sonido": [
+   "pala cavando",
+   "lluvia",
+   "bocinazos",
+   "chasquidos"
+  ],
+  "mezcla": "voces y efectos de sonido muy frontales y limpios"
+ },
+ "que_lo_hace_premium": [
+  "coherencia estética impecable en 3D",
+  "escalabilidad visual de la narrativa (de 1 parking a torre de 10 pisos)",
+  "giro final perfectamente conectado con el inicio"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Vista en sección transversal de edificios con múltiples plantas",
+   "como_hacerlo_en_codigo": "Usar componentes absolutos en Remotion apilados verticalmente con animaciones de translateY y escala usando spring para simular la excavación."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con destacados de color",
+   "como_hacerlo_en_codigo": "Parsear un array de marcas de tiempo (timestamps) y renderizar cada palabra con un cálculo de opacidad y escala basado en el frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo similar en sección transversal que explique de forma visual y exagerada cómo suben los precios de la vivienda y cómo los jóvenes se mudan a sitios cada vez más pequeños o lejanos.",
+ "mecanismo_humor": "lógica absurda (cavar para construir otro piso)",
+ "estilo_visual": "corte transversal 2D",
+ "se_entiende_fuera": "sí"
+}

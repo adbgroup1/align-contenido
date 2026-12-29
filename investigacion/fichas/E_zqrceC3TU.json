@@ -1,0 +1,118 @@
+{
+ "id": "E_zqrceC3TU",
+ "url": "https://www.youtube.com/shorts/E_zqrceC3TU",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Everyone's wrong about how gas stations make money #shorts",
+ "canal": "How They Make Money",
+ "vistas": 2019,
+ "ratio": 2019,
+ "duracion_s": 44,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / economía",
+ "hook": {
+  "texto_y_visual_0_3s": "Muestra un dispensador de gasolina digital con cuenta atrás que sube hasta $26.21 mientras la voz dice 'Put $26 of gas in your car'",
+  "tecnica": "Visualización directa del problema con dinero en pantalla y cambio dinámico inmediato",
+  "por_que_engancha": "Ataca un gasto cotidiano común que todo conductor realiza, generando curiosidad instantánea sobre el destino real de ese dinero"
+ },
+ "segundo_gancho": "A los 5 segundos muestra el desglose 3D donde el dinero se desvanece de golpe, creando un segundo pico de interés",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Surtidor de gasolina en miniatura con marcador digital de pago",
+   "tecnica_visual": "Maqueta 3D cenital con iluminación suave estilo claymation"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 5,
+   "que_se_ve": "Corte en sección de la estación de servicio mostrando tanque subterráneo de 10,000 galones",
+   "tecnica_visual": "Cámara cenital con zoom out descendente revelando el subsuelo"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 12,
+   "que_se_ve": "Contenedor cilíndrico de gasolina que se reduce drásticamente por impuestos y costes de compra",
+   "tecnica_visual": "Gráfico de barras 3D en forma de tanque que disminuye de tamaño en tiempo real"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 20,
+   "que_se_ve": "Datáfono con tarjeta de crédito y monedas de oro cayendo al pagar comisiones",
+   "tecnica_visual": "Animación 3D de elementos de pago con física de partículas"
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 36,
+   "que_se_ve": "Mini-tienda con empleado de gasolinera y vaso de café gigante lleno de monedas",
+   "tecnica_visual": "Transición de plano lateral a sección de tienda con cubilete de café desglosado"
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 44,
+   "que_se_ve": "Coche amarillo repostando y contador final de ingresos diarios de la estación",
+   "tecnica_visual": "Cámara orbital rápida alrededor de la maqueta principal con HUD de datos flotantes"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 9,
+  "segundos_por_plano_medio": 4.8,
+  "comentario": "Ritmo muy ágil apoyado en transiciones de cámara continuas y cambios constantes en los contadores numéricos"
+ },
+ "momento_wow": {
+  "segundo": 7,
+  "que_pasa": "El tanque indicador principal cae verticalmente casi por completo de golpe, ilustrando el impacto de los impuestos y coste del combustible"
+ },
+ "cierre": {
+  "tipo": "resumen numérico con llamada a la reflexión",
+  "hace_bucle": false,
+  "cta": "No hay llamada a la acción verbal explícita, se apoya en el dato final de $406 diarios"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa y muy legible (tipo Montserrat o Inter Black)",
+  "animacion": "Aparición tipo pop-up con rebote y cambio de color dinámico en los números",
+  "subtitulos": "Palabras clave resaltadas en verde brillante sobre fondo oscuro, sincronizadas al milisegundo"
+ },
+ "color_y_luz": "Paleta pastel con predominio de verdes menta, grises suaves y acentos en amarillo cálido estilo diorama 3D",
+ "camara_y_transiciones": [
+  "Zoom out vertical desde el surtidor al subsuelo",
+  "Paneo lateral deslizante entre zonas de la estación",
+  "Cámara orbital rápida en los créditos finales"
+ ],
+ "efectos": [
+  "Partículas de monedas cayendo",
+  "Efectos de sonido mecánicos en cada contador",
+  "Iluminación volumétrica cenital"
+ ],
+ "graficos_y_datos": "HUD superior flotante constante con los contadores 'YOU PAY', 'WHAT'S LEFT' y 'THE STATION KEEPS'",
+ "sonido": {
+  "voz": "Voz en off masculina con tono dinámico, cercano y narrativo tipo pódcast",
+  "musica": "Beats de lo-fi suave con percusión ligera que marca el ritmo de los cortes",
+  "efectos_sonido": [
+   "Clicks de caja registradora",
+   "Sonido de monedas",
+   "Pitidos de datáfono"
+  ],
+  "mezcla": "Voz muy presente, efectos de sonido sincronizados exactamente con la animación y música en segundo plano"
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D estilo diorama tipo maqueta con texturas limpias y clay",
+  "Sincronización perfecta entre cada palabra de la voz y los cambios numéricos en pantalla",
+  "Uso de infografía flotante integrada orgánicamente en el espacio 3D"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador numérico animado con interpolación de valores monetarios",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() junto con interpolate() de Remotion para animar el valor de un número flotante con formato de divisa '$X.XX' y efecto de resorte (spring)"
+  },
+  {
+   "tecnica": "Barra de progreso 3D estilo tanque con reducción proporcional",
+   "como_hacerlo_en_codigo": "Crear un componente 3D (Three.js/React Three Fiber dentro de Remotion) con una malla de líquido cuya altura (scale.y) se reduce mediante una función spring en función del tiempo de la escena"
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta misma estética de maqueta 3D interactiva y desglose de ticket de compra a los gastos diarios de un usuario promedio en suscripciones de streaming y apps",
+ "mecanismo_humor": "ninguno (giro: todos se equivocan)",
+ "estilo_visual": "grafica + objeto 3D (surtidor)",
+ "se_entiende_fuera": "sí"
+}

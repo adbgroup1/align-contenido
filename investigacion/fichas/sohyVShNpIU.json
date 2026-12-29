@@ -1,0 +1,82 @@
+{
+ "id": "sohyVShNpIU",
+ "url": "https://www.youtube.com/shorts/sohyVShNpIU",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Three Companies Want Me 😎 #shorts #textjokes #readthis #funnytexts #dadJokes",
+ "canal": "Just a Joker",
+ "vistas": 7743,
+ "ratio": 368.7,
+ "duracion_s": 5,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales / humor laboral",
+ "hook": {
+  "texto_y_visual_0_3s": "Diálogo tipo chat impreso sobre papel con un hombre mayor sonriendo abajo",
+  "tecnica": "Curiosidad por el chiste y contraste visual",
+  "por_que_engancha": "Genera una expectativa de humor rápido sobre un problema financiero común."
+ },
+ "segundo_gancho": "La revelación de que las 'compañías' son servicios básicos que lo persiguen por deudas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Texto en formato diálogo sobre papel arrugado con un avatar sonriente y botones flotantes de interacción",
+   "tecnica_visual": "Overlay de texto estático y botones animados con iconos de redes sociales"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 5,
+  "comentario": "Plano continuo estático con elementos superpuestos que se actualizan"
+ },
+ "momento_wow": {
+  "segundo": 4,
+  "pasa": "El giro final donde el empleado pide dinero prestado al jefe"
+ },
+ "cierre": {
+  "tipo": "humorístico / pregunta final",
+  "hace_bucle": true,
+  "cta": "Like, Subscribe, Share"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif legible simulando máquina de escribir",
+  "animacion": "Estática en pantalla con aparición progresiva por líneas",
+  "subtitulos": "No aplica, el texto principal actúa como subtítulo"
+ },
+ "color_y_luz": "Fondo natural montañoso y luminoso, papel con alto contraste",
+ "camara_y_transiciones": [
+  "Plano fijo sin movimiento de cámara"
+ ],
+ "efectos": [
+  "Risas al final",
+  "Iconos flotantes"
+ ],
+ "graficos_y_datos": "Papel arrugado con texto de diálogo simulando una nota escrita",
+ "sonido": {
+  "voz": "Efecto de risa grabada al final",
+  "musica": "Ligea melodía de fondo",
+  "efectos_sonido": [
+   "Risas"
+  ],
+  "mezcla": "Voces y efectos claros sobre música baja"
+ },
+ "que_lo_hace_premium": [
+  "Uso de textura de papel realista",
+  "Integración limpia de botones de interacción animados"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Simulación de papel arrugado con texto de chat",
+   "como_hacerlo_en_codigo": "Usar un componente AbsoluteFill con un fondo de textura de papel y cajas de texto con bordes sutiles usando CSS box-shadow."
+  },
+  {
+   "tecnica": "Botones de interacción animados",
+   "como_hacerlo_en_codigo": "Crear componentes de botones con iconos SVG y animar su escala usando interpolations de Remotion en función de frame."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de diálogo humorístico sobre finanzas para mostrar estadísticas reales de deudas de servicios básicos usando gráficos animados en Remotion.",
+ "mecanismo_humor": "giro (las «compañías» son deudas)",
+ "estilo_visual": "chat / texto impreso",
+ "se_entiende_fuera": "sí"
+}
