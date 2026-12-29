@@ -2,6 +2,7 @@ import { Composition, Folder } from "remotion";
 import { DURACION_W5103, W5103 } from "./videos/W51-03";
 import { EXTRA_W5105, W5105 } from "./videos/W51-05";
 import { InteresCompuesto } from "./InteresCompuesto";
+import { EJHerencia, EXTRA_EJHERENCIA } from "./videos/EJ-herencia";
 import { EJPuerta, EXTRA_EJPUERTA } from "./videos/EJ-puerta";
 import { EJ3d } from "./videos/EJ-3d";
 import { DURACION_EJREMOCN, EJRemocn } from "./videos/EJ-remocn";
@@ -1110,6 +1111,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="W52-10" component={W5210} durationInFrames={DURACION_W5210} fps={30} width={1080} height={1920} />
       <Composition id="W51-05" component={W5105} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ videoId: "W51-05", voz: null }} calculateMetadata={metadataConVoz(EXTRA_W5105)} />
       <Composition id="EJ-puerta" component={EJPuerta} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ videoId: "EJ-puerta", voz: null }} calculateMetadata={metadataConVoz(EXTRA_EJPUERTA)} />
+      <Composition id="EJ-herencia" component={EJHerencia} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ videoId: "EJ-herencia", voz: null, parte: "todo" as const }} calculateMetadata={metadataConVoz(EXTRA_EJHERENCIA)} />
+      <Composition id="EJ-herencia-foto" component={EJHerencia} durationInFrames={600} fps={30} width={1440} height={1080} defaultProps={{ videoId: "EJ-herencia", voz: null, posado: true }} calculateMetadata={metadataConVoz(EXTRA_EJHERENCIA)} />
     </Folder>
   );
 };

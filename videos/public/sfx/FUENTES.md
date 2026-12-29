@@ -13,3 +13,4 @@
 | paso.wav | Paso (ruido marrón filtrado, 0,12 s) | ALIGN (generado con ffmpeg) | Propio | — | W52-10 (gasolina baja la escalera) |
 | zumbido.wav | Zumbido de elevador (seno 70 Hz con trémolo) | ALIGN (generado con ffmpeg) | Propio | — | W52-10 (el elevador baja) |
 | lluvia.wav · toc-toc.wav · ronquido.wav | Lluvia en la puerta, tres golpes de nudillos y un ronquido de dibujos | ALIGN (`scripts/sonidos-cine.mjs`) | Propio | — | EJ-puerta |
+| herencia/ (tension, golpe, fajo, pluma, chispa, cajon, vibra, pasos, desliza) | Base de suspense y efectos de la prueba «La herencia» | ALIGN (`scripts/sonidos-herencia.py`) | Propio | — | EJ-herencia |

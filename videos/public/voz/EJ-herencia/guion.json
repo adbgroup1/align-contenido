@@ -1,0 +1,29 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "alain", "primo": "compa" },
+ "apuesta": {
+  "patron": "Oferta de dinero con una condición, en segunda persona, con votación A/B y continuación (patrón de fuera, ver análisis del 29 dic; historia propia)",
+  "eleccion": "Contárselo a tu pareja y perder el dinero, o callarte",
+  "error_evitado": "Dibujos quietos, historia que le pasa a otro y final cerrado",
+  "sorpresa": "El primo pide justo la cantidad heredada; por debajo de la puerta entra una foto tuya firmando",
+  "distinto": "Escenario 3D recorrido por la cámara, visto desde los ojos del que mira"
+ },
+ "escenas": [
+  { "id": "hook", "texto": "[conspiratorial] Heredas cincuenta mil euros. Con una condición: no puedes contárselo a nadie." },
+  { "id": "clausula", "texto": "Ni a tu pareja. Ni a tu madre. [serious] Durante un año." },
+  { "id": "tio", "texto": "[mysterious] El dinero es de un tío… que no sabías que tenías." },
+  { "id": "regla", "texto": "[calm] El notario te mira. [whispers] «Si lo cuentas, lo pierdes todo»." },
+  { "id": "firma", "texto": "Firmas." },
+  { "id": "nombres", "texto": "[curious] Y encima de tu nombre ves otros cuatro. [tense] Los cuatro, tachados." },
+  { "id": "contaron", "texto": "Preguntas qué les pasó. [chuckles softly] «Lo contaron»." },
+  { "id": "cajon", "texto": "[quiet] Esa noche escondes el sobre en un cajón." },
+  { "id": "movil", "texto": "[tense] Y suena el teléfono. Es tu primo. Seis años sin llamarte." },
+  { "id": "primo", "personaje": "primo", "texto": "¡Familia! ¡Cuánto tiempo! Necesito un favor. Cincuenta mil euros." },
+  { "id": "justo", "texto": "[whispers] Justo cincuenta mil. Y tú no se lo has dicho a nadie." },
+  { "id": "puerta", "texto": "[tense] Entonces, algo pasa por debajo de la puerta." },
+  { "id": "foto", "texto": "Es una foto. [nervous] Eres tú. Firmando." },
+  { "id": "detras", "texto": "[mysterious] Y detrás pone: «Díselo a tu pareja, o se lo digo yo»." },
+  { "id": "eliges", "texto": "[serious] ¿Qué haces? La A: se lo cuentas, y pierdes el dinero. O la B: te callas, y esperas a ver quién es." },
+  { "id": "sigue", "texto": "[conspiratorial] Sígueme para ver cómo sigue." }
+ ]
+}
