@@ -34,6 +34,12 @@ export const tiempos = (voz: Voz, extra: Record<string, number>) => {
   };
 };
 export type T = ReturnType<typeof tiempos>;
+/** Segundo en que se dice «la A» o «la B» (la palabra «la» que va justo antes de la letra), para las tarjetas y sus golpes. */
+export const opcionEn = (T: T, id: string, letra: "a" | "b") => {
+  const ps = T.de[id].palabras, limpia = (x: string) => x.toLowerCase().replace(/[^\p{L}]/gu, "");
+  const i = ps.findIndex((p, k) => limpia(p.t) === "la" && limpia(ps[k + 1]?.t ?? "") === letra);
+  return i < 0 ? T.w(id, "la", letra === "a" ? 0 : 1) : T.ini[id].voz / 30 + ps[i].inicio;
+};
 /** ¿Está sonando alguna palabra de la escena `id` desde la palabra `w`? Para mover la boca de quien habla. */
 export const hablando = (T: T, t: number, id: string, w?: string) => {
   const q = T.ini[id].voz / 30, a = w ? T.w(id, w) - 0.01 : 0;
@@ -361,7 +367,7 @@ export type Eleccion = { escena: string; hasta: string; A: [string, string]; B: 
 /** Subtítulos, viñeta, grano, fundidos y tarjetas A/B. `cortes`: segundos en que se cambia de set (fundido a negro). `oscuro`: tramos con un papel claro detrás del subtítulo. */
 const Capas: React.FC<{ T: T; voz: Voz; t: number; fin: number; elige?: Eleccion; cortes?: number[]; oscuro?: [number, number][]; pie: string; pieDesde: number }> = ({ T, voz, t, fin, elige, cortes = [], oscuro = [], pie, pieDesde }) => {
   const f = Math.round(t * 30);
-  const ta = elige ? T.w(elige.escena, "la") : 0, tb = elige ? T.w(elige.escena, "la", 1) : 0;
+  const ta = elige ? opcionEn(T, elige.escena, "a") : 0, tb = elige ? opcionEn(T, elige.escena, "b") : 0;
   const m = (a: number) => Easing.out(Easing.back(1.2))(lim((t - a) / 0.35));
   const negro = [...cortes.map((c) => interpolate(Math.abs(t - c), [0, 0.16], [1, 0], { extrapolateRight: "clamp" })), interpolate(t, [fin - 0.25, fin], [0, 1], { extrapolateLeft: "clamp" })];
   return (

@@ -16,7 +16,7 @@ const cola = lista.split(",").map(Number);
 await Promise.all(Array.from({ length: 4 }, async () => {
   while (cola.length) {
     const frame = cola.shift();
-    await renderStill({ serveUrl, composition, frame, output: `${out}/${String(frame).padStart(5, "0")}.png`, scale: Number(escala), puppeteerInstance: browser, chromiumOptions, logLevel: "error", onBrowserLog: (l) => l.type === "error" && console.log(l.text.slice(0, 300)) });
+    await renderStill({ serveUrl, composition, frame, output: `${out}/${String(frame).padStart(5, "0")}.png`, scale: Number(escala), puppeteerInstance: browser, chromiumOptions, logLevel: "error", timeoutInMilliseconds: 180000, onBrowserLog: (l) => l.type === "error" && console.log(l.text.slice(0, 300)) });
   }
 }));
 await browser.close({ silent: true });

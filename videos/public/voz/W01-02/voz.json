@@ -1,0 +1,935 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v4 + eleven_v3",
+ "voz": "2MReRxwHryPADP3eO7Va + R2Pq3ERXfDMQB548iPNB",
+ "reparto": {
+  "narrador": "alain",
+  "primo": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Heredas cincuenta mil euros en secreto. Y esa noche, alguien gira tu picaporte.",
+   "archivo": "hook.mp3",
+   "segundos": 5.616327,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Heredas",
+     "inicio": 0.08,
+     "fin": 0.48
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 0.56,
+     "fin": 1.04
+    },
+    {
+     "t": "mil",
+     "inicio": 1.2,
+     "fin": 1.28
+    },
+    {
+     "t": "euros",
+     "inicio": 1.36,
+     "fin": 1.68
+    },
+    {
+     "t": "en",
+     "inicio": 1.76,
+     "fin": 1.84
+    },
+    {
+     "t": "secreto.",
+     "inicio": 1.92,
+     "fin": 2.6
+    },
+    {
+     "t": "Y",
+     "inicio": 2.88,
+     "fin": 2.96
+    },
+    {
+     "t": "esa",
+     "inicio": 3.08,
+     "fin": 3.2
+    },
+    {
+     "t": "noche,",
+     "inicio": 3.24,
+     "fin": 3.84
+    },
+    {
+     "t": "alguien",
+     "inicio": 3.92,
+     "fin": 4.24
+    },
+    {
+     "t": "gira",
+     "inicio": 4.28,
+     "fin": 4.48
+    },
+    {
+     "t": "tu",
+     "inicio": 4.52,
+     "fin": 4.56
+    },
+    {
+     "t": "picaporte.",
+     "inicio": 4.64,
+     "fin": 5.4
+    }
+   ]
+  },
+  {
+   "id": "abre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Abres. Es tu primo. Seis años sin verlo.",
+   "archivo": "abre.mp3",
+   "segundos": 3.657143,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Abres.",
+     "inicio": 0.09999999999999964,
+     "fin": 0.7800000000000002
+    },
+    {
+     "t": "Es",
+     "inicio": 0.9799999999999995,
+     "fin": 1.1399999999999997
+    },
+    {
+     "t": "tu",
+     "inicio": 1.1799999999999997,
+     "fin": 1.2199999999999998
+    },
+    {
+     "t": "primo.",
+     "inicio": 1.2999999999999998,
+     "fin": 1.8600000000000003
+    },
+    {
+     "t": "Seis",
+     "inicio": 2.0999999999999996,
+     "fin": 2.42
+    },
+    {
+     "t": "años",
+     "inicio": 2.5,
+     "fin": 2.74
+    },
+    {
+     "t": "sin",
+     "inicio": 2.8200000000000003,
+     "fin": 2.9000000000000004
+    },
+    {
+     "t": "verlo.",
+     "inicio": 3.0199999999999996,
+     "fin": 3.459999999999999
+    }
+   ]
+  },
+  {
+   "id": "sobre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Y trae un sobre… igual que el tuyo.",
+   "archivo": "sobre.mp3",
+   "segundos": 2.742857,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.08000000000000007,
+     "fin": 0.120000000000001
+    },
+    {
+     "t": "trae",
+     "inicio": 0.16000000000000014,
+     "fin": 0.40000000000000036
+    },
+    {
+     "t": "un",
+     "inicio": 0.4800000000000004,
+     "fin": 0.5600000000000005
+    },
+    {
+     "t": "sobre…",
+     "inicio": 0.6400000000000006,
+     "fin": 1.3600000000000012
+    },
+    {
+     "t": "igual",
+     "inicio": 1.4800000000000004,
+     "fin": 1.6800000000000015
+    },
+    {
+     "t": "que",
+     "inicio": 1.7600000000000016,
+     "fin": 1.8399999999999999
+    },
+    {
+     "t": "el",
+     "inicio": 1.8800000000000008,
+     "fin": 1.92
+    },
+    {
+     "t": "tuyo.",
+     "inicio": 2,
+     "fin": 2.5200000000000014
+    }
+   ]
+  },
+  {
+   "id": "tio",
+   "personaje": "primo",
+   "voz": "R2Pq3ERXfDMQB548iPNB",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿A ti también te ha salido un tío de la nada?",
+   "archivo": "tio.mp3",
+   "segundos": 2.76898,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "¿A",
+     "inicio": 0,
+     "fin": 0.2
+    },
+    {
+     "t": "ti",
+     "inicio": 0.24,
+     "fin": 0.32
+    },
+    {
+     "t": "también",
+     "inicio": 0.36,
+     "fin": 0.64
+    },
+    {
+     "t": "te",
+     "inicio": 0.667,
+     "fin": 0.72
+    },
+    {
+     "t": "ha",
+     "inicio": 0.747,
+     "fin": 0.8
+    },
+    {
+     "t": "salido",
+     "inicio": 0.86,
+     "fin": 1.2
+    },
+    {
+     "t": "un",
+     "inicio": 1.253,
+     "fin": 1.36
+    },
+    {
+     "t": "tío",
+     "inicio": 1.44,
+     "fin": 1.76
+    },
+    {
+     "t": "de",
+     "inicio": 1.893,
+     "fin": 2.16
+    },
+    {
+     "t": "la",
+     "inicio": 2.187,
+     "fin": 2.24
+    },
+    {
+     "t": "nada?",
+     "inicio": 2.304,
+     "fin": 2.72
+    }
+   ]
+  },
+  {
+   "id": "vacio",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Abre el suyo. Vacío.",
+   "archivo": "vacio.mp3",
+   "segundos": 1.933061,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "Abre",
+     "inicio": 0.09999999999999964,
+     "fin": 0.2599999999999998
+    },
+    {
+     "t": "el",
+     "inicio": 0.29999999999999893,
+     "fin": 0.33999999999999986
+    },
+    {
+     "t": "suyo.",
+     "inicio": 0.41999999999999993,
+     "fin": 0.9399999999999995
+    },
+    {
+     "t": "Vacío.",
+     "inicio": 1.1399999999999988,
+     "fin": 1.7799999999999994
+    }
+   ]
+  },
+  {
+   "id": "callo",
+   "personaje": "primo",
+   "voz": "R2Pq3ERXfDMQB548iPNB",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "Me callé, como me dijeron. Y me lo gasté todo.",
+   "archivo": "callo.mp3",
+   "segundos": 5.485714,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "Me",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "callé,",
+     "inicio": 0.208,
+     "fin": 0.8
+    },
+    {
+     "t": "como",
+     "inicio": 0.848,
+     "fin": 1.04
+    },
+    {
+     "t": "me",
+     "inicio": 1.067,
+     "fin": 1.12
+    },
+    {
+     "t": "dijeron.",
+     "inicio": 1.2,
+     "fin": 1.76
+    },
+    {
+     "t": "Y",
+     "inicio": 2,
+     "fin": 2.24
+    },
+    {
+     "t": "me",
+     "inicio": 2.293,
+     "fin": 2.4
+    },
+    {
+     "t": "lo",
+     "inicio": 2.427,
+     "fin": 2.48
+    },
+    {
+     "t": "gasté",
+     "inicio": 2.576,
+     "fin": 3.12
+    },
+    {
+     "t": "todo.",
+     "inicio": 3.264,
+     "fin": 5.44
+    }
+   ]
+  },
+  {
+   "id": "foto",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Entonces saca una foto. Es él. Firmando. Y detrás, la misma frase que en la tuya.",
+   "archivo": "foto.mp3",
+   "segundos": 6.269388,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "Entonces",
+     "inicio": 0.11500000000000021,
+     "fin": 0.5950000000000006
+    },
+    {
+     "t": "saca",
+     "inicio": 0.6349999999999998,
+     "fin": 0.8350000000000009
+    },
+    {
+     "t": "una",
+     "inicio": 0.9150000000000009,
+     "fin": 0.995000000000001
+    },
+    {
+     "t": "foto.",
+     "inicio": 1.075000000000001,
+     "fin": 1.5950000000000006
+    },
+    {
+     "t": "Es",
+     "inicio": 1.795,
+     "fin": 2.035
+    },
+    {
+     "t": "él.",
+     "inicio": 2.155000000000001,
+     "fin": 2.4750000000000014
+    },
+    {
+     "t": "Firmando.",
+     "inicio": 2.6750000000000007,
+     "fin": 3.4349999999999987
+    },
+    {
+     "t": "Y",
+     "inicio": 3.6350000000000016,
+     "fin": 3.6750000000000007
+    },
+    {
+     "t": "detrás,",
+     "inicio": 3.715,
+     "fin": 4.355
+    },
+    {
+     "t": "la",
+     "inicio": 4.515000000000001,
+     "fin": 4.594999999999999
+    },
+    {
+     "t": "misma",
+     "inicio": 4.675000000000001,
+     "fin": 4.914999999999999
+    },
+    {
+     "t": "frase",
+     "inicio": 4.995000000000001,
+     "fin": 5.234999999999999
+    },
+    {
+     "t": "que",
+     "inicio": 5.315000000000001,
+     "fin": 5.395
+    },
+    {
+     "t": "en",
+     "inicio": 5.434999999999999,
+     "fin": 5.475000000000001
+    },
+    {
+     "t": "la",
+     "inicio": 5.515000000000001,
+     "fin": 5.555
+    },
+    {
+     "t": "tuya.",
+     "inicio": 5.594999999999999,
+     "fin": 6.074999999999999
+    }
+   ]
+  },
+  {
+   "id": "caso",
+   "personaje": "primo",
+   "voz": "R2Pq3ERXfDMQB548iPNB",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "No hice caso. Y al año vinieron a cobrármelo.",
+   "archivo": "caso.mp3",
+   "segundos": 3.474286,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "No",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "hice",
+     "inicio": 0.22,
+     "fin": 0.4
+    },
+    {
+     "t": "caso.",
+     "inicio": 0.48,
+     "fin": 0.88
+    },
+    {
+     "t": "Y",
+     "inicio": 1.32,
+     "fin": 1.76
+    },
+    {
+     "t": "al",
+     "inicio": 1.813,
+     "fin": 1.92
+    },
+    {
+     "t": "año",
+     "inicio": 1.98,
+     "fin": 2.16
+    },
+    {
+     "t": "vinieron",
+     "inicio": 2.2,
+     "fin": 2.56
+    },
+    {
+     "t": "a",
+     "inicio": 2.6,
+     "fin": 2.64
+    },
+    {
+     "t": "cobrármelo.",
+     "inicio": 2.7,
+     "fin": 3.44
+    }
+   ]
+  },
+  {
+   "id": "deuda",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Por eso te pedía dinero. No era un favor. Era una deuda… que no le había contado a nadie.",
+   "archivo": "deuda.mp3",
+   "segundos": 5.276735,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Por",
+     "inicio": 0.18299999999999628,
+     "fin": 0.2149999999999963
+    },
+    {
+     "t": "eso",
+     "inicio": 0.29499999999999815,
+     "fin": 0.37499999999999645
+    },
+    {
+     "t": "te",
+     "inicio": 0.4549999999999983,
+     "fin": 0.5349999999999966
+    },
+    {
+     "t": "pedía",
+     "inicio": 0.6149999999999984,
+     "fin": 0.7749999999999986
+    },
+    {
+     "t": "dinero.",
+     "inicio": 0.8549999999999969,
+     "fin": 1.3749999999999964
+    },
+    {
+     "t": "No",
+     "inicio": 1.5749999999999993,
+     "fin": 1.6549999999999976
+    },
+    {
+     "t": "era",
+     "inicio": 1.7349999999999994,
+     "fin": 1.8149999999999977
+    },
+    {
+     "t": "un",
+     "inicio": 1.8549999999999969,
+     "fin": 1.8949999999999996
+    },
+    {
+     "t": "favor.",
+     "inicio": 1.9749999999999979,
+     "fin": 2.4549999999999983
+    },
+    {
+     "t": "Era",
+     "inicio": 2.6149999999999984,
+     "fin": 2.7749999999999986
+    },
+    {
+     "t": "una",
+     "inicio": 2.854999999999997,
+     "fin": 2.9349999999999987
+    },
+    {
+     "t": "deuda…",
+     "inicio": 3.014999999999997,
+     "fin": 3.4949999999999974
+    },
+    {
+     "t": "que",
+     "inicio": 3.6549999999999976,
+     "fin": 3.7349999999999994
+    },
+    {
+     "t": "no",
+     "inicio": 3.8149999999999977,
+     "fin": 3.8949999999999996
+    },
+    {
+     "t": "le",
+     "inicio": 3.9349999999999987,
+     "fin": 3.974999999999998
+    },
+    {
+     "t": "había",
+     "inicio": 4.014999999999997,
+     "fin": 4.214999999999996
+    },
+    {
+     "t": "contado",
+     "inicio": 4.334999999999997,
+     "fin": 4.534999999999997
+    },
+    {
+     "t": "a",
+     "inicio": 4.574999999999999,
+     "fin": 4.614999999999998
+    },
+    {
+     "t": "nadie.",
+     "inicio": 4.694999999999997,
+     "fin": 5.174999999999997
+    }
+   ]
+  },
+  {
+   "id": "luz",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Y en ese momento, se enciende la luz del pasillo.",
+   "archivo": "luz.mp3",
+   "segundos": 2.795102,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.17199999999999704,
+     "fin": 0.18499999999999872
+    },
+    {
+     "t": "en",
+     "inicio": 0.22499999999999787,
+     "fin": 0.264999999999997
+    },
+    {
+     "t": "ese",
+     "inicio": 0.34499999999999886,
+     "fin": 0.42499999999999716
+    },
+    {
+     "t": "momento,",
+     "inicio": 0.504999999999999,
+     "fin": 1.171999999999997
+    },
+    {
+     "t": "se",
+     "inicio": 1.1979999999999968,
+     "fin": 1.2249999999999979
+    },
+    {
+     "t": "enciende",
+     "inicio": 1.3449999999999989,
+     "fin": 1.6249999999999964
+    },
+    {
+     "t": "la",
+     "inicio": 1.6649999999999991,
+     "fin": 1.7049999999999983
+    },
+    {
+     "t": "luz",
+     "inicio": 1.7849999999999966,
+     "fin": 1.8649999999999984
+    },
+    {
+     "t": "del",
+     "inicio": 1.9449999999999967,
+     "fin": 2.0249999999999986
+    },
+    {
+     "t": "pasillo.",
+     "inicio": 2.144999999999996,
+     "fin": 2.664999999999999
+    }
+   ]
+  },
+  {
+   "id": "pareja",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Es tu pareja. «¿Qué sobre?»",
+   "archivo": "pareja.mp3",
+   "segundos": 2.037551,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Es",
+     "inicio": 0.15499999999999758,
+     "fin": 0.23499999999999588
+    },
+    {
+     "t": "tu",
+     "inicio": 0.3149999999999977,
+     "fin": 0.394999999999996
+    },
+    {
+     "t": "pareja.",
+     "inicio": 0.514999999999997,
+     "fin": 1.0349999999999966
+    },
+    {
+     "t": "«¿Qué",
+     "inicio": 1.2859999999999978,
+     "fin": 1.3549999999999969
+    },
+    {
+     "t": "sobre?»",
+     "inicio": 1.394999999999996,
+     "fin": 1.9679999999999964
+    }
+   ]
+  },
+  {
+   "id": "eliges",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "¿Qué haces? La A: le cuentas la verdad, y pierdes el dinero. O la B: le dices que no es nada, y te queda un año entero mintiendo.",
+   "archivo": "eliges.mp3",
+   "segundos": 8.411429,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "¿Qué",
+     "inicio": 0.1439999999999948,
+     "fin": 0.23999999999999488
+    },
+    {
+     "t": "haces?",
+     "inicio": 0.2799999999999976,
+     "fin": 0.9199999999999982
+    },
+    {
+     "t": "La",
+     "inicio": 1.1199999999999974,
+     "fin": 1.1999999999999957
+    },
+    {
+     "t": "A:",
+     "inicio": 1.3599999999999959,
+     "fin": 1.6799999999999962
+    },
+    {
+     "t": "le",
+     "inicio": 1.9199999999999982,
+     "fin": 1.9999999999999964
+    },
+    {
+     "t": "cuentas",
+     "inicio": 2.0399999999999956,
+     "fin": 2.3199999999999967
+    },
+    {
+     "t": "la",
+     "inicio": 2.359999999999996,
+     "fin": 2.399999999999995
+    },
+    {
+     "t": "verdad,",
+     "inicio": 2.4799999999999933,
+     "fin": 2.9999999999999964
+    },
+    {
+     "t": "y",
+     "inicio": 3.0399999999999956,
+     "fin": 3.119999999999994
+    },
+    {
+     "t": "pierdes",
+     "inicio": 3.159999999999993,
+     "fin": 3.439999999999994
+    },
+    {
+     "t": "el",
+     "inicio": 3.5199999999999996,
+     "fin": 3.599999999999998
+    },
+    {
+     "t": "dinero.",
+     "inicio": 3.679999999999996,
+     "fin": 4.2669999999999995
+    },
+    {
+     "t": "O",
+     "inicio": 4.292999999999996,
+     "fin": 4.319999999999997
+    },
+    {
+     "t": "la",
+     "inicio": 4.399999999999995,
+     "fin": 4.479999999999993
+    },
+    {
+     "t": "B:",
+     "inicio": 4.559999999999999,
+     "fin": 5.039999999999996
+    },
+    {
+     "t": "le",
+     "inicio": 5.079999999999995,
+     "fin": 5.119999999999994
+    },
+    {
+     "t": "dices",
+     "inicio": 5.199999999999999,
+     "fin": 5.439999999999994
+    },
+    {
+     "t": "que",
+     "inicio": 5.52,
+     "fin": 5.599999999999998
+    },
+    {
+     "t": "no",
+     "inicio": 5.639999999999997,
+     "fin": 5.679999999999996
+    },
+    {
+     "t": "es",
+     "inicio": 5.719999999999995,
+     "fin": 5.7599999999999945
+    },
+    {
+     "t": "nada,",
+     "inicio": 5.84,
+     "fin": 6.34
+    },
+    {
+     "t": "y",
+     "inicio": 6.359999999999996,
+     "fin": 6.379999999999999
+    },
+    {
+     "t": "te",
+     "inicio": 6.399999999999995,
+     "fin": 6.559999999999999
+    },
+    {
+     "t": "queda",
+     "inicio": 6.719999999999995,
+     "fin": 6.879999999999999
+    },
+    {
+     "t": "un",
+     "inicio": 6.959999999999997,
+     "fin": 7.039999999999996
+    },
+    {
+     "t": "año",
+     "inicio": 7.119999999999994,
+     "fin": 7.279999999999998
+    },
+    {
+     "t": "entero",
+     "inicio": 7.359999999999996,
+     "fin": 7.639999999999997
+    },
+    {
+     "t": "mintiendo.",
+     "inicio": 7.679999999999996,
+     "fin": 8.359999999999996
+    }
+   ]
+  },
+  {
+   "id": "sigue",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Sígueme: en la última parte descubres quién hizo las fotos.",
+   "archivo": "sigue.mp3",
+   "segundos": 3.578776,
+   "aire": 0.35,
+   "palabras": [
+    {
+     "t": "Sígueme:",
+     "inicio": 0.2539999999999978,
+     "fin": 0.8519999999999968
+    },
+    {
+     "t": "en",
+     "inicio": 0.8780000000000001,
+     "fin": 0.9050000000000011
+    },
+    {
+     "t": "la",
+     "inicio": 0.9849999999999994,
+     "fin": 1.0249999999999986
+    },
+    {
+     "t": "última",
+     "inicio": 1.0649999999999977,
+     "fin": 1.384999999999998
+    },
+    {
+     "t": "parte",
+     "inicio": 1.5050000000000026,
+     "fin": 1.6649999999999991
+    },
+    {
+     "t": "descubres",
+     "inicio": 1.7049999999999983,
+     "fin": 2.344999999999999
+    },
+    {
+     "t": "quién",
+     "inicio": 2.424999999999997,
+     "fin": 2.585000000000001
+    },
+    {
+     "t": "hizo",
+     "inicio": 2.664999999999999,
+     "fin": 2.825000000000003
+    },
+    {
+     "t": "las",
+     "inicio": 2.905000000000001,
+     "fin": 2.9849999999999994
+    },
+    {
+     "t": "fotos.",
+     "inicio": 3.0249999999999986,
+     "fin": 3.625
+    }
+   ]
+  }
+ ]
+}

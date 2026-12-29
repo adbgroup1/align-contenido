@@ -67,8 +67,10 @@ const Rellano: React.FC = () => (
  * CASA de noche: mesa a y=0,763, puerta en z=−3 (x=0,2), aparador con cajón en [1.55, 0, −2.62].
  * `cajon`: metros que está abierto (0 a 0,3) y `enCajon`, lo que hay dentro · `pies`: dónde está quien espera tras la puerta (null = nadie; 0 = delante)
  * · `picaporte`: giro en radianes · `puerta`: 0 cerrada, 1 abierta hacia dentro (quien entra, de pie en [0.2, 0, −3.35]) · `movil`: si alumbra una pantalla en la mesa.
+ * · `luces`: 1 normal, 0 = sala a oscuras (la lámpara de la mesa sigue) · `pasillo`: 0 a 1, la luz del pasillo (hueco en la pared derecha, x=2,6, z=0,9; quien sale, de pie en [2.85, 0, 0.9]).
  */
-export const Casa: React.FC<{ t: number; tex: Base; cajon?: number; enCajon?: React.ReactNode; pies?: number | null; picaporte?: number; puerta?: number; movil?: boolean; children?: React.ReactNode }> = ({ t, tex, cajon = 0, enCajon, pies = null, picaporte = 0, puerta = 0, movil, children }) => {
+export const PASILLO: [number, number, number] = [2.6, 0, 0.9];
+export const Casa: React.FC<{ t: number; tex: Base; cajon?: number; enCajon?: React.ReactNode; pies?: number | null; picaporte?: number; puerta?: number; movil?: boolean; luces?: number; pasillo?: number; children?: React.ReactNode }> = ({ t, tex, cajon = 0, enCajon, pies = null, picaporte = 0, puerta = 0, movil, luces = 1, pasillo = 0, children }) => {
   const rendija = usarLienzo(416, 256, (x) => {
     const X = (m: number) => (m / 1.3 + 0.5) * 416;
     x.globalCompositeOperation = "source-over";
@@ -97,19 +99,52 @@ export const Casa: React.FC<{ t: number; tex: Base; cajon?: number; enCajon?: Re
     }
     x.filter = "none";
   }, [pies]);
+  const franja = usarLienzo(256, 160, (x) => {
+    x.clearRect(0, 0, 256, 160);
+    x.filter = "blur(6px)";
+    const g = x.createLinearGradient(256, 0, 0, 0);
+    g.addColorStop(0, "rgba(255,190,110,.9)");
+    g.addColorStop(1, "rgba(255,170,90,0)");
+    x.fillStyle = g;
+    x.beginPath();
+    x.moveTo(256, 18);
+    x.lineTo(256, 142);
+    x.lineTo(0, 160);
+    x.lineTo(0, 0);
+    x.fill();
+    x.filter = "none";
+  }, []);
   return (
     <group>
-      <hemisphereLight args={["#8FA6DE", "#4A3522", 0.85]} />
+      <hemisphereLight args={["#8FA6DE", "#4A3522", 0.85 * (0.12 + 0.88 * luces)]} />
       <spotLight position={[0, 2.35, 0]} target-position={[0, 0, -0.1]} angle={0.95} penumbra={0.85} intensity={13} color="#FFCB8E" castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-normalBias={0.012} shadow-radius={5} />
-      <pointLight position={[1.4, 1.7, -0.6]} intensity={1.9} color="#FFC07A" distance={4} />
-      <pointLight position={[-2.1, 1.7, -0.9]} intensity={2.3} color="#6FA0FF" distance={5} />
+      <pointLight position={[1.4, 1.7, -0.6]} intensity={1.9 * luces} color="#FFC07A" distance={4} />
+      <pointLight position={[-2.1, 1.7, -0.9]} intensity={2.3 * (0.3 + 0.7 * luces)} color="#6FA0FF" distance={5} />
       {movil ? <pointLight position={[0.0, 0.95, 0.1]} intensity={0.35} color="#7FB2FF" distance={1.4} /> : null}
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, -0.5]} receiveShadow><planeGeometry args={[7, 8]} /><M map={tex.sueloCasa} c="#D9AE86" ru={0.45} /></mesh>
       {/* pared del fondo, con hueco para la puerta */}
       {[[-1.515, 2.37], [1.715, 1.97]].map(([x, w]) => <mesh key={x} position={[x, 1.5, PUERTA_Z]} receiveShadow><planeGeometry args={[w, 3]} /><M map={tex.pCa} ru={0.95} /></mesh>)}
       <mesh position={[0.2, 2.58, PUERTA_Z]} receiveShadow><planeGeometry args={[1.4, 0.84]} /><M map={tex.pCa} ru={0.95} /></mesh>
       <mesh position={[-2.6, 1.5, 0]} rotation={[0, Math.PI / 2, 0]} receiveShadow><planeGeometry args={[8, 3]} /><M map={tex.pCa} ru={0.95} /></mesh>
-      <mesh position={[2.6, 1.5, 0]} rotation={[0, -Math.PI / 2, 0]} receiveShadow><planeGeometry args={[8, 3]} /><M map={tex.pCa} ru={0.95} /></mesh>
+      {/* pared derecha, con el hueco del pasillo */}
+      {([[-1.775, 4.45, 1.5, 3], [2.675, 2.65, 1.5, 3], [0.9, 0.9, 2.55, 0.9]] as const).map(([z, w, y, h]) => <mesh key={z} position={[2.6, y, z]} rotation={[0, -Math.PI / 2, 0]} receiveShadow><planeGeometry args={[w, h]} /><M map={tex.pCa} ru={0.95} /></mesh>)}
+      {[0.43, 1.37].map((z) => <Caja key={z} p={[2.58, 1.06, z]} s={[0.1, 2.12, 0.06]} c="#E7DCC6" />)}
+      <Caja p={[2.58, 2.13, 0.9]} s={[0.1, 0.07, 1.0]} c="#E7DCC6" />
+      <group position={[2.6, 0, 0.9]}>
+        <pointLight position={[0.9, 2.3, 0]} intensity={5 * pasillo} color="#FFC27A" distance={5} decay={1.6} />
+        <pointLight position={[-0.5, 1.4, 0]} intensity={1.6 * pasillo} color="#FFB36B" distance={3} />
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0.8, 0.002, 0]}><planeGeometry args={[1.6, 0.9]} /><M c="#8C6A4E" ru={0.6} /></mesh>
+        {[-0.45, 0.45].map((z) => <mesh key={z} position={[0.8, 1.4, z]} rotation={[0, z < 0 ? 0 : Math.PI, 0]}><planeGeometry args={[1.6, 2.8]} /><M c="#D9B48A" ru={0.95} /></mesh>)}
+        <mesh position={[1.6, 1.4, 0]} rotation={[0, -Math.PI / 2, 0]}><planeGeometry args={[0.9, 2.8]} /><M c="#C9A07A" ru={0.95} /></mesh>
+        <mesh position={[0.8, 2.6, 0]} rotation={[Math.PI / 2, 0, 0]}><planeGeometry args={[1.6, 0.9]} /><M c="#E7DCC6" ru={0.95} /></mesh>
+        <Bola p={[0.9, 2.52, 0]} a={0.06} c="#FFF3D6" em="#FFD48A" ei={0.2 + 3 * pasillo} />
+        {pasillo > 0.01 ? <Halo p={[0.9, 2.45, 0]} a={0.8} op={0.5 * pasillo} /> : null}
+        {/* la franja de luz que entra en la cocina */}
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[-0.75, 0.005, 0]}>
+          <planeGeometry args={[1.5, 0.95]} />
+          <meshBasicMaterial map={franja} transparent opacity={pasillo} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} />
+        </mesh>
+      </group>
       <Caja p={[-1.55, 0.07, PUERTA_Z + 0.02]} s={[2.3, 0.14, 0.03]} c="#E7DCC6" />
       <Caja p={[1.75, 0.07, PUERTA_Z + 0.02]} s={[2.0, 0.14, 0.03]} c="#E7DCC6" />
       {/* puerta (gira sobre el lado izquierdo) y rellano */}
