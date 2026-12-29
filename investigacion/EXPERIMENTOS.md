@@ -17,7 +17,7 @@ pasados se mueven al histórico los lunes (Resultados).
 
 ### 29 dic 2026 (Resultados, 10:00 Madrid)
 
-**Sin DESPEGA. Sin OBJETIVO CUMPLIDO** (el mejor sigue en 2.649, Tía Chuy). **Al feed: W52-13 · «4.000 millones por unos cómics» (Marvel, exprés) · 1.635 · reel de Instagram del 22 dic**
+**Sin DESPEGA. Sin OBJETIVO CUMPLIDO** (el mejor sigue en 2.649, Tía Chuy). **Al feed (pedido 29 dic): W52-13 · «4.000 millones por unos cómics» (Marvel, exprés) · 1.635 · reel de Instagram del 22 dic**
 (supera los 1.500, neutro y en dólares; Andrés lo sube a la cuadrícula desde el móvil; se apunta una sola vez).
 
 - **Instagram, 10 últimos reels con 1,5 días o más (22–27 dic): 3 de 10 llegan a 1.000** (Marvel W52-13 1.635 · W52-08 1.468 · La Calcu W52-05 1.408),
