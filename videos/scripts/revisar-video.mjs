@@ -29,6 +29,7 @@ este vídeo entero UNA vez y contesta con sinceridad, sin halagos. Si algo no lo
  "voz_lee_la_pantalla": {"si_o_no": "si|no", "frases": [string]},
  "cifras_que_dice_la_voz": [string],
  "voz_suena": {"natural_o_apagada": string, "momentos_planos_s": [number]},
+ "palabras_cortadas": [{"segundo": number, "que_se_oye": "palabra o sílaba que empieza tarde, acaba de golpe o sale pegada a la siguiente; lista vacía si ninguna"}],
  "sorpresa": {"segundo": number|null, "que_pasa": string},
  "algo_te_hizo_gracia": string,
  "segundo_en_que_te_irias": number|null, "por_que_te_irias": string,

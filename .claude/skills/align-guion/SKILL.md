@@ -12,7 +12,7 @@ cambios antes que nada.
 
 ## Pasos
 
-1. **Elige una sola propuesta**, la mejor, y escribe **la serie entera y su básico** (4 guiones) antes de dar nada por hecho. Con otra a medias en la cola, ninguna.
+1. **Elige una sola propuesta**, la mejor, y escribe **la serie entera y su básico** (4 guiones) antes de dar nada por hecho. Como mucho **una serie escrita por delante** de la que se está montando: si ya la hay, hoy no escribas otra; mejora esa.
 2. **El encargo manda:** no cambias de tema. Si no da para un buen vídeo, dilo y escribe el siguiente encargo libre.
 3. **Comprueba cada cifra y cada afirmación** con WebSearch (la propia empresa, bolsas, bancos centrales, FMI, OCDE, Banco
    Mundial). Lo que no tenga fuente se quita. Los cálculos, con un script y la fórmula apuntada. Una sola moneda.
