@@ -1,0 +1,994 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v4 + eleven_v3",
+ "voz": "2MReRxwHryPADP3eO7Va + R2Pq3ERXfDMQB548iPNB",
+ "reparto": {
+  "narrador": "alain",
+  "primo": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Heredas cincuenta mil euros. Con una condición: no puedes contárselo a nadie.",
+   "archivo": "hook.mp3",
+   "segundos": 5.590204,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Heredas",
+     "inicio": 0.08,
+     "fin": 0.48
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 0.56,
+     "fin": 1.12
+    },
+    {
+     "t": "mil",
+     "inicio": 1.28,
+     "fin": 1.36
+    },
+    {
+     "t": "euros.",
+     "inicio": 1.44,
+     "fin": 2.12
+    },
+    {
+     "t": "Con",
+     "inicio": 2.32,
+     "fin": 2.4
+    },
+    {
+     "t": "una",
+     "inicio": 2.48,
+     "fin": 2.56
+    },
+    {
+     "t": "condición:",
+     "inicio": 2.64,
+     "fin": 3.52
+    },
+    {
+     "t": "no",
+     "inicio": 3.68,
+     "fin": 3.84
+    },
+    {
+     "t": "puedes",
+     "inicio": 3.92,
+     "fin": 4.24
+    },
+    {
+     "t": "contárselo",
+     "inicio": 4.36,
+     "fin": 4.8
+    },
+    {
+     "t": "a",
+     "inicio": 4.827,
+     "fin": 4.853
+    },
+    {
+     "t": "nadie.",
+     "inicio": 4.88,
+     "fin": 5.52
+    }
+   ]
+  },
+  {
+   "id": "clausula",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Ni a tu pareja. Ni a tu madre. Durante un año.",
+   "archivo": "clausula.mp3",
+   "segundos": 3.500408,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Ni",
+     "inicio": 0.020000000000000462,
+     "fin": 0.0600000000000005
+    },
+    {
+     "t": "a",
+     "inicio": 0.10000000000000053,
+     "fin": 0.14000000000000057
+    },
+    {
+     "t": "tu",
+     "inicio": 0.22000000000000064,
+     "fin": 0.3000000000000007
+    },
+    {
+     "t": "pareja.",
+     "inicio": 0.4200000000000008,
+     "fin": 1.1000000000000005
+    },
+    {
+     "t": "Ni",
+     "inicio": 1.1400000000000006,
+     "fin": 1.1800000000000006
+    },
+    {
+     "t": "a",
+     "inicio": 1.2200000000000006,
+     "fin": 1.2600000000000007
+    },
+    {
+     "t": "tu",
+     "inicio": 1.3000000000000007,
+     "fin": 1.3400000000000007
+    },
+    {
+     "t": "madre.",
+     "inicio": 1.4200000000000008,
+     "fin": 1.9400000000000013
+    },
+    {
+     "t": "Durante",
+     "inicio": 2.2680000000000007,
+     "fin": 2.540000000000001
+    },
+    {
+     "t": "un",
+     "inicio": 2.620000000000001,
+     "fin": 2.700000000000001
+    },
+    {
+     "t": "año.",
+     "inicio": 2.780000000000001,
+     "fin": 3.2200000000000006
+    }
+   ]
+  },
+  {
+   "id": "tio",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "El dinero es de un tío… que no sabías que tenías.",
+   "archivo": "tio.mp3",
+   "segundos": 3.160816,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0.08000000000000007,
+     "fin": 0.1120000000000001
+    },
+    {
+     "t": "dinero",
+     "inicio": 0.19200000000000017,
+     "fin": 0.3520000000000003
+    },
+    {
+     "t": "es",
+     "inicio": 0.4320000000000004,
+     "fin": 0.4720000000000013
+    },
+    {
+     "t": "de",
+     "inicio": 0.5120000000000005,
+     "fin": 0.5520000000000014
+    },
+    {
+     "t": "un",
+     "inicio": 0.5920000000000005,
+     "fin": 0.6720000000000006
+    },
+    {
+     "t": "tío…",
+     "inicio": 0.7520000000000007,
+     "fin": 1.2720000000000002
+    },
+    {
+     "t": "que",
+     "inicio": 1.3120000000000012,
+     "fin": 1.3920000000000012
+    },
+    {
+     "t": "no",
+     "inicio": 1.4720000000000013,
+     "fin": 1.5520000000000014
+    },
+    {
+     "t": "sabías",
+     "inicio": 1.6320000000000014,
+     "fin": 2.032
+    },
+    {
+     "t": "que",
+     "inicio": 2.072000000000001,
+     "fin": 2.112
+    },
+    {
+     "t": "tenías.",
+     "inicio": 2.232000000000001,
+     "fin": 2.8320000000000007
+    }
+   ]
+  },
+  {
+   "id": "regla",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "El notario te mira. «Si lo cuentas, lo pierdes todo».",
+   "archivo": "regla.mp3",
+   "segundos": 3.918367,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "El",
+     "inicio": 0.08000000000000007,
+     "fin": 0.1070000000000011
+    },
+    {
+     "t": "notario",
+     "inicio": 0.18700000000000117,
+     "fin": 0.4270000000000014
+    },
+    {
+     "t": "te",
+     "inicio": 0.5070000000000014,
+     "fin": 0.5870000000000015
+    },
+    {
+     "t": "mira.",
+     "inicio": 0.6270000000000007,
+     "fin": 1.0670000000000002
+    },
+    {
+     "t": "«Si",
+     "inicio": 1.3740000000000006,
+     "fin": 1.4670000000000005
+    },
+    {
+     "t": "lo",
+     "inicio": 1.5470000000000006,
+     "fin": 1.6270000000000007
+    },
+    {
+     "t": "cuentas,",
+     "inicio": 1.6670000000000016,
+     "fin": 2.3070000000000004
+    },
+    {
+     "t": "lo",
+     "inicio": 2.4270000000000014,
+     "fin": 2.5070000000000014
+    },
+    {
+     "t": "pierdes",
+     "inicio": 2.5870000000000015,
+     "fin": 2.987
+    },
+    {
+     "t": "todo».",
+     "inicio": 3.067,
+     "fin": 3.6270000000000007
+    }
+   ]
+  },
+  {
+   "id": "firma",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Firmas.",
+   "archivo": "firma.mp3",
+   "segundos": 0.914286,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Firmas.",
+     "inicio": 0.08000000000000007,
+     "fin": 0.7200000000000006
+    }
+   ]
+  },
+  {
+   "id": "nombres",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Y encima de tu nombre ves otros cuatro. Los cuatro, tachados.",
+   "archivo": "nombres.mp3",
+   "segundos": 4.179592,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.0799999999999983,
+     "fin": 0.09600000000000009
+    },
+    {
+     "t": "encima",
+     "inicio": 0.21599999999999753,
+     "fin": 0.41600000000000037
+    },
+    {
+     "t": "de",
+     "inicio": 0.49599999999999866,
+     "fin": 0.5760000000000005
+    },
+    {
+     "t": "tu",
+     "inicio": 0.6159999999999997,
+     "fin": 0.6559999999999988
+    },
+    {
+     "t": "nombre",
+     "inicio": 0.7360000000000007,
+     "fin": 0.9759999999999991
+    },
+    {
+     "t": "ves",
+     "inicio": 1.056000000000001,
+     "fin": 1.2159999999999975
+    },
+    {
+     "t": "otros",
+     "inicio": 1.3359999999999985,
+     "fin": 1.4559999999999995
+    },
+    {
+     "t": "cuatro.",
+     "inicio": 1.5359999999999978,
+     "fin": 2.189
+    },
+    {
+     "t": "Los",
+     "inicio": 2.2560000000000002,
+     "fin": 2.4160000000000004
+    },
+    {
+     "t": "cuatro,",
+     "inicio": 2.4959999999999987,
+     "fin": 3.0829999999999984
+    },
+    {
+     "t": "tachados.",
+     "inicio": 3.108999999999998,
+     "fin": 4.1229999999999976
+    }
+   ]
+  },
+  {
+   "id": "contaron",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Preguntas qué les pasó. «Lo contaron».",
+   "archivo": "contaron.mp3",
+   "segundos": 3.030204,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Preguntas",
+     "inicio": 0.013000000000001677,
+     "fin": 0.4400000000000013
+    },
+    {
+     "t": "qué",
+     "inicio": 0.4800000000000004,
+     "fin": 0.5199999999999996
+    },
+    {
+     "t": "les",
+     "inicio": 0.6000000000000014,
+     "fin": 0.6799999999999997
+    },
+    {
+     "t": "pasó.",
+     "inicio": 0.7600000000000016,
+     "fin": 1.1999999999999993
+    },
+    {
+     "t": "«Lo",
+     "inicio": 1.9329999999999998,
+     "fin": 2.039999999999999
+    },
+    {
+     "t": "contaron».",
+     "inicio": 2.1999999999999993,
+     "fin": 2.6000000000000014
+    }
+   ]
+  },
+  {
+   "id": "cajon",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Esa noche escondes el sobre en un cajón.",
+   "archivo": "cajon.mp3",
+   "segundos": 2.56,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Esa",
+     "inicio": 0.0799999999999983,
+     "fin": 0.23999999999999844
+    },
+    {
+     "t": "noche",
+     "inicio": 0.3200000000000003,
+     "fin": 0.7199999999999989
+    },
+    {
+     "t": "escondes",
+     "inicio": 0.8000000000000007,
+     "fin": 1.120000000000001
+    },
+    {
+     "t": "el",
+     "inicio": 1.1999999999999993,
+     "fin": 1.2800000000000011
+    },
+    {
+     "t": "sobre",
+     "inicio": 1.3200000000000003,
+     "fin": 1.5199999999999996
+    },
+    {
+     "t": "en",
+     "inicio": 1.5599999999999987,
+     "fin": 1.6000000000000014
+    },
+    {
+     "t": "un",
+     "inicio": 1.6400000000000006,
+     "fin": 1.6799999999999997
+    },
+    {
+     "t": "cajón.",
+     "inicio": 1.7600000000000016,
+     "fin": 2.4800000000000004
+    }
+   ]
+  },
+  {
+   "id": "movil",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Y suena el teléfono. Es tu primo. Seis años sin llamarte.",
+   "archivo": "movil.mp3",
+   "segundos": 3.996735,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.033500000000000085,
+     "fin": 0.04649999999999821
+    },
+    {
+     "t": "suena",
+     "inicio": 0.12650000000000006,
+     "fin": 0.2865000000000002
+    },
+    {
+     "t": "el",
+     "inicio": 0.32649999999999935,
+     "fin": 0.3664999999999985
+    },
+    {
+     "t": "teléfono.",
+     "inicio": 0.44650000000000034,
+     "fin": 1.2994999999999983
+    },
+    {
+     "t": "Es",
+     "inicio": 1.3535000000000004,
+     "fin": 1.4065000000000012
+    },
+    {
+     "t": "tu",
+     "inicio": 1.4465000000000003,
+     "fin": 1.4864999999999995
+    },
+    {
+     "t": "primo.",
+     "inicio": 1.5664999999999978,
+     "fin": 2.2064999999999984
+    },
+    {
+     "t": "Seis",
+     "inicio": 2.2865,
+     "fin": 2.6065000000000005
+    },
+    {
+     "t": "años",
+     "inicio": 2.6864999999999988,
+     "fin": 2.9265000000000008
+    },
+    {
+     "t": "sin",
+     "inicio": 3.006499999999999,
+     "fin": 3.086500000000001
+    },
+    {
+     "t": "llamarte.",
+     "inicio": 3.1265,
+     "fin": 3.886499999999998
+    }
+   ]
+  },
+  {
+   "id": "primo",
+   "personaje": "primo",
+   "voz": "R2Pq3ERXfDMQB548iPNB",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Familia! ¡Cuánto tiempo! Necesito un favor. Cincuenta mil euros.",
+   "archivo": "primo.mp3",
+   "segundos": 6.19102,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "¡Familia!",
+     "inicio": 0,
+     "fin": 0.72
+    },
+    {
+     "t": "¡Cuánto",
+     "inicio": 1,
+     "fin": 1.92
+    },
+    {
+     "t": "tiempo!",
+     "inicio": 1.966,
+     "fin": 2.4
+    },
+    {
+     "t": "Necesito",
+     "inicio": 2.58,
+     "fin": 3.44
+    },
+    {
+     "t": "un",
+     "inicio": 3.493,
+     "fin": 3.6
+    },
+    {
+     "t": "favor.",
+     "inicio": 3.667,
+     "fin": 4.4
+    },
+    {
+     "t": "Cincuenta",
+     "inicio": 4.6,
+     "fin": 5.28
+    },
+    {
+     "t": "mil",
+     "inicio": 5.34,
+     "fin": 5.52
+    },
+    {
+     "t": "euros.",
+     "inicio": 5.6,
+     "fin": 6.16
+    }
+   ]
+  },
+  {
+   "id": "justo",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Justo cincuenta mil. Y tú no se lo has dicho a nadie.",
+   "archivo": "justo.mp3",
+   "segundos": 3.918367,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Justo",
+     "inicio": 0.0799999999999983,
+     "fin": 0.3999999999999986
+    },
+    {
+     "t": "cincuenta",
+     "inicio": 0.4800000000000004,
+     "fin": 0.879999999999999
+    },
+    {
+     "t": "mil.",
+     "inicio": 1.0399999999999991,
+     "fin": 1.6799999999999962
+    },
+    {
+     "t": "Y",
+     "inicio": 1.7600000000000016,
+     "fin": 1.8399999999999999
+    },
+    {
+     "t": "tú",
+     "inicio": 1.879999999999999,
+     "fin": 1.9999999999999964
+    },
+    {
+     "t": "no",
+     "inicio": 2.3199999999999967,
+     "fin": 2.400000000000002
+    },
+    {
+     "t": "se",
+     "inicio": 2.4800000000000004,
+     "fin": 2.5599999999999987
+    },
+    {
+     "t": "lo",
+     "inicio": 2.5869999999999997,
+     "fin": 2.613000000000003
+    },
+    {
+     "t": "has",
+     "inicio": 2.639999999999997,
+     "fin": 2.7200000000000024
+    },
+    {
+     "t": "dicho",
+     "inicio": 2.8000000000000007,
+     "fin": 2.9599999999999973
+    },
+    {
+     "t": "a",
+     "inicio": 2.9869999999999983,
+     "fin": 3.0130000000000017
+    },
+    {
+     "t": "nadie.",
+     "inicio": 3.0400000000000027,
+     "fin": 3.7600000000000016
+    }
+   ]
+  },
+  {
+   "id": "puerta",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Entonces, algo pasa por debajo de la puerta.",
+   "archivo": "puerta.mp3",
+   "segundos": 2.716735,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Entonces,",
+     "inicio": 0.0799999999999983,
+     "fin": 0.759999999999998
+    },
+    {
+     "t": "algo",
+     "inicio": 0.8800000000000026,
+     "fin": 1
+    },
+    {
+     "t": "pasa",
+     "inicio": 1.0799999999999983,
+     "fin": 1.240000000000002
+    },
+    {
+     "t": "por",
+     "inicio": 1.3200000000000003,
+     "fin": 1.3999999999999986
+    },
+    {
+     "t": "debajo",
+     "inicio": 1.480000000000004,
+     "fin": 1.7199999999999989
+    },
+    {
+     "t": "de",
+     "inicio": 1.759999999999998,
+     "fin": 1.7999999999999972
+    },
+    {
+     "t": "la",
+     "inicio": 1.8400000000000034,
+     "fin": 1.8800000000000026
+    },
+    {
+     "t": "puerta.",
+     "inicio": 1.9600000000000009,
+     "fin": 2.6529999999999987
+    }
+   ]
+  },
+  {
+   "id": "foto",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Es una foto. Eres tú. Firmando.",
+   "archivo": "foto.mp3",
+   "segundos": 2.795102,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Es",
+     "inicio": 0.027000000000001023,
+     "fin": 0.0799999999999983
+    },
+    {
+     "t": "una",
+     "inicio": 0.1600000000000037,
+     "fin": 0.240000000000002
+    },
+    {
+     "t": "foto.",
+     "inicio": 0.3200000000000003,
+     "fin": 0.8800000000000026
+    },
+    {
+     "t": "Eres",
+     "inicio": 0.9600000000000009,
+     "fin": 1.2000000000000028
+    },
+    {
+     "t": "tú.",
+     "inicio": 1.240000000000002,
+     "fin": 1.8000000000000043
+    },
+    {
+     "t": "Firmando.",
+     "inicio": 1.8400000000000034,
+     "fin": 2.7310000000000016
+    }
+   ]
+  },
+  {
+   "id": "detras",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Y detrás pone: «Díselo a tu pareja, o se lo digo yo».",
+   "archivo": "detras.mp3",
+   "segundos": 3.474286,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.029000000000003467,
+     "fin": 0.04000000000000625
+    },
+    {
+     "t": "detrás",
+     "inicio": 0.12000000000000455,
+     "fin": 0.35999999999999943
+    },
+    {
+     "t": "pone:",
+     "inicio": 0.44000000000000483,
+     "fin": 1.0800000000000054
+    },
+    {
+     "t": "«Díselo",
+     "inicio": 1.1600000000000037,
+     "fin": 1.4400000000000048
+    },
+    {
+     "t": "a",
+     "inicio": 1.480000000000004,
+     "fin": 1.5200000000000031
+    },
+    {
+     "t": "tu",
+     "inicio": 1.5600000000000023,
+     "fin": 1.6400000000000006
+    },
+    {
+     "t": "pareja,",
+     "inicio": 1.7600000000000051,
+     "fin": 2.280000000000001
+    },
+    {
+     "t": "o",
+     "inicio": 2.3200000000000003,
+     "fin": 2.3599999999999994
+    },
+    {
+     "t": "se",
+     "inicio": 2.4000000000000057,
+     "fin": 2.440000000000005
+    },
+    {
+     "t": "lo",
+     "inicio": 2.520000000000003,
+     "fin": 2.6000000000000014
+    },
+    {
+     "t": "digo",
+     "inicio": 2.6799999999999997,
+     "fin": 2.8400000000000034
+    },
+    {
+     "t": "yo».",
+     "inicio": 2.8800000000000026,
+     "fin": 3.4000000000000057
+    }
+   ]
+  },
+  {
+   "id": "eliges",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "¿Qué haces? La A: se lo cuentas, y pierdes el dinero. O la B: te callas, y esperas a ver quién es.",
+   "archivo": "eliges.mp3",
+   "segundos": 6.687347,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "¿Qué",
+     "inicio": 0.02850000000000108,
+     "fin": 0.05150000000000432
+    },
+    {
+     "t": "haces?",
+     "inicio": 0.13150000000000261,
+     "fin": 0.9314999999999998
+    },
+    {
+     "t": "La",
+     "inicio": 1.0115000000000052,
+     "fin": 1.0915000000000035
+    },
+    {
+     "t": "A:",
+     "inicio": 1.1315000000000026,
+     "fin": 1.5715000000000003
+    },
+    {
+     "t": "se",
+     "inicio": 1.6115000000000066,
+     "fin": 1.6515000000000057
+    },
+    {
+     "t": "lo",
+     "inicio": 1.6915000000000049,
+     "fin": 1.731500000000004
+    },
+    {
+     "t": "cuentas,",
+     "inicio": 1.8115000000000023,
+     "fin": 2.451500000000003
+    },
+    {
+     "t": "y",
+     "inicio": 2.491500000000002,
+     "fin": 2.531500000000001
+    },
+    {
+     "t": "pierdes",
+     "inicio": 2.6115000000000066,
+     "fin": 2.8515000000000015
+    },
+    {
+     "t": "el",
+     "inicio": 2.9314999999999998,
+     "fin": 2.971500000000006
+    },
+    {
+     "t": "dinero.",
+     "inicio": 3.011500000000005,
+     "fin": 3.6515000000000057
+    },
+    {
+     "t": "O",
+     "inicio": 3.691500000000005,
+     "fin": 3.731500000000004
+    },
+    {
+     "t": "la",
+     "inicio": 3.771500000000003,
+     "fin": 3.8115000000000023
+    },
+    {
+     "t": "B:",
+     "inicio": 3.8915000000000006,
+     "fin": 4.371500000000005
+    },
+    {
+     "t": "te",
+     "inicio": 4.411500000000004,
+     "fin": 4.451500000000003
+    },
+    {
+     "t": "callas,",
+     "inicio": 4.531500000000001,
+     "fin": 5.171500000000002
+    },
+    {
+     "t": "y",
+     "inicio": 5.211500000000001,
+     "fin": 5.2515
+    },
+    {
+     "t": "esperas",
+     "inicio": 5.371500000000005,
+     "fin": 5.5715
+    },
+    {
+     "t": "a",
+     "inicio": 5.611500000000007,
+     "fin": 5.651500000000006
+    },
+    {
+     "t": "ver",
+     "inicio": 5.731500000000004,
+     "fin": 5.811500000000002
+    },
+    {
+     "t": "quién",
+     "inicio": 5.891500000000001,
+     "fin": 5.971500000000006
+    },
+    {
+     "t": "es.",
+     "inicio": 6.051500000000004,
+     "fin": 6.611500000000007
+    }
+   ]
+  },
+  {
+   "id": "sigue",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Sígueme para ver cómo sigue.",
+   "archivo": "sigue.mp3",
+   "segundos": 1.436735,
+   "aire": 0.35,
+   "palabras": [
+    {
+     "t": "Sígueme",
+     "inicio": 0.03999999999999915,
+     "fin": 0.35999999999999943
+    },
+    {
+     "t": "para",
+     "inicio": 0.4399999999999977,
+     "fin": 0.5999999999999943
+    },
+    {
+     "t": "ver",
+     "inicio": 0.6400000000000006,
+     "fin": 0.6799999999999997
+    },
+    {
+     "t": "cómo",
+     "inicio": 0.759999999999998,
+     "fin": 0.9199999999999946
+    },
+    {
+     "t": "sigue.",
+     "inicio": 1,
+     "fin": 1.3999999999999986
+    }
+   ]
+  }
+ ]
+}
