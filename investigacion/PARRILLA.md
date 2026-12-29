@@ -7,7 +7,7 @@ Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no 
 
 **Falta, y es lo primero (Temas, mié 30 a las 09:30):** 3 parejas nuevas de historia y básico con el formato de `align-temas`, Paso 3. Pistas para la próxima serie, sin escribir: te ofrecen
 trabajar un año cobrando el triple si no preguntas a qué se dedica la empresa (E-44, analizar una empresa) · encuentras en tu cuenta un dinero que no es tuyo y nadie lo reclama
-(E-46, prestar y que te paguen intereses) · tu jefe te vende el negocio por un euro, con una condición (E-48, de qué vive un negocio).
+(E-46, prestar y que te paguen intereses) · tu jefe te vende el negocio por un euro, con una condición (E-48, de qué vive un negocio) **→ W01-05 a W01-08** («La cafetería por un euro» y su básico de EBITDA, escrita el 29 dic).
 
 **Casillas de Alain que cubre esta semana:** fondos por dentro (E-43), analizar una empresa concreta (E-44),
 productividad (E-45) y bonos (E-46): **4 de 7**. Las de ETF, P/S, EBITDA, protección y vivienda van por las reescrituras
