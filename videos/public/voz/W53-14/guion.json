@@ -3,36 +3,38 @@
  "apuesta": {
   "patron": "Ana y Pablo, 1.209 vistas, y dos hermanas y el dólar, 1.242 (dos personas, la misma situación, dos finales) + W52-08, 1.467 (el que mira elige); fuera, RADAR #2 «mismo dinero, dos personas» (The Revenue Flip, 17 de 20 por encima de 1.000; ficha LUkBMelRS7k)",
   "eleccion": "la acción ya ha doblado en agosto: ¿vendes o aguantas? El que mira decide antes de ver el salto del día siguiente",
-  "error_evitado": "cifra de una empresa famosa sin contraste ni elección (W53-02, 169): aquí la cifra es de esta semana, el que mira elige a mitad y hay contraste visible entre tres amigos (2.135, 8.500 y 518 dólares)"
+  "error_evitado": "W52-07 (161: «¿vendes?» sin persona y con personajes de serie) y W53-02 (169: cifra de empresa sin contraste): aquí abre con dos personas creadas para la historia y presentadas en la primera frase, una sola cifra en la voz y contraste visible entre tres amigos",
+  "sorpresa": "segundo ~20: la cámara se aleja de golpe y aparece el pico de 2021 con Nico sentado arriba; todo el subidón de Sara se queda pequeño debajo de él",
+  "distinto": "papel milimetrado con la línea del precio como atracción y los personajes montados en la punta, y un alejamiento de cámara en el giro; los 5 anteriores son pizarra, taquilla, cajas, despacho y pizzería sobre fondo azul oscuro"
  },
  "escenas": [
   {
    "id": "hook",
-   "texto": "[excited] Mil dólares cada uno, la misma acción. Hoy uno tiene dos mil. El otro, más de ocho mil."
+   "texto": "Leo y Sara meten mil dólares cada uno en la misma acción. Hoy ella tiene cuatro veces lo de él."
   },
   {
    "id": "promesa",
-   "texto": "Los separa una sola decisión."
+   "texto": "Y todo por un solo clic."
   },
   {
    "id": "eleccion",
-   "texto": "En agosto ya había doblado. Uno vendió. ¿Tú también?"
+   "texto": "En agosto ya había doblado, y Leo vende: «esto no dura». ¿Tú vendías?"
   },
   {
    "id": "bucle",
-   "texto": "[whispers] Al día siguiente, pasó esto."
+   "texto": "Pues al día siguiente pasó esto."
   },
   {
    "id": "wow",
-   "texto": "[excited] Más del ciento cuarenta por ciento en un día. Es Moderna, la que más sube del año."
+   "texto": "Más del doble en una tarde. Es Moderna, la gran estrella de este año en Wall Street."
   },
   {
    "id": "giro",
-   "texto": "[sighs] Y quien compró en su máximo de dos mil veintiuno aún pierde casi la mitad."
+   "texto": "Pero falta Nico, que la compró en lo más alto de dos mil veintiuno. Aún pierde la mitad."
   },
   {
    "id": "cierre",
-   "texto": "¿Tú habrías vendido?"
+   "texto": "¿Y tú, qué hacías en agosto?"
   }
  ],
  "voz": "tomkxGQGz4b1kE0EM722"

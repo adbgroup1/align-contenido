@@ -232,7 +232,7 @@ diseño y sin nombre heredado.
 - `fondoFijo={({ inicios }) => …}` y `capa={…}`: capas continuas por debajo o por encima de las escenas, para los
   estilos de pantalla entera. Ahí el tiempo es el del vídeo entero: usa `en(inicios, "escena", s)` para colocar cosas
   «s segundos después de que empiece a hablar la escena X»;
-- `pista={null}` = sin música; `nivelMusica` para subirla o bajarla.
+- `pista={null}` = sin música; `nivelMusica` para subirla o bajarla. `nivelVoz` (por defecto 1) baja la voz si el vídeo pasa de -12 LUFS (W53-14: 0,78).
 
 **Fuentes** (`F` de `comun.tsx`): `inter`, `anton`, `caveat`, `playfair`, `playfairIt`, `roboto`, `marker`, `bangers`.
 

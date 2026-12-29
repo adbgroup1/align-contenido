@@ -1033,14 +1033,14 @@
   {
    "id": "W53-14",
    "estilo": "grafica",
-   "formato": "dos personas dos finales con eleccion a mitad",
+   "formato": "dos personas dos finales con eleccion y alejamiento",
    "cierre": "pregunta",
    "pista": "long-day.mp3",
    "tema": "general",
    "materia": "inversion",
    "leccion": "si",
    "cta": "no",
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-29"
   }
  ]
 }

@@ -56,7 +56,7 @@ Sin DESPEGA. 3 de 10 llegaban a 1.000; mediana 177; YouTube 1.051 (−13 %). W53
 | Dom 27 (2.ª, EXPRÉS) | W52-16 «Los Vengadores llevan 1.300 M: de tu entrada de 10 $, ¿cuánto se queda el estudio?» (ticket, narrador) | H75 sin Alain + H95 + H97 | Medido 29 dic: IG **499 a 1,4 d** (corto en marcha, 2,8× la mediana) · TikTok 82 · Facebook 197 · YT sin datos aún; 48 h mañana |
 | Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Publicado 28 dic: IG **38 a 0,6 d** (alcance 29, rumbo a flojo) · TikTok **263** · Facebook 205 · YT sin datos aún; 48 h mañana |
 | Mar 29 | W53-07 «Tres cajas: ¿cuál abres?» (en dólares; voz Valeria) | H16 + H38 | Programado 13:30 MX (20:30 ES), 4 redes |
-| Mié 30 | W53-14 Moderna, **ACTUALIDAD**, con la voz rehecha · si no queda bien, W53-01 | H96 + H100 + **H101** | Producción lo rehace el mar 29 a las 13:00; Decisiones lo mete esa noche y corre los demás. Caduca el 31 |
+| Mié 30 | W53-14 Moderna, **ACTUALIDAD**, con la voz rehecha · si no queda bien, W53-01 | H96 + H100 + **H101** | **Aprobado 29 dic (Producción):** voz rehecha (1 cifra, sin leer rótulos), sorpresa nueva (la cámara se aleja al pico de 2021 con Nico), 28,8 s. Decisiones lo mete esta noche y corre W53-01 y W52-06. Caduca el 31 |
 | Mié 30 (o jue 31 si entra Moderna) | W53-01 pizzas y bitcoins, corregido (voz Brian) | H84 (var. 2) + H64 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Jue 31 (o vie 1 si entra Moderna) | W52-06 «Dos panaderías iguales: ¿cuál compras?» (PER; voz Mario) | H62 + H75 | Programado 13:30 MX (20:30 ES), 4 redes |
 | Vie 1 | Vacío, salvo que se corra W52-06 | — | — |

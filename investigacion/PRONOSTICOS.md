@@ -6,4 +6,4 @@ medidos se compara con decir siempre «no», que acertaría unas 3 de cada 4 vec
 
 | Sale | Vídeo | Producción (sí/no · por qué) | Resultados (sí/no · por qué) | Vistas a 7 días | ¿Acertó? (P · R) |
 |---|---|---|---|---|---|
-| Mar 29 o mié 30 | W53-14 «Mil dólares, la misma acción» (Moderna, actualidad) | no · buen mecanismo, pero la cuenta lleva mediana 177 | no · misma familia que W52-07 (bolsa, «¿vendes?», 161 a 1,6 d); solo sube si la persona con su cifra está en el gancho. (Leí antes la columna de Producción; el juicio es mío) | | |
+| Mié 30 | W53-14 «Mil dólares, la misma acción» (Moderna, actualidad; voz rehecha 29 dic) | no · historia clara, pero Instagram reparte poco (mediana 177) (29 dic, versión nueva) | no · misma familia que W52-07 (bolsa, «¿vendes?», 161 a 1,6 d); solo sube si la persona con su cifra está en el gancho. (Leí antes la columna de Producción; el juicio es mío) | | |

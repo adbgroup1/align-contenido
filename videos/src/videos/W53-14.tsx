@@ -13,7 +13,7 @@ import { Chispas, DefEscena, Inicios, Montaje, Personaje, PropsVoz, Sfx, Voz } f
 import { clamp, en, entrada, F, useSeg } from "../estilos";
 import { FG, GRAF, LineaViva, puntoEn, RejillaMilimetrada, type Punto } from "../estilos/grafica";
 
-export const EXTRA_W5314: Record<string, number> = { hook: 0, promesa: 0, eleccion: 0.3, bucle: 0.15, wow: 0.4, giro: 0.3, cierre: 1.2 };
+export const EXTRA_W5314: Record<string, number> = { hook: 0, promesa: 0, eleccion: 0.15, bucle: 0.1, wow: 0.25, giro: 0.4, cierre: 0.6 };
 
 const ORO = "#F5C542";
 const TEAL = "#2DD4BF";
@@ -39,6 +39,13 @@ const C = { x: xDia(230), y: yP(P_AGO19) }; // 19 ago
 const D = { x: xDia(357), y: yP(P_DIC24) };
 const TRAMO1: Punto[] = [A, B];
 const TRAMO2: Punto[] = [B, C, D];
+// Al alejar la cámara (escala Z, centrada en la esquina enero-2026 derecha-abajo), 2021–2025 a la izquierda.
+const Z = 0.45;
+const yZ = (p: number) => 1230 - (Z * 670 * p) / 260;
+const XZ = X1 - (X1 - X0) * Z; // dónde empieza 2026 ya alejado
+// Cierres aproximados: ene 2021 ~100 $, máximo 9 ago 2021 484,47 $, fin 2022 ~180 $, fin 2023 ~99 $, fin 2024 ~42 $, fin 2025 29,49 $.
+const MONTE: [number, number][] = [[110, yZ(100)], [300, yZ(484.47)], [380, yZ(180)], [450, yZ(99)], [520, yZ(42)], [XZ, yZ(P0)]];
+const PICO = { x: 300, y: yZ(484.47) };
 
 const limpia = (s: string) => s.replace(/[¡¿«»…!?:;.,\[\]]/g, "").toLowerCase();
 const usaPalabra = (voz: Voz, inicios: Inicios) => (id: string, pre: string, def = 0, n = 0) => {
@@ -76,22 +83,21 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
   const w = usaPalabra(voz, inicios);
   const ini = (id: string) => inicios[id].escena / 30;
 
-  const tDos = w("hook", "dos", 2.5);
-  const tOcho = w("hook", "ocho", 4.4);
+  const tDos = w("hook", "hoy", 2.5);
+  const tOcho = w("hook", "cuatro", 4.4);
   const tProm = ini("promesa");
-  const tDecision = w("promesa", "decisión", 1.2);
+  const tDecision = w("promesa", "clic", 1.0);
   const tEle = ini("eleccion");
   const tDoblado = w("eleccion", "doblado", 1.0);
-  const tVendio = w("eleccion", "vendió", 1.8);
+  const tVendio = w("eleccion", "vende", 1.8);
   const tTu = w("eleccion", "tú", 2.6);
   const tBucle = ini("bucle");
-  const tEsto = w("bucle", "esto", 1.5);
   const tWow = ini("wow");
   const tDia = w("wow", "día", 2.0);
   const tModerna = w("wow", "moderna", 2.8);
   const tAnio = w("wow", "año", 4.3);
   const tGiro = ini("giro");
-  const tMaximo = w("giro", "máximo", 1.5);
+  const tMaximo = w("giro", "alto", 2.5);
   const tMitad = w("giro", "mitad", 4.0);
   const tCierre = ini("cierre");
 
@@ -135,8 +141,13 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
   const enCierre = t >= tCierre;
 
   // Nico (el giro)
-  const kNico = entrada(t, tGiro + 0.1, 0.45);
   const vNico = interpolate(t, [tMaximo, tMitad], [1000, (1000 * P_DIC24) / 484.47], clamp);
+  // SORPRESA: la cámara se aleja y aparece el pico de 2021 (todo el subidón de Sara se queda pequeño)
+  const zoom = interpolate(t, [tGiro + 0.05, tGiro + 0.75], [1, Z], { ...clamp, easing: (z) => 1 - (1 - z) ** 3 });
+  const pMonte = interpolate(t, [tGiro + 0.4, tMaximo + 0.2], [0, 1], clamp);
+  const kPico = entrada(t, tMaximo - 0.1, 0.35);
+  // Leo y su banderín «¡DOBLÉ!»: lo celebra en su andén y se le cae con el salto del 19
+  const caida = interpolate(t, [tWow + 0.75, tWow + 1.6], [0, 1], { ...clamp, easing: (z) => z * z });
 
   const Contador: React.FC<{ x: number; nombre: string; sub: string; valor: number; color: string; activo: boolean; candado?: boolean; g: number }> = ({ x, nombre, sub, valor, color, activo, candado, g }) => (
     <div style={{ position: "absolute", left: x, width: 430, top: 236, textAlign: "center" }}>
@@ -164,10 +175,10 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
         {/* ===== gancho: título grande ===== */}
         {t < tProm + 0.4 ? (
           <div style={{ position: "absolute", left: 90, right: 120, top: 560, textAlign: "center", opacity: interpolate(t, [tProm, tProm + 0.35], [1, 0], clamp) }}>
-            <div style={{ fontFamily: F.anton, fontSize: 104, lineHeight: 1, color: BLANCO }}>LA MISMA ACCIÓN</div>
-            <div style={{ fontFamily: F.anton, fontSize: 64, lineHeight: 1.2, color: "#FDE68A", marginTop: 10 }}>1.000 $ CADA UNO · 1 ENE 2026</div>
+            <div style={{ fontFamily: F.anton, fontSize: 96, lineHeight: 1, color: BLANCO }}>ENERO → HOY</div>
+            <div style={{ fontFamily: F.anton, fontSize: 56, lineHeight: 1.2, color: "#FDE68A", marginTop: 10 }}>MISMO DÍA · MISMO PRECIO</div>
             <div style={{ display: "flex", justifyContent: "center", gap: 60, marginTop: 40 }}>
-              <span style={{ fontFamily: FG.mono, fontWeight: 800, fontSize: 80, color: ORO, opacity: entrada(t, tDos, 0.2), scale: String(1 + 0.2 * golpe(tDos)) }}>×2</span>
+              <span style={{ fontFamily: FG.mono, fontWeight: 800, fontSize: 80, color: ORO, opacity: entrada(t, tDos, 0.2), scale: String(1 + 0.2 * golpe(tDos)) }}>×2,1</span>
               <span style={{ fontFamily: FG.mono, fontWeight: 800, fontSize: 80, color: TEAL, opacity: entrada(t, tOcho, 0.2), scale: String(1 + 0.25 * golpe(tOcho)) }}>×8,5</span>
             </div>
           </div>
@@ -189,16 +200,14 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
         {/* ===== promesa: una decisión ===== */}
         {t >= tProm && t < tEle + 0.3 ? (
           <div style={{ position: "absolute", left: 90, right: 120, top: 640, textAlign: "center", opacity: interpolate(t, [tEle, tEle + 0.3], [1, 0], clamp) }}>
-            <div style={{ fontFamily: F.anton, fontSize: 130, lineHeight: 1, color: BLANCO, scale: String(entrada(t, tProm, 0.3)) }}>
-              <span style={{ color: "#FDE68A" }}>1</span> DECISIÓN
-            </div>
-            <div style={{ margin: "30px auto 0", width: interpolate(t, [tDecision - 0.2, tDecision + 0.3], [0, 700], clamp), height: 10, borderRadius: 5, background: "#FDE68A" }} />
+            <div style={{ display: "inline-block", padding: "18px 70px", borderRadius: 34, border: `8px solid ${ORO}`, background: t >= tDecision ? ORO : "#0F172A", fontFamily: F.anton, fontSize: 110, lineHeight: 1, color: t >= tDecision ? "#0F172A" : BLANCO, scale: String(entrada(t, tProm, 0.3) * (t >= tDecision && t < tDecision + 0.2 ? 0.92 : 1)), boxShadow: `0 0 50px ${ORO}88` }}>VENDER</div>
+            <div style={{ fontSize: 120, lineHeight: 1, marginTop: -10, marginLeft: 260, translate: `${interpolate(t, [tProm, tDecision], [140, 0], clamp)}px ${interpolate(t, [tProm, tDecision], [160, 0], clamp)}px` }}>👆</div>
           </div>
         ) : null}
 
         {/* ===== la gráfica ===== */}
         {enGrafica && !enCierre ? (
-          <div style={{ position: "absolute", inset: 0, opacity: entrada(t, tEle, 0.3) * (t >= tGiro ? 1 - 0.8 * kNico : 1) }}>
+          <div style={{ position: "absolute", inset: 0, opacity: entrada(t, tEle, 0.3), scale: String(zoom), transformOrigin: `${X1}px 1230px` }}>
             {/* ejes y meses */}
             <div style={{ position: "absolute", left: X0, top: 1232, width: X1 - X0, height: 4, background: "#475569" }} />
             {[["ENE", 0], ["AGO", 229], ["DIC", 357]].map(([m, d]) => (
@@ -216,6 +225,13 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
                 <div style={{ marginTop: 8, textAlign: "center", fontFamily: F.anton, fontSize: 36, color: ORO }}>VENDIÓ: 2.135 $</div>
               </div>
             ) : null}
+            {/* banderín de Leo */}
+            {leoVendido ? (
+              <div style={{ position: "absolute", left: leoPos.x - 150, top: leoPos.y - 250 + caida * 900, rotate: `${-8 + caida * 200}deg`, opacity: entrada(t, tVendio + 0.2, 0.25) * (1 - caida), padding: "6px 16px", borderRadius: 10, background: ORO, fontFamily: F.anton, fontSize: 40, color: "#0F172A", whiteSpace: "nowrap" }}>¡DOBLÉ! 🎉</div>
+            ) : null}
+            {leoVendido && t < tWow + 0.75 ? <Chispas en={tVendio + 0.2} x={leoPos.x} y={leoPos.y - 200} color={ORO} n={12} /> : null}
+            <Personaje x={leoPos.x} y={leoPos.y} escala={0.75} color={ORO} expresion={t >= tWow + 0.7 ? "sorpresa" : leoVendido ? "feliz" : "neutral"} pose={leoVendido && t < tWow + 0.7 ? "brazos-arriba" : t >= tWow + 0.7 ? "encoge" : "quieto"} mirar="der" semilla={1} />
+            <Personaje x={saraPos.x} y={saraPos.y} escala={0.75} color={TEAL} expresion={t >= tWow + 0.5 ? "feliz" : t >= tBucle ? "preocupado" : "neutral"} pose={t >= tWow + 0.5 ? "brazos-arriba" : "quieto"} mirar="der" accesorio="lazo" colorAccesorio={ORO} semilla={3} />
           </div>
         ) : null}
 
@@ -225,9 +241,9 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
             <div style={{ position: "absolute", left: 90, right: 120, top: 470, textAlign: "center", fontFamily: F.anton, fontSize: 76, color: BLANCO, scale: String(entrada(t, tDoblado, 0.25)) }}>
               YA ES <span style={{ color: GRAF.verde }}>×2</span>: ¿VENDES?
             </div>
-            <Boton x={250} y={590} w={260} txt="SÍ" color={ORO} k={entrada(t, tDoblado + 0.2, 0.3)} brilla={Math.max(0, Math.sin(t * 6)) * 0.6} pulsado={t >= tVendio && t < tVendio + 0.25} />
-            <Boton x={570} y={590} w={260} txt="NO" color={TEAL} k={entrada(t, tDoblado + 0.3, 0.3)} brilla={Math.max(0, Math.sin(t * 6 + Math.PI)) * 0.6} />
-            <div style={{ position: "absolute", left: 90, right: 120, top: 740, textAlign: "center", fontFamily: F.anton, fontSize: 54, color: "#FDE68A", opacity: entrada(t, tTu, 0.25) }}>¿TÚ TAMBIÉN? 👇</div>
+            <Boton x={210} y={590} w={300} txt="VENDER" color={ORO} k={entrada(t, tDoblado + 0.2, 0.3)} brilla={Math.max(0, Math.sin(t * 6)) * 0.6} pulsado={t >= tVendio && t < tVendio + 0.25} />
+            <Boton x={570} y={590} w={300} txt="AGUANTAR" color={TEAL} k={entrada(t, tDoblado + 0.3, 0.3)} brilla={Math.max(0, Math.sin(t * 6 + Math.PI)) * 0.6} />
+            <div style={{ position: "absolute", left: 90, right: 120, top: 740, textAlign: "center", fontFamily: F.anton, fontSize: 50, color: "#FDE68A", opacity: entrada(t, tTu, 0.25) }}>👇 ¿Y TÚ?</div>
           </div>
         ) : null}
 
@@ -235,7 +251,7 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
         {t >= tBucle - 0.1 && t < tWow + 0.9 ? (
           <div style={{ position: "absolute", inset: 0, opacity: interpolate(t, [tWow + 0.5, tWow + 0.9], [1, 0], clamp) }}>
             <Calendario x={560} y={500} t={t} arranca={tBucle + 0.4} k={entrada(t, tBucle - 0.1, 0.3)} />
-            <div style={{ position: "absolute", left: 150, top: 560, fontFamily: F.anton, fontSize: 64, lineHeight: 1.05, color: BLANCO, opacity: entrada(t, tEsto - 0.2, 0.25) }}>AL DÍA<br />SIGUIENTE…</div>
+            
           </div>
         ) : null}
 
@@ -245,7 +261,6 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
             <div style={{ position: "absolute", left: 150, top: 470, padding: "4px 22px", border: `7px solid ${GRAF.verde}`, borderRadius: 18, fontFamily: F.anton, fontSize: 60, color: GRAF.verde, rotate: "-5deg", scale: String(entrada(t, tWow + 0.6, 0.2)), background: "#04120899" }}>19 AGO: +145 % EN UN DÍA</div>
             {t >= tModerna - 0.1 ? (
               <div style={{ position: "absolute", left: 120, top: 640, width: 520, opacity: entrada(t, tModerna - 0.1, 0.25) }}>
-                <div style={{ fontFamily: F.anton, fontSize: 70, lineHeight: 1, color: BLANCO }}>MODERNA</div>
                 <div style={{ fontFamily: F.roboto, fontWeight: 900, fontSize: 30, color: "#CBD5E1", marginTop: 6 }}>N.º 1 DEL S&P 500 EN 2026</div>
                 <div style={{ fontFamily: FG.mono, fontWeight: 800, fontSize: 64, color: GRAF.verde, marginTop: 4, scale: String(entrada(t, tAnio - 0.2, 0.25)), transformOrigin: "left center" }}>+751 %</div>
               </div>
@@ -253,25 +268,31 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
           </div>
         ) : null}
 
-        {/* giro: Nico, que compró en 2021 */}
-        {t >= tGiro && !enCierre ? (
-          <div style={{ position: "absolute", inset: 0, background: `rgba(13,17,23,${0.55 * kNico})` }}>
-            <div style={{ position: "absolute", left: 130, right: 160, top: 480, padding: "20px 0", borderRadius: 28, border: `6px solid ${ROJO}`, background: "#1A0B0Bdd", textAlign: "center", translate: `0 ${(1 - kNico) * 500}px` }}>
-              <div style={{ fontFamily: F.anton, fontSize: 50, color: ROJO }}>NICO · COMPRÓ EN EL MÁXIMO</div>
-              <div style={{ fontFamily: F.roboto, fontWeight: 900, fontSize: 26, color: "#FECACA", letterSpacing: 2 }}>1.000 $ EL 9 AGO 2021</div>
-              <div style={{ fontFamily: FG.mono, fontWeight: 800, fontSize: 104, color: ROJO, scale: String(1 + 0.15 * golpe(tMitad)) }}>{miles(vNico)} $</div>
-              <div style={{ fontFamily: F.anton, fontSize: 56, color: BLANCO, opacity: entrada(t, tMitad - 0.1, 0.25) }}>−48 %</div>
-            </div>
-            <Personaje x={540} y={1210 + (1 - kNico) * 400} escala={1.0} color={ROJO} expresion="triste" pose="encoge" mirar="frente" semilla={5} />
+        {/* bucle 2: alguien asoma por la izquierda mientras Sara sube (es Nico; se le ve entero en el giro) */}
+        {t >= tWow + 1.4 && t < tGiro + 0.1 ? (
+          <div style={{ position: "absolute", inset: 0, translate: `${interpolate(t, [tWow + 1.4, tWow + 1.9], [-160, 0], clamp)}px 0` }}>
+            <Personaje x={70} y={1225} escala={0.6} color={ROJO} expresion="preocupado" mirar="der" semilla={5} />
+            <div style={{ position: "absolute", left: 30, top: 1010, fontFamily: F.anton, fontSize: 64, color: ROJO, rotate: `${Math.sin(t * 6) * 10}deg` }}>?</div>
           </div>
         ) : null}
-
-        {/* personajes montados */}
-        {enGrafica && !enCierre && t < tGiro ? (
-          <>
-            <Personaje x={leoPos.x} y={leoPos.y} escala={0.75} color={ORO} expresion={t >= tWow + 0.7 ? "sorpresa" : leoVendido ? "feliz" : "neutral"} pose={leoVendido && t < tBucle ? "brazos-arriba" : "quieto"} mirar="der" semilla={1} />
-            <Personaje x={saraPos.x} y={saraPos.y} escala={0.75} color={TEAL} expresion={t >= tWow + 0.5 ? "feliz" : t >= tBucle ? "preocupado" : "neutral"} pose={t >= tWow + 0.5 ? "brazos-arriba" : "quieto"} mirar="der" accesorio="lazo" colorAccesorio={ORO} semilla={3} />
-          </>
+        {/* giro: la cámara se aleja y aparece el pico de 2021 con Nico arriba */}
+        {t >= tGiro && !enCierre ? (
+          <div style={{ position: "absolute", inset: 0 }}>
+            <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+              <polyline points={MONTE.map(([x, y]) => `${x},${y}`).join(" ")} fill="none" stroke={ROJO} strokeWidth={9} strokeLinejoin="round" strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - pMonte} />
+              <line x1={PICO.x} y1={PICO.y} x2={X1} y2={PICO.y} stroke={ROJO} strokeWidth={4} strokeDasharray="14 12" opacity={kPico} />
+            </svg>
+            {[["2021", 200], ["2023", 450], ["2026", (XZ + X1) / 2]].map(([a, x]) => (
+              <div key={a as string} style={{ position: "absolute", left: (x as number) - 60, width: 120, top: 1244, textAlign: "center", fontFamily: FG.mono, fontWeight: 800, fontSize: 28, color: GRAF.etiqueta, opacity: zoom < 0.7 ? 1 : 0 }}>{a}</div>
+            ))}
+            <Personaje x={PICO.x} y={PICO.y - 4 + (1 - kPico) * 60} escala={0.6} color={ROJO} expresion={t >= tMitad - 0.1 ? "triste" : "preocupado"} pose={t >= tMitad - 0.1 ? "encoge" : "quieto"} mirar="der" semilla={5} />
+            <div style={{ position: "absolute", left: 560, width: 400, top: 470, textAlign: "center", opacity: kPico, translate: `0 ${(1 - kPico) * 40}px` }}>
+              <div style={{ fontFamily: F.anton, fontSize: 46, color: ROJO }}>NICO</div>
+              <div style={{ fontFamily: F.roboto, fontWeight: 900, fontSize: 24, color: "#FECACA", letterSpacing: 2 }}>1.000 $ EL 9 AGO 2021</div>
+              <div style={{ fontFamily: FG.mono, fontWeight: 800, fontSize: 84, color: ROJO, lineHeight: 1.1, scale: String(1 + 0.15 * golpe(tMitad)) }}>{miles(vNico)} $</div>
+              <div style={{ fontFamily: F.anton, fontSize: 50, color: BLANCO, opacity: entrada(t, tMitad - 0.1, 0.25) }}>−48 %</div>
+            </div>
+          </div>
         ) : null}
 
         {/* ===== cierre ===== */}
@@ -299,19 +320,21 @@ const Escenario: React.FC<{ inicios: Inicios; voz: Voz }> = ({ inicios, voz }) =
       </div>
 
       {/* efectos */}
-      <Sfx s="impacto" volumen={0.4} en={0.05} />
-      <Sfx s="pop" volumen={0.35} en={tDos} />
-      <Sfx s="ding" volumen={0.4} en={tOcho} />
-      <Sfx s="swoosh" volumen={0.3} en={tDecision} />
-      <Sfx s="pop" volumen={0.35} en={tDoblado + 0.2} />
-      <Sfx s="click" volumen={0.45} en={tVendio} />
-      <Sfx s="riser" volumen={0.3} en={tBucle + 0.2} />
-      <Sfx s="impacto" volumen={0.5} en={tWow + 0.75} />
+      <Sfx s="impacto" volumen={0.24} en={0.05} />
+      <Sfx s="pop" volumen={0.21} en={tDos} />
+      <Sfx s="ding" volumen={0.24} en={tOcho} />
+      <Sfx s="swoosh" volumen={0.18} en={tDecision} />
+      <Sfx s="pop" volumen={0.21} en={tDoblado + 0.2} />
+      <Sfx s="click" volumen={0.27} en={tVendio} />
+      <Sfx s="riser" volumen={0.18} en={tBucle + 0.2} />
+      <Sfx s="impacto" volumen={0.3} en={tWow + 0.75} />
       <Chispas en={tWow + 0.75} x={C.x} y={C.y + 40} color={GRAF.verde} n={18} />
-      <Sfx s="ding" volumen={0.4} en={tAnio} />
-      <Sfx s="swoosh" volumen={0.3} en={tGiro + 0.1} />
-      <Sfx s="impacto" volumen={0.35} en={tMitad} />
-      <Sfx s="pop" volumen={0.35} en={tCierre + 0.4} />
+      <Sfx s="ding" volumen={0.24} en={tAnio} />
+      <Sfx s="whoosh" volumen={0.27} en={tGiro + 0.05} />
+      <Sfx s="riser" volumen={0.15} en={tGiro + 0.4} />
+      <Sfx s="pop" volumen={0.18} en={tWow + 0.8} />
+      <Sfx s="impacto" volumen={0.21} en={tMitad} />
+      <Sfx s="pop" volumen={0.21} en={tCierre + 0.4} />
     </div>
   );
 };
@@ -320,5 +343,5 @@ const ESCENAS: DefEscena[] = ["hook", "promesa", "eleccion", "bucle", "wow", "gi
 
 export const W5314: React.FC<PropsVoz> = ({ voz, videoId }) =>
   voz ? (
-    <Montaje videoId={videoId} voz={voz} escenas={ESCENAS} extra={EXTRA_W5314} pista="long-day.mp3" subtitulos="caja" subY={430} fondoFijo={({ inicios }) => <Escenario inicios={inicios} voz={voz} />} />
+    <Montaje videoId={videoId} voz={voz} escenas={ESCENAS} extra={EXTRA_W5314} pista="long-day.mp3" subtitulos="caja" subY={430} nivelVoz={0.78} fondoFijo={({ inicios }) => <Escenario inicios={inicios} voz={voz} />} />
   ) : null;

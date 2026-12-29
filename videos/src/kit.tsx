@@ -704,7 +704,8 @@ export const Montaje: React.FC<{
   /** Capa continua por ENCIMA de las escenas (rótulos fijos, marcadores, comentario fijado…). */
   capa?: (ctx: { inicios: Inicios }) => React.ReactNode;
   nivelMusica?: number;
-}> = ({ videoId, voz, escenas, pista = "pad-align.wav", extra = {}, subtitulos = "karaoke", subY, fondoFijo, capa, nivelMusica }) => {
+  nivelVoz?: number; // volumen de la voz (1 = tal cual); bájalo si el vídeo pasa de -12 LUFS
+}> = ({ videoId, voz, escenas, pista = "pad-align.wav", extra = {}, subtitulos = "karaoke", subY, fondoFijo, capa, nivelMusica, nivelVoz = 1 }) => {
   const inicios = calcularInicios(voz, extra);
   return (
     <AbsoluteFill style={{ backgroundColor: COLORS.deep }}>
@@ -724,7 +725,7 @@ export const Montaje: React.FC<{
                 <SubtituloFrase palabras={ev.palabras} desde={desde} estilo={estilo} y={subY} />
               )}
               <Sequence from={desde} layout="none" name={`voz ${ev.id}`}>
-                <Audio src={staticFile(`voz/${videoId}/${ev.archivo}`)} volume={1} />
+                <Audio src={staticFile(`voz/${videoId}/${ev.archivo}`)} volume={nivelVoz} />
               </Sequence>
             </Series.Sequence>
           );
