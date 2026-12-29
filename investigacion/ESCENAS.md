@@ -7,7 +7,7 @@ Estados: `Pendiente` → `Dibujado` → `Montado`; `Repetir` si algo no convence
 
 | Vídeo | Para el día | Encargo | Estado |
 |---|---|---|---|
-| EJ-puerta (piloto) | 29 dic 2026 | Solo `e7` y `e7b` | Pendiente |
+| EJ-puerta (piloto) | 29 dic 2026 | Solo `e7` y `e7b` | Dibujado |
 
 ## Hojas de personaje
 
