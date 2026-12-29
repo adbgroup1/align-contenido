@@ -1,21 +1,24 @@
-# Parrilla de temas · lun 28 dic 2026 (Director de temas)
+# Parrilla de temas · mar 29 dic 2026 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema.
 
-*Decimoctava parrilla. Del lun 28 dic al jue 7 ene todo está programado, aprobado o en Producción (calendario de
-`EXPERIMENTOS.md`; Notion, 28 dic: W53-08, 09, 11 Aprobado; W53-10 y W53-13 Revisión manager OK). E-38 a E-42 ya los
-cogió Ideas (abajo, en «Encargados»). **Los huecos libres son del vie 8 al jue 14 ene**: es lo que tiene que llenar la
-tanda del mié 30. Todo en dólares o euros, nunca pesos.*
+*Decimonovena parrilla. Del mar 29 dic al jue 7 ene: programados W53-07 (29), W53-14 Moderna o W53-01 (30), W53-01 o W52-06
+(31) y W52-06 o nada (vie 1); del sáb 2 en adelante, **las reescrituras** de los parados del 28 dic (W52-04, W53-08, W53-09,
+W53-10, W53-11, W53-13; Notion, 29 dic: todos en `Devuelto`), según salgan, y si no hay nada bueno, el día queda vacío.
+**Los huecos libres siguen siendo del vie 8 al jue 14 ene**: los llena la tanda del mié 30. Todo en dólares o euros.*
 
 **Casillas de Alain que cubre esta semana:** fondos por dentro (E-43), analizar una empresa concreta (E-44),
-productividad (E-45) y bonos (E-46): **4 de 7**, todas «Pendiente», «A medias» o «Rehacer». **Reparto:** 4 de inversión
-(E-43, 44, 46, 47), 2 de macro y noticias (E-36, E-45) y 1 de vida con dinero (E-37). **Actualidad:** E-36 (tregua
-comercial), E-44 (Netflix presenta resultados hacia el 20 ene), E-47 (Super Bowl, 14 feb).
+productividad (E-45) y bonos (E-46): **4 de 7**. Las de ETF, P/S, EBITDA, protección y vivienda van por las reescrituras
+(no se encargan otra vez). **Reparto:** 4 de inversión (E-43, 44, 46, 47), 2 de macro y noticias (E-36, E-45) y 1 de vida
+con dinero (E-37). **Actualidad:** E-36 (tregua comercial), E-44 (resultados de Netflix hacia el 20 ene), E-47 (Super Bowl, 14 feb).
 
-**Cambios de hoy:** E-43 a E-47 nuevos. **E-33 retirado** (la entrada de Anthropic al Nasdaq-100 caduca el 10 ene y W53-09
-ya habla de IA y salidas a bolsa): su casilla pasa a E-43, sin Anthropic. E-39 (tipos) a reserva: su hueco del lun 4 lo
-ocupa W53-11 y W53-12 fue devuelto con 8,0. Investigación: solo WebSearch (extractos); el guion vuelve a comprobar cada
-cifra que use en la fuente enlazada.
+**Cambios de hoy (29 dic):** cada encargo lleva su **Prueba** (regla del 28 dic: vídeos de fuera con sus vistas, sacados con
+la API de YouTube; vistas a 29 dic). **E-4 sale de la reserva** (salidas a bolsa: los Shorts sobre debuts en bolsa no
+pasan de 1.400 vistas; sin prueba no entra) y vuelve al banco (`TEMAS.md`, T-1); entra **E-48** (palomitas, cómo gana dinero un cine; prueba 67,6 M). **E-39** y **E-7** reciben prueba y siguen en reserva.
+**Actualidad de hoy, floja:** veta A (mundo) sin nada que todo el mundo comente con lado de dinero claro y neutro; veta B
+(mercados): última semana del año, S&P 500 cerca de máximos y metales en récord ([Bloomberg Línea](https://www.bloomberglinea.com/mercados/el-sp-500-abre-estable-mientras-el-oro-la-plata-y-el-cobre-marcan-nuevos-maximos/)),
+Anthropic entra en el Nasdaq-100 (ya retirado como E-33) y petróleo por encima de 90 $ ([Valora Analitik](https://www.valoraanalitik.com/premercado-bolsas-arrancan-semana-en-positivo-asia-sube-futuros-de-wall-street-avanzan-y-petroleo-supera-los-us90/)):
+nada que pase los filtros (oro y bitcoin, ya esta semana; precios sueltos, bloqueado). No se rellena con temas flojos.
 
 ## Esta semana
 
@@ -33,6 +36,7 @@ cifra que use en la fuente enlazada.
     guion usa un ejemplo redondo **marcado como ejemplo** («un juguete de 10 dólares…»).
   - **Ángulo:** contador que cambia de unidad (H57, sin personaje): «un juguete de 10 dólares sale de China; en la aduana le ponen el 145 %: ¿quién pone
     los 14,50?». Tres sospechosos (la fábrica, la tienda, tú): el que mira apuesta y la cuenta acaba en su carrito.
+  - **Prueba:** [DW Español, «Por qué es Estados Unidos quien paga los aranceles…»](https://youtube.com/shorts/g8sChOfYxRw): **1,33 M** de vistas (mar 2025); en inglés, [Cash Gorilla, «Who Really Pays the Price?»](https://youtube.com/shorts/GndFJU8kYeY): **4,6 M** (ago 2025). Consultado con la API de YouTube el 29 dic.
   - **Mecanismo:** **el que mira elige o calcula, y se equivoca** (casi todos dicen «la fábrica china»).
   - **Cuidado legal:** política solo como hechos publicados, sin opinar de gobiernos ni personas; nada de «compra
     acciones de… por la tregua»; ninguna predicción de precios. No es «dato suelto de precios» (fórmula bloqueada): hay
@@ -52,6 +56,7 @@ cifra que use en la fuente enlazada.
   - **Ángulo:** «Este año sí voy a ahorrar», dicho por la misma persona en cinco eneros seguidos (2023 a 2027), con la
     alcancía siempre vacía; el sexto enero no promete nada: programa el ahorro y se olvida. Remate: «no te faltó fuerza
     de voluntad, te sobró la decisión de cada mes».
+  - **Prueba:** [CaixaBank, «Propósitos de Año Nuevo – Inversión»](https://youtube.com/shorts/U81YCFNuqK8): **706.000** vistas (ene 2024); [Finance With Sharan, «What’s Your New Year Resolution»](https://youtube.com/shorts/cCxX2dlVMUM): **1,08 M** (ene 2022). La pregunta vuelve cada enero.
   - **Mecanismo:** **personaje reconocible con un conflicto de dinero** en la primera frase (Alain u otro creado para esta historia;
     la que organiza, 1.853), con progreso visible (los cinco eneros).
   - **Cuidado legal:** sin bancos, apps ni cuentas con nombre; no prometer cuánto se acumula; no decir dónde invertir lo
@@ -73,6 +78,7 @@ cifra que use en la fuente enlazada.
   - **Ángulo:** abrir la caja: 100 billetes de un dólar y 500 casillas. «¿Cuántos van a las 10 más grandes? ¿2, 10 o
     37?» (si fueran iguales, serían 2). El que mira dice 2 o 10; caen 37 billetes en 10 casillas y los otros 63 se
     reparten entre 493. Remate: no es bueno ni malo, es **saber qué compraste**.
+  - **Prueba:** [Nicholas Crown, «The S&P 500 is lying to you»](https://youtube.com/shorts/TGnW2Oj0L0U): **305.000** vistas (abr 2026), sobre la concentración en pocas empresas; [Michael Merlin, «The Hidden Risk in the S&P 500…»](https://youtube.com/shorts/cA6_tJy4aEc): 26.000 (jul 2026).
   - **Mecanismo:** **el que mira elige o calcula, y se equivoca** («1.000 dólares para todos» 1.405; W52-08 «¿0,5 % o
     10.000 $?» 1.464, H75 ESCALAR), con progreso visible (los billetes cayendo).
   - **Cuidado legal:** ningún fondo, gestora ni ticker con nombre; las empresas, solo si se nombran como hecho y sin
@@ -97,6 +103,7 @@ cifra que use en la fuente enlazada.
   - **Ángulo:** dos cofres en la mesa: uno con castillos, superhéroes y naves; otro con una sola cosa, un recibo que
     llega el día 1 de cada mes. «¿Cuál vale más?». Casi todos eligen el de los castillos. Remate: «el mercado no paga
     por lo que tienes; paga por lo seguro que es lo que vas a cobrar».
+  - **Prueba:** [InvierteConPepe, «El niño que humilló a los gigantes del cine» (Netflix contra Disney)](https://youtube.com/shorts/yUXxsJcoXm0): **5,1 M** de vistas (may 2025). Ojo: es el mismo choque, otra pregunta; no se copia nada.
   - **Mecanismo:** **el que mira elige, y se equivoca**, con la **cifra gigante de algo que todos conocen** (Marvel 1.628:
     aquí, Marvel pierde). Patrón: RADAR «cifra contra cifra» y H84.
   - **Cuidado legal:** solo hechos publicados con fecha; **nunca logotipos, personajes ni imágenes de Disney o Netflix**
@@ -119,6 +126,7 @@ cifra que use en la fuente enlazada.
   - **Ángulo:** dos compañeros con la misma IA y las mismas 3 horas libres a la semana (156 al año, una cuenta que se
     ve): uno las usa para hacer más del mismo trabajo y nadie se entera; el otro aprende algo que su empresa paga
     mejor. Contador de horas lado a lado. Pregunta: «¿tus 3 horas, a dónde se van?».
+  - **Prueba:** [Marc Vidal, «¿Productividad récord pero sueldos estancados? La trampa de la IA»](https://youtube.com/shorts/eh-Wlq6NZg4): **63.000** vistas (16 nov 2026); [Economía Sin Falacias, «La IA te hace más productivo… ¿pero quién se queda con la p…»](https://youtube.com/shorts/Kl2-Gs0CHKY): 12.600 (17 dic 2026). Pregunta viva este mes.
   - **Mecanismo:** **dos personas, la misma situación, dos finales** (Ana y Pablo 1.209; dos hermanas 1.242). No es
     «concepto explicado» (bloqueado): hay personas y una decisión.
   - **Cuidado legal:** sin herramientas ni empresas de IA con nombre (conflicto de interés: el sistema funciona con
@@ -138,6 +146,7 @@ cifra que use en la fuente enlazada.
   - **Ángulo:** Alain pone dos sobres en la mesa: «presta 1.000 $ al gobierno de EE. UU. por 5 % al año, o a la empresa
     del vecino por 12 %». El que mira elige el 12 %. Se abre el sobre del año 3: la empresa no paga. Remate: «el
     interés alto no es un premio, es una advertencia».
+  - **Prueba:** [Economipedia, «¿Qué es un BONO y cómo funciona?»](https://youtube.com/shorts/leEzt9zhk1M): **141.000** vistas; [Start Again with Priya, «What are the Risks in Bonds?»](https://youtube.com/shorts/8QmSOck0aCo): **350.000**; [Mis Propias Finanzas, «¿Por qué el gobierno paga más caro?»](https://youtube.com/shorts/TpncXdKNLTQ): 5.200 (abr 2026). Prueba suficiente, no fuerte: es el encargo con menos demanda demostrada.
   - **Mecanismo:** **el que mira elige, y se equivoca** (H75 ESCALAR: «¿0,5 % o 10.000 $?» 1.464). Evita el error de
     W52-11 («Japón tardó 31 años», devuelto): nada de historia de un país; una decisión en la mesa.
   - **Cuidado legal:** ni «compra bonos del Tesoro» ni «son seguros»: «el riesgo es menor, no cero»; ningún fondo ni
@@ -157,6 +166,7 @@ cifra que use en la fuente enlazada.
     **Ejemplo hipotético** (p. ej., «una bebida que deja 0,50 $»).
   - **Ángulo:** contador que cambia de unidad: «10 millones por 30 segundos. Si cada lata te deja 50 centavos, ¿cuántas latas tienes que
     vender?». El que mira apuesta; el contador sube hasta **20 millones de latas**. Giro: y eso, solo para quedar igual.
+  - **Prueba:** [Creating Wealth, «This Amazon Commercial Costs $20 Million Plus»](https://youtube.com/shorts/ehkPgPRxbxU): **436.000** vistas (mar 2026, tras el Super Bowl); [The Verge, Super Bowl ad 2015](https://youtube.com/shorts/NKeOJ5Y4Zk4): 123.000.
   - **Mecanismo:** **cifra gigante de algo que todos conocen** contra otra que la hace parecer una locura + **el que
     mira calcula** (H57, 1.572 · 1.405 · 1.310; como mucho 2 en 7 días).
   - **Cuidado legal:** ninguna marca, equipo, liga ni logotipo (ni el de la NFL ni el de la cadena: «el partido más visto
@@ -167,14 +177,20 @@ cifra que use en la fuente enlazada.
   a reserva el 28 dic. W53-12 fue **devuelto con 8,0** (cartera). Si un hueco del 8 al 14 queda libre, se rehace con
   el euríbor de enero en euros y una sola moneda (datos y cuidado legal, en `historico/PARRILLA-hasta-26-dic.md` y en
   la parrilla del 27 dic, en git).
+  - **Prueba:** [Héctor Chamizo, «El BCE cambia el rumbo y revoluciona las hipotecas»](https://youtube.com/shorts/BAx3KcewO5c): **227.000** vistas (sep 2026).
 - **E-7 · La FIFA ingresó 15.000 millones con el Mundial 2026: el que más ganó no jugó** · `P3` · inversión: no · caduca: no
   - Ingresos ≈ 15.000 M$ frente a 11.000 M$ previstos; campeón, 50 M$ ([Ámbito, 29 oct 2026](https://www.ambito.com/fifa-multiplico-cinco-la-recaudacion-entradas-del-mundial-2026-us5100-millones-y-un-negocio-record-us15000-millones-n6339245)).
     Mecanismo: cifra gigante contra otra que la hace parecer una locura (300 veces el premio del campeón). Sin escudos,
     jugadores ni logotipos. No en la misma semana que E-47.
-- **E-4 · La empresa de robots que subió 460 % el primer día: qué pasa después de salir a bolsa** · `P1` · inversión: sí · caduca: no
-  - Unitree, debut en Shanghái en agosto de 2026: +460 % al cierre, demanda 8.000 veces la oferta, 904 M$ recaudados
-    ([Euronews, 19 ago 2026](https://es.euronews.com/2026/08/19/los-robots-bailarines-y-patinadores-de-unitree-debutan-en-bolsa-con-una-subida-del-600)).
-    Mecanismo: elegir («¿entrarías el primer día?»). Lejos de W53-09 (salidas a bolsa, dom 3).
+  - **Prueba:** [Makeshift Project, «How Much Money Do Teams Actually Earn At The World Cup?»](https://youtube.com/shorts/4eE8RHQMCr8): **7,1 M** de vistas (jun 2026).
+- **E-48 · Tu entrada de cine casi no le deja nada al cine: ¿de qué vive entonces?** · `P3` · inversión: sí (cómo gana dinero un negocio; casilla que funciona) · caduca: no · nuevo el 29 dic
+  - **Por qué ahora:** no caduca; vale para cualquier estreno grande de enero. No en la semana de E-44 ni pegado a otro vídeo de cine (W52-16).
+  - **Puente al dinero:** un negocio puede vender una cosa casi a pérdida para venderte otra con mucho margen; mirar **dónde está el margen** es la primera pregunta para entender cualquier empresa.
+  - **Dato:** en 2018, el 62 % de los ingresos de AMC venía de las entradas y el 31 % de comida y bebida, pero se quedaba ≈ **84 %** de lo de comida contra **menos del 50 %** de las entradas ([Business Insider](https://businessinsider.nl/movie-theaters-sneaky-ways-spend-more-money-amc-regal-2019-8)); ≈ 80 centavos de cada dólar de comida, según un análisis de 2025 ([FourWeekMBA](https://fourweekmba.com/how-much-of-a-movie-ticket-goes-to-the-cinema/)). El guion comprueba en la fuente; cifras con año.
+  - **Ángulo:** dos cajas en el mostrador: la taquilla y la máquina de palomitas. «¿Cuál de las dos paga el sueldo del cine?». El que mira apuesta por la entrada; la caja de las palomitas se llena de billetes.
+  - **Prueba:** [Addie Bowley, «Are Movie Theaters a Scam?»](https://youtube.com/shorts/kkcU_auUmFI): **67,6 M** de vistas (feb 2025); [Numeronauta, «¿Por qué las palomitas del cine cuestan más que el boleto?»](https://youtube.com/shorts/O0IDiAYupOE): **122.000** (nov 2026).
+  - **Mecanismo:** **el que mira elige, y se equivoca**.
+  - **Cuidado legal:** ninguna cadena de cines con logotipo ni imagen; AMC solo como cifra publicada con fecha y fuente; nada de «es un robo»; sin películas ni personajes con copyright.
 
 ## Saturados (no encargar salvo ESCALAR)
 *28 dic, ventana de los 15 que salen del 25 dic al 7 ene (W53-02, W52-07, W52-16, W53-03, W53-07, W53-01, W52-06, W52-04,
@@ -210,4 +226,4 @@ W53-05, W53-09, W53-11, W53-10, W53-13, W53-08 y W52-14):*
 - E-X · Marvel por 4.000 M$ · **W52-13** (Publicado, 1.626) · 21 dic
 - E-17 · La comisión del 0,5 % · **W52-08** (Programado) · 20 dic
 - E-25 · Los doce días de Navidad · **W52-09** (Programado) · 20 dic
-- **Retirados:** E-34 (salario mínimo de un país, 26 dic) · E-35 (oro y bitcoin, 27 dic: mismo asunto que W52-04 y W53-01 esa semana) · E-33 (fondos con Anthropic, 28 dic: caduca el 10 ene; su casilla pasa a E-43).
+- **Retirados:** E-34 (salario mínimo de un país, 26 dic) · E-35 (oro y bitcoin, 27 dic: mismo asunto que W52-04 y W53-01 esa semana) · E-33 (fondos con Anthropic, 28 dic: caduca el 10 ene; su casilla pasa a E-43) · E-4 (salida a bolsa de robots, 29 dic: sin prueba; al banco, T-1).
