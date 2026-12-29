@@ -101,7 +101,7 @@ gasta en una vuelta más, no en otro vídeo.
      No renderices el vídeo entero hasta que la tira te guste.
    - Efectos de sonido donde pasa algo (tabla de `KIT.md`), sin saturar.
 5. **Música:** elige en `videos/public/musica/LICENCIAS.md` la pista que pegue con el tono del vídeo y
-   pásala a `Montaje` con `pista=`. No uses dos veces seguidas la misma pista en la semana.
+   ponla en `efectos` con `<Son f="…" vol={…} dur={…} />`, como hace `EJ-herencia` (`mezclar.sh` la baja cuando habla la voz). No uses dos veces seguidas la misma pista en la semana.
 6. **Respeta el guion:** voz, cifras, pistas, A y B. El gancho se ve y se oye en el fotograma 0. No inventes cifras.
 7. **Comprueba el código:** `cd videos && npx tsc --noEmit && node scripts/control.mjs <ID>` (ahora revisa también el
    texto en pantalla).
