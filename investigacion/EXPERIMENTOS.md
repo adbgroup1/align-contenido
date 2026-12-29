@@ -2,7 +2,7 @@
 
 *Lo leen todos los agentes antes de decidir. Arriba, lo más reciente. Limpiado el 26 dic 2026: todo lo anterior está, íntegro,
 en `investigacion/historico/EXPERIMENTOS-hasta-26-dic.md` (consúltalo solo si buscas una hipótesis vieja). **La numeración
-sigue en H103.***
+sigue en H105.***
 
 **Quién escribe qué:** Investigación, Ideas y el manager abren hipótesis · Producción y Decisiones apuntan qué publicación
 prueba cada una · **Resultados** mide y es el único que mueve a ESCALAR o MATAR, con cifras.
