@@ -18,7 +18,7 @@
   },
   {
    "id": "asesor",
-   "texto": "[calm] Por la mañana llevas el cuaderno al asesor. Lleva años pidiéndole a Rosa que lo cuente todo."
+   "texto": "[calm] Por la mañana llevas el cuaderno de Rosa, tu jefa, al asesor. Lleva años pidiéndole que lo cuente todo."
   },
   {
    "id": "antes",
@@ -26,7 +26,7 @@
   },
   {
    "id": "banco",
-   "texto": "[curious] Y empieza a quitar. La cuota del banco: fuera."
+   "texto": "[curious] Empieza a quitar. El banco: fuera."
   },
   {
    "id": "maquina",
@@ -50,11 +50,11 @@
   },
   {
    "id": "verguenza",
-   "texto": "[quiet] No te escondía el sótano para engañarte. Le daba vergüenza."
+   "texto": "[quiet] El sótano no era una trampa. Era vergüenza."
   },
   {
    "id": "cuentas",
-   "texto": "[amused] Se lo cuentas a Leo."
+   "texto": "[amused] Se lo cuentas a Leo, el cocinero."
   },
   {
    "id": "leo",
@@ -63,7 +63,7 @@
   },
   {
    "id": "eliges",
-   "texto": "[curious] ¿Qué haces? La A: firmas, y te compras un trabajo con deuda. O la B: no firmas, y la cafetería de toda la vida cierra."
+   "texto": "[curious] ¿Qué haces? La A: firmas, y te compras un trabajo con deuda. O la B: no firmas, y la cafetería cierra."
   },
   {
    "id": "sigue",
