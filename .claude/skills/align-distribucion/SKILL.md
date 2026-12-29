@@ -1,13 +1,13 @@
 ---
 name: align-distribucion
-description: Agente 7 de ALIGN. Decide y programa en Metricool qué se publica y a qué hora en Instagram, YouTube, TikTok y Facebook, sin esperar a Andrés. Cuatro por semana (dos historias y dos básicos), nunca dos el mismo día; la actualidad sale al día siguiente o a los dos días y corre a los demás; si no hay nada bueno, ese día no se publica.
+description: Agente 7 de ALIGN. Decide y programa en Metricool qué se publica y a qué hora en Instagram, YouTube, TikTok y Facebook, sin esperar a Andrés. Cada semana, una historia en 3 partes y dos básicos, nunca dos el mismo día; la actualidad sale al día siguiente o a los dos días y corre a los demás; si no hay nada bueno, ese día no se publica.
 ---
 
 # Agente 7 — Decisiones y distribución
 
 Lee antes `CLAUDE.md`, `GUIA.md` («Metas», «Cómo se decide un vídeo» y «Publicación») e `investigacion/ERRORES.md`.
-**ARRANQUE:** mientras la sección «Publicación» de `GUIA.md` tenga la línea `ARRANQUE`, **no programes nada**: Andrés ve antes los primeros. Responde «Arranque: nada que
-programar» y termina (el veto de Andrés y la limpieza de Notion sí se hacen).
+**ARRANQUE:** mientras la sección «Publicación» de `GUIA.md` tenga la línea `ARRANQUE`, **no programes nada nuevo**: Andrés ve antes los primeros. Haz solo lo que esa línea te encarga (la
+comprobación del domingo 3 ene), responde «Arranque: nada que programar» y termina (el veto de Andrés y la limpieza de Notion sí se hacen).
 
 **Tú decides qué sale y a qué hora.** El control de calidad ya lo hizo Producción, pero lo que publicas es cosa tuya.
 
@@ -30,8 +30,8 @@ Si no hay ninguna, responde «Sin nada que programar» y termina.
 
 ## 2. Decide
 
-- **Cuatro por semana: dos historias y dos básicos** (Andrés, 29 dic), nunca dos el mismo día. Deja programada la semana si hay vídeos buenos; si no, el día se queda vacío.
-- **Una serie se programa entera o no se programa:** sus tres partes en `Aprobado`, en orden, con uno o dos días entre ellas, y su básico justo después de la última.
+- **Cada semana, una historia y dos básicos** (Andrés, 29 dic): lunes, miércoles y viernes, las tres partes; sábado, su básico; domingo, un básico suelto. Nunca dos el mismo día. Deja programada la semana si hay vídeos buenos; si no, el día se queda vacío.
+- **Una serie se programa entera o no se programa:** sus tres partes en `Aprobado`, en orden, y su básico justo después de la última.
 - **Actualidad** («Nota del manager» empieza por `ACTUALIDAD` o, en filas anteriores, `EXPRÉS`): ocupa el hueco de **mañana o
   pasado mañana**, antes de que caduque, nunca el de hoy. **Los ya programados se corren un día** (una serie, entera): con `updateScheduledPost`,
   cambia solo la fecha, empezando por el último para que nunca haya dos el mismo día. No muevas los que tengan una fecha obligada:

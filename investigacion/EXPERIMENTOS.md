@@ -57,7 +57,11 @@ Sin DESPEGA. 3 de 10 llegaban a 1.000; mediana 177; YouTube 1.051 (−13 %). W53
 | Mié 30 | **Se monta** W01-02 «La herencia», parte 2 (sin publicar; dirección en `semanas/2027-W01/guiones.md`) | H105 | Guion hecho; ChatGPT dibuja la noche del 29 |
 | Jue 31 | **Se monta** W01-03 «La herencia», parte 3 (sin publicar) | H105 | Guion hecho; dibujo, noche del 30 |
 | Vie 1 | **Se monta** W01-04 «Qué hacer si te caen 50.000 €», básico (sin publicar) | H106 | Guion hecho; dibujo, noche del 31 |
-| Después | Se publican W01-01 (parte 1), 02, 03 y 04, con uno o dos días entre ellos, **cuando Andrés diga «publicad»** | H105 + H106 | `GUIA.md`, «Publicación», ARRANQUE |
+| **Lun 4** | **Sale W01-01 «La herencia», parte 1** (programado, 20:30 de España) | H105 | Aprobado por Andrés el 29 dic. Domingo 3, 21:00: si faltan las partes 2 o 3, se pasa al lunes siguiente |
+| Mié 6 · Vie 8 | W01-02 y W01-03 | H105 | Cuando Andrés las vea y dé el sí |
+| Sáb 9 | W01-04, el básico de «La herencia» | H106 | Cuando Andrés lo vea y dé el sí |
+| Dom 10 | Un básico suelto (lo escribe la Semana el dom 3) | H106 | Solo si es bueno |
+| Lun 11 en adelante | La serie siguiente (la escribe la Semana el mié 30) | H105 | |
 
 **Parados el 29 dic por orden de Andrés** (borrador en Metricool, `Devuelto` en Notion; **no se reactivan ni se programan**): W53-07 cajas, W53-01 pizzas, W52-06 panaderías
 y W53-14 Moderna. Son del estilo antiguo. Tampoco sale ningún otro vídeo hecho antes del 29 dic.

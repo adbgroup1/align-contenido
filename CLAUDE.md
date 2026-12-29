@@ -9,7 +9,7 @@ desaparece al terminar.
   de 22 a 40 años, en español neutro y en dólares o euros.
 - **Metas (Andrés, 26 dic 2026):** ninguna historia por debajo de **1.000 vistas en Instagram**, seguir creciendo en **YouTube** y
   tener activos **TikTok** y **Facebook**.
-- **Dos tipos de vídeo (Andrés, 29 dic): historias en 3 partes y básicos con Alain, 4 por semana** (`GUIA.md`, «La idea de la cuenta»), en Instagram (@align_finanzas), YouTube (@ALIGNbyADB), TikTok (@align_finance) y Facebook
+- **Dos tipos de vídeo (Andrés, 29 dic): cada semana, una historia en 3 partes y dos básicos con Alain** (`GUIA.md`, «La idea de la cuenta»), en Instagram (@align_finanzas), YouTube (@ALIGNbyADB), TikTok (@align_finance) y Facebook
   (página «ALIGN by ADB»).
 - **Los agentes deciden todo;** Andrés no aprueba vídeos. **Es nuestro proyecto de vida: mucho más amor a cada vídeo** (Andrés, 29 dic; `GUIA.md`, primera sección).
 - **`GUIA.md` es la única guía y se lee entera** antes de trabajar, junto con **`investigacion/ERRORES.md`**. Si una skill o un

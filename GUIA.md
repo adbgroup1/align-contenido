@@ -11,7 +11,7 @@ todos los agentes que **es su proyecto de vida** y que debemos **perfeccionar la
 - **No rellenamos un calendario: contamos historias.** Cada agente trabaja como si este vídeo fuera el único por el que le van a recordar.
 - **«Cumple» no es suficiente.** Antes de entregar, pregúntate: ¿se lo enseñaría orgulloso a Andrés diciendo «esto es lo mejor que sé hacer»? Si dudas, sigue.
 - **Una vuelta más, siempre:** cuando creas que está, busca lo más flojo y mejóralo. Una frase, un gesto, un silencio, un sonido.
-- **Menos y mejor:** cuatro vídeos muy buenos a la semana valen más que siete. Un día vacío no es un fallo; un vídeo flojo, sí.
+- **Menos y mejor:** una historia y dos básicos muy buenos a la semana valen más que un vídeo diario. Un día vacío no es un fallo; un vídeo flojo, sí.
 - **El modelo es `EJ-herencia`** («La herencia», parte 1; `media/pruebas/EJ-herencia.mp4`). Andrés, 29 dic: «me gusta este formato, le veo futuro». Míralo antes
   de escribir, dibujar o montar. Es el suelo, no el techo.
 
@@ -237,12 +237,13 @@ Tablero: **`investigacion/EXPERIMENTOS.md`**.
 
 ## Publicación
 
-- **Cuatro vídeos por semana: dos historias y dos básicos** (Andrés, 29 dic). Nunca dos el mismo día. Las partes de una serie salen con uno o dos días entre ellas, en
-  orden, y su básico justo después de la última.
+- **Cada semana, una historia entera (3 partes) y dos básicos** (Andrés, 29 dic): cinco vídeos como mucho, nunca dos el mismo día. De partida: **lunes, miércoles y viernes,
+  las tres partes; sábado, el básico que contesta la historia; domingo, un básico suelto.** Es una medida aproximada: si el segundo básico no es bueno, no sale.
 - **Una serie no empieza a publicarse hasta que sus tres partes están montadas y revisadas.**
 - **Nada hecho antes del 29 dic se publica ni se produce,** aunque en Notion ponga «Aprobado». **Si no hay nada bueno, ese día no se publica nada.**
-- **ARRANQUE (hasta que Andrés diga «publicad»):** ve él los primeros. Producción deja «La herencia» y su básico (W01-01 a W01-04) en `Renderizado`, no en `Aprobado`, y
-  Decisiones no programa nada.
+- **ARRANQUE:** la parte 1 de «La herencia» (W01-01) ya la aprobó Andrés («me gusta, publícalo cuando quieras», 29 dic) y está programada el lunes 4 ene. **El resto lo ve él antes:**
+  Producción lo deja en `Renderizado`, no en `Aprobado`, y Decisiones no lo programa hasta que él dé el sí y se quite esta línea.
+  **Domingo 3 ene, 21:00:** si W01-02 y W01-03 no están montadas y sin fallos, Decisiones pasa W01-01 al lunes siguiente (solo la fecha) y avisa a Andrés con un correo.
 - **Hora:** de partida, 13:30 de Ciudad de México (20:30 de España). La hora es un experimento. `America/Mexico_City`.
 - **Instagram @align_finanzas:** los reels salen solo en la pestaña Reels; nunca Trial Reel. Carruseles, solo aquí.
   - **Los que van muy bien se añaden después a la cuadrícula** (Andrés, 26 dic): **1.500 vistas o más**, en neutro y sin

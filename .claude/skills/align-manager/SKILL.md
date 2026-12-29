@@ -29,7 +29,7 @@ respuesta vale para cualquier vídeo, no pasa. `Devuelto` directo si:
 - le falta `LE PASA A`, o lo que dice no le pasa a nadie;
 - le falta `SE LO MANDA A`, o la frase no se la escribiría nadie a un amigo;
 - se sale de la duración de su tipo (historia, 55–70 s; básico, 30–50 s);
-- es una parte suelta: la serie se entrega entera, con su básico;
+- es una parte suelta: la serie se entrega entera, con su básico (un básico suelto sí puede ir solo);
 - queda una pista sin resolver, o la A o la B es claramente la buena;
 - le falta la `APUESTA`, o su `patron` no es un vídeo nuestro de 1.000 o más ni un patrón repetido del RADAR;
 - usa una fórmula bloqueada de `investigacion/ERRORES.md`;
@@ -54,7 +54,7 @@ la vieras en tres días, y luego cada parte sola.** **Si dudas, es «no».** No 
 
 - Pasan a `Revisión manager OK`, con la hipótesis y el porqué en «Nota del manager», que empieza por `REVISIÓN 29 DIC: sin fallos`
   (así se sabe que pasó por estas reglas). Con un «no» en una parte, no pasa ninguna.
-- **Una fecha para cada una** en `EXPERIMENTOS.md`: 4 por semana, las partes con uno o dos días entre ellas y el básico justo después de la última.
+- **Una fecha para cada una** en `EXPERIMENTOS.md`: lunes, miércoles y viernes, las tres partes; sábado, su básico; domingo, el básico suelto.
 - Los demás, `Devuelto` (con lo que les falta) o `Descartado`.
 - `semanas/<semana>/manager.md` con la revisión de cada guion. Commit y push.
 
@@ -68,7 +68,7 @@ Cuenta los **días de publicación cubiertos**: días desde hoy con algo ya prog
 - **Ningún vídeo cubierto en los próximos 4 días:** no es cosa de Andrés: arréglalo tú, sin pedir relleno (un día vacío es mejor que un vídeo flojo). Los borradores de Metricool no cuentan. Si hay guiones en `Revisión manager OK`,
   lanza tú la producción dejando un mensaje en `buzon/` para Producción; si no hay guiones, pide a la Semana una
   tanda extra por el buzón. Solo si el freno es Metricool (límite del plan), va a «Necesito de ti:».
-- **Durante el ARRANQUE** (`GUIA.md`, «Publicación») no hay nada programado a propósito: no lo cuentes como atasco ni como error.
+- **Durante el ARRANQUE** (`GUIA.md`, «Publicación») solo está programado W01-01 (4 ene), a propósito: no lo cuentes como atasco ni como error.
 
 ### Qué entra en «Necesito de ti:»
 
@@ -146,7 +146,7 @@ bien**. Va aparte de «Necesito de ti:» y se hace después del parte, en la mis
 - **Semana**, miércoles y domingo a las 11:00: commits `ideas:`, `hooks:`, `guion:` y `manager:`. **Corre después que
   tú:** en el informe de esos días va como «toca hoy a las 11:00», no como «no corrió».
 - **Producción**, cada día a las 13:00, y la de **actualidad**, a las 17:00: commits `produccion:` solo si había guiones.
-- **Decisiones**, cada día a las 21:00: lo aprobado, programado (4 por semana como mucho). Un día vacío no es un fallo; en el ARRANQUE no programa nada.
+- **Decisiones**, cada día a las 21:00: lo aprobado, programado (una historia y dos básicos por semana). Un día vacío no es un fallo; en el ARRANQUE no programa nada nuevo.
 
 Para lo que corre después de las 10:45 (Investigación de tarde, Producción, actualidad, Decisiones), mira **ayer**, no hoy.
 Si falta el rastro de un agente que tocaba, ponlo como **«no corrió o no dejó rastro»**. No digas «falló» sin

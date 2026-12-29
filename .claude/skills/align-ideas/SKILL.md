@@ -21,7 +21,7 @@ fuera y en casa.
 
 ## Qué produces
 
-**3 propuestas** en `semanas/<semana>/ideas.md` (si ya existe, debajo, con el título «Tanda N»). Cada propuesta es **una serie de 3 partes y su básico**. Lleva:
+**El domingo toca un básico suelto:** 3 propuestas de básico, sin serie, con su casilla, su dato y qué se puede hacer hoy. **El miércoles, 3 propuestas** de serie en `semanas/<semana>/ideas.md` (si ya existe, debajo, con el título «Tanda N»). Cada propuesta es **una serie de 3 partes y su básico**. Lleva:
 
 - **ENCARGO** y **casilla** de la lista de Alain que cubre el básico.
 - **LA OFERTA Y LA CONDICIÓN**, en una frase y en segunda persona («Heredas cincuenta mil euros, pero no puedes contárselo a nadie»). Se entiende sin sonido y obliga a
