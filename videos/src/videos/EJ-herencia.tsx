@@ -738,16 +738,17 @@ const Capas: React.FC<{ voz: Voz; t: number; fin: number }> = ({ voz, t, fin }) 
   );
 };
 
-const Sonido: React.FC<{ voz: Voz; videoId: string }> = ({ voz, videoId }) => {
+const Sonido: React.FC<{ voz: Voz; videoId: string; pista: "todo" | "voz" | "fondo" }> = ({ voz, videoId, pista }) => {
   const T = tiempos(voz);
   const h = T.w("hook", "cincuenta") - 0.15;
   const S = "herencia/";
   const tm = T.s("movil");
   return (
     <>
-      {voz.escenas.map((e) => (
+      {(pista === "fondo" ? [] : voz.escenas).map((e) => (
         <Sequence key={e.id} from={T.ini[e.id].voz} layout="none"><Audio src={staticFile(`voz/${videoId}/${e.archivo}`)} volume={0.95} /></Sequence>
       ))}
+      {pista === "voz" ? null : <>
       <Audio src={staticFile(`sfx/${S}tension.mp3`)} volume={0.55} />
       <Son f="lluvia.wav" vol={0.14} dur={T.f("contaron")} />
       {[0, 0.17, 0.34, 0.5, 0.66].map((d) => <Son key={d} f={`${S}fajo.wav`} en={h + d + 0.13} vol={0.55} dur={1} />)}
@@ -767,6 +768,7 @@ const Sonido: React.FC<{ voz: Voz; videoId: string }> = ({ voz, videoId }) => {
       <Son f="extra/bombo.wav" en={T.w("eliges", "la") - 0.1} vol={0.3} />
       <Son f="extra/bombo.wav" en={T.w("eliges", "la", 1) - 0.1} vol={0.3} />
       <Son f="toc-toc.wav" en={T.s("sigue") + 1.05} vol={0.9} />
+      </>}
     </>
   );
 };
@@ -781,8 +783,8 @@ const usarFuentes = () => {
 };
 const GL = { antialias: true, preserveDrawingBuffer: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.15 } as const;
 
-/** `parte`: «todo» (normal), «imagen» (sin sonido) o «sonido» (solo audio, para juntarlo en la nube con la imagen del Mac). */
-export const EJHerencia: React.FC<PropsVoz & { parte?: "todo" | "imagen" | "sonido"; posado?: boolean }> = ({ voz, videoId, parte = "todo", posado }) => {
+/** `parte`: «todo» (normal), «imagen» (sin sonido) o «voz» y «fondo» (solo esa pista de audio, para mezclarlas aparte). */
+export const EJHerencia: React.FC<PropsVoz & { parte?: "todo" | "imagen" | "voz" | "fondo"; posado?: boolean }> = ({ voz, videoId, parte = "todo", posado }) => {
   const frame = useCurrentFrame();
   const { width, height, durationInFrames, fps } = useVideoConfig();
   const ok = usarFuentes();
@@ -790,7 +792,7 @@ export const EJHerencia: React.FC<PropsVoz & { parte?: "todo" | "imagen" | "soni
   const t = frame / fps, fin = durationInFrames / fps;
   return (
     <AbsoluteFill style={{ background: "#05070D" }}>
-      {parte !== "sonido" && ok ? (
+      {(parte === "todo" || parte === "imagen") && ok ? (
         <>
           <ThreeCanvas width={width} height={height} shadows="soft" gl={GL}>
             <Mundo voz={voz} t={t} fin={fin} posado={posado} />
@@ -798,7 +800,7 @@ export const EJHerencia: React.FC<PropsVoz & { parte?: "todo" | "imagen" | "soni
           {posado ? null : <Capas voz={voz} t={t} fin={fin} />}
         </>
       ) : null}
-      {parte !== "imagen" && !posado ? <Sonido voz={voz} videoId={videoId} /> : null}
+      {parte !== "imagen" && !posado ? <Sonido voz={voz} videoId={videoId} pista={parte} /> : null}
     </AbsoluteFill>
   );
 };
