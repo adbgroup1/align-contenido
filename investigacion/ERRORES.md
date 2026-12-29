@@ -4,7 +4,7 @@
 Creado el 26 dic 2026. Andrés: «no puede ser que la gran mayoría de los vídeos no pasen de 150 vistas… que no sean
 todo el rato los mismos errores».*
 
-**La meta (Andrés, 26 dic): ningún vídeo por debajo de 1.000 vistas en Instagram.** Hoy (28 dic): 3 de los 10 últimos reels llegan; 6 de 10 no pasan de 250 (mediana 177).
+**La meta (Andrés, 26 dic): ningún vídeo por debajo de 1.000 vistas en Instagram.** Hoy (29 dic): 3 de los 10 últimos reels llegan; 6 de 10 no pasan de 250 (mediana 177).
 
 ## La regla
 
@@ -50,4 +50,6 @@ se vea reflejado.
 - 27 dic · W52-15 exprés jitomate · 179 a 7 d · dato suelto de inflación de un país (INEGI) · causa: precio de un solo país, sin personaje; en un exprés no hubo tiempo de buscar contraste · cambio: bloqueada ya; los exprés de precios de un país no se publican.
 - **Corto, 27 dic:** W52-14 canción de 1994 · 730 · cifra grande sin contraste ni elección; tema repetido fuera (22 canales, mediana ~1 mil). Se repite una vez con otro activo y la cifra contra un sueldo.
 - 28 dic · W53-02 «YouTube 1.650 M» (H84 var. 1) · 169 a 1,6 d en IG (YouTube 922, TikTok 75, Facebook 182) · cifra de ingresos de una empresa famosa sin contraste ni elección · causa: «¿lo habrías pagado en 2006?» no cambia nada para el que mira, y el CTA «mándaselo» dio 0 compartidos; Marvel con la misma estructura llegó a 1.635 porque contraponía 4.000 M con una película en un fin de semana (locura visible) · cambio: un solo flojo (se puede reintentar una vez con contraste de verdad); la H84 no se repite con cifra de ingresos sola.
-- 28 dic · **Vigilados, se confirman a 48 h:** W52-07 «La bolsa cae 12 %. ¿Vendes?» (143 a 0,6 d, 0,6× de W52-08 a su edad) y W52-16 exprés Vengadores/ticket (69 a 0,4 d, 0,45× de W53-02). Si cualquiera queda <250 a 48 h, se apunta aquí. Dos flojos de «cifra de empresa sin elección» (W53-02 + el siguiente) = bloqueada 30 días.
+- 29 dic · W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain + liebre y tortuga) · **161 a 1,6 d** (plano desde ayer: 143; TikTok 76, Facebook 215; 0 compartidos) · mercado cae, «¿vendes?», con personajes de serie · causa: hay elección pero no hay persona ni cifra del que mira («mira lo que pasó el jueves»), y la liebre y la tortuga son personajes de serie que hay que conocer de antes (ya prohibidos el 28 dic) · cambio: un solo flojo, se puede reintentar una vez con persona creada para esa historia y su cifra (W53-14 Moderna es el reintento: vigilar).
+- 29 dic · **Corto en marcha:** W52-16 exprés Vengadores (ticket A/B/C) · **499 a 1,4 d** (ayer 69 a 0,4 d: mi lectura «rumbo a flojo» fue errónea; no es flojo) · qué le faltó para 1.000: abre con la cifra de taquilla y no con una persona, y la respuesta («casi todos dicen 9») llega al segundo 5; se confirma a 48 h.
+- 29 dic · **Vigilado, se confirma a 48 h (mañana):** W53-03 Ponzi (Alain, Día de los Inocentes) · **38 a 0,6 d, alcance 29** en Instagram (TikTok 263, Facebook 205): Instagram casi no lo reparte. Si queda <250 se apunta aquí con su causa; «Mándaselo a quien ya le han ofrecido una de estas» otra vez 0 compartidos. No hay segundo flojo de «cifra de empresa sin elección» (W53-02 es el único): no se bloquea.
