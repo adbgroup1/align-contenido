@@ -22,8 +22,10 @@ for (const e of escenas) {
   let hueco = 0, colgada = false;
   cola.forEach((v) => { if (callado(v)) hueco++; else if (fuerte(v) && hueco >= 6) colgada = true; });
   const arranque = db.slice(3, 6).every(fuerte);
-  if (colgada || arranque) fallos++;
-  console.log(`${colgada || arranque ? "✗" : "✓"} ${e.id}: entra a ${Math.round(db[3] - habla)} dB, sale a ${Math.round(db.at(-8) - habla)} dB${colgada ? " · SÍLABA COLGADA AL FINAL" : ""}${arranque ? " · ARRANCA YA EMPEZADA" : ""}`);
+  const cortada = Math.max(...db.slice(-4)) > habla - 24; // aún suena fuerte cuando se acaba el archivo
+  const mal = colgada || arranque || cortada;
+  if (mal) fallos++;
+  console.log(`${mal ? "✗" : "✓"} ${e.id}: entra a ${Math.round(db[3] - habla)} dB, sale a ${Math.round(db.at(-8) - habla)} dB${colgada ? " · SÍLABA COLGADA AL FINAL" : ""}${arranque ? " · ARRANCA YA EMPEZADA" : ""}${cortada ? " · ACABA CORTADA" : ""}`);
 }
 console.log(fallos ? `${fallos} escena(s) con cortes` : "Sin cortes");
 process.exit(fallos ? 1 : 0);

@@ -214,7 +214,7 @@ const ffmpeg = (args) => {
 const SUENA = /^\s*(\[[^\]]*\]\s*)*\[[^\]]*(laugh|chuckl|giggl|sigh|gasp|scoff|exhal|inhal|snort|clear)/i;
 
 // Graba seguidas las escenas de un rol y las corta. Devuelve { índice de escena → { palabras, modelo } } o lanza un error.
-const grabarTirada = async (rol, indices) => {
+const unaTirada = async (rol, indices) => {
   const textos = indices.map((i) => guion.escenas[i].texto.trim());
   const personaje = guion.escenas[indices[0]].personaje ?? "narrador";
   if (!/\[[^\]]+\]/.test(textos.join(" "))) console.warn(`«${rol}» sin etiquetas de actuación: sonará más plano. Pon una cuando cambie la emoción.`);
@@ -222,7 +222,7 @@ const grabarTirada = async (rol, indices) => {
   let modelo;
   for (const m of modelosDe(personaje)) {
     try {
-      r = await elevenlabs(textos.join(" "), "", "", vozDe(personaje), m, ajustesDe(personaje));
+      r = await elevenlabs(textos.join("\n\n"), "", "", vozDe(personaje), m, ajustesDe(personaje));
       modelo = m;
       break;
     } catch (err) {
@@ -243,21 +243,54 @@ const grabarTirada = async (rol, indices) => {
   const { pcm, hz } = leerWav(readFileSync(plano));
   const db = niveles(pcm, hz);
   const cortes = [0];
+  const pegadas = [];
   for (let k = 1; k < grupos.length; k++) {
     const { corte, silencio } = buscarCorte(db, grupos[k - 1].at(-1).fin, grupos[k][0].inicio, SUENA.test(textos[k]));
     cortes.push(corte);
-    if (silencio < 0.05) console.warn(`CORTE DUDOSO antes de «${guion.escenas[indices[k]].id}»: no hay silencio entre las dos frases. Vuelve a grabar (o acaba la anterior con «…»).`);
+    if (silencio < 0.05) pegadas.push(guion.escenas[indices[k]].id);
   }
   cortes.push(fin);
-  const out = {};
+  const partes = {};
   indices.forEach((i, k) => {
     const [a, b] = [cortes[k], cortes[k + 1]];
     ffmpeg(["-v", "error", "-y", "-i", plano, "-af", `atrim=${a.toFixed(3)}:${b.toFixed(3)},asetpts=PTS-STARTPTS,afade=t=in:d=0.008,afade=t=out:st=${(b - a - 0.03).toFixed(3)}:d=0.03`, "-ar", "44100", "-b:a", "160k", join(dir, `${guion.escenas[i].id}.mp3`)]);
-    out[i] = { modelo, tiempos: `${r.tiempos}, de una tirada`, palabras: grupos[k].map((p) => ({ t: p.t, inicio: Math.max(0, p.inicio - a), fin: p.fin - a })) };
+    partes[i] = { modelo, tiempos: `${r.tiempos}, de una tirada`, palabras: grupos[k].map((p) => ({ t: p.t, inicio: Math.max(0, p.inicio - a), fin: p.fin - a })) };
   });
   unlinkSync(entera);
   unlinkSync(plano);
-  return out;
+  return { partes, pegadas };
+};
+
+// Si dos frases salen pegadas (sin silencio entre ellas) el corte se oye: se repite la toma, tres como mucho, y se queda la mejor.
+const grabarTirada = async (rol, indices) => {
+  const mp3 = () => indices.map((i) => join(dir, `${guion.escenas[i].id}.mp3`));
+  let mejor = null;
+  for (let toma = 1; toma <= 3; toma++) {
+    let r;
+    try {
+      r = await unaTirada(rol, indices);
+    } catch (err) {
+      if (!mejor) throw err;
+      break;
+    }
+    console.log(`Toma ${toma} de «${rol}»: ${r.pegadas.length ? `frases pegadas antes de ${r.pegadas.join(", ")}` : "limpia"}`);
+    if (!mejor || r.pegadas.length < mejor.pegadas.length) mejor = { ...r, audios: mp3().map((f) => readFileSync(f)) };
+    if (!mejor.pegadas.length) break;
+  }
+  mp3().forEach((f, k) => writeFileSync(f, mejor.audios[k]));
+  if (mejor.pegadas.length) console.warn(`CORTE DUDOSO antes de: ${mejor.pegadas.join(", ")}. Acaba la frase anterior con «…» en guion.json y vuelve a grabar.`);
+  return mejor.partes;
+};
+
+// ElevenLabs a veces entrega el audio cortado en la última sílaba: ¿sigue sonando fuerte en los últimos 20 ms?
+const acabaCortado = (archivo) => {
+  const plano = join(dir, "_cola.wav");
+  ffmpeg(["-v", "error", "-y", "-i", archivo, "-ac", "1", "-ar", "24000", "-c:a", "pcm_s16le", plano]);
+  const { pcm, hz } = leerWav(readFileSync(plano));
+  unlinkSync(plano);
+  const db = niveles(pcm, hz);
+  const habla = [...db].sort((a, b) => a - b)[Math.floor(db.length * 0.8)];
+  return Math.max(...db.slice(-4)) > habla - 24;
 };
 
 const deTirada = {};
@@ -310,6 +343,11 @@ for (const [i, e] of guion.escenas.entries()) {
       }
     }
     writeFileSync(ruta, r.audio);
+    for (let k = 0; k < 3 && acabaCortado(ruta); k++) {
+      console.warn(`${e.id}: el audio llega cortado al final; lo repito`);
+      r = await elevenlabs(voces.personajes?.[rolDe(personaje)]?.tirada ? e.texto : limpio, guion.escenas[i - 1]?.texto, guion.escenas[i + 1]?.texto, vozDe(personaje), modeloUsado, ajustesDe(personaje));
+      writeFileSync(ruta, r.audio);
+    }
     palabras = r.palabras;
     tiempos = r.tiempos;
   }
