@@ -1,0 +1,51 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "alain"
+ },
+ "apuesta": {
+  "patron": "El que mira cree saber la respuesta y se equivoca («1.000 dólares para todos», 1.405; W52-08, 1.464) + el concepto técnico dentro de una historia (Inversiones Sin Lágrimas, 18 de 20 ≥1.000) + el final de «La cafetería por un euro»",
+  "eleccion": "Cuánto gana de verdad la empresa que «gana» mil millones (casi todos dicen: mil millones)",
+  "error_evitado": "Concepto de inversión explicado sin nada que decidir (bloqueado): hay una pregunta que contestar, una cuenta que se ve con fajos y una tarea para hoy",
+  "sorpresa": "La palabra de al lado lo cambia todo (s 5); los fajos salen de la barra hasta que a veces no queda ninguno",
+  "distinto": "Alain a cámara detrás de la barra de la cafetería de la serie; los pasos son fajos que se apartan, no una lista"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[curious] Una empresa dice que gana mil millones. ¿Cuánto gana de verdad?"
+  },
+  {
+   "id": "palabra",
+   "texto": "[amused] Mira la palabra de al lado. Si pone EBITDA, la cuenta no está entera."
+  },
+  {
+   "id": "antes",
+   "texto": "[warm] Es lo que gana antes de restar algunas cosas. Te lo enseño en la barra."
+  },
+  {
+   "id": "intereses",
+   "texto": "[calm] Primero, los intereses de lo que debe. Fuera."
+  },
+  {
+   "id": "impuestos",
+   "texto": "Luego, los impuestos. Fuera."
+  },
+  {
+   "id": "maquinas",
+   "texto": "[curious] Y lo que se gastan sus máquinas. La cafetera también envejece."
+  },
+  {
+   "id": "queda",
+   "texto": "[serious] Lo que queda es el beneficio. A veces, la mitad. A veces, nada."
+  },
+  {
+   "id": "hoy",
+   "texto": "[warm] Hoy, cuando leas que una empresa gana tanto, busca la otra cifra: el beneficio neto."
+  },
+  {
+   "id": "cierre",
+   "texto": "[mischievously] Y guarda este vídeo. Por si alguien te vende algo por un euro."
+  }
+ ]
+}

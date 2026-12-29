@@ -1,0 +1,73 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "alain",
+  "leo": "compa"
+ },
+ "apuesta": {
+  "patron": "Oferta de dinero con una condición, en segunda persona, con votación A/B y continuación (referencias de Andrés y EJ-herencia) + RADAR #1 «cómo gana dinero X» con alguien dentro (Fórmula y Fortuna 20 de 20 ≥1.000; gasolinera r 2.019) e Inversiones Sin Lágrimas (concepto dentro de una historia, 18 de 20, 16,9 mil)",
+  "eleccion": "Firmar y comprarte un trabajo con deuda, o no firmar y que cierre la cafetería de toda la vida",
+  "error_evitado": "Un final que solo entiende quien vio las otras dos, y la lección con sermón: la cuenta se hace con fajos que salen de la mesa, sin nombrar el EBITDA",
+  "sorpresa": "Después de quitar el banco, la máquina y los impuestos, el asesor pregunta por el sueldo de Rosa (s 30): no hay; lo que el cuaderno llamaba ganancia era ella",
+  "distinto": "De la cafetería de noche al despacho de día: la luz cambia porque cambia lo que sabes; la mesa se vacía fajo a fajo"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[serious] Te venden una cafetería por un euro, con una deuda escondida. Tienes hasta el viernes."
+  },
+  {
+   "id": "asesor",
+   "texto": "[calm] Por la mañana llevas el cuaderno al asesor. Lleva años pidiéndole a Rosa que lo cuente todo."
+  },
+  {
+   "id": "antes",
+   "texto": "[amused] Lo abre. «Tres mil al mes… [chuckles softly] antes de todo»."
+  },
+  {
+   "id": "banco",
+   "texto": "[curious] Y empieza a quitar. La cuota del banco: fuera."
+  },
+  {
+   "id": "maquina",
+   "texto": "Lo que se gasta la cafetera, aunque no lo veas: fuera."
+  },
+  {
+   "id": "impuestos",
+   "texto": "[calm] Los impuestos: fuera."
+  },
+  {
+   "id": "pregunta",
+   "texto": "[quiet] Queda poco. Y entonces pregunta: «¿Y el sueldo de Rosa?»"
+  },
+  {
+   "id": "nunca",
+   "texto": "[surprised] No hay. Rosa nunca se puso sueldo. Contaba la caja… y no se llevaba nada."
+  },
+  {
+   "id": "ella",
+   "texto": "[warm] Lo que el cuaderno llamaba ganancia… era ella. Doce horas al día."
+  },
+  {
+   "id": "verguenza",
+   "texto": "[quiet] No te escondía el sótano para engañarte. Le daba vergüenza."
+  },
+  {
+   "id": "cuentas",
+   "texto": "[amused] Se lo cuentas a Leo."
+  },
+  {
+   "id": "leo",
+   "personaje": "leo",
+   "texto": "¿El sótano? Yo bajé el martes."
+  },
+  {
+   "id": "eliges",
+   "texto": "[curious] ¿Qué haces? La A: firmas, y te compras un trabajo con deuda. O la B: no firmas, y la cafetería de toda la vida cierra."
+  },
+  {
+   "id": "sigue",
+   "texto": "[conspiratorial] Sígueme: en el próximo te enseño a hacer esta cuenta con cualquier empresa."
+  }
+ ]
+}

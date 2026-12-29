@@ -1,0 +1,72 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "alain",
+  "rosa": "mama",
+  "leo": "compa",
+  "banco": "tia"
+ },
+ "apuesta": {
+  "patron": "Oferta de dinero con una condición, en segunda persona, con votación A/B y continuación (referencias de Andrés y EJ-herencia) + RADAR #1 «cómo gana dinero X» con alguien dentro (Fórmula y Fortuna 20 de 20 ≥1.000; gasolinera r 2.019) e Inversiones Sin Lágrimas (concepto dentro de una historia, 18 de 20, 16,9 mil)",
+  "eleccion": "Firmar ya y quedarte la cafetería por un euro, o bajar al sótano y perder la oferta",
+  "error_evitado": "«Concepto de inversión explicado» (bloqueado): el EBITDA no se nombra, se vive; y nadie que haya que conocer de antes (Rosa y Leo se presentan en su primera frase)",
+  "sorpresa": "Con el bolígrafo en la mano suena un teléfono debajo del suelo (s 44) y Rosa se pone blanca: «No contestes»",
+  "distinto": "Sitio nuevo: una cafetería al cerrar, con la persiana a medio bajar y una trampilla; la amenaza está debajo, no detrás de una puerta"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[conspiratorial] Tu jefa te vende su cafetería por un euro. Con una condición: firmas esta noche, sin bajar al sótano."
+  },
+  {
+   "id": "anos",
+   "texto": "[warm] Llevas seis años sirviendo cafés aquí."
+  },
+  {
+   "id": "caja",
+   "texto": "[curious] Y la caja no miente: cada noche, llena. Rosa la cuenta… y no se lleva ni un billete."
+  },
+  {
+   "id": "cuaderno",
+   "texto": "[amused] Te enseña su cuaderno. «Gana tres mil al mes. Limpios»."
+  },
+  {
+   "id": "cafetera",
+   "texto": "[mysterious] Pero hay cosas que no cuadran. La cafetera grande lleva meses tapada. [chuckles softly] «Está de vacaciones», dice Rosa."
+  },
+  {
+   "id": "llave",
+   "texto": "[quiet] Y la llave del sótano la lleva colgada del cuello. Siempre."
+  },
+  {
+   "id": "contrato",
+   "texto": "[calm] El asesor deja el contrato en la barra. «Un euro. Firme aquí». [mischievously] Y te guiña un ojo."
+  },
+  {
+   "id": "leo",
+   "personaje": "leo",
+   "texto": "Si tú no firmas, firmo yo."
+  },
+  {
+   "id": "boli",
+   "texto": "[tense] Tomas el bolígrafo. Y entonces… suena un teléfono. Debajo del suelo."
+  },
+  {
+   "id": "rosa",
+   "personaje": "rosa",
+   "texto": "No contestes."
+  },
+  {
+   "id": "blanca",
+   "texto": "[whispers] Rosa está blanca. Y el teléfono no para."
+  },
+  {
+   "id": "eliges",
+   "texto": "[serious] ¿Qué haces? La A: firmas ya, y la cafetería es tuya por un euro. O la B: bajas al sótano, y Rosa se la vende a otro."
+  },
+  {
+   "id": "sigue",
+   "texto": "[conspiratorial] Sígueme para ver qué hay abajo."
+  }
+ ]
+}

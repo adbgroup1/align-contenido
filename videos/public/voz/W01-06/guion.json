@@ -1,0 +1,71 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": {
+  "narrador": "alain",
+  "rosa": "mama",
+  "banco": "tia"
+ },
+ "apuesta": {
+  "patron": "Oferta de dinero con una condición, en segunda persona, con votación A/B y continuación (referencias de Andrés y EJ-herencia) + RADAR #1 «cómo gana dinero X» con alguien dentro (Fórmula y Fortuna 20 de 20 ≥1.000; gasolinera r 2.019) e Inversiones Sin Lágrimas (concepto dentro de una historia, 18 de 20, 16,9 mil)",
+  "eleccion": "Firmar y quedarte la deuda para salvar la cafetería, o no firmar y que cierre el viernes",
+  "error_evitado": "Que haga falta haber visto la parte 1: la primera frase cuenta la oferta, la condición y que la rompes",
+  "sorpresa": "La cafetera «de vacaciones» está en piezas (s 30) y, al final, Rosa en lo alto de la escalera: si nadie firma esta semana, el banco se queda el local",
+  "distinto": "Todo pasa en el sótano, a la luz de una bombilla: la cámara baja con tus pies y mira hacia arriba en la sorpresa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "[tense] Te venden una cafetería por un euro si no bajas al sótano. Y tú bajas."
+  },
+  {
+   "id": "escalera",
+   "texto": "[quiet] La escalera cruje. La bombilla tarda en encenderse."
+  },
+  {
+   "id": "telefono",
+   "texto": "[nervous] El teléfono sigue sonando. Contestas."
+  },
+  {
+   "id": "banco",
+   "personaje": "banco",
+   "texto": "¿Doña Rosa? Le llamamos del banco. Por la cuota. Otra vez."
+  },
+  {
+   "id": "cartas",
+   "texto": "[whispers] Cuelgas. Y entonces las ves: cajas llenas de cartas. Sin abrir."
+  },
+  {
+   "id": "prestamo",
+   "texto": "[serious] Todas del banco. El préstamo de la reforma."
+  },
+  {
+   "id": "cafetera",
+   "texto": "[chuckles softly] Y en un rincón, la cafetera grande. De vacaciones… en piezas."
+  },
+  {
+   "id": "nueva",
+   "texto": "[curious] Encima, un presupuesto para una nueva. Cuesta lo que la cafetería gana en medio año."
+  },
+  {
+   "id": "limpios",
+   "texto": "[amused] Así que los tres mil limpios… no eran tan limpios."
+  },
+  {
+   "id": "arriba",
+   "texto": "[tense] Arriba, la puerta se abre. Rosa, en lo alto de la escalera."
+  },
+  {
+   "id": "rosa",
+   "personaje": "rosa",
+   "texto": "Si nadie firma esta semana, el banco se queda el local."
+  },
+  {
+   "id": "eliges",
+   "texto": "[serious] ¿Qué haces? La A: firmas, y la deuda es tuya. O la B: no firmas, y el viernes la cafetería cierra. Y tú te quedas sin trabajo."
+  },
+  {
+   "id": "sigue",
+   "texto": "[conspiratorial] Sígueme: en la última parte, alguien hace la cuenta que Rosa nunca hizo."
+  }
+ ]
+}
