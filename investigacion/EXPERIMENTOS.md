@@ -60,7 +60,7 @@ Sin DESPEGA. 3 de 10 llegaban a 1.000; mediana 177; YouTube 1.051 (−13 %). W53
 | **Mar 29** | **Sale W01-01 «La herencia», parte 1** (4 redes, 20:30 de España; Metricool 492675338) | H105 | Adelantado por Andrés: «está lista, se sube hoy» |
 | Jue 31 · Sáb 2 | Salen W01-02 (parte 2) y W01-03 (parte 3) | H105 | Cada una en cuanto esté en `Aprobado`; salen si Andrés no dice que no |
 | Dom 3 | Sale W01-04, el básico de «La herencia» | H106 | Sale si Andrés no dice que no |
-| Lun 4 · Mié 6 · Vie 8 · Sáb 9 | La serie siguiente (3 partes) y su básico | H105 + H106 | Se escribe entre el 29 y el 30; dibujo, noches del 1 al 4 |
+| Lun 4 · Mié 6 · Vie 8 · Sáb 9 | **«La cafetería por un euro»**: W01-05 (parte 1), W01-06 (parte 2), W01-07 (parte 3) y su básico W01-08 «Una empresa “gana” mil millones: ¿cuánto gana de verdad?» (EBITDA) | H105 + H106 | Escrita y en `Revisión manager OK` el 29 dic; dibujo, noches del 1, 2, 3 y 4 ene |
 | Dom 10 | Un básico suelto (lo escribe la Semana el dom 3; dibujo, noche del 5) | H106 | Solo si es bueno |
 
 **Parados el 29 dic por orden de Andrés** (borrador en Metricool, `Devuelto` en Notion; **no se reactivan ni se programan**): W53-07 cajas, W53-01 pizzas, W52-06 panaderías

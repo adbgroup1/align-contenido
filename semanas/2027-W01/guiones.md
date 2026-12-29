@@ -120,7 +120,8 @@ del sótano con argolla y un candado abierto. Props: `trampilla` 0→1 (se abre)
 | cafetera | El bulto tapado con la sábana; `rosa-b` le da una palmadita | se acerca al bulto; risa corta de Rosa fuera de cuadro (sin voz) |
 | llave | La llave colgada de un cordón en el cuello de Rosa, que brilla | primer plano lento |
 | contrato | `alain-asesor-a` deja el contrato en la barra; en «guiña», `alain-asesor-b` | plano medio; la carpeta al caer |
-| leo | `leo-a` asoma por la puerta de la cocina, con el delantal | rápido hacia él; puerta de vaivén |
+| cocinero | La puerta de vaivén de la cocina, entreabierta; una sombra detrás | gira hacia la puerta; un plato que se apoya |
+| leo | `leo-a` asoma por la puerta de la cocina, con el trapo al hombro | rápido hacia él; puerta de vaivén |
 | boli | Tu mano toma el bolígrafo; justo antes de firmar, **el suelo vibra**: suena el teléfono, ahogado, debajo | la cámara baja a ras de la trampilla; timbre viejo amortiguado, la música se corta |
 | rosa | `rosa-c`: la mano en la llave, muy seria | quieta, de frente; solo el timbre |
 | blanca | La trampilla; el candado tiembla con cada timbre | muy cerca; timbre |
