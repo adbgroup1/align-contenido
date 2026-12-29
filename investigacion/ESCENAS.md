@@ -8,7 +8,7 @@ Estados: `Pendiente` → `Dibujado` → `Montado`; `Repetir` si algo no convence
 
 | Vídeo | Se dibuja la noche del | Encargo | Estado |
 |---|---|---|---|
-| W01-02 · La herencia, parte 2 | 29 dic 2026 | `videos/public/img/W01-02/piezas.md` (6 piezas) | Pendiente |
+| W01-02 · La herencia, parte 2 | 29 dic 2026 | `videos/public/img/W01-02/piezas.md` (6 piezas) | Dibujado |
 | W01-03 · La herencia, parte 3 | 30 dic 2026 | `videos/public/img/W01-03/piezas.md` (4 piezas) | Pendiente |
 | W01-04 · Qué hacer si te caen 50.000 € | 31 dic 2026 | `videos/public/img/W01-04/piezas.md` (4 piezas) | Pendiente |
 
