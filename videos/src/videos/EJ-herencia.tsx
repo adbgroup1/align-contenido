@@ -16,7 +16,7 @@ const letra = cargarCaveat("normal", { weights: ["700"], subsets: ["latin"] });
 const fig = cargarFigtree("normal", { weights: ["600", "900"], subsets: ["latin"] });
 const maq = cargarElite("normal", { weights: ["400"], subsets: ["latin"] });
 
-export const EXTRA_EJHERENCIA: Record<string, number> = { hook: 0.15, clausula: 0.2, tio: 0.35, regla: 0.35, firma: 1.0, nombres: 0.5, contaron: 0.7, cajon: 0.5, movil: 0.2, primo: 0.25, justo: 0.5, puerta: 1.0, foto: 0.7, detras: 0.7, eliges: 0.3, sigue: 0.9 };
+export const EXTRA_EJHERENCIA: Record<string, number> = { hook: 0, clausula: 0.05, tio: 0.15, regla: 0.2, firma: 0.75, nombres: 0.3, contaron: 0.45, cajon: 0.25, movil: 0.1, primo: 0.1, justo: 0.25, puerta: 0.45, foto: 0.45, detras: 0.4, eliges: 0.2, sigue: 1.3 };
 const DIR = "img/EJ-herencia/";
 
 /* ---------- tiempos absolutos en segundos ---------- */
@@ -549,7 +549,9 @@ const Casa: React.FC<{ t: number; T: T; tex: Tex }> = ({ t, T, tex }) => {
       {[-0.31, 0.71].map((x) => <Caja key={x} p={[x, 1.08, PUERTA_Z + 0.02]} s={[0.09, 2.18, 0.1]} c="#E7DCC6" />)}
       <Caja p={[0.2, 2.17, PUERTA_Z + 0.02]} s={[1.11, 0.09, 0.1]} c="#E7DCC6" />
       <Cil p={[0.56, 1.03, PUERTA_Z + 0.05]} a={0.026} h={0.03} r={[Math.PI / 2, 0, 0]} c="#C99B3B" me={0.95} ru={0.2} />
-      <Cap p={[0.51, 1.03, PUERTA_Z + 0.085]} a={0.011} l={0.1} r={[0, 0, Math.PI / 2]} c="#C99B3B" me={0.95} ru={0.2} />
+      <group position={[0.56, 1.03, PUERTA_Z + 0.085]} rotation={[0, 0, 0.62 * paso(t, T.s("sigue") + 1.85, T.s("sigue") + 2.5)]}>
+        <Cap p={[-0.05, 0, 0]} a={0.011} l={0.1} r={[0, 0, Math.PI / 2]} c="#C99B3B" me={0.95} ru={0.2} />
+      </group>
       <Cil p={[0.2, 1.5, PUERTA_Z + 0.032]} a={0.014} h={0.02} r={[Math.PI / 2, 0, 0]} c="#C99B3B" me={0.95} ru={0.2} />
       {/* luz del rellano en el suelo, cortada por los pies */}
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0.2, 0.004, PUERTA_Z + 0.43]}>
@@ -661,7 +663,8 @@ const planosDe = (T: T, fin: number): Plano[] => {
     { en: T.s("puerta"), set: "ca", de: { p: [0.05, 0.95, -0.3], m: [0.2, 0.7, -3], f: 48 }, a: { p: [0.14, 0.32, -1.35], m: [0.24, 0.17, -2.85], f: 42 }, modo: "suave", hasta: T.w("puerta", "pasa") + 0.5 },
     { en: T.s("foto"), set: "ca", de: { p: [0.2, 1.24, -0.28], m: [0.2, 1.15, -1.35], f: 44 }, a: { p: [0.2, 1.2, -0.5], m: [0.2, 1.17, -1.35], f: 42 }, modo: "suave" },
     { en: T.s("detras"), set: "ca", de: { p: [0.2, 1.22, -0.4], m: [0.2, 1.17, -1.35], f: 44 }, a: { p: [0.2, 1.19, -0.55], m: [0.2, 1.175, -1.35], f: 42 }, modo: "suave" },
-    { en: T.s("eliges"), set: "ca", de: { p: [-0.05, 1.35, 0.1], m: [0.2, 0.42, -3], f: 50 }, a: { p: [0.18, 0.85, -0.95], m: [0.22, 0.02, -3], f: 46 }, modo: "lineal", hasta: fin },
+    { en: T.s("eliges"), set: "ca", de: { p: [-0.05, 1.35, 0.1], m: [0.2, 0.42, -3], f: 50 }, a: { p: [0.18, 0.85, -0.95], m: [0.22, 0.02, -3], f: 46 }, modo: "lineal" },
+    { en: T.s("sigue"), set: "ca", de: { p: [0.3, 1.2, -1.75], m: [0.47, 0.98, -3], f: 42 }, a: { p: [0.42, 1.12, -2.2], m: [0.49, 0.99, -3], f: 40 }, modo: "suave", hasta: fin },
   ];
 };
 
@@ -721,6 +724,7 @@ const Capas: React.FC<{ voz: Voz; t: number; fin: number }> = ({ voz, t, fin }) 
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(3,5,12,.72) 0%, rgba(3,5,12,.5) 22%, transparent 36%, transparent 78%, rgba(3,5,12,.45) 100%)" }} />
+      {t > T.s("firma") && t < T.s("contaron") ? <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(3,5,12,.88) 0%, rgba(3,5,12,.82) 19%, transparent 29%)" }} /> : null}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 52%, transparent 48%, rgba(2,3,8,.62) 100%)" }} />
       <AbsoluteFill style={{ opacity: 0.07, mixBlendMode: "overlay" }}>
         <svg width="1080" height="1920"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency="0.8" seed={f % 12} /></filter><rect width="1080" height="1920" filter="url(#g)" /></svg>
@@ -762,7 +766,7 @@ const Sonido: React.FC<{ voz: Voz; videoId: string }> = ({ voz, videoId }) => {
       <Son f={`${S}desliza.wav`} en={T.s("detras")} vol={0.4} dur={0.8} />
       <Son f="extra/bombo.wav" en={T.w("eliges", "la") - 0.1} vol={0.3} />
       <Son f="extra/bombo.wav" en={T.w("eliges", "la", 1) - 0.1} vol={0.3} />
-      <Son f="toc-toc.wav" en={T.s("sigue") + 0.55} vol={0.9} />
+      <Son f="toc-toc.wav" en={T.s("sigue") + 1.05} vol={0.9} />
     </>
   );
 };
