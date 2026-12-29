@@ -244,7 +244,7 @@ Tablero: **`investigacion/EXPERIMENTOS.md`**.
 - **Nada hecho antes del 29 dic se publica ni se produce,** aunque en Notion ponga «Aprobado». **Si no hay nada bueno, ese día no se publica nada.**
 - **ARRANQUE (temporal):** Andrés recibe cada vídeo antes de que salga, «solo por un pequeño tiempo, hasta que esté bien en funcionamiento». **«Solo se echa para atrás si yo digo no; si no
   digo nada, el vídeo se publica»** (29 dic).
-  - Producción lo pone en `Aprobado` cuando pasa la revisión y le manda el enlace con el día en que saldría. **No se espera su respuesta.** Nunca sale el mismo día en que se le manda.
+  - Producción lo pone en `Aprobado` cuando pasa la revisión y le manda un correo con el vídeo para verlo en el móvil y el día en que sale (`videos/scripts/aviso-video.mjs`; nunca el enlace de raw.githubusercontent, que se descarga en vez de abrirse). **No se espera su respuesta.** Nunca sale el mismo día en que se le manda.
   - **Su no es «Tu decisión» = `Descartar` o `Cambios`** (lo pone él, o una sesión de Claude cuando se lo dice). Si ya estaba programado, pasa a borrador en Metricool: lo hace esa sesión al
     momento, el Parte a las 10:45 o Decisiones a las 21:00. Si es una parte de una serie, las siguientes esperan; si aún no ha salido la 1, espera la serie entera.
   - **Termina solo:** tras cinco vídeos seguidos de los agentes publicados sin un no, Decisiones borra este punto y le avisa; dejan de mandarse los enlaces. Un no pone la cuenta a cero.

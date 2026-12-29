@@ -83,7 +83,7 @@ Cuenta los **días de publicación cubiertos**: días desde hoy con algo ya prog
   `investigacion/fichas/` con `"origen": "andres"` y `"visto": false`). Ponlo así: «N ideas tuyas sin ver
   (Instagram/TikTok): abre una sesión en el Mac y di "mira las ideas"». Andrés quiere que todas se vean.
 - **Dibujo parado:** si dos noches seguidas había fila `Pendiente` en `investigacion/ESCENAS.md` y sigue igual, una línea: «ChatGPT no ha dibujado».
-- **Vídeo sin enviar (solo en el ARRANQUE):** si Producción no le mandó el enlace de uno en `Aprobado`, título, enlace y el día en que sale. Una vez; no se le pide respuesta.
+- **Vídeo sin enviar (solo en el ARRANQUE):** si Producción no le mandó uno en `Aprobado`, mándaselo con `cd videos && npm ci --no-audit --no-fund && node scripts/aviso-video.mjs <semana> <ID> "<título>" "<día en que sale>"`: va en su propio correo, con el vídeo para el móvil. Una vez; no se le pide respuesta.
 - **No le preguntes a Andrés lo que deciden los datos** (voz, formato, hora, música…): eso lo resuelve el bucle.
 - **Atascos:**
   - filas en `Revisión manager OK` sin vídeo después de 2 días;
