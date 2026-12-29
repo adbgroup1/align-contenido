@@ -1,0 +1,126 @@
+{
+ "id": "Jw5zNsppGpw",
+ "url": "https://www.youtube.com/shorts/Jw5zNsppGpw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Los hermanos Dodge: la historia completa de los socios que le ganaron a Ford #Shorts",
+ "canal": "Curiosidades al Toque",
+ "vistas": 581163,
+ "ratio": 122.9,
+ "duracion_s": 172,
+ "formato": "motion sin cara",
+ "nicho": "Historia de negocios y marcas",
+ "hook": {
+  "texto_y_visual_0_3s": "Los Hermanos Dodge le hacían los motores a Henry Ford, le ganaron un juicio por 25M$.",
+  "tecnica": "Conflicto histórico entre gigantes del negocio con cifra millonaria.",
+  "por_que_engancha": "Genera curiosidad inmediata combinando traición, dinero y una marca ultra popular."
+ },
+ "segundo_gancho": "Al año siguiente de ganar 25 millones de dólares, ambos hermanos estaban muertos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 11,
+   "que_se_ve": "Retratos de John y Horace Dodge con titulares impactantes sobre su conflicto con Ford.",
+   "tecnica_visual": "Texto dinámico con resaltado amarillo sobre fotos históricas estáticas."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 24,
+   "que_se_ve": "Origen de los hermanos en Michigan y sus roles (negocio vs genio mecánico).",
+   "tecnica_visual": "Zoom lento (Ken Burns) sobre retratos antiguos etiquetados."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 38,
+   "que_se_ve": "Afiche de bicicletas de 1896, ciudad de Detroit en 1900 y taller de engranajes.",
+   "tecnica_visual": "Transición entre recortes vintage y filmaciones de época."
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 54,
+   "que_se_ve": "Primera fábrica de Ford y auto Modelo A de 1903.",
+   "tecnica_visual": "Fotos sepia con banners informativos en la parte superior."
+  },
+  {
+   "desde_s": 55,
+   "hasta_s": 101,
+   "que_se_ve": "Línea de montaje de motores y lanzamiento del primer auto Dodge.",
+   "tecnica_visual": "Material de archivo en movimiento con overlays de texto explicativo."
+  },
+  {
+   "desde_s": 102,
+   "hasta_s": 139,
+   "que_se_ve": "Pruebas de resistencia, uso militar en México y Patton.",
+   "tecnica_visual": "Cortes de metraje histórico acelerado."
+  },
+  {
+   "desde_s": 140,
+   "hasta_s": 158,
+   "que_se_ve": "Retrato de Henry Ford, juicio de 1919 y venta de acciones por $25M.",
+   "tecnica_visual": "Transición entre retrato sepia y metraje de fábrica."
+  },
+  {
+   "desde_s": 159,
+   "hasta_s": 172,
+   "que_se_ve": "Muerte de los hermanos en 1920, mausoleo, viudas y venta final a Chrysler.",
+   "tecnica_visual": "Fotos reales de época con títulos de cierre y CTA final."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 6.1,
+  "comentario": "Ritmo documental dinámico, manteniendo atención mediante constantes cambios de fotos de archivo y textos dinámicos."
+ },
+ "momento_wow": {
+  "segundo": 140,
+  "que_pasa": "Explicación del histórico fallo judicial contra Henry Ford ($19M dividendos + $25M compra) que sentó precedente legal."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción + Llamado a la acción",
+  "hace_bucle": false,
+  "cta": "¿Quién sigue? Dejá en comentarios y seguime para más."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra bold con contorno negro y relleno amarillo/blanco.",
+  "animacion": "Pop-in palabra por palabra coordinado con el audio.",
+  "subtitulos": "Subtítulos dinámicos de 2-4 palabras situados en el tercio inferior."
+ },
+ "color_y_luz": "Fotografía histórica en blanco/negro y sepia contrastada con amarillo brillante en tipografía para lectura rápida.",
+ "camara_y_transiciones": [
+  "Efecto Ken Burns (suave zoom in / zoom out)",
+  "Cortes directos entre imágenes de archivo",
+  "Overlays de etiquetas informativas en esquinas superiores"
+ ],
+ "efectos": [
+  "Resaltado de palabras clave en amarillo",
+  "Etiquetas superiores tipo badge ('FOTO REAL', 'FILMACIÓN REAL')",
+  "Textura de grano vintage"
+ ],
+ "graficos_y_datos": "Badges superiores tipo 'FOTO REAL • 1919' para dar rigurosidad histórica y subtítulos llamativos al centro.",
+ "sonido": {
+  "voz": "Locución masculina documental, clara y expresiva.",
+  "musica": "Tema instrumental tenso y narrativo en segundo plano.",
+  "efectos_sonido": [
+   "Whoosh en transiciones de texto",
+   "Sutiles clics/golpes en cambios de escena"
+  ],
+  "mezcla": "Voz prioritaria al 100%, música ambiental baja sin saturar."
+ },
+ "que_lo_hace_premium": [
+  "Curaduría impecable de material de archivo real del siglo XX.",
+  "Sistema visual consistente de etiquetas informativas superiores.",
+  "Narrativa estructurada con giros dramáticos y datos de negocios precisos."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto Ken Burns en fotos históricas",
+   "como_hacerlo_en_codigo": "Usar `interpolate(frame, [0, duration], [1, 1.15])` aplicado al `transform: scale()` dentro de un componente `<Img>` de Remotion."
+  },
+  {
+   "tecnica": "Etiquetas superiores informativas (Badges)",
+   "como_hacerlo_en_codigo": "Crear un componente reutilizable `<Badge text='FOTO REAL' subtext='1919' />` posicionado de forma absoluta en top-left con flexbox."
+  }
+ ],
+ "idea_para_ALIGN": "Historia dramática sobre la disputa legal o rivalidad entre dos fundadores de fintech/banca (ej. PayPal Mafia o los hermanos Winklevoss vs Zuckerberg) con foco en las cifras financieras disputadas."
+}

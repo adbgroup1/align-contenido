@@ -1,0 +1,111 @@
+{
+ "id": "YU-l9mHFHbw",
+ "url": "https://www.youtube.com/shorts/YU-l9mHFHbw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Warren Buffett llamó a un banco y no le CREYERON #shorts",
+ "canal": "Mente Abundante",
+ "vistas": 27718,
+ "ratio": 58.7,
+ "duracion_s": 51.5,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Warren Buffett llamó a un banco con foto de archivo del magnate gesticulando.",
+  "tecnica": "Curiosidad extrema combinada con autoridad (Warren Buffett) y un inicio abrupto.",
+  "por_que_engancha": "Genera una pregunta inmediata en la mente del espectador: ¿por qué un multimillonario llamaría a un banco y qué pasó?"
+ },
+ "segundo_gancho": "Al segundo 13 se introduce el obstáculo inesperado: nadie le creyó y terminó en el departamento de atención al cliente.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4.5,
+   "que_se_ve": "Foto de Warren Buffett gesticulando, luego rascacielos y foto con Barack Obama.",
+   "tecnica_visual": "Zoom lento en la foto (Ken Burns), subtítulos dinámicos palabra por palabra con resaltado en amarillo."
+  },
+  {
+   "desde_s": 4.5,
+   "hasta_s": 12,
+   "que_se_ve": "Imagen de una bañera antigua, foto de Buffett en 2005, logo de Bank of America y sede del banco.",
+   "tecnica_visual": "Transiciones rápidas entre fotos de archivo con efecto de profundidad y texto superpuesto en negrita."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 25,
+   "que_se_ve": "Teléfono antiguo rosa, centro de llamadas con cubículos y fotos de Buffett en diferentes años.",
+   "tecnica_visual": "Uso de recursos de archivo simulando la llamada telefónica, textos grandes flotantes con efecto glitch suave."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 40,
+   "que_se_ve": "Rascacielos, foto de Brian Moynihan (CEO), logo actual y edificio de oficinas en Omaha.",
+   "tecnica_visual": "Recortes de personajes sobre fondo de banderas o edificios con movimiento de cámara 3D simulado."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 51.5,
+   "que_se_ve": "Gráfico de barras comparativo de crecimiento de inversión (2011 vs 2017) y cierre con Buffett.",
+   "tecnica_visual": "Infografía animada con barras de progreso y datos financieros limpios, terminando con la imagen icónica de la bañera."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 1.8,
+  "comentario": "Ritmo extremadamente ágil con cambios de plano cada menos de 2 segundos para mantener la atención constante."
+ },
+ "momento_wow": {
+  "segundo": 41,
+  "que_pasa": "La revelación de que los 5.000 millones invertidos se convirtieron en más de 20.700 millones."
+ },
+ "cierre": {
+  "tipo": "Circular / Poético",
+  "hace_bucle": true,
+  "cta": "Sin llamada a la acción explícita, se cierra con la frase final conectando el inicio y el fin."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de alto impacto (estilo Montserrat o Impact en caja alta)",
+  "animacion": "Pop-in por palabra con cambio de color blanco a amarillo en palabras clave",
+  "subtitulos": "Centrales, de 1 a 3 palabras por golpe visual"
+ },
+ "color_y_luz": "Contraste alto, tonos corporativos azules y dorados con acentos en amarillo brillante para los textos clave.",
+ "camara_y_transiciones": [
+  "Zoom in digital constante",
+  "Panorámicas laterales rápidas",
+  "Cortes directos al ritmo de la voz",
+  "Efecto Parallax simulado en fotos fijas"
+ ],
+ "efectos": [
+  "Efecto de grano de película sutil",
+  "Glitch leve en textos",
+  "Zoom óptico simulado en rostros"
+ ],
+ "graficos_y_datos": "Barras de progreso horizontales minimalistas mostrando la evolución de 5.000M a 20.700M.",
+ "sonido": {
+  "voz": "Locución masculina en español latino, tono narrativo, seguro y dinámico",
+  "musica": "Beats de lo-fi corporativo con tensión crescente",
+  "efectos_sonido": [
+   "Whooshes en cada cambio de plano",
+   "Clics de teléfono",
+   "Sonido tipo 'ding' en revelaciones de datos"
+  ],
+  "mezcla": "Voz alta y clara por encima de la música, efectos de sonido sincronizados perfectamente con las entradas de texto."
+ },
+ "que_lo_hace_premium": [
+  "Edición de recortes precisos (cutouts) sin bordes pixelados",
+  "Sincronización impecable entre locución, gráficos y efectos de sonido",
+  "Narrativa estructurada como un cuento de intriga financiera",
+  "Uso inteligente de infografías limpias y modernas"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra con resaltado de color",
+   "como_hacerlo_en_codigo": "Usar un array de palabras con timestamps y aplicar <Sequence> con transformaciones CSS scale() y cambio condicional de color de blanco a amarillo según el frame actual."
+  },
+  {
+   "tecnica": "Efecto Parallax y Zoom Ken Burns en imágenes estáticas",
+   "como_hacerlo_en_codigo": "Aplicar interpolate() en Remotion para animar la propiedad scale de 1 a 1.15 y translateY en un contenedor div con overflow hidden."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video corto animado en código sobre cómo los errores de comunicación en grandes empresas generan oportunidades millonarias, usando gráficos interactivos flotantes hechos con Spring physics de Remotion."
+}

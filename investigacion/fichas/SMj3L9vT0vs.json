@@ -1,0 +1,116 @@
+{
+ "id": "SMj3L9vT0vs",
+ "url": "https://www.youtube.com/shorts/SMj3L9vT0vs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Proof that the office cubicle was a mistake #history #work #shorts",
+ "canal": "Brass & Paper",
+ "vistas": 38139,
+ "ratio": 1315.1,
+ "duracion_s": 59,
+ "formato": "otro",
+ "nicho": "Historia y curiosidades de diseño / trabajo",
+ "hook": {
+  "texto_y_visual_0_3s": "Robert Propst inventó el cubículo para dar libertad, pero antes de morir lo llamó 'insanidad'.",
+  "tecnica": "Afirmación paradójica con contraste de expectativas.",
+  "por_que_engancha": "Expone una contradicción directa entre la intención del creador y el resultado que todos odian."
+ },
+ "segundo_gancho": "Mostró cómo eran las oficinas masivas de los 60 sin paredes y con vigilancia constante.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Propst con la maqueta del cubículo; expresión cambia a preocupación y enojo.",
+   "tecnica_visual": "Animación de personajes estilo recorte de papel con zoom in constante."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 14,
+   "que_se_ve": "Vista panorámica de oficina abierta en los 1960s con mecanógrafos en filas.",
+   "tecnica_visual": "Desplazamiento de cámara en perspectiva isométrica 3D."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 27,
+   "que_se_ve": "Evolución de prototipos (1964 a 1968) con paneles ajustables.",
+   "tecnica_visual": "Animación de maquetas desplegables e hipertexto de años."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 34,
+   "que_se_ve": "Ejecutivos riendo y rediseñando el espacio para optimizar costes.",
+   "tecnica_visual": "Overlay de diagramas conceptuales y expresiones caricaturescas."
+  },
+  {
+   "desde_s": 34,
+   "hasta_s": 45,
+   "que_se_ve": "Analogía con estacionamiento de coches y reducción del tamaño del cubículo.",
+   "tecnica_visual": "Plano cenital con grilla interactiva y animación de compresión."
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 59,
+   "que_se_ve": "Propst atrapado en la masa de cubículos con contador de 40M de trabajadores.",
+   "tecnica_visual": "Contador numérico rápido y zoom out dramático."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 2.6,
+  "comentario": "Ritmo ágil y constante sincronizado con la voz narrativa y efectos sonoros de impacto."
+ },
+ "momento_wow": {
+  "segundo": 34,
+  "que_pasa": "Metáfora visual del parking de coches achicándose para explicar el empaquetado de empleados."
+ },
+ "cierre": {
+  "tipo": "Reflexivo / Narrativo",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold amarilla y blanca con borde negro.",
+  "animacion": "Pop-in palabra por palabra con resaltado de palabras clave.",
+  "subtitulos": "Ubicación central inferior, alta legibilidad."
+ },
+ "color_y_luz": "Paleta retro cálida con tonos madera, cartón y sombras suaves que emulan estética física de maqueta.",
+ "camara_y_transiciones": [
+  "Zoom in continuo hacia rostros",
+  "Transiciones rápidas por barrido vertical",
+  "Movimiento de cámara isométrica"
+ ],
+ "efectos": [
+  "Efecto textura de papel/cartón",
+  "Líneas de enfado/expresión animadas",
+  "Contador numérico animado rápido"
+ ],
+ "graficos_y_datos": "Esquemas técnicos en bocadillos de diálogo y cifra gigante en pantalla ('40,000,000').",
+ "sonido": {
+  "voz": "Locución en inglés con tono narrativo dinámico y dramático.",
+  "musica": "Pista misteriosa y rítmica en crescendo.",
+  "efectos_sonido": [
+   "Whoosh de transiciones",
+   "Teclas de máquina de escribir",
+   "Risas de villano",
+   "Pop de elementos al aparecer"
+  ],
+  "mezcla": "Voz prominente con SFX puntuales en cada cambio de plano."
+ },
+ "que_lo_hace_premium": [
+  "Estética visual coherente de maqueta de papel 3D.",
+  "Metáforas complejas explicadas de forma ultra simple.",
+  "Excelente sincronización de animación con SFX y voz."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador rápido de cifras",
+   "como_hacerlo_en_codigo": "Usar interpolate() sobre la propiedad frame para mapear la cuenta progresiva hasta 40,000,000 con Math.floor()."
+  },
+  {
+   "tecnica": "Transición de zoom en maqueta isometrica",
+   "como_hacerlo_en_codigo": "Aplicar spring() a las propiedades scale y translate3D del contenedor global para suavizar la entrada."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el origen de las tarjetas de crédito mostrando cómo pasaron de ser una comodidad a una 'trampa de deuda' usando maquetas animadas de papel."
+}

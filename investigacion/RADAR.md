@@ -15,6 +15,12 @@ canales en español con **20 de 20**). **Baja:** el rico contra el pobre y «ant
 
 ---
 
+**Ronda de tarde, 29 dic (8 fichas de Gemini, Shorts de los últimos 14 días; ningún patrón nuevo entra en el top 10):**
+- **#5 refuerza** con la versión «secreto que se descubre al morir»: «La madre de Kevin O'Leary escondió esto a sus dos maridos» **154 mil, r 831** en 48 s (JOCFmEDy1wo, G): persona + secreto en la frase 1, el abogado llama (2.º gancho), el interés compuesto de 55 años es el wow (s 24).
+- **#1 refuerza** con «alguien hizo algo y le salió al revés»: el inventor del cubículo que acabó llamándolo locura **38 mil, r 1.315** con 29 suscriptores (SMj3L9vT0vs, G; metáfora del parking que encoge en el s 34); «Warren Buffett llamó a un banco y no le creyeron» **27,7 mil, r 59** en español (YU-l9mHFHbw, G); los hermanos Dodge contra Ford **581 mil, r 123** pero en 2:52 (Jw5zNsppGpw, G: demasiado largo para copiar la duración).
+- **#9 refuerza:** «Le llegó el periódico del año que viene… y vio la última página» **21,8 mil, r 172** en 39 s (x4T6qUT2NRg, G): «¿y si supieras el futuro de la bolsa?» con giro final que no es de dinero.
+- Fuera de patrón: «la mayor empresa de cada estado» de Brasil **392 mil, r 595** (i24d9FJPEqs, ficha incompleta: Gemini devolvió mal el JSON); mapas por regiones, solo para un país.
+
 ## La pregunta de Andrés: cuentas pequeñas que nunca bajan de 1.000 (29 dic, últimos 20 vídeos de más de 3 días)
 
 | Canal (suscriptores) | ≥1.000 | Mediana | Qué hacen en todos | Los que fallan |

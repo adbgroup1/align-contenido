@@ -1,0 +1,114 @@
+{
+ "id": "JSGYyU6H-tw",
+ "url": "https://www.youtube.com/shorts/JSGYyU6H-tw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Tesla Cybertruck: ¿El Mayor Desastre de la Historia? #shorts",
+ "canal": "Mentes Financieras Oficial",
+ "vistas": 18442,
+ "ratio": 72,
+ "duracion_s": 113,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales y automoción",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano medio de un experto hablando sobre el colapso de Tesla con subtítulos dinámicos de colores.",
+  "tecnica": "Afirmación controversial y directa sobre una gran marca global.",
+  "por_que_engancha": "Genera curiosidad inmediata al cuestionar el éxito de Tesla."
+ },
+ "segundo_gancho": "Aparecen dos jóvenes atentos escuchando al experto, generando contraste y dinamismo en la conversación.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Experto hablando en plano medio con gráficos interactivos flotantes.",
+   "tecnica_visual": "Zoom sutil con subtítulos animados palabra por palabra."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 14,
+   "que_se_ve": "Imágenes de archivo de los modelos de Tesla (Y y 3).",
+   "tecnica_visual": "B-roll intercalado con transiciones rápidas de corte directo."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 19,
+   "que_se_ve": "Tesla Cybertruck rodando en una carretera desértica.",
+   "tecnica_visual": "Cámara lenta con enfoque en el diseño futurista del vehículo."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 53,
+   "que_se_ve": "Alternancia entre el experto explicando y reacciones de los oyentes.",
+   "tecnica_visual": "Cortes dinámicos para mantener la atención del espectador."
+  },
+  {
+   "desde_s": 53,
+   "hasta_s": 60,
+   "que_se_ve": "Gráfico comparativo de precios prometidos vs reales de la Cybertruck.",
+   "tecnica_visual": "Animación 2D limpia con tarjetas de precios en rojo y gris."
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 113,
+   "que_se_ve": "Cierre del experto resumiendo el fracaso de las pickups en Europa y llamada a la acción.",
+   "tecnica_visual": "Pantalla final interactiva con CTA en texto grande."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Ritmo ágil y constante que evita la fatiga visual gracias al uso frecuente de B-roll y gráficos."
+ },
+ "momento_wow": {
+  "segundo": 53,
+  "que_pasa": "Aparece un gráfico comparativo de precios (Promised vs Actual) que rompe las expectativas del espectador."
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta a la comunidad",
+  "hace_bucle": false,
+  "cta": "¿Qué opinas de esto? Te leo en los comentarios."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con alta legibilidad en dispositivos móviles.",
+  "animacion": "Texto flotante con aparición secuencial por palabra y resalte de color amarillo en palabras clave.",
+  "subtitulos": "Automáticos, centrados, dinámicos y con estilo tipo Reel/Shorts moderno."
+ },
+ "color_y_luz": "Iluminación cálida en estudio con contraste profesional y tonos verdes y oscuros predominantes.",
+ "camara_y_transiciones": [
+  "Corte directo rápido",
+  "Zoom in y zoom out automatizado",
+  "Transiciones limpias entre B-roll y plano maestro"
+ ],
+ "efectos": [
+  "Efecto de impacto en gráficos",
+  "Sonidos de UI tipo pop/whoosh en transiciones de texto",
+  "Corrección de color cinematográfica"
+ ],
+ "graficos_y_datos": "Tarjetas comparativas de precios, iconos flotantes y animaciones de texto enriquecidas.",
+ "sonido": {
+  "voz": "Voz en off clara, profesional y con tono de autoridad.",
+  "musica": "Música de fondo sutil con tensión y misterio, estilo podcast de negocios.",
+  "efectos_sonido": [
+   "Whoosh en cambios de plano",
+   "Pop en aparición de texto"
+  ],
+  "mezcla": "Voz alta y clara por encima de la música de fondo, con efectos bien integrados."
+ },
+ "que_lo_hace_premium": [
+  "Edición limpia sin tiempos muertos",
+  "Inserción perfecta de B-roll de alta calidad",
+  "Uso estratégico de gráficos de datos financieros"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos con resaltado por palabra",
+   "como_hacerlo_en_codigo": "Usa useCurrentFrame y una estructura de arrays de palabras con timestamps para cambiar el color de activeWord usando interpolaciones de Remotion."
+  },
+  {
+   "tecnica": "Gráfico comparativo animado de precios",
+   "como_hacerlo_en_codigo": "Implementa un componente React con spring() para animar la entrada de las tarjetas 'Promised' y 'Actual' desde los laterales con escalado suave."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en código con Remotion explicando por qué las grandes marcas tecnológicas fallan al lanzar productos hiperventilados al mercado, usando gráficos interactivos de cotización en tiempo real."
+}

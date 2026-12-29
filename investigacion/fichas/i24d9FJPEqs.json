@@ -1,0 +1,117 @@
+{
+ "0": {
+  "duracion_s": 90,
+  "formato": "motion sin cara",
+  "nicho": "Empresas y Finanzas de Brasil",
+  "hook": {
+   "texto_y_visual_0_3s": "El Atacadão no nació en São Paulo ni JBS tampoco. Mapa de SP tachado.",
+   "tecnica": "Desmentir un mito común",
+   "por_que_engancha": "Genera curiosidad al desafiar un conocimiento popular."
+  },
+  "segundo_gancho": "Revelar el ranking de la mayor empresa por facturación de cada estado brasileño.",
+  "escenas": [
+   {
+    "desde_s": 0,
+    "hasta_s": 7,
+    "que_se_ve": "Intro con mapa 3D desmintiendo SP y mostrando la propuesta global.",
+    "tecnica_visual": "Extrusión 3D de mapa y tachado animado"
+   },
+   {
+    "desde_s": 7,
+    "hasta_s": 31,
+    "que_se_ve": "Recorrido por estados del Sur y Sudeste (RS, SC, PR, SP, RJ, MG, ES).",
+    "tecnica_visual": "Zoom de cámara 3D e iluminación localizada"
+   },
+   {
+    "desde_s": 31,
+    "hasta_s": 46,
+    "que_se_ve": "Recorrido por Centro-Oeste y DF (MS, MT, GO, DF). Datos de origen de JBS.",
+    "tecnica_visual": "Pop-up de tarjetas con iconos y logos"
+   },
+   {
+    "desde_s": 46,
+    "hasta_s": 102,
+    "que_se_ve": "Recorrido por estados del Nordeste (BA, SE, AL, PE, PB, RN, CE, PI, MA).",
+    "tecnica_visual": "Desplazamiento orbital de cámara sobre estados"
+   },
+   {
+    "desde_s": 102,
+    "hasta_s": 125,
+    "que_se_ve": "Recorrido por región Norte (TO, PA, AP, RR, AM, RO, AC).",
+    "tecnica_visual": "Elevación vertical de polígonos del mapa"
+   },
+   {
+    "desde_s": 125,
+    "hasta_s": 90,
+    "que_se_ve": "Vista panorámica del mapa completo con logos y llamado al comentario.",
+    "tecnica_visual": "Zoom out global y loop perfecto al inicio"
+   }
+  ],
+  "ritmo": {
+   "cortes_totales": 32,
+   "segundos_por_plano_medio": 2.8,
+   "comentario": "Ritmo rápido e ininterrumpido adaptado a la velocidad de la locución."
+  },
+  "momento_wow": {
+   "segundo": 38,
+   "que_pasa": "Explicación del origen humilde de JBS desde una carnicería hasta ser un gigante mundial."
+  },
+  "cierre": {
+   "tipo": "Bucle continuo",
+   "hace_bucle": true,
+   "cta": "Comenta tu estado y si ya lo sabías."
+  },
+  "tipografia": {
+   "estilo": "Sans-serif ultra-bold (tipo Impact/Montserrat ExtraBold) en amarillo y blanco.",
+   "animacion": "Escala con bounce en cada entrada de texto.",
+   "subtitulos": "Texto dinámico centrado superior e inferior."
+  },
+  "color_y_luz": "Mapa satelital oscuro con contraste de estados en tonos cálidos e iluminado 3D.",
+  "camara_y_transiciones": [
+   "Zoom in/out panorámico 3D",
+   "Paneo entre fronteras de estados",
+   "Transiciones de escala rápida"
+  ],
+  "efectos": [
+   "Extrusión de bordes de estados",
+   "Pop de logotipos 3D",
+   "Trazados de brillo e iconos flotantes"
+  ],
+  "graficos_y_datos": "Integración de mapas SVG 3D con parches de empresas, facturación e íconos de industria.",
+  "sonido": {
+   "voz": "Locución masculina dinámica con tono de datos curiosos.",
+   "musica": "Beat instrumental electrónico de fondo constante.",
+   "efectos_sonido": [
+    "Swoosh de transiciones",
+    "Pop de logos",
+    "Efecto de impacto visual"
+   ],
+   "mezcla": "Voz prominente al frente con música constante al fondo."
+  },
+  "que_lo_hace_premium": [
+   "Modelado e iluminación 3D impecable de mapas geográficos.",
+   "Bucle perfecto narrativo y visual.",
+   "Excelente jerarquía visual de datos."
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+   {
+    "tecnica": "Elevación de estados en 3D",
+    "como_hacerlo_en_codigo": "Animar componentes SVG con transform: translateZ() y rotateX() usando interpolate() según frame actual."
+   },
+   {
+    "tecnica": "Transición de cámara entre estados",
+    "como_hacerlo_en_codigo": "Interpolar la propiedad transform/viewBox del contenedor mediante spring() de Remotion."
+   }
+  ],
+  "idea_para_ALIGN": "Vídeo tipo mapa 3D que muestre el servicio o producto más consumido de finanzas personales por región."
+ },
+ "id": "i24d9FJPEqs",
+ "url": "https://www.youtube.com/shorts/i24d9FJPEqs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "A MAIOR EMPRESA DE CADA ESTADO #brasil #geografia #empresas #curiosidades #shorts",
+ "canal": "Efeito Fronteira",
+ "vistas": 392255,
+ "ratio": 595.2
+}

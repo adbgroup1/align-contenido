@@ -1,0 +1,102 @@
+{
+ "id": "89DKdNzOvNw",
+ "url": "https://www.youtube.com/shorts/89DKdNzOvNw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Send it to your bestie #cute #relatable #animation #meme #funny",
+ "canal": "pio the platypus",
+ "vistas": 28058010,
+ "ratio": 33,
+ "duracion_s": 16,
+ "formato": "motion sin cara",
+ "nicho": "Animación / Entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Planteamiento interactivo con marcadores coloreando un corazón entre 'Money' y 'You'.",
+  "tecnica": "Dilema de elección visual con marcadores de colores",
+  "por_que_engancha": "Genera curiosidad inmediata sobre cuál opción ganará."
+ },
+ "segundo_gancho": "El personaje azul interviene a los 8s borrando 'Money' para reescribir 'YOU'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Mano dibuja el corazón e introduce las opciones.",
+   "tecnica_visual": "Animación de trazo manual"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 8,
+   "que_se_ve": "Marcador rosa rellena el corazón indicando 'Dinero'.",
+   "tecnica_visual": "Relleno con textura de rotulador"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 13,
+   "que_se_ve": "Personaje azul borra la palabra 'Money' y escribe 'YOU'.",
+   "tecnica_visual": "Borrado con máscara y escritura"
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 16,
+   "que_se_ve": "El corazón se vuelve azul representando la amistad sobre el dinero.",
+   "tecnica_visual": "Cambio de color y pose de victoria"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 4,
+  "segundos_por_plano_medio": 4,
+  "comentario": "Ritmo fluido guiado por acciones continuas de personajes."
+ },
+ "momento_wow": {
+  "segundo": 8,
+  "que_pasa": "El personaje azul borra la opción 'Money' para imponer 'YOU'."
+ },
+ "cierre": {
+  "tipo": "Emotivo / Cómico",
+  "hace_bucle": true,
+  "cta": "Send it to your bestie"
+ },
+ "tipografia": {
+  "estilo": "Manuscrita / Redondeada",
+  "animacion": "Escritura dinámica y sustitución de texto",
+  "subtitulos": "Encabezado estático en cartela negra"
+ },
+ "color_y_luz": "Fondo blanco limpio con paleta rosa y azul pastel altamente contrastada.",
+ "camara_y_transiciones": [
+  "Plano fijo vertical",
+  "Desplazamiento de cámara suave"
+ ],
+ "efectos": [
+  "Stroke drawing animation",
+  "Eraser clip-path mask",
+  "Squish and stretch"
+ ],
+ "graficos_y_datos": "Ilustración 2D de personajes estilo cute/kawaii.",
+ "sonido": {
+  "voz": "Efectos vocales de personajes (squeaks)",
+  "musica": "Tema retro arcade alegre",
+  "efectos_sonido": [
+   "SFX de rotulador",
+   "Pop de borrador",
+   "Voces cómicas"
+  ],
+  "mezcla": "Música de fondo sincronizada con efectos de sonido destacados en cada acción"
+ },
+ "que_lo_hace_premium": [
+  "Timing perfecto entre animación y audio",
+  "Fluidez en los principios de animación (squish/stretch)",
+  "Diseño limpio y reconocible"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto de dibujado de trazo SVG",
+   "como_hacerlo_en_codigo": "Interpolar `strokeDashoffset` con `interpolate(frame, [0, 30], [pathLength, 0])` en un elemento SVG `<path>`."
+  },
+  {
+   "tecnica": "Borrado dinámico de texto",
+   "como_hacerlo_en_codigo": "Usar `<Img>` o `<SVG>` con `clipPath` animado cuya posición X coincide con la coordenada del personaje borrador."
+  }
+ ],
+ "idea_para_ALIGN": "Dilema financiero visual: un personaje borra 'Gasto impulsivo' y escribe 'Inversión ETF' para llenar el corazón de libertad financiera."
+}

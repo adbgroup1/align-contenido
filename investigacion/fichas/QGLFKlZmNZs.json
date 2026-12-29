@@ -1,0 +1,87 @@
+{
+ "id": "QGLFKlZmNZs",
+ "url": "https://www.youtube.com/shorts/QGLFKlZmNZs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "His family expected ₹1 Crore. his SIP portfolio was ₹11 Crores!",
+ "canal": "Angel One Podcasts",
+ "vistas": 39906,
+ "ratio": 3.6,
+ "duracion_s": 118,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas personales e inversión",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande: 'They Expected ₹1 Crore. He Built ₹11 Crore.' sobre un fondo limpio.",
+  "tecnica": "Contraste de expectativas vs. realidad",
+  "por_que_engancha": "Genera curiosidad inmediata mediante una cifra sorprendente y un conflicto de expectativas."
+ },
+ "segundo_gancho": "A los 0:48, cuando se revela que el corpus real era de 11 crores, superando por 10 veces la expectativa inicial.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Primer plano del ponente hablando, texto dinámico superpuesto.",
+   "tecnica_visual": "Corte rápido a plano medio con subtítulos animados"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 118,
+   "que_se_ve": "Plano medio del ponente y la entrevistadora, alternando con gráficos de texto.",
+   "tecnica_visual": "Edición de entrevista con superposición de texto cinético"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 15,
+  "segundos_por_plano_medio": 7.8,
+  "comentario": "Ritmo constante, apoyado por la aparición frecuente de texto que refuerza el mensaje."
+ },
+ "momento_wow": {
+  "segundo": 48,
+  "que_pasa": "El ponente revela que el monto real acumulado era de 11 crores, dejando a la entrevistadora visiblemente sorprendida."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción directa",
+  "hace_bucle": false,
+  "cta": "Invita a ver el podcast completo en el canal de YouTube de Angel One."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif moderna, negrita, limpia",
+  "animacion": "Aparición suave (fade-in) y deslizamiento lateral",
+  "subtitulos": "Subtítulos dinámicos que resaltan palabras clave en azul"
+ },
+ "color_y_luz": "Iluminación de estudio profesional, tonos neutros con acentos en azul corporativo.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom suave en momentos clave"
+ ],
+ "efectos": [
+  "Texto cinético",
+  "Resaltado de palabras clave"
+ ],
+ "graficos_y_datos": "Uso de texto grande para enfatizar cifras financieras clave.",
+ "sonido": {
+  "voz": "Voz en off clara y profesional",
+  "musica": "Música de fondo sutil, inspiradora y de baja intensidad",
+  "efectos_sonido": [
+   "Sonidos de 'pop' al aparecer el texto"
+  ],
+  "mezcla": "Equilibrada, la voz predomina sobre la música"
+ },
+ "que_lo_hace_premium": [
+  "Calidad de audio impecable",
+  "Edición de texto coherente con la marca",
+  "Narrativa estructurada como una historia"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto cinético con resaltado",
+   "como_hacerlo_en_codigo": "Usar 'interpolate' para animar la opacidad y el 'scale' del texto, y un componente 'AbsoluteFill' para el fondo del resaltado."
+  },
+  {
+   "tecnica": "Aparición de datos financieros",
+   "como_hacerlo_en_codigo": "Implementar 'spring' para animar el valor numérico de 0 a 11 con un formato de moneda dinámico."
+  }
+ ],
+ "idea_para_ALIGN": "Utilizar una línea de tiempo visual animada en la parte inferior que muestre el crecimiento del capital año tras año mientras el ponente narra la historia."
+}

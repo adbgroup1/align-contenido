@@ -1,0 +1,83 @@
+{
+ "id": "JOCFmEDy1wo",
+ "url": "https://www.youtube.com/shorts/JOCFmEDy1wo",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Kevin O'Leary's Mom Hid This From Both Her Husbands",
+ "canal": "Low Point High Point",
+ "vistas": 153681,
+ "ratio": 830.7,
+ "duracion_s": 48,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "La madre de Kevin O'Leary mantuvo sus cuentas en secreto de sus dos maridos.",
+  "tecnica": "Narrativa de misterio y revelación personal",
+  "por_que_engancha": "Utiliza una figura de autoridad (Kevin O'Leary) y una premisa intrigante que desafía las normas sociales."
+ },
+ "segundo_gancho": "Cuando ella falleció, el abogado llamó a Kevin para revelarle que su madre, a quien creía de clase media, tenía una fortuna secreta.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 48,
+   "que_se_ve": "Alternancia entre el rostro de Kevin O'Leary y animaciones 3D explicativas (cajas fuertes, gráficos de barras, activos financieros).",
+   "tecnica_visual": "Split screen dinámico con subtítulos cinéticos"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 2.1,
+  "comentario": "Ritmo rápido y constante, sincronizado con los golpes de voz y los cambios de datos en pantalla."
+ },
+ "momento_wow": {
+  "segundo": 24,
+  "que_pasa": "Se muestra el crecimiento exponencial de la inversión durante 55 años, visualizando el poder del interés compuesto."
+ },
+ "cierre": {
+  "tipo": "Inspiracional",
+  "hace_bucle": true,
+  "cta": "Aplicar la estrategia de diversificación de Georgette."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, alta legibilidad",
+  "animacion": "Aparición palabra por palabra con resaltado de color en palabras clave (naranja/amarillo)",
+  "subtitulos": "Estilo 'Alex Hormozi' con énfasis en palabras clave"
+ },
+ "color_y_luz": "Contraste alto, fondo oscuro en la entrevista, colores vibrantes en las animaciones 3D para resaltar los activos.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom sutil en el rostro del entrevistado para enfatizar emoción"
+ ],
+ "efectos": [
+  "Sonidos de caja fuerte",
+  "Sonidos de monedas",
+  "Efectos de 'pop' en los gráficos"
+ ],
+ "graficos_y_datos": "Gráficos 3D minimalistas que simplifican conceptos financieros complejos (acciones, bonos, diversificación).",
+ "sonido": {
+  "voz": "Entrevista clara con tono serio y reflexivo",
+  "musica": "Música de fondo tipo 'lo-fi' o 'corporate chill' con ritmo constante",
+  "efectos_sonido": [
+   "Ding de monedas",
+   "Sonido metálico de caja fuerte"
+  ],
+  "mezcla": "Voz principal en primer plano, música de fondo a volumen bajo"
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta entre audio y elementos visuales",
+  "Uso de una celebridad como gancho",
+  "Simplificación extrema de conceptos financieros"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráficos de barras animados",
+   "como_hacerlo_en_codigo": "Usar 'interpolate' para animar la altura de las barras basándose en el tiempo del video."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos",
+   "como_hacerlo_en_codigo": "Mapear un archivo JSON con marcas de tiempo y aplicar una clase CSS de animación 'pop' a cada palabra."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de 'Secretos de Inversión de los Millonarios' usando animaciones 3D similares para explicar estrategias de ahorro poco convencionales."
+}

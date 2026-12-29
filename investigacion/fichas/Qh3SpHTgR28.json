@@ -1,0 +1,109 @@
+{
+ "id": "Qh3SpHTgR28",
+ "url": "https://www.youtube.com/shorts/Qh3SpHTgR28",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Mi hermanita durante Noviembre🎄Navidad 🎁 #shorts #humor #tiktokvideo #comedia #Funny #fyp",
+ "canal": "Gabriela Flores Villar",
+ "vistas": 22865541,
+ "ratio": 1.2,
+ "duracion_s": 100,
+ "formato": "otro",
+ "nicho": "Comedia y humor situacional",
+ "hook": {
+  "texto_y_visual_0_3s": "Chica cepillándose aceleradamente sosteniendo un peluche con el título 'Mi hermanita durante Noviembre'",
+  "tecnica": "Acción acelerada con sonido exagerado y grito",
+  "por_que_engancha": "Genera curiosidad inmediata mediante comedia visual de ritmo rápido."
+ },
+ "segundo_gancho": "La chica se acuesta y despierta al instante gritando que ya se siente diciembre.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Chica cepillándose los dientes frenéticamente y saliendo corriendo.",
+   "tecnica_visual": "Corte rápido y velocidad acelerada"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 19,
+   "que_se_ve": "Se lanza a la cama y despierta al instante eufórica por la Navidad.",
+   "tecnica_visual": "Jump cut temporal inmediato"
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 45,
+   "que_se_ve": "Pide permiso a su madre para empezar a sacar adornos de Navidad.",
+   "tecnica_visual": "Plano y contraplano actuado por la misma creadora"
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 79,
+   "que_se_ve": "Abren la caja de adornos y la madre sufre una electrocución cómica con las luces.",
+   "tecnica_visual": "Efecto visual de descarga eléctrica y temblor"
+  },
+  {
+   "desde_s": 79,
+   "hasta_s": 100,
+   "que_se_ve": "Arman el árbol y terminan bailando juntas.",
+   "tecnica_visual": "Montaje dinámico con música festiva"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 34,
+  "segundos_por_plano_medio": 2.9,
+  "comentario": "Cortes frecuentes impulsados por el ritmo cómico de la actuación."
+ },
+ "momento_wow": {
+  "segundo": 71,
+  "que_pasa": "Efecto de electrocución cómica en la madre con temblor de cámara y rayos."
+ },
+ "cierre": {
+  "tipo": "Baile cómico festivo",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Título superior en banner azul redondo; subtítulos dinámicos inferiores.",
+  "animacion": "Aparición texto por texto según el diálogo.",
+  "subtitulos": "Color amarillo y blanco bien contrastado."
+ },
+ "color_y_luz": "Iluminación doméstica uniforme y limpia con paleta de colores navideños saturados.",
+ "camara_y_transiciones": [
+  "Cortes directos de salto (jump cuts)",
+  "Planos medios y primeros planos para enfatizar gestos",
+  "Movimiento dinámico en mano"
+ ],
+ "efectos": [
+  "Efecto de rayos eléctricos",
+  "Screen shake (vibración de pantalla)",
+  "Zoom in rápido en gestos de sorpresa"
+ ],
+ "graficos_y_datos": "Texto de título flotante permanente y subtítulos automáticos por voz.",
+ "sonido": {
+  "voz": "Voces actuadas expresivas y agudas en español.",
+  "musica": "Tema navideño festivo de fondo.",
+  "efectos_sonido": [
+   "SFX de cepillado",
+   "SFX de gritos y caídas",
+   "SFX de descarga eléctrica"
+  ],
+  "mezcla": "Audio enfocado en voces y efectos cómicos con música de apoyo."
+ },
+ "que_lo_hace_premium": [
+  "Gran ritmo de edición y sincronización cómica",
+  "Uso acertado de SFX para reforzar chistes",
+  "Subtítulos claros y buen manejo de doble personaje"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto Screen Shake",
+   "como_hacerlo_en_codigo": "Modificar transform: translate3d con valores pseudoaleatorios basados en Math.sin(frame) durante los frames del impacto."
+  },
+  {
+   "tecnica": "Subtítulos palabra a palabra sincronizados",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con timestamps usando interpolate() en la propiedad scale o opacity según el frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Sketch cómico: 'Tu amigo cuando cobra el aguinaldo en noviembre vs. cuando planea sus inversiones de fin de año'."
+}

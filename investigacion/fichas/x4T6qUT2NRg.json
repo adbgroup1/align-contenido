@@ -1,0 +1,99 @@
+{
+ "id": "x4T6qUT2NRg",
+ "url": "https://www.youtube.com/shorts/x4T6qUT2NRg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "He Got Next Year's Newspaper. Then He Saw the Last Page 📰😳",
+ "canal": "What If Lab",
+ "vistas": 21803,
+ "ratio": 171.7,
+ "duracion_s": 39,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y narrativa de suspenso",
+ "hook": {
+  "texto_y_visual_0_3s": "El protagonista sostiene un periódico con el titular 'MARKETS HIT RECORD' y el año 2027.",
+  "tecnica": "Promesa de valor y curiosidad temporal",
+  "por_que_engancha": "Introduce un elemento de ciencia ficción (viaje en el tiempo/predicción) aplicado a un tema de alto interés como el mercado de valores."
+ },
+ "segundo_gancho": "El giro narrativo donde el protagonista descubre su propio obituario en el periódico del futuro.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 13,
+   "que_se_ve": "El hombre leyendo el periódico en diferentes contextos (casa, oficina).",
+   "tecnica_visual": "Modelado 3D estilizado con transiciones suaves."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 25,
+   "que_se_ve": "Aparición de un fantasma, escritura de notas y conducción del coche.",
+   "tecnica_visual": "Efectos de partículas y cambio de perspectiva de cámara."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 39,
+   "que_se_ve": "El hombre leyendo las secciones de deportes, clima y finalmente su obituario.",
+   "tecnica_visual": "Zoom in dramático hacia el periódico y plano estático final."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.25,
+  "comentario": "Ritmo constante que acelera la tensión narrativa hacia el final."
+ },
+ "momento_wow": {
+  "segundo": 29,
+  "que_pasa": "El protagonista encuentra su propio obituario en el periódico, revelando que su muerte es inminente."
+ },
+ "cierre": {
+  "tipo": "Cliffhanger dramático",
+  "hace_bucle": true,
+  "cta": "Ninguna explícita, fomenta la reflexión."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, estilo periódico",
+  "animacion": "Aparición tipo máquina de escribir o fundido rápido",
+  "subtitulos": "Centrados, dinámicos, resaltando palabras clave"
+ },
+ "color_y_luz": "Paleta de colores neutros y desaturados para el entorno, con alto contraste en el periódico.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in gradual",
+  "Movimientos de cámara cinemáticos"
+ ],
+ "efectos": [
+  "Partículas de humo",
+  "Efecto de luz de semáforo",
+  "Desenfoque de fondo"
+ ],
+ "graficos_y_datos": "Gráficos de acciones simples y claros, integrados en el diseño del periódico.",
+ "sonido": {
+  "voz": "Narración en off con tono serio y misterioso",
+  "musica": "Música de suspenso tipo thriller que aumenta en intensidad",
+  "efectos_sonido": [
+   "Sonido de papel",
+   "Sonido de coche",
+   "Sonido de semáforo",
+   "Sonido de impacto"
+  ],
+  "mezcla": "Equilibrada, priorizando la voz sobre la música"
+ },
+ "que_lo_hace_premium": [
+  "Narrativa coherente",
+  "Calidad de modelado 3D",
+  "Diseño de sonido inmersivo",
+  "Uso efectivo del suspenso"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de texto sobre periódico",
+   "como_hacerlo_en_codigo": "Usar <AbsoluteFill> con <Sequence> para superponer texto sobre una imagen de periódico estática, usando 'interpolate' para el efecto de escritura."
+  },
+  {
+   "tecnica": "Gráficos de acciones",
+   "como_hacerlo_en_codigo": "Utilizar la librería 'react-chartjs-2' o componentes SVG personalizados con 'spring' para animar el crecimiento de las barras de acciones."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo donde los datos financieros de una empresa real se presenten como un 'periódico del futuro' que predice una caída o subida, usando la misma estética de suspenso."
+}
