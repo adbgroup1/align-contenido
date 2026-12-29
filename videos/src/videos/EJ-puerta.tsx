@@ -1,12 +1,12 @@
 /* PILOTO (29 dic 2026) · «Anoche llamaron a la puerta. Era yo.» Película de animación 3D: sin paneles, contadores ni cifras. */
 import React from "react";
-import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, interpolate, Sequence, useCurrentFrame, useVideoConfig } from "remotion";
 import { alternar, PlanoCine, Son } from "../estilos/cine";
 import { Aviso } from "../estilos";
 import { DefEscena, EscenaVoz, Montaje, PropsVoz } from "../kit";
 
 const I = (n: string) => `img/EJ-puerta/${n}.jpg`;
-export const EXTRA_EJPUERTA: Record<string, number> = { hook: 0.35, prestas: 0.25, risa: 0.15, otro: 0.25, cama: 0.55, cierre: 0.7, hoy: 1.3 };
+export const EXTRA_EJPUERTA: Record<string, number> = { hook: 0.15, prestas: 0.1, otro: 0.1, cama: 0.3, cierre: 0.4, hoy: 1.0 };
 
 /** Segundo en que se dice la palabra n (la voz entra 0,1 s después de empezar la escena). */
 const en = (v: EscenaVoz, n: number) => (v.palabras[Math.min(n, v.palabras.length - 1)]?.inicio ?? 0) + 0.1;
@@ -35,7 +35,7 @@ const ESCENAS: DefEscena[] = [
     id: "risa",
     render: ({ voz: v, dur }) => (
       <PlanoCine
-        poses={[{ en: 0, img: I("e3") }, ...alternar(I("e3b"), I("e3"), en(v, 4), dur / 30 - 1.1, 0.7), { en: dur / 30 - 1.1, img: I("e3b") }]}
+        poses={[{ en: 0, img: I("e3") }, ...alternar(I("e3b"), I("e3"), en(v, 3), dur / 30 - 1.1, 0.7), { en: dur / 30 - 1.1, img: I("e3b") }]}
         desde={{ x: 0.5, y: 0.42, z: 1.12 }}
         hasta={{ x: 0.6, y: 0.36, z: 1.5 }}
       />
@@ -46,8 +46,12 @@ const ESCENAS: DefEscena[] = [
     render: ({ voz: v }) => (
       <>
         <PlanoCine poses={[{ en: 0, img: I("e3b") }]} desde={{ x: 0.5, y: 0.42, z: 1.15 }} hasta={{ x: 0.82, y: 0.2, z: 2.1 }} ritmo="latigazo" enLatigazo={0.35} golpes={[0.35, 0.56, 0.77]} />
+        {/* «¡Otro yo!» se ve en el mismo instante en que se dice */}
+        <Sequence from={Math.round((en(v, 4) - 0.1) * 30)}>
+          <PlanoCine poses={[{ en: 0, img: I("e4") }]} desde={{ x: 0.5, y: 0.5, z: 1.03 }} hasta={{ x: 0.5, y: 0.46, z: 1.12 }} golpes={[0.02]} />
+        </Sequence>
         <Son f="toc-toc.wav" en={0.35} vol={0.8} />
-        <Son f="whoosh.wav" en={Math.max(0, en(v, 5) - 0.1)} vol={0.25} />
+        <Son f="whoosh.wav" en={Math.max(0, en(v, 4) - 0.1)} vol={0.25} />
       </>
     ),
   },
@@ -55,7 +59,7 @@ const ESCENAS: DefEscena[] = [
     id: "flores",
     render: ({ voz: v, dur }) => (
       <>
-        <PlanoCine poses={[{ en: 0, img: I("e4") }, ...alternar(I("e4b"), I("e4"), en(v, 4), dur / 30 - 0.3, 0.75)]} desde={{ x: 0.5, y: 0.5, z: 1.04 }} hasta={{ x: 0.46, y: 0.32, z: 1.6 }} />
+        <PlanoCine poses={[{ en: 0, img: I("e4") }, ...alternar(I("e4b"), I("e4"), en(v, 2), dur / 30 - 0.3, 0.75)]} desde={{ x: 0.48, y: 0.4, z: 1.3 }} hasta={{ x: 0.46, y: 0.32, z: 1.6 }} />
         <Son f="extra/trompetas.wav" vol={0.22} />
       </>
     ),
@@ -64,8 +68,8 @@ const ESCENAS: DefEscena[] = [
     id: "cama",
     render: ({ voz: v }) => (
       <>
-        <PlanoCine poses={[{ en: 0, img: I("e5") }, { en: en(v, 6), img: I("e5b") }]} desde={{ x: 0.5, y: 0.45, z: 1.04 }} hasta={{ x: 0.5, y: 0.37, z: 1.9 }} ritmo="latigazo" enLatigazo={en(v, 6)} />
-        <Son f="extra/rayon.wav" en={en(v, 6)} vol={0.22} />
+        <PlanoCine poses={[{ en: 0, img: I("e5") }, { en: en(v, 5), img: I("e5b") }]} desde={{ x: 0.5, y: 0.45, z: 1.04 }} hasta={{ x: 0.5, y: 0.37, z: 1.9 }} ritmo="latigazo" enLatigazo={en(v, 5)} />
+        <Son f="extra/rayon.wav" en={en(v, 5)} vol={0.22} />
       </>
     ),
   },
@@ -77,7 +81,7 @@ const ESCENAS: DefEscena[] = [
         <PlanoCine poses={[{ en: 0, img: I("e7b") }]} desde={{ z: 1.5, x: 0.5, y: 0.42 }} hasta={{ z: 1.62 }} golpes={[0.02]} />
         <Son f="sello.mp3" vol={0.55} />
         <Son f="ronquido.wav" en={0.9} vol={0.3} dur={5} />
-        <Aviso texto="Historia inventada. Contenido informativo, no es asesoramiento financiero." />
+        <Aviso y={1520} texto="Historia inventada. No es asesoramiento financiero." />
         <Fundido seg={0.35} />
       </>
     ),

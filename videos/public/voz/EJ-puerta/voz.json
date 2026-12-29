@@ -1,0 +1,442 @@
+{
+ "proveedor": "elevenlabs",
+ "modelo": "eleven_v4 + eleven_v3",
+ "voz": "2MReRxwHryPADP3eO7Va + CE9m1PQE2E76CKUkNL7C + R2Pq3ERXfDMQB548iPNB",
+ "reparto": {
+  "narrador": "alain",
+  "viejo": "villano",
+  "flores": "compa"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Anoche llamaron a la puerta. Y era yo.",
+   "archivo": "hook.mp3",
+   "segundos": 3.239184,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Anoche",
+     "inicio": 0.08,
+     "fin": 0.56
+    },
+    {
+     "t": "llamaron",
+     "inicio": 0.6,
+     "fin": 0.96
+    },
+    {
+     "t": "a",
+     "inicio": 1,
+     "fin": 1.04
+    },
+    {
+     "t": "la",
+     "inicio": 1.08,
+     "fin": 1.12
+    },
+    {
+     "t": "puerta.",
+     "inicio": 1.2,
+     "fin": 1.8
+    },
+    {
+     "t": "Y",
+     "inicio": 2.16,
+     "fin": 2.24
+    },
+    {
+     "t": "era",
+     "inicio": 2.32,
+     "fin": 2.56
+    },
+    {
+     "t": "yo.",
+     "inicio": 2.72,
+     "fin": 3.04
+    }
+   ]
+  },
+  {
+   "id": "setenta",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Pero con setenta años.",
+   "archivo": "setenta.mp3",
+   "segundos": 1.776327,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "Pero",
+     "inicio": 0.08000000000000007,
+     "fin": 0.2530000000000001
+    },
+    {
+     "t": "con",
+     "inicio": 0.3330000000000002,
+     "fin": 0.4930000000000003
+    },
+    {
+     "t": "setenta",
+     "inicio": 0.573,
+     "fin": 0.8930000000000002
+    },
+    {
+     "t": "años.",
+     "inicio": 1.0530000000000004,
+     "fin": 1.613
+    }
+   ]
+  },
+  {
+   "id": "prestas",
+   "personaje": "viejo",
+   "voz": "CE9m1PQE2E76CKUkNL7C",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¿Me prestas algo?",
+   "archivo": "prestas.mp3",
+   "segundos": 1.306122,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "¿Me",
+     "inicio": 0,
+     "fin": 0.16
+    },
+    {
+     "t": "prestas",
+     "inicio": 0.227,
+     "fin": 0.72
+    },
+    {
+     "t": "algo?",
+     "inicio": 0.8,
+     "fin": 1.28
+    }
+   ]
+  },
+  {
+   "id": "ahorros",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "¿Y mis ahorros?",
+   "archivo": "ahorros.mp3",
+   "segundos": 1.253878,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "inicio": 0.08000000000000007,
+     "fin": 0.10299999999999976
+    },
+    {
+     "t": "mis",
+     "inicio": 0.18299999999999983,
+     "fin": 0.34299999999999997
+    },
+    {
+     "t": "ahorros?",
+     "inicio": 0.42300000000000004,
+     "fin": 1.0629999999999997
+    }
+   ]
+  },
+  {
+   "id": "risa",
+   "personaje": "viejo",
+   "voz": "CE9m1PQE2E76CKUkNL7C",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Ja! ¿Qué ahorros? Siempre decías: empiezo el mes que viene.",
+   "archivo": "risa.mp3",
+   "segundos": 5.146122,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "¡Ja!",
+     "inicio": 0,
+     "fin": 0.24
+    },
+    {
+     "t": "¿Qué",
+     "inicio": 0.52,
+     "fin": 0.88
+    },
+    {
+     "t": "ahorros?",
+     "inicio": 0.96,
+     "fin": 1.68
+    },
+    {
+     "t": "Siempre",
+     "inicio": 1.92,
+     "fin": 2.64
+    },
+    {
+     "t": "decías:",
+     "inicio": 2.68,
+     "fin": 3.64
+    },
+    {
+     "t": "empiezo",
+     "inicio": 3.69,
+     "fin": 4.08
+    },
+    {
+     "t": "el",
+     "inicio": 4.107,
+     "fin": 4.16
+    },
+    {
+     "t": "mes",
+     "inicio": 4.2,
+     "fin": 4.32
+    },
+    {
+     "t": "que",
+     "inicio": 4.36,
+     "fin": 4.48
+    },
+    {
+     "t": "viene.",
+     "inicio": 4.56,
+     "fin": 5.12
+    }
+   ]
+  },
+  {
+   "id": "otro",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Y vuelven a llamar. ¡Otro yo!",
+   "archivo": "otro.mp3",
+   "segundos": 2.429388,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "Y",
+     "inicio": 0.08000000000000007,
+     "fin": 0.16000000000000014
+    },
+    {
+     "t": "vuelven",
+     "inicio": 0.2400000000000002,
+     "fin": 0.47999999999999954
+    },
+    {
+     "t": "a",
+     "inicio": 0.5069999999999997,
+     "fin": 0.5329999999999995
+    },
+    {
+     "t": "llamar.",
+     "inicio": 0.5599999999999996,
+     "fin": 1.12
+    },
+    {
+     "t": "¡Otro",
+     "inicio": 1.3490000000000002,
+     "fin": 1.6799999999999997
+    },
+    {
+     "t": "yo!",
+     "inicio": 1.8399999999999999,
+     "fin": 2.1999999999999993
+    }
+   ]
+  },
+  {
+   "id": "flores",
+   "personaje": "flores",
+   "voz": "R2Pq3ERXfDMQB548iPNB",
+   "modelo": "eleven_v3",
+   "tiempos": "elevenlabs",
+   "texto": "¡Mismo sueldo! Yo empecé con poco. ¡Pero empecé!",
+   "archivo": "flores.mp3",
+   "segundos": 4.04898,
+   "aire": 0.05,
+   "palabras": [
+    {
+     "t": "¡Mismo",
+     "inicio": 0,
+     "fin": 0.4
+    },
+    {
+     "t": "sueldo!",
+     "inicio": 0.48,
+     "fin": 1.12
+    },
+    {
+     "t": "Yo",
+     "inicio": 1.333,
+     "fin": 1.76
+    },
+    {
+     "t": "empecé",
+     "inicio": 1.813,
+     "fin": 2.16
+    },
+    {
+     "t": "con",
+     "inicio": 2.2,
+     "fin": 2.32
+    },
+    {
+     "t": "poco.",
+     "inicio": 2.4,
+     "fin": 2.8
+    },
+    {
+     "t": "¡Pero",
+     "inicio": 2.96,
+     "fin": 3.28
+    },
+    {
+     "t": "empecé!",
+     "inicio": 3.36,
+     "fin": 4
+    }
+   ]
+  },
+  {
+   "id": "cama",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Los dos se quedan. Y solo tengo una cama.",
+   "archivo": "cama.mp3",
+   "segundos": 3.004082,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Los",
+     "inicio": 0.08000000000000007,
+     "fin": 0.2400000000000002
+    },
+    {
+     "t": "dos",
+     "inicio": 0.3200000000000003,
+     "fin": 0.40000000000000036
+    },
+    {
+     "t": "se",
+     "inicio": 0.47999999999999865,
+     "fin": 0.5599999999999987
+    },
+    {
+     "t": "quedan.",
+     "inicio": 0.5999999999999996,
+     "fin": 1.3599999999999994
+    },
+    {
+     "t": "Y",
+     "inicio": 1.4399999999999995,
+     "fin": 1.5199999999999996
+    },
+    {
+     "t": "solo",
+     "inicio": 1.5999999999999996,
+     "fin": 1.7599999999999998
+    },
+    {
+     "t": "tengo",
+     "inicio": 1.8399999999999999,
+     "fin": 2
+    },
+    {
+     "t": "una",
+     "inicio": 2.08,
+     "fin": 2.16
+    },
+    {
+     "t": "cama.",
+     "inicio": 2.1999999999999993,
+     "fin": 2.719999999999999
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "Bueno… empiezo el mes que viene.",
+   "archivo": "cierre.mp3",
+   "segundos": 2.246531,
+   "aire": 0,
+   "palabras": [
+    {
+     "t": "Bueno…",
+     "inicio": 0.08000000000000007,
+     "fin": 0.7599999999999998
+    },
+    {
+     "t": "empiezo",
+     "inicio": 0.8000000000000007,
+     "fin": 1.120000000000001
+    },
+    {
+     "t": "el",
+     "inicio": 1.1600000000000001,
+     "fin": 1.200000000000001
+    },
+    {
+     "t": "mes",
+     "inicio": 1.2800000000000011,
+     "fin": 1.3600000000000012
+    },
+    {
+     "t": "que",
+     "inicio": 1.4400000000000013,
+     "fin": 1.5199999999999996
+    },
+    {
+     "t": "viene.",
+     "inicio": 1.5600000000000005,
+     "fin": 2.173
+    }
+   ]
+  },
+  {
+   "id": "hoy",
+   "personaje": "narrador",
+   "voz": "2MReRxwHryPADP3eO7Va",
+   "modelo": "eleven_v4",
+   "tiempos": "elevenlabs, de una tirada",
+   "texto": "¡Hoy! ¡Empiezo hoy!",
+   "archivo": "hoy.mp3",
+   "segundos": 1.515102,
+   "aire": 0.35,
+   "palabras": [
+    {
+     "t": "¡Hoy!",
+     "inicio": 0.033500000000000085,
+     "fin": 0.5404999999999998
+    },
+    {
+     "t": "¡Empiezo",
+     "inicio": 0.5664999999999996,
+     "fin": 0.9935000000000009
+    },
+    {
+     "t": "hoy!",
+     "inicio": 1.073500000000001,
+     "fin": 1.5534999999999997
+    }
+   ]
+  }
+ ]
+}

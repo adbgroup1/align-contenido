@@ -13,10 +13,10 @@
   { "id": "setenta", "texto": "[amused] Pero con setenta años." },
   { "id": "prestas", "personaje": "viejo", "texto": "¿Me prestas algo?" },
   { "id": "ahorros", "texto": "[worried] ¿Y mis ahorros?" },
-  { "id": "risa", "personaje": "viejo", "texto": "¡Ja, ja! ¿Qué ahorros? Si siempre decías: empiezo el mes que viene." },
-  { "id": "otro", "texto": "[curious] Y entonces vuelven a llamar. [surprised] ¡Otro yo!" },
-  { "id": "flores", "personaje": "flores", "texto": "¡Mismo sueldo, misma edad! Yo empecé con poco. ¡Pero empecé!" },
-  { "id": "cama", "texto": "[nervous] Los dos se quieren quedar. Y solo tengo una cama." },
+  { "id": "risa", "personaje": "viejo", "texto": "¡Ja! ¿Qué ahorros? Siempre decías: empiezo el mes que viene." },
+  { "id": "otro", "texto": "[curious] Y vuelven a llamar. [surprised] ¡Otro yo!" },
+  { "id": "flores", "personaje": "flores", "texto": "¡Mismo sueldo! Yo empecé con poco. ¡Pero empecé!" },
+  { "id": "cama", "texto": "[nervous] Los dos se quedan. Y solo tengo una cama." },
   { "id": "cierre", "texto": "[whispers] Bueno… empiezo el mes que viene." },
   { "id": "hoy", "texto": "[muffled] ¡Hoy! ¡Empiezo hoy!" }
  ]
