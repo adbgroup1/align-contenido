@@ -137,7 +137,7 @@ del sótano con argolla y un candado abierto. Props: `trampilla` 0→1 (se abre)
 | banco | El auricular en primer término; al fondo, las estanterías en penumbra | quieta; la voz suena «de teléfono» (filtro) |
 | cartas | Tu mano cuelga; la luz descubre cajas llenas de sobres cerrados, todos con la misma ventanita | recorre las estanterías; papel |
 | prestamo | Un sobre abierto encima: «Préstamo reforma local · cuota» (sin cifras) | cenital |
-| cafetera | La cafetera grande desmontada sobre una manta, con una corbata de lazo de regalo… no: con una **toalla de playa** encima («de vacaciones») | se acerca; un tornillo rueda por el suelo |
+| cafetera | La cafetera grande desmontada sobre una manta, con una **toalla de playa** encima («de vacaciones») | se acerca; un tornillo rueda por el suelo |
 | nueva | El presupuesto sobre la cafetera, con una cifra grande que no se lee en voz | cenital |
 | limpios | El cuaderno de Rosa, que te has traído, abierto en «LIMPIOS» | quieta; una gota de agua cae sobre la palabra |
 | arriba | Luz de arriba: `rosa-d` a contraluz, en lo alto de la escalera | desde abajo hacia arriba (contrapicado); la música se corta |

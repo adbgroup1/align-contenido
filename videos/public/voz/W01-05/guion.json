@@ -24,7 +24,7 @@
   },
   {
    "id": "caja",
-   "texto": "[curious] Y la caja no miente: cada noche, llena. Rosa la cuenta… y no se lleva ni un billete."
+   "texto": "[curious] Y la caja no miente: cada noche, llena. Rosa, tu jefa, la cuenta… y no se lleva ni un billete."
   },
   {
    "id": "cuaderno",
@@ -32,7 +32,7 @@
   },
   {
    "id": "cafetera",
-   "texto": "[mysterious] Pero hay cosas que no cuadran. La cafetera grande lleva meses tapada. [chuckles softly] «Está de vacaciones», dice Rosa."
+   "texto": "[mysterious] La cafetera grande lleva meses tapada. [chuckles softly] «Está de vacaciones», dice Rosa."
   },
   {
    "id": "llave",
@@ -41,6 +41,10 @@
   {
    "id": "contrato",
    "texto": "[calm] El asesor deja el contrato en la barra. «Un euro. Firme aquí». [mischievously] Y te guiña un ojo."
+  },
+  {
+   "id": "cocinero",
+   "texto": "[tense] Leo, el cocinero, lo ha oído todo."
   },
   {
    "id": "leo",
