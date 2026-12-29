@@ -34,7 +34,7 @@ nada que pase los filtros (oro y bitcoin, ya esta semana; precios sueltos, bloqu
     vivas donde vivas.
   - **Dato:** 145 % y 10 jul 2027 (EFE, 23 dic 2026). Cuánto subieron los precios por los aranceles: **sin dato**; el
     guion usa un ejemplo redondo **marcado como ejemplo** («un juguete de 10 dólares…»).
-  - **Ángulo:** contador que cambia de unidad (H57, sin personaje): «un juguete de 10 dólares sale de China; en la aduana le ponen el 145 %: ¿quién pone
+  - **Ángulo** (cuéntalo como película: Alain metido en el lío, sin contador): «un juguete de 10 dólares sale de China; en la aduana le ponen el 145 %: ¿quién pone
     los 14,50?». Tres sospechosos (la fábrica, la tienda, tú): el que mira apuesta y la cuenta acaba en su carrito.
   - **Prueba:** [DW Español, «Por qué es Estados Unidos quien paga los aranceles…»](https://youtube.com/shorts/g8sChOfYxRw): **1,33 M** de vistas (mar 2025); en inglés, [Cash Gorilla, «Who Really Pays the Price?»](https://youtube.com/shorts/GndFJU8kYeY): **4,6 M** (ago 2025). Consultado con la API de YouTube el 29 dic.
   - **Mecanismo:** **el que mira elige o calcula, y se equivoca** (casi todos dicen «la fábrica china»).
@@ -164,7 +164,7 @@ nada que pase los filtros (oro y bitcoin, ya esta semana; precios sueltos, bloqu
     recuperarlos. Es la misma cuenta que hace cualquier negocio con cualquier gasto: cuánto margen deja cada venta.
   - **Dato:** 10 M$ / 30 s ≈ **333.000 $ por segundo** (cuenta propia sobre la cifra pedida). El margen por producto:
     **Ejemplo hipotético** (p. ej., «una bebida que deja 0,50 $»).
-  - **Ángulo:** contador que cambia de unidad: «10 millones por 30 segundos. Si cada lata te deja 50 centavos, ¿cuántas latas tienes que
+  - **Ángulo** (cuéntalo como película: Alain metido en el lío, sin contador): «10 millones por 30 segundos. Si cada lata te deja 50 centavos, ¿cuántas latas tienes que
     vender?». El que mira apuesta; el contador sube hasta **20 millones de latas**. Giro: y eso, solo para quedar igual.
   - **Prueba:** [Creating Wealth, «This Amazon Commercial Costs $20 Million Plus»](https://youtube.com/shorts/ehkPgPRxbxU): **436.000** vistas (mar 2026, tras el Super Bowl); [The Verge, Super Bowl ad 2015](https://youtube.com/shorts/NKeOJ5Y4Zk4): 123.000.
   - **Mecanismo:** **cifra gigante de algo que todos conocen** contra otra que la hace parecer una locura + **el que

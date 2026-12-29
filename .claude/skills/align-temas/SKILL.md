@@ -57,6 +57,7 @@ Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no 
 - **E-<n> · <tema en una frase>** · `P1|P2|P3|P4` · inversión: sí/no · caduca: <fecha o «no»>
   - **Por qué ahora:** <la noticia o el momento>, con fuente y fecha (enlace).
   - **Puente al dinero:** <una frase: qué tiene que ver con tu dinero o con invertir>.
+  - **El lío:** <qué le pasa a Alain, en una frase, y por qué da risa> (29 dic: son películas 3D; si no hay lío, no hay encargo).
   - **Dato:** <cifra con fuente y fecha> (o «sin dato»: el guion no inventa).
   - **Ángulo:** <la tensión o la pregunta que lo hace compartible, una línea; no el guion>.
   - **Prueba:** <enlace y vistas de un vídeo que demuestre que la gente ya se hace esta pregunta>.

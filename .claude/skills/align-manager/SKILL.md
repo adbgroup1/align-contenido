@@ -50,7 +50,7 @@ mirando las miniaturas de los 5 últimos vídeos (`media/`). **Si dudas, es «no
 
 ### 5 · Elige (hasta 5, solo los que no tienen ningún «no»)
 
-- Pasan a `Revisión manager OK`, con la hipótesis y el porqué en «Nota del manager», que empieza por `REVISIÓN 28 DIC: sin fallos`
+- Pasan a `Revisión manager OK`, con la hipótesis y el porqué en «Nota del manager», que empieza por `REVISIÓN 29 DIC: sin fallos`
   (así se sabe que pasó por estas reglas). Si son 2, son 2.
 - **La tanda:** al menos 3 de inversión, al menos 4 con un patrón de fuera, como mucho 2 variaciones de algo nuestro y como
   mucho 1 fuera de los cuatro mecanismos. Si la tanda de Ideas no da para eso, devuélvela y pide otra por el buzón. Los que se

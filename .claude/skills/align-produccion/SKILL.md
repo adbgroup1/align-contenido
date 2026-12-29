@@ -161,7 +161,7 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «La estructura de todo reel»
 11. **Commit y push**, para que exista la URL pública.
 12. **Actualiza la fila en Notion:**
     - Estado = `Aprobado` si no queda ningún «no» (si no, `Devuelto` con el motivo), y «Nota del manager» empezando por
-      `REVISIÓN 28 DIC: sin fallos` (en la actualidad, detrás de su prefijo `ACTUALIDAD · caduca …`);
+      `REVISIÓN 29 DIC: sin fallos` (en la actualidad, detrás de su prefijo `ACTUALIDAD · caduca …`);
     - «Enlace vídeo» = la URL de raw.githubusercontent;
     - «Nota viralidad», vacía: ya no se usa;
     - **pronóstico:** una línea en `investigacion/PRONOSTICOS.md`, columna «Producción»: `sí` o `no` llegará a 1.000 en Instagram, y
