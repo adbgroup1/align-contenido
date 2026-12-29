@@ -68,7 +68,7 @@ Cuenta los **días de publicación cubiertos**: días desde hoy con algo ya prog
 - **Ningún vídeo cubierto en los próximos 4 días:** no es cosa de Andrés: arréglalo tú, sin pedir relleno (un día vacío es mejor que un vídeo flojo). Los borradores de Metricool no cuentan. Si hay guiones en `Revisión manager OK`,
   lanza tú la producción dejando un mensaje en `buzon/` para Producción; si no hay guiones, pide a la Semana una
   tanda extra por el buzón. Solo si el freno es Metricool (límite del plan), va a «Necesito de ti:».
-- **Durante el ARRANQUE** (`GUIA.md`, «Publicación») solo está programado W01-01 (4 ene), a propósito: no lo cuentes como atasco ni como error.
+- **Durante el ARRANQUE** (`GUIA.md`, «Publicación») solo se programa lo que ya tiene el sí de Andrés: los días sin programar no son atasco ni error.
 
 ### Qué entra en «Necesito de ti:»
 
@@ -82,7 +82,7 @@ Cuenta los **días de publicación cubiertos**: días desde hoy con algo ya prog
   `investigacion/fichas/` con `"origen": "andres"` y `"visto": false`). Ponlo así: «N ideas tuyas sin ver
   (Instagram/TikTok): abre una sesión en el Mac y di "mira las ideas"». Andrés quiere que todas se vean.
 - **Dibujo parado:** si dos noches seguidas había fila `Pendiente` en `investigacion/ESCENAS.md` y sigue igual, una línea: «ChatGPT no ha dibujado».
-- **Vídeo listo para ver (solo en el ARRANQUE):** si hay uno nuevo en `Renderizado`, su título y su enlace.
+- **Vídeo listo para ver (solo en el ARRANQUE):** los que estén en `Renderizado` sin «Tu decisión», con su título, su enlace y el día en que saldrían; recuérdalo cada día hasta que conteste.
 - **No le preguntes a Andrés lo que deciden los datos** (voz, formato, hora, música…): eso lo resuelve el bucle.
 - **Atascos:**
   - filas en `Revisión manager OK` sin vídeo después de 2 días;
@@ -146,7 +146,7 @@ bien**. Va aparte de «Necesito de ti:» y se hace después del parte, en la mis
 - **Semana**, miércoles y domingo a las 11:00: commits `ideas:`, `hooks:`, `guion:` y `manager:`. **Corre después que
   tú:** en el informe de esos días va como «toca hoy a las 11:00», no como «no corrió».
 - **Producción**, cada día a las 13:00, y la de **actualidad**, a las 17:00: commits `produccion:` solo si había guiones.
-- **Decisiones**, cada día a las 21:00: lo aprobado, programado (una historia y dos básicos por semana). Un día vacío no es un fallo; en el ARRANQUE no programa nada nuevo.
+- **Decisiones**, cada día a las 21:00: lo aprobado, programado (una historia y dos básicos por semana). Un día vacío no es un fallo; en el ARRANQUE solo programa lo que tiene el sí de Andrés.
 
 Para lo que corre después de las 10:45 (Investigación de tarde, Producción, actualidad, Decisiones), mira **ayer**, no hoy.
 Si falta el rastro de un agente que tocaba, ponlo como **«no corrió o no dejó rastro»**. No digas «falló» sin
