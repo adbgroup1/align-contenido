@@ -11,7 +11,7 @@ desaparece al terminar.
   tener activos **TikTok** y **Facebook**.
 - **Dos tipos de vídeo (Andrés, 29 dic): cada semana, una historia en 3 partes y dos básicos con Alain** (`GUIA.md`, «La idea de la cuenta»), en Instagram (@align_finanzas), YouTube (@ALIGNbyADB), TikTok (@align_finance) y Facebook
   (página «ALIGN by ADB»).
-- **Los agentes deciden todo.** Solo durante el ARRANQUE (`GUIA.md`, «Publicación»), Andrés ve cada vídeo antes de que salga. **Es nuestro proyecto de vida: mucho más amor a cada vídeo** (Andrés, 29 dic; `GUIA.md`, primera sección).
+- **Los agentes deciden todo.** Durante el ARRANQUE (`GUIA.md`, «Publicación»), Andrés recibe cada vídeo antes de que salga; si no dice nada, se publica. **Es nuestro proyecto de vida: mucho más amor a cada vídeo** (Andrés, 29 dic; `GUIA.md`, primera sección).
 - **`GUIA.md` es la única guía y se lee entera** antes de trabajar, junto con **`investigacion/ERRORES.md`**. Si una skill o un
   mensaje viejo la contradice, manda la guía. **Cuando cambie una regla, se corrige en su sitio y se borra la vieja:** nada de
   añadir otra versión encima.
@@ -42,10 +42,10 @@ desaparece al terminar.
 - **«Estado»** recorre: `Idea → Guion → Revisión manager OK → Renderizado → Aprobado →
   Programado → Publicado → Analizado`, más `Devuelto`, `Cambios pedidos` y `Descartado`. **Producción pone
   `Aprobado`** cuando la pieza pasa la revisión de fallos de `GUIA.md`. `Tu revisión` ya no se usa.
-- **Si Andrés aprueba o veta un vídeo hablando con una sesión de Claude**, esa sesión pone «Tu decisión» = `Aprobar` o `Descartar` (o
+- **Si Andrés veta un vídeo hablando con una sesión de Claude**, esa sesión lo pasa a borrador en Metricool si ya estaba programado y pone «Tu decisión» = `Descartar` (o
   `Cambios` con «Tus comentarios»). Solo con una orden explícita suya.
 - **«Tu decisión» y «Tus comentarios» los rellena Andrés.** Nunca los cambies tú, salvo para vaciarlos
-  después de aplicar unos cambios. Si pone «Descartar» o «Cambios», se respeta. `Aprobar` es su sí, y solo hace falta durante el ARRANQUE.
+  después de aplicar unos cambios. Solo son su veto: si pone «Descartar» o «Cambios», se respeta. Vacío o `Aprobar`, el vídeo sale.
 
 ### Metricool (conector «Metricool»)
 

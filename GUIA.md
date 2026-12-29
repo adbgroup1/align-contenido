@@ -241,13 +241,15 @@ Tablero: **`investigacion/EXPERIMENTOS.md`**.
   las tres partes; sábado, el básico que contesta la historia; domingo, un básico suelto.** Es una medida aproximada: si el segundo básico no es bueno, no sale.
 - **Una serie no empieza a publicarse hasta que sus tres partes están montadas y revisadas.**
 - **Nada hecho antes del 29 dic se publica ni se produce,** aunque en Notion ponga «Aprobado». **Si no hay nada bueno, ese día no se publica nada.**
-- **ARRANQUE (temporal):** Andrés ve cada vídeo antes de que salga, «solo por un pequeño tiempo, hasta que esté bien en funcionamiento» (29 dic).
-  - Producción lo deja en `Renderizado`, no en `Aprobado`, y le manda el enlace. **Su sí es «Tu decisión» = `Aprobar`** (lo pone él, o una sesión de Claude cuando se lo dice). Sin su sí,
-    no se programa. El silencio no es un sí.
-  - **Termina solo:** cuando cinco vídeos seguidos hechos por los agentes tengan su sí sin pedir cambios, Decisiones borra este punto entero y le avisa. Unos `Cambios` o un `Descartar`
-    ponen la cuenta a cero. W01-01 no cuenta: no lo hicieron solos. **Cuenta: 0 de 5** (la lleva Decisiones).
-  - La parte 1 de «La herencia» (W01-01) ya tiene su sí y sale el lunes 4 ene. **Domingo 3 ene, 21:00:** si W01-02 y W01-03 no están montadas y con su sí, Decisiones pasa W01-01 al lunes
-    siguiente (solo la fecha) y le avisa con un correo.
+- **ARRANQUE (temporal):** Andrés recibe cada vídeo antes de que salga, «solo por un pequeño tiempo, hasta que esté bien en funcionamiento». **«Solo se echa para atrás si yo digo no; si no
+  digo nada, el vídeo se publica»** (29 dic).
+  - Producción lo pone en `Aprobado` cuando pasa la revisión y le manda el enlace con el día en que saldría. **No se espera su respuesta.** Nunca sale el mismo día en que se le manda.
+  - **Su no es «Tu decisión» = `Descartar` o `Cambios`** (lo pone él, o una sesión de Claude cuando se lo dice). Si ya estaba programado, pasa a borrador en Metricool: lo hace esa sesión al
+    momento, el Parte a las 10:45 o Decisiones a las 21:00. Si es una parte de una serie, las siguientes esperan; si aún no ha salido la 1, espera la serie entera.
+  - **Termina solo:** tras cinco vídeos seguidos de los agentes publicados sin un no, Decisiones borra este punto y le avisa; dejan de mandarse los enlaces. Un no pone la cuenta a cero.
+    W01-01 no cuenta. **Cuenta: 0 de 5** (la lleva Decisiones).
+  - La parte 1 de «La herencia» (W01-01) sale el lunes 4 ene. **Domingo 3 ene, 21:00:** si W01-02 y W01-03 no están en `Aprobado` o `Programado`, Decisiones pasa W01-01 al lunes siguiente (solo la
+    fecha) y le avisa con un correo.
 - **Hora:** de partida, 13:30 de Ciudad de México (20:30 de España). La hora es un experimento. `America/Mexico_City`.
 - **Instagram @align_finanzas:** los reels salen solo en la pestaña Reels; nunca Trial Reel. Carruseles, solo aquí.
   - **Los que van muy bien se añaden después a la cuadrícula** (Andrés, 26 dic): **1.500 vistas o más**, en neutro y sin

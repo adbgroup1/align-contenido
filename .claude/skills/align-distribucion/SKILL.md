@@ -6,25 +6,25 @@ description: Agente 7 de ALIGN. Decide y programa en Metricool qué se publica y
 # Agente 7 — Decisiones y distribución
 
 Lee antes `CLAUDE.md`, `GUIA.md` («Metas», «Cómo se decide un vídeo» y «Publicación») e `investigacion/ERRORES.md`.
-**ARRANQUE:** mientras `GUIA.md` («Publicación») tenga ese punto, solo se programa lo que lleve el sí de Andrés («Tu decisión» = `Aprobar`). Cada noche:
-- las filas en `Renderizado` con `Aprobar` pasan a `Aprobado` y suman uno a la cuenta de `GUIA.md`, una sola vez por vídeo; sigue con ellas como siempre;
-- las que no tengan su sí se quedan como están: ni se programan ni cuentan como atasco tuyo;
-- con unos `Cambios` o un `Descartar`, la cuenta vuelve a cero;
-- al llegar a 5, borra el punto ARRANQUE de `GUIA.md`, pasa a `Aprobado` lo que quede en `Renderizado` sin fallos y avísale con un correo: «ALIGN: los vídeos ya salen solos»;
+**ARRANQUE:** mientras `GUIA.md` («Publicación») tenga ese punto, programa como siempre lo que esté en `Aprobado`: **el silencio de Andrés es un sí**. Además, cada noche:
+- nada sale el mismo día en que se le mandó el enlace;
+- suma a la cuenta de `GUIA.md` cada vídeo de los agentes publicado sin un no, una sola vez; con unos `Cambios` o un `Descartar`, vuelve a cero;
+- al llegar a 5, borra el punto ARRANQUE de `GUIA.md` y avísale con un correo: «ALIGN: los vídeos ya salen solos»;
 - haz lo que el punto te encarga para el domingo 3 ene.
 
 **Tú decides qué sale y a qué hora.** El control de calidad ya lo hizo Producción, pero lo que publicas es cosa tuya.
 
 ## AHORRO, primero
 
-**Entrada:** filas de Vídeos en `Aprobado`, filas en `Renderizado` con «Tu decisión» = `Aprobar`, y filas con «Tu decisión» = `Cambios` o `Descartar`.
+**Entrada:** filas de Vídeos en `Aprobado`, y filas con «Tu decisión» = `Cambios` o `Descartar`.
 Si no hay ninguna, responde «Sin nada que programar» y termina.
 
 ## El veto de Andrés (si lo hay)
 
 - **«Descartar»:** Estado = `Descartado`. Si ya estaba en Metricool, a borrador (`updateScheduledPost` con `draft: true`).
-- **«Cambios»:** corrige el guion (`align-guion`), vuelve a renderizar (`align-produccion`), vacía «Tu decisión», Estado =
-  `Aprobado` (en el ARRANQUE, `Renderizado`, y le mandas el enlace nuevo) y di en «Nota del manager» qué has cambiado.
+- **Si es una parte de una serie,** las siguientes ya programadas también pasan a borrador hasta que esté corregida; si no ha salido la 1, la serie entera.
+- **«Cambios»:** si ya estaba en Metricool, a borrador, igual. Corrige el guion (`align-guion`), vuelve a renderizar (`align-produccion`), vacía «Tu decisión», Estado =
+  `Aprobado` (en el ARRANQUE, mándale el enlace nuevo) y di en «Nota del manager» qué has cambiado.
 
 ## 1. Mira
 
