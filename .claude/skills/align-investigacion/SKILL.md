@@ -67,68 +67,19 @@ Por cada `investigacion/datos/<id>.json`:
 `"fuente": "gemini"`. Las de `"fuente": "claude"` cuentan para hooks, temas, formato y lo que pide el público, y las de
 `"fuente": "claude+fotogramas"` también para el estilo visual, la composición y las capas.
 
-## Paso 0 — Revisión de imágenes (cada noche, antes de investigar)
+## Paso 0 — Revisión de las escenas (cada noche, antes de investigar)
 
-**Por qué tú (18 nov 2026, decidido por Andrés):** eres quien sabe qué funciona en los virales, así que
-eres el filtro de calidad de las imágenes antes de que Producción (cada día a las 13:00) las monte.
+ChatGPT dibuja a las 22:30; tú las miras a las 03:00, antes de que Producción las monte a las 13:00. Mira en `investigacion/ESCENAS.md` lo que haya pasado a `Dibujado`
+desde ayer; si no hay nada, sigue con la investigación.
 
-### AHORRO de este paso
+Lee `videos/public/img/<ID>/escenas.md` y **mira cada `.jpg` con Read**, de sí o no:
+1. ¿Se entiende lo que pasa en medio segundo y sin sonido, y la broma se ve?
+2. ¿Es la misma cara, ropa y decorado que en la hoja y en las demás escenas? ¿Manos y ojos bien?
+3. ¿La pose B solo cambia el gesto? (se alternan como fotogramas: si salta la cámara, no sirve)
+4. ¿Sin letras, logos, rayas de movimiento ni nada importante arriba (12 %) o abajo (22 %)?
+5. ¿Parece un fotograma de una película que irías a ver?
 
-- `git pull --ff-only`. Mira las carpetas `videos/public/img/<ID>/` de los vídeos de Notion con Estado
-  `Revisión manager OK`.
-- **Hay trabajo** solo si alguna tiene un `.jpg` sin revisar: que no está en su `revision.json`, o cuyo
-  `md5` (`md5sum <id>.jpg`) no coincide con el apuntado (es decir, que se ha rehecho).
-- Si no hay nada que revisar, sigue directamente con la investigación.
-
-### Cómo revisar cada imagen
-
-Lee el guion de ese vídeo en Notion (solo la fila `IMAGEN:` de esa escena, la voz de esa escena y la de al
-lado) y **mira el `.jpg` con Read**. Puntúa con estas preguntas:
-
-1. **Cuenta la escena:** ¿se entiende la metáfora del guion en medio segundo y sin sonido?
-2. **Reglas del kit** (`videos/KIT.md`, «Imágenes generadas»): nada de texto, letras, marcas ni logos; manos
-   y caras sin deformar; el objeto en la franja central (de 420 a 1.500 px de alto en 1080×1920), con
-   arriba y abajo libres para el texto y los subtítulos.
-3. **Continuidad:** el mismo objeto, ángulo y luz en todas las imágenes del vídeo que llevan `ref`.
-4. **Marca:** fondo azul marino, acentos cobalto y lavanda, render 3D limpio. Nada de colores chillones.
-5. **Acabado viral:** ¿parece de un canal profesional o casero? Si existe `investigacion/TECNICAS.md`, usa su
-   sección «Qué hace que parezca premium». Un objeto claro y con contraste gana a una escena recargada.
-
-### Veredicto (uno por imagen)
-
-| Veredicto | Cuándo | Qué haces |
-|---|---|---|
-| `aprobada` | Pasa las 5 preguntas | Nada más |
-| `corregida` | Falla algo que se arregla sin generar otra: encuadre, objeto descentrado, poco contraste, brillo | Corrígelo con `ffmpeg` sobre el `.jpg` (recortar y reescalar a 1080×1920, `eq=contrast=…:brightness=…`). Mira el resultado. Si no queda bien, pasa a `rehacer` |
-| `rehacer` | Texto o logo, deformaciones, no cuenta la escena, rompe la continuidad o parece casera | Reescribe su `prompt` en `imagenes.json` (en inglés, corrigiendo justo lo que falla) y apunta el motivo en castellano |
-| `sin imagen` | Ya se rehízo 2 veces y sigue sin valer | Producción monta esa escena con piezas del kit |
-
-**No te pongas exquisito:** si una imagen cumple y solo podría ser algo mejor, apruébala. Rehacer cuesta
-una sesión de Andrés en el Mac.
-
-### Dejarlo apuntado
-
-Escribe o actualiza `videos/public/img/<ID>/revision.json`:
-
-```json
-{
-  "revisado": "2026-11-19",
-  "estado": "aprobadas",
-  "imagenes": {
-    "06-carrito-lleno": { "veredicto": "aprobada", "md5": "…" },
-    "07-carrito-vacio": { "veredicto": "rehacer", "md5": "…", "intentos": 1,
-                          "motivo": "El carrito sale con un logo en el lateral" }
-  }
-}
-```
-
-- `estado` es `aprobadas` cuando todas son `aprobada`, `corregida` o `sin imagen`: **ese vídeo pasa a
-  Producción**. Si alguna es `rehacer`, `estado` = `pendiente`.
-- `intentos` suma 1 cada vez que una imagen vuelve como `rehacer`.
-- Después de una `corregida`, apunta el `md5` del `.jpg` ya corregido.
-- Si hay alguna `rehacer`, escribe en «Nota del manager» de esa fila una línea:
-  «Imágenes para rehacer: 07-carrito-vacio (logo en el lateral)». El parte diario se lo avisa a Andrés.
-- **Commit y push** de `videos/public/img/` con el mensaje `revision imagenes: <IDs>`.
+Con un «no»: la fila pasa a `Repetir`, y en `escenas.md` pones qué escena y qué cambiar, en una frase. Commit.
 
 ## Modo A — Estudio de 100 (una vez, o cuando el mensaje de lanzamiento lo pida)
 
@@ -234,8 +185,8 @@ Es una ronda de unas 8 fichas (antes 5; 10 dic), que el mensaje de lanzamiento a
    bien»):** si el tema es de los que se pasan en pocos días (una noticia que se comenta en medio mundo, un meme o un audio del momento, una fecha que
    llega ya) y encaja con ALIGN, **y seguirá vivo dentro de 2 días, escribe su guion hoy.** Sale mañana o
    pasado, nunca hoy.
-   - Escribe tú el guion siguiendo `.claude/skills/align-guion/SKILL.md`: 30 s como máximo, un estilo que ya exista en
-     `videos/src/estilos/`, sin `IMAGEN:`, con uno de los cuatro mecanismos de `ERRORES.md`, su `APUESTA` y los límites legales de `GUIA.md` (cifras con fuente; si
+   - Escribe tú el guion siguiendo `.claude/skills/align-guion/SKILL.md`: 30 s como máximo, estilo `cine`, con su
+     encargo de escenas en `investigacion/ESCENAS.md`, con uno de los cuatro mecanismos de `ERRORES.md`, su `APUESTA` y los límites legales de `GUIA.md` (cifras con fuente; si
      no está verificada, sin cifra).
    - Crea la fila en Vídeos (ID: el siguiente libre de la semana en curso) con Estado = `Revisión manager OK` y
      «Nota del manager» empezando por **`ACTUALIDAD · caduca <fecha> · <tema>`**. Commit y push.

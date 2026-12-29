@@ -1,0 +1,23 @@
+{
+ "modelo": "eleven_v3",
+ "reparto": { "narrador": "alain", "viejo": "villano", "flores": "compa" },
+ "apuesta": {
+  "patron": "Persona con un conflicto de dinero en la primera frase y dos personas, la misma situación, dos finales (mecanismos 3 y 4 de GUIA.md)",
+  "eleccion": "A cuál de tus dos yo de setenta años le abres la puerta",
+  "error_evitado": "Paneles, contadores y cifras leídas: aquí no hay ni un número en pantalla",
+  "sorpresa": "Vuelven a llamar y entra otro yo, con pizza y maleta de vacaciones; al final duermen los tres en la misma cama",
+  "distinto": "Película de animación 3D con escenas dibujadas, sin rótulos ni gráficos"
+ },
+ "escenas": [
+  { "id": "hook", "texto": "[conspiratorial] Anoche llamaron a la puerta. [nervous] Y era yo." },
+  { "id": "setenta", "texto": "[amused] Pero con setenta años." },
+  { "id": "prestas", "personaje": "viejo", "texto": "¿Me prestas algo?" },
+  { "id": "ahorros", "texto": "[worried] ¿Y mis ahorros?" },
+  { "id": "risa", "personaje": "viejo", "texto": "¡Ja, ja! ¿Qué ahorros? Si siempre decías: empiezo el mes que viene." },
+  { "id": "otro", "texto": "[curious] Y entonces vuelven a llamar. [surprised] ¡Otro yo!" },
+  { "id": "flores", "personaje": "flores", "texto": "¡Mismo sueldo, misma edad! Yo empecé con poco. ¡Pero empecé!" },
+  { "id": "cama", "texto": "[nervous] Los dos se quieren quedar. Y solo tengo una cama." },
+  { "id": "cierre", "texto": "[whispers] Bueno… empiezo el mes que viene." },
+  { "id": "hoy", "texto": "[muffled] ¡Hoy! ¡Empiezo hoy!" }
+ ]
+}

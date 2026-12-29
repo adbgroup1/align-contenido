@@ -8,3 +8,6 @@ videos/public/img/**/*.png
 
 # Fotos reales de Alain: solo en el Mac (repo publico)
 videos/public/perfil-local/
+
+# Pruebas de voz con el Mac
+videos/public/voz/**/*.wav

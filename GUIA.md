@@ -1,7 +1,18 @@
 # Guía de ALIGN — la leen TODOS los agentes antes de trabajar
 
-*Reescrita entera el 26 de diciembre de 2026; al día con las decisiones de Andrés del 28. Es la única versión vigente: no hay capas ni «versión anterior». Cuando
+*Reescrita entera el 26 de diciembre de 2026; al día con las decisiones de Andrés del 29. Es la única versión vigente: no hay capas ni «versión anterior». Cuando
 una regla cambie, se corrige aquí y se borra la vieja; no se añade otra encima.*
+
+## Este es nuestro proyecto de vida
+
+Andrés, 29 dic: el contenido que hacíamos «es tan malo que da pena». «Hay que darle **mucho más amor a los vídeos** para que sean mejores. Traslada a
+todos los agentes que **es su proyecto de vida** y que debemos **perfeccionar la producción**.»
+
+- **No rellenamos un calendario: hacemos películas cortas.** Cada agente trabaja como si este vídeo fuera el único por el que le van a recordar.
+- **«Cumple» no es suficiente.** Antes de entregar, pregúntate: ¿se lo enseñaría orgulloso a Andrés diciendo «esto es lo mejor que sé hacer»? Si dudas, sigue.
+- **Una vuelta más, siempre:** cuando creas que está, busca lo más flojo y mejóralo. Una frase, un gesto, un silencio, un sonido.
+- **Menos y mejor:** tres vídeos muy buenos a la semana valen más que siete. Un día vacío no es un fallo; un vídeo flojo, sí.
+- **El modelo es `EJ-puerta`** («Anoche llamaron a la puerta. Era yo.»): míralo antes de escribir, dibujar o montar. Es el suelo, no el techo.
 
 ## Metas
 
@@ -108,6 +119,8 @@ salen de una casilla pendiente:
 | 6 | ¿Hay al menos una broma que se ve, no solo que se dice? | Buscarla en la situación |
 | 7 | ¿El que mira elige, calcula o apuesta, y se lo mandaría a alguien concreto? | Rehacer la apuesta |
 | 8 | ¿Cumple los límites legales, la moneda, el neutro y los 30 s? | Corregir |
+| 9 | ¿Parece una película y no una presentación? (sin paneles, contadores, gráficas, pizarras, chapas ni fondos oscuros con texto) | Otra puesta en escena |
+| 10 | ¿Se lo enseñarías orgulloso a Andrés como lo mejor que sabes hacer? | Una vuelta más, o no sale |
 
 ## Se aprende de fuera
 
@@ -132,8 +145,8 @@ salen de una casilla pendiente:
 
 - **Versión corta (15–30 s), 6 piezas:** gancho, promesa, cuerpo, bucle, cuerpo final y cierre.
 - **Sin bucle abierto o sin promesa, el guion no está terminado.** Cada fila lleva su pieza en «Nota».
-- **Las piezas son el esqueleto, no el dibujo:** dos vídeos con las mismas piezas no pueden parecerse. Contadores, chapas y «2 de 3»,
-  solo si la historia los pide.
+- **Las piezas son el esqueleto, no el dibujo:** dos vídeos con las mismas piezas no pueden parecerse. Nada de contadores, chapas ni
+  «2 de 3».
 - **Duración: 30 s como máximo** en los guiones nuevos (28 dic, en prueba): normalmente, la versión corta, sin segundo bucle ni
   relleno. Los que ya estaban hechos salen como están.
 - **Algo cambia en pantalla cada 2–3 s.** El conflicto va en la primera frase; se encadena con «pero» y «así que».
@@ -165,8 +178,8 @@ salen de una casilla pendiente:
 ## Personajes, imagen y cierre
 
 - **Solo se repite un personaje: Alain animado.** No hay más personajes de serie, ni animales ni objetos con cara fijos (Andrés,
-  28 dic). La Tía Chuy, el Cochinito, la liebre, la tortuga, La Calcu y los demás, fuera. El **contador que cambia de unidad**
-  sigue valiendo, sin nombre ni cara.
+  28 dic). La Tía Chuy, el Cochinito, la liebre, la tortuga, La Calcu y los demás, fuera. También el
+  contador que cambia de unidad (29 dic).
 - **Si no es Alain, alguien creado para esa historia**, y ahí va la creatividad. **Se entiende quién es y qué quiere desde su primera
   frase.** Nada que solo pille quien vio otro vídeo.
 - **Ningún vídeo comparte composición con el anterior**, ni se parece a los 5 últimos: cambian el sitio, el encuadre, lo que se
@@ -176,15 +189,19 @@ salen de una casilla pendiente:
   objeto que se monta pieza a pieza en un plano fijo.
 - **CTA solo si suma**, concreto y mejor dicho por un personaje que en una tarjeta. La petición genérica de envío no
   mueve compartidos (W52-09, 0). Lo único obligatorio al final es `<Aviso />`.
-- **Todo se dibuja en código.** Las `IMAGEN:` de ChatGPT son opcionales y nadie las espera.
+- **Los reels son películas de animación 3D (Andrés, 29 dic).** Las escenas las dibuja ChatGPT en su nube cada noche a las 22:30, sin nadie delante; Producción
+  las anima con el estilo `cine` (`videos/KIT.md`, «Cine») al día siguiente. Circuito: guion → `videos/public/img/<ID>/escenas.md` y fila en
+  `investigacion/ESCENAS.md` → ChatGPT dibuja → Producción monta. **Un reel sin sus escenas dibujadas no se monta:** espera, no se sustituye por dibujos en código.
+- **Las cifras se vuelven cosas y gestos**, no números en pantalla: un bolsillo vacío, una maleta, una cama para tres. Como mucho, una cifra escrita en todo el
+  vídeo, y solo si sin ella no se entiende o la ley la pide.
 - **Subtítulos grandes**: tiene que entenderse sin sonido. **Zona segura (1080×1920):** nada importante en los 220 px de
   arriba, los 420 de abajo, los 120 de la derecha ni los 90 de la izquierda.
 
 ## Voz, música y sonido
 
 - **Nunca un vídeo sin voz** (la prueba muda hizo 19 vistas).
-- **Alain narra unos 3 de cada 7**, sobre todo los de inversión, como personaje animado: `REPARTO: narrador → alain`, con
-  una `POSE` por escena (`KIT.md`, «Alain, el narrador»). Cercano, en primera persona y con gracia; explica y opina,
+- **Alain es el protagonista de casi todos:** la cuenta se apoya en su imagen (Andrés, 29 dic). Le pasan cosas y las cuenta él: `REPARTO: narrador → alain`, con su
+  personaje 3D de las hojas de `videos/public/personaje/hojas/`. Cercano, en primera persona y con gracia; explica y opina,
   **nunca dice qué comprar**.
   - **Siempre su voz clonada con su modelo** (`personajes.alain`: `eleven_v4`). **Nunca `eleven_v3`** (suena mexicano) y
     **nunca se acelera**: si sale largo, se recorta el texto. Habla más despacio: unas 2,3 palabras por segundo.
@@ -214,7 +231,8 @@ fuera) y 2 para explorar. Explorar más cuesta vídeos flojos, y la meta es que 
 
 ## Publicación
 
-- **Un reel al día, nunca dos** (Andrés, 28 dic). **Si no hay nada bueno, ese día no se publica nada:** un hueco no se rellena
+- **Un reel al día como máximo, nunca dos** (Andrés, 28 dic), y lo normal son 3 o 4 a la semana mientras subimos el nivel (29 dic).
+- **Nada del estilo antiguo se publica ni se produce,** aunque en Notion ponga «Aprobado». **Si no hay nada bueno, ese día no se publica nada:** un hueco no se rellena
   con algo flojo ni viejo.
 - **Hora:** de partida, 13:30 de Ciudad de México (20:30 de España). La hora es un experimento. `America/Mexico_City`.
 - **Instagram @align_finanzas:** los reels salen solo en la pestaña Reels; nunca Trial Reel. Carruseles, solo aquí.

@@ -23,3 +23,4 @@ export * from "./tres-d";
 export * from "./buscador";
 export * from "./collage";
 export * from "./alain";
+export * from "./cine";

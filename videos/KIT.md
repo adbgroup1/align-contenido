@@ -103,10 +103,9 @@ búscalo en Openverse y bájalo de Freesound. Los dos dominios ya están permiti
 - Colores solo de `brand.ts`. Lucía/Marcos u opciones A/B: `accent` frente a `gold`.
 - El contenido cabe entre y=250 e y=1260; los subtítulos van encima de y=1440.
 
-## Dibujos en código (método «dibujo + kit»)
+## Dibujos en código (solo para carruseles y objetos sueltos)
 
-*Pista de la `GUIA.md`, «Humor, personajes y cierre». Va en las escenas `DIBUJO:` del guion y
-en las `IMAGEN:` que Producción decida dibujar.*
+*Los reels ya no se dibujan así desde el 29 dic: ver «Cine».*
 
 - **Qué es:** ilustración plana en SVG dentro del propio `.tsx`, animada con `useSpring`, `interpolate` y
   `ease`. No hace falta red, ni clave, ni que Andrés haga nada: sale entera en la nube.
@@ -123,73 +122,21 @@ en las `IMAGEN:` que Producción decida dibujar.*
 - **Míralo antes de dar el vídeo por bueno:** saca un `remotion still` de cada escena dibujada. Si parece
   casero o de presentación de clase, simplifícalo o cambia la escena a cifras y texto del kit.
 
-## Imágenes generadas (método «imágenes + kit»)
+## Cine: películas de animación 3D (el método de los reels desde el 29 dic 2026)
 
-*Probado el 15 nov 2026 con «El colchón». Ejemplo completo: `src/videos/EJ-colchon.tsx`.*
-
-Para escenas que piden un objeto o una situación concreta (una hucha, una casa bajo la lluvia, una
-planta que brota) se genera **una imagen fija por escena** y el kit le da el movimiento: zoom lento,
-partículas, texto cinético, voz, subtítulos y música. **No se usan modelos de vídeo**: son caros, lentos y
-no caben en la nube.
-
-### Cuándo usarlo
-
-- Úsalo cuando la escena gana con un objeto real y reconocible, con textura y ambiente, y no tiene que
-  cambiar mucho. Si tiene que moverse o transformarse (un tarro que se llena), suele quedar mejor dibujado
-  en código (ver «Dibujos en código»).
-- Para cifras, comparaciones y gráficos, el kit sin imágenes sigue siendo mejor (`Cifra`, `Cristal`, barras,
-  curvas).
-- Lo normal es mezclar las dos cosas: 2–4 escenas con imagen y el resto con piezas del kit. El CTA va siempre
-  sin imagen (`fondo="claro"`).
-
-### Paso a paso
-
-1. **Encargos:** en `public/img/<ID>/imagenes.json` (formato en la cabecera de `scripts/imagenes.mjs`).
-   - **`estilo`:** el mismo bloque para todo el vídeo. Base de ALIGN: «Clean minimal 3D render, soft
-     studio lighting, deep navy blue background (#0F172A), cobalt blue (#1D4ED8) and pale periwinkle
-     (#C7D7FE) accents, subtle glossy materials, shallow depth of field.»
-   - **Un `prompt` por imagen, en inglés:** describe el objeto y lo que pasa, no la composición. El script
-     añade solo la regla de composición (objeto en la franja central, arriba y abajo libres) y el «sin texto».
-   - **Mismo objeto en varias escenas:** pon `"ref": "<id de la primera>"` y escribe «the same jar…».
-2. **Generar:** `node scripts/imagenes.mjs <ID>`.
-   - Por defecto usa Gemini (`GEMINI_API_KEY`, ya está en la nube); con `--openai` usa OpenAI.
-   - Con `--plan`, revisa los encargos sin gastar nada.
-   - Las imágenes que ya existen no se rehacen: para repetir una, `--solo <id> --forzar`.
-   - Salen un `.png` (referencia, no se sube) y un `.jpg` de ~200 KB, que es el que usa el vídeo.
-3. **Revisarlas antes de montar.** Mira cada `.jpg`. La revisión oficial es el «Paso 0» de
-   `align-investigacion`, que deja el veredicto en `revision.json`.
-   - **Rehaz la imagen (como mucho 2 veces) si:**
-     - sale texto o algún logo;
-     - el objeto cambia entre escenas;
-     - está fuera de la franja central;
-     - tiene manos o caras raras.
-4. **Montar:** en cada escena, `<Foto src="img/<ID>/<id>.jpg" />` es el **primer hijo** de `<Escena>`, y
-   después va el texto en una `Zona` con `top={250} bottom={1050} justify="flex-start"`.
-5. Voz, música, render y control de calidad: igual que cualquier vídeo del kit.
-
-### Piezas
+Modelo: `src/videos/EJ-puerta.tsx`. Piezas en `src/estilos/cine.tsx`. Las escenas (`public/img/<ID>/e1.jpg`, `e1b.jpg`…) las dibuja ChatGPT en su nube
+(`investigacion/ESCENAS.md`). **No se usan modelos de vídeo.**
 
 | Pieza | Para qué |
 |---|---|
-| `Foto` | Imagen a pantalla completa con zoom lento y oscurecido arriba (texto) y abajo (subtítulos). `zoom=[inicio, fin]`, `subir` = px que sube durante la escena, `sombra` = 0–1 |
-| `Lluvia` | Gotas animadas por encima de una `Foto` (imprevistos, problemas, «tormenta») |
+| `PlanoCine` | Un plano. `poses` = qué imagen entra en qué segundo; `desde` y `hasta` = encuadre (`x`, `y` = punto de la imagen en el centro, 0–1; `z` = acercamiento); `ritmo="latigazo"` + `enLatigazo` = acercamiento seco en una palabra; `golpes` = temblores de cámara. Ya trae polvo, luz y viñeta |
+| `alternar(a, b, desde, hasta, cada)` | Alterna las dos poses mientras alguien habla |
+| `Son` | Cualquier sonido de `public/sfx/` en su segundo. Nuevos: `toc-toc.wav`, `lluvia.wav`, `ronquido.wav` |
 
-### Reglas de imagen
-
-- **Una idea por imagen.** Fondo oscuro y limpio; nada de escenas recargadas.
-- **Movimiento siempre:** alterna acercar (`zoom=[1, 1.15]`) y alejar (`[1.15, 1]`) entre escenas
-  seguidas. Añade una partícula o un `Sfx` donde pase algo.
-- **Nada de personas reconocibles, marcas, billetes reales ni logotipos.** Monedas genéricas, sí.
-- **Las cifras nunca van dentro de la imagen:** van en `Cifra` o en `Palabras`, para poder comprobarlas.
-
-### Sin API (a mano, desde ChatGPT web)
-
-**Es el método actual (16 nov 2026):** lo hace Claude en local con Andrés delante; pasos en la skill
-`align-imagenes`. Andrés o Claude en local pueden generarlas en chatgpt.com, en **un solo chat** (así el
-tarro sale igual en todas), con los mismos textos de `imagenes.json`.
-- Guárdalas como `public/img/<ID>/<id>.png` y conviértelas a `.jpg` con
-  `ffmpeg -i x.png -q:v 3 x.jpg` (en Mac: `sips -s format jpeg x.png --out x.jpg`).
-- El script verá que ya existen y no las rehará.
+- **De una escena salen dos o tres planos** (`z` hasta 2,1; más se ve borroso). Así hay un cambio cada 1–2,5 s con 7 escenas.
+- **El cambio de pose cae en la palabra que lo provoca** (`v.palabras[n].inicio`), no cuando toca.
+- **Sonido de verdad en cada escena:** lo que pasa se oye (la puerta, la lluvia, la cama).
+- Subtítulos `limpio`, `subY={450}`. Ningún rótulo más, salvo `<Aviso />`.
 
 ## Estilos: que ningún vídeo se parezca al anterior
 

@@ -11,7 +11,7 @@ desaparece al terminar.
   tener activos **TikTok** y **Facebook**.
 - **Uno al día** en Instagram (@align_finanzas), YouTube (@ALIGNbyADB), TikTok (@align_finance) y Facebook
   (página «ALIGN by ADB»).
-- **Los agentes deciden todo;** Andrés no aprueba vídeos.
+- **Los agentes deciden todo;** Andrés no aprueba vídeos. **Es nuestro proyecto de vida: mucho más amor a cada vídeo** (Andrés, 29 dic; `GUIA.md`, primera sección).
 - **`GUIA.md` es la única guía y se lee entera** antes de trabajar, junto con **`investigacion/ERRORES.md`**. Si una skill o un
   mensaje viejo la contradice, manda la guía. **Cuando cambie una regla, se corrige en su sitio y se borra la vieja:** nada de
   añadir otra versión encima.
@@ -67,6 +67,7 @@ desaparece al terminar.
 | `semanas/<semana>/` | Ideas, hooks y notas del manager |
 | `.claude/skills/` | Las instrucciones de cada agente |
 | `informes/AAAA-MM-DD.md` | Informe del workflow cada 2 días (lo escribe el Parte del manager; repo público: sin datos personales) |
+| `investigacion/ESCENAS.md` | Cola de escenas que dibuja ChatGPT cada noche; el encargo de cada vídeo, en `videos/public/img/<ID>/escenas.md` |
 | `buzon/` | Mensajes de Andrés desde Jarvis y respuestas de los agentes (repo público: sin datos personales). Los ya atendidos, en `buzon/historico/` |
 
 - **URL pública de un vídeo:**
@@ -89,15 +90,10 @@ npx remotion render src/index.ts <ID> ../media/<semana>/<ID>.mp4 \
 
 - **Kit v2:** los vídeos se montan con `videos/src/kit.tsx` (manual en `videos/KIT.md`). La voz se genera
   antes del render con `node scripts/voz.mjs <ID>`.
-- **Imagen o dibujo:** cada escena se monta con lo que mejor la cuente: `IMAGEN:` (foto de ChatGPT) o
-  `DIBUJO:` (ilustración en código con Remotion). Cómo se dibuja: `videos/KIT.md`, «Dibujos en código».
+- **Escenas:** los reels se montan con las escenas 3D que dibuja ChatGPT en su nube cada noche a las 22:30 (`investigacion/ESCENAS.md` y
+  `.claude/skills/align-imagenes/CHATGPT.md`), con el estilo `cine` (`videos/KIT.md`, «Cine»). Sin escenas dibujadas, el vídeo espera.
 - **Carruseles:** cada lámina es un fotograma de una composición de Remotion de 1080×1350 renderizado con
   `npx remotion still … --frame=<n>` (mismos flags de navegador), en `media/<semana>/<ID>/01.jpg`, `02.jpg`…
-- **Imágenes de escena:** si el guion lleva `IMAGEN:`, Andrés las hace antes con Claude en local, en ChatGPT web
-  (skill `align-imagenes`), y llegan en `public/img/<ID>/`. Esa noche las revisa el agente de Investigación
-  (Paso 0 de su skill) y deja el veredicto en `public/img/<ID>/revision.json`; Producción solo usa las aprobadas. Si faltan, `node scripts/imagenes.mjs <ID>`
-  (`KIT.md`, «Imágenes generadas»); hoy la API no tiene cupo, así que esas escenas se dibujan en código o se montan con el kit.
-  Nunca se usan modelos de vídeo.
 - **Si la fuente Inter no carga** (Google Fonts bloqueado), sigue con la fuente del sistema y apúntalo en la
   nota del manager. No te pares por eso.
 

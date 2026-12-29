@@ -2,6 +2,7 @@ import { Composition, Folder } from "remotion";
 import { DURACION_W5103, W5103 } from "./videos/W51-03";
 import { EXTRA_W5105, W5105 } from "./videos/W51-05";
 import { InteresCompuesto } from "./InteresCompuesto";
+import { EJPuerta, EXTRA_EJPUERTA } from "./videos/EJ-puerta";
 import { EJ3d } from "./videos/EJ-3d";
 import { DURACION_EJREMOCN, EJRemocn } from "./videos/EJ-remocn";
 import { DURACION_EJALAIN, EJAlain } from "./videos/EJ-alain";
@@ -1108,6 +1109,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="W51-03" component={W5103} durationInFrames={DURACION_W5103} fps={30} width={1080} height={1920} />
       <Composition id="W52-10" component={W5210} durationInFrames={DURACION_W5210} fps={30} width={1080} height={1920} />
       <Composition id="W51-05" component={W5105} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ videoId: "W51-05", voz: null }} calculateMetadata={metadataConVoz(EXTRA_W5105)} />
+      <Composition id="EJ-puerta" component={EJPuerta} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ videoId: "EJ-puerta", voz: null }} calculateMetadata={metadataConVoz(EXTRA_EJPUERTA)} />
     </Folder>
   );
 };

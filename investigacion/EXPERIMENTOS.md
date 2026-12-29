@@ -51,16 +51,16 @@ Sin DESPEGA. 3 de 10 llegaban a 1.000; mediana 177; YouTube 1.051 (−13 %). W53
 
 | Día | Vídeo | Qué prueba | Situación |
 |---|---|---|---|
-| Sáb 26 | W53-02 YouTube, 1.650 millones | H84 (Marvel, var. 1) + H61 | Medido 29 dic: IG 169 (flojo) · YT 922 · TikTok 75 · Facebook 182 |
 | Dom 27 | W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain) | H79 + H64 + H65 | Medido 29 dic: IG **161 a 1,6 d (flojo confirmado)** · TikTok 76 · Facebook 215 · YT sin datos aún |
 | Dom 27 (2.ª, EXPRÉS) | W52-16 «Los Vengadores llevan 1.300 M: de tu entrada de 10 $, ¿cuánto se queda el estudio?» (ticket, narrador) | H75 sin Alain + H95 + H97 | Medido 29 dic: IG **499 a 1,4 d** (corto en marcha, 2,8× la mediana) · TikTok 82 · Facebook 197 · YT sin datos aún; 48 h mañana |
 | Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Publicado 28 dic: IG **38 a 0,6 d** (alcance 29, rumbo a flojo) · TikTok **263** · Facebook 205 · YT sin datos aún; 48 h mañana |
-| Mar 29 | W53-07 «Tres cajas: ¿cuál abres?» (en dólares; voz Valeria) | H16 + H38 | Programado 13:30 MX (20:30 ES), 4 redes |
-| Mié 30 | W53-14 Moderna, **ACTUALIDAD**, con la voz rehecha · si no queda bien, W53-01 | H96 + H100 + **H101** | **Aprobado 29 dic (Producción):** voz rehecha (1 cifra, sin leer rótulos), sorpresa nueva (la cámara se aleja al pico de 2021 con Nico), 28,8 s. Decisiones lo mete esta noche y corre W53-01 y W52-06. Caduca el 31 |
-| Mié 30 (o jue 31 si entra Moderna) | W53-01 pizzas y bitcoins, corregido (voz Brian) | H84 (var. 2) + H64 | Programado 13:30 MX (20:30 ES), 4 redes |
-| Jue 31 (o vie 1 si entra Moderna) | W52-06 «Dos panaderías iguales: ¿cuál compras?» (PER; voz Mario) | H62 + H75 | Programado 13:30 MX (20:30 ES), 4 redes |
-| Vie 1 | Vacío, salvo que se corra W52-06 | — | — |
-| Sáb 2 en adelante | **Los que se rehacen**, según salgan, y la tanda del mié 30 (E-36, E-37…) | H101 | Ver `semanas/2026-W53/reescrituras.md`: W53-10, W52-04, W53-09, W53-11, W53-13 y W53-08. Un día sin nada bueno se queda vacío |
+| Mar 29 en adelante | **Vacío.** Vuelve a publicarse con el primer reel de cine (`EJ-puerta`, piloto) cuando Andrés dé el visto bueno al piloto | H104 | `GUIA.md`, primera sección |
+
+**Parados el 29 dic por orden de Andrés** (borrador en Metricool, `Devuelto` en Notion; **no se reactivan ni se programan**): W53-07 cajas, W53-01 pizzas, W52-06 panaderías
+y W53-14 Moderna. Son del estilo antiguo. Tampoco sale ningún otro vídeo hecho antes del 29 dic.
+
+**H104 (29 dic, abierta):** si el reel es una película 3D con Alain metido en un lío, diálogo y remate, sin paneles ni cifras, más de la mitad de los 6 primeros llegan
+a 1.000 vistas en Instagram a los 7 días (antes, 12 de 51). Se mide con los 6 primeros; con menos, no hay veredicto.
 
 **Parados el 28 dic por orden de Andrés** (`Devuelto`; ya no valen su «Aprobado» ni su nota): W52-04, W53-08, W53-09, W53-10, W53-11 y
 W53-13 se rehacen con las reglas nuevas. **W53-05** (Navidad a plazos) y **W53-04** (Tesla–SpaceX) no salen.

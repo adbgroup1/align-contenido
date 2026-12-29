@@ -2,7 +2,8 @@
 
 *Parados porque la voz lee la pantalla, hablan como una tabla o usan personajes sin presentar. Se conserva el tema, los datos comprobados
 y el ID; **se rehacen la voz, la historia y la imagen**. El archivo nuevo va a `media/<semana en que sale>/<ID>.mp4`. Van antes que las
-ideas nuevas y pasan por ganchos, guion y manager como los demás. Ninguno está obligado a salir: el que no quede bien, fuera.*
+ideas nuevas y pasan por ganchos, guion y manager como los demás. **29 dic: se rehacen como películas de cine
+3D (`GUIA.md`, `EJ-puerta`); del guion de abajo vale el tono de la voz, no su puesta en escena.** Ninguno está obligado a salir: el que no quede bien, fuera.*
 
 | Orden | ID | Qué se conserva | Qué falla y hay que cambiar |
 |---|---|---|---|

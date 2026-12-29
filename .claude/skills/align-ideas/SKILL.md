@@ -21,7 +21,7 @@ parrilla; el **cómo**, lo que ya ha funcionado fuera y en casa.
 
 ## Qué produces
 
-**7 ideas** en `semanas/<semana>/ideas.md` (si ya existe, debajo, con el título «Tanda N»). De ahí salen hasta 6 guiones y
+**7 ideas** en `semanas/<semana>/ideas.md` (si ya existe, debajo, con el título «Tanda N»). De ahí salen hasta 3 guiones y
 el manager elige hasta 5. Cada idea lleva:
 
 - **ENCARGO** y **casilla** de la lista de Alain, si la cubre.
@@ -31,7 +31,7 @@ el manager elige hasta 5. Cada idea lleva:
 - **Hipótesis** del tablero (`H3`) o una nueva, que añades a `EXPERIMENTOS.md` con el siguiente número.
 - **LE PASA A:** qué situación de su vida reconoce el que mira. Si no hay ninguna, no es una idea.
 - **LA SORPRESA:** qué pasa en pantalla que nadie espera y que cambia la escena.
-- **LA IMAGEN:** dónde ocurre y qué se mueve, distinto de los 5 últimos vídeos (mira sus miniaturas en `media/`).
+- **LA PELÍCULA:** la situación en una imagen que se entiende sin sonido y hace gracia; Alain metido en un lío. Dónde ocurre y qué se mueve, distinto de los 5 últimos vídeos (mira sus miniaturas en `media/`).
 - **El gancho**, en una frase, y por qué frena el pulgar.
 - **Las recompensas:** al menos dos, con un bucle abierto entre ellas. Si solo hay un dato, no es una idea: es una frase.
 - **A quién se lo mandaría el que mira y qué le diría.** Si no sabes contestar, fuera.

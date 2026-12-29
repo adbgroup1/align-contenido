@@ -12,3 +12,4 @@
 | domino-cascada.mp3 | Dominos OWI.wav (recorte 0,5–1,45 s) | Openverse/freesound 326470 | CC0 | https://freesound.org/s/326470/ | W50-21 (fila de fichas en cascada) |
 | paso.wav | Paso (ruido marrón filtrado, 0,12 s) | ALIGN (generado con ffmpeg) | Propio | — | W52-10 (gasolina baja la escalera) |
 | zumbido.wav | Zumbido de elevador (seno 70 Hz con trémolo) | ALIGN (generado con ffmpeg) | Propio | — | W52-10 (el elevador baja) |
+| lluvia.wav · toc-toc.wav · ronquido.wav | Lluvia en la puerta, tres golpes de nudillos y un ronquido de dibujos | ALIGN (`scripts/sonidos-cine.mjs`) | Propio | — | EJ-puerta |

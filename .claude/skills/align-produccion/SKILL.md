@@ -1,6 +1,6 @@
 ---
 name: align-produccion
-description: Agente 6 de ALIGN. Cada día convierte en reels (Remotion, kit v2, voz, música y efectos) o en carruseles (láminas de 1080×1350) los guiones aprobados por el manager, hasta 3 por ejecución, pasa la revisión de fallos (también la de alguien ajeno al vídeo) y, si pasa, los deja en Aprobado para que se publiquen. La actualidad va primero, sin saltarse ningún paso.
+description: Agente 6 de ALIGN. Cada día convierte en reels (Remotion, kit v2, voz, música y efectos) o en carruseles (láminas de 1080×1350) los guiones aprobados por el manager, de uno en uno y sin prisa, pasa la revisión de fallos (también la de alguien ajeno al vídeo) y, si pasa, los deja en Aprobado para que se publiquen. La actualidad va primero, sin saltarse ningún paso.
 ---
 
 # Agente 6 — Producción y control de calidad
@@ -34,11 +34,11 @@ Después lee:
 - **El formato y la pieza son los que pone el Patrón** (`Reel · A/B · …` o `Carrusel · Lista · …`), y se tienen que
   notar.
 
-**Corres cada día y haces hasta 3 piezas por ejecución.** Se publica 1 al día, así que no se puede parar.
-- **Orden:** el de arriba (actualidad, lo que despega, el resto). **Nada espera imágenes de Andrés:** si una `IMAGEN:`
-  no tiene su `.jpg`, dibuja esa escena en código y apúntalo en «Nota del manager».
-- Haz commit y push después de cada pieza, no al final, para no perder trabajo si la sesión se corta. Lo que no te dé
-  tiempo a hacer se queda en `Revisión manager OK` para mañana.
+**Un vídeo por ejecución, dos como mucho.** Andrés, 29 dic: «mucho más amor a los vídeos», «debemos perfeccionar la producción». El tiempo que sobre se
+gasta en una vuelta más, no en otro vídeo.
+- **Solo se montan reels cuyas escenas estén en `Dibujado`** (`investigacion/ESCENAS.md`). Si no lo están, espera: no las sustituyas por dibujos en código ni piezas del kit.
+- **Nada del estilo antiguo** (paneles, contadores, gráficas, pizarras): si te llega un guion así, `Devuelto`.
+- Haz commit y push después de cada pieza, para no perder trabajo si la sesión se corta.
 
 
 ## Alain, el narrador
@@ -56,7 +56,7 @@ regenera la voz.
 ## Que la estructura se vea
 
 El guion marca sus piezas en «Nota» (`GUIA.md`, «La estructura de todo reel»). Al montar:
-- **La pantalla no repite la voz.** Enseña lo que la voz calla: la cifra exacta, la cara de quien pierde, la broma. Los únicos
+- **La pantalla no repite la voz.** Enseña lo que la voz calla: la cara de quien pierde, el gesto, la broma. Los únicos
   textos iguales a la voz son los subtítulos.
 - **La sorpresa del guion (`apuesta.sorpresa`) es el momento más trabajado del vídeo:** cambia la escena entera, con su sonido.
 - El bucle abierto se nota en la acción (alguien a punto de abrir, caer o contestar), no con un «?» de rótulo.
@@ -116,42 +116,15 @@ El guion marca sus piezas en «Nota» (`GUIA.md`, «La estructura de todo reel»
    - **El texto de la voz**, tal cual lo dice el guion (en el registro que el guion elija).
    - **Si falla** (sin clave o sin red): no hagas un vídeo mudo. Apunta el error exacto en «Nota del
      manager», deja la fila como estaba y pasa al siguiente.
-3. **Imágenes y dibujos.** Las filas `DIBUJO:` se hacen en código (`KIT.md`, «Dibujos en código»). Antes de
-   montar una `IMAGEN:`, pregúntate si esa escena quedaría mejor dibujada en código (pista de `GUIA.md`,
-   «Humor, personajes y cierre»); si es así, dibújala y apúntalo en «Nota del manager». Para las
-   que se quedan como imagen:
-   - **Primero mira `public/img/<ID>/`:** si ya están los `.jpg` (los hace Andrés con Claude en local, skill
-     `align-imagenes`), no escribas otro `imagenes.json`. Usa su `revision.json` (lo deja la Investigación
-     de cada noche):
-     - imágenes `aprobada` o `corregida`: úsalas tal cual;
-     - `rehacer` o `sin imagen`: dibuja esa escena en código o móntala con piezas del kit, y apúntalo en
-       «Nota del manager»;
-     - **si no hay `revision.json`** o falta alguna imagen en él (llegó después de las 03:00), revísala tú
-       antes de montar con el «Paso 0» de `.claude/skills/align-investigacion/SKILL.md`.
-   - Si faltan, sigue `KIT.md`, sección «Imágenes generadas»: escribe `public/img/<ID>/imagenes.json`, ejecuta
-     `node scripts/imagenes.mjs <ID>` y **mira cada `.jpg`** antes de montar.
-   - **Si falla** (sin clave, sin red o sin cupo): monta esa escena con piezas del kit, sin imagen, y apúntalo
-     en «Nota del manager». No te pares por eso.
-4. **Composición** en `videos/src/videos/<ID>.tsx` con el kit (`src/kit.tsx`).
-   - Con imágenes, toma como plantilla `src/videos/EJ-colchon.tsx`.
-   - Toma como plantilla el piloto del mismo estilo (W49-25 a W49-29) o, si no hay, `src/videos/W47-02-v2.tsx`: lista `ESCENAS` con un `id` por escena de la voz,
-     `Montaje` y `EXTRA_<ID>` para dar aire al wow, al CTA y al cierre.
+3. **Escenas.** Mira **todas** las de `public/img/<ID>/` con Read antes de montar: misma cara y ropa que en la hoja, manos bien, decorado igual, y la pose B solo
+   cambia el gesto. La que falle, a `Repetir` en `investigacion/ESCENAS.md` con el motivo; si es imprescindible, el vídeo espera a mañana.
+4. **Composición** en `videos/src/videos/<ID>.tsx`, con el estilo `cine` (`KIT.md`, «Cine») y `src/videos/EJ-puerta.tsx` como modelo.
    - Regístrala en `Root.tsx` con `defaultProps={{ videoId: "<ID>", voz: null }}` y
      `calculateMetadata={metadataConVoz(EXTRA_<ID>)}`. La duración la marca la voz.
-   - Cada escena necesita **movimiento propio**: algo entra, crece, cuenta o cambia. Un texto quieto no es
-     una escena.
-   - **No repitas la plantilla de siempre.** Antes de montar, **mira las miniaturas de los 5 últimos vídeos** (`media/`) y sus `.tsx`, y
-     escribe en una línea en qué se diferencia el tuyo (sitio, encuadre, qué se mueve, colores). Si no sabes decirlo, cambia la
-     composición. Si tu vídeo acaba siendo otra vez «frase palabra a palabra en el centro + pastilla + una foto» en la mayoría de
-     escenas, no vale (Andrés, 19 nov: «son todos iguales»). Ideas de composición, que tampoco se repiten dos días seguidos:
-     - **Fábula o historia:** el personaje en escena casi todo el vídeo, con expresiones y acciones (anda, mira,
-       se sorprende) y un escenario que cambia; el texto, poco y arriba. Dibújalo en SVG con piezas del kit
-       (pieza `Personaje` si existe; si no, créala en `kit.tsx` y documéntala en `KIT.md`) o con imágenes de escena.
-     - **Contador o acumulado:** una cifra grande que crece y cambia de color durante todo el vídeo.
-     - **Comparación A/B:** pantalla partida todo el vídeo, cada lado con su evolución.
-     - **Qué pasaría si:** la misma escena en dos versiones, con un rebobinado entre una y otra.
-   - **Que no se vean todos iguales:** dos vídeos seguidos no llevan la misma pista ni el mismo fondo dominante,
-     salvo que se esté escalando algo a propósito.
+   - **Dirige, no pases diapositivas:** cambia de plano o de pose cada 1–2,5 s; saca varios encuadres de la misma escena (general, primer plano, detalle); el
+     cambio de pose cae en la palabra que lo provoca; deja un silencio de medio segundo antes o después de la broma.
+   - **Quien habla se mueve** (`alternar`), y quien escucha reacciona.
+   - Dos vídeos seguidos no comparten decorado, colores ni música.
    - Pon los efectos de sonido donde pasa algo (ver la tabla de `KIT.md`), sin saturar.
    - Si creas una pieza reutilizable, muévela a `kit.tsx` y documéntala en `KIT.md`.
 5. **Música:** elige en `videos/public/musica/LICENCIAS.md` la pista que pegue con el tono del vídeo y
