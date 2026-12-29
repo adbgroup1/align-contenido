@@ -1,0 +1,177 @@
+// Sets completos de la cuenta (29 dic 2026). Cada uno es un sitio que se reconoce; lo que pasa en él lo pone el vídeo con `children`.
+// Se añade un set nuevo por serie. Medidas en metros. Manual en KIT.md, «Escenario».
+import React from "react";
+import * as THREE from "three";
+import { azar, Bola, Caja, Cap, Cil, Halo, Lamina, M } from "./escenario";
+import { Base, Lampara, Libreria, usarLienzo, Ventana } from "./serie";
+
+/** DESPACHO de noche, con lluvia. Mesa a y=0,79 (x ±1, z ±0,5); quien atiende, en z=−0,62. `k`: luz (1 normal, 0,25 parpadeo). `quien`: textura del personaje. */
+export const Despacho: React.FC<{ t: number; tex: Base; k?: number; quien?: THREE.Texture; children?: React.ReactNode }> = ({ t, tex, k = 1, quien, children }) => (
+  <group>
+    <hemisphereLight args={["#6D86C9", "#3A2412", 0.55]} />
+    <spotLight position={[-0.55, 2.0, 0.75]} target-position={[0.05, 0.78, 0.1]} angle={0.85} penumbra={0.9} intensity={6.2 * k} color="#FFC98A" castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-normalBias={0.01} shadow-radius={5} />
+    <pointLight position={[-0.62, 1.03, -0.02]} intensity={0.9 * k} color="#FFBE73" distance={4} />
+    <pointLight position={[0.9, 1.9, -1.4]} intensity={3.2 * k} color="#FFB163" distance={5} />
+    <pointLight position={[-2.0, 1.8, 0.2]} intensity={2.6} color="#6FA0FF" distance={5} />
+    {/* sala */}
+    <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[7, 7]} /><M map={tex.suelo} ru={0.5} c="#B98E6B" /></mesh>
+    <mesh position={[0, 1.6, -2.45]} receiveShadow><planeGeometry args={[7, 3.4]} /><M map={tex.pOf} ru={0.9} /></mesh>
+    <mesh position={[-2.5, 1.6, 0]} rotation={[0, Math.PI / 2, 0]} receiveShadow><planeGeometry args={[7, 3.4]} /><M map={tex.pOf} ru={0.9} /></mesh>
+    <mesh position={[2.5, 1.6, 0]} rotation={[0, -Math.PI / 2, 0]} receiveShadow><planeGeometry args={[7, 3.4]} /><M map={tex.pOf} ru={0.9} /></mesh>
+    <Libreria p={[0, 0, -2.2]} an={3.4} />
+    <Ventana p={[-2.46, 1.6, -0.5]} r={[0, Math.PI / 2, 0]} an={1.3} al={1.7} tex={tex} t={t} />
+    {/* archivadores */}
+    {[0, 1, 2, 3].map((c) => [0, 1, 2, 3, 4].map((f) => (
+      <group key={`${c}${f}`} position={[2.3, 0.28 + f * 0.42, -1.9 + c * 0.52]}>
+        <Caja p={[0, 0, 0]} s={[0.36, 0.39, 0.49]} c="#5A3A22" />
+        <Caja p={[-0.185, 0.05, 0]} s={[0.01, 0.09, 0.2]} b={0.002} c="#EADFC4" />
+        <Bola p={[-0.2, -0.08, 0]} a={0.018} c="#C99B3B" me={0.9} ru={0.3} />
+      </group>
+    )))}
+    {/* mesa */}
+    <mesh position={[0, 0.765, 0]} castShadow receiveShadow><boxGeometry args={[2.1, 0.05, 1.05]} /><M map={tex.mesa} c="#C98F63" ru={0.32} /></mesh>
+    <Caja p={[0, 0.735, 0]} s={[2.14, 0.03, 1.09]} c="#3A2012" ru={0.4} />
+    <Caja p={[0, 0.36, -0.1]} s={[1.9, 0.72, 0.75]} c="#4A2A17" ru={0.5} />
+    <Caja p={[0, 0.7915, 0.2]} s={[0.78, 0.004, 0.6]} b={0.0015} c="#1F4B3A" ru={0.8} />
+    <Lampara p={[-0.68, 0.79, -0.14]} k={k} />
+    {/* tintero, sello y timbre */}
+    <Cil p={[0.36, 0.815, -0.18]} a={0.032} b={0.038} h={0.05} c="#10131C" ru={0.1} me={0.3} />
+    <Cil p={[0.2, 0.812, -0.25]} a={0.025} h={0.04} c="#3A2012" />
+    <Bola p={[0.2, 0.862, -0.25]} a={0.024} c="#7A2E2A" ru={0.35} />
+    <Bola p={[0.5, 0.798, -0.28]} a={0.05} e={[1, 0.7, 1]} c="#C99B3B" me={0.95} ru={0.2} />
+    {/* sillón y notario */}
+    <Caja p={[0, 1.2, -1.02]} s={[0.9, 1.25, 0.14]} b={0.07} c="#5B1F22" ru={0.45} />
+    {[-0.3, 0, 0.3].map((x) => [0.95, 1.2, 1.45, 1.68].map((y) => <Bola key={`${x}${y}`} p={[x, y, -0.945]} a={0.012} c="#C99B3B" me={0.9} ru={0.3} />))}
+    {quien ? <Lamina p={[0, 1.243 + Math.sin(t * 1.9) * 0.004, -0.62]} r={[-0.03, 0, Math.sin(t * 0.8) * 0.006]} an={0.76} al={1.14} map={quien} luz={0.42 + 0.54 * k} recorte /> : null}
+    {children}
+  </group>
+);
+
+export const PUERTA_Z = -3;
+/**
+ * CASA de noche: mesa a y=0,763, puerta en z=−3 (x=0,2), aparador con cajón en [1.55, 0, −2.62].
+ * `cajon`: metros que está abierto (0 a 0,3) y `enCajon`, lo que hay dentro · `pies`: dónde está quien espera tras la puerta (null = nadie; 0 = delante)
+ * · `picaporte`: giro en radianes · `movil`: si alumbra una pantalla en la mesa.
+ */
+export const Casa: React.FC<{ t: number; tex: Base; cajon?: number; enCajon?: React.ReactNode; pies?: number | null; picaporte?: number; movil?: boolean; children?: React.ReactNode }> = ({ t, tex, cajon = 0, enCajon, pies = null, picaporte = 0, movil, children }) => {
+  const rendija = usarLienzo(416, 256, (x) => {
+    const X = (m: number) => (m / 1.3 + 0.5) * 416;
+    x.globalCompositeOperation = "source-over";
+    x.fillStyle = "#000";
+    x.fillRect(0, 0, 416, 256);
+    x.filter = "blur(7px)";
+    const g = x.createLinearGradient(0, 0, 0, 256);
+    g.addColorStop(0, "rgba(255,194,107,.95)");
+    g.addColorStop(0.25, "rgba(255,180,90,.4)");
+    g.addColorStop(1, "rgba(255,170,80,0)");
+    x.fillStyle = g;
+    x.beginPath();
+    x.moveTo(X(-0.45), -20);
+    x.lineTo(X(0.45), -20);
+    x.lineTo(X(0.6), 256);
+    x.lineTo(X(-0.6), 256);
+    x.fill();
+    x.fillStyle = "rgba(0,0,0,.93)";
+    if (pies !== null) for (const d of [-0.1, 0.1]) {
+      x.beginPath();
+      x.moveTo(X(pies + d - 0.045), -20);
+      x.lineTo(X(pies + d + 0.045), -20);
+      x.lineTo(X((pies + d) * 1.3 + 0.07), 256);
+      x.lineTo(X((pies + d) * 1.3 - 0.07), 256);
+      x.fill();
+    }
+    x.filter = "none";
+  }, [pies]);
+  return (
+    <group>
+      <hemisphereLight args={["#8FA6DE", "#4A3522", 0.85]} />
+      <spotLight position={[0, 2.35, 0]} target-position={[0, 0, -0.1]} angle={0.95} penumbra={0.85} intensity={13} color="#FFCB8E" castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-normalBias={0.012} shadow-radius={5} />
+      <pointLight position={[1.4, 1.7, -0.6]} intensity={1.9} color="#FFC07A" distance={4} />
+      <pointLight position={[-2.1, 1.7, -0.9]} intensity={2.3} color="#6FA0FF" distance={5} />
+      {movil ? <pointLight position={[0.0, 0.95, 0.1]} intensity={0.35} color="#7FB2FF" distance={1.4} /> : null}
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, -0.5]} receiveShadow><planeGeometry args={[7, 8]} /><M map={tex.sueloCasa} c="#D9AE86" ru={0.45} /></mesh>
+      {/* pared del fondo, con hueco para la puerta */}
+      {[[-1.515, 2.37], [1.715, 1.97]].map(([x, w]) => <mesh key={x} position={[x, 1.5, PUERTA_Z]} receiveShadow><planeGeometry args={[w, 3]} /><M map={tex.pCa} ru={0.95} /></mesh>)}
+      <mesh position={[0.2, 2.58, PUERTA_Z]} receiveShadow><planeGeometry args={[1.4, 0.84]} /><M map={tex.pCa} ru={0.95} /></mesh>
+      <mesh position={[-2.6, 1.5, 0]} rotation={[0, Math.PI / 2, 0]} receiveShadow><planeGeometry args={[8, 3]} /><M map={tex.pCa} ru={0.95} /></mesh>
+      <mesh position={[2.6, 1.5, 0]} rotation={[0, -Math.PI / 2, 0]} receiveShadow><planeGeometry args={[8, 3]} /><M map={tex.pCa} ru={0.95} /></mesh>
+      <Caja p={[-1.55, 0.07, PUERTA_Z + 0.02]} s={[2.3, 0.14, 0.03]} c="#E7DCC6" />
+      <Caja p={[1.75, 0.07, PUERTA_Z + 0.02]} s={[2.0, 0.14, 0.03]} c="#E7DCC6" />
+      {/* puerta */}
+      <mesh position={[0.2, 0.05, PUERTA_Z - 0.16]}><planeGeometry args={[1.0, 0.16]} /><meshBasicMaterial color={new THREE.Color("#FFD58A").multiplyScalar(1.6)} toneMapped={false} /></mesh>
+      {pies !== null ? [-0.1, 0.1].map((dx) => <Caja key={dx} p={[0.2 + pies + dx, 0.05, PUERTA_Z - 0.1]} s={[0.1, 0.14, 0.05]} b={0.02} c="#000000" sombra={false} />) : null}
+      <Caja p={[0.2, 1.085, PUERTA_Z]} s={[0.96, 2.09, 0.05]} b={0.004} c="#4F8C98" ru={0.45} />
+      {[[1.62, 0.62], [0.62, 0.72]].map(([y, h]) => <Caja key={y} p={[0.2, y, PUERTA_Z + 0.025]} s={[0.66, h, 0.02]} b={0.008} c="#3B7480" ru={0.45} />)}
+      {[-0.31, 0.71].map((x) => <Caja key={x} p={[x, 1.08, PUERTA_Z + 0.02]} s={[0.09, 2.18, 0.1]} c="#E7DCC6" />)}
+      <Caja p={[0.2, 2.17, PUERTA_Z + 0.02]} s={[1.11, 0.09, 0.1]} c="#E7DCC6" />
+      <Cil p={[0.56, 1.03, PUERTA_Z + 0.05]} a={0.026} h={0.03} r={[Math.PI / 2, 0, 0]} c="#C99B3B" me={0.95} ru={0.2} />
+      <group position={[0.56, 1.03, PUERTA_Z + 0.085]} rotation={[0, 0, picaporte]}>
+        <Cap p={[-0.05, 0, 0]} a={0.011} l={0.1} r={[0, 0, Math.PI / 2]} c="#C99B3B" me={0.95} ru={0.2} />
+      </group>
+      <Cil p={[0.2, 1.5, PUERTA_Z + 0.032]} a={0.014} h={0.02} r={[Math.PI / 2, 0, 0]} c="#C99B3B" me={0.95} ru={0.2} />
+      {/* luz del rellano en el suelo, cortada por los pies */}
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0.2, 0.004, PUERTA_Z + 0.43]}>
+        <planeGeometry args={[1.3, 0.8]} />
+        <meshBasicMaterial map={rendija} transparent blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} />
+      </mesh>
+      {/* muebles */}
+      <Ventana p={[-2.56, 1.6, -1]} r={[0, Math.PI / 2, 0]} an={1.4} al={1.5} tex={tex} t={t} marco="#E7DCC6" />
+      <mesh position={[0, 0.74, 0]} castShadow receiveShadow><boxGeometry args={[1.5, 0.045, 0.85]} /><M map={tex.mesaCasa} c="#F0C194" ru={0.55} /></mesh>
+      {[[-0.67, -0.35], [0.67, -0.35], [-0.67, 0.35], [0.67, 0.35]].map(([x, z]) => <Cil key={`${x}${z}`} p={[x, 0.36, z]} a={0.03} b={0.02} h={0.72} c="#A9713F" />)}
+      {/* lámpara de techo */}
+      <Cil p={[0, 2.55, -0.05]} a={0.006} h={0.9} c="#222222" sombra={false} />
+      <mesh position={[0, 2.05, -0.05]}><coneGeometry args={[0.22, 0.2, 32, 1, true]} /><meshStandardMaterial color="#C24A2E" emissive="#C24A2E" emissiveIntensity={0.25} side={THREE.DoubleSide} roughness={0.5} /></mesh>
+      <Bola p={[0, 1.98, -0.05]} a={0.045} c="#FFF3D6" em="#FFD48A" ei={3} />
+      <Halo p={[0, 1.97, 0]} a={0.9} op={0.4} />
+      {/* silla enfrente, taza, frutero */}
+      <group position={[-1.0, 0, -0.05]} rotation={[0, Math.PI / 2 + 0.2, 0]}>
+        <Caja p={[0, 0.45, 0]} s={[0.42, 0.045, 0.42]} c="#A9713F" />
+        <Caja p={[0, 0.83, -0.2]} s={[0.42, 0.34, 0.035]} b={0.015} c="#A9713F" />
+        {[-0.17, 0.17].map((x) => <Cil key={x} p={[x, 0.45, -0.2]} a={0.016} h={0.9} c="#8A5A30" />)}
+        {[-0.17, 0.17].map((x) => <Cil key={x} p={[x, 0.22, 0.17]} a={0.016} h={0.44} c="#8A5A30" />)}
+      </group>
+      <Cil p={[0.44, 0.81, -0.06]} a={0.042} b={0.036} h={0.095} c="#E7E2D6" ru={0.25} />
+      <mesh position={[0.487, 0.81, -0.06]} castShadow><torusGeometry args={[0.024, 0.007, 10, 24]} /><M c="#E7E2D6" ru={0.25} /></mesh>
+      <Cil p={[0.44, 0.855, -0.06]} a={0.037} h={0.004} c="#3B1F10" ru={0.1} sombra={false} />
+      <Cil p={[-0.48, 0.795, -0.2]} a={0.13} b={0.07} h={0.065} c="#2F5560" ru={0.3} />
+      {[[-0.52, -0.2, "#D9482B"], [-0.43, -0.23, "#E7A92B"], [-0.47, -0.14, "#7FA83A"]].map(([x, z, c]) => <Bola key={c as string} p={[x as number, 0.85, z as number]} a={0.045} c={c as string} ru={0.35} />)}
+      {/* aparador con el cajón del sobre */}
+      <group position={[1.55, 0, -2.62]}>
+        <Caja p={[0.02, 0.2, 0]} s={[1.1, 0.36, 0.5]} c="#7A4A28" />
+        {/* hueco del cajón */}
+        <Caja p={[-0.52, 0.55, 0]} s={[0.04, 0.36, 0.5]} c="#7A4A28" />
+        <Caja p={[0.56, 0.55, 0]} s={[0.04, 0.36, 0.5]} c="#7A4A28" />
+        <Caja p={[0.02, 0.55, -0.23]} s={[1.1, 0.36, 0.03]} c="#5A341B" />
+        <Caja p={[0.02, 0.745, 0]} s={[1.14, 0.035, 0.54]} c="#8A5A30" ru={0.35} />
+        <group position={[0.02, 0, cajon]}>
+          <Caja p={[0, 0.42, 0]} s={[0.98, 0.02, 0.42]} c="#B98A5C" />
+          {[-0.49, 0.49].map((x) => <Caja key={x} p={[x, 0.52, 0]} s={[0.02, 0.2, 0.42]} c="#B98A5C" />)}
+          <Caja p={[0, 0.555, 0.235]} s={[1.02, 0.32, 0.03]} b={0.01} c="#9A6436" ru={0.4} />
+          {[-0.25, 0.25].map((x) => <Bola key={x} p={[x, 0.56, 0.265]} a={0.022} c="#C99B3B" me={0.95} ru={0.2} />)}
+          {enCajon}
+        </group>
+        <Cil p={[-0.34, 0.87, 0]} a={0.06} b={0.05} h={0.2} c="#C24A2E" ru={0.4} />
+        {Array.from({ length: 9 }, (_, i) => <Cap key={i} p={[-0.34 + Math.sin(i * 0.7) * 0.07, 1.09 + azar(i) * 0.06, Math.cos(i * 0.7) * 0.07]} a={0.02} l={0.2} r={[Math.cos(i * 0.7) * 0.5, 0, -Math.sin(i * 0.7) * 0.5]} c={i % 2 ? "#4F7A3F" : "#3B6633"} />)}
+        <group position={[0.24, 0.87, -0.02]} rotation={[-0.12, -0.2, 0]}>
+          <Caja p={[0, 0, 0]} s={[0.24, 0.19, 0.02]} c="#E7DCC6" />
+          <Caja p={[0, 0, 0.008]} s={[0.2, 0.15, 0.01]} b={0.001} c="#D98F6B" />
+          <Bola p={[-0.035, 0.01, 0.014]} a={0.026} e={[1, 1, 0.15]} c="#8A4A2B" /><Bola p={[0.035, 0.015, 0.014]} a={0.026} e={[1, 1, 0.15]} c="#3B2416" />
+          <Bola p={[-0.035, -0.05, 0.014]} a={0.036} e={[1, 0.8, 0.15]} c="#E7DCC6" /><Bola p={[0.035, -0.05, 0.014]} a={0.036} e={[1, 0.8, 0.15]} c="#3F6EA8" />
+        </group>
+      </group>
+      {/* perchero y cuadros */}
+      <Cil p={[-0.85, 0.85, -2.7]} a={0.018} h={1.7} c="#3A2415" />
+      <Cap p={[-0.85, 1.25, -2.64]} a={0.13} l={0.5} c="#7A2E2A" ru={0.95} />
+      <Bola p={[-0.85, 1.72, -2.7]} a={0.04} c="#3A2415" />
+      {[[-1.55, 1.75, 0.42, 0.55, "#C24A2E"], [-2.1, 1.6, 0.32, 0.4, "#E7A92B"]].map(([x, y, w, h, c]) => (
+        <group key={x as number} position={[x as number, y as number, PUERTA_Z + 0.02]}>
+          <Caja p={[0, 0, 0]} s={[w as number, h as number, 0.03]} c="#E7DCC6" />
+          <Caja p={[0, -0.03, 0.012]} s={[(w as number) * 0.8, (h as number) * 0.8, 0.015]} b={0.002} c="#23364A" />
+          <Bola p={[0.03, 0.04, 0.02]} a={0.07} e={[1, 1, 0.1]} c={c as string} />
+        </group>
+      ))}
+      <Caja p={[0.2, 0.008, -1.9]} s={[1.3, 0.012, 0.75]} b={0.005} c="#8F3B2A" ru={1} />
+      {children}
+    </group>
+  );
+};
