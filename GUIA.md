@@ -239,7 +239,8 @@ Tablero: **`investigacion/EXPERIMENTOS.md`**.
 
 - **Cada semana, una historia entera (3 partes) y dos básicos** (Andrés, 29 dic): cinco vídeos como mucho, nunca dos el mismo día. De partida: **lunes, miércoles y viernes,
   las tres partes; sábado, el básico que contesta la historia; domingo, un básico suelto.** Es una medida aproximada: si el segundo básico no es bueno, no sale.
-- **Una serie no empieza a publicarse hasta que sus tres partes están montadas y revisadas.**
+- **Lo que está listo sale** (Andrés, 29 dic: «la parte uno está lista, se sube hoy»). Una serie empieza en cuanto la parte 1 está en `Aprobado` y los guiones de las tres han pasado la
+  revisión; las demás se programan según se terminan. Si una se retrasa, las siguientes se corren detrás, siempre en orden, y se avisa a Andrés con un correo.
 - **Nada hecho antes del 29 dic se publica ni se produce,** aunque en Notion ponga «Aprobado». **Si no hay nada bueno, ese día no se publica nada.**
 - **ARRANQUE (temporal):** Andrés recibe cada vídeo antes de que salga, «solo por un pequeño tiempo, hasta que esté bien en funcionamiento». **«Solo se echa para atrás si yo digo no; si no
   digo nada, el vídeo se publica»** (29 dic).
@@ -248,8 +249,7 @@ Tablero: **`investigacion/EXPERIMENTOS.md`**.
     momento, el Parte a las 10:45 o Decisiones a las 21:00. Si es una parte de una serie, las siguientes esperan; si aún no ha salido la 1, espera la serie entera.
   - **Termina solo:** tras cinco vídeos seguidos de los agentes publicados sin un no, Decisiones borra este punto y le avisa; dejan de mandarse los enlaces. Un no pone la cuenta a cero.
     W01-01 no cuenta. **Cuenta: 0 de 5** (la lleva Decisiones).
-  - La parte 1 de «La herencia» (W01-01) sale el lunes 4 ene. **Domingo 3 ene, 21:00:** si W01-02 y W01-03 no están en `Aprobado` o `Programado`, Decisiones pasa W01-01 al lunes siguiente (solo la
-    fecha) y le avisa con un correo.
+  - **«La herencia»:** parte 1, mar 29 dic; parte 2, jue 31; parte 3, sáb 2 ene; su básico, dom 3. Desde el lun 4, la semana normal con la serie siguiente.
 - **Hora:** de partida, 13:30 de Ciudad de México (20:30 de España). La hora es un experimento. `America/Mexico_City`.
 - **Instagram @align_finanzas:** los reels salen solo en la pestaña Reels; nunca Trial Reel. Carruseles, solo aquí.
   - **Los que van muy bien se añaden después a la cuadrícula** (Andrés, 26 dic): **1.500 vistas o más**, en neutro y sin

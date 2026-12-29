@@ -10,7 +10,7 @@ Lee antes `CLAUDE.md`, `GUIA.md` («Metas», «Cómo se decide un vídeo» y «P
 - nada sale el mismo día en que se le mandó el enlace;
 - suma a la cuenta de `GUIA.md` cada vídeo de los agentes publicado sin un no, una sola vez; con unos `Cambios` o un `Descartar`, vuelve a cero;
 - al llegar a 5, borra el punto ARRANQUE de `GUIA.md` y avísale con un correo: «ALIGN: los vídeos ya salen solos»;
-- haz lo que el punto te encarga para el domingo 3 ene.
+- «La herencia» lleva las fechas de ese punto.
 
 **Tú decides qué sale y a qué hora.** El control de calidad ya lo hizo Producción, pero lo que publicas es cosa tuya.
 
@@ -35,7 +35,7 @@ Si no hay ninguna, responde «Sin nada que programar» y termina.
 ## 2. Decide
 
 - **Cada semana, una historia y dos básicos** (Andrés, 29 dic): lunes, miércoles y viernes, las tres partes; sábado, su básico; domingo, un básico suelto. Nunca dos el mismo día. Deja programada la semana si hay vídeos buenos; si no, el día se queda vacío.
-- **Una serie se programa entera o no se programa:** sus tres partes en `Aprobado`, en orden, y su básico justo después de la última.
+- **Una serie se programa parte a parte:** empieza cuando la 1 está en `Aprobado` y los guiones de las tres han pasado la revisión; las demás, en cuanto están en `Aprobado`, en orden, y su básico justo después de la última. Si una se retrasa, corre las siguientes y avisa a Andrés.
 - **Actualidad** («Nota del manager» empieza por `ACTUALIDAD` o, en filas anteriores, `EXPRÉS`): ocupa el hueco de **mañana o
   pasado mañana**, antes de que caduque, nunca el de hoy. **Los ya programados se corren un día** (una serie, entera): con `updateScheduledPost`,
   cambia solo la fecha, empezando por el último para que nunca haya dos el mismo día. No muevas los que tengan una fecha obligada:
