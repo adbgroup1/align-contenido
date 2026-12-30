@@ -56,7 +56,7 @@ Al feed: W52-13 Marvel. Seguidores IG 27→34.
 | Dom 27 (2.ª, EXPRÉS) | W52-16 «Los Vengadores llevan 1.300 M: de tu entrada de 10 $, ¿cuánto se queda el estudio?» (ticket, narrador) | H75 sin Alain + H95 + H97 | Medido 30 dic: IG **500 a 2,4 d (corto, 2,8× la mediana)** · TikTok 84 · Facebook 197 · YT 140 |
 | Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Medido 30 dic: IG **57 a 1,6 d (flojo confirmado)** · TikTok **265** · Facebook 206 · YT sin datos aún |
 | Mié 30 | **Se monta** W01-02 «La herencia», parte 2 (sin publicar; dirección en `semanas/2027-W01/guiones.md`) | H105 | Guion hecho; ChatGPT dibuja la noche del 29 |
-| Jue 31 | **Se monta** W01-03 «La herencia», parte 3 (sin publicar) | H105 | Guion hecho; dibujo, noche del 30 |
+| Mié 30 | **Montado** W01-03 «La herencia», parte 3: `Aprobado` (sale el sáb 2) | H105 | Hecho el 30 dic, con el despacho de día |
 | Vie 1 | **Se monta** W01-04 «Qué hacer si te caen 50.000 €», básico (sin publicar) | H106 | Guion hecho; dibujo, noche del 31 |
 | **Mar 29** | **Salió W01-01 «La herencia», parte 1** (4 redes, 20:30 de España; Metricool 492675338) | H105 | **Publicada en IG, YouTube, TikTok y Facebook (comprobado 30 dic).** IG 212 a 0,6 d · TikTok 246 · Facebook 204 · YT sin datos aún; 48 h mañana |
 | Jue 31 · Sáb 2 | Salen W01-02 (parte 2) y W01-03 (parte 3) | H105 | Cada una en cuanto esté en `Aprobado`; salen si Andrés no dice que no |
