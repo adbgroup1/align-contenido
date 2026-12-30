@@ -168,6 +168,27 @@ export const usarBase = () => {
     const pCa = pared("#5C6B4E", "#6C7C5C");
     pCa.repeat.set(16, 8);
     return {
+      cielo: lienzo(512, 640, (x) => {
+        const g = x.createLinearGradient(0, 0, 0, 640);
+        g.addColorStop(0, "#7FB4E6");
+        g.addColorStop(0.65, "#CFE3F2");
+        g.addColorStop(1, "#F6E7C8");
+        x.fillStyle = g;
+        x.fillRect(0, 0, 512, 640);
+        const s = x.createRadialGradient(390, 150, 10, 390, 150, 260);
+        s.addColorStop(0, "rgba(255,246,214,1)");
+        s.addColorStop(0.25, "rgba(255,236,190,.6)");
+        s.addColorStop(1, "rgba(255,236,190,0)");
+        x.fillStyle = s;
+        x.fillRect(0, 0, 512, 640);
+        for (let i = 0; i < 14; i++) {
+          const w = 30 + azar(i) * 60, h = 120 + azar(i + 0.5) * 260, X = i * 38 - 20;
+          x.fillStyle = `rgba(${150 + azar(i + 1) * 40},${160 + azar(i + 2) * 40},${185 + azar(i + 3) * 30},.85)`;
+          x.fillRect(X, 640 - h, w, h);
+          x.fillStyle = "rgba(255,255,255,.35)";
+          for (let k = 0; k < h / 26; k++) x.fillRect(X + 6, 640 - h + 10 + k * 26, w - 12, 6);
+        }
+      }),
       suelo: rep(3, 3), mesa: rep(1.1, 0.55), sueloCasa: rep(3.4, 3.4, Math.PI / 2), mesaCasa: rep(0.9, 0.6), ciudad, pOf, pCa,
       billete: lienzo(512, 256, (x) => {
         x.fillStyle = "#E9C9A0";
@@ -244,10 +265,11 @@ export const Lluvia: React.FC<{ t: number; w: number; h: number }> = ({ t, w, h 
     })}
   </>
 );
-export const Ventana: React.FC<{ p: V3; r?: V3; an: number; al: number; tex: Base; t: number; marco?: string }> = ({ p, r, an, al, tex, t, marco = "#3A2415" }) => (
+/** Ventana con la ciudad de noche y lluvia; `dia`: cielo de mañana, sin lluvia, y el sol que entra. */
+export const Ventana: React.FC<{ p: V3; r?: V3; an: number; al: number; tex: Base; t: number; marco?: string; dia?: boolean }> = ({ p, r, an, al, tex, t, marco = "#3A2415", dia }) => (
   <group position={p} rotation={r}>
-    <Lamina an={an} al={al} map={tex.ciudad} luz={0.85} />
-    <Lluvia t={t} w={an} h={al} />
+    {dia ? <Lamina an={an} al={al} map={tex.cielo} luz={1.25} /> : <Lamina an={an} al={al} map={tex.ciudad} luz={0.85} />}
+    {dia ? <Halo p={[an * 0.22, al * 0.3, 0.05]} a={an * 1.6} c="#FFE2A8" op={0.55} /> : <Lluvia t={t} w={an} h={al} />}
     {[-an / 2, 0, an / 2].map((x) => <Caja key={x} p={[x, 0, 0.03]} s={[0.055, al + 0.05, 0.07]} c={marco} />)}
     {[-al / 2, al * 0.12, al / 2].map((y) => <Caja key={y} p={[0, y, 0.03]} s={[an + 0.05, 0.05, 0.07]} c={marco} />)}
     <Caja p={[0, -al / 2 - 0.04, 0.09]} s={[an + 0.2, 0.05, 0.22]} c={marco} />
