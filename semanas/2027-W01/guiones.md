@@ -109,7 +109,7 @@ del sótano con argolla y un candado abierto. Props: `trampilla` 0→1 (se abre)
 **El sótano** (parte 2) cuelga del mismo set, debajo: escalera de madera, una **bombilla desnuda** que parpadea, estanterías metálicas con cajas de cartón llenas de **sobres sin abrir**, un
 **teléfono de pared** viejo color crema, y en un rincón **la cafetera grande, desmontada en piezas** sobre una manta, con un papel encima (el presupuesto).
 
-## W01-05 · Parte 1 (cafetería, de noche) · tarjetas: A «Firmas ya» / «Tuya por un euro» · B «Bajas al sótano» / «Se la vende a otro»
+## W01-05 · Parte 1 (cafetería, de noche) · tarjetas: A «Firmas ya» / «Lo de abajo, tuyo» · B «Bajas al sótano» / «Se la vende a otro»
 
 | Escena | Qué se ve | Cámara y sonido |
 |---|---|---|

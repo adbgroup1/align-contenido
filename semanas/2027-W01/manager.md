@@ -41,3 +41,11 @@ LE PASA A, SE LO MANDA A, duración, A/B que duelen las dos, pistas resueltas, e
 
 ## 5 · Decisión
 **La serie pasa entera** a `Revisión manager OK` con su básico. Fechas (Calendario de `EXPERIMENTOS.md`): W01-05 lun 4 ene · W01-06 mié 6 · W01-07 vie 8 · W01-08 sáb 9. Dibujo: noches del 1, 2, 3 y 4 ene.
+
+## Vuelta 3 · mié 30 dic (la Semana, 11:00)
+Hoy no se escribe serie nueva: «La cafetería» ya está escrita por delante de «La herencia», que es la que se monta (regla: como mucho una). Leída otra vez entera, seguida, contra `EJ-herencia`:
+- **W01-05, la A no dolía** («firmas ya, y es tuya por un euro» sonaba a premio, pregunta 6 floja) → «firmas ya, **y lo de abajo también es tuyo**». Tarjeta A: «Firmas ya» / «Lo de abajo, tuyo».
+- **W01-06, Rosa solo daba un dato** al pillarte en el sótano → «**Ya lo sabes.** Si nadie firma esta semana, el banco se queda el local». Una persona, no un aviso.
+- **W01-07, el farol de Leo quedaba a medias** (pregunta 5: pista sin respuesta escrita) → «¿El sótano? Yo bajé el martes. **Por eso no firmé.**»
+- El básico W01-08, sin cambios: sigue siendo lo mejor de la tanda. `control.mjs` en verde en los cuatro; duraciones ≈69, 68, 69 y 44 s. Piezas y noches de dibujo, sin cambios.
+**Sigue en `Revisión manager OK`.** La próxima serie (E-49 «La casa de la señora Odette», la más fuerte de la parrilla) se escribe en cuanto «La herencia» esté montada y empiece a montarse «La cafetería».
