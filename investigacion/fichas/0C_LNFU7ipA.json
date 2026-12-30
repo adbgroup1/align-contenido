@@ -1,0 +1,131 @@
+{
+  "id": "0C_LNFU7ipA",
+  "url": "https://www.youtube.com/shorts/0C_LNFU7ipA",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "Why Otis Barely Makes Money Selling Elevators #business #shorts",
+  "canal": "Dull Millions",
+  "vistas": 1217,
+  "ratio": 202.8,
+  "duracion_s": 51,
+  "formato": "motion sin cara",
+  "nicho": "Finanzas y modelos de negocio",
+  "hook": {
+    "texto_y_visual_0_3s": "Visual de letrero Otis vintage con overlay de datos '91.0% OF OTIS PROFIT IS SERVICE'. Voz: 'Otis es la empresa de ascensores más grande y casi no gana dinero vendiéndolos'.",
+    "tecnica": "Afirmación contraintuitiva respaldada por dato estadístico impactante.",
+    "por_que_engancha": "Genera curiosidad inmediata al revelar que el negocio principal no gana dinero con su producto evidente."
+  },
+  "segundo_gancho": "Muestra del informe SEC Form 10-K revelando un margen de beneficio del 4.8% en ventas de equipos nuevos.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3,
+      "que_se_ve": "Plano de placa Otis con interfaz visual de datos financieros estilo 'ledger'.",
+      "tecnica_visual": "Overlay de interfaz gráfica sobre fotografía histórica con viñeta oscura."
+    },
+    {
+      "desde_s": 3,
+      "hasta_s": 11,
+      "que_se_ve": "Documento estandarizado de la SEC mostrando ingresos y margen de 4.8%.",
+      "tecnica_visual": "Animación de documento técnico con resaltado rojo en métricas clave."
+    },
+    {
+      "desde_s": 11,
+      "hasta_s": 14,
+      "que_se_ve": "Gráfico comparativo entre beneficio de nuevos ascensores vs. servicio de mantenimiento.",
+      "tecnica_visual": "Gráfico de barras horizontal animado con contraste verde/rojo."
+    },
+    {
+      "desde_s": 14,
+      "hasta_s": 20,
+      "que_se_ve": "Edificio alto en construcción con la etiqueta 'The Razor'.",
+      "tecnica_visual": "Footage urbano con tracking de texto e insignias superpuestas."
+    },
+    {
+      "desde_s": 20,
+      "hasta_s": 26,
+      "que_se_ve": "Botonera antigua de ascensor con sello 'BY LAW'.",
+      "tecnica_visual": "Zoom lento con etiquetas adhesivas animadas."
+    },
+    {
+      "desde_s": 26,
+      "hasta_s": 33,
+      "que_se_ve": "Panel de métricas con 2.5 millones de unidades y margen de servicio del 25.1%.",
+      "tecnica_visual": "Tarjetas UI estilo dashboard nocturno con contornos dorados."
+    },
+    {
+      "desde_s": 33,
+      "hasta_s": 39,
+      "que_se_ve": "Hoja de balance financiero que destaca $2.61B en contratos prepagados.",
+      "tecnica_visual": "Estilo documento contable con sello flotante de datos."
+    },
+    {
+      "desde_s": 39,
+      "hasta_s": 45,
+      "que_se_ve": "Gráfico de barras descendente que muestra la caída del mercado en China.",
+      "tecnica_visual": "Animación de barras de datos con cambio de color a salmón."
+    },
+    {
+      "desde_s": 45,
+      "hasta_s": 51,
+      "que_se_ve": "Panorámica nocturna de Shanghai y tarjeta final del episodio completo.",
+      "tecnica_visual": "Cinegrama con overlays de texto y tarjeta CTA de YouTube."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 9,
+    "segundos_por_plano_medio": 5.6,
+    "comentario": "Ritmo constante de explicación documental. Cambios de plano coordinados con datos numéricos clave."
+  },
+  "momento_wow": {
+    "segundo": 11,
+    "que_pasa": "Revelación del gráfico comparativo donde el beneficio del servicio ($2,374M) aplasta visualmente al de ventas ($240M)."
+  },
+  "cierre": {
+    "tipo": "CTA a contenido largo (Full Episode)",
+    "hace_bucle": false,
+    "cta": "Tap below to see if the 170-year tollbooth holds."
+  },
+  "tipografia": {
+    "estilo": "Monospaced/Technical Sans serif con estética de informe financiero.",
+    "animacion": "Aparición limpia por bloques y resaltados en cajas de color.",
+    "subtitulos": "Subtítulos inferiores encerrados en cajas negras con borde dorado y palabra activa verde neón."
+  },
+  "color_y_luz": "Fondo oscuro contrapuesto con dorados, verdes de terminal y rojos de advertencia financiera.",
+  "camara_y_transiciones": [
+    "Cortes limpios directos",
+    "Zooms in/out suaves sobre documentos y fotografías"
+  ],
+  "efectos": [
+    "Grid visual de fondo tipo terminal",
+    "Sellos y resaltadores gráficos estilo auditoría",
+    "Textura de grano cinematográfico leve"
+  ],
+  "graficos_y_datos": "Tablas tipo SEC 10-K, gráficos de barras de segmentos de negocio y dashboards de métricas operativas.",
+  "sonido": {
+    "voz": "Masculina en inglés, tono documental grave, pausado y autoritario.",
+    "musica": "Ambient synth tenue de bajo perfil, tipo thriller corporativo.",
+    "efectos_sonido": [
+      "Clics mecánicos suaves al aparecer datos",
+      "Golpe sordo en transiciones de sección"
+    ],
+    "mezcla": "Voz en primer plano absoluto; música y FX en plano secundario."
+  },
+  "que_lo_hace_premium": [
+    "Dirección de arte unificada tipo 'Ledger/Informe secreto'",
+    "Visualización impecable de datos financieros complejos",
+    "Uso elegante de fuentes técnicas y esquemas de color corporativos"
+  ],
+  "nota_calidad_visual_1_10": 9,
+  "recetas_remotion": [
+    {
+      "tecnica": "Subtítulos en caja con palabra activa iluminada",
+      "como_hacerlo_en_codigo": "Usar `useCurrentFrame` con interpolación de tiempos por palabra; renderizar cada palabra dentro de un `<span>` dinámico con background verde cuando coincide con el timestamp."
+    },
+    {
+      "tecnica": "Gráfico de barras dinámico estilo SEC",
+      "como_hacerlo_en_codigo": "Animar la propiedad `height` o `width` de componentes `div` mediante `interpolate(frame, [start, end], [0, valorTarget], { extrapolateLeft: 'clamp' })` con easing `Easing.out(Easing.quad)`."
+    }
+  ],
+  "idea_para_ALIGN": "Explicar el modelo de negocio 'Navaja y Cuchilla' de los gimnasios o plataformas SaaS usando esta estética de informe financiero SEC."
+}

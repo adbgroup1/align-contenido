@@ -1,0 +1,112 @@
+{
+ "id": "kUJBKZWI38s",
+ "url": "https://www.youtube.com/shorts/kUJBKZWI38s",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Wedding or House? 🏠💍 | Episode 1",
+ "canal": "Red Scarf Sam27",
+ "vistas": 1018,
+ "ratio": 339.3,
+ "duracion_s": 14,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y estilo de vida",
+ "hook": {
+  "texto_y_visual_0_3s": "SAME SAVINGS. WEDDING or HOUSE? Dos personajes con $30K.",
+  "tecnica": "Dilema binario inmediato con cifra exacta.",
+  "por_que_engancha": "Plantea un debate cotidiano con impacto financiero real desde el segundo cero."
+ },
+ "segundo_gancho": "Leo propone 500 invitados mientras Sam prioriza la casa.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Presentación de Leo y Sam con $30K ahorrados.",
+   "tecnica_visual": "Ilustración 2D con badges de presupuesto."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 3.5,
+   "que_se_ve": "Leo decide gasto en boda de 500 invitados.",
+   "tecnica_visual": "Partículas de confeti animadas."
+  },
+  {
+   "desde_s": 3.5,
+   "hasta_s": 5.5,
+   "que_se_ve": "Sam elige fiesta pequeña e inicial para casa.",
+   "tecnica_visual": "Icono de casa desplegable."
+  },
+  {
+   "desde_s": 5.5,
+   "hasta_s": 7.5,
+   "que_se_ve": "Desglose de facturas de boda sumando $33,000.",
+   "tecnica_visual": "Lista secuencial animada."
+  },
+  {
+   "desde_s": 7.5,
+   "hasta_s": 11.5,
+   "que_se_ve": "Leo en shock por exceder presupuesto; Sam se burla.",
+   "tecnica_visual": "Expresión facial exagerada y cambio de pose."
+  },
+  {
+   "desde_s": 11.5,
+   "hasta_s": 14,
+   "que_se_ve": "Pantalla de decisión: A (Boda) vs B (Casa).",
+   "tecnica_visual": "UI tipo encuesta interactiva."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 2.33,
+  "comentario": "Ritmo ágil y sincrónico con los efectos sonoros de cada revelación."
+ },
+ "momento_wow": {
+  "segundo": 7.5,
+  "que_pasa": "Suma total supera el presupuesto ($33K vs $30K) y reacción cómica de shock."
+ },
+ "cierre": {
+  "tipo": "Pregunta / Encuesta",
+  "hace_bucle": false,
+  "cta": "¿Qué elegirías tú: Boda de ensueño o Casa propia?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con borde negro contundente.",
+  "animacion": "Aparición mediante pop/scale instantáneo.",
+  "subtitulos": "Texto estático centrado en parte superior."
+ },
+ "color_y_luz": "Fondo neutro desaturado para dar protagonismo a los elementos amarillos y rojos.",
+ "camara_y_transiciones": [
+  "Cortes directos por evento",
+  "Zoom de encuadre en caras para acentuar emociones"
+ ],
+ "efectos": [
+  "Partículas de confeti",
+  "Scaling de ojos/boca para expresión de shock"
+ ],
+ "graficos_y_datos": "Factura detallada de gastos y badges con montos en dólares.",
+ "sonido": {
+  "voz": "Sin locución.",
+  "musica": "Pista rítmica minimalista.",
+  "efectos_sonido": [
+   "Pops de aparición",
+   "Sonido de cómputo/factura",
+   "Efecto cómico de shock/fallo"
+  ],
+  "mezcla": "Efectos sonoros en primer plano guiando la atención."
+ },
+ "que_lo_hace_premium": [
+  "Animación de expresiones muy expresiva con pocos elementos.",
+  "Temporización perfecta entre audio y revelación de datos."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición de lista de facturas",
+   "como_hacerlo_en_codigo": "Usar 'interpolate' mapeando frames a opacidad y traducción Y secuencial para cada item."
+  },
+  {
+   "tecnica": "Efecto rebotado (Pop)",
+   "como_hacerlo_en_codigo": "Aplicar 'spring({frame, fps, config: {damping: 10}})' sobre el CSS 'transform: scale'."
+  }
+ ],
+ "idea_para_ALIGN": "Comparativa entre comprar un coche nuevo a crédito vs invertir ese capital a 5 años."
+}

@@ -50,6 +50,7 @@ partes sin situación, la analogía sin nadie dentro, la compilación («Histori
 - **Cuánta gente vuelve a la parte 2 (lo que necesitábamos):** Elección Maldita 109 mil → 10,6 mil (**10 %**), y la final sube a 11,2 mil · El ojeador 15,9 mil → ~3 mil (**~19 %**) ·
   Ascensor 59 mil → 2,8 + 3,6 mil (**11 %**, partido en dos ramas). **Pero una parte puede despegar sola:** tsunami, parte 1 33 mil y **parte 2B 67 mil**; «Mi nombre en la
   lista», **parte 4 84 mil** cuando las demás hacían 3–8 mil. Así que cada parte se juzga como un vídeo nuevo y tiene que tener su propio gancho.
+  **30 dic, tarde:** Última Decisión (canal nuevo) saca 1.100–1.450 en la parte 1, la 2 y la 3 por igual (`qFQFvYWolo8`, G): YouTube reparte cada parte como un Short nuevo; **en YouTube la vista de la parte 2 no mide la vuelta, mide si se entiende sola** (la vuelta, en Instagram). Pista nueva para cada parte: **la oferta que sube** (1 M → 5 M → 10 M) y el giro «al otro le ofrecieron lo mismo» (`cV-Au9zpAYA`, 8,4 mil, G).
 - **Pistas que funcionan:** **un número que no cuadra** (24 y 25), **una regla que llega por mensaje** («Regla 1»), **las dos opciones a la vista desde el plano 1**
   (ascensor dorado y oxidado), **alguien de confianza que sabe la palabra secreta**. El giro llega entre el 40 % y el 70 % del vídeo.
 - **Gancho 0–3 s:** la situación en segunda persona con una hora o una cifra exacta: «Tu perro mira al techo a las 3:30».

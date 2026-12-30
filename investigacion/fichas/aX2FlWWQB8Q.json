@@ -1,0 +1,97 @@
+{
+ "id": "aX2FlWWQB8Q",
+ "url": "https://www.youtube.com/shorts/aX2FlWWQB8Q",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "900 Sales vs 90 Sales: Guess Who Made More Money #shorts",
+ "canal": "Kip",
+ "vistas": 33559,
+ "ratio": 500.9,
+ "duracion_s": 9,
+ "formato": "motion sin cara",
+ "nicho": "Estrategia de negocios y finanzas",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto superior: '900 SALES VS 90. WHO MADE MORE?' con contador animado rápido de ventas en paralelo.",
+  "tecnica": "Pregunta contraintuitiva + división de pantalla con contadores en tiempo real.",
+  "por_que_engancha": "Genera curiosidad inmediata desafiando la lógica común sobre volumen de ventas frente a beneficio."
+ },
+ "segundo_gancho": "Cierre repentino del vendedor exhausto y revelación del cálculo financiero real.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Comparativa dividida entre 'Busy Seller' ($5) y 'Picky Seller' ($30) subiendo contadores hasta 900 y 90.",
+   "tecnica_visual": "Split-screen dinámico con personajes animándose según el volumen de clientes."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 7,
+   "que_se_ve": "Cartel de 'CLOSED', desglose matemático de precio, coste y beneficio unitario multiplicador.",
+   "tecnica_visual": "Despliegue de paneles de texto y gráfico de desglose de margen en la parte inferior."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 9,
+   "que_se_ve": "Resultado final ($900 vs $1,350), texto superior cambiante a '10X FEWER SALES. 50% MORE MONEY.'",
+   "tecnica_visual": "Highlight del beneficio con color rojo/blanco brillante y lluvia de monedas."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 3,
+  "comentario": "Ultra dinámico gracias a la aceleración del contador visual y cambios de estado claros."
+ },
+ "momento_wow": {
+  "segundo": 7,
+  "que_pasa": "Aparición de los resultados de ganancia final donde 90 ventas superan en beneficio a 900 ventas."
+ },
+ "cierre": {
+  "tipo": "Resolución visual del dilema con mensaje moraleja.",
+  "hace_bucle": false,
+  "cta": "Sin CTA verbal/escrito implícito."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold en bloque, alta legibilidad en blanco y rojo.",
+  "animacion": "Pop-in y sustitución directa de texto de titulares.",
+  "subtitulos": "No lleva subtítulos narrados, usa texto integrado como elemento de diseño."
+ },
+ "color_y_luz": "Contraste alto con fondo gris oscuro; acentos en rojo vibrante y blanco para dirigir la atención.",
+ "camara_y_transiciones": [
+  "Cámara fija vertical",
+  "Transiciones por corte directo de paneles inferiores"
+ ],
+ "efectos": [
+  "Contador acelerado de números",
+  "Iconos de monedas emergentes",
+  "Partículas/efectos de aplausos al final"
+ ],
+ "graficos_y_datos": "Cajas de cálculo de márgenes (Precio - Coste * Ventas) con formato claro de hoja de cálculo simplificada.",
+ "sonido": {
+  "voz": "Sin voz off.",
+  "musica": "Base rítmica lo-fi/hip-hop suave acompañando la acción.",
+  "efectos_sonido": [
+   "Click/pop continuo del contador",
+   "Sonido de persiana/cierre",
+   "Sonido de monedas/caja registradora",
+   "Aplausos al final"
+  ],
+  "mezcla": "Efectos de sonido coordinados exactamente con el incremento del contador y la revelación de datos."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de interfaz claro y simétrico",
+  "Sincronización impecable entre SFX y elementos en pantalla",
+  "Narrativa visual accesible en menos de 10 segundos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de ventas animado acelerado",
+   "como_hacerlo_en_codigo": "Utilizar `interpolate` o `spring` en Remotion para animar un estado numérico de 0 a 900 durante X frames con curva Easing.easeOut."
+  },
+  {
+   "tecnica": "Pantalla dividida simétrica con cajas",
+   "como_hacerlo_en_codigo": "Contenedor flex/grid al 50% de ancho con componentes `<Sequence>` independientes para renderizar simultáneamente ambas historias."
+  }
+ ],
+ "idea_para_ALIGN": "Comparar 'Interés Compuesto vs Ahorro Tradicional' usando split-screen con contadores de saldo a 10 años."
+}

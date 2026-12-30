@@ -1,0 +1,101 @@
+{
+ "id": "4nJsKcyeY0s",
+ "url": "https://www.youtube.com/shorts/4nJsKcyeY0s",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "How DoorDash Makes Money While Restaurants Lose #doordash #business   #revenueunpacked #shorts",
+ "canal": "Revenue Unpacked ",
+ "vistas": 2977,
+ "ratio": 43.8,
+ "duracion_s": 22,
+ "formato": "motion sin cara",
+ "nicho": "Economía de negocios / Finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Cliente pagó $30.59 y el local solo recibió $15.00 por una pizza.",
+  "tecnica": "Paradoja del precio / Discrepancia visual",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el destino de la diferencia del dinero."
+ },
+ "segundo_gancho": "Demostrar cómo el restaurante pierde dinero (-$1) tras descontar costes.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Comparativa de pago del cliente vs ingreso del local.",
+   "tecnica_visual": "Tarjetas UI superiores emergentes con datos numéricos."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Desglose de comisión y costes operativos mostrando pérdida.",
+   "tecnica_visual": "Lista animada de gastos que resta hasta el total final."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 17,
+   "que_se_ve": "Explicación de por qué aceptan pedidos para cubrir costes fijos.",
+   "tecnica_visual": "Iconos emergentes de nómina, ingredientes y alquiler."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 22,
+   "que_se_ve": "Comparativa de coste delivery ($30.59) vs recogida directa ($21.60).",
+   "tecnica_visual": "Pantalla dividida con precios en contraste."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 3.6,
+  "comentario": "Dinámico y directo, apoyado en transiciones continuas de interfaz UI."
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "La cifra final se tiñe de rojo mostrando una pérdida neta (-$1)."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción",
+  "hace_bucle": false,
+  "cta": "¿Harías el viaje para recogerlo?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de alta legibilidad tipo UI.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Texto inferior en mayúsculas con fondo negro/amarillo."
+ },
+ "color_y_luz": "Paleta plana de alto contraste (naranja marca, rojo para pérdidas, verde para ingresos).",
+ "camara_y_transiciones": [
+  "Desplazamiento vertical de tarjetas UI",
+  "Zoom sutil en elementos de coste"
+ ],
+ "efectos": [
+  "Pop de elementos gráficos",
+  "Resaltado de cajas numéricas"
+ ],
+ "graficos_y_datos": "Tablas de desglose financiero simplificadas y etiquetas de recibo.",
+ "sonido": {
+  "voz": "Doblaje animado tipo diálogo entre dos personajes.",
+  "musica": "Base hip-hop / lo-fi de fondo instrumental.",
+  "efectos_sonido": [
+   "Notificación de pedido",
+   "Sonido de caja registradora",
+   "Pop de texto"
+  ],
+  "mezcla": "Voz destacada en primer plano con música suave."
+ },
+ "que_lo_hace_premium": [
+  "Ilustración vectorial pulida",
+  "Animación de datos e interfaces fluida",
+  "Sincronización perfecta de efectos de sonido con datos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Tarjetas UI deslizantes con datos",
+   "como_hacerlo_en_codigo": "Utilizar `spring` de Remotion para animar la propiedad `translateY` de componentes `div` con bordes redondeados."
+  },
+  {
+   "tecnica": "Cálculo de costes animado",
+   "como_hacerlo_en_codigo": "Usar `interpolate` en función del `frame` actual para actualizar los valores numéricos del estado."
+  }
+ ],
+ "idea_para_ALIGN": "Vídeo animado comparando el coste real de comprar café diario en cafetería vs prepararlo en casa usando desgloses gráficos."
+}

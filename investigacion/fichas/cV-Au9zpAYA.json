@@ -1,0 +1,117 @@
+{
+ "id": "cV-Au9zpAYA",
+ "url": "https://www.youtube.com/shorts/cV-Au9zpAYA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "¿Dejarías a tu mejor amigo por 10 millones? #shorts",
+ "canal": "Datocadabra",
+ "vistas": 8434,
+ "ratio": 33.5,
+ "duracion_s": 73,
+ "formato": "motion sin cara",
+ "nicho": "Dilemas morales y narrativas de decisión",
+ "hook": {
+  "texto_y_visual_0_3s": "Desconocido bajo la lluvia abre maletín. Texto: '¿Dejarías a tu mejor amigo... por 10 MILLONES?'",
+  "tecnica": "Pregunta de dilema moral con alta cifra monetaria y ambientación dramática",
+  "por_que_engancha": "Genera curiosidad inmediata cuestionando la lealtad personal frente a una recompensa millonaria."
+ },
+ "segundo_gancho": "Aumento progresivo de la oferta de 1M a 5M y 10M, confrontado con deudas personales y flashbacks de lealtad.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 15,
+   "que_se_ve": "Propuesta inicial de 1M € bajo la lluvia por cortar relación con su amigo.",
+   "tecnica_visual": "Ilustración 2D animada, efecto de lluvia y resplandor de dinero verde."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 26,
+   "que_se_ve": "Subida a 5M €. Transición al interior mostrando facturas de alquiler sin pagar.",
+   "tecnica_visual": "Superposición de carteles de advertencia de deuda y cambio de entorno."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 34,
+   "que_se_ve": "Oferta final de 10M € más casa en la playa con tres maletines abiertos.",
+   "tecnica_visual": "Zoom out y plano general de maletines multiplicados."
+  },
+  {
+   "desde_s": 34,
+   "hasta_s": 49,
+   "que_se_ve": "Flashback de un año atrás: el amigo trayendo pizza en su cumpleaños y acompañándolo en el hospital.",
+   "tecnica_visual": "Filtro de tinte cálido, marcador temporal 'HACE 1 AÑO' y animación de emociones."
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 57,
+   "que_se_ve": "Cuenta atrás de 10 segundos. El desconocido revela que le hizo la misma oferta al amigo.",
+   "tecnica_visual": "Elemento gráfico de reloj con cuenta regresiva en pantalla."
+  },
+  {
+   "desde_s": 57,
+   "hasta_s": 73,
+   "que_se_ve": "Pantalla interactiva con opciones 'ACEPTO vs NO ACEPTO' y CTA para parte 2.",
+   "tecnica_visual": "Botones tipo UI de juego/encuesta y notificación de WhatsApp simulada."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 4,
+  "comentario": "Ritmo narrativo constante que combina momentos de tensión económica con emotividad."
+ },
+ "momento_wow": {
+  "segundo": 57,
+  "que_pasa": "El misterioso sujeto revela que ofreció el mismo trato al mejor amigo hace 1 hora."
+ },
+ "cierre": {
+  "tipo": "Cliffhanger con llamada a la acción interactiva",
+  "hace_bucle": false,
+  "cta": "Mándaselo a tu mejor amigo, comenta tu respuesta y sígueme para la Parte 2."
+ },
+ "tipografía": {
+  "estilo": "Sans-serif gruesa con borde negro y fondo redondeado amarillo/rojo",
+  "animacion": "Aparición palabra por palabra sincronizada con la locución",
+  "subtitulos": "Subtítulos centrados en amarillo y blanco resaltados sobre cuadro negro"
+ },
+ "color_y_luz": "Contraste entre tonos oscuros/fríos de lluvia nocturna y el brillo neón verde del dinero.",
+ "camara_y_transiciones": [
+  "Cortes directos entre planos",
+  "Zooms in rápidos para enfatizar expresiones",
+  "Desplazamiento horizontal entre maletines"
+ ],
+ "efectos": [
+  "Lluvia animada en capa superior",
+  "Resplandor verde (glow) en dinero",
+  "Iconos flotantes de prohibición (X roja)",
+  "Reloj de cuenta atrás"
+ ],
+ "graficos_y_datos": "Cifras de dinero en formato 1.000.000 € y botones interactivos de decisión.",
+ "sonido": {
+  "voz": "Voz en off narrativa en español, tono dramático y envolvente.",
+  "musica": "Música de fondo suspense/tensión lo-fi con aumento de dinamismo.",
+  "efectos_sonido": [
+   "Click/Clac al abrir maletín",
+   "Sonido de lluvia",
+   "Ticking de reloj",
+   "Efecto pop de subtítulos"
+  ],
+  "mezcla": "Voz limpia en primer plano con efectos integrados adecuadamente."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes de trazo limpio estilo sticker/cómics",
+  "Narrativa estructurada tipo dilema moral altamente compartible",
+  "Excelente uso de disparadores de engagement (Gamificación/CTA)"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Lluvia animada superpuesta",
+   "como_hacerlo_en_codigo": "Crear un array de partículas 2D con renderizado mediante `<AbsoluteFill>` actualizando posiciones 'Y' con `useCurrentFrame()`."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos con resaltado",
+   "como_hacerlo_en_codigo": "Map de palabras sincronizadas por timestamps alterando `backgroundColor` y `transform: scale()` cuando `frame` coincide."
+  }
+ ],
+ "idea_para_ALIGN": "Dilema moral financiero adaptado: '¿Venderías todas tus acciones hoy por 100K€ si eso bloquea el fondo de tu socio?' usando estética 2D y barras de decisión interactiva."
+}

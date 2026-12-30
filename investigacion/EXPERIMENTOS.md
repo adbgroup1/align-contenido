@@ -116,6 +116,10 @@ Las fórmulas bloqueadas están en `ERRORES.md`. Además: retos de ahorro con ca
 
 ## Hipótesis de Investigación, por fecha
 
+### Abiertas el 30 dic (Investigación, ronda de tarde)
+- **Tema caliente: el balance del año, «10.000 $ el 1 ene en S&P 500, oro o bitcoin» (al 22 dic: ~10.690 $ / ~8.357 $ / ~5.483 $; S&P +6,9 %, oro −16,4 %, bitcoin −45,2 %) (caduca el 3 ene).** Fuente: tabla de Charlie Bilello citada por Clark.com (cifras sin el cierre del 31 dic). **Sin vídeo de ACTUALIDAD:** GUIA.md, «Publicación», dice ARRANQUE. Pasa al banco de temas de enero como básico («Hace un año te daban 10.000 $: ¿dónde los ponías?», mecanismo «el que mira elige y se equivoca»), con la cifra del cierre. Descartados: actas de la Fed hoy (concepto sin elección), bono a 10 años en 5,07 % (dato suelto de EE. UU.), ataques de EE. UU. a Cuba (sin decisión de dinero).
+- **Fichas de la tarde (8, las 8 de Gemini):** 4 historias por partes con dilema y 4 de explicar dinero (detalle en `TECNICAS.md`, «Carruseles · ronda de tarde, 30 dic»). **Para H107 (vuelta a la parte 2):** en YouTube, Última Decisión saca lo mismo en la parte 1, la 2 y la 3 (1.100–1.450): cada parte se reparte como un Short nuevo, así que **en YouTube la vista de la parte 2 no mide la vuelta**; se mide en Instagram. Y el «suelo» de ~1.200–1.400 de los canales nuevos es el lote de prueba de YouTube, no éxito (matiza la tabla de cuentas pequeñas del RADAR). **Refuerzan H106/básicos:** «mismo X, dos resultados» con dos contadores (`aX2FlWWQB8Q`, r 501) y el recibo partido (`4nJsKcyeY0s`).
+
 ### Abiertas el 30 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini; 33 canales pequeños revisados)
 - **H107 · Cada parte de una serie se titula con un molde fijo y se juzga como un vídeo nuevo.** Fuera, las series «¿A o B?» en segunda persona
   son la fórmula más estable que hemos medido: **El último y me voy 13 de 13, ¿Qué Harías? 14 de 14, Videos En Español 20 de 20, PlotPop 16 de 16,

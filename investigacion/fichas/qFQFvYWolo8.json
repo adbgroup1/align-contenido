@@ -1,0 +1,105 @@
+{
+ "id": "qFQFvYWolo8",
+ "url": "https://www.youtube.com/shorts/qFQFvYWolo8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "¿Tu mejor amigo o el doble de dinero? PARTE 2 #shorts",
+ "canal": "Última Decisión",
+ "vistas": 1445,
+ "ratio": 41.3,
+ "duracion_s": 54,
+ "formato": "motion sin cara",
+ "nicho": "Narrativa interactiva / Gamificación",
+ "hook": {
+  "texto_y_visual_0_3s": "El protagonista encesta un tiro decisivo con un primer plano de su zapatilla y el balón entrando.",
+  "tecnica": "Acción inmediata y narrativa de alto riesgo.",
+  "por_que_engancha": "Empieza en el clímax de una historia, generando curiosidad inmediata sobre el contexto del personaje."
+ },
+ "segundo_gancho": "La elección entre dos caminos (A o B) que cambian drásticamente el destino del protagonista.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "El jugador encesta y celebra la victoria.",
+   "tecnica_visual": "Cámara dinámica y cortes rápidos."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 12,
+   "que_se_ve": "El jugador se lesiona y pasa meses fuera de la cancha.",
+   "tecnica_visual": "Transición de tiempo mediante calendario."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 35,
+   "que_se_ve": "El dilema de elegir entre el equipo de su amigo o una oferta mejor pagada.",
+   "tecnica_visual": "Pantalla partida y elementos de interfaz de usuario (UI)."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 54,
+   "que_se_ve": "Presentación de las opciones A y B con sus consecuencias.",
+   "tecnica_visual": "Interfaz interactiva con botones de elección."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3,
+  "comentario": "Ritmo muy ágil, diseñado para mantener la atención mediante cambios constantes de plano y texto."
+ },
+ "momento_wow": {
+  "segundo": 42,
+  "que_pasa": "Aparece la bifurcación clara de opciones A y B con sus consecuencias directas en las barras de estadísticas."
+ },
+ "cierre": {
+  "tipo": "Interactivo",
+  "hace_bucle": true,
+  "cta": "Vota en los comentarios para decidir el futuro del personaje."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, alta legibilidad.",
+  "animacion": "Aparición tipo máquina de escribir o slide-in.",
+  "subtitulos": "Presentes en todo momento, resaltando palabras clave con colores."
+ },
+ "color_y_luz": "Colores vibrantes y saturados, iluminación tipo estadio deportivo.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in/out dinámico",
+  "Panorámicas rápidas"
+ ],
+ "efectos": [
+  "Sonidos de rebote de balón",
+  "Sonido de silbato",
+  "Sonido de monedas al caer",
+  "Efectos de interfaz (clics)"
+ ],
+ "graficos_y_datos": "Barras de progreso de estadísticas (Amistad, Dinero, Fama) que se actualizan dinámicamente.",
+ "sonido": {
+  "voz": "Narración en off con tono dramático y entusiasta.",
+  "musica": "Música de fondo tipo hip-hop instrumental con ritmo marcado.",
+  "efectos_sonido": [
+   "Balón",
+   "Monedas",
+   "Interfaz"
+  ],
+  "mezcla": "Equilibrada, priorizando la voz sobre la música."
+ },
+ "que_lo_hace_premium": [
+  "Gamificación de la narrativa",
+  "Alta calidad de los modelos 3D",
+  "Interfaz de usuario intuitiva y bien integrada",
+  "Ritmo de edición impecable"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Barras de progreso dinámicas",
+   "como_hacerlo_en_codigo": "Usar `interpolate` para animar el ancho de un div basado en el estado de la elección."
+  },
+  {
+   "tecnica": "UI interactiva",
+   "como_hacerlo_en_codigo": "Crear componentes de botones con estados `hover` y `active` usando `spring` para la animación."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar este formato de 'Elige tu propia aventura' a dilemas financieros reales (ej. ¿Invertir en acciones o ahorrar en cuenta de alto rendimiento?) con consecuencias visuales inmediatas."
+}

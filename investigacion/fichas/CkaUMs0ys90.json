@@ -1,0 +1,115 @@
+{
+ "id": "CkaUMs0ys90",
+ "url": "https://www.youtube.com/shorts/CkaUMs0ys90",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "How a Small Fee Eats $66,000 #shorts  #money #investing #finance",
+ "canal": "Mr. Dividend",
+ "vistas": 427,
+ "ratio": 30.5,
+ "duracion_s": 33,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales e inversión",
+ "hook": {
+  "texto_y_visual_0_3s": "Letrero de 'FEE?' sobre un fajo de billetes con líquido verde brillante cubriendo los bordes y texto 'SMALL FEE. BIG BITE.'",
+  "tecnica": "Problema-dolor inmediato con contraste de colores llamativos y texto grande",
+  "por_que_engancha": "Ataca directamente el miedo a perder dinero por comisiones ocultas utilizando una metáfora visual agresiva ('mordisco grande')."
+ },
+ "segundo_gancho": "Minuto 0:02 '2 FUNDS. SAME INDEX' para retener a quienes ya pasaron el primer segundo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Monigote al lado de un cartel con la palabra 'FEE?' y líquido verde.",
+   "tecnica_visual": "Zoom in rápido con texto flotante en negrita."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 6,
+   "que_se_ve": "Dos montículos de heno idénticos con gráficos de rendimiento y precios distintos.",
+   "tecnica_visual": "Comparación visual lado a lado con iconos de dinero."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 10,
+   "que_se_ve": "Monigote señalando un montón de monedas que caen ($500 al mes).",
+   "tecnica_visual": "Simulación de caída de monedas y crecimiento en torres."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 18,
+   "que_se_ve": "Gráfica de crecimiento al 7% y cartel de ejemplo.",
+   "tecnica_visual": "Línea de tendencia animada con revelación de texto dinámico."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 26,
+   "que_se_ve": "Bolsas de dinero comparando comisiones bajas y altas tras 30 años.",
+   "tecnica_visual": "Contraste de fondos (cian vs rosa) con números grandes animados."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 33,
+   "que_se_ve": "Monigote preocupado mostrando la diferencia ($66,000) convertida en autos.",
+   "tecnica_visual": "Iconografía de autos desplazándose y llamada a la acción final."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 2,
+  "comentario": "Ritmo muy dinámico con cambios de plano y escala casi cada dos segundos para evitar la fatiga de atención."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "Se revela que la diferencia por comisiones en 30 años son $66,000, ilustrado visualmente con dos autos."
+ },
+ "cierre": {
+  "tipo": "CTA a canal",
+  "hace_bucle": false,
+  "cta": "FULL VIDEO ON THE CHANNEL"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa estilo Comic/Cartoon con bordes negros",
+  "animacion": "Aparición tipo pop-up con rebote y cambio de color dinámico en palabras clave",
+  "subtitulos": "Cada palabra se ilumina en amarillo o blanco según la entonación"
+ },
+ "color_y_luz": "Paleta vibrante y saturada con fondos cambiantes según la emoción (cian, amarillo cálido, rosa pastel)",
+ "camara_y_transiciones": [
+  "Zooms rápidos hacia el rostro del monigote",
+  "Panned horizontal entre comparativas",
+  "Cortes directos sin transiciones suaves"
+ ],
+ "efectos": [
+  "Líquido verde goteando en los bordes",
+  "Caída de monedas con partículas",
+  "Santas sombras paralelas en textos"
+ ],
+ "graficos_y_datos": "Gráficas de líneas simples con flechas azules, montones de monedas apiladas y bolsas de dinero con símbolos '$'",
+ "sonido": {
+  "voz": "Narración en inglés enérgica, clara y rápida con acento nativo",
+  "musica": "Beats de lo-fi financiero con percusión marcada",
+  "efectos_sonido": [
+   "Whooshes en cada cambio de texto",
+   "Sonido de monedas cayendo",
+   "Cliks de interfaz"
+  ],
+  "mezcla": "Voces muy altas y comprimidas, efectos de sonido nítidos en primer plano"
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta entre cada palabra de la voz y el cambio tipográfico",
+  "Uso de metáforas visuales claras (el pajar, los autos)",
+  "Cambios de color de fondo que estructuran la narrativa"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico palabra por palabra con resaltado de color",
+   "como_hacerlo_en_codigo": "Usar useVideoConfig y interpolate para calcular el índice de la palabra activa basado en frame, aplicando color amarillo y escala 1.1 a la palabra actual."
+  },
+  {
+   "tecnica": "Caída procedural de monedas en bucle",
+   "como_hacerlo_en_codigo": "Crear un componente con spring physics donde cada moneda tenga un delay basado en su índice en un array, simulando gravedad al chocar contra una línea base."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo similar en ALIGN explicando cómo las comisiones ocultas en fondos indexados en España devoran la rentabilidad a 20 años utilizando la metáfora visual de una sangría hormiga."
+}

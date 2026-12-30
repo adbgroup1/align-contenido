@@ -1,0 +1,116 @@
+{
+  "id": "Wy7H9B6OdLQ",
+  "url": "https://www.youtube.com/shorts/Wy7H9B6OdLQ",
+  "fuente": "gemini",
+  "modelo": "gemini-3.6-flash",
+  "titulo": "Dinero por mentiras 💸 | Parte 1 · La aplicación que arruinó mi vida #shorts",
+  "canal": "    VXR MOTION",
+  "vistas": 1257,
+  "ratio": 44.9,
+  "duracion_s": 129,
+  "formato": "motion sin cara",
+  "nicho": "Historias animadas de ficción y entretenimiento",
+  "hook": {
+    "texto_y_visual_0_3s": "Personaje 3D en pantalla mostrando la premisa: $1,000 por cada mentira recibida.",
+    "tecnica": "Premisa hipotética de alto impacto económico",
+    "por_que_engancha": "Genera curiosidad inmediata sobre el uso de un superpoder financiero y sus consecuencias."
+  },
+  "segundo_gancho": "Muestra la cuenta subiendo a $500,000 en 24h a costa de perder la confianza en la gente.",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 11,
+      "que_se_ve": "Presentación del concepto del video y la app 'El precio de la verdad'.",
+      "tecnica_visual": "Texto emergente superpuesto, UI de teléfono flotante y partículas de dinero."
+    },
+    {
+      "desde_s": 12,
+      "hasta_s": 34,
+      "que_se_ve": "Llegada del amigo Beto; pide dinero prestado, miente y la app suma saldo.",
+      "tecnica_visual": "Plano medio con cambio de cámara dinámico y UI de notificación sonora de dinero."
+    },
+    {
+      "desde_s": 35,
+      "hasta_s": 52,
+      "que_se_ve": "Pruebas con el hermano y la mamá; el protagonista acumula $17,000.",
+      "tecnica_visual": "Transición rápida entre escenarios (cuarto y cocina) con pop-ups de saldo."
+    },
+    {
+      "desde_s": 53,
+      "hasta_s": 135,
+      "que_se_ve": "Interrogatorio a la novia, descubrimiento de la infidelidad con Beto.",
+      "tecnica_visual": "Primeros planos emocionales, sudor animado y notificaciones de mentira repetidas."
+    },
+    {
+      "desde_s": 136,
+      "hasta_s": 150,
+      "que_se_ve": "Desbloqueo de función 'Leer mentes' por $50,000.",
+      "tecnica_visual": "Efectos de partículas alrededor de la cabeza de la novia y UI de candado."
+    },
+    {
+      "desde_s": 151,
+      "hasta_s": 129,
+      "que_se_ve": "Pantalla de selección de opciones A, B o C para la Parte 2.",
+      "tecnica_visual": "Texto de opción múltiple en pantalla con animaciones de llamada a la acción."
+    }
+  ],
+  "ritmo": {
+    "cortes_totales": 42,
+    "segundos_por_plano_medio": 3,
+    "comentario": "Cortes constantes sincronizados con los diálogos para mantener alta la retención."
+  },
+  "momento_wow": {
+    "segundo": 135,
+    "que_pasa": "La novia miente sobre Beto justo cuando este toca a la puerta y la app confirma la mentira."
+  },
+  "cierre": {
+    "tipo": "Final abierto con encuesta interactiva A/B/C",
+    "hace_bucle": false,
+    "cta": "Pregunta al espectador qué opción elegir para la parte 2."
+  },
+  "tipografia": {
+    "estilo": "Bold, sans-serif tipo impacto en amarillo, blanco y rojo.",
+    "animacion": "Pop-in y rebote en palabras clave.",
+    "subtitulos": "Subtítulos centrados en la parte inferior resaltados frase por frase."
+  },
+  "color_y_luz": "Estilo 3D saturado tipo videojuego con fondos oscuros y elementos interactivos brillantes.",
+  "camara_y_transiciones": [
+    "Cortes directos entre planos",
+    "Zoom in a pantallas de celular",
+    "Movimientos de cámara rápidos entre personajes"
+  ],
+  "efectos": [
+    "Partículas de billetes y monedas cayendo",
+    "Gotas de sudor animadas",
+    "Interfaces flotantes de teléfono"
+  ],
+  "graficos_y_datos": "UI de aplicación bancaria y de detección de mentiras con montos acumulados.",
+  "sonido": {
+    "voz": "Locución expresiva en español neutro/mexicano con voces interpretadas.",
+    "musica": "Fondo musical dinámico de misterio y tensión.",
+    "efectos_sonido": [
+      "Cash register / Cash-in sound",
+      "Pop notification",
+      "Door knock",
+      "Dramatic hit"
+    ],
+    "mezcla": "Voces prominentes con efectos de sonido destacados sobre la música de fondo."
+  },
+  "que_lo_hace_premium": [
+    "Estilo de animación 3D consistente tipo Roblox/Minecraft",
+    "Guion estructurado tipo drama interactivo",
+    "Diseño de sonido inmersivo sincronizado con los elementos visuales"
+  ],
+  "nota_calidad_visual_1_10": 8,
+  "recetas_remotion": [
+    {
+      "tecnica": "Notificación flotante con incremento de saldo",
+      "como_hacerlo_en_codigo": "Usar spring() para escalar el contenedor del teléfono y interpolate() para animar la cuenta numérica del saldo."
+    },
+    {
+      "tecnica": "Lluvia de partículas de dinero",
+      "como_hacerlo_en_codigo": "Crear una serie de componentes mapeados usando useCurrentFrame() con posiciones Y y rotaciones calculadas aleatoriamente."
+    }
+  ],
+  "idea_para_ALIGN": "Adaptar el formato de mentira/ganancia a un concepto de educación financiera donde cada mito o error común detectado sume o reste dinero virtual a la cuenta del usuario."
+}
