@@ -15,49 +15,50 @@ pasados se mueven al histórico los lunes (Resultados).
 
 ## Estado (lo reescribe Resultados cada día)
 
-### 29 dic 2026 (Resultados, 10:00 Madrid)
+### 30 dic 2026 (Resultados, 10:00 Madrid)
 
-**Sin DESPEGA. Sin OBJETIVO CUMPLIDO** (el mejor sigue en 2.649, Tía Chuy). **Al feed (pedido 29 dic): W52-13 · «4.000 millones por unos cómics» (Marvel, exprés) · 1.635 · reel de Instagram del 22 dic**
-(supera los 1.500, neutro y en dólares; Andrés lo sube a la cuadrícula desde el móvil; se apunta una sola vez).
+**Sin DESPEGA. Sin OBJETIVO CUMPLIDO** (el mejor sigue en 2.649, Tía Chuy; a 10.000 faltan 7.351). Al feed: nada nuevo (Marvel W52-13, 1.635, ya apuntado el 29 dic).
 
-- **Instagram, 10 últimos reels con 1,5 días o más (22–27 dic): 3 de 10 llegan a 1.000** (Marvel W52-13 1.635 · W52-08 1.468 · La Calcu W52-05 1.408),
-  **1 corto** (canción 1994, 732) y **6 flojos** (<250: W52-07 161 · W53-02 169 · W52-15 179 · W52-09 166 · W51-08 175 · W51-10 115). **Mediana de los 10,
-  recalculada hoy: 177** (ayer 177; entra W52-07 y sale W52-03). En contra de lo que pintaba ayer: **W52-16 exprés Vengadores sube de 69 a 499 a 1,4 d**
-  (2,8× la mediana; Marvel llevaba 1.626 a esa edad: 0,3×): **corto en marcha, no flojo**. W53-03 Ponzi **38 a 0,6 d, alcance 29** (W52-08 llevaba 241 a esa edad: 0,16×): rumbo a flojo.
-- **Cada corto, qué le faltó:** W52-14 canción de 1994 (732): sin contraste que haga parecer la cifra una locura ni elección para el que mira (ya apuntado). **W52-16 Vengadores
-  (499 a 1,4 d):** tiene la elección A/B/C y mueve más que los flojos, pero abre con «1.300 millones» y no con una persona, y la cifra de taquilla no se contrasta con nada del
-  que mira hasta el final; la pregunta se contesta sola («casi todo el mundo dice nueve»). Se confirma a 48 h.
-- **Flojo confirmado hoy (ERRORES.md):** **W52-07 «La bolsa cae 12 %. ¿Vendes?» 161 a 1,6 d** (ayer 143: plano; 0,6× de W52-08 a su edad; 5 likes, 0 compartidos). Causa:
-  la elección existe pero **no hay persona ni cifra del que mira**: «mira lo que pasó el jueves» y la liebre y la tortuga (personajes de serie retirados el 28 dic, que hay que conocer de antes).
-  Fórmula nueva «mercado cae, ¿vendes?, con personajes de serie»: **1 flojo**. «Cifra de empresa sin elección» sigue en **1 flojo** (W53-02): ni W52-07 (tiene elección) ni W52-16 (499) la cierran;
-  **no se bloquea hoy.** W53-03 Ponzi se decide a 48 h (mañana).
-- **Compartidos: 0 en los 10 últimos reels de Instagram**, también en W53-03 con «Mándaselo a quien ya le han ofrecido una de estas»: **tres de los cuatro últimos con «mándaselo/envíaselo» en el título, 0 compartidos.** El CTA genérico no funciona.
-- **Instagram frente a TikTok, misma pieza:** W53-03 Ponzi **38 en Instagram (alcance 29) y 263 en TikTok** (3,4× el resto de TikTok) y 205 en Facebook. Una pieza que Instagram casi no reparte y TikTok sí:
-  indicio de que el problema de esta pieza es de reparto de Instagram (el 40 % la ve más de 3 s, pero con alcance 29 casi nadie la vio), no de contenido. Una sola pieza: no es veredicto. H94 sigue abierta.
-- **YouTube (por vídeo, 10 últimos del 21 al 26 dic): mediana 1.051** frente a **1.210 (20 nov–9 dic): −13 %** (igual que ayer). Flojos de YouTube: jitomate 610 · 12 días 946 · W53-02 922 (a 2,6 d; sube poco).
-  **Sin datos aún en YouTube:** W52-07, W52-16 y W53-03 (no salen fila; se mira mañana; alguno quizá no se programó en YouTube: a vigilar). W52-20 La Calcu sigue «sin dato fiable».
-- **TikTok (@align_finance): 4 vídeos** (W53-03 263 · W52-16 82 · W52-07 76 · W53-02 75 vistas); **mediana 79**; 4 likes el mejor, 0 compartidos. **Facebook: 4 reels** (W52-07 215 · W53-03 205 · W52-16 197 · W53-02 182);
-  **mediana 201**, alcance 1 por reel, 0 compartidos: 5× menos que Instagram/YouTube.
-- **Seguidores (20→28 dic):** Instagram 27→34 (**+7**; +3 el 27 dic, +1 el 28); YouTube 111→117 (+6, **plano desde el 24**); TikTok 0→2; Facebook 0.
-  **Compartidos de la semana:** Instagram 0 en los últimos 10 reels · YouTube 0 · TikTok 0 · Facebook 0.
-- **Pronósticos:** W53-14 Moderna: Producción «no»; Resultados «no» (misma familia que W52-07: mercado, ¿vendes?, sin persona de la que fiarse). Se mide a 7 días.
-- **Voces / hora:** sin cambios; faltan 3 vídeos medidos por voz y por hora. **H101:** aún ningún reel hecho con las reglas del 28 dic está publicado; la cuenta empieza cuando salga el primero.
+- **HISTORIAS: 0 de 1 llega a 1.000 (aún sin edad).** **W01-01 «La herencia», parte 1** (sale mar 29 dic 20:30 Madrid; **comprobado hoy: publicada en las 4 redes**, Instagram, YouTube, TikTok y Facebook con su id en Metricool; no hay nada que decir a Decisiones):
+  **Instagram 212 vistas a ≈0,6 d, alcance 157, 10 likes, 2 guardados/comentarios, 0 compartidos, se va el 30,1 %** (el mejor % de todo lo medido; el resto, 34–60 %).
+  A su edad, W52-08 llevaba 241 (0,9×) y el Ponzi 38 (5,6×): **vara de partida: ni flojo ni cumple, se decide a 48 h (mañana) y a 7 d.** TikTok **246** (2,9× la mediana 84; 13 likes), Facebook 204 (= su mediana 204), YouTube **sin datos aún**
+  (se mira otra vez al final). **Seguidores el día que sale: Instagram 34→34 (+0), TikTok 2→2 (+0)**: la historia no ha ganado a nadie de momento; el 30 dic aún no hay dato de Instagram. Parte 2 sale el jue 31: **vuelta a la parte 2 = (vistas parte 2)/(vistas parte 1) ≥ 20 % a 7 d** (H107).
+  **Comentarios A/B: sin dato** (Metricool no devuelve el texto de los comentarios).
+- **BÁSICOS: ninguno publicado todavía** (el primero, W01-04, sale el dom 3 ene). Sin mediana propia.
+- **Instagram, vara de antes del 29 dic (10 últimos reels con 1,5 días o más, 23–28 dic): 2 de 10 llegan a 1.000** (W52-08 1.468 · La Calcu W52-05 1.408),
+  **2 cortos** (canción 1994 732 · exprés Vengadores W52-16 **500**) y **6 flojos** (<250: W53-03 Ponzi 57 · W52-07 163 · W52-09 166 · W53-02 171 · W51-08 175 · W52-15 183).
+  **Mediana de los 10, recalculada hoy: 179** (ayer 177; sale Marvel, entra Ponzi). Solo sirve de referencia: no se compara con las historias.
+- **Cada corto, qué le faltó para 1.000:** **W52-16 Vengadores (500 a 2,4 d; ayer 499: plano, queda corto):** abre con la cifra de taquilla y no con una persona, y la respuesta («casi todos dicen 9»)
+  llega a los 5 s, así que la elección se contesta sola; **W52-14 canción de 1994 (732):** cifra grande sin contraste que la haga parecer una locura ni elección para el que mira.
+- **Flojo confirmado hoy (ERRORES.md): W53-03 «10 % al mes, garantizado» (Ponzi, Alain) 57 a 1,6 d, alcance 48** (W52-08 llevaba 241 a los 0,6 d; hoy sube solo 19). Causa: Instagram casi no lo reparte
+  y quien lo ve (el 40 % pasa de 3 s) no tiene nada que elegir: es una estafa contada de fuera, sin persona ni cifra suya, y el CTA «mándaselo a quien ya le han ofrecido una de estas» da 0 compartidos.
+  **Fórmula «estafa explicada por Alain, sin elección»: 1 flojo, no se bloquea.** El mismo vídeo tiene **265 en TikTok (3,2× su mediana)** y 206 en Facebook: **H94, con 2 piezas (Ponzi y W01-01) mejores en TikTok que en Instagram: indicio** de que el reparto de Instagram es el cuello de botella con esta cuenta.
+- **Compartidos: 0 en los 10 últimos reels de Instagram y en W01-01.** Cuatro de los cinco últimos con «mándaselo/envíaselo» en el título, 0 compartidos. El CTA genérico no funciona (en la historia el CTA es A/B; 0 compartidos, 10 likes).
+- **YouTube (por vídeo, últimos 10 con dato, 22–28 dic): mediana 1.003** frente a **1.210 (20 nov–9 dic): −17 %**. Ojo: los dos últimos (W52-16 140, W52-07 433) aún están en edad temprana
+  y arrastran la mediana; sin ellos, 1.050. Flojos de YouTube: Vengadores 140 (2,4 d) · bolsa 433 · jitomate 606. **Sin datos aún:** W53-03 Ponzi (publicado en YouTube, sin fila) y W01-01.
+- **TikTok (@align_finance): 5 vídeos** (Ponzi 265 · W01-01 246 · Vengadores 84 · bolsa 79 · W53-02 76); **mediana 84**; 0 compartidos. **Facebook: 5 reels** (bolsa 217 · Ponzi 206 · W01-01 204 · Vengadores 197 · W53-02 182); **mediana 204**; 0 compartidos útiles,
+  alcance 0–1 por reel (Metricool): 5× menos que Instagram/YouTube.
+- **Seguidores (20→29 dic):** Instagram 27→34 (**+7**; 0 el 29 dic, el día de la historia); YouTube 111→118 (+7; +1 hoy); TikTok 0→2; Facebook sin serie (0 al empezar).
+  **Compartidos de la semana:** Instagram 0 · YouTube 0 · TikTok 0 · Facebook 0.
+- **H105 (historias):** solo 1 parte medida y a 0,6 d: sin indicio. **H65 (Alain narra):** mixto (W52-08 1.468 contra Ponzi 57 y bolsa 163, los tres con Alain). **H101:** ningún reel hecho con las reglas del 28 dic cuenta aún como medido a 7 d; W01-01 es el primero (a 7 d: 6 ene).
+- **Pronósticos:** W01-02 (jue 31): Resultados «no» (la parte 2 fuera pierde 80–90 % de la parte 1; con 212 a 0,6 d la parte 1 aún no se sabe). W01-01 no tiene mi sí/no escrito antes de salir; no se rellena a posteriori.
+- **Voces / hora:** sin cambios; faltan 3 vídeos medidos por voz y por hora (todo sale a las 20:30 de España).
 
-### 28 dic 2026 (ayer)
-Sin DESPEGA. 3 de 10 llegaban a 1.000; mediana 177; YouTube 1.051 (−13 %). W53-02 YouTube 1.650 M flojo (169, H84 var. 1: 1 de 2 var. medidas flojo). TikTok 3 vídeos (mediana 69), Facebook 2 reels
-(mediana 188,5). Seguidores IG 27→33. W52-07 y W52-16 vigilados (143 y 69, «rumbo a flojo»: hoy W52-07 se confirma y W52-16 sube a 499).
+### 29 dic 2026 (ayer)
+Sin DESPEGA. 3 de 10 llegaban a 1.000; mediana 177; YouTube 1.051 (−13 %). W52-07 «La bolsa cae 12 %» flojo confirmado (161); W52-16 Vengadores 499 corto; Ponzi 38 a 0,6 d «rumbo a flojo» (hoy: 57, flojo). TikTok 4 vídeos (mediana 79), Facebook 4 (201).
+Al feed: W52-13 Marvel. Seguidores IG 27→34.
 
 ## Calendario
 
 | Día | Vídeo | Qué prueba | Situación |
 |---|---|---|---|
-| Dom 27 | W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain) | H79 + H64 + H65 | Medido 29 dic: IG **161 a 1,6 d (flojo confirmado)** · TikTok 76 · Facebook 215 · YT sin datos aún |
-| Dom 27 (2.ª, EXPRÉS) | W52-16 «Los Vengadores llevan 1.300 M: de tu entrada de 10 $, ¿cuánto se queda el estudio?» (ticket, narrador) | H75 sin Alain + H95 + H97 | Medido 29 dic: IG **499 a 1,4 d** (corto en marcha, 2,8× la mediana) · TikTok 82 · Facebook 197 · YT sin datos aún; 48 h mañana |
-| Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Publicado 28 dic: IG **38 a 0,6 d** (alcance 29, rumbo a flojo) · TikTok **263** · Facebook 205 · YT sin datos aún; 48 h mañana |
+| Dom 27 | W52-07 «La bolsa cae 12 %. ¿Vendes?» (Alain) | H79 + H64 + H65 | Medido 30 dic: IG **163 (flojo)** · TikTok 79 · Facebook 217 · YT 433 |
+| Dom 27 (2.ª, EXPRÉS) | W52-16 «Los Vengadores llevan 1.300 M: de tu entrada de 10 $, ¿cuánto se queda el estudio?» (ticket, narrador) | H75 sin Alain + H95 + H97 | Medido 30 dic: IG **500 a 2,4 d (corto, 2,8× la mediana)** · TikTok 84 · Facebook 197 · YT 140 |
+| Lun 28 | W53-03 esquema Ponzi, Inocentes (Alain) | H69 + H87 + H65 | Medido 30 dic: IG **57 a 1,6 d (flojo confirmado)** · TikTok **265** · Facebook 206 · YT sin datos aún |
 | Mié 30 | **Se monta** W01-02 «La herencia», parte 2 (sin publicar; dirección en `semanas/2027-W01/guiones.md`) | H105 | Guion hecho; ChatGPT dibuja la noche del 29 |
 | Jue 31 | **Se monta** W01-03 «La herencia», parte 3 (sin publicar) | H105 | Guion hecho; dibujo, noche del 30 |
 | Vie 1 | **Se monta** W01-04 «Qué hacer si te caen 50.000 €», básico (sin publicar) | H106 | Guion hecho; dibujo, noche del 31 |
-| **Mar 29** | **Sale W01-01 «La herencia», parte 1** (4 redes, 20:30 de España; Metricool 492675338) | H105 | Adelantado por Andrés: «está lista, se sube hoy» |
+| **Mar 29** | **Salió W01-01 «La herencia», parte 1** (4 redes, 20:30 de España; Metricool 492675338) | H105 | **Publicada en IG, YouTube, TikTok y Facebook (comprobado 30 dic).** IG 212 a 0,6 d · TikTok 246 · Facebook 204 · YT sin datos aún; 48 h mañana |
 | Jue 31 · Sáb 2 | Salen W01-02 (parte 2) y W01-03 (parte 3) | H105 | Cada una en cuanto esté en `Aprobado`; salen si Andrés no dice que no |
 | Dom 3 | Sale W01-04, el básico de «La herencia» | H106 | Sale si Andrés no dice que no |
 | Lun 4 · Mié 6 · Vie 8 · Sáb 9 | **«La cafetería por un euro»**: W01-05 (parte 1), W01-06 (parte 2), W01-07 (parte 3) y su básico W01-08 «Una empresa “gana” mil millones: ¿cuánto gana de verdad?» (EBITDA) | H105 + H106 | Escrita y en `Revisión manager OK` el 29 dic; dibujo, noches del 1, 2, 3 y 4 ene |

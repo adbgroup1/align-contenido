@@ -16,3 +16,11 @@ Mediana 10 últimos con ≥1,5 d: 177. W53-02 0,95×. W52-07 y W52-16 en curso, 
 | W52-16 exprés Vengadores | 28 dic 00:32 | ≈1,4 d | 499 | 423 | 1 | 0 | 0 | 57,3 | sin datos aún | 82 | 197 |
 | W53-03 Ponzi (Inocentes) | 28 dic 19:33 | ≈0,6 d | 38 | 29 | 1 | 0 | 0 | 40,0 | sin datos aún | 263 | 205 |
 Mediana 10 últimos con ≥1,5 d: 177. W52-16 2,8×; W53-03 0,16× de W52-08 a la misma edad (241). Segundo vistazo de la jornada: pendiente en la ejecución de mañana.
+
+## Medida 30 dic 2026 (10:00 Madrid)
+| Pieza | Publicado (Madrid) | Edad | IG vistas | IG alcance | Likes | Guard./Com. | Compart. | % se va (IGRE30) | YouTube | TikTok | Facebook |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| W52-07 La bolsa cae 12 % | 27 dic 20:30 | ≈2,5 d | 163 | 138 | 5 | 0 | 0 | 44,1 | 433 | 79 | 217 |
+| W52-16 exprés Vengadores | 28 dic 01:30 | ≈2,4 d | 500 | 424 | 1 | 0 | 0 | 42,8 | 140 | 84 | 197 |
+| W53-03 Ponzi (Inocentes) | 28 dic 20:30 | ≈1,6 d | 57 | 48 | 1 | 0 | 0 | 60,4 | sin datos aún | 265 | 206 |
+Mediana 10 últimos con ≥1,5 d: 179 (2 de 10 llegan a 1.000). Ponzi flojo (57). Vara de antes del 29 dic. Cierre a 7 días (vara de antes): W52-05 La Calcu 1.408 (23 dic) y Marvel W52-13 1.635 (22 dic) cumplen; W51-10 115 no.
