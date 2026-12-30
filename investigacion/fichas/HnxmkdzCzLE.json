@@ -1,0 +1,99 @@
+{
+ "id": "HnxmkdzCzLE",
+ "url": "https://www.youtube.com/shorts/HnxmkdzCzLE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Simulacro: Somos 24. Salimos 25. (PARTE 1) | ¿Qué Harías Tú?",
+ "canal": "Elección Maldita",
+ "vistas": 109063,
+ "ratio": 77.3,
+ "duracion_s": 134,
+ "formato": "motion sin cara",
+ "nicho": "entretenimiento y misterio educativo",
+ "hook": {
+  "texto_y_visual_0_3s": "Niños en fila numerados del 22 al 25 con voz en off misteriosa",
+  "tecnica": "Cuenta atrás y misterio numérico inmediato",
+  "por_que_engancha": "Genera curiosidad instantánea sobre quién es el número extra que no debería estar"
+ },
+ "segundo_gancho": "Aparición de dos personajes idénticos (gemelos) confundiendo a la profesora",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "desde_s_corregido": 0,
+   "hasta_s": 9,
+   "que_se_ve": "Fila de niños en el patio contando hasta 25",
+   "tecnica_visual": "Zoom in rápido sobre la lista de clase con tachones"
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 32,
+   "que_se_ve": "Flashback al simulacro de evacuación en el aula y pase de lista",
+   "tecnica_visual": "Cortes dinámicos entre pasillo y patio con sonido de alarma"
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 134,
+   "que_se_ve": "Dilema de los gemelos idénticos y cuenta atrás final para elegir opción A o B",
+   "tecnica_visual": "Splits screen e interfaz de juego con temporizador"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 4.7,
+  "comentario": "Ritmo moderado al inicio que acelera drásticamente en los últimos 20 segundos con la cuenta atrás"
+ },
+ "momento_wow": {
+  "segundo": 32,
+  "que_pasa": "Aparecen dos personajes exactamente iguales confundiendo la identidad del alumno"
+ },
+ "cierre": {
+  "tipo": "CLIFFHANGER_INTERACTIVO",
+  "hace_bucle": true,
+  "cta": "Responde en los comentarios cuál es la opción correcta A o B"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con borde negro grueso estilo cómic 3D",
+  "animacion": "Pop-in palabra por palabra sincronizado con la voz",
+  "subtitulos": "Dinámicos, centrados con cambio de color en palabras clave"
+ },
+ "color_y_luz": "Paleta vibrante de patio escolar con tonos primarios y sombras suaves estilo cel-shading",
+ "camara_y_transiciones": [
+  "Zoom in y zoom out agresivos",
+  "Cortes directos sin transiciones complejas",
+  "Plano contrapicado en momentos de tensión"
+ ],
+ "efectos": [
+  "Vibración de cámara (screen shake)",
+  "Destellos en gafas",
+  "Efecto de cuenta atrás con reloj animado"
+ ],
+ "graficos_y_datos": "Lista de clase animada con checkmarks y contador de pistas superior derecho",
+ "sonido": {
+  "voz": "Locución doblada con voces infantiles y profesora seria",
+  "musica": "Tensión instrumental de misterio estilo juego de escape",
+  "efectos_sonido": [
+   "Timbre de colegio",
+   "Alarma de evacuación",
+   "Pulso de reloj",
+   "Golpes secos"
+  ],
+  "mezcla": "Voces claras y nítidas sobre efectos de sonido contundentes y música envolvente"
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D propio de alta calidad",
+  "Sincronización perfecta entre voz, subtítulos y efectos visuales",
+  "Diseño de pruebas interactivas tipo puzzle"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos animados palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar useVideoConfig y interpolate con arrays de timestamps para escalar y cambiar de color cada palabra de un texto segmentado en React."
+  },
+  {
+   "tecnica": "Temporizador circular interactivo",
+   "como_hacerlo_en_codigo": "Implementar SVG strokeDashoffset animado con useCurrentFrame para crear la barra de cuenta atrás fluida a 60fps."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en código sobre finanzas donde dos 'inversores gemelos' parezcan iguales pero uno tenga una trampa en sus métricas, desafiando al espectador a adivinar cuál es el fraude antes de que acabe el tiempo."
+}

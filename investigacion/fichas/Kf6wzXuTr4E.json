@@ -1,0 +1,95 @@
+{
+ "id": "Kf6wzXuTr4E",
+ "url": "https://www.youtube.com/shorts/Kf6wzXuTr4E",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Buy vs Rent in 2026: The $538,000 Math Nobody Shows You 🏠📈 #shorts",
+ "canal": "jack robny",
+ "vistas": 1014,
+ "ratio": 507,
+ "duracion_s": 26,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / real estate",
+ "hook": {
+  "texto_y_visual_0_3s": "BUY vs RENT in 2026 con simulación interactiva 400K vs $1,900",
+  "tecnica": "comparativa directa de dos opciones con cifras de gran impacto económico y promesa de 30 años",
+  "por_que_engancha": "plantea un dilema universal de vivienda tocando directamente el bolsillo del espectador con una fecha muy próxima"
+ },
+ "segundo_gancho": "La evolución constante de los números de ambos lados mes a mes y año a año genera curiosidad por saber quién gana al final",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Pantalla inicial con título, variables de partida y estado en año 0",
+   "tecnica_visual": "UI limpia estilo dashboard financiero con tarjetas diferenciadas por colores azul y verde"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 20,
+   "que_se_ve": "Avance rápido por los años (1, 3, 4, 6, 7, 9, 11, 12, 14, 16, 17, 19, 21, 23, 24, 26, 28, 29)",
+   "tecnica_visual": "animación numérica fluida tipo slot/contador y barras de progreso verticales que crecen"
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 26,
+   "que_se_ve": "Año 30 final con resultado ganador definitivo y llamada a la acción",
+   "tecnica_visual": "resaltado del bloque ganador en verde brillante con destellos y caja de CTA final"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 1.4,
+  "comentario": "ritmo acelerado que simula el paso del tiempo de forma vertiginosa pero comprensible"
+ },
+ "momento_wow": {
+  "segundo": 20,
+  "que_pasa": "Se revela el ganador final tras 30 años: RENT + INVEST gana por más de medio millón de dólares"
+ },
+ "cierre": {
+  "tipo": "llamada a la acción con debate abierto",
+  "hace_bucle": false,
+  "cta": "BUY A HOME OR RENT & INVEST? COMMENT!"
+ },
+ "tipografia": {
+  "estilo": "sans-serif geométrica gruesa y moderna de estilo consola o dashboard de trading",
+  "animacion": "contadores numéricos animados con easing suave",
+  "subtitulos": "textos secundarios fijos en caja superior e inferior"
+ },
+ "color_y_luz": "fondo azul oscuro/negro casi espacial (#0B0F19), con acentos en azul neón para la casa y verde neón para la inversión",
+ "camara_y_transiciones": [
+  "scroll vertical automático simulando línea de tiempo",
+  "transiciones instantáneas de año en año sin cortes bruscos de cámara"
+ ],
+ "efectos": [
+  "efectos de sonido tipo máquina registradora o reloj digital en cada salto de año",
+  "iluminación perimetral en tarjetas"
+ ],
+ "graficos_y_datos": "gráficos de barras verticales con crecimiento exponencial, contadores de interés bancario acumulado y comparativa de costes mensuales",
+ "sonido": {
+  "voz": "sin voz en off, todo narrado mediante efectos de sonido y texto animado",
+  "musica": "beats electrónicos sutiles de fondo con tensión creciente",
+  "efectos_sonido": [
+   "bips digitales",
+   "sonido de tictac o conteo rápido"
+  ],
+  "mezcla": "efectos de sonido muy limpios sincronizados milimétricamente con cada cambio de año"
+ },
+ "que_lo_hace_premium": [
+  "diseño UI/UX impecable estilo aplicación fintech de alta gama",
+  "consistencia visual estricta",
+  "animaciones de datos fluidas y profesionales",
+  "claridad absoluta en la comparativa a 30 años"
+ ],
+ "nota_calidad_visual_1_10": 9.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "contador numérico interpolado con formato de moneda",
+   "como_hacerlo_en_codigo": "Usar interpolate() de Remotion combinado con Math.floor() y toLocaleString('en-US', {style: 'currency', currency: 'USD'}) para animar las cifras desde el valor anterior al nuevo en cada salto de año."
+  },
+  {
+   "tecnica": "crecimiento dinámico de barras verticales según datos financieros",
+   "como_hacerlo_en_codigo": "Mapear un array de años con sus valores y usar spring() en Remotion para animar la altura (height) de los contenedores flexbox de manera fluida y orgánica."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un generador en Remotion donde el usuario pueda introducir sus propias cifras locales (precio de vivienda vs alquiler en su ciudad) para generar este mismo vídeo interactivo de forma automatizada."
+}

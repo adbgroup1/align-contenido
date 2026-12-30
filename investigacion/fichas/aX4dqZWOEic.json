@@ -1,0 +1,122 @@
+{
+ "duracion_s": 116,
+ "formato": "otro",
+ "nicho": "Historias de terror / Animación 3D",
+ "hook": {
+  "texto_y_visual_0_3s": "El personaje despierta a las 3:30 AM y nota que su perro mira fijamente al techo del pasillo.",
+  "tecnica": "Planteamiento inmediato de amenaza misteriosa a través del comportamiento animal.",
+  "por_que_engancha": "Activa la curiosidad y el miedo atávico a lo desconocido en plena noche."
+ },
+ "segundo_gancho": "La luz con sensor de movimiento del pasillo se enciende sola sin mostrar sombras en el suelo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 9,
+   "que_se_ve": "El personaje despierta y su perro mira asustado hacia el techo fuera del cuarto.",
+   "tecnica_visual": "Cortes rápidos entre ojos asustados y la perspectiva del perro."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 27,
+   "que_se_ve": "El protagonista nota la puerta entreabierta y al perro erizado gruñendo muy bajo.",
+   "tecnica_visual": "Zoom progresivo a los detalles físicos del perro y sudor del personaje."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 39,
+   "que_se_ve": "El perro retrocede temblando pegándose al dueño mientras buscan explicaciones lógicas.",
+   "tecnica_visual": "Planos cortos de tensión cruzada entre el perro y la ventana nocturna."
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 53,
+   "que_se_ve": "Se enciende la luz del pasillo por sensor, filtrando luz pero sin movimiento en el suelo.",
+   "tecnica_visual": "Alto contraste de iluminación entre la habitación oscura y la rendija iluminada."
+  },
+  {
+   "desde_s": 53,
+   "hasta_s": 73,
+   "que_se_ve": "Se escucha un arrastre seco por la pared alta y la luz superior de la puerta queda bloqueada.",
+   "tecnica_visual": "Ángulos contrapicados enfocando la parte alta de la puerta."
+  },
+  {
+   "desde_s": 73,
+   "hasta_s": 93,
+   "que_se_ve": "Tres dedos largos y pálidos se posan en el marco superior de la puerta.",
+   "tecnica_visual": "Primer plano de revelación monstruosa en movimiento lento."
+  },
+  {
+   "desde_s": 93,
+   "hasta_s": 116,
+   "que_se_ve": "Pantalla de decisión con opciones A y B para interactuar en comentarios.",
+   "tecnica_visual": "Overlay de interfaz interactiva tipo juego sobre animación en loop."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 4.1,
+  "comentario": "Pausado y tenso. Los cortes acompañan la respiración y los momentos de revelación auditoria."
+ },
+ "momento_wow": {
+  "segundo": 79,
+  "que_pasa": "Tres dedos pálidos y desproporcionados se agarran del borde superior de la puerta."
+ },
+ "cierre": {
+  "tipo": "Pregunta de elección interactiva (A vs B) para continuar la historia.",
+  "hace_bucle": false,
+  "cta": "Comenta A o B para elegir el destino en la parte 2."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif mayúscula, gruesa, amarilla y blanca con contorno negro.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz.",
+  "subtitulos": "Subtítulos flotantes en el centro/inferior con destacado en rojo para palabras clave."
+ },
+ "color_y_luz": "Predominio de tonos azulados oscuros en la habitación con luz blanca brillante de alto contraste viniendo del pasillo.",
+ "camara_y_transiciones": [
+  "Zooms lentos hacia las expresiones de los personajes",
+  "Planos detalle a la rendija de la puerta",
+  "Contrapicados hacia el techo"
+ ],
+ "efectos": [
+  "Iluminación volumétrica de rendija",
+  "Gotas de sudor animadas",
+  "Sombra proyectada que bloquea la luz"
+ ],
+ "graficos_y_datos": "Botones de opción estilo videojuego (A y B) en el desenlace.",
+ "sonido": {
+  "voz": "Locución masculina tenebrosa, grave y en susurro.",
+  "musica": "Atmósfera de sintetizador oscuro y ambiente de suspenso constante.",
+  "efectos_sonido": [
+   "Crujido de madera",
+   "Click de interruptor",
+   "Arrastre seco en pared",
+   "Gruñido sordo de perro"
+  ],
+  "mezcla": "Voz prominente con efectos inmersivos situados según la acción visual."
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D estilo claymation impecable",
+  "Manejo cinematográfico de la luz y las sombras",
+  "Diseño de sonido inmersivo que genera tensión real"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos sincronizados palabra por palabra con highlighting",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con timestamps usando `useCurrentFrame()` y alternar color mediante condicionales."
+  },
+  {
+   "tecnica": "Animación de entrada de botones de opción (A/B)",
+   "como_hacerlo_en_codigo": "Utilizar `spring()` de Remotion con damping alto para hacer emerger las tarjetas desde abajo."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato de terror a finanzas: '3:30 AM: Recibes una alerta de transferencia por todo tu saldo. Tu app no responde... ¿Qué haces? A: Cancelar tarjeta / B: Llamar al banco'.",
+ "id": "aX4dqZWOEic",
+ "url": "https://www.youtube.com/shorts/aX4dqZWOEic",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "Tu perro mira al techo del pasillo a las 3:30 🐕 ¿A o B? | El pasillo (Parte 1)",
+ "canal": "El último y me voy",
+ "vistas": 29197,
+ "ratio": 32.7
+}

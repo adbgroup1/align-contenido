@@ -1,0 +1,102 @@
+{
+ "id": "2Li1RKgJbUw",
+ "url": "https://www.youtube.com/shorts/2Li1RKgJbUw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Same House, but $800 a Month More Than Renting #Shorts",
+ "canal": "Behind the Deal",
+ "vistas": 1141,
+ "ratio": 228.2,
+ "duracion_s": 44,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande: 'SAME HOUSE +$800 A MONTH'. Imagen de casa simple.",
+  "tecnica": "Contraste de valor inmediato",
+  "por_que_engancha": "Presenta un problema financiero contraintuitivo que afecta al bolsillo del espectador desde el primer frame."
+ },
+ "segundo_gancho": "La comparación directa entre el coste de 2016 vs 2026 que revela la pérdida de poder adquisitivo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Casa estática, texto grande, personajes animados abajo.",
+   "tecnica_visual": "Animación 2D plana (flat design)"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 15,
+   "que_se_ve": "Gráficos de barras, relojes de interés, billetes volando.",
+   "tecnica_visual": "Infografía animada dinámica"
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 27,
+   "que_se_ve": "Pila de ladrillos representando intereses vs casa.",
+   "tecnica_visual": "Visualización de datos comparativa"
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 44,
+   "que_se_ve": "Tarro de ahorros, fichas de casino, puerta de casa.",
+   "tecnica_visual": "Metáforas visuales"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.6,
+  "comentario": "Ritmo constante que sincroniza el cambio de datos con la locución."
+ },
+ "momento_wow": {
+  "segundo": 16,
+  "que_pasa": "La visualización de los intereses acumulados superando el valor total de la casa original."
+ },
+ "cierre": {
+  "tipo": "Call to Action",
+  "hace_bucle": true,
+  "cta": "Invita a ver la historia completa en el canal."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica, negrita, alta legibilidad.",
+  "animacion": "Entradas rápidas con 'pop' y resaltado de palabras clave.",
+  "subtitulos": "Estilo karaoke, resaltando la palabra que se pronuncia."
+ },
+ "color_y_luz": "Paleta de colores limitada (azul marino, crema, naranja) para mantener la coherencia de marca.",
+ "camara_y_transiciones": [
+  "Cortes directos (hard cuts)",
+  "Desplazamiento vertical de elementos"
+ ],
+ "efectos": [
+  "Sonidos de 'pop' al aparecer texto",
+  "Sonido de caja registradora",
+  "Sonido de monedas"
+ ],
+ "graficos_y_datos": "Uso de infografías simplificadas para explicar conceptos complejos como tipos de interés y amortización.",
+ "sonido": {
+  "voz": "Narración clara, tono informativo y empático.",
+  "musica": "Lo-fi beat suave de fondo, no intrusivo.",
+  "efectos_sonido": [
+   "Dinero",
+   "Clics",
+   "Transiciones suaves"
+  ],
+  "mezcla": "Voz predominante, música a bajo volumen."
+ },
+ "que_lo_hace_premium": [
+  "Coherencia visual total",
+  "Metáforas visuales claras",
+  "Sincronización perfecta entre audio y elementos gráficos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Sincronización de audio con animaciones",
+   "como_hacerlo_en_codigo": "Usar el hook 'useCurrentFrame' junto con 'interpolate' para disparar animaciones de entrada de texto basadas en los timestamps del audio."
+  },
+  {
+   "tecnica": "Visualización de datos escalable",
+   "como_hacerlo_en_codigo": "Crear componentes de React parametrizados para las barras de gráficos que acepten 'value' y 'color' como props para renderizar dinámicamente según los datos financieros."
+  }
+ ],
+ "idea_para_ALIGN": "Implementar un sistema de 'comentarios flotantes' que aparezcan en pantalla cuando el narrador menciona un punto clave, aumentando la retención mediante la interacción visual."
+}

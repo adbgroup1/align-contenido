@@ -1,0 +1,97 @@
+{
+ "id": "xYq4UvjoLgw",
+ "url": "https://www.youtube.com/shorts/xYq4UvjoLgw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Pick a Room… Before He Finds You 💀 (Part 1)",
+ "canal": "The story",
+ "vistas": 64751,
+ "ratio": 41.5,
+ "duracion_s": 60,
+ "formato": "motion sin cara",
+ "nicho": "Gaming / Horror",
+ "hook": {
+  "texto_y_visual_0_3s": "Título 'PICK A ROOM' sobre una casa oscura de noche",
+  "tecnica": "Contexto inmediato y misterio",
+  "por_que_engancha": "Establece una situación de peligro inminente que requiere una elección del espectador"
+ },
+ "segundo_gancho": "El mapa cenital con cuenta atrás (3-2-1) obliga a la interacción rápida",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Monstruo acercándose a la casa",
+   "tecnica_visual": "CGI de terror"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 12,
+   "que_se_ve": "Plano cenital de la casa con 8 escondites numerados",
+   "tecnica_visual": "Mapa 2D interactivo"
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 60,
+   "que_se_ve": "POV del monstruo buscando en las habitaciones elegidas",
+   "tecnica_visual": "CGI en primera persona"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4.5,
+  "comentario": "Ritmo acelerado que aumenta la tensión conforme el monstruo elimina opciones"
+ },
+ "momento_wow": {
+  "segundo": 18,
+  "que_pasa": "El monstruo encuentra a la primera persona en el sofá, rompiendo la seguridad del espectador"
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta",
+  "hace_bucle": true,
+  "cta": "Did you survive? Part 2"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, estilo industrial/horror",
+  "animacion": "Aparición estática con efecto de glitch",
+  "subtitulos": "No tiene"
+ },
+ "color_y_luz": "Paleta desaturada, tonos fríos (azules/grises) con iluminación puntual cálida",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Movimiento de cámara en mano (POV)"
+ ],
+ "efectos": [
+  "Glitch",
+  "Desenfoque de movimiento",
+  "Vibración de cámara"
+ ],
+ "graficos_y_datos": "Interfaz de usuario (UI) superpuesta (números de escondites, cuenta atrás)",
+ "sonido": {
+  "voz": "Ninguna",
+  "musica": "Ambiente de terror tenso con bajos profundos",
+  "efectos_sonido": [
+   "Pasos pesados",
+   "Gritos",
+   "Sonido de estática",
+   "Golpes"
+  ],
+  "mezcla": "Efectos de sonido muy presentes para enfatizar el peligro"
+ },
+ "que_lo_hace_premium": [
+  "Calidad de renderizado 3D",
+  "Diseño de sonido inmersivo",
+  "Gamificación del contenido"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Mapa interactivo con cuenta atrás",
+   "como_hacerlo_en_codigo": "Usar 'useCurrentFrame' para controlar la opacidad de los números y la animación de la cuenta atrás con 'interpolate'"
+  },
+  {
+   "tecnica": "Efecto de glitch en texto",
+   "como_hacerlo_en_codigo": "Aplicar filtros CSS de 'drop-shadow' y 'hue-rotate' aleatorios basados en el frame"
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar la mecánica de 'elige tu destino' a finanzas: 'Elige tu inversión' y mostrar las consecuencias (ganancia/pérdida) en tiempo real"
+}

@@ -1,0 +1,100 @@
+{
+ "id": "F9N2gVUbCCM",
+ "url": "https://www.youtube.com/shorts/F9N2gVUbCCM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "¿Comprar o alquilar? Un 1% lo cambia todo",
+ "canal": "La Cuenta Real",
+ "vistas": 1220,
+ "ratio": 203.3,
+ "duracion_s": 43,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Comparación directa de costes mensuales: 1.039€ vs 850€.",
+  "tecnica": "Contraste de valores numéricos",
+  "por_que_engancha": "Presenta un conflicto financiero inmediato que desafía la creencia popular de que comprar es siempre mejor."
+ },
+ "segundo_gancho": "¿Qué te hace más rico?",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Tarjetas de costes mensuales",
+   "tecnica_visual": "UI minimalista con cajas de texto"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 15,
+   "que_se_ve": "Variables del cálculo (hipoteca, inversión)",
+   "tecnica_visual": "Lista con iconos"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 26,
+   "que_se_ve": "Gráfico de líneas animado",
+   "tecnica_visual": "Evolución temporal de patrimonio"
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 43,
+   "que_se_ve": "Comparativa de escenarios y conclusión",
+   "tecnica_visual": "UI de resultados finales"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Ritmo dinámico marcado por la progresión del gráfico."
+ },
+ "momento_wow": {
+  "segundo": 35,
+  "que_pasa": "El gráfico cambia drásticamente al ajustar el porcentaje de inversión, demostrando la sensibilidad del modelo."
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta",
+  "hace_bucle": true,
+  "cta": "¿Tú qué harías?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica, negrita",
+  "animacion": "Entrada con deslizamiento y escalado",
+  "subtitulos": "Dinámicos, resaltando palabras clave en color"
+ },
+ "color_y_luz": "Modo oscuro con acentos en verde neón y rosa, alto contraste.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Transiciones de deslizamiento suave en gráficos"
+ ],
+ "efectos": [
+  "Sonidos de interfaz (clics, pops)",
+  "Efecto de brillo en números"
+ ],
+ "graficos_y_datos": "Gráfico de líneas animado con puntos de intersección claros.",
+ "sonido": {
+  "voz": "IA masculina, tono profesional y directo",
+  "musica": "Lo-fi beat con ritmo constante",
+  "efectos_sonido": [
+   "Sonidos de UI",
+   "Sonido de 'ding' al cambiar datos"
+  ],
+  "mezcla": "Voz clara sobre música de fondo sutil"
+ },
+ "que_lo_hace_premium": [
+  "Uso de datos dinámicos",
+  "UI limpia y moderna",
+  "Narrativa basada en 'qué pasaría si'"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico de líneas animado",
+   "como_hacerlo_en_codigo": "Usar 'interpolate' para mapear el valor del año con la posición Y de la línea."
+  },
+  {
+   "tecnica": "Contador numérico animado",
+   "como_hacerlo_en_codigo": "Usar 'spring' para animar el valor numérico mientras cambia."
+  }
+ ],
+ "idea_para_ALIGN": "Añadir un selector interactivo donde el usuario pueda deslizar el porcentaje de inversión y ver el gráfico actualizarse en tiempo real."
+}

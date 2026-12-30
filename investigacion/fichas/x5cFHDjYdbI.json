@@ -1,0 +1,100 @@
+{
+ "id": "x5cFHDjYdbI",
+ "url": "https://www.youtube.com/shorts/x5cFHDjYdbI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "LA HUMILLÓ POR SU UNIFORME… SIN SABER QUIÉN ERA 😳 (Parte 1) #shorts",
+ "canal": "Historias que Valen",
+ "vistas": 31154,
+ "ratio": 199.7,
+ "duracion_s": 95,
+ "formato": "otro",
+ "nicho": "Ficción dramática e inclusión financiera",
+ "hook": {
+  "texto_y_visual_0_3s": "Una mujer vacía múltiples sobres de papel con dinero ahorrado sobre un escritorio de banco.",
+  "tecnica": "Acción física impactante combinada con elemento de curiosidad.",
+  "por_que_engancha": "Genera intriga inmediata sobre el origen del dinero y la reacción del ejecutivo."
+ },
+ "segundo_gancho": "El ejecutivo bancario cuestiona y desprecia el trabajo de la señora amenazando con llamar a seguridad.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 14,
+   "que_se_ve": "Doña Lupe saca 22 años de ahorros en sobres y el ejecutivo la atiende con escepticismo.",
+   "tecnica_visual": "Plano detalle de sobres cayendo y plano medio del escritorio."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 40,
+   "que_se_ve": "El empleado la humilla sugiriendo procedencia ilícita y ella defiende su esfuerzo al borde del llanto.",
+   "tecnica_visual": "Primeros planos dramáticos de rostros y reacciones de los clientes."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 70,
+   "que_se_ve": "Llega el guardia para escoltarla fuera mientras ella guarda sus sobres resignada.",
+   "tecnica_visual": "Plano de seguimiento en caminata lenta."
+  },
+  {
+   "desde_s": 70,
+   "hasta_s": 95,
+   "que_se_ve": "Un alto ejecutivo reconoce a Doña Lupe y confronta al empleado en el clímax del conflicto.",
+   "tecnica_visual": "Plano contra plano con zoom in de tensión."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 26,
+  "segundos_por_plano_medio": 3.6,
+  "comentario": "Pausa dramática con cortes sincronizados a las intervenciones habladas y reacciones."
+ },
+ "momento_wow": {
+  "segundo": 77,
+  "que_pasa": "El directivo VIP se detiene al ver a la mujer y la saluda respetuosamente por su nombre."
+ },
+ "cierre": {
+  "tipo": "Cliffhanger dramático",
+  "hace_bucle": false,
+  "cta": "Síguenos para no perdértela"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif moderna en la parte inferior centrada.",
+  "animacion": "Aparición palabra por palabra sincronizada con el habla.",
+  "subtitulos": "Destacados en magenta/blanco sobre fondo oscuro."
+ },
+ "color_y_luz": "Paleta sobria con tonos fríos corporativos y luz uniforme de oficina.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in progresivo a rostros",
+  "Planos detalle de objetos"
+ ],
+ "efectos": [
+  "Subtítulos dinámicos contextuales",
+  "Overlay de texto explicativo en el encabezado"
+ ],
+ "graficos_y_datos": "Vídeo narrativo generado por IA cinematográfica vertical.",
+ "sonido": {
+  "voz": "Diálogos doblados en español latino con entonación dramática.",
+  "musica": "Fondo instrumental suspenso-dramático en aumento progresivo.",
+  "efectos_sonido": [
+   "Foley de sobres de papel golpeando la mesa",
+   "Pasos pesados de seguridad"
+  ],
+  "mezcla": "Voces principales destacadas con música de tensión baja en el fondo."
+ },
+ "que_lo_hace_premium": [
+  "Calidad de imagen estilo cinematográfico realista.",
+  "Narrativa emocional con alto valor de enganche dramático."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos sincronizados por palabra",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con timestamps y cambiar opacidad/color usando la propiedad frame actual."
+  },
+  {
+   "tecnica": "Zoom dramático en clímax",
+   "como_hacerlo_en_codigo": "Aplicar interpolate sobre la propiedad transform scale del contenedor de vídeo entre dos frames específicos."
+  }
+ ],
+ "idea_para_ALIGN": "Crear historias dramáticas cortas de ficción para ejemplificar errores comunes al ahorrar o invertir dinero."
+}

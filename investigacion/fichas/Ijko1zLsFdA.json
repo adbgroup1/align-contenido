@@ -1,0 +1,109 @@
+{
+ "id": "Ijko1zLsFdA",
+ "url": "https://www.youtube.com/shorts/Ijko1zLsFdA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "¿1.000 € en oro, acciones o un ETF? 🤔 #shorts",
+ "canal": "Adulto En Apuros",
+ "vistas": 2379,
+ "ratio": 237.9,
+ "duracion_s": 58,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Un personaje con 1.000 euros en la mano y la pregunta: ¿Oro, acciones o un ETF?",
+  "tecnica": "Planteamiento de dilema financiero con elemento visual de valor",
+  "por_que_engancha": "Identifica un problema común (qué hacer con ahorros) y ofrece tres opciones claras, generando curiosidad inmediata."
+ },
+ "segundo_gancho": "Casi nadie sabe la diferencia",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Personaje con dinero, opciones flotando",
+   "tecnica_visual": "Animación 2D con elementos flotantes"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 16,
+   "que_se_ve": "Explicación del oro con gráfico de caída",
+   "tecnica_visual": "Gráfico lineal animado"
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 24,
+   "que_se_ve": "Panadería Lola, acciones, quiebra",
+   "tecnica_visual": "Metáfora visual de negocio"
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 33,
+   "que_se_ve": "Cesta con bloques de colores (ETF)",
+   "tecnica_visual": "Representación visual de diversificación"
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 58,
+   "que_se_ve": "Resumen de riesgos y 3 reglas finales",
+   "tecnica_visual": "Lista animada con iconos"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4.8,
+  "comentario": "Ritmo constante, sin pausas largas, mantiene la atención mediante cambios visuales frecuentes."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "La visualización de la 'cesta' donde un bloque desaparece pero la cesta sigue llena, explicando la diversificación."
+ },
+ "cierre": {
+  "tipo": "Resumen y llamada a la acción",
+  "hace_bucle": true,
+  "cta": "Guárdalo y sígueme"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold, alta legibilidad",
+  "animacion": "Aparición tipo 'pop' con ligero rebote",
+  "subtitulos": "Dinámicos, resaltando palabras clave en color"
+ },
+ "color_y_luz": "Paleta de colores vibrantes sobre fondo azul oscuro para resaltar los elementos",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom in suave para enfatizar puntos"
+ ],
+ "efectos": [
+  "Sonidos de monedas",
+  "Sonido de 'pop' al aparecer texto",
+  "Sonido de caja registradora"
+ ],
+ "graficos_y_datos": "Gráficos simplificados y metafóricos (cesta, panadería, lingote)",
+ "sonido": {
+  "voz": "Narración en off clara, tono educativo y cercano",
+  "musica": "Lo-fi beat rítmico de fondo",
+  "efectos_sonido": [
+   "Monedas",
+   "Pop",
+   "Error/Quiebra"
+  ],
+  "mezcla": "Voz clara sobre música a volumen bajo"
+ },
+ "que_lo_hace_premium": [
+  "Uso de metáforas visuales claras",
+  "Ritmo dinámico",
+  "Tipografía legible",
+  "Diseño de personajes consistente"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráficos animados",
+   "como_hacerlo_en_codigo": "Usar 'interpolate' para animar el path de un SVG de gráfico lineal"
+  },
+  {
+   "tecnica": "Lista de reglas",
+   "como_hacerlo_en_codigo": "Usar 'Sequence' para mostrar cada item con un 'spring' de entrada"
+  }
+ ],
+ "idea_para_ALIGN": "Añadir un contador de dinero en tiempo real que reaccione a las decisiones del usuario para gamificar la experiencia."
+}

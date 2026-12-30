@@ -1,0 +1,115 @@
+{
+ "id": "Mz0NdbT7Uws",
+ "url": "https://www.youtube.com/shorts/Mz0NdbT7Uws",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "P/E ratio, explained with one bakery #Shorts",
+ "canal": "closinglesson",
+ "vistas": 661,
+ "ratio": 73.4,
+ "duracion_s": 53,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Educación financiera",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande 'P/E = 20' sobre un fondo de ciudad animada.",
+  "tecnica": "Presentación directa de un concepto complejo con una pregunta provocadora.",
+  "por_que_engancha": "Ataca directamente una duda común en el mercado financiero con un diseño limpio y directo."
+ },
+ "segundo_gancho": "La promesa de explicarlo 'simplemente' usando una analogía de una panadería.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Título y pregunta sobre P/E ratio.",
+   "tecnica_visual": "Animación de entrada de texto con efecto de rebote."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 13,
+   "que_se_ve": "Gráfico de panadería con datos de beneficios.",
+   "tecnica_visual": "Infografía animada con iconos."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 25,
+   "que_se_ve": "Cálculo matemático del P/E.",
+   "tecnica_visual": "Animación de números que se desplazan y se dividen."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 33,
+   "que_se_ve": "Explicación en lenguaje sencillo.",
+   "tecnica_visual": "Texto resaltado con colores contrastantes."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 40,
+   "que_se_ve": "Tabla de escenarios de cambio de beneficios.",
+   "tecnica_visual": "Tabla comparativa con cambios de color según el resultado."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 53,
+   "que_se_ve": "Resumen y llamada a la acción.",
+   "tecnica_visual": "Personaje de campana saludando."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4.4,
+  "comentario": "Ritmo constante y educativo, sin ser frenético, ideal para retener la atención en conceptos técnicos."
+ },
+ "momento_wow": {
+  "segundo": 34,
+  "que_pasa": "La tabla que muestra cómo el P/E cambia drásticamente si el beneficio se duplica o se reduce a la mitad."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción directa",
+  "hace_bucle": false,
+  "cta": "Comentar 'CHART' para obtener la hoja de cierre gratuita."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, muy legible.",
+  "animacion": "Entrada suave, resaltado de palabras clave.",
+  "subtitulos": "Presentes en la parte inferior, sincronizados con la voz."
+ },
+ "color_y_luz": "Paleta de colores pastel, profesional y amigable.",
+ "camara_y_transiciones": [
+  "Transiciones suaves de deslizamiento",
+  "Zoom sutil en elementos clave"
+ ],
+ "efectos": [
+  "Sonidos de campana",
+  "Efectos de sonido de 'pop' al aparecer texto",
+  "Sonido de escritura"
+ ],
+ "graficos_y_datos": "Infografías vectoriales simples y claras.",
+ "sonido": {
+  "voz": "Voz en off clara, tono educativo y calmado.",
+  "musica": "Música de fondo lo-fi, relajada y motivadora.",
+  "efectos_sonido": [
+   "Campana",
+   "Pop",
+   "Clic"
+  ],
+  "mezcla": "Equilibrada, la voz destaca sobre la música."
+ },
+ "que_lo_hace_premium": [
+  "Claridad visual",
+  "Analogía efectiva",
+  "Diseño consistente",
+  "Ritmo educativo"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de números",
+   "como_hacerlo_en_codigo": "Usar `spring` para interpolar valores numéricos y `useCurrentFrame` para actualizar el estado."
+  },
+  {
+   "tecnica": "Resaltado de texto",
+   "como_hacerlo_en_codigo": "Usar `AbsoluteFill` con `interpolate` para cambiar el color de fondo o el color del texto dinámicamente."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de vídeos sobre 'Conceptos financieros en 60 segundos' usando el mismo estilo de diseño limpio y analogías cotidianas."
+}

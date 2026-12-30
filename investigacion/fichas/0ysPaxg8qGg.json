@@ -1,0 +1,91 @@
+{
+ "id": "0ysPaxg8qGg",
+ "url": "https://www.youtube.com/shorts/0ysPaxg8qGg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Rich people stay quiet about money #shorts",
+ "canal": "The Money Tapes",
+ "vistas": 17384,
+ "ratio": 21.9,
+ "duracion_s": 34,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales y mentalidad",
+ "hook": {
+  "texto_y_visual_0_3s": "Título superior en amarillo 'Rich people stay quiet about money' y primer plano de la ponente hablando con subtítulos automáticos palabra por palabra.",
+  "tecnica": "contraste de autoridad + secreto revelado",
+  "por_que_engancha": "Genera curiosidad inmediata al contradecir la creencia común de que los ricos presumen de riqueza."
+ },
+ "segundo_gancho": "La distinción entre los que presumen y los que realmente tienen dinero usando una anécdota personal.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "Mujer mayor con gafas y blazer en sillón clásico frente a librería.",
+   "tecnica_visual": "Plano medio estático con subtítulos dinámicos en pantalla."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 21,
+   "que_se_ve": "Primer plano de la ponente explicando por qué el dinero real se queda callado.",
+   "tecnica_visual": "Corte de plano a plano ligeramente más cerrado para dar énfasis."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 34,
+   "que_se_ve": "Consejo final sobre cómo actuar ante preguntas sobre el patrimonio.",
+   "tecnica_visual": "Plano general de la entrevista con música de cierre suave y fundido a negro."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 11,
+  "comentario": "Ritmo pausado y reflexivo guiado por la locución y el subrayado visual de cada palabra."
+ },
+ "momento_wow": {
+  "segundo": 18,
+  "que_pasa": "Afirma con contundencia que los que más presumen son los que más deben, rompiendo un mito."
+ },
+ "cierre": {
+  "tipo": "reflexivo con música melancólica",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, centrado en el valor del mensaje"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con alta legibilidad en móviles",
+  "animacion": "Palabra por palabra resaltada con color de acento amarillo",
+  "subtitulos": "Centrados, dinámicos, con fondo transparente"
+ },
+ "color_y_luz": "Tonos cálidos y formales de estudio de grabación con iluminación suave sobre la protagonista.",
+ "camara_y_transiciones": [
+  "plano fijo de entrevista",
+  "cortes directos sin transiciones recargadas"
+ ],
+ "efectos": [
+  "destacado de texto dinámico",
+  "franja superior de título estática"
+ ],
+ "graficos_y_datos": "Texto superior estático con fondo oscuro y tipografía amarilla de alto contraste.",
+ "sonido": {
+  "voz": "Voz de mujer madura, calmada, segura y con tono de consejera experta",
+  "musica": "Fondo instrumental suave, nostálgico y reflexivo que entra al final",
+  "efectos_sonido": [],
+  "mezcla": "Voz principal alta y clara sobre música ambiental muy baja"
+ },
+ "que_lo_hace_premium": [
+  "autoridad y credibilidad del personaje en pantalla",
+  "diseño de subtítulos limpio y profesional",
+  "edición centrada en la claridad del mensaje sin distracciones innecesarias"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar useVideoConfig y interpolate para calcular el tiempo exacto de cada palabra obtenida de un JSON de transcripción y cambiar su color de blanco a amarillo activo."
+  },
+  {
+   "tecnica": "Cabecera superior fija con caja oscura",
+   "como_hacerlo_en_codigo": "Componente AbsoluteFill con un contenedor superior position: absolute, background negro translúcido y texto centrado con font-family sans-serif bold."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este concepto a un vídeo puramente animado en código con gráficos minimalistas que comparen 'cómo hablan los falsos ricos' frente a 'cómo actúan los verdaderos ricos' usando barras de progreso y tipografía cinética."
+}

@@ -12,3 +12,7 @@ cobraron. El silencio era una prueba.
 | `notario-d-verde.jpg` | editar `notario-c` | Alain mira a cámara y se le escapa una sonrisa cálida: lo sabía desde el principio. Las dos manos hacia delante, como quien te empuja algo por encima de la mesa |
 | `notario-e-verde.jpg` | editar `notario-c` | Alain hace como que no ha roto un plato: mira hacia arriba y a un lado, silbando, con una mano cerrando algo que está fuera de cuadro |
 | `pareja-c-verde.jpg` | `videos/public/img/W01-02/pareja-a-verde.jpg` | La misma persona, sin cruzar los brazos: sentada, inclinada hacia delante, con una taza entre las manos. Dolida, no enfadada. Sigue casi a contraluz |
+
+**Revisión de Investigación (30 dic, 03:00): las 4 aprobadas.** Misma cara, traje y tamaño que `notario-a`; verde liso, sin letras ni verde en la ropa; manos bien.
+Nota para Producción: en `pareja-c` está sentada sobre un asiento que no se ve (la bata cae como sobre un taburete): ponla detrás de la mesa o en el sofá del set,
+o recórtala por la cintura. Viene algo más iluminada de frente que `pareja-a`; si se nota el salto, baja un poco su brillo.

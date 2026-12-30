@@ -1,0 +1,101 @@
+{
+ "id": "VUoUfvC6E24",
+ "url": "https://www.youtube.com/shorts/VUoUfvC6E24",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "No salary? Because he's the BOSS 💍😂 #shorts",
+ "canal": "Wryline",
+ "vistas": 37333,
+ "ratio": 41.1,
+ "duracion_s": 32,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / humor",
+ "hook": {
+  "texto_y_visual_0_3s": "Hombre arrodillado con anillo preguntando 'Will you marry me?' frente a rascacielos iluminados.",
+  "tecnica": "Conflicto inmediato y pregunta directa de alta carga emocional en el fotograma cero.",
+  "por_que_engancha": "Genera curiosidad instantánea sobre la respuesta y el desenlace de la propuesta de matrimonio."
+ },
+ "segundo_gancho": "El rechazo fulminante de la chica al enterarse de que no tiene casa ni BMW.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Propuesta de matrimonio y preguntas sobre bienes raíces.",
+   "tecnica_visual": "Bocadillos de diálogo tipo cómic y zoom sutil."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 13,
+   "que_se_ve": "Rechazo de la chica por falta de dinero y empleo.",
+   "tecnica_visual": "Cambios de expresiones faciales y bocadillos de texto."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 24,
+   "que_se_ve": "El hombre revela que tiene villa, tierras y superdeportivos.",
+   "tecnica_visual": "Aparición de tarjetas ilustradas con iconos de propiedades y coches."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 32,
+   "que_se_ve": "Cambio de tornas, ella acepta y él se va dejando la cuenta.",
+   "tecnica_visual": "Transición a comediante riendo en estudio."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 4.5,
+  "comentario": "Ritmo ágil basado en la alternancia rápida de preguntas y respuestas de los diálogos."
+ },
+ "momento_wow": {
+  "segundo": 16,
+  "que_pasa": "Aparecen las cartas flotantes con la villa, las tierras y los Ferraris, cambiando totalmente el estatus del protagonista."
+ },
+ "cierre": {
+  "tipo": "humorístico / remate con comediante",
+  "hace_bucle": false,
+  "cta": "Follow for daily laughs!"
+ },
+ "tipografia": {
+  "estilo": "Fuente sans-serif gruesa y limpia estilo bocadillo de cómic",
+  "animacion": "Aparición instantánea sincronizada con la voz",
+  "subtitulos": "Bocadillos negros con texto blanco en parte superior"
+ },
+ "color_y_luz": "Paleta cálida con tonos pastel, fondo atardecer/nocturno con luces bokeh cálidas",
+ "camara_y_transiciones": [
+  "Plano general fijo frontal",
+  "Cortes directos sin transiciones complejas"
+ ],
+ "efectos": [
+  "Bocadillos de texto animados",
+  "Iconos flotantes desplegables",
+  "Efecto de velocidad/estrellas en remate"
+ ],
+ "graficos_y_datos": "Tarjetas ilustradas tipo trading cards con icono y texto (Villa, Land, 3 Ferraris, 2 Porsches)",
+ "sonido": {
+  "voz": "Voces sintetizadas/dobladas con tono expresivo de dibujos animados",
+  "musica": "Pista de fondo suave y alegre estilo sitcom",
+  "efectos_sonido": [
+   "Risas enlatadas al final",
+   "Sonidos de UI tipo pop al aparecer cartas"
+  ],
+  "mezcla": "Voces claras y destacadas sobre la música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Animación vectorial limpia y expresiva",
+  "Timing cómico perfecto entre diálogos y aparición de elementos",
+  "Giro de guion inesperado y efectivo"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Bocadillos de diálogo tipo cómic sincronizados",
+   "como_hacerlo_en_codigo": "Usar componentes absolutos de React con interpolaciones de opacidad y escala controlados por useCurrentFrame() para que aparezcan exactamente cuando entra el audio."
+  },
+  {
+   "tecnica": "Tarjetas desplegables de bienes",
+   "como_hacerlo_en_codigo": "Crear un contenedor con spring() physics para que las tarjetas de Ferrari/Villa entren desde abajo con efecto rebote secuencial."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo donde un personaje rechace una inversión por parecer pequeña y luego descubra el interés compuesto acumulado en gráficos animados con estilo similar de cómic."
+}

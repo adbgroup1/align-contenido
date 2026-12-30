@@ -1,0 +1,137 @@
+{
+ "id": "jDWILXGswMY",
+ "url": "https://www.youtube.com/shorts/jDWILXGswMY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "MrBeast Doubled His First Brand Deal and Kept $0 | Part 1 #Shorts",
+ "canal": "Profit Logic",
+ "vistas": 674,
+ "ratio": 674,
+ "duracion_s": 26,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas y YouTube",
+ "hook": {
+  "texto_y_visual_0_3s": "MRBEAST / FIRST SPONSOR: HE DOUBLED IT $5,000 -> $10,000",
+  "tecnica": "Curiosidad por cifra duplicada y marca conocida",
+  "por_que_engancha": "Atrapa por la paradoja de duplicar dinero y acabar con cero."
+ },
+ "secondo_gancho": "He kept zero dollars.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Retrato de MrBeast con texto verde y blanco de su primer patrocinio",
+   "tecnica_visual": "Texto emergente y contraste de cifras"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 4,
+   "que_se_ve": "Billetera con dinero y $0 destacado",
+   "tecnica_visual": "Corte rápido a plano detalle de cartera"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 7,
+   "que_se_ve": "Manos usando smartphone con oferta de Quidd $5,000",
+   "tecnica_visual": "Grabación de pantalla con UI superpuesta"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 8,
+   "que_se_ve": "Billetes contando y contraoferta $10,000",
+   "tecnica_visual": "Movimiento rápido de efectivo"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 12,
+   "que_se_ve": "Teclado y tarjeta de título de YouTube en junio 2017",
+   "tecnica_visual": "Mockup de miniatura de YouTube interactiva"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 14,
+   "que_se_ve": "Lente de cámara y llamada a suscribirse a Profit Logic",
+   "tecnica_visual": "Banner animado de CTA y marca"
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 17,
+   "que_se_ve": "Mano con billete de un dólar y cifra de $10,000",
+   "tecnica_visual": "Plano detalle de dinero en efectivo"
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 19,
+   "que_se_ve": "Smartphone mostrando vistas 11 millones+",
+   "tecnica_visual": "Gráfico de métricas de YouTube"
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 22,
+   "que_se_ve": "Texto YOUR TAKE y botones de interacción",
+   "tecnica_visual": "UI interactiva con botones estilo píldora"
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 26,
+   "que_se_ve": "Billetes y pregunta final sobre el trato dos",
+   "tecnica_visual": "Cierre con incógnita y llamada a la acción"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 1.85,
+  "comentario": "Ritmo muy dinámico con cambios de plano cada menos de dos segundos."
+ },
+ "momento_wow": {
+  "segundo": 3,
+  "que_pasa": "La revelación de que mantuvo cero dólares tras duplicar su oferta."
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta para engagement",
+  "hace_bucle": false,
+  "cta": "Like, share, and comment below."
+ },
+ "tipografia": {
+  "estilo": "Palo seco bold geométrica (estilo Montserrat o Inter)",
+  "animacion": "Aparición tipo máquina de escribir y destacados en verde lima",
+  "subtitulos": "Dinámicos centrados abajo con resaltado de palabras clave"
+ },
+ "color_y_luz": "Fondo oscuro azulado con tipografías blancas y detalles en verde lima brillante",
+ "camara_y_transiciones": [
+  "Cortes secos sin transiciones complejas",
+  "Zoom in sutil en textos destacados"
+ ],
+ "efectos": [
+  "Efectos de sonido de caja registradora y clics",
+  "Desenfoque de fondo cinematográfico"
+ ],
+ "graficos_y_datos": "UI simulada de YouTube, tarjetas de ofertas corporativas y contadores de dinero",
+ "sonido": {
+  "voz": "Locución masculina en inglés con tono enérgico y profesional",
+  "musica": "Beat de fondo electrónico corporativo con tensión ascendente",
+  "efectos_sonido": [
+   "Whoosh",
+   "Dinero contando",
+   "Clic de ratón"
+  ],
+  "mezcla": "Voz alta y clara por encima de efectos y música equilibrada"
+ },
+ "que_lo_hace_premium": [
+  "Diseño UI/UX impecable en los elementos gráficos",
+  "Sincronización perfecta entre locución y aparición de textos",
+  "Uso de marca personal reconocible (MrBeast) en el hook"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de tarjeta de YouTube interactiva",
+   "como_hacerlo_en_codigo": "Usar componentes absolutos de React con transiciones de escala interpoladas mediante `spring()` para simular la tarjeta de vídeo."
+  },
+  {
+   "tecnica": "Destacados de texto en verde lima con fondo translúcido",
+   "como_hacerlo_en_codigo": "Crear un componente de texto que divida las palabras en un array y aplique color condicional usando `useCurrentFrame()`."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un Short analizando cómo el primer patrocinio de un creador famoso se reinvierte en contenido para maximizar el CPM."
+}

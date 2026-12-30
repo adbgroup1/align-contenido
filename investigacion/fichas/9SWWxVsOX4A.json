@@ -1,0 +1,110 @@
+{
+ "id": "9SWWxVsOX4A",
+ "url": "https://www.youtube.com/shorts/9SWWxVsOX4A",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Si te cuelgan los pies, TE VE 😨 · Telesilla 1/6",
+ "canal": "El Pequeño Pepito",
+ "vistas": 165970,
+ "ratio": 12.1,
+ "duracion_s": 216,
+ "formato": "motion sin cara",
+ "nicho": "terror e historias interactivas",
+ "hook": {
+  "texto_y_visual_0_3s": "Una chica en telesilla pidiendo que suban los pies con urgencia, sonido de grito y caida.",
+  "tecnica": "In media res con situación de peligro mortal inmediata y orden directa al espectador.",
+  "por_que_engancha": "Genera adrenalina y curiosidad al instante sobre qué amenaza se avecina."
+ },
+ "segundo_gancho": "Aparición de un monstruo misterioso caminando de silla en silla eliminando personajes.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Alba en telesilla pidiendo subir los pies.",
+   "tecnica_visual": "Plano contrapicado con zoom rápido."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 35,
+   "que_se_ve": "Monstruo de gafas y garras atacando telesillas.",
+   "tecnica_visual": "Cámara en movimiento temblorosa, cambios de plano entre personajes."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 120,
+   "que_se_ve": "Tensión y diálogos entre los personajes atrapados.",
+   "tecnica_visual": "Primeros planos de rostros asustados y planos subjetivos de los pies."
+  },
+  {
+   "desde_s": 120,
+   "hasta_s": 206,
+   "que_se_ve": "El monstruo se acerca a la protagonista y sus amigos.",
+   "tecnica_visual": "Travelling cenital descendente siguiendo los pasos."
+  },
+  {
+   "desde_s": 206,
+   "hasta_s": 216,
+   "que_se_ve": "Pantalla final con opciones A y B para elegir.",
+   "tecnica_visual": "Tarjetas interactivas de decisión."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 65,
+  "segundos_por_plano_medio": 3.3,
+  "comentario": "Ritmo muy dinámico con cortes constantes en momentos de tensión y silencios estratégicos."
+ },
+ "momento_wow": {
+  "segundo": 132,
+  "que_pasa": "El monstruo se asoma directamente desde abajo a los pies del protagonista con gafas reflectantes."
+ },
+ "cierre": {
+  "tipo": "Interactivo con llamada a la acción de comentar para ver la parte 2.",
+  "hace_bucle": false,
+  "cta": "Comenta A o B para la Parte 2 y sígueme para ver cómo sigue."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa estilo meme/gaming con bordes negros.",
+  "animacion": "Aparición tipo pop-up con resaltado de palabras clave en color.",
+  "subtitulos": "Dinámicos, centrados, palabra por palabra."
+ },
+ "color_y_luz": "Paleta nocturna azulada de invierno, con contrastes oscuros y luces cenitales de la torre de la telesilla.",
+ "camara_y_transiciones": [
+  "Zoom in agresivo",
+  "Plano subjetivo en movimiento",
+  "Cortes secos con glitch"
+ ],
+ "efectos": [
+  "Glitch de pantalla",
+  "Niebla y partículas de nieve",
+  "Efecto de enfoque y desenfoque dramático"
+ ],
+ "graficos_y_datos": "Indicadores numéricos de telesilla y tarjeta de pase.",
+ "sonido": {
+  "voz": "Doblaje latino expresivo con matices de miedo y tensión.",
+  "musica": "Ambiente de terror minimalista con crescendo de suspense.",
+  "efectos_sonido": [
+   "Crujido de nieve",
+   "Viento helado",
+   "Golpes metálicos",
+   "Gritos"
+  ],
+  "mezcla": "Efectos y voces muy presentes por encima de una música atmosférica sutil."
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D fluida y expresiva de los personajes",
+  "Diseño sonoro inmersivo y realista",
+  "Estructura narrativa de misterio interactivo muy adictiva"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos con resaltado de color",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() para calcular el tiempo de cada palabra y cambiar el color del span activo usando interpolaciones de Remotion."
+  },
+  {
+   "tecnica": "Transición de glitch con efectos de distorsión",
+   "como_hacerlo_en_codigo": "Aplicar un filtro CSS de aberración cromática y desplazamiento aleatorio basado en Math.random() condicionado por el frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una mini-historia interactiva de finanzas personales donde el usuario deba elegir entre dos decisiones de inversión o ahorro para evitar una 'quiebra' animada."
+}

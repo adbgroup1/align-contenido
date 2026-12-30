@@ -1,0 +1,105 @@
+{
+ "id": "DAYpwHPN4pg",
+ "url": "https://www.youtube.com/shorts/DAYpwHPN4pg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "So I asked my boss for $150,000… 😂 #shorts",
+ "canal": "Gramps Walt",
+ "vistas": 2002,
+ "ratio": 333.7,
+ "duracion_s": 37,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y empleo",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano de entrevista de trabajo con el jefe serio preguntando sobre el salario deseado, acompañado de subtítulos limpios y claros.",
+  "tecnica": "Curiosidad inmediata y situación cotidiana relatable (entrevista laboral)",
+  "por_que_engancha": "Introduce rápidamente un tema universal de tensión (negociación salarial) y plantea una pregunta directa al espectador."
+ },
+ "segundo_gancho": "La respuesta exagerada del candidato sobre sus expectativas de 150k dólares seguida de la contraoferta aún más descabellada del entrevistador.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Entrevistador mayor preguntando el salario deseado en una oficina animada.",
+   "tecnica_visual": "Plano general frontal con animación vectorial 2D limpia."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Candidato joven respondiendo que depende de beneficios pero sobre 150.000$.",
+   "tecnica_visual": "Cambio de plano trasero al entrevistador viendo al candidato."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 27,
+   "que_se_ve": "Entrevistador ofreciendo beneficios absurdos (vacaciones, plan de retiro, viajes, coche).",
+   "tecnica_visual": "Iconos flotantes animados a la derecha del entrevistador ilustrando cada beneficio."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 30,
+   "que_se_ve": "Candidato asustado y sorprendido negando con las manos.",
+   "tecnica_visual": "Plano contraplano con expresiones exageradas tipo caricatura."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 37,
+   "que_se_ve": "Entrevistador admitiendo que fue una broma porque el candidato empezó primero, y cierre cómico con risas de fondo.",
+   "tecnica_visual": "Plano frontal y plano final con reacción de sudor en el candidato."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 4.6,
+  "comentario": "Ritmo conversacional pausado que prioriza la comedia y la claridad de los diálogos por encima del corte rápido."
+ },
+ "momento_wow": {
+  "segundo": 21,
+  "que_pasa": "El jefe ofrece un Mercedes convertible nuevo cada 12,000 millas como beneficio laboral."
+ },
+ "cierre": {
+  "tipo": "humorístico / resolución de gag",
+  "hace_bucle": false,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con borde negro para máxima legibilidad",
+  "animacion": "Aparición instantánea sincronizada palabra por palabra",
+  "subtitulos": "Centrales inferiores, resaltando palabras clave con color"
+ },
+ "color_y_luz": "Paleta cálida y amigable de oficina estilo cartoon con tonos pasteles",
+ "camara_y_transiciones": [
+  "Cortes directos entre planos frontales y traseros",
+  "Sin zoom insulsos, apoyado en el gag visual"
+ ],
+ "efectos": [
+  "Risas de estudio al final",
+  "Pop de aparición de iconos"
+ ],
+ "graficos_y_datos": "Iconos vectoriales limpios (islas, monedas, aviones, teléfonos, coches) apareciendo en globos de diálogo o cuadros flotantes",
+ "sonido": {
+  "voz": "Voces de doblaje profesional con tonos muy diferenciados (jefe maduro y candidato joven)",
+  "musica": "Música de fondo estilo comedia corporativa muy sutil",
+  "efectos_sonido": [
+   "Efectos tipo pop/woosh en la aparición de gráficos"
+  ],
+  "mezcla": "Voces muy claras y centradas por encima de la música ambiental"
+ },
+ "que_lo_hace_premium": [
+  "Animaciones vectoriales personalizadas y expresivas de los personajes",
+  "Sincronización perfecta entre los beneficios mencionados y los iconos gráficos",
+  "Diseño de sonido humorístico bien ejecutado"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición secuencial de iconos de beneficios junto al personaje",
+   "como_hacerlo_en_codigo": "Usar `useCurrentFrame()` con `spring()` condicional para animar la escala y opacidad de cada tarjeta de beneficio en un array de elementos según avanza el audio."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Mapear un array de marcas de tiempo (timestamps) de audio y renderizar cada palabra usando `interpolate()` para cambiar de color o escala en el frame exacto."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en Remotion donde un empleado novato compare su plan de pensiones real con el de una empresa utópica, usando gráficos interactivos flotantes en pantalla."
+}

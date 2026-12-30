@@ -1,0 +1,104 @@
+{
+ "id": "U-BiUIxmb3s",
+ "url": "https://www.youtube.com/shorts/U-BiUIxmb3s",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "POV: El Ascensor Baja al Piso que No Existe (Parte 1) #shorts",
+ "canal": "¿Qué Harías? | Historias POV",
+ "vistas": 59411,
+ "ratio": 138.8,
+ "duracion_s": 94,
+ "formato": "otro",
+ "nicho": "Historias de terror animadas / Elige tu propia aventura",
+ "hook": {
+  "texto_y_visual_0_3s": "Una anciana advierte dentro de un ascensor que está cayendo a pisos inexistentes.",
+  "tecnica": "In medias res con suspense espacial inmediato.",
+  "por_que_engancha": "Genera urgencia e intriga sobre el destino del ascensor."
+ },
+ "segundo_gancho": "Recibir un mensaje de texto con la 'Regla 1' para sobrevivir en el ascensor.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 19,
+   "que_se_ve": "El ascensor desciende a pisos negativos (-1, -2).",
+   "tecnica_visual": "POV en primera persona con movimiento sutil de cámara."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 47,
+   "que_se_ve": "Aparece la Regla 1 en el teléfono y un conserje aterrador en el pasillo.",
+   "tecnica_visual": "Overlay de interfaz de smartphone sobre la escena 3D."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 68,
+   "que_se_ve": "El ascensor cae a -3 y aparece la Regla 2 sospechando de la anciana.",
+   "tecnica_visual": "Plano medio fijo con zoom dramático al rostro de la anciana."
+  },
+  {
+   "desde_s": 68,
+   "hasta_s": 94,
+   "que_se_ve": "El conserje exige llevarse a uno y aparecen dos opciones de respuesta.",
+   "tecnica_visual": "Interfaz interactiva A/B tipo videojuego al final."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 22,
+  "segundos_por_plano_medio": 4.2,
+  "comentario": "Ritmo tenso y pausado que acelera en momentos de peligro imminente."
+ },
+ "momento_wow": {
+  "segundo": 43,
+  "que_pasa": "Garras afiladas intentan forzar las puertas del ascensor para entrar."
+ },
+ "cierre": {
+  "tipo": "Pregunta interactiva / Cliffhanger",
+  "hace_bucle": false,
+  "cta": "Comenta abajo tu elección (A o B)."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif en negrita dentro de cajas rojas y azules estilo UI.",
+  "animacion": "Pop-in elástico para los botones de decisión.",
+  "subtitulos": "Subtítulos centrados en blanco/amarillo con sombra negra."
+ },
+ "color_y_luz": "Iluminación lúgubre de ascensor con matices rojos de alarma y tonos oscuros.",
+ "camara_y_transiciones": [
+  "Perspectiva en primera persona (POV)",
+  "Transición por cierre de puertas de ascensor",
+  "Zooms digitales de enfocado rápido"
+ ],
+ "efectos": [
+  "Overlay de interfaz de móvil",
+  "Iluminación LED roja en los marcadores de piso",
+  "Garras 3D animadas forzando puertas"
+ ],
+ "graficos_y_datos": "UI simulada de notificaciones de WhatsApp y menú interactivo A/B.",
+ "sonido": {
+  "voz": "Doblaje dramático multipersonaje en español neutro.",
+  "musica": "Fondo sintético de suspense y tensión constante.",
+  "efectos_sonido": [
+   "Beep de ascensor",
+   "Crujido de puertas metálicas",
+   "Notificación de teléfono",
+   "Pasos amenazantes"
+  ],
+  "mezcla": "Efecto envolvente focalizado en la voz y efectos de tensión."
+ },
+ "que_lo_hace_premium": [
+  "Uso del formato 'Reglas de supervivencia' altamente viral",
+  "Estética estilo videojuego de terror narrativo",
+  "Involucramiento directo del espectador mediante llamada a la acción A/B"
+ ],
+ "nota_calidad_visual_1_10": 8.8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Notificación flotante de smartphone",
+   "como_hacerlo_en_codigo": "Crear un componente AbsoluteFill con un contenedor posicionado abajo. Usar `spring()` de Remotion para la escala y `interpolate()` para la opacidad en la entrada."
+  },
+  {
+   "tecnica": "Menú final de decisión A/B",
+   "como_hacerlo_en_codigo": "Renderizar dos botones absolute usando `useCurrentFrame()` para disparar un efecto de pulso continuo con `Math.sin()` sobre la escala."
+  }
+ ],
+ "idea_para_ALIGN": "Un dilema financiero de emergencia POV: 'Elige tu decisión: A) Usar tu fondo de emergencia o B) Endeudarte con tarjeta de crédito'."
+}

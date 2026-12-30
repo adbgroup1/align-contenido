@@ -1,0 +1,105 @@
+{
+ "id": "5I_5boSj_9s",
+ "url": "https://www.youtube.com/shorts/5I_5boSj_9s",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "In this town Everybody rides an Elevator part 1 #animation#story#storytime #inthistown#mystery#reels",
+ "canal": "PlotPop",
+ "vistas": 20112,
+ "ratio": 164.9,
+ "duracion_s": 87,
+ "formato": "motion sin cara",
+ "nicho": "narrativa y reflexión financiera/moral",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano general de un edificio con dos ascensores: UP (dorado, brillante) y DOWN (oxidado, con telarañas), mientras la voz introduce una elección obligatoria.",
+  "tecnica": "Contraste visual extremo entre dos opciones (bello vs. decadente) combinado con una premisa de misterio.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre por qué todos eligen el ascensor luminoso y qué oculta el oscuro."
+ },
+ "segundo_gancho": "La revelación de que el edificio solo tiene una planta y los que suben jamás regresan, obligando al protagonista a cambiar de opinión.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 15,
+   "que_se_ve": "El vestíbulo con la fila de personajes eligiendo el ascensor UP, música alegre y recepcionista sonriente.",
+   "tecnica_visual": "Plano general y medios con zoom lento hacia adelante."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 35,
+   "que_se_ve": "El ascensor DOWN polvoriento y fotos antiguas de los pocos que bajaron, incluyendo al padre de Sam.",
+   "tecnica_visual": "Paneos verticales y cierre con primeros planos de los personajes."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 60,
+   "que_se_ve": "Sam decide salir del edificio, descubre que solo hay una planta y vuelve para pulsar el botón DOWN.",
+   "tecnica_visual": "Travelling de seguimiento de espaldas y planos estáticos frontales."
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 87,
+   "que_se_ve": "Sam baja, encuentra naturaleza, a su padre y el misterio final con la música bajo tierra.",
+   "tecnica_visual": "Planos abiertos luminosos y cierre cenital sobre un pozo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 2.7,
+  "comentario": "Ritmo pausado al inicio para establecer la atmósfera y acelerado en los momentos de giro dramático."
+ },
+ "momento_wow": {
+  "segundo": 46,
+  "que_pasa": "Sam sale al exterior y descubre que el edificio solo tiene una planta, rompiendo la ilusión del ascensor UP."
+ },
+ "cierre": {
+  "tipo": "misterio abierto",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, se apoya en la reflexión"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo 3D moldeable",
+  "animacion": "aparición palabra por palabra con escala y rebote",
+  "subtitulos": "centrados en pantalla con resaltado de color en palabras clave"
+ },
+ "color_y_luz": "Contraste marcado entre el dorado cálido del ascensor UP y los tonos oscuros/grises del ascensor DOWN, mutando a luz natural brillante al aire libre.",
+ "camara_y_transiciones": [
+  "zooms frontales lentos",
+  "travellings de seguimiento",
+  "cortes directos al ritmo de la voz",
+  "paneos verticales"
+ ],
+ "efectos": [
+  "partículas de polvo flotando",
+  "efecto de telarañas animadas",
+  "brillos dorados en superficies"
+ ],
+ "graficos_y_datos": "Letreros corpóreos UP/DOWN y marcos de fotos en la pared tipo galería.",
+ "sonido": {
+  "voz": "narración pausada, profunda y narrativa tipo cuento",
+  "musica": "melodía de ascensor elegante al principio que se silencia y reaparece bajo tierra",
+  "efectos_sonido": [
+   "timbre de ascensor",
+   "crujido de puertas",
+   "clic de botón",
+   "viento exterior"
+  ],
+  "mezcla": "muy limpia, priorizando la voz sobre una atmósfera envolvente"
+ },
+ "que_lo_hace_premium": [
+  "dirección de arte 3D estilo Roblox muy cuidada y expresiva",
+  "diseño de sonido detallado para cada acción",
+  "narrativa de misterio con giro de guion impecable"
+ ],
+ "nota_calidad_visual_1_10": 9.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos con rebote por palabra",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame con interpolación spring para animar la escala de cada palabra según el timestamp del audio."
+  },
+  {
+   "tecnica": "Transición de iluminación por capas",
+   "como_hacerlo_en_codigo": "Superponer un div con gradiente radial opaco que simule el polvo y las partículas flotantes usando random() en bucle."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado donde el espectador deba elegir entre dos caminos financieros (inversión segura a largo plazo vs. ganancia rápida arriesgada) con la misma estructura de misterio y revelación."
+}

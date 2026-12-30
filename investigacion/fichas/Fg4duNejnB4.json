@@ -1,0 +1,96 @@
+{
+ "id": "Fg4duNejnB4",
+ "url": "https://www.youtube.com/shorts/Fg4duNejnB4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "How Your Salary Actually Works 💰😂",
+ "canal": "StickMotionVideos",
+ "vistas": 567849,
+ "ratio": 1514.3,
+ "duracion_s": 15,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales y cultura laboral",
+ "hook": {
+  "texto_y_visual_0_3s": "Un empleado agotado girando una manivela que produce monedas para su jefe.",
+  "tecnica": "Narrativa visual de contraste social",
+  "por_que_engancha": "Establece un conflicto emocional inmediato y reconocible sobre la desigualdad laboral."
+ },
+ "segundo_gancho": "El cambio repentino de actitud del jefe al ver el dinero, que motiva al empleado.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Empleado girando manivela, jefe y manager observando.",
+   "tecnica_visual": "Animación 2D tipo cartoon"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 7,
+   "que_se_ve": "El jefe grita y lanza una moneda al empleado.",
+   "tecnica_visual": "Expresiones faciales exageradas"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 15,
+   "que_se_ve": "El empleado se motiva, gira más rápido, todos celebran.",
+   "tecnica_visual": "Aceleración de movimiento y partículas de monedas"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 2,
+  "segundos_por_plano_medio": 7.5,
+  "comentario": "Ritmo pausado al inicio para establecer la tensión, acelerado al final para el clímax."
+ },
+ "momento_wow": {
+  "segundo": 8,
+  "que_pasa": "Los ojos del empleado se transforman en estrellas al recibir una moneda, cambiando su energía."
+ },
+ "cierre": {
+  "tipo": "Humorístico/Sarcástico",
+  "hace_bucle": true,
+  "cta": "No tiene CTA explícito, busca viralidad por identificación."
+ },
+ "propografia": {
+  "estilo": "N/A",
+  "animacion": "N/A",
+  "subtitulos": "No tiene"
+ },
+ "color_y_luz": "Paleta de colores planos, saturada, con énfasis en el dorado de las monedas.",
+ "camara_y_transiciones": [
+  "Plano general fijo",
+  "Sin transiciones, corte directo"
+ ],
+ "efectos": [
+  "Partículas de monedas cayendo",
+  "Efecto de ojos brillantes",
+  "Vibración de pantalla"
+ ],
+ "graficos_y_datos": "Gráfico de barras ascendente en la pared que reacciona a la producción.",
+ "sonido": {
+  "voz": "Efectos vocales de esfuerzo y risas",
+  "musica": "Música de circo/comedia rítmica",
+  "efectos_sonido": [
+   "Sonido de monedas",
+   "Gritos",
+   "Sonido de manivela"
+  ],
+  "mezcla": "Efectos de sonido muy presentes para enfatizar la acción."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta entre audio y animación",
+  "Diseño de personajes expresivo",
+  "Narrativa visual clara sin necesidad de texto"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Interpolación de partículas",
+   "como_hacerlo_en_codigo": "Usar <AbsoluteFill> con un array de objetos moneda que caen mediante 'spring' o 'interpolate' basado en el frame."
+  },
+  {
+   "tecnica": "Animación de expresiones",
+   "como_hacerlo_en_codigo": "Cambiar el componente de la cara del personaje condicionalmente según el frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de situaciones de 'productividad tóxica' donde el empleado intenta optimizar su manivela con herramientas financieras (ej. 'inversión en mejores guantes')."
+}

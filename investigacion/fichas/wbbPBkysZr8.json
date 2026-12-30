@@ -1,0 +1,109 @@
+{
+ "id": "wbbPBkysZr8",
+ "url": "https://www.youtube.com/shorts/wbbPBkysZr8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Never Buy Your First Home Together. Do This Instead #Shorts",
+ "canal": "itssimplyfinance",
+ "vistas": 33552,
+ "ratio": 37.9,
+ "duracion_s": 116,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Nunca compres una casa juntos primero. Dos nombres en la hipoteca queman tu estatus de primer comprador.",
+  "tecnica": "Advertencia directa contra el sentido común con iconos dinámicos",
+  "por_que_engancha": "Desafía un consejo financiero tradicional que muchos consideran obvio"
+ },
+ "segundo_gancho": "A los 12 meses puedes moverte y rentarla, convirtiéndola en un activo que paga su propia deuda.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Pareja frente a una casa con ambos nombres tachados",
+   "tecnica_visual": "Animación 2D plana con personajes estilo stickman"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 19,
+   "que_se_ve": "Explicación de 2 nombres, 1 hipoteca y pérdida de estatus",
+   "tecnica_visual": "Paneles informativos y avatares animados"
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 39,
+   "que_se_ve": "Paso 1: Un socio compra solo con préstamo FHA",
+   "tecnica_visual": "Formularios desplegables y comparativa 3.5% vs 20%"
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 57,
+   "que_se_ve": "Paso 2: Vivir en la casa por un año completo",
+   "tecnica_visual": "Calendario mensual animado y checklist"
+  },
+  {
+   "desde_s": 57,
+   "hasta_s": 108,
+   "que_se_ve": "Pasos 3 a 5: Alquiler, segundo préstamo del socio y dos casas",
+   "tecnica_visual": "Transiciones de día a noche, llegada de inquilinos y mudanza"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 32,
+  "segundos_por_plano_medio": 3.6,
+  "comentario": "Ritmo constante impulsado por transiciones de pasos numerados"
+ },
+ "momento_wow": {
+  "segundo": 130,
+  "que_pasa": "La visualización simultánea de dos casas generando equity y pagándose con rentas"
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción compartida",
+  "hace_bucle": true,
+  "cta": "Guarda esto y envíaselo a tu pareja"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con subtítulos dinámicos",
+  "animacion": "Texto resaltado palabra por palabra con colores contrastantes",
+  "subtitulos": "Automáticos con resaltado en amarillo y blanco"
+ },
+ "color_y_luz": "Paleta corporativa azul oscuro, verde césped y acentos naranjas y amarillos",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Desplazamientos horizontales de escenarios",
+  "Zoom in a paneles de datos"
+ ],
+ "efectos": [
+  "Iconos flotantes de monedas",
+  "Banderas de alquiler",
+  "Sellos de 'Used' y 'Approved'"
+ ],
+ "graficos_y_datos": "Comparativas visuales de porcentajes de entrada (3.5% vs 20%) y listas de verificación de requisitos FHA",
+ "sonido": {
+  "voz": "Narración en inglés clara, pausada y profesional con tono persuasivo",
+  "musica": "Beats lo-fi de fondo con instrumentación suave estilo corporativo",
+  "efectos_sonido": [
+   "Clicks de formularios",
+   "Monedas",
+   "Transiciones suaves"
+  ],
+  "mezcla": "Voz dominante con música y efectos en segundo plano equilibrados"
+ },
+ "que_lo_hace_premium": [
+  "Claridad visual absoluta en conceptos complejos de bienes raíces",
+  "Uso de avatares consistentes y reconocibles",
+  "Estructura paso a paso bien señalizada"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos palabra por palabra",
+   "como_hacerlo_en_codigo": "Usa useCurrentFrame y un array de timestamps por palabra para cambiar el color de fill en un componente Text de Remotion."
+  },
+  {
+   "tecnica": "Línea de tiempo mensual animada",
+   "como_hacerlo_en_codigo": "Interpola el valor de un número de mes de 1 a 12 usando interpolate con spring para crear un contador fluido."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un video explicativo en código para ALIGN sobre cómo estructurar las finanzas de una startup paso a paso usando gráficos interactivos similares."
+}

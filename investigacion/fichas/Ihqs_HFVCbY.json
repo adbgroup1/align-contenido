@@ -1,0 +1,111 @@
+{
+ "id": "Ihqs_HFVCbY",
+ "url": "https://www.youtube.com/shorts/Ihqs_HFVCbY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "PART 2 🤖 In This Town, The Robots Made Me CHOOSE… #shorts",
+ "canal": "Bellwether Estate",
+ "vistas": 61892,
+ "ratio": 31.9,
+ "duracion_s": 104,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "En este town los robots me hacen choose",
+  "tecnica": "planteamiento de un dilema binario y misterio inmediato",
+  "por_que_engancha": "introduce un personaje en una situación fantástica que apela a la curiosidad universal sobre la infancia y las figuras paternas"
+ },
+ "segundo_gancho": "La dualidad entre Autobots y Decepticons y la revelación de que los coches del vecindario son los padres de los niños",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "El protagonista en la cama despertando en un mundo estilo Roblox con robots gigantes sobre los tejados",
+   "tecnica_visual": "zoom in rápido sobre subtítulos de colores llamativos"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 25,
+   "que_se_ve": "Recorrido nocturno con los Autobots, explicando que son la familia y sus transformaciones en vehículos",
+   "tecnica_visual": "movimiento de cámara frontal siguiendo al robot con el niño a hombros"
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 45,
+   "que_se_ve": "Interacción con los Decepticons, visita a la cantera y destrucción de la escuela",
+   "tecnica_visual": "efectos de partículas de polvo y cambios de iluminación a nocturna"
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 75,
+   "que_se_ve": "Batalla callejera entre facciones, destrucción de casas y revelación de la regla de aparcamiento",
+   "tecnica_visual": "planos contrapicados dinámicos con temblores de cámara"
+  },
+  {
+   "desde_s": 75,
+   "hasta_s": 104,
+   "que_se_ve": "El giro narrativo sobre el origen de los coches en el pueblo y la aceptación del protagonista",
+   "tecnica_visual": "transiciones fluidas hacia el desenlace diurno y musical"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 35,
+  "segundos_por_plano_medio": 3,
+  "comentario": "Ritmo frenético constante con apoyos visuales en cada palabra clave del narrador"
+ },
+ "momento_wow": {
+  "segundo": 58,
+  "que_pasa": "El robot gigante baja su espada y dice 'Look where we park, kid' revelando el misterio de los coches"
+ },
+ "cierre": {
+  "tipo": "reflexivo y emotivo",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, se apoya en el gancho a la parte 1 y la narrativa"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo arcade/Roblox",
+  "animacion": "pop-in por palabra con colores alternos amarillo y blanco",
+  "subtitulos": "centrados, cortos, máxima retención visual"
+ },
+ "color_y_luz": "Transiciones dinámicas entre atardecer cálido y noche estrellada con neones",
+ "camara_y_transiciones": [
+  "contrapicados extremos para enfatizar escala",
+  "panorámicas cenitales del pueblo",
+  "cortes directos sincrónicos con la voz"
+ ],
+ "efectos": [
+  "explosiones de voxels",
+  "temblores de cámara",
+  "partículas de polvo",
+  "iluminación dinámica de faros"
+ ],
+ "graficos_y_datos": "No aplica datos financieros tradicionales, pero usa el espacio urbano como metáfora de valor y pertenencia",
+ "sonido": {
+  "voz": "narración cálida, íntima y expresiva con tonos de misterio y nostalgia",
+  "musica": "banda sonora cinemática épica con toques electrónicos estilo synthwave",
+  "efectos_sonido": [
+   "rugidos de motores",
+   "impactos metálicos",
+   "pasos gigantes",
+   "clics de subtítulos"
+  ],
+  "mezcla": "muy limpia, efectos de sonido al mismo nivel que la voz para mantener atención"
+ },
+ "que_lo_hace_premium": [
+  "dirección de arte cohesionada estilo low-poly voxel",
+  "sincronización milimétrica entre subtítulos y efectos de sonido",
+  "storytelling emocional de alto nivel con giro final"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos animados palabra por palabra con escala y color dinámico",
+   "como_hacerlo_en_codigo": "Usar useVideoConfig y interpolate para calcular el frame activo de cada palabra y aplicar transform: scale y color interpolado en un componente Text de React."
+  },
+  {
+   "tecnica": "Cámara virtual en movimiento orbital alrededor de personajes 3D",
+   "como_hacerlo_en_codigo": "Integrar @remotion/three con Three.js para animar la posición de la cámara (useFrame) sincronizada con el progreso global del composition."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta misma narrativa de 'el secreto oculto en los objetos cotidianos' para explicar conceptos de ahorro invisible o inversión a largo plazo usando metáforas visuales en 3D."
+}
