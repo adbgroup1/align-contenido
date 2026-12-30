@@ -340,7 +340,7 @@ const efectos = (T: T) => {
   );
 };
 const capas = (T: T) => ({
-  elige: { escena: "eliges", hasta: "sigue", A: ["Pagas lo que debes", "Duermes tranquilo"] as [string, string], B: ["Lo inviertes todo", "Y sigues debiendo"] as [string, string] },
+  elige: { escena: "eliges", hasta: "sigue", A: ["Pagas tus deudas", "Duermes tranquilo"] as [string, string], B: ["Lo inviertes todo", "Y sigues debiendo"] as [string, string] },
   cortes: [T.s("vuelves")],
   oscuro: [[0, T.s("vuelves")], [T.s("tacha"), T.s("sigue")]] as [number, number][],
   pie: "Parte 3 · Historia inventada",
