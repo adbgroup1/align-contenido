@@ -59,7 +59,7 @@ Al feed: W52-13 Marvel. Seguidores IG 27→34.
 | Mié 30 | **Montado** W01-03 «La herencia», parte 3: `Aprobado` (sale el sáb 2) | H105 | Hecho el 30 dic, con el despacho de día |
 | Vie 1 | **Se monta** W01-04 «Qué hacer si te caen 50.000 €», básico (sin publicar) | H106 | Guion hecho; dibujo, noche del 31 |
 | **Mar 29** | **Salió W01-01 «La herencia», parte 1** (4 redes, 20:30 de España; Metricool 492675338) | H105 | **Publicada en IG, YouTube, TikTok y Facebook (comprobado 30 dic).** IG 212 a 0,6 d · TikTok 246 · Facebook 204 · YT sin datos aún; 48 h mañana |
-| Jue 31 · Sáb 2 | Salen W01-02 (parte 2) y W01-03 (parte 3) | H105 | Cada una en cuanto esté en `Aprobado`; salen si Andrés no dice que no |
+| Jue 31 · Sáb 2 | Salen W01-02 (parte 2) y W01-03 (parte 3) | H105 | **Programadas el 30 dic (Decisiones): jue 31 y sáb 2, 13:30 México (20:30 España), 4 redes; salen si Andrés no dice que no** |
 | Dom 3 | Sale W01-04, el básico de «La herencia» | H106 | Sale si Andrés no dice que no |
 | Lun 4 · Mié 6 · Vie 8 · Sáb 9 | **«La cafetería por un euro»**: W01-05 (parte 1), W01-06 (parte 2), W01-07 (parte 3) y su básico W01-08 «Una empresa “gana” mil millones: ¿cuánto gana de verdad?» (EBITDA) | H105 + H106 | Escrita y en `Revisión manager OK` el 29 dic; dibujo, noches del 1, 2, 3 y 4 ene |
 | Dom 10 | Un básico suelto (lo escribe la Semana el dom 3; dibujo, noche del 5) | H106 | Solo si es bueno |
