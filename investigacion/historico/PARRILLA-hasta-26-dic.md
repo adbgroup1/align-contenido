@@ -691,3 +691,19 @@ saturado hasta enero.*
 - E-13 · La bolsa a un pasito de la «corrección» y cada cuánto pasa · **W50-23** (E-X · exprés, Investigación de tarde; Leo, alcancía; regla con línea roja; Aprobado) · 12 dic. Cierre de semana: S&P 500 −3,16 % hasta 7.066,17, a un 9,63 % del máximo del 6 oct ([CEO Economy, 11 dic 2026](https://ceoeconomy.com/article/nyse-market-close-2026-12-11)).
 - E-14 · Buffett: la fortuna contra la casa de 1958 · **W51-07** (para Alain; Aprobado 13 dic, espera hueco en Metricool) · 13 dic
 - E-3 · GTA VI: 3.790 millones en un día · **W51-09** (Aprobado; su hueco era el 15 dic, espera hueco en Metricool) · 15 dic
+
+
+## Encargados del 16 al 23 dic (sacados de la parrilla el 30 dic)
+- E-30 · Bitcoin: dos pizzas, 10.000 BTC · **W53-01** (Programado mié 30) · 23 dic
+- E-X · YouTube por 1.650 M$ contra lo que factura hoy · **W53-02** (Programado sáb 26) · 23 dic
+- E-29 · Inocentes: «10 % al mes» · **W53-03** (Programado lun 28) · 23 dic
+- E-24 · Tesla–SpaceX · **W53-04** (Aprobado; caduca el 31) · 23 dic
+- E-31 · La Navidad a plazos · **W53-05** (Aprobado; sáb 2 si no hay nada mejor) · 23 dic
+- E-19 · El PER: dos panaderías · **W52-06** (Programado jue 31) · 16 dic
+- E-9 · El oro, el «refugio» · **W52-04** (Programado vie 1) · 16 dic
+- E-27 · El peor y el mejor día de la bolsa · **W52-07** (Programado dom 27) · 20 dic
+- E-26 · Japón y los bonos · W52-11 **Devuelto** (casilla bonos: «rehacer») · 20 dic
+- E-32 · La canción de 1994 · **W52-14** (Programado) · 23 dic
+- E-X · Marvel por 4.000 M$ · **W52-13** (Publicado, 1.626) · 21 dic
+- E-17 · La comisión del 0,5 % · **W52-08** (Programado) · 20 dic
+- E-25 · Los doce días de Navidad · **W52-09** (Programado) · 20 dic

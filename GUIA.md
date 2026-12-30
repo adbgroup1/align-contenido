@@ -89,20 +89,20 @@ guionista eligen cómo contarlo y no cambian de tema. El dinero está en la prim
 **La lista de Alain, por casillas** (el Director de temas actualiza el estado aquí). Son el
 material de los **básicos**, y al menos **1 de cada 2** sale de una casilla pendiente:
 
-| Casilla | Estado (29 dic) | Una forma de contarlo que no sea una clase |
+| Casilla | Estado (30 dic) | Una forma de contarlo que no sea una clase |
 |---|---|---|
-| Fondos: qué hay dentro | Encargado: E-43, dom 10 ene (de cada 100 $, ¿cuántos van a 10 empresas?) | Abrir la caja: de cada 100 dólares, a dónde va cada uno |
-| ETF: cómo funcionan | **Pendiente** (el guion de W53-11 es del método viejo: sirve el tema, no la forma) (el frutero) | Una cesta contra elegir una sola fruta: ¿cuál habrías cogido? |
-| PER | **Pendiente** (W52-06, dos panaderías, está parado) | Dos negocios iguales, dos precios: ¿por cuál pagarías 50 años? |
+| Fondos: qué hay dentro | Encargado: E-43, básico en reserva (de cada 100 $, ¿cuántos van a 10 empresas?) | Abrir la caja: de cada 100 dólares, a dónde va cada uno |
+| ETF: cómo funcionan | Encargado: E-52, básico en reserva (100 $: ¿una empresa que conoces o 500 que no?) | Una cesta contra elegir una sola fruta: ¿cuál habrías cogido? |
+| PER | Encargado: E-53, básico en reserva (¿cuántos años tardas en recuperarlo?) | Dos negocios iguales, dos precios: ¿por cuál pagarías 50 años? |
 | P/S (precio/ventas) | **Pendiente** (el guion de W53-09 es del método viejo: sirve el tema, no la forma) (la limonada) | Vende muchísimo y no gana nada: ¿cuánto pagarías? |
-| EBITDA | **Pendiente** (el guion de W53-13 es del método viejo: sirve el tema, no la forma) (el restaurante) | El negocio que «gana» dinero hasta que cuentas todo lo que no contó |
-| Analizar una empresa concreta | Encargado: E-44, lun 11 ene (Netflix vale más que Disney) | Una empresa famosa y una sola cifra que lo cambia todo |
+| EBITDA | Escrito: W01-08, básico de «La cafetería por un euro» | El negocio que «gana» dinero hasta que cuentas todo lo que no contó |
+| Analizar una empresa concreta | **Pendiente** (Netflix contra Disney, al banco como T-50, caduca 20 ene) | Una empresa famosa y una sola cifra que lo cambia todo |
 | Cómo gana dinero un negocio | Funciona (GTA, Marvel) | Seguir: es lo que mejor va |
-| Bonos | Encargado: E-46, mié 13 ene (5 % o 12 %: ¿cuál compras?; rehace W52-11) | Dos bonos en la mesa: ¿cuál compras tú? |
+| Bonos | Encargado: E-50, básico de «El préstamo de Dani» (¿por qué el que más paga da más miedo?) | Dos bonos en la mesa: ¿cuál compras tú? |
 | Interés compuesto | Hecho (1.405 y 241) | Solo con una elección delante |
-| Protección y gestión patrimonial | **Pendiente** (el guion de W52-04 es del método viejo: sirve el tema, no la forma) (oro o acciones) | Dos familias con lo mismo; a una se le cae todo a la vez |
-| Planificar la compra de una vivienda | **Pendiente** (el guion de W53-10 es del método viejo: sirve el tema, no la forma) (comprar o alquilar) | Dos amigos, la misma casa, dos entradas: lo que paga cada uno al final |
-| Inflación, tipos y productividad («superimportante») | Productividad: E-45, mar 12 ene · tipos: W53-12 devuelto, E-39 en reserva | Un solo tablero: se mueve una pieza y se ve qué arrastra |
+| Protección y gestión patrimonial | Encargado: E-51, básico de «El bonus de la directora» | Dos familias con lo mismo; a una se le cae todo a la vez |
+| Planificar la compra de una vivienda | Encargado: E-49, básico de «La casa de la señora Odette» | Dos amigos, la misma casa, dos entradas: lo que paga cada uno al final |
+| Inflación, tipos y productividad («superimportante») | Productividad: E-45, básico en reserva · tipos: W53-12 devuelto, E-39 en reserva | Un solo tablero: se mueve una pieza y se ve qué arrastra |
 
 **El tema lo pone Alain; la forma, lo que funciona.** Nunca «hoy te explico qué es…».
 
