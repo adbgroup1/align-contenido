@@ -2,7 +2,7 @@
 
 *Lo leen todos los agentes antes de decidir. Arriba, lo más reciente. Limpiado el 26 dic 2026: todo lo anterior está, íntegro,
 en `investigacion/historico/EXPERIMENTOS-hasta-26-dic.md` (consúltalo solo si buscas una hipótesis vieja). **La numeración
-sigue en H107.***
+sigue en H108.***
 
 **Quién escribe qué:** Investigación, Ideas y el manager abren hipótesis · Producción y Decisiones apuntan qué publicación
 prueba cada una · **Resultados** mide y es el único que mueve a ESCALAR o MATAR, con cifras.
@@ -114,6 +114,22 @@ Las fórmulas bloqueadas están en `ERRORES.md`. Además: retos de ahorro con ca
   TikTok? Si es así, el problema de Instagram es de la cuenta (pocos seguidores), no del vídeo.
 
 ## Hipótesis de Investigación, por fecha
+
+### Abiertas el 30 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini; 33 canales pequeños revisados)
+- **H107 · Cada parte de una serie se titula con un molde fijo y se juzga como un vídeo nuevo.** Fuera, las series «¿A o B?» en segunda persona
+  son la fórmula más estable que hemos medido: **El último y me voy 13 de 13, ¿Qué Harías? 14 de 14, Videos En Español 20 de 20, PlotPop 16 de 16,
+  Elección Maldita 10 de 11** (RADAR #1). **Vuelta a la parte 2: 10–19 % de la parte 1** (109 mil → 10,6 mil; 15,9 mil → ~3 mil; 59 mil → 6,4 mil en dos
+  ramas), **pero una parte puede despegar sola** (tsunami: parte 2B 67 mil, más que la 1; «Mi nombre en la lista»: parte 4 84 mil). Todos usan el
+  mismo título: situación en 2.ª persona + «¿A o B?» + «| Nombre (Parte N)». Lo que no funciona: numerar partes sin situación tuya (Profit Logic, 0 de 20)
+  y la compilación (365). **Probar (Decisiones, desde W01-02):** título de cada parte «<la situación en una frase, en 2.ª persona> ¿A o B? | La herencia
+  (Parte N)» y caption que termina «Comenta A o B»; nunca subir la serie entera junta. **Métrica:** vistas de la parte 2 / parte 1 ≥ 20 % a 7 días
+  (fuera, 10–19 %) y ninguna parte por debajo de 1.000 en Instagram; comentarios con «A» o «B» por cada 1.000 vistas. Se mide con «La herencia» y
+  «La cafetería por un euro». **Refuerza H105.**
+- **Refuerzo H106 (básicos):** Adulto En Apuros (10 subs, **8 de 9 ≥1.000**) hace exactamente nuestro básico: «¿1.000 € en oro, acciones o un ETF?» 2,4 mil
+  (Ijko1zLsFdA, G), la cesta que pierde una fruta y sigue llena en el s 28, cierre «guárdalo y sígueme». Su único fallo, «Nadie te enseñó a ser adulto» (76),
+  no tiene pregunta. En contra: «P/E con una panadería» (closinglesson, mediana 134) explica sin que nadie elija. RADAR #4: casillas **ETF** y **P/S**.
+- **Para el humor que pidió Andrés (29 dic, punto 8):** la comedia animada con diálogo y remate de estatus es muy estable fuera (Wryline **20 de 20, mediana
+  11 mil**; Animora 15 de 20; Typical Humans 17 de 20), pero en casa la comedia suelta está bloqueada: va **dentro** de las partes, una escena por parte (RADAR #6).
 
 ### Abiertas el 29 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini; 22 canales pequeños revisados)
 - **H102 · Lo seco (fondos, jubilación, interés compuesto) contado como un experimento real de psicología del dinero, con una persona y una

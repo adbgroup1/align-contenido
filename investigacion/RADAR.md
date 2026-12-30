@@ -1,155 +1,139 @@
 # RADAR · lo que funciona fuera ahora
 
-*Lo reescribe Investigación cada noche (GUIA.md, «Se aprende de fuera»). Última: **29 dic 2026, noche**. Base: fichas de los últimos 21 días.
-**Esta noche, 25 fichas, las 25 de Gemini** (vídeo visto entero). 15 consultas de los últimos 30 días (ETF, PER, EBITDA, tipos e hipoteca,
-vivienda, «cómo gana dinero si es gratis», «por qué es tan caro», «same salary», fondos indexados; comedia de dinero, familia y oficina) y
-**22 canales pequeños revisados vídeo a vídeo con la API de YouTube** (sus últimos 20 de más de 3 días).*
+*Lo reescribe Investigación cada noche (GUIA.md, «Se aprende de fuera»). Última: **30 dic 2026, noche**. Base: fichas de los últimos 21 días.
+**Esta noche, 25 fichas, las 25 de Gemini** (vídeo visto entero): 14 de historias por partes, en segunda persona o animación con diálogo, y 11 de
+inversión y vivienda (ETF, P/S, PER, comprar o alquilar, tipos, patrimonio). 18 consultas de los últimos 30 días y **33 canales pequeños revisados
+vídeo a vídeo** con la API de YouTube (sus últimos 20 de más de 3 días; `investigacion/datos/canales-2026-12-30.txt`).*
 
-**Entra hoy:** **#4 · el negocio que gana si no usas lo que pagas** (gimnasio de 400 socios para 40 plazas, r 1.178 con 5 suscriptores; buffet r 820;
-«¿pagarías por Instagram?» r 161) y **#5 · psicología del dinero contada como un experimento con una persona** (The Spendulum, 29 suscriptores,
-**18 de 19 ≥1.000**; H102). **Sube:** #2 «¿por qué todo está tan caro?» (476 mil en cómic, 22 mil en el aeropuerto) y #1 «cómo gana dinero X» (dos
-canales en español con **20 de 20**). **Baja:** el rico contra el pobre y «antes y hoy» salen del top; la misión con HUD baja al #8.
+**Entra hoy:** **#1 · la serie «¿A o B?» en segunda persona** (7 canales con 7 de 7 a 20 de 20 ≥1.000; por fin sabemos cuánta gente vuelve a la parte 2),
+**#4 · una cifra en la mano y tres caminos** (ETF, P/S) y **#6 · comedia animada con diálogo y remate** (lo que pidió Andrés el 29: Wryline 20 de 20, mediana 11 mil).
+**Sube:** #3 vivienda y tipos (4 canales diminutos pasan de 1.000 con «comprar o alquilar»). **Baja:** la misión con HUD, «¿y si…?» suelto y «explicado como
+si tuvieras 2 años» salen del top (el «en este pueblo…» vive ahora dentro del #1).
 
-**Ideas: cita el número** («Patrón: RADAR #4 · fichas CjtqnhGKff4, ueqyQDjB09c»). Vistas = YouTube el día de la ficha. «r» = vistas / suscriptores.
-**G** = ficha de Gemini; **C** = Claude con fotogramas.
+**Ideas: cita el número** («Patrón: RADAR #1 · fichas aX4dqZWOEic, U-BiUIxmb3s»). Vistas = YouTube el día de la ficha. «r» = vistas / suscriptores.
+**G** = ficha de Gemini. **H** = sirve para historia · **B** = sirve para básico.
 
 ---
 
-**Ronda de tarde, 29 dic (8 fichas de Gemini, Shorts de los últimos 14 días; ningún patrón nuevo entra en el top 10):**
-- **#5 refuerza** con la versión «secreto que se descubre al morir»: «La madre de Kevin O'Leary escondió esto a sus dos maridos» **154 mil, r 831** en 48 s (JOCFmEDy1wo, G): persona + secreto en la frase 1, el abogado llama (2.º gancho), el interés compuesto de 55 años es el wow (s 24).
-- **#1 refuerza** con «alguien hizo algo y le salió al revés»: el inventor del cubículo que acabó llamándolo locura **38 mil, r 1.315** con 29 suscriptores (SMj3L9vT0vs, G; metáfora del parking que encoge en el s 34); «Warren Buffett llamó a un banco y no le creyeron» **27,7 mil, r 59** en español (YU-l9mHFHbw, G); los hermanos Dodge contra Ford **581 mil, r 123** pero en 2:52 (Jw5zNsppGpw, G: demasiado largo para copiar la duración).
-- **#9 refuerza:** «Le llegó el periódico del año que viene… y vio la última página» **21,8 mil, r 172** en 39 s (x4T6qUT2NRg, G): «¿y si supieras el futuro de la bolsa?» con giro final que no es de dinero.
-- Fuera de patrón: «la mayor empresa de cada estado» de Brasil **392 mil, r 595** (i24d9FJPEqs, ficha incompleta: Gemini devolvió mal el JSON); mapas por regiones, solo para un país.
+## La pregunta de Andrés: cuentas pequeñas que nunca bajan de 1.000 (30 dic)
 
-## La pregunta de Andrés: cuentas pequeñas que nunca bajan de 1.000 (29 dic, últimos 20 vídeos de más de 3 días)
-
-| Canal (suscriptores) | ≥1.000 | Mediana | Qué hacen en todos | Los que fallan |
+| Canal (suscriptores) | ≥1.000 | Mediana | Qué hacen igual en todos | Los que fallan |
 |---|---|---|---|---|
-| **Fórmula y Fortuna** (28) | **20 de 20** | 1.955 | **Marca o persona + verbo en pasado + paradoja o pelea**, 35–46 s siempre: «Grey Goose quiso quitarle clientes a Absolut cobrando el doble» **20,3 mil** · «¿Qué tiene que ver Hello Kitty con unas chanclas?» **13,2 mil** · «Ferrari le dijo que se dedicara a los tractores» · «Gillette hizo una fortuna con lo que tú tiras» | Ninguno (mínimo 1.249) |
-| **Pinanzas con PIN** (35) | **20 de 20** | 1.403 | «El secreto/truco detrás de X» de algo que todos usan, **20–33 s**: lujo 3,7 mil · aerolíneas que venden más billetes que asientos 3,5 mil · Spotify gratis 3,5 mil · palomitas del cine · tragaperras | Ninguno (mínimo 1.061) |
-| **Outlastted** (412) | **20 de 20** | 2.533 | Una persona en un sitio que todos conocen + el truco del negocio: buffet libre **105 mil** · «despedido y siguió trabajando 10 años» 59 mil · **aeropuerto 22,4 mil** (G) | Ninguno (mínimo 1.303) |
-| **LinesDoodlelab** (291) | **19 de 20** | 3.146 | «Cuando…» de colegio y familia, **12–20 s**, garabato 2D: «Cuando la profe te pregunta» 37,5 mil · «¿Qué hay de cenar?» 18 mil · «Cuando le pides dinero a tu padre» 1,5 mil (G) | «Cuando la profe dice que va a llamar a tu madre» 140 |
-| **BizExplained** (104) | **19 de 20** | 1.389 | Persona que hizo algo («abrió a medianoche y ganó a todas», «se rieron de esta idea de gimnasio») o «¿por qué X es tan caro?» | **Definición:** «What Is Business, Really?» 478 |
-| **The Spendulum** (29) | **18 de 19** | 1.500 | **Un experimento de psicología del dinero con una persona y una cifra pequeña absurda:** «This Tiny Fine Made Parents Twice as Late» **23,3 mil** · «She Said No to Free Money» 9 mil · «Same Salary. Same Laziness. Opposite Results» 1,5 mil (G) | **Consejo sin persona:** «Why Paying by Card Makes You Spend More» 583 |
-| **Inversiones Sin Lágrimas** (172) | **18 de 20** | 1.941 | **El concepto técnico dentro de una historia:** «Descorchó el cava antes de tiempo: vela martillo» · «Ahorras… pero el piso sube MÁS rápido» **16,9 mil** · «Vendí mis criptos… y llegó una carta de Hacienda» 33,9 mil | Vídeos largos de 9–11 min: 4–5 |
-| **Lengosteeno** (37) | 16 de 20 | 1.262 | «¿Por qué X es tan caro?» con comida (jamón, percebes, bogavante) | Consejos para su negocio: 25–221 |
-| *Contraejemplo:* **Max Finance** (25) | 9 de 19 | 932 | Pasan: gimnasio que gana si no vas 4,1 mil, panecillos gratis 19,7 mil, Buffett contra los fondos 1,6 mil (G) | **Consejos y «gana con IA»:** 49–468 |
-| *Contraejemplo:* **ArkiveStories** (10) | 3 de 10 | 148 | Pasan: lotería contra fondo 1,8 mil (G), «¿mono o experto de Wall Street?» 1,2 mil | **Series «Ep 0/1/2»** con historias de alguien sin conflicto en la primera frase: 33–148 |
-| *Contraejemplo:* **How They Make Money** (0) | 2 de 5 | 618 | Pasa: «Todos se equivocan sobre cómo gana la gasolinera» 2 mil (G) | «How Netflix/Google actually makes money»: 282–380 (marca sin paradoja) |
+| **Videos En Español** (5.740) | **20 de 20** | 6.192 | Serie con nombre fijo «Título · Parte N \| la situación en una frase…»; 3D cel-shading; doblaje latino. Tiene una de dinero: «Mi Papá Me Miente · Parte 2 \| Le di TODOS mis ahorros…» 7,6 mil | Ninguno |
+| **Wryline** (908) | **20 de 20** | **11.115** | Animación 20–40 s, **dos personas que hablan y un remate**; casi siempre dinero o estatus en la familia («Kid Sells Mom's Password for $100», «Mommy Found a Rich Man!») | Ninguno (mínimo 1.440) |
+| **¿Qué Harías? · Historias POV** (428) | **14 de 14** | 4.531 | POV en segunda persona, 37–95 s, **el voto A/B decide la parte siguiente** (2A y 2B) | Ninguno |
+| **El último y me voy** (894) | **13 de 13** | 2.760 | **Título fijo:** «situación en 2.ª persona + ¿A o B? \| Nombre de serie (Parte N)»; 80–123 s; 3D claymation | Ninguno |
+| **PlotPop** (122) | **16 de 16** | 1.353 | «In this town…» + una regla absurda + un giro; 70–105 s; 3D | Ninguno (pero casi todos rozan 1,3 mil: suelo, no techo) |
+| **Capital Toons** (8) | **10 de 10** | 1.332 | «Cómo gana / qué pasaría si…» con una cifra y alguien dentro (Twinkies, Coca-Cola por 1 $) | Ninguno |
+| **The Money Tapes** (793) | **18 de 20** | 2.267 | **Frase-regla corta** que contradice lo que crees, 30–41 s siempre: «Never tell them what you made before» **215 mil** | «Time beats timing» 60 · «Why loyal employees earn less» 139 |
+| **Adulto En Apuros** (10) | **8 de 9** | 1.354 | Pregunta del que mira con su dinero: «¿1.000 € en oro, acciones o un ETF?» 2,4 mil (G) | «Nadie te enseñó a ser adulto» 76 (sin pregunta) |
+| **Typical Humans** (211) | 17 de 20 | 2.507 | «When your boss…», 13–30 s, animación | Fuera de una situación de dinero o de jefe |
+| *Contraejemplo:* **Profit Logic** (0) | 0 de 20 | 88 | «MrBeast… Part 1» (G): **numerar partes sin situación tuya no trae a nadie** | Todo |
+| *Contraejemplo:* **closinglesson** (9) | 7 de 20 | 134 | «P/E explicado con una panadería» (G): **analogía sin persona ni elección** | Lo explicado |
 
-**Lo que hacen igual las que nunca bajan (y confirma lo del 28 dic):** (1) **el título es una frase con alguien que hace algo** («X quiso…»,
-«ella dijo que no a…», «se rieron de…») **o la pregunta que el que mira ya se ha hecho** («¿por qué X es tan caro?», «¿cómo gana si es gratis?»);
-(2) **siempre la misma duración** (Pinanzas 20–33 s, Fórmula y Fortuna 35–46 s, LinesDoodlelab 12–20 s): el formato es fijo y lo que cambia es la
-historia; (3) **una cosa que todos usan o pagan**; (4) **lo seco va dentro de la historia**, nunca en el título («vela martillo» detrás de «descorchó el
-cava antes de tiempo»). **Lo que las hunde:** la definición («What Is Business?» 478), el consejo sin persona (583), «gana dinero con IA», la marca
-sola sin paradoja («How Netflix makes money» 380) y las series numeradas sin conflicto. Es nuestro `ERRORES.md` otra vez.
+**Lo que hacen igual (y lo nuevo de hoy):** (1) **formato fijo, historia nueva**: misma duración, mismo título con su molde y el mismo mundo en cada
+vídeo; (2) **la situación del que mira en el título**, en segunda persona o como pregunta suya; (3) en las historias, **«¿A o B?» y el nombre de la serie en
+el título**; (4) en los de dinero, **una cifra que el que mira tiene en la mano** (1.000 €) o una regla que le contradice. **Lo que hunde:** numerar
+partes sin situación, la analogía sin nadie dentro, la compilación («Historia completa», 365 vistas frente a 109 mil de la parte 1).
 
 ---
 
-## 1 · «¿Cómo gana dinero X?»: una persona hace algo absurdo y el modelo de negocio lo explica · SUBE (H95)
+## 1 · La serie «¿A o B?» en segunda persona · NUEVO · **H** (H105, H107)
 
-- **Mecanismo:** la pregunta que todos se han hecho sobre algo que tienen en casa, **con alguien dentro** que hace algo absurdo o se pelea. El que
-  mira se queda con un dato para contar en la cena: eso es lo que se comparte.
-- **Evidencia (8 canales pequeños con 16–20 de 20 ≥1.000):** Fórmula y Fortuna **20 de 20** (Grey Goose contra Absolut 20,3 mil; Spotify gratis
-  [mNqUGWvfARM](https://www.youtube.com/shorts/mNqUGWvfARM) 2 mil, G: «Apple te vendía una canción a 0,99; Spotify, todas gratis: ¿dónde estaba el negocio?») · Pinanzas con PIN **20 de 20** ·
-  Vault Stake [U21aeF2dsGk](https://www.youtube.com/shorts/U21aeF2dsGk) «el millonario que rebusca en la basura» **r 577** (G: una regla absurda y 357.700 $/año en fórmula) ·
-  How They Make Money [E_zqrceC3TU](https://www.youtube.com/shorts/E_zqrceC3TU) gasolinera **r 2.019** (G: el depósito del dueño se vacía en el s 7) · de noches anteriores: El dinero
-  detrás de las cosas 17 de 18 (Gillette 37,9 mil), Economia animada (cajero r 324).
-- **Gancho 0–3 s:** la paradoja en una línea con la persona haciéndola: «Grey Goose cobró el doble… para quitarle clientes a Absolut».
-- **En ALIGN:** Alain narra o alguien creado; la marca **solo nombrada**, nunca su logo; una metáfora física. Casillas: **cómo gana dinero un negocio**,
-  **P/S** («la gasolinera factura 60 $ por tanque y se queda 2»: el que mira elige 20, 10 o 2), **EBITDA** (el dueño que cuenta vasos en la basura).
-- **No hacer:** McDonald's inmobiliaria, la impresora, «cómo gana Netflix/Google» sin paradoja (380 y 282).
-- **¿Probado?** Afín: W52-13 Marvel 1.628 · W51-09 GTA VI 1.310 · W52-16 Vengadores/ticket (exprés, 27 dic): medir.
+- **Mecanismo:** te pasa a ti, en presente, y al final eliges: el voto en comentarios es el compromiso que te hace volver. Cada parte abre con la
+  situación en una frase y se entiende sola.
+- **Evidencia (7 canales, 4 de ellos con 13 de 13 a 20 de 20):** Elección Maldita [HnxmkdzCzLE](https://www.youtube.com/shorts/HnxmkdzCzLE) «Somos 24. Salimos 25.» **109 mil, r 77** (G) ·
+  ¿Qué Harías? [U-BiUIxmb3s](https://www.youtube.com/shorts/U-BiUIxmb3s) ascensor **59 mil, r 139** (G) · El último y me voy [aX4dqZWOEic](https://www.youtube.com/shorts/aX4dqZWOEic)
+  «Tu perro mira al techo… ¿A o B? \| El pasillo (Parte 1)» 29 mil (G) · Videos En Español [riqAavmhZJo](https://www.youtube.com/shorts/riqAavmhZJo) **262 mil** (G) · El Pequeño Pepito
+  [9SWWxVsOX4A](https://www.youtube.com/shorts/9SWWxVsOX4A) 166 mil (G; cierra con «Comenta A o B para la parte 2 y sígueme para ver cómo sigue», nuestro mismo cierre) ·
+  Bellwether [Ihqs_HFVCbY](https://www.youtube.com/shorts/Ihqs_HFVCbY) **parte 2 con 62 mil** (G) · PlotPop [5I_5boSj_9s](https://www.youtube.com/shorts/5I_5boSj_9s) 20 mil (G).
+- **Cuánta gente vuelve a la parte 2 (lo que necesitábamos):** Elección Maldita 109 mil → 10,6 mil (**10 %**), y la final sube a 11,2 mil · El ojeador 15,9 mil → ~3 mil (**~19 %**) ·
+  Ascensor 59 mil → 2,8 + 3,6 mil (**11 %**, partido en dos ramas). **Pero una parte puede despegar sola:** tsunami, parte 1 33 mil y **parte 2B 67 mil**; «Mi nombre en la
+  lista», **parte 4 84 mil** cuando las demás hacían 3–8 mil. Así que cada parte se juzga como un vídeo nuevo y tiene que tener su propio gancho.
+- **Pistas que funcionan:** **un número que no cuadra** (24 y 25), **una regla que llega por mensaje** («Regla 1»), **las dos opciones a la vista desde el plano 1**
+  (ascensor dorado y oxidado), **alguien de confianza que sabe la palabra secreta**. El giro llega entre el 40 % y el 70 % del vídeo.
+- **Gancho 0–3 s:** la situación en segunda persona con una hora o una cifra exacta: «Tu perro mira al techo a las 3:30».
+- **En ALIGN:** es «La herencia». **Título de cada parte:** «Heredas 50.000 €… con una condición ¿A o B? \| La herencia (Parte 2)». Que la parte 2 cuente el lío en su
+  primera frase (ya lo pide la GUIA). **Nunca la compilación** (365 vistas). Duración: 55–70 s está por debajo de la de ellos (80–120 s): no alargar, pero no recortar más.
+- **¿Probado?** Sí, empieza ahora: W01-01 parte 1 (29 dic), W01-02 (31 dic). Medir vuelta parte 2 / parte 1 (H107).
 
-## 2 · «¿Por qué X está tan caro?»: la pregunta del súper con un objeto o un sitio · SUBE (H98)
+## 2 · «¿Cómo gana dinero X?»: una persona hace algo absurdo y el negocio lo explica · SE MANTIENE · **B** (H95)
 
-- **Mecanismo:** no se explica la inflación: se contesta **la pregunta que el que mira se hace al pagar**, con alguien que reacciona al precio y el
-  desglose de por qué. Debate en comentarios.
-- **Evidencia (6 cuentas):** ChipiComics [rILUebtK8I0](https://www.youtube.com/shorts/rILUebtK8I0) «¿Por qué está todo tan caro?» **476 mil (r 27), 30 s** (G: cómic, la misma compra
-  «hace unos años» y hoy; giro en el s 13, tique en el s 23) · Outlastted [tr4cpEqlT18](https://www.youtube.com/shorts/tr4cpEqlT18) aeropuerto **22,4 mil (r 54)** (G: tres amigos ven el
-  menú; desglose del alquiler del local) · Nadie Te Lo Explicó [RUDJeL8Jxlw](https://www.youtube.com/shorts/RUDJeL8Jxlw) inflación con pan 13,8 mil · Pinanzas «palomitas del cine» ·
-  Lengosteeno 16 de 20 · Fátima Canutti [11pzqFEhKJ0](https://www.youtube.com/shorts/11pzqFEhKJ0) el gato en la ducha y la factura de la luz **154 mil en 10 s** (G).
-- **Gancho 0–3 s:** la misma bolsa de la compra «antes» con alguien contento; corte a hoy.
-- **En ALIGN:** casilla **inflación y tipos**: «la misma compra de 2019 y la de hoy» con alguien creado; el que mira adivina el total antes del tique.
-  O «¿por qué el agua cuesta 5 $ en el aeropuerto?» (cómo gana dinero un negocio). En dólares, sin datos de un país.
-- **¿Probado?** No. Lo bloqueado (jitomate 179) era el dato de un país sin pregunta ni persona.
+- **Mecanismo:** la pregunta que todos se han hecho, con alguien dentro; el dato para contar en la cena es lo que se comparte.
+- **Evidencia (9 canales con 16–20 de 20):** Fórmula y Fortuna 20 de 20 · Pinanzas con PIN 20 de 20 · Outlastted 20 de 20 · **Capital Toons 10 de 10 (nuevo hoy, 8 subs:
+  «Twinkies murió en 2012 y se vendió por 5.600 M»)** · Vault Stake [U21aeF2dsGk](https://www.youtube.com/shorts/U21aeF2dsGk) r 577 · How They Make Money
+  [E_zqrceC3TU](https://www.youtube.com/shorts/E_zqrceC3TU) r 2.019.
+- **En ALIGN:** casillas **cómo gana dinero un negocio**, **P/S**, **EBITDA** (W01-08 ya lo usa). Alain a cámara; la marca solo nombrada.
+- **No hacer:** «cómo gana Netflix» sin paradoja (380), McDonald's inmobiliaria (saturado: 3 canales más esta noche).
+- **¿Probado?** Marvel 1.628 · GTA VI 1.310 · Vengadores 499 (corto).
 
-## 3 · Mismo dinero, dos personas, N años después · SE MANTIENE (H96; vivienda, fondos y tipos)
+## 3 · La misma casa, dos personas o dos años · SUBE · **B** (H96; vivienda y tipos)
 
-- **Mecanismo:** nuestro mecanismo 4 con la cifra en el título; una sola decisión distinta. El que mira elige bando antes del final.
-- **Evidencia:** The Revenue Flip 17 de 20 (28 dic) · The Spendulum [EBap3sEQayI](https://www.youtube.com/shorts/EBap3sEQayI) «Same Salary. Same Laziness. Opposite Results» r 52 (G:
-  dos oficinistas iguales; a uno le apuntan al plan por defecto: 37 % → 86 %) · ArkiveStories [lRZX9jNf2Wk](https://www.youtube.com/shorts/lRZX9jNf2Wk) lotería contra fondo, 30 años, r 177 (G:
-  casi acierta por un número; cierre «LEFT o RIGHT») · Max Finance [KBXdEAu0IW4](https://www.youtube.com/shorts/KBXdEAu0IW4) la apuesta de Buffett contra los fondos de gestión, r 64 (G) ·
-  DAILY Unfolded [LUkBMelRS7k](https://www.youtube.com/shorts/LUkBMelRS7k) «Same House. $1,100 More Every Month» r 250.
-- **En ALIGN:** **fondos** («dos amigos, el mismo dinero; uno paga un 2 % al gestor»: el que mira apuesta quién gana), **vivienda**, **tipos** (la misma casa
-  en 2021 y hoy). Pantalla partida; nunca «compra el índice».
-- **¿Probado?** Ana y Pablo 1.209 · dos hermanas 1.242 · gimnasio 1.409.
+- **Mecanismo:** una sola decisión distinta (comprar o alquilar, firmar en 2016 o hoy) y el que mira elige bando antes de la cifra final.
+- **Evidencia (6 canales, 4 diminutos que pasan de 1.000):** Behind the Deal [2Li1RKgJbUw](https://www.youtube.com/shorts/2Li1RKgJbUw) «Same House, but $800 a Month More» r 228 (G) ·
+  La Cuenta Real [F9N2gVUbCCM](https://www.youtube.com/shorts/F9N2gVUbCCM) «Un 1 % lo cambia todo» r 203 (G; cierra con «¿Tú qué harías?») · La Cuenta Clara
+  [08Q-kM0pCE8](https://www.youtube.com/shorts/08Q-kM0pCE8) «el número que decide: 0,73 %» r 155 (G) · jack robny [Kf6wzXuTr4E](https://www.youtube.com/shorts/Kf6wzXuTr4E) r 507 (G) ·
+  itssimplyfinance [wbbPBkysZr8](https://www.youtube.com/shorts/wbbPBkysZr8) 33,6 mil (G; «guárdalo y mándaselo a tu pareja») · The Spendulum «Same Salary» (29 dic).
+- **Ojo:** los 4 diminutos son contadores sin persona y se quedan en ~1.000-1.200: el tema basta para el suelo, **la persona es lo que sube el techo**.
+- **En ALIGN:** **vivienda** y **tipos**: «Dos amigos, la misma casa, firmada con cinco años de diferencia. ¿Cuánto más paga el segundo?» Mesa del despacho de Alain con
+  dos llaves iguales. Algo que hacer hoy: un número para tu caso.
+- **¿Probado?** Ana y Pablo 1.209 · dos hermanas 1.242 · gimnasio 1.409. W53-10 (comprar o alquilar) está parado: sirve el tema, no la forma.
 
-## 4 · El negocio que gana si no usas lo que pagas · NUEVO
+## 4 · Una cifra en la mano y tres caminos · NUEVO · **B** (casillas ETF y P/S)
 
-- **Mecanismo:** el que mira se descubre **dentro** del modelo de negocio (es el socio que paga y no va, el que cree que gana al buffet). Ironía que
-  se reconoce y se manda a quien está en el mismo caso.
-- **Evidencia (4 cuentas, 3 vistas por Gemini):** Vault Stake [CjtqnhGKff4](https://www.youtube.com/shorts/CjtqnhGKff4) **r 1.178** (5 suscriptores, 5,9 mil: el dueño sella 400 pases para
-  40 plazas; en el s 37 el gimnasio está vacío y vende 100 más) · It's A Trap [ueqyQDjB09c](https://www.youtube.com/shorts/ueqyQDjB09c) buffet **r 820** (Gus come su quinto plato de carne;
-  la balanza patatas/carne) · Cómo Ganan Dinero [K6pOutTkDf4](https://www.youtube.com/shorts/K6pOutTkDf4) «¿Pagarías por usar Instagram?» r 161 · Max Finance «This gym makes more money if
-  you DON'T go» 4,1 mil · Outlastted buffet libre 105 mil (28 dic).
-- **Gancho 0–3 s:** el contador absurdo en grande: «400 socios. 40 máquinas.»
-- **En ALIGN:** casilla **cómo gana dinero un negocio** (gimnasio, suscripciones) y **P/S**; el que mira calcula cuántos van de verdad; el giro: «tú eres
-  uno de los 360». 25–30 s, contador de socios contra el de máquinas (técnica 40).
-- **¿Probado?** No. Pariente: el caso del gimnasio de «dos personas» (1.409).
+- **Mecanismo:** el que mira tiene el dinero («1.000 €») y elige antes de saber; la explicación llega como **un objeto que se mueve** (la cesta pierde una fruta y
+  sigue llena) o **un ratio convertido en tiempo** («cuesta 94 años de sus ventas»). Se guarda porque contesta una duda propia.
+- **Evidencia (3 canales):** Adulto En Apuros [Ijko1zLsFdA](https://www.youtube.com/shorts/Ijko1zLsFdA) «¿1.000 € en oro, acciones o un ETF?» **r 238** (G; canal 8 de 9; cierra con
+  «guárdalo y sígueme») · Explained By Sam [B_06Rj8XYCI](https://www.youtube.com/shorts/B_06Rj8XYCI) «94 años de ventas» **r 298** (G; torre de dinero en el s 31) · La Cuenta Real (#3).
+  **En contra:** closinglesson [Mz0NdbT7Uws](https://www.youtube.com/shorts/Mz0NdbT7Uws) «P/E con una panadería» r 73, canal 7 de 20 (G): la analogía sin elección se queda corta.
+- **En ALIGN:** **ETF**: Alain con 1.000 € y tres objetos en la mesa; una fruta se pudre y la cesta sigue llena. **P/S**: «¿pagarías 94 años de lo que vende esta tienda?», cajas que
+  se apilan año tras año en el despacho. Es nuestro mecanismo 2 de `ERRORES.md`.
+- **¿Probado?** No (W53-11 frutero y W52-06 panaderías, parados, eran la versión sin elección).
 
-## 5 · Psicología del dinero: un experimento con una persona y una cifra ridícula · NUEVO (H102)
+## 5 · Psicología del dinero: un experimento con una persona · SE MANTIENE · **B** (H102)
 
-- **Mecanismo:** lo más seco (economía conductual) contado como **lo que hizo una persona en un experimento real**; el que mira apuesta qué pasó y
-  se equivoca (mecanismo 2), y se siente absuelto («no eres vago: es el diseño»).
-- **Evidencia:** The Spendulum (29 suscriptores, **18 de 19 ≥1.000**): «This Tiny Fine Made Parents Twice as Late» **23,3 mil**, «She Said No to
-  Free Money» 9 mil, «She Wouldn't Sell a Free Mug» 4,7 mil, «Same Salary. Same Laziness» (G, arriba). Su único fallo es el consejo sin persona (583).
-- **Gancho 0–3 s:** «Una guardería puso una multa por llegar tarde. Los padres llegaron el doble de tarde.»
-- **En ALIGN:** casilla **fondos/jubilación** (el plan por defecto: 37 % → 86 %, Madrian y Shea 2001) e **interés compuesto**; Alain cuenta el experimento y
-  pregunta «¿qué crees que pasó?». Fuente académica con fecha.
-- **¿Probado?** No.
+- **Evidencia:** The Spendulum (29 subs) 18 de 19 ≥1.000 («This Tiny Fine Made Parents Twice as Late» 23,3 mil) · O'Leary [JOCFmEDy1wo](https://www.youtube.com/shorts/JOCFmEDy1wo) r 831.
+- **En ALIGN:** **fondos/jubilación** (el plan por defecto: 37 % → 86 %, Madrian y Shea 2001) e **interés compuesto**. **¿Probado?** No.
 
-## 6 · La trampa de la cuota baja · SE MANTIENE
+## 6 · Comedia animada con diálogo y un remate · NUEVO · **H** (el humor dentro de la historia; Andrés, 29 dic, punto 8)
 
-- **Mecanismo:** el personaje celebra una cuota pequeña y el total la rompe (mecanismo 2).
-- **Evidencia:** Bidless [Cn08yVPSiGM](https://www.youtube.com/shorts/Cn08yVPSiGM) r 342 · The Revenue Flip [Bm-mx03kJCI](https://www.youtube.com/shorts/Bm-mx03kJCI) r 88 · WealthWise
-  [_wRWnJkhJ3c](https://www.youtube.com/shorts/_wRWnJkhJ3c) r 109 · esta noche, tres canales de la India con «Lower EMI can cost you lakhs» (r 5–61): la trampa de la cuota es universal.
-- **En ALIGN:** **tipos de interés**: «¿pagarías 480 $ al mes por este coche?» → el total. **¿Probado?** Pariente: W52-08 1.464.
+- **Mecanismo:** dos personas hablan, una pide o presume de dinero, y el remate (una frase o un objeto que aparece) da la vuelta al estatus. Se entiende sin conocer a nadie.
+- **Evidencia (5 canales):** Wryline [VUoUfvC6E24](https://www.youtube.com/shorts/VUoUfvC6E24) pedida de mano sin casa ni BMW → aparecen la villa y los Ferraris (s 16), **canal 20 de 20,
+  mediana 11 mil** (G) · Animora [btRqQBesg-E](https://www.youtube.com/shorts/btRqQBesg-E) «cómo decide la empresa cuando pides un aumento» 39 mil, canal 15 de 20 (G) · StickMotion
+  [Fg4duNejnB4](https://www.youtube.com/shorts/Fg4duNejnB4) el sueldo como manivela **568 mil, r 1.514** en 15 s (G) · Typical Humans 17 de 20 («When your boss…») · Fun Stick Figure
+  Conversations 15 de 20 («Why is the bonus two pizzas?»). **En contra:** Gramps Walt [DAYpwHPN4pg](https://www.youtube.com/shorts/DAYpwHPN4pg) r 334 pero canal 3 de 14: un acierto suelto.
+- **En ALIGN:** no como formato aparte (la comedia suelta está bloqueada): **una escena de diálogo con remate dentro de cada parte** (el primo que pide, la pareja que pregunta) y
+  **un giro de estatus con objetos** (las escrituras que salen del cajón). «La reunión que no ves» (Animora) sirve para una serie: el banco decide tu hipoteca y Alain está dentro.
+- **¿Probado?** No como tal.
 
-## 7 · Familia y dinero con la cifra dentro del chiste («Cuando…») · SUBE (H99)
+## 7 · «¿Por qué X está tan caro?» · SE MANTIENE · **B** (H98)
 
-- **Mecanismo:** una escena que todos vivieron, en 10–20 s, con una cifra que se mueve dentro del chiste.
-- **Evidencia:** LinesDoodlelab **19 de 20** (mediana 3,1 mil); [pMSZDr-DXpk](https://www.youtube.com/shorts/pMSZDr-DXpk) «¿Me das veinte?» y el padre baja a 15, 10, 5 (G, 13 s) ·
-  La Abuela Valentina [QhFyEV9lRr0](https://www.youtube.com/shorts/QhFyEV9lRr0) «te llevo a un sitio caro» = la gasolinera, 14 mil (G) · Little matchstick man
-  [yJQAhAe1TcE](https://www.youtube.com/shorts/yJQAhAe1TcE) entrevista de trabajo demasiado honesta, **2,56 M** (G: contesta siempre «por el dinero») · ChileClips «si te mandaron esto, me debes dinero» 66 mil.
-- **En ALIGN:** 15–20 s, alguien creado para la historia; el que mira reconoce a su padre o a su pareja. Nunca reírse de quien tiene poco.
-- **¿Probado?** Mecanismo: la que organiza 1.853.
+- **Evidencia (6 cuentas):** ChipiComics [rILUebtK8I0](https://www.youtube.com/shorts/rILUebtK8I0) 476 mil · Outlastted [tr4cpEqlT18](https://www.youtube.com/shorts/tr4cpEqlT18) 22,4 mil · Lengosteeno 16 de 20.
+- **En ALIGN:** casilla **inflación**: la misma compra de 2019 y la de hoy con alguien creado. **¿Probado?** No.
 
-## 8 · La misión con HUD de videojuego · BAJA (H93)
+## 8 · El negocio que gana si no usas lo que pagas · SE MANTIENE · **B**
 
-- **Evidencia (8 cuentas):** Stick POV [L5jcEuKlKHk](https://www.youtube.com/shorts/L5jcEuKlKHk) 33,6 mil · Tu Mamá Ya Sabe [yMKaF8jSmE8](https://www.youtube.com/shorts/yMKaF8jSmE8) 1,63 M. Sin fichas nuevas esta noche.
-- **En ALIGN:** «Sobrevive a enero» hasta el 12 ene; estilo `rpg`. **¿Probado?** No.
+- **Evidencia (4 cuentas):** Vault Stake [CjtqnhGKff4](https://www.youtube.com/shorts/CjtqnhGKff4) r 1.178 · It's A Trap [ueqyQDjB09c](https://www.youtube.com/shorts/ueqyQDjB09c) r 820 · Max Finance 4,1 mil.
+- **En ALIGN:** **cómo gana dinero un negocio** y **P/S**: «tú eres uno de los 360 que pagan y no van». **¿Probado?** No.
 
-## 9 · «¿Y si…?» y «en este pueblo…» (H91)
+## 9 · La frase-regla corta que te contradice · NUEVO · **B** (casilla patrimonio)
 
-- **Evidencia (43 cuentas):** Osadaron [fX5hV37wGE4](https://www.youtube.com/shorts/fX5hV37wGE4) 2,3 M · Pixel Lockdown [-oUxIq28K78](https://www.youtube.com/shorts/-oUxIq28K78) «en este pueblo
-  todos huelen» porque la ducha cuesta 1 M, 6,2 mil (G).
-- **En ALIGN:** «en este pueblo el agua caliente cuesta un sueldo» → inflación. **¿Probado?** W52-05 1.403.
+- **Mecanismo:** una regla de 4–7 palabras que choca con lo que crees («los ricos no hablan de dinero») y una razón. Se manda a quien la necesita.
+- **Evidencia (2 canales):** The Money Tapes [0ysPaxg8qGg](https://www.youtube.com/shorts/0ysPaxg8qGg) 17,4 mil (G); su «Never tell them what you made before» **215 mil**; **18 de 20**, siempre 30–41 s ·
+  itssimplyfinance «Never Buy Your First Home Together» 33,6 mil (G).
+- **En ALIGN:** básico con Alain que enlaza con la historia: «Nunca digas cuánto heredaste» (casilla **protección y patrimonio**), con la mesa de La herencia y algo para hacer hoy.
+  Riesgo: sin persona se parece a los consejos que fallan; **la regla tiene que salir de la historia**. **¿Probado?** No.
 
-## 10 · «Explicado como si tuvieras 2 años»: la promesa de simplicidad · NUEVO (vigilar)
+## 10 · La trampa de la cuota baja · SE MANTIENE · **B** (tipos)
 
-- **Mecanismo:** quita el miedo al tema seco en el título; un calendario o una cesta que se llena paso a paso.
-- **Evidencia (1 vídeo grande, 1 cuenta):** El Arte Del Dinero [wERksc2RM2o](https://www.youtube.com/shorts/wERksc2RM2o) «Cómo invertir en bolsa explicado como si tuvieras 2 años»
-  **114 mil (r 18)** (G: 2,1 s por plano, calendario 12/12; cierre de ebook, que no aplica). Aún un solo vídeo: no basta para encargar solo con esto.
-- **En ALIGN:** ETF o fondos como cesta de fruta que se llena mes a mes, **solo si** lleva elección («¿qué fruta habrías cogido?»). **¿Probado?** No.
+- **Evidencia:** Bidless [Cn08yVPSiGM](https://www.youtube.com/shorts/Cn08yVPSiGM) r 342 · The Revenue Flip r 88 · tres canales de la India («Lower EMI»). **¿Probado?** Pariente: W52-08 1.464.
 
 ---
 
 ## Saturado en nuestro perfil o fuera (no hacer)
 
-- **Definiciones** («qué es el Ibex 35», «What Is Business?»): 229–936 fuera; bloqueado en casa. Siempre como pregunta (#2) o dos personas (#3).
-- **Consejos sin persona y «gana dinero con IA»** (Max Finance 49–468; The Spendulum 583).
-- **«How [marca] actually makes money» sin paradoja** (Netflix 380, Google 282), McDonald's inmobiliaria y la impresora.
-- **Un solo país** (Hacienda, leyes de Colombia, jitomate, viviendas en España, el RBI de la India): bloqueado en casa.
-- **Series numeradas «Ep 1, Ep 2…»** sin conflicto en la primera frase (ArkiveStories 33–148).
-- **CTA genérico de envío**: 0 compartidos desde el 23 dic. El compartido sale del título (#7), del dato para contar (#1) o de verse dentro (#4).
+- **Numerar partes sin situación tuya** («MrBeast… Part 1», 0 de 20) y **compilaciones** de la serie (365 frente a 109 mil).
+- **Definiciones y analogías sin nadie que elija** (P/E con panadería, 134 de mediana; «What Is an ETF?» con 31–75 vistas en 5 canales esta noche).
+- **Contadores y gráficas sin persona** (los de vivienda se quedan en ~1.000) y **listas de «5 ETF que pagan»** (recomendación de producto: prohibido).
+- **McDonald's inmobiliaria**, «How [marca] makes money» sin paradoja, consejos sin persona, «gana dinero con IA», un solo país.
+- **CTA genérico de envío** (0 compartidos desde el 23 dic). El que sí aparece fuera lleva destinatario y razón: «mándaselo a tu pareja» (vivienda).
