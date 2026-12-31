@@ -1,6 +1,8 @@
-# Parrilla de temas · mié 30 dic 2026 (Director de temas)
+# Parrilla de temas · jue 31 dic 2026 (Director de temas)
 
-Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema. **La Semana escribe hoy y el domingo a las 11:00 con lo que hay aquí.**
+Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema. **La Semana escribe el domingo 3 a las 11:00 con lo que hay aquí** (el miércoles 30 no cogió ninguna pareja: todas siguen libres).
+
+*31 dic (AHORRO): 9 encargos libres, ninguno tomado; no se rehace. Solo se actualiza la actualidad (vetas A y B) y no hay huecos que rellenar.*
 
 *Formato del 29 dic (`GUIA.md`, «La idea de la cuenta»): parejas de historia en 3 partes + su básico, y básicos sueltos en reserva. Ya escritas: «La herencia» (W01-01 a W01-04) y
 «La cafetería por un euro» (W01-05 a W01-08, básico de EBITDA). Las tres parejas de abajo son **situaciones, no conceptos** (buzón del 29 dic, punto 7): tú estás en el lío y
@@ -9,7 +11,7 @@ Todo en dólares o euros; las cifras de las historias son inventadas y se marcan
 
 **Casillas de Alain que cubren los básicos de hoy:** vivienda (E-49), bonos (E-50), protección y gestión patrimonial (E-51), ETF (E-52), PER (E-53), tipos (E-39): **6 de 9 encargos salen de
 una casilla pendiente.** **Reparto (9):** inversión 6 (E-49, 50, 51, 52, 53, 43), macro 2 (E-39, E-45), vida con dinero 1 (E-37; E-49 y E-50 también lo son por su historia).
-**Actualidad de hoy (30 dic), floja:** veta A sin nada que todo el mundo comente con lado de dinero neutro; veta B, semana de cierre de año con poco volumen y sin cierre de 2026
+**Actualidad de hoy (31 dic):** veta A, nada que todo el mundo comente con un lado de dinero neutro (los balances del año son listas, no situaciones). Veta B: el S&P 500 cierra 2026 con ≈ **+8,4 %**, su cuarto año seguido de subidas, y **7 de sus 11 sectores le ganan al índice** (energía, salud y consumo básico delante; las grandes tecnológicas pierden protagonismo) ([XTB, 29 dic](https://www.xtb.com/lat/analisis-y-noticias/analisis-de-mercado/el-s-p-500-apunta-a-su-racha-de-alzas-anuales-mas-larga-desde-2007)): **refuerza E-43** (abajo). El oro, tras su mejor año desde 1979 en 2025, cerraría 2026 lejos de sus récords de principios de año ([El Español, 29 dic](https://www.elespanol.com/invertia/mercados/materias-primas/20261229/ano-oro-perdio-brillo-metal-precioso-no-cumple-expectativas-cae/1003744505479_0.html)), pero las cifras de cierre no se han podido comprobar (fuentes contradictorias, páginas de Bloomberg Línea y El Espectador bloqueadas desde la nube) y oro es asunto parado (W52-04): no se encarga. **Actualidad de ayer (30 dic), floja:** veta A sin nada que todo el mundo comente con lado de dinero neutro; veta B, semana de cierre de año con poco volumen y sin cierre de 2026
 publicado todavía. No se rellena con temas flojos. Los que caducan (aranceles, Netflix, Super Bowl) pasan al banco con su fecha (`TEMAS.md`, T-49 a T-53).
 
 ## Parejas (3)
@@ -119,7 +121,7 @@ publicado todavía. No se rellena con temas flojos. Los que caducan (aranceles, 
 - **E-43 · De cada 100 dólares que metes en un fondo del S&P 500, ¿cuántos van a solo 10 empresas? (qué hay dentro de un fondo)** · `P1` · inversión: sí · caduca: no · candidato para Alain · **casilla fondos por dentro** · nuevo el 28 dic
   - **Por qué ahora:** la concentración de los índices en las grandes tecnológicas es uno de los temas del balance de
     2026 ([Motley Fool, 13 oct 2026](https://www.fool.com/investing/2026/10/13/tech-stocks-are-crushing-the-market-adding-risk/)):
-    «compré 500 empresas» no significa lo que la gente cree.
+    «compré 500 empresas» no significa lo que la gente cree. **31 dic:** en 2026 el índice sube ≈ 8,4 % y 7 de sus 11 sectores le ganan, con las grandes tecnológicas por detrás ([XTB, 29 dic](https://www.xtb.com/lat/analisis-y-noticias/analisis-de-mercado/el-s-p-500-apunta-a-su-racha-de-alzas-anuales-mas-larga-desde-2007)): el año en que las 10 grandes no tiraron del carro es el mejor momento para preguntar cuánto pesan. El guion comprueba el cierre oficial.
   - **Puente al dinero:** un fondo indexado no reparte tu dinero a partes iguales: lo reparte según lo que vale cada
     empresa. Saber qué hay dentro de la caja es saber de qué depende tu dinero.
   - **Dato:** las 10 mayores pesan ≈ **36–37 %** del índice (36,00 % según las posiciones de un fondo que lo copia al
