@@ -47,7 +47,7 @@ ramas (2A/2B, «final 2 de 4»: 14 y 43 vistas).
 - **Evidencia (11 canales):** Elección Maldita [HnxmkdzCzLE](https://www.youtube.com/shorts/HnxmkdzCzLE) 109 mil (G) · ¿Qué Harías? [U-BiUIxmb3s](https://www.youtube.com/shorts/U-BiUIxmb3s)
   59 mil (G) · Videos En Español [riqAavmhZJo](https://www.youtube.com/shorts/riqAavmhZJo) 262 mil (G) · **Kamal Banna Ji [xqqh-ggu49E](https://www.youtube.com/shorts/xqqh-ggu49E) «Lockdown Part 1 \| A or B» 6,0 mil, r 122 (G, hoy)** ·
   **Bonk a Balloon [LAfdqxBwYKo](https://www.youtube.com/shorts/LAfdqxBwYKo) mensaje a las 2:07 + 40.000 $ ya pagados, r 22 (G, hoy)** · **Narraith [9EOabwC_uBw](https://www.youtube.com/shorts/9EOabwC_uBw) parte 3 que abre con los comentarios que votaron A (G, hoy)** ·
-  **Stick Stories [DF_0HoIF4Vc](https://www.youtube.com/shorts/DF_0HoIF4Vc) 2,2 mil, canal 12 de 12 (G, hoy)** · El último y me voy, PlotPop, Bellwether, El Pequeño Pepito (30 dic).
+  **Stick Stories [DF_0HoIF4Vc](https://www.youtube.com/shorts/DF_0HoIF4Vc) 2,2 mil, canal 12 de 12 (G, hoy)** · El último y me voy, PlotPop, Bellwether, El Pequeño Pepito (30 dic) · **tarde 31 dic:** Buck E. Explains [TWZHjEtSYZY](https://www.youtube.com/shorts/TWZHjEtSYZY) «The Inheritance, Part 1» r 71 (G; corta con un segundo sobre del notario) · ¿Qué harías tú? [JI4eLMeLv8I](https://www.youtube.com/shorts/JI4eLMeLv8I) boleto de 5 M, español (G; las pistas son personas que entran).
 - **Cuánta gente vuelve (ya son 4 series):** Lockdown 6,0 mil → **parte 2 1,6 mil (27 %)** → partes 3, 4 y 5 **estables en ~1.300** · Elección Maldita 10 % · El ojeador ~19 % · Ascensor 11 % (en dos ramas).
   **Lectura:** la parte 1 trae a los nuevos; desde la 2 queda un suelo fiel que no cae. En YouTube cada parte se reparte también como Short nuevo (30 dic, tarde): la vuelta se mide en Instagram.
 - **Pistas que funcionan:** **el dinero ya pagado** que hace caro echarse atrás (40.000 $ de la boda); **un mensaje del móvil que contradice lo que dice alguien en la habitación** (Lockdown, s 112);
@@ -111,7 +111,7 @@ ramas (2A/2B, «final 2 de 4»: 14 y 43 vistas).
 
 - **Mecanismo:** primero la oferta («24 horas en prisión por un millón»), y a los 6 s «suena fácil… pero hay una condición»; o la oferta que **sube a la vista** mientras dudas (171 $ → 10.000 $). Cada subida es un gancho nuevo.
 - **Evidencia (4 canales):** Beyond the Choice [2H4fRekQTGg](https://www.youtube.com/shorts/2H4fRekQTGg) r 73, canal 12 de 18 (G) · Outdoor Kyle [EygBmzJXCKo](https://www.youtube.com/shorts/EygBmzJXCKo) «Millionaire Problems Pt. 8» r 81, canal 10 de 20 (G) ·
-  Theo & Bloop [yY9X2Pwi4Vs](https://www.youtube.com/shorts/yY9X2Pwi4Vs) 100.000 $ y una cuenta atrás (G) · Última Decisión `cV-Au9zpAYA` (1 M → 5 M → 10 M, 30 dic, G).
+  Theo & Bloop [yY9X2Pwi4Vs](https://www.youtube.com/shorts/yY9X2Pwi4Vs) 100.000 $ y una cuenta atrás (G) · Última Decisión `cV-Au9zpAYA` (1 M → 5 M → 10 M, 30 dic, G) · **tarde 31 dic:** stickman stories [oc7n8llYmdE](https://www.youtube.com/shorts/oc7n8llYmdE) «¿Olvidarías a alguien por 50 M$?» **r 675** (G): la oferta y «las puertas se cierran en 00:35» fijas arriba todo el vídeo.
 - **En ALIGN:** ya es nuestro tramo 0–6 s («Heredas… con una condición»): confirma el orden. Lo nuevo: **en la parte 2, la oferta sube** (te ofrecen comprar tu parte: 1.000, 5.000, 20.000…).
 - **¿Probado?** El orden sí (W01-01). La subida, no.
 

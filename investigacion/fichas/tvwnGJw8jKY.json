@@ -1,0 +1,151 @@
+{
+ "id": "tvwnGJw8jKY",
+ "url": "https://www.youtube.com/shorts/tvwnGJw8jKY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Same $100,000, Five Houses: The BRRRR Method Explained #foryou #shorts #2danimation",
+ "canal": "Finance With Mr. J",
+ "vistas": 5858,
+ "ratio": 7.9,
+ "duracion_s": 74.5,
+ "formato": "motion sin cara",
+ "nicho": "Bienes raíces / Inversión inmobiliaria (Estrategia BRRRR)",
+ "hook": {
+  "texto_y_visual_0_3s": "Banner superior con 'SAME $100,000 / FIVE HOUSES', bloque brillante de $100K flotando y presentador animado señalando una casa ruinosa.",
+  "tecnica": "Paradoja de recursos (multiplicación aparente de capital) combinada con promesa de loop financiero.",
+  "por_que_engancha": "Rompe la creencia común de que para comprar 5 casas necesitas el quíntuple de capital; promete revelar un truco del sistema."
+ },
+ "segundo_gancho": "La transformación mágica instantánea de la casa de madera rota a reformada mientras el fardo de 100K vuelve flotando a la mano.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Presentación del fardo de $100K, compra y reforma instantánea de la casa, y el dinero regresando intacto.",
+   "tecnica_visual": "Animación de partículas de polvo, destello de iluminación de ventana y trayectoria en parábola del bloque de dinero."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 11,
+   "que_se_ve": "Aparición de las 5 casitas amarillas formando el acrónimo B-R-R-R-R sobre el tejado.",
+   "tecnica_visual": "Staggered pop-in de iconos vectoriales con tipografía en bloque centrada."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 16,
+   "que_se_ve": "Paso 'BUY': Jake encuentra la casa más ruinosa en venta por $70,000.",
+   "tecnica_visual": "Personaje entra por deslizamiento lateral, etiqueta de precio en caja roja con shake leve."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 21,
+   "que_se_ve": "Paso 'RENOVATE': Casco de obra, martillazos animados, humo y cambio estético a casa pintada; suma a $100k.",
+   "tecnica_visual": "Morphing de sprites y contador incremental de 'ALL IN: $100,000'."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 26,
+   "que_se_ve": "Paso 'RENT': Nueva inquilina llega a la puerta, monedas de dólar suben hacia el tejado simulando flujo de caja.",
+   "tecnica_visual": "Floating emitter de partículas de monedas verdes con física de flotación constante."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 36,
+   "que_se_ve": "Paso 'REFINANCE': Tasación sube a $130k, aparece banco clásico, barra de porcentaje avanza al 75% y devuelve $97,500 en efectivo.",
+   "tecnica_visual": "ProgressBar animada (0% a 75%), número rodante en ticker monetario y rebote de recompensa triunfal."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 45,
+   "que_se_ve": "Paso 'REPEAT': Se aleja el encuadre y el dinero salta de casa en casa por una ladera hasta completar 5 casas.",
+   "tecnica_visual": "Animación de recorrido spline con líneas punteadas y duplicación secuencial de assets."
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 53,
+   "que_se_ve": "Giro de advertencia: 'The part most videos skip'. Cielo tormentoso con lluvia, tasación baja a $110k y dinero atrapado tras rejas en la casa.",
+   "tecnica_visual": "Cambio de paleta de color a tonos fríos/lluvia, barras carcelarias deslizándose sobre el dinero."
+  },
+  {
+   "desde_s": 53,
+   "hasta_s": 60,
+   "que_se_ve": "5 casas con letreros rojos parpadeantes de 'LOAN'; advertencia de 5 deudas y 5 problemas si el alquiler cae.",
+   "tecnica_visual": "Overlays de alerta roja, nubes de tormenta y temblor visual (camera shake leve)."
+  },
+  {
+   "desde_s": 60,
+   "hasta_s": 64,
+   "que_se_ve": "El presentador resume la regla de oro: ganas comprando barato, no refinanciando.",
+   "tecnica_visual": "Caja de texto que cambia de estado 'Win when you refinance' tachado a 'Win when you buy right'."
+  },
+  {
+   "desde_s": 64,
+   "hasta_s": 74.5,
+   "que_se_ve": "Ficha resumen tipo tarjeta vertical con las 5 letras iluminándose en cascada, badge 'SAVE THIS' y despedida.",
+   "tecnica_visual": "Slide-in de tarjeta blanca UI limpia, iluminación secuencial sincronizada con la voz y botón CTA palpitante."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 13,
+  "segundos_por_plano_medio": 5.7,
+  "comentario": "Ritmo sostenido y pedagógico, sin cortes epilépticos pero con micro-animaciones continuas cada 1.5 segundos para evitar el aburrimiento."
+ },
+ "momento_wow": {
+  "segundo": 45,
+  "que_pasa": "Giro narrativo y estético inesperado: el fondo nocturno apacible se vuelve una tormenta con lluvia torrencial y el dinero queda encerrado tras barrotes de celda."
+ },
+ "cierre": {
+  "tipo": "Tarjeta resumen visual + CTA de guardar/seguir",
+  "hace_bucle": false,
+  "cta": "Save this and follow Finance with Mr J"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica ultra-bold y condensada tipo Montserrat/Bebas Neue en titulares, limpia y de alta legibilidad.",
+  "animacion": "Resaltado de palabras activas estilo karaoke en subtítulos inferiores; badges con escala de rebote elástico (spring).",
+  "subtitulos": "Subtítulos centrados en tercio inferior, texto blanco con palabra activa en amarillo mostaza."
+ },
+ "color_y_luz": "Fondo azul noche profundo (#181E38) que hace destacar elementos clave en amarillo brillante (#FFD043), naranja de alerta (#FF5733) y blancos puros.",
+ "camara_y_transiciones": [
+  "Zoom out progresivo para revelar la colina con las múltiples propiedades.",
+  "Wipe vertical rápido para limpiar la escena hacia la tormenta.",
+  "Transición suave de cámara centrada manteniendo la casa en el punto de foco."
+ ],
+ "efectos": [
+  "Generador de partículas para lluvia constante y humo de renovación.",
+  "Efecto de brillo (glow) en las ventanas y en el fardo de billetes.",
+  "Micro-shakes para impactos y caídas de números."
+ ],
+ "graficos_y_datos": "Indicadores flotantes estilo pill box con etiquetas financieras precisas ($70,000, $30,000, 75%, $97,500), tarjeta infográfica final estilo checklist.",
+ "sonido": {
+  "voz": "Voz masculina locutada con dicción impecable, ritmo didáctico, entusiasta pero profesional.",
+  "musica": "Pista lo-fi / beat acústico suave de fondo sin estorbar a las frecuencias vocales.",
+  "efectos_sonido": [
+   "Whoosh en apariciones de texto",
+   "Cash register / chaching al recibir dinero",
+   "Sonido de construcción / martillo al renovar",
+   "Trueno y lluvia en la sección de riesgo"
+  ],
+  "mezcla": "Voz en primer plano con compresión notable, música a -18dB y SFX sincronizados al milisegundo en picos de atención."
+ },
+ "que_lo_hace_premium": [
+  "Coherencia estilística total: estilo de ilustración 2D vectorial cartoon propio y consistente.",
+  "No oculta el riesgo: la honestidad intelectual genera muchísima mayor retención y credibilidad frente a gurús financieros.",
+  "Estructura narrativa en 3 actos: Promesa atractiva -> Mecánica paso a paso -> La trampa oculta/Advertencia.",
+  "Tarjeta resumen al final diseñada expresamente para forzar al usuario a darle a 'Guardar'."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición escalonada de las 5 letras BRRRR",
+   "como_hacerlo_en_codigo": "Mapear un array de 5 elementos. Para cada item calcular el retraso con `frame - index * 6`. Usar `spring({ frame: delayFrame, fps, config: { damping: 12, mass: 0.5 } })` para interpolar `scale` de 0 a 1 con rebote."
+  },
+  {
+   "tecnica": "Animación de trayectoria parabólica del dinero",
+   "como_hacerlo_en_codigo": "Interpolar `progress` de 0 a 1. Calcular `X = interpolate(progress, [0, 1], [origenX, destinoX])` y `Y = interpolate(progress, [0, 0.5, 1], [origenY, origenY - 180, destinoY], { easing: Easing.bezier(...) })`."
+  },
+  {
+   "tecnica": "Tarjeta checklist final con activación secuencial",
+   "como_hacerlo_en_codigo": "Un componente `<ChecklistCard>` donde cada fila evalúa si el `currentFrame >= startFrameDePaso`. Si es verdadero, aplica un fondo amarillo con transición de opacidad y dispara un audio SFX con `<Audio src={ding} />`."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato idéntico para explicar 'Cómo pagar tu hipoteca 10 años antes con amortizaciones estratégicas': mostrar la casa, el fardo de cuota mensual, y una gráfica decreciente de intereses pagados al banco versus capital propio."
+}

@@ -1,0 +1,135 @@
+{
+ "id": "P0qUMxJPEqE",
+ "url": "https://www.youtube.com/shorts/P0qUMxJPEqE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Why is the Costco hot dog STILL $1.50? 🌭 #shorts",
+ "canal": "Whyllet",
+ "vistas": 1462,
+ "ratio": 60.9,
+ "duracion_s": 79.97,
+ "formato": "motion sin cara",
+ "nicho": "Estrategia empresarial / Negocios / Finanzas de consumo",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje animado estilo Paper Mario pagando $1.50 por un hot dog y soda en el año 2026 frente a un mostrador.",
+  "tecnica": "Anacronismo / Paradoja de precios con anclaje visual inmediato",
+  "por_que_engancha": "Genera curiosidad instantánea al contrastar la inflación actual con un precio congelado desde hace décadas."
+ },
+ "segundo_gancho": "A los 7s compara el precio con 1985 mostrando la gasolina a $1.20 y lanza la pregunta retórica: ¿Cómo no es esto una estafa?",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6.8,
+   "que_se_ve": "Cliente comprando combo hot dog en Curio Club por $1.50 en 2026.",
+   "tecnica_visual": "Personajes planos 2D recortados en entorno 3D con cámara frontal y zooms rápidos."
+  },
+  {
+   "desde_s": 6.8,
+   "hasta_s": 16.5,
+   "que_se_ve": "Transición rasgada a 1985 con puesto ambulante y letrero de gasolina a $1.20.",
+   "tecnica_visual": "Transición tipo papel rasgado (rip transition) y paneo vertical hacia el cartel."
+  },
+  {
+   "desde_s": 16.5,
+   "hasta_s": 21.5,
+   "que_se_ve": "Pescador en muelle usando un hot dog como cebo para pescar.",
+   "tecnica_visual": "Metáfora visual literal animada con keyframes de balanceo y agua 2.5D."
+  },
+  {
+   "desde_s": 21.5,
+   "hasta_s": 35.8,
+   "que_se_ve": "Ejecutivo entra a oficina de Jim Sinegal con gráfico de pérdidas; Jim amenaza cómicamente.",
+   "tecnica_visual": "Animación de personajes por capas, corte a primer plano dinámico y temblor cómico."
+  },
+  {
+   "desde_s": 35.8,
+   "hasta_s": 42.8,
+   "que_se_ve": "Fábrica de hot dogs de Costco con cinta transportadora y etiqueta de $1.50.",
+   "tecnica_visual": "Scroll horizontal de cinta transportadora en perspectiva isométrica."
+  },
+  {
+   "desde_s": 42.8,
+   "hasta_s": 57.5,
+   "que_se_ve": "Aparcamiento con contador subiendo a 245M; cliente saliendo con carrito lleno de kayak y TV.",
+   "tecnica_visual": "Contador numérico animado, vista cenital y tracking lateral del carrito."
+  },
+  {
+   "desde_s": 57.5,
+   "hasta_s": 106.8,
+   "que_se_ve": "Explicación en pizarra de Loss Leader con gráfico de barras que sube y cálculo de inflación.",
+   "tecnica_visual": "Animación de gráfico de barras sincronizado con SFX y sello animado 'SAFE'."
+  },
+  {
+   "desde_s": 107,
+   "hasta_s": 120,
+   "que_se_ve": "Cierre con llamada a la acción interactuando con botón de Like gigante en el parking.",
+   "tecnica_visual": "Meta-animación interactiva donde el personaje golpea la señal de Like y cae confeti."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 4.4,
+  "comentario": "Ritmo ágil y constante con cambios escénicos cada 3-5 segundos, apoyado en metáforas visuales literales que no dejan decaer la atención."
+ },
+ "momento_wow": {
+  "segundo": 54,
+  "que_pasa": "El cliente sale del club empujando un carrito cómicamente sobrecargado con un kayak y un televisor gigante tras comprar el hot dog."
+ },
+ "cierre": {
+  "tipo": "CTA interactivo animado + tease del próximo episodio",
+  "hace_bucle": false,
+  "cta": "Dar like (es gratis) y seguir a Curiotoons para ver el próximo video sobre muestras gratis."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica bold, redondeada, con borde negro grueso y sombra dura.",
+  "animacion": "Pop-in palabra por palabra con resaltado en amarillo y blanco.",
+  "subtitulos": "Subtítulos centrados en tercio inferior de alta legibilidad, sincronizados palabra por palabra."
+ },
+ "color_y_luz": "Paleta primaria viva inspirada en marcas de retail (rojo, amarillo, azul, blanco). Iluminación diurna plana sin sombras complejas.",
+ "camara_y_transiciones": [
+  "Transición rasgada dentada vertical (Paper tear)",
+  "Zooms rápidos hacia personajes clave",
+  "Paneos horizontales continuos siguiendo al personaje",
+  "Cortes directos de cambio de set"
+ ],
+ "efectos": [
+  "Borde blanco recortado estilo sticker/paper craft",
+  "Confeti de celebración en pantalla",
+  "Sellado con impacto físico y temblor",
+  "Partículas de brillo"
+ ],
+ "graficos_y_datos": "Pizarra escolar con gráfico de barras creciente, contador digital a 245,000,000 y etiquetas de precio tipográficas.",
+ "sonido": {
+  "voz": "Locución profesional masculina con tono narrativo intrigante, enérgico y cómico.",
+  "musica": "Pista jazz/swing instrumental desenfadada con contrabajo y vientos a bajo volumen.",
+  "efectos_sonido": [
+   "Chink de monedas",
+   "Whoosh de papel rasgado",
+   "Bloop de pesca",
+   "Golpe de sello",
+   "Campanilla de caja registradora"
+  ],
+  "mezcla": "Voz nítida y dominante, foley puntual muy presente en cada acción visual, música de fondo discreta."
+ },
+ "que_lo_hace_premium": [
+  "Dirección de arte unificada estilo 'Paper Mario' con estética de recorte artesanal",
+  "Sincronización impecable de animaciones con efectos de sonido puntuales",
+  "Traducción perfecta de conceptos económicos abstractos a gags visuales claros"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Estilo Sticker recortado 2.5D",
+   "como_hacerlo_en_codigo": "Crear un componente con drop-shadow pronunciada y border/outline blanco alrededor del SVG/PNG, aplicando rotaciones en eje Y con spring() de Remotion."
+  },
+  {
+   "tecnica": "Transición de papel rasgado (Torn Paper)",
+   "como_hacerlo_en_codigo": "Usar un SVG con borde dentado como clip-path animando la propiedad transform: translateY(-100%) a 0% interpolando frame con interpolate() y Easing.bezier."
+  },
+  {
+   "tecnica": "Contador numérico acelerado",
+   "como_hacerlo_en_codigo": "Interpolar del frame 0 al frame 30 con interpolate(frame, [0, 30], [0, 245000000]) aplicando Math.round y formateando con toLocaleString()."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar 'Cómo los bancos ganan con tu dinero gratis': mostrar un billete de $100 ingresado en cuenta que el banco 'pesca' y transforma en múltiples préstamos de hipotecas y coches usando la misma metáfora de recortables animados."
+}

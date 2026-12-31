@@ -1,0 +1,130 @@
+{
+ "id": "TWZHjEtSYZY",
+ "url": "https://www.youtube.com/shorts/TWZHjEtSYZY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Grandma Left $100,000 Each and One Catch. Who Wins? – The Inheritance, Part 1 #Shorts",
+ "canal": "Buck E. Explains",
+ "vistas": 1349,
+ "ratio": 71,
+ "duracion_s": 78.8,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Educación de inversión",
+ "hook": {
+  "texto_y_visual_0_3s": "Abogado mostrando un testamento con el texto '$100,000' mientras el narrador lanza una pregunta condicional intrigante sobre conservar el dinero 10 años.",
+  "tecnica": "Pregunta de desafío hipotético con cifra monetaria llamativa y dilema de retención temporal.",
+  "por_que_engancha": "Apela a la curiosidad y al sesgo de auto-evaluación financiera del espectador, planteando una competencia entre 3 perfiles con los que cualquiera se identifica."
+ },
+ "segundo_gancho": "La condición del testamento: quien conserve o multiplique más dinero en 10 años gana la casa entera de la abuela.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4.8,
+   "que_se_ve": "El abogado en su despacho sosteniendo el documento oficial y luego plano general con los tres nietos nerviosos/sorprendidos.",
+   "tecnica_visual": "Zoom out progresivo para revelar a los personajes participantes y cartelas con '$100,000'."
+  },
+  {
+   "desde_s": 4.8,
+   "hasta_s": 19.5,
+   "que_se_ve": "Presentación de los 3 herederos (Dre, Nina, Sam), el cuadro de la abuela fallecida y la revelación de la regla del concurso por la casa.",
+   "tecnica_visual": "Etiquetas flotantes con nombres, paneos laterales entre personajes y zooms dramáticos al abogado."
+  },
+  {
+   "desde_s": 19.5,
+   "hasta_s": 29.8,
+   "que_se_ve": "Dre compra una camioneta gigante de $62,000 y mete los restantes $38,000 a una acción especulativa recomendada por alguien del gimnasio.",
+   "tecnica_visual": "Entrada animada de vehículo en parallax 2D, desglose visual de precios arriba en pantalla y diálogo cómico."
+  },
+  {
+   "desde_s": 29.8,
+   "hasta_s": 38.9,
+   "que_se_ve": "Nina asustada en su casa por la noche; mete todo a una cuenta de ahorros que solo rinde centavos diarios.",
+   "tecnica_visual": "Cambio de paleta a noche/morado, contador flotante de ganancia ridícula (+ $1.10) y microexpresiones de sudor."
+  },
+  {
+   "desde_s": 38.9,
+   "hasta_s": 47.7,
+   "que_se_ve": "Sam invierte en un fondo indexado diversificado y desinstala la aplicación del broker para no mirarla.",
+   "tecnica_visual": "Texto explicativo '100s of companies', animación del icono de app borrada y regreso relajado a su trabajo."
+  },
+  {
+   "desde_s": 47.7,
+   "hasta_s": 61.8,
+   "que_se_ve": "Dre burlándose de Sam; 3 meses después su acción 'meme' se duplica a $76,000 bajo una lluvia de billetes.",
+   "tecnica_visual": "Lluvia de billetes vectoriales, conteo numérico de $38,000 a $76,000 con efecto de rebote elástico."
+  },
+  {
+   "desde_s": 61.8,
+   "hasta_s": 78.8,
+   "que_se_ve": "El abogado abre su caja fuerte en una noche lluviosa y saca un segundo sobre confidencial con la advertencia: 'Uno de ellos va a odiar esto'. Cliffhanger hacia la parte 2.",
+   "tecnica_visual": "Zoom in dramático hacia la nota secreta, ambientación de tormenta con relámpagos/lluvia y botón animado de suscripción."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 4.9,
+  "comentario": "Ritmo narrativo medido de fábula animada. No satura con cortes por segundo, sino que mantiene al espectador enganchado por la estructura de historia en 3 actos y la rivalidad entre arquetipos financieros."
+ },
+ "momento_wow": {
+  "segundo": 64.5,
+  "que_pasa": "El abogado saca un sobre misterioso de la caja fuerte con la frase 'Uno de ellos va a odiar esto', rompiendo la previsibilidad de la historia."
+ },
+ "cierre": {
+  "tipo": "Cliffhanger narrativo + llamada directa a suscribirse para la Parte 2",
+  "hace_bucle": false,
+  "cta": "Animación de botón 'Subscribe' con cursor haciendo clic y campana activada"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica ultra gruesa con borde negro sólido (estilo cómic/YouTube Shorts)",
+  "animacion": "Pop-in elástico palabra por palabra con resaltado en amarillo brillante",
+  "subtitulos": "Subtítulos centrados en la parte inferior/media con sincronización karaoke"
+ },
+ "color_y_luz": "Estética flat cartoon con paletas contrastadas por personaje: verde/madera en el despacho, exterior soleado y urbano para Dre, tono violeta melancólico para Nina y atmósfera cálida e iluminada para Sam.",
+ "camara_y_transiciones": [
+  "Cortes directos de escena",
+  "Zooms in lentos para aumentar tensión",
+  "Whip pan horizontal sutil",
+  "Zoom out para revelar el contexto de grupo"
+ ],
+ "efectos": [
+  "Lluvia animada en ventana",
+  "Partículas de billetes cayendo",
+  "Sombras planas 2D bajo personajes",
+  "Luz cálida de lámparas con máscara semitransparente"
+ ],
+ "graficos_y_datos": "Cartelas flotantes de dinero ($100,000, $62,000, $38,000 -> $76,000) con tipografía bold amarilla y cajas de texto que sintetizan conceptos financieros complejos (Index Fund, Savings Account).",
+ "sonido": {
+  "voz": "Voz masculina en inglés con tono didáctico, claro y teatral de cuentacuentos.",
+  "musica": "Banda sonora cinematográfica de misterio/fábula en pizzicato y piano, sutil por debajo de la voz.",
+  "efectos_sonido": [
+   "Lluvia constante de fondo",
+   "Frenazo y motor de coche",
+   "Monedas/caja registradora al ganar dinero",
+   "Clic de caja fuerte abriéndose",
+   "Risa de personaje"
+  ],
+  "mezcla": "Voz en primer plano con compresión pesada, efectos de sonido balanceados en momentos de remate y música de colchón sin competir."
+ },
+ "que_lo_hace_premium": [
+  "Personajes recurrentes consistentes con diseño visual propio y reconocible.",
+  "Estructura narrativa clásica de tres vías (el impulsivo, la conservadora miedosa, el inversor racional pasivo).",
+  "Ambientación inmersiva constante mediante la lluvia exterior y la iluminación de escena.",
+  "Cliffhanger psicológico de alto impacto que fuerza el visionado de la parte 2."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Lluvia de billetes cayendo con rotación y oscilación aleatoria",
+   "como_hacerlo_en_codigo": "Crear un array de N elementos con `useMemo`. Para cada uno, calcular `translateY` mapeando `frame` con `interpolate(frame, [start, start + duration], [-50, 1080])`, añadir `Math.sin(frame * freq + offset)` a `translateX` y un `rotate` continuo en CSS."
+  },
+  {
+   "tecnica": "Contador elástico de dinero que se duplica ($38,000 a $76,000)",
+   "como_hacerlo_en_codigo": "Usar `spring({ frame, fps, config: { damping: 12, mass: 0.5 } })` para interpolar el valor numérico, formatearlo con `Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' })` y aplicar escala `1 + sin(progress * PI) * 0.2` al contenedor."
+  },
+  {
+   "tecnica": "Aparición de cartela tipo sticker o badge con rebote elástico",
+   "como_hacerlo_en_codigo": "Calcular `scale = spring({ frame: frame - delay, fps, config: { damping: 10, stiffness: 100 } })` y condicionar el render a `frame >= delay` aplicando `transform: `scale(${scale})``."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el duelo de 3 perfiles a las finanzas de España/Latinoamérica: 3 amigos reciben su primer sueldo/finiquito de 10.000€ (uno compra criptos volátiles, otra lo deja en la cuenta corriente del banco tradicional perdiendo por inflación, y el tercero aporta a un fondo indexado automatizado) terminando en un cliffhanger sobre qué pasa tras una crisis económica."
+}

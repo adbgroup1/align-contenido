@@ -1,0 +1,106 @@
+{
+ "id": "JI4eLMeLv8I",
+ "url": "https://www.youtube.com/shorts/JI4eLMeLv8I",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "¡BOLETO DE $5 MILLONES EN LA BASURA! — Parte 1 | ¿Qué harías tú? #shorts",
+ "canal": "¿Qué harías tú?",
+ "vistas": 1180,
+ "ratio": 12,
+ "duracion_s": 73,
+ "formato": "motion sin cara",
+ "nicho": "storytelling interactivo / dilemas morales",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel llamativo '¡ENCONTRASTE UN BOLETO DE $5 MILLONES EN LA BASURA!' con personaje en sudadera roja sosteniendo billetes.",
+  "tecnica": "Planteamiento directo de situación hipotética de alto impacto monetario.",
+  "por_que_engancha": "Apela a la fantasía de riqueza súbita y genera curiosidad inmediata sobre el conflicto moral."
+ },
+ "segundo_gancho": "La confirmación de que los números coinciden y el recuerdo del anciano que lo perdió.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 10,
+   "que_se_ve": "El protagonista encuentra el boleto en el piso de la tienda cerrada.",
+   "tecnica_visual": "Ilustración 2D vectorial con elementos estáticos y ligeros movimientos faciales."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 27,
+   "que_se_ve": "El personaje revisa el boleto y recuerda al anciano que jugó esos números.",
+   "tecnica_visual": "Zoom sutil y cambio en la expresión de los ojos."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 53,
+   "que_se_ve": "Llega el dueño de la tienda, cierra con llave y propone repartir el premio borrando las cámaras.",
+   "tecnica_visual": "Aparición lateral de un segundo personaje y cambio de encuadre."
+  },
+  {
+   "desde_s": 53,
+   "hasta_s": 62,
+   "que_se_ve": "El anciano aparece en la puerta llorando pidiendo su boleto.",
+   "tecnica_visual": "Entrada de un tercer personaje tras el cristal con animación de temblor."
+  },
+  {
+   "desde_s": 62,
+   "hasta_s": 73,
+   "que_se_ve": "Pantalla dividida con opciones A y B para votar en comentarios.",
+   "tecnica_visual": "Superposición de carteles de texto estilo encuesta interactiva."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 12.1,
+  "comentario": "Ritmo visual pausado sustentado casi por completo en la narración continua y giros dramáticos."
+ },
+ "momento_wow": {
+  "segundo": 54,
+  "que_pasa": "El anciano aparece llorando en la puerta revelando que perderá su casa al día siguiente."
+ },
+ "cierre": {
+  "tipo": "Call to action con dilema de elección múltiple",
+  "hace_bucle": false,
+  "cta": "Comenta A o B para la parte 2"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en negrita con borde negro.",
+  "animacion": "Aparición de subtítulos sincronizados palabra por palabra.",
+  "subtitulos": "Texto blanco y amarillo centrado en la zona inferior."
+ },
+ "color_y_luz": "Paleta nocturna con tonos oscuros de fondo y colores primarios saturados en los personajes.",
+ "camara_y_transiciones": [
+  "Cortes directos entre encuadres",
+  "Ligeros reencuadres para acomodar nuevos personajes"
+ ],
+ "efectos": [
+  "Parpadeo de luz de cámara de seguridad",
+  "Cambios de expresiones faciales vectoriales"
+ ],
+ "graficos_y_datos": "Boleto de lotería simplificado y marcador digital de números ganadores.",
+ "sonido": {
+  "voz": "Voz en off masculina con tono narrativo de suspense.",
+  "musica": "Pista ambiental de tensión en volumen bajo constante.",
+  "efectos_sonido": [
+   "Efectos de clic sutiles",
+   "Foley ambiental mínimo"
+  ],
+  "mezcla": "Voz prioritaria en primer plano sobre fondo neutro."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes consistente",
+  "Uso efectivo del suspenso narrativo",
+  "Estructura gamificada que fuerza interacción"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición secuencial de personajes laterales",
+   "como_hacerlo_en_codigo": "Interpolar la propiedad translateX usando 'spring' o 'interpolate' desde 'frame' para deslizar los SVGs a escena."
+  },
+  {
+   "tecnica": "Pantalla de opciones interactivas (A/B)",
+   "como_hacerlo_en_codigo": "Crear componentes de cajas flotantes con opacidad y scale interpolados en el tramo final."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato de dilema moral a decisiones financieras reales: elegir entre pagar deuda con interés alto o invertir en un fondo indexado ante una ganancia inesperada."
+}

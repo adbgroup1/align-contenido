@@ -1,0 +1,110 @@
+{
+ "id": "qwMBJi60UwE",
+ "url": "https://www.youtube.com/shorts/qwMBJi60UwE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Pides un café y te cobran toda la semana ☕ | Parte 1",
+ "canal": "Historias De Palitos",
+ "vistas": 1342,
+ "ratio": 51.6,
+ "duracion_s": 61,
+ "formato": "motion sin cara",
+ "nicho": "storytelling / misterio interactivo",
+ "hook": {
+  "texto_y_visual_0_3s": "Camarero entrega un ticket infinito de restaurante que llega al suelo mientras el protagonista pide un café.",
+  "tecnica": "Absurdo visual + premisa paradójica inmediata",
+  "por_que_engancha": "Genera intriga instantánea por la desproporción cómica y el misterio de la cuenta semanal."
+ },
+ "segundo_gancho": "El camarero rechaza el dinero y obliga a leer la cuenta antes de cobrar.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 9,
+   "que_se_ve": "Cafetería retro. El camarero entrega el recibo kilométrico; el cliente intenta pagar con billete y es rechazado.",
+   "tecnica_visual": "Plano medio animado con corte rápido a exteriores de coche."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 28,
+   "que_se_ve": "Primer plano del ticket que hace scroll vertical revelando consumos sospechosos y días vacíos.",
+   "tecnica_visual": "Scroll continuo vertical con marcas de verificación y manchas de café superpuestas."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 35,
+   "que_se_ve": "Entra la hermana masticando chicle de menta y le ofrece uno, cuadrando con el ticket.",
+   "tecnica_visual": "Entrada de personaje por puerta con efecto zoom y revelación narrativa."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 47,
+   "que_se_ve": "Flashbacks / visiones del hospital, velatorio con croquetas y lluvia.",
+   "tecnica_visual": "Cambios de escenario rápidos con partículas de lluvia y gradientes fríos."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 61,
+   "que_se_ve": "El camarero ofrece un bolígrafo con una frase enigmática; aparecen botones A y B de decisión.",
+   "tecnica_visual": "UI interactiva estilo videojuego con botones animados de llamada a la acción."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 19,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "Dinámico y sincopado, alterna primeros planos de lectura rápida con inserts narrativos."
+ },
+ "momento_wow": {
+  "segundo": 33,
+  "que_pasa": "La hermana le ofrece chicle de menta en tiempo real, validando la predicción del ticket."
+ },
+ "cierre": {
+  "tipo": "cliffhanger interactivo",
+  "hace_bucle": false,
+  "cta": "Elegir entre Opción A (Pagas la cuenta) u Opción B (Te vas sin pagar)"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en negrita con borde negro para subtítulos y rótulo temático en el ticket.",
+  "animacion": "Pop-in palabra por palabra en subtítulos; fade + slide para opciones interactivas.",
+  "subtitulos": "Subtítulos centrados en zona inferior con resaltado en amarillo y blanco."
+ },
+ "color_y_luz": "Paleta cálida de cafetería (crema, rojo, madera) contrastada con tonos fríos y lúgubres en los flashbacks.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Scroll vertical coordinado en cámara",
+  "Zooms sutiles de tensión hacia rostros"
+ ],
+ "efectos": [
+  "Overlay de mancha de café con opacidad",
+  "Partículas 2D de lluvia",
+  "Contornos de línea estilo cómic/animación 2D"
+ ],
+ "graficos_y_datos": "UI tipo ticket térmico con estructura de tabla, timestamps y checks animados.",
+ "sonido": {
+  "voz": "Voz en off masculina con tono de misterio y dramatización neutra.",
+  "musica": "Bajo continuo de suspenso con campana/percusión tensa.",
+  "efectos_sonido": [
+   "Desenrollado de papel",
+   "Tic-tac de reloj",
+   "Frenazo/bocina de coche",
+   "Ding de confirmación"
+  ],
+  "mezcla": "Voz prominente al centro, SFX acentuando cada revelación visual."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes consistente con lipsync y expresividad minimalista.",
+  "Ritmo narrativo perfectamente cronometrado con la lectura visual del ticket.",
+  "Gamificación final que dispara retención y comentarios."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Ticket Scroll infinito con timestamps",
+   "como_hacerlo_en_codigo": "Crear un componente con translateY interpolado según frame (interpolate(frame, [0, fps*3], [0, -totalHeight])) conteniendo items mapeados y checks animados con spring."
+  },
+  {
+   "tecnica": "Botones de decisión estilo encuesta",
+   "como_hacerlo_en_codigo": "Usar spring({frame, fps, config: {damping: 12}}) para animar scale de 0 a 1 en contenedores flotantes absolutos con sombra SVG."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar a finanzas: el cliente recibe 'El Ticket de su Jubilación' mostrando microgastos invisibles de los próximos 30 años; al final elige entre recortar suscripciones o trabajar hasta los 80."
+}

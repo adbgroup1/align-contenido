@@ -1,0 +1,133 @@
+{
+ "id": "oc7n8llYmdE",
+ "url": "https://www.youtube.com/shorts/oc7n8llYmdE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Would You Forget Someone You Love for $50M? 😳",
+ "canal": "stickman stories",
+ "vistas": 4053,
+ "ratio": 675.5,
+ "duracion_s": 41.5,
+ "formato": "motion sin cara",
+ "nicho": "Storytelling interactivo / Animación 2D / Dilemas psicológicos",
+ "hook": {
+  "texto_y_visual_0_3s": "El ascensor sube al piso 11, luego 13 y se detiene en un piso imposible: '13 ½'. Al abrirse revela un pasillo misterioso.",
+  "tecnica": "Curiosity gap extrema + anomalía visual de alta tensión",
+  "por_que_engancha": "Rompe la lógica del mundo real de inmediato y plantea un escenario sobrenatural tipo 'The Twilight Zone' o creepypasta en menos de 2 segundos."
+ },
+ "segundo_gancho": "Aparece una mujer misteriosa ofreciendo 50 millones de dólares mientras una pila de dinero y un contador numérico se disparan en pantalla.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Personaje de espaldas en ascensor; marcador cambia a 13 ½ y las puertas se abren.",
+   "tecnica_visual": "Animación de números en display digital y apertura de compuertas revelando fondo iluminado."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Mujer con gafas de sol ofrece el maletín/fajo de 50M de dólares. Crecimiento de fajos de billetes y ticker numérico rápido.",
+   "tecnica_visual": "Number counter acelerado con easing + stack de billetes con partículas de destello."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 10,
+   "que_se_ve": "Aparece el HUD superior: 'THE OFFER: $50,000,000' y 'DOORS CLOSE IN 00:35'. La mujer explica la condición.",
+   "tecnica_visual": "Incrustación de UI de videojuego fija en esquinas superiores para crear urgencia por tiempo."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 16,
+   "que_se_ve": "Foto Polaroid con seres queridos. Un recuadro selector rojo parpadea y la silueta de una persona se desvanece.",
+   "tecnica_visual": "Efecto de selección aleatoria UI + máscara de opacidad en recorte vectorial para borrar al familiar."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 22,
+   "que_se_ve": "Muro cubierto de fotos de personas que aceptaron el trato (médico, casero, policía).",
+   "tecnica_visual": "Travelling visual vertical sobre mosaico polaroid con sello 'SIGNED' en rojo animado con scale-down."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 28,
+   "que_se_ve": "Giro de trama 1: La foto del propio protagonista aparece en el muro fechada hace 10 años junto a un contrato firmado.",
+   "tecnica_visual": "Zoom in dramático hacia polaroid + overlay de contrato 'THE DEAL' superpuesto con firma."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 33,
+   "que_se_ve": "Giro de trama 2: La mujer se quita las gafas, tiene los mismos ojos y una lágrima. 'Hola, hermanito'. Muestra foto de ambos de niños.",
+   "tecnica_visual": "Transición de character rig (revelación de ojos) + stinger emocional con lágrima y polaroid antigua."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 41.5,
+   "que_se_ve": "Dilema final: A (tomar el dinero y olvidar a otro) vs B (romper el contrato y recordarla). Las puertas se cierran a segundo 00:00.",
+   "tecnica_visual": "Split visual de opciones con botones interactivos estilo encuesta A/B + cierre progresivo de puertas como claustrofobia narrativa."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 2.6,
+  "comentario": "Excelente uso de un temporizador regresivo visible (35s a 00s) que unifica el ritmo. Los cortes acompañan cada giro de guion sin dejar tiempos muertos."
+ },
+ "momento_wow": {
+  "segundo": 31,
+  "que_pasa": "La mujer se quita las gafas y revela que ella es la hermana a la que él olvidó hace 10 años a cambio de dinero."
+ },
+ "cierre": {
+  "tipo": "Dilema interactivo con cuenta atrás",
+  "hace_bucle": false,
+  "cta": "Llamada directa en pantalla 'COMMENT A OR B' cuando el reloj llega a 00:00."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif compacta y ultra-bold en mayúsculas, con trazo/stroke negro grueso y sombra dura.",
+  "animacion": "Pop-in elástico sincronizado palabra por palabra.",
+  "subtitulos": "Color amarillo con borde negro sobre el tercio inferior, garantizando lectura en móviles."
+ },
+ "color_y_luz": "Paleta retro-misterio: marrones dorados en el ascensor, burdeos/magenta en la mujer, y contraste con el HUD rojo de peligro.",
+ "camara_y_transiciones": [
+  "Cortes directos de plano/contraplano",
+  "Zoom-ins rápidos a las fotografías",
+  "Paneo vertical continuo sobre la pared de fotos"
+ ],
+ "efectos": [
+  "HUD de juego retro persistente",
+  "Contador digital con decremento frame a frame",
+  "Efecto de desvanecimiento/borrado de personaje en foto",
+  "Partículas/estrellas flotantes sobre fajos de billetes"
+ ],
+ "graficos_y_datos": "Indicadores fijos de videojuego: 'THE OFFER' ($50,000,000) y 'DOORS CLOSE IN' (reloj cuenta atrás), más cajas de decisión (A / B).",
+ "sonido": {
+  "voz": "Voz en off masculina cinematográfica en tercera persona, combinada con voces actuadas en primera persona.",
+  "musica": "Pista de sintetizador de suspense constante con pulso rítmico que acentúa la sensación de tiempo agotándose.",
+  "efectos_sonido": [
+   "Ding de ascensor",
+   "Sonido de conteo rápido de billetes / caja registradora",
+   "Stinger dramático de revelación",
+   "Golpe sordo de puertas de ascensor cerrándose"
+  ],
+  "mezcla": "Voces ultra comprimidas y claras al centro, efectos de sonido muy altos para dar impacto sensorial físico."
+ },
+ "que_lo_hace_premium": [
+  "Estructura narrativa perfecta en 40 segundos: Planteamiento, giro 1, giro 2 y dilema final.",
+  "Uso del timer en pantalla que hackea la retención al obligar al espectador a ver si da tiempo antes de que se cierren las puertas.",
+  "Ilustración limpia con estética reconocible tipo webtoon o juego narrativo."
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "HUD con cuenta regresiva vinculada al frame exacto",
+   "como_hacerlo_en_codigo": "Calcular segundos restantes con `const timeLeft = Math.max(0, totalSeconds - Math.floor(frame / fps));` y renderizarlo en un banner flotante fijado con `position: absolute` y `top: 20`."
+  },
+  {
+   "tecnica": "Contador rápido de dinero con interpolación",
+   "como_hacerlo_en_codigo": "Usar `interpolate(frame, [startFrame, endFrame], [0, 50000000], { easing: Easing.out(Easing.quad) })` y formatearlo con `Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(val)`."
+  },
+  {
+   "tecnica": "Puertas mecánicas cerrándose al final",
+   "como_hacerlo_en_codigo": "Crear dos `div` con ancho del 50% y animar su `transform: translateX` con `spring()` desde -100% / 100% hacia 0% cuando el timer llegue a los últimos 30 frames."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de ascensor misterioso a finanzas: 'Un inversor te ofrece 100.000€ en mano hoy o 1 céntimo que se duplica cada día durante 30 días. Las puertas se cierran en 20 segundos... ¿Qué eliges?'. Usar el mismo HUD de dinero y cuenta regresiva."
+}

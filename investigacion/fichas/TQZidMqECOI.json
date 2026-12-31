@@ -1,0 +1,97 @@
+{
+ "id": "TQZidMqECOI",
+ "url": "https://www.youtube.com/shorts/TQZidMqECOI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Every company's budget logic explained 💀💼💸 #shorts #work #viral",
+ "canal": "Odity",
+ "vistas": 37727,
+ "ratio": 13.3,
+ "duracion_s": 8.2,
+ "formato": "otro",
+ "nicho": "Humor corporativo / Finanzas empresariales",
+ "hook": {
+  "texto_y_visual_0_3s": "Obrero con brocha dice 'Los rodillos nos ahorrarían horas', el jefe responde 'Demasiado caro'.",
+  "tecnica": "Conflicto inmediato y contradicción absurda",
+  "por_que_engancha": "Expone una situación frustrante y universal en el mundo laboral que genera curiosidad instantánea sobre el desenlace."
+ },
+ "segundo_gancho": "A los 3 segundos el jefe anuncia que contrató a un 'consultor de eficiencia', escalando la ironía.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2.8,
+   "que_se_ve": "Panel 1: Obrero pintando valla con brocha pequeña pidiendo rodillos; jefe con café rechaza la idea por cara.",
+   "tecnica_visual": "Aparición progresiva de bocadillos de diálogo sobre viñeta estática"
+  },
+  {
+   "desde_s": 2.8,
+   "hasta_s": 4.5,
+   "que_se_ve": "Panel 2: Primer plano del jefe diciendo que contrató a un consultor de eficiencia.",
+   "tecnica_visual": "Corte directo a viñeta de enfoque individual con texto dinámico"
+  },
+  {
+   "desde_s": 4.5,
+   "hasta_s": 5.5,
+   "que_se_ve": "Panel 3: El consultor con traje y carpeta le pregunta al obrero cómo podrían trabajar más rápido.",
+   "tecnica_visual": "Corte rápido con aparición de texto de pregunta"
+  },
+  {
+   "desde_s": 5.5,
+   "hasta_s": 8.2,
+   "que_se_ve": "Panel 4: El obrero pinta enojado con el rodillo mientras el jefe dice satisfecho: 'Los mejores 20.000$ que nos hemos gastado jamás'.",
+   "tecnica_visual": "Punchline visual y remate cómico con expresión de frustración"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 3,
+  "segundos_por_plano_medio": 2.05,
+  "comentario": "Ritmo cómico clásico de tira cómica de 4 viñetas, ultra rápido y adaptado a retención vertical."
+ },
+ "momento_wow": {
+  "segundo": 6,
+  "que_pasa": "El remate del gasto de $20,000 en el consultor para recibir exactamente la recomendación que el empleado dio gratis."
+ },
+ "cierre": {
+  "tipo": "Remate cómico (Punchline)",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Comic tipografía estilo rotulación manual de historieta (sans-serif redondeada y bold)",
+  "animacion": "Aparición palabra por palabra sincrónica con la voz en off",
+  "subtitulos": "Integrados directamente en los bocadillos de diálogo"
+ },
+ "color_y_luz": "Colores planos saturados estilo webcomic sobre fondo neutro en perspectiva.",
+ "camara_y_transiciones": [
+  "Cámara fija vertical sobre panel central",
+  "Cortes duros sincronizados con los diálogos"
+ ],
+ "efectos": [
+  "Sombra paralela pronunciada en el marco de la historieta",
+  "Gameplay de fondo como ancla de estimulación periférica secundaria"
+ ],
+ "graficos_y_datos": "Ilustración 2D vectorial minimalista en viñetas rectangulares.",
+ "sonido": {
+  "voz": "Actuación de voz múltiple con entonación cómica y timing perfecto",
+  "musica": "Sin música para priorizar la claridad del chiste",
+  "efectos_sonido": [],
+  "mezcla": "Voces secas, nítidas y centradas al frente de la mezcla"
+ },
+ "que_lo_hace_premium": [
+  "Excelente sincronización de la actuación de voz con la animación de los textos",
+  "Diseño visual de cómic limpio, legible y reconocible al instante",
+  "Timing cómico milimétrico sin relleno de pausas"
+ ],
+ "nota_calidad_visual_1_10": 7,
+ "recetas_remotion": [
+  {
+   "tecnica": "Card flotante con sombra sobre fondo de retención",
+   "como_hacerlo_en_codigo": "Crear un contenedor absoluto centrado con `boxShadow: '0 20px 40px rgba(0,0,0,0.5)'` y renderizar un componente `<Video>` de fondo con `filter: 'brightness(0.7)'` para contrastar."
+  },
+  {
+   "tecnica": "Aparición sincronizada de texto en bocadillos",
+   "como_hacerlo_en_codigo": "Dividir la frase en tokens con timestamps de audio y usar un hook con `currentFrame >= wordFrame` para aplicar `opacity: 1` o `transform: scale(1.05)` en la palabra activa."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el meme al mundo financiero: Usuario 1: 'Debería recortar comisiones del 2% en mi fondo'. Asesor tradicional: 'Muy arriesgado cambiar'. Siguiente escena: El usuario paga un curso de 3.000€ a un 'gurú' que solo le dice que invierta en indexados baratos. Mensaje de ALIGN sobre el valor de la automatización financiera sin pagar intermediarios absurdos."
+}

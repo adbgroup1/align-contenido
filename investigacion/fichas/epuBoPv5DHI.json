@@ -1,0 +1,120 @@
+{
+ "id": "epuBoPv5DHI",
+ "url": "https://www.youtube.com/shorts/epuBoPv5DHI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Would you rather have the milk, or the cow? #shorts",
+ "canal": "Pocket Economics",
+ "vistas": 1233,
+ "ratio": 308.3,
+ "duracion_s": 44,
+ "formato": "motion sin cara",
+ "nicho": "Educación financiera gamificada",
+ "hook": {
+  "texto_y_visual_0_3s": "Botella de leche vs vaca con la pregunta 'Would you rather have the milk or the cow?'",
+  "tecnica": "Dilema binario interactivo",
+  "por_que_engancha": "Plantea un juego mental sencillo con impacto visual inmediato estilo quiz."
+ },
+ "segundo_gancho": "División de pantalla con dos personajes recibiendo una vaca para comparar estrategias opuestas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Comparación directa entre una botella de leche y una vaca animada.",
+   "tecnica_visual": "Pop-up de elementos vectoriales con badge informativo."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 10,
+   "que_se_ve": "Pantalla dividida con Jay (vende la vaca por 500) y Sam (vende leche a 10/día).",
+   "tecnica_visual": "Split screen simétrico con marcadores estilo videojuego."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 21,
+   "que_se_ve": "Paso acelerado de días hasta llegar al día 50 donde Sam iguala los 500 de Jay.",
+   "tecnica_visual": "Contadores numéricos sincronizados y animación de expresiones."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 28,
+   "que_se_ve": "Diagrama de flujo activo vs ingreso y ejemplos reales (acciones, inmuebles, negocios).",
+   "tecnica_visual": "Motion graphics explicativo con iconos vectoriales en cards."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 34,
+   "que_se_ve": "Costes ocultos (comida, veterinario) frente a Jay gastando todo en fiesta.",
+   "tecnica_visual": "Aparición de pasivos y explosión de confeti en bucle."
+  },
+  {
+   "desde_s": 34,
+   "hasta_s": 44,
+   "que_se_ve": "La vaca enferma y surge una encuesta interactiva A/B con cuenta atrás.",
+   "tecnica_visual": "Interfaz de votación estilo historia con temporizador numérico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 3.1,
+  "comentario": "Ritmo ágil y constante impulsado por la aceleración temporal y la gamificación."
+ },
+ "momento_wow": {
+  "segundo": 19,
+  "que_pasa": "Día 50: el cartel destaca que Sam igualó el dinero y aún conserva el activo."
+ },
+ "cierre": {
+  "tipo": "Encuesta gamificada con cliffhanger",
+  "hace_bucle": false,
+  "cta": "Comentar opción A o B antes de que termine el contador"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold y condensada en badges y titulares",
+  "animacion": "Pop con escala en palabras clave",
+  "subtitulos": "Subtítulos centrados en negro con tracking cerrado"
+ },
+ "color_y_luz": "Fondo crema plano con contraste en azul oscuro, rojo coral y verde esmeralda.",
+ "camara_y_transiciones": [
+  "Cámara frontal estática 2D",
+  "Cortes directos entre fases explicativas",
+  "Split screen vertical fijo"
+ ],
+ "efectos": [
+  "Partículas de confeti 2D",
+  "Stickers de 'Sold!' y badges",
+  "Efecto de cuenta atrás numérica"
+ ],
+ "graficos_y_datos": "Marcadores HUD superiores con acumuladores de monedas por personaje.",
+ "sonido": {
+  "voz": "Voz femenina enérgica y didáctica estilo narrador infantil",
+  "musica": "Pista lo-fi upbeat constante en segundo plano",
+  "efectos_sonido": [
+   "Mugido de vaca",
+   "Sonido de monedas / caja",
+   "Campana de alerta",
+   "Beep de temporizador"
+  ],
+  "mezcla": "Voz nítida y prioritaria con SFX acentuando cada cambio de dato"
+ },
+ "que_lo_hace_premium": [
+  "Coherencia estilística en ilustraciones vectoriales",
+  "Mascota de marca recurrente que interactúa en la esquina",
+  "Narrativa financiera compleja explicada con extrema simpleza"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de días y balance acumulado",
+   "como_hacerlo_en_codigo": "Usar interpolate(frame, [start, end], [0, 50], { extrapolateRight: 'clamp' }) redondeado con Math.floor."
+  },
+  {
+   "tecnica": "Pantalla dividida dinámica",
+   "como_hacerlo_en_codigo": "Contenedor flex row con dos divs al 50% de ancho y una línea divisoria central animada con height interpolate."
+  },
+  {
+   "tecnica": "Cuenta atrás interactiva final",
+   "como_hacerlo_en_codigo": "Renderizar número condicional según Math.ceil((endFrame - frame) / fps) con spring en cada cambio de entero."
+  }
+ ],
+ "idea_para_ALIGN": "Comparar visualmente en split-screen: gastar un bono de 1.000€ en compras vs colocarlo en un fondo indexado que genera dividendos, cerrando con votación A/B interactiva."
+}
