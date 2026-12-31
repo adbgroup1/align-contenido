@@ -14,3 +14,4 @@
 | zumbido.wav | Zumbido de elevador (seno 70 Hz con trémolo) | ALIGN (generado con ffmpeg) | Propio | — | W52-10 (el elevador baja) |
 | lluvia.wav · toc-toc.wav · ronquido.wav | Lluvia en la puerta, tres golpes de nudillos y un ronquido de dibujos | ALIGN (`scripts/sonidos-cine.mjs`) | Propio | — | EJ-puerta |
 | herencia/ (tension, golpe, fajo, pluma, chispa, cajon, vibra, pasos, desliza; picaporte, bisagra, interruptor, latido) | Base de suspense y efectos de «La herencia» | ALIGN (`scripts/sonidos-herencia.py` y `sonidos-herencia-2.py`) | Propio | — | EJ-herencia, W01-02 |
+| extra/telefono.wav | Timbre de teléfono viejo (dos tonos con trémolo de 22 Hz) | ALIGN (generado con ffmpeg) | Propio | — | W01-04 (cierre) |
