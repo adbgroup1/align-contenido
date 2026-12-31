@@ -4,7 +4,7 @@
 Creado el 26 dic 2026. Andrés: «no puede ser que la gran mayoría de los vídeos no pasen de 150 vistas… que no sean
 todo el rato los mismos errores».*
 
-**La meta (Andrés, 26 dic): ningún vídeo por debajo de 1.000 vistas en Instagram.** Hoy (30 dic): 2 de los 10 últimos reels llegan; 6 de 10 no pasan de 250 (mediana 179). Es la vara de antes del 29 dic; las historias y los básicos nuevos se juzgan aparte.
+**La meta (Andrés, 26 dic): ningún vídeo por debajo de 1.000 vistas en Instagram.** Hoy (31 dic): 2 de los 10 últimos reels llegan; 6 de 10 no pasan de 250 (mediana 180). Es la vara de antes del 29 dic; las historias y los básicos nuevos se juzgan aparte.
 
 ## La regla
 
@@ -54,3 +54,4 @@ se vea reflejado.
 - 29 dic · **Corto en marcha:** W52-16 exprés Vengadores (ticket A/B/C) · **499 a 1,4 d** (ayer 69 a 0,4 d: mi lectura «rumbo a flojo» fue errónea; no es flojo) · qué le faltó para 1.000: abre con la cifra de taquilla y no con una persona, y la respuesta («casi todos dicen 9») llega al segundo 5; se confirma a 48 h.
 - 30 dic · W53-03 «10 % al mes, garantizado» (Ponzi, Alain, Día de los Inocentes) · **57 a 1,6 d, alcance 48** en Instagram (TikTok 265, Facebook 206) · estafa explicada por Alain, sin elección · causa: nadie elige ni calcula (es una estafa vista de fuera, sin persona ni cifra del que mira) y Instagram casi no la reparte; «Mándaselo a quien ya le han ofrecido una de estas» otra vez 0 compartidos (4 de los 5 últimos con «mándaselo» en el título: 0) · cambio: un solo flojo de esta fórmula (se puede reintentar una vez con una persona que decide si entra); no se bloquea. TikTok la reparte 3,2× su mediana: no matar el tema por Instagram.
 - 30 dic · **Corto confirmado:** W52-16 exprés Vengadores · 500 a 2,4 d (ayer 499) · qué le faltó para 1.000: abre con la cifra y no con una persona, y la pregunta se contesta sola a los 5 s.
+- 31 dic · **Corto en marcha:** W01-01 «La herencia», parte 1 (primera historia) · **259 a 1,56 d** en Instagram (alcance 193; YouTube 258, TikTok 248, Facebook 209), +47 en un día · no es flojo (≥250) · qué le falta para 1.000: las tres redes dan lo mismo, así que el límite no es solo el reparto de Instagram; la oferta engancha (se va el 33,5 %, el mejor de los últimos reels) pero no hace que nadie siga (0 seguidores nuevos en Instagram y TikTok, +1 en YouTube) · cambio: ninguno aún; se decide a 7 d (5 ene) y con la vuelta de la parte 2.
