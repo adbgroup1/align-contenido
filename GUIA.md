@@ -248,7 +248,7 @@ Tablero: **`investigacion/EXPERIMENTOS.md`**.
   - **Su no es «Tu decisión» = `Descartar` o `Cambios`** (lo pone él, o una sesión de Claude cuando se lo dice). Si ya estaba programado, pasa a borrador en Metricool: lo hace esa sesión al
     momento, el Parte a las 10:45 o Decisiones a las 21:00. Si es una parte de una serie, las siguientes esperan; si aún no ha salido la 1, espera la serie entera.
   - **Termina solo:** tras cinco vídeos seguidos de los agentes publicados sin un no, Decisiones borra este punto y le avisa; dejan de mandarse los enlaces. Un no pone la cuenta a cero.
-    W01-01 no cuenta. **Cuenta: 0 de 5** (la lleva Decisiones).
+    W01-01 no cuenta. **Cuenta: 1 de 5** (W01-02 publicada el 31 dic sin un no) (la lleva Decisiones).
   - **«La herencia»:** parte 1, mar 29 dic; parte 2, jue 31; parte 3, sáb 2 ene; su básico, dom 3. Desde el lun 4, la semana normal con la serie siguiente.
 - **Hora:** de partida, 13:30 de Ciudad de México (20:30 de España). La hora es un experimento. `America/Mexico_City`.
 - **Instagram @align_finanzas:** los reels salen solo en la pestaña Reels; nunca Trial Reel. Carruseles, solo aquí.
