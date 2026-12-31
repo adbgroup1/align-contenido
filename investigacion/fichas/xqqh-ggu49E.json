@@ -1,0 +1,132 @@
+{
+ "id": "xqqh-ggu49E",
+ "url": "https://www.youtube.com/shorts/xqqh-ggu49E",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Lockdown Part 1 😱 | A or B ??? #shorts #viralshorts #youtubeshorts",
+ "canal": "Kamal Banna Ji",
+ "vistas": 5993,
+ "ratio": 122.3,
+ "duracion_s": 139,
+ "formato": "motion sin cara",
+ "nicho": "Historias animadas de suspenso / Terror / Storytelling",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano POV en una aula de clase donde la profesora pide abrir los libros de ciencia.",
+  "tecnica": "Inmersión en primera persona (POV) con ambiente cotidiano antes del conflicto.",
+  "por_que_engancha": "Genera normalidad inmediata que se rompe abruptamente con un estruendo, despertando la curiosidad sobre qué va a pasar."
+ },
+ "segundo_gancho": "Un megáfono anuncia la entrada de 'Mr. Laal' al colegio y la profesora ordena esconderse inmediatamente bajo el corte de luz.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Vista POV en el salón de clase, la profesora habla en el pizarrón.",
+   "tecnica_visual": "Plano fijo POV con manos del protagonista visibles en el escritorio."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 21,
+   "que_se_ve": "Fuerte ruido sordo que sacude el salón; los alumnos bromean nerviosos.",
+   "tecnica_visual": "Giro de cámara simulado hacia el compañero de al lado."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 36,
+   "que_se_ve": "El altavoz emite una alerta codificada sobre la presencia de un intruso.",
+   "tecnica_visual": "Texto desplegado de la voz en la pantalla e iluminación ambiental."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 42,
+   "que_se_ve": "La profesora ordena ocultarse, las luces se apagan y el ambiente cambia a tono azul oscuro de suspenso.",
+   "tecnica_visual": "Transición de iluminación radical (de día brillante a azul noche/vignette)."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 108,
+   "que_se_ve": "Susurros en el aula a oscuras; el protagonista saca su teléfono móvil y recibe mensajes de su amigo Rohan pidiendo ayuda fuera.",
+   "tecnica_visual": "Overlay realista de UI de teléfono móvil sobre el plano POV."
+  },
+  {
+   "desde_s": 108,
+   "hasta_s": 155,
+   "que_se_ve": "Alguien toca a la puerta suplicando entrar con la voz de Rohan, mientras un nuevo mensaje en el teléfono revela que el verdadero Rohan está a salvo en la biblioteca.",
+   "tecnica_visual": "Simultaneidad de audio ambiental (golpes en puerta) e interfaz de chat."
+  },
+  {
+   "desde_s": 155,
+   "hasta_s": 206,
+   "que_se_ve": "Pánico en el grupo al darse cuenta de que la criatura/intruso imita voces en la puerta.",
+   "tecnica_visual": "Cambio rápido de perspectiva entre compañeros aterrorizados."
+  },
+  {
+   "desde_s": 206,
+   "hasta_s": 219,
+   "que_se_ve": "Pantalla de decisión interactiva con dos opciones: A. Darwaza Kholo / B. Chup Raho.",
+   "tecnica_visual": "Tarjeta final tipo videojuego narrativo con botones CTA destacados."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 7.7,
+  "comentario": "Ritmo pausado y tenso. La narrativa confía en el sonido, los susurros y los mensajes de texto para sostener la atención sin necesitar cortes hiperactivos."
+ },
+ "momento_wow": {
+  "segundo": 112,
+  "que_pasa": "El mensaje de texto revela que Rohan está a salvo en la biblioteca al mismo tiempo que la entidad en la puerta suplica usando la voz exacta de Rohan."
+ },
+ "cierre": {
+  "tipo": "Pregunta interactiva / Decision game",
+  "hace_bucle": false,
+  "cta": "Comenta A o B para determinar qué pasa en la Parte 2."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif redondeada y legibilidad alta con sombras pesadas.",
+  "animacion": "Pop-in texto a texto sincronizado con la voz del narrador/personajes.",
+  "subtitulos": "Ubicados en el tercio inferior/medio con resaltado en contraste."
+ },
+ "color_y_luz": "Paleta plana vectorial en la intro que conmuta a una paleta nocturna azulada y viñeteada al iniciar la emergencia.",
+ "camara_y_transiciones": [
+  "Cámara en primera persona (POV) fija con suave balanceo de respiración",
+  "Transición por apague de luz (Flash/Fade to dark)",
+  "Primeros planos a pantallas de smartphones"
+ ],
+ "efectos": [
+  "Overlay de interfaz de teléfono inteligente con notificaciones emergentes",
+  "Filtro de viñeteado oscuro para atmósfera de terror",
+  "Banner de alerta de emergencia tipo notificación de sistema"
+ ],
+ "graficos_y_datos": "Personajes ilustrados en 2D con animaciones de boca y expresión sencillas, UI de chat móvil y pantalla de opción múltiple al final.",
+ "sonido": {
+  "voz": "Doblaje multipersonaje en hindi con susurros actuados y modulación de altavoz público.",
+  "musica": "Dron ambiental tenebroso sin melodía definida para acentuar el suspenso.",
+  "efectos_sonido": [
+   "Golpes secos en la puerta",
+   "Sonido de estática de radio / megáfono",
+   "Notificaciones de mensaje de texto",
+   "Efecto de interruptor de luz"
+  ],
+  "mezcla": "Aislamiento de voz con efectos de reverb para simular el aula vacía y la puerta cerrada."
+ },
+ "que_lo_hace_premium": [
+  "El uso ingenioso de la UI del smartphone como elemento narrativo de revelación",
+  "Narrativa inmersiva en primera persona que involucra al espectador",
+  "Incentivo de engagement mediante elección tipo libro 'Elige tu propia aventura'"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Cambio de iluminación ambiental (Día a Noche / Emergencia)",
+   "como_hacerlo_en_codigo": "Uso de un div absoluto sobre la escena con background `rgba(5, 10, 30, opacity)` donde la opacidad se interpola con `interpolate(frame, [startFrame, endFrame], [0, 0.75])` junto con una viñeta radial CSS."
+  },
+  {
+   "tecnica": "Pop-up de Notificación de Chat con audio sincronizado",
+   "como_hacerlo_en_codigo": "Componente traducido en Y mediante `spring({frame, fps, config: {damping: 12}})` que dispara una etiqueta `<Audio src={notificationSound} />` cuando el frame alcanza el timestamp del mensaje."
+  }
+ ],
+ "idea_para_ALIGN": "Un vídeo de suspenso financiero en primera persona: estás en tu escritorio y recibes alertas emergentes de 'Crisis de Deuda/Embargo', mientras debes tomar decisiones en pantalla (Opción A: Refinanciar / Opción B: Cortar gastos) para evitar la 'quiebra'.",
+ "mecanismo_humor": "giro",
+ "estilo_visual_align": "chat + 3D (serie)",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

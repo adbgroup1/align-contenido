@@ -1,0 +1,119 @@
+{
+ "id": "LAfdqxBwYKo",
+ "url": "https://www.youtube.com/shorts/LAfdqxBwYKo",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Her sister texted you at 2 AM: \"Don't marry her. Come alone.\" 😳 A or B? #shorts #wouldyourather",
+ "canal": "Bonk a Balloon!",
+ "vistas": 1279,
+ "ratio": 21.7,
+ "duracion_s": 38,
+ "formato": "motion sin cara",
+ "nicho": "Dilemas y narrativas interactivas",
+ "hook": {
+  "texto_y_visual_0_3s": "Notificación a las 2:07 AM: 'No te cases con ella. Ven solo'. Hombre impactado junto a prometida dormida.",
+  "tecnica": "Notificación emergente con dilema dramático inmediato.",
+  "por_que_engancha": "Genera curiosidad instantánea sobre un secreto crucial a pocos días del matrimonio."
+ },
+ "segundo_gancho": "La boda es en 3 días, $40,000 pagados y 200 invitados confirmados.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Mensaje nocturno de la hermana de la novia pidiendo verse a solas.",
+   "tecnica_visual": "Zoom a interfaz de smartphone con alerta resaltada en rojo."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 11,
+   "que_se_ve": "Invitación de boda, conteo de invitados y factura pagada de $40,000.",
+   "tecnica_visual": "Animación de tarjetas con contadores de texto y sello 'PAID IN FULL'."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 20,
+   "que_se_ve": "Ubicación a 20 minutos y mensaje acusando a la prometida de mentir.",
+   "tecnica_visual": "Despliegue de mapa con pin animado y bocadillos de chat."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 27,
+   "que_se_ve": "Comparativa entre ir a solas o confrontar a la novia.",
+   "tecnica_visual": "Pantalla dividida implícita con etiquetas de escenario 'IF YOU GO'."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 31,
+   "que_se_ve": "Notificación en el teléfono de la novia: '¿Ya lo leyó?'.",
+   "tecnica_visual": "Iluminación de pantalla en primer plano sobre mesita de noche."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 38,
+   "que_se_ve": "Pantalla de decisión interactiva A vs B con llamada a la acción.",
+   "tecnica_visual": "Overlay con opciones en amarillo/rojo y texto de CTA centrados."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 10,
+  "segundos_por_plano_medio": 3.8,
+  "comentario": "Ritmo ágil y constante que alterna entre la habitación a oscuras y los detalles de los mensajes."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "Aparece un mensaje en el teléfono de la prometida preguntando si él ya leyó la advertencia, revelando un complot."
+ },
+ "cierre": {
+  "tipo": "Pregunta de opción múltiple con llamado a comentar",
+  "hace_bucle": false,
+  "cta": "Comenta A o B y sigue para la Parte 2"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra bold con alto contraste.",
+  "animacion": "Aparición mediante pop escalar y resalte de palabras clave.",
+  "subtitulos": "Subtítulos centrados en amarillo y blanco con fondo dinámico."
+ },
+ "color_y_luz": "Fondo nocturno azul/púrpura oscuro contrastado con notificaciones brillantes en verde, rojo y amarillo.",
+ "camara_y_transiciones": [
+  "Zooms directos a la pantalla del móvil",
+  "Transiciones rápidas por corte directo",
+  "Movimiento vertical de deslizamiento para facturas"
+ ],
+ "efectos": [
+  "Brillo de pantalla de smartphone",
+  "Sombras proyectadas en tarjetas de UI",
+  "Iconos flotantes animados"
+ ],
+ "graficos_y_datos": "Simulación vectorial de interfaces iOS, mapas con GPS y facturas desglosadas.",
+ "sonido": {
+  "voz": "Voz sintética (TTS) en inglés con dicción clara y ritmo tenso.",
+  "musica": "Pista de fondo de suspenso con sintetizadores oscuros.",
+  "efectos_sonido": [
+   "Sonido de notificación de mensaje",
+   "Pop al aparecer texto",
+   "Efecto de tecleo"
+  ],
+  "mezcla": "Voz prominente al frente, efectos de sonido puntuales y música de tensión constante."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes fluido y consistente",
+  "Replicación limpia de componentes de UI móvil",
+  "Estructura narrativa optimizada para retención mediante dilema moral"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Notificación iOS flotante",
+   "como_hacerlo_en_codigo": "Usar `spring()` para animar `translateY` de -100 a 0 y controlar `opacity` con `interpolate()`."
+  },
+  {
+   "tecnica": "Contador de facturas/dinero",
+   "como_hacerlo_en_codigo": "Interpolar el valor numérico usando `Math.round(interpolate(frame, [start, end], [0, 40000]))` formateado como divisa."
+  }
+ ],
+ "idea_para_ALIGN": "Un mensaje a las 2 AM advierte: 'No inviertas en este fondo, tu asesor te oculta comisiones del 5%'. Opción A: Retirar dinero. Opción B: Confrontar al asesor.",
+ "mecanismo_humor": "giro",
+ "estilo_visual_align": "chat + ilustración",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

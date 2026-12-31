@@ -1,0 +1,114 @@
+{
+ "id": "POkvZxza5h4",
+ "url": "https://www.youtube.com/shorts/POkvZxza5h4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Rent or Buy at 23? Who's Richer at 40 🏠#shorts",
+ "canal": "Exponential Fortune",
+ "vistas": 1353,
+ "ratio": 169.1,
+ "duracion_s": 58,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Dos personajes idénticos con ingresos iguales; uno alquila y otro compra, comparando su riqueza a los 40.",
+  "tecnica": "planteamiento de dilema y comparación visual directa",
+  "por_que_engancha": "ataca una duda universal (¿comprar o alquilar?) y plantea un reto claro con la pregunta de quién será más rico."
+ },
+ "segundo_gancho": "A los 31 años, la que compró la supera brevemente en patrimonio, pero la renta sigue subiendo mes a mes.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Presentación de los dos personajes con ingresos de 100,000 al año, uno en alquiler y otro comprando.",
+   "tecnica_visual": "animación vectorial limpia con split screen y bocadillos de texto"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 16,
+   "que_se_ve": "Desglose de gastos iniciales para el comprador (entrada, cierre) y el inquilino (inversión y alquiler).",
+   "tecnica_visual": "aparición progresiva de iconos monetarios y etiquetas flotantes"
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 30,
+   "que_se_ve": "Evolución de los gastos mensuales, rotura del calentador de agua y subida de alquiler e hipoteca.",
+   "tecnica_visual": "zoom in a detalles de facturas y notas de avería"
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 45,
+   "que_se_ve": "Subida escalonada de las torres de dinero e hipoteca, mostrando quién va ganando en cada edad.",
+   "tecnica_visual": "gráfico de barras animado con bloques apilados que crecen verticalmente"
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 58,
+   "que_se_ve": "Resultado a los 40 años, conclusión sobre los costes de venta y llamada a la acción final.",
+   "tecnica_visual": "zoom out general y UI interactiva de votación final"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "ritmo dinámico marcado por cambios de edad y gráficos interactivos que se actualizan constantemente"
+ },
+ "momento_wow": {
+  "segundo": 41,
+  "que_pasa": "la compradora supera al inversor en patrimonio neto por primera vez, pero la tensión del gráfico de barras mantiene la incertidumbre"
+ },
+ "cierre": {
+  "tipo": "pregunta interactiva para comentarios",
+  "hace_bucle": true,
+  "cta": "comenta cuál elegirías"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo cómic/dinámico con bordes negros",
+  "animacion": "aparición con rebote y escala elástica",
+  "subtitulos": "destacados por palabras clave con colores de contraste"
+ },
+ "color_y_luz": "paleta vibrante y contrastada (morado, amarillo, naranja) con fondos limpios estilo plano 2D",
+ "camara_y_transiciones": [
+  "cortes directos",
+  "paneos verticales",
+  "zoom in y zoom out rápidos"
+ ],
+ "efectos": [
+  "partículas doradas",
+  "flechas indicadoras de subida",
+  "estelas de movimiento"
+ ],
+ "graficos_y_datos": "barras de progreso de edad superiores, torres apiladas de billetes y desglose de costes tipo factura",
+ "sonido": {
+  "voz": "narración dual en off dinámica y expresiva con dos tonos diferentes",
+  "musica": "beat de fondo corporativo/divertido de ritmo constante",
+  "efectos_sonido": [
+   "pops",
+   "monedas",
+   "crecimiento de barras",
+   "alarmas o giros"
+  ],
+  "mezcla": "voces muy nítidas al frente, efectos de sonido sincronizados exactamente con las animaciones"
+ },
+ "que_lo_hace_premium": [
+  "animaciones fluidas con físicas simuladas (resortes)",
+  "consistencia total de diseño de personajes",
+  "sincronización milimétrica entre datos financieros y gráficos visuales"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Torres de dinero apiladas que crecen según datos",
+   "como_hacerlo_en_codigo": "Usar interpolate y spring para escalar una lista de componentes de billetes apilados basados en una variable de estado numéricas."
+  },
+  {
+   "tecnica": "Barra de progreso de edad superior interactiva",
+   "como_hacerlo_en_codigo": "Implementar un componente absolute con un thumb animado mediante useCurrentFrame y interpolate para recorrer los años del 23 al 40."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo comparativo interactivo donde el espectador elija decisiones financieras mensuales para ver cómo cambia su patrimonio a lo largo de 20 años.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual_align": "grafica + personajes",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

@@ -11,3 +11,5 @@
 | `alain-b-verde.jpg` | editar `alain-a` | Lo mismo, hablando: boca abierta y una mano explicando |
 | `alain-c-verde.jpg` | editar `alain-a` | Lo mismo, con las dos palmas hacia delante: «quieto, nada», cejas arriba y divertido |
 | `alain-d-verde.jpg` | editar `alain-a` | Lo mismo, inclinado hacia cámara, en confidencia, con una mano junto a la boca |
+
+**Revisión de Investigación (31 dic, 03:00):** las 4 aprobadas. Misma cara, pelo y barba que `notario-a`; verde liso sin restos ni verde en la ropa; manos con cinco dedos. `alain-d` se inclina (lo pide el encargo): al alternarla, con un fundido corto.

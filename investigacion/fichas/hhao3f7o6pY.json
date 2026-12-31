@@ -1,0 +1,102 @@
+{
+ "id": "hhao3f7o6pY",
+ "url": "https://www.youtube.com/shorts/hhao3f7o6pY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Cuidado con prestar tu firma #consejos #dinero #familia #shorts",
+ "canal": "jhon y su mundo",
+ "vistas": 9396,
+ "ratio": 7.9,
+ "duracion_s": 57,
+ "formato": "motion sin cara",
+ "nicho": "Educación financiera y finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Una anciana exigiendo una firma a un joven con gorra, texto '¿LE FIRMARÍAS EL AVAL?'",
+  "tecnica": "Conflicto inmediato y pregunta directa al espectador",
+  "por_que_engancha": "Plantea un dilema ético y financiero cotidiano que genera curiosidad inmediata"
+ },
+ "segundo_gancho": "La revelación de que avalar implica arriesgar todos los bienes presentes y futuros",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 11,
+   "que_se_ve": "Diálogo sobre avalar un alquiler",
+   "tecnica_visual": "Animación 2D estilo cómic"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 27,
+   "que_se_ve": "Explicación de las consecuencias del aval",
+   "tecnica_visual": "Gráficos explicativos y metáforas visuales"
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 57,
+   "que_se_ve": "Conclusión y reflexión final",
+   "tecnica_visual": "Animación de personajes y texto dinámico"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 25,
+  "segundos_por_plano_medio": 2.2,
+  "comentario": "Ritmo muy dinámico con cambios constantes de plano y zoom para mantener la atención"
+ },
+ "momento_wow": {
+  "segundo": 33,
+  "que_pasa": "El protagonista es 'embargado' en una secuencia rápida que muestra que el aval afecta a todo, incluso a bienes futuros"
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción directa",
+  "hace_bucle": true,
+  "cta": "Pregunta al espectador sobre su decisión y pide seguir la cuenta"
+ },
+ "tipografia": {
+  "estilo": "Bold, sans-serif, estilo cómic",
+  "animacion": "Aparición con rebote y cambio de color según la emoción",
+  "subtitulos": "Presentes en todo momento, resaltando palabras clave"
+ },
+ "color_y_luz": "Paleta de colores vibrantes con alto contraste para separar personajes del fondo",
+ "camara_y_transiciones": [
+  "Zooms rápidos",
+  "Cortes directos",
+  "Movimientos de cámara tipo 'shake' para enfatizar impacto"
+ ],
+ "efectos": [
+  "Sonidos de sellos",
+  "Efectos de dinero",
+  "Sonidos de dibujos animados para enfatizar emociones"
+ ],
+ "graficos_y_datos": "Uso de balanzas, documentos legales y sellos de 'embargado' para simplificar conceptos complejos",
+ "sonido": {
+  "voz": "Narración en off con tono sarcástico y educativo",
+  "musica": "Música de fondo rítmica y juguetona que cambia según la tensión",
+  "efectos_sonido": [
+   "Sello",
+   "Dinero",
+   "Caja fuerte",
+   "Transiciones"
+  ],
+  "mezcla": "Voces claras sobre música de fondo con efectos de sonido destacados"
+ },
+ "que_lo_hace_premium": [
+  "Animación fluida",
+  "Guion estructurado con conflicto y resolución",
+  "Uso inteligente de metáforas visuales"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico con rebote",
+   "como_hacerlo_en_codigo": "Usar 'spring' para animar la escala y opacidad del texto"
+  },
+  {
+   "tecnica": "Transiciones de zoom",
+   "como_hacerlo_en_codigo": "Interpolación de la propiedad 'transform: scale' en el contenedor principal"
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de vídeos cortos donde se analicen términos financieros complejos usando situaciones cotidianas absurdas",
+ "mecanismo_humor": "identificación + exageración",
+ "estilo_visual_align": "documental (2D con personajes)",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

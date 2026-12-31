@@ -1,0 +1,103 @@
+{
+ "id": "TOUUHxUDTI0",
+ "url": "https://www.youtube.com/shorts/TOUUHxUDTI0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Le preguntaron qué es EBITDA en la entrevista y respondió ESTO #shorts",
+ "canal": "Criterio de Capital",
+ "vistas": 1252,
+ "ratio": 24.5,
+ "duracion_s": 22,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales / anécdotas de inversión",
+ "hook": {
+  "texto_y_visual_0_3s": "Se ve al protagonista gesticulando mientras se superpone una notificación flotante estilo smartphone con la pregunta ¿Usted sabe qué es EBITDA?",
+  "tecnica": "Notificación flotante emergente tipo UI de chat/app simulando una pregunta real de entrevista",
+  "por_que_engancha": "Genera curiosidad inmediata y tensión sobre una situación de entrevista incómoda muy relatable"
+ },
+ "segundo_gancho": "\"Usted me va a enseñar... y nunca lo vuelvo a preguntar en la vida\"",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Plano medio del entrevistado hablando y notificación flotante apareciendo",
+   "tecnica_visual": "Incrustación de UI simulada de notificación con tipografía clara y fondo oscuro"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 8,
+   "que_se_ve": "Primer plano del ponente sonriendo y gesticulando con subtítulos dinámicos resaltados",
+   "tecnica_visual": "Subtítulos estilo karaoke con palabras clave en amarillo vibrante"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 15,
+   "que_se_ve": "Cita en pantalla completa con marco translúcido sobre el ponente",
+   "tecnica_visual": "Cita textual destacada en un recuadro translúcido semitransparente"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 22,
+   "que_se_ve": "Plano medio finalizando la anécdota con risa y movimiento de manos",
+   "tecnica_visual": "Corte limpio y énfasis tipográfico en la palabra clave final"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 2,
+  "segundos_por_plano_medio": 11,
+  "comentario": "Ritmo conversacional natural apoyado por gráficos en pantalla que mantienen la atención"
+ },
+ "momento_wow": {
+  "segundo": 8,
+  "que_pasa": "Aparece una tarjeta flotante con la frase exacta y un borde elegante simulando una cita célebre de la entrevista"
+ },
+ "cierre": {
+  "tipo": "anécdota resuelta con moraleja implícita",
+  "hace_bucle": false,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con alta legibilidad en vertical (estilo Montserrat o similar)",
+  "animacion": "Aparición instantánea palabra por palabra con resaltado en amarillo para términos clave",
+  "subtitulos": "Inferiores centrados, máximo 4 palabras por línea"
+ },
+ "color_y_luz": "Monocromático (blanco y negro) con acentos de color en notificaciones y texto destacado",
+ "camara_y_transiciones": [
+  "Plano medio fijo sin movimientos bruscos de cámara",
+  "Transiciones por corte directo"
+ ],
+ "efectos": [
+  "Efecto de vibración sutil en texto",
+  "Aparición de capas UI translúcidas"
+ ],
+ "graficos_y_datos": "Notificaciones estilo iOS/Android simuladas y tarjetas de citas flotantes",
+ "sonido": {
+  "voz": "Voz en off clara, cercana y con tono confesional",
+  "musica": "Fondo instrumental sutil y corporativo con baja ganancia",
+  "efectos_sonido": [
+   "Sonido pop sutil al aparecer la notificación"
+  ],
+  "mezcla": "Voz prioritaria, música y efectos a volumen bajo sin competir"
+ },
+ "que_lo_hace_premium": [
+  "Uso inteligente de elementos UI flotantes que contextualizan la historia",
+  "Tratamiento estético monocromático elegante",
+  "Tipografía dinámica muy cuidada"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Notificación flotante estilo app de mensajería",
+   "como_hacerlo_en_codigo": "Crear un componente AbsoluteFill con un div posicionado arriba, usar useCurrentFrame para animar la opacidad y translateY con interpolación easeOut, añadiendo bordes redondeados y sombra sutil."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos tipo karaoke con palabra destacada",
+   "como_hacerlo_en_codigo": "Dividir el texto en palabras con sus tiempos de inicio y fin, calcular el frame actual con useVideoConfig y aplicar estilo condicional en color amarillo a la palabra activa."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un short animado en Remotion donde un personaje 2D explique un concepto financiero complejo usando notificaciones flotantes de chat que simulan preguntas difíciles de jefes o clientes.",
+ "mecanismo_humor": "ironía",
+ "estilo_visual_align": "cara + tipografia",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

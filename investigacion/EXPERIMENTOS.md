@@ -2,7 +2,7 @@
 
 *Lo leen todos los agentes antes de decidir. Arriba, lo más reciente. Limpiado el 26 dic 2026: todo lo anterior está, íntegro,
 en `investigacion/historico/EXPERIMENTOS-hasta-26-dic.md` (consúltalo solo si buscas una hipótesis vieja). **La numeración
-sigue en H108.***
+sigue en H110.***
 
 **Quién escribe qué:** Investigación, Ideas y el manager abren hipótesis · Producción y Decisiones apuntan qué publicación
 prueba cada una · **Resultados** mide y es el único que mueve a ESCALAR o MATAR, con cifras.
@@ -115,6 +115,28 @@ Las fórmulas bloqueadas están en `ERRORES.md`. Además: retos de ahorro con ca
   TikTok? Si es así, el problema de Instagram es de la cuenta (pocos seguidores), no del vídeo.
 
 ## Hipótesis de Investigación, por fecha
+
+### Abiertas el 31 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini; 25 canales pequeños revisados)
+- **H108 · Las partes 2 y 3 abren contando qué votó la mayoría («La mayoría eligió A… así que…») y lo dicen en el título.** Fuera, las series que no se caen
+  después de la parte 1 hacen eso: Narraith titula «Most of you said A… [lo que pasó] (Pt. N)» y abre la parte con los comentarios que votaron (`9EOabwC_uBw`, G);
+  sus partes 3–10 se quedan en 1.100–1.450. Lockdown (Kamal Banna Ji, `xqqh-ggu49E`, G): parte 1 6,0 mil → **parte 2 1,6 mil (27 %)** → partes 3, 4 y 5 estables en
+  ~1.300. **En contra:** partir en ramas (pickyourend, 2A con 639 y finales 2/4 y 3/4 con 14 y 43) y alargar la serie (Narraith, partes 11–16: 128–227).
+  **Probar:** W01-02 y W01-03 ya están montados, así que va en su **caption** (Decisiones: «La mayoría eligió…» si hay comentarios con A o B; si no, nada) y entero en
+  **«La cafetería por un euro»** (W01-06 y W01-07: primera frase «La mayoría eligió…» y la misma frase en el título, grabadas después de ver los votos de la parte anterior).
+  Una sola línea de historia, nunca ramas. **Métrica:** vuelta parte 2/parte 1 en Instagram a 7 d ≥ 27 % (fuera) frente a «La herencia» (sin la frase); comentarios
+  con A o B por 1.000 vistas en la parte 1 de la serie siguiente. **Refuerza H105 y H107.**
+- **H109 · Básico de molde fijo «Tus 1.000 $ en [marca u objeto que conoces] en [año]: ¿A o B?», eligiendo antes de ver, llega a 1.000 y a 2 guardados o compartidos
+  por cada 100 alcanzados.** Dos canales diminutos lo hacen siempre igual y casi nunca bajan: **MarketStories (12 subs) 16 de 20 ≥1.000** («POV: invertiste 1.000 $ en
+  Netflix contra Disney en 2012», 3,3 mil, r 277, G) y **True Countryballs (10 subs) 17 de 20** («Tu padre puso 1.000 $ en 2010: ¿Netflix o Disney?», r 131, G; «Una consola
+  costaba X. ¿Y si hubieras comprado acciones?», 1.100–1.400 siempre). Con Adulto En Apuros (8 de 9) son 3 canales con el mecanismo «elige y se equivoca» de ERRORES.md.
+  **En contra:** sin marca conocida (bitcoin u oro, 76) y la decisión de un famoso que tú no tomas (Billionaire Study Club 0 de 20). **Probar (Temas):** la casilla
+  pendiente **analizar una empresa** con T-50 (Netflix contra Disney) en este molde: dos montones de billetes en la mesa de Alain que crecen o menguan cada año, sin
+  gráfica; cifras pasadas con fecha y «no garantiza nada»; una sola cifra en la voz. Si funciona, el molde se repite con otra pareja (consola contra acciones de quien la
+  hacía). **Métrica:** vistas en Instagram a 7 d ≥ 1.000 y (guardados + compartidos) / alcance ≥ 2 % (H106).
+- **Refuerzo H105 y casilla patrimonio:** jhon y su mundo (España, euros, 16 de 20 ≥1.000, siempre 55–58 s) con «¿Le firmarías el aval?» 9,4 mil (`hhao3f7o6pY`, G): un familiar
+  pide una firma y el que mira decide. Serie candidata «La firma» y básico «Antes de avalar, dos preguntas» (RADAR #4).
+- **Pieza nueva para las pistas (RADAR #7):** la oferta que **sube a la vista** (Outdoor Kyle, 171 $ → 10.000 $, `EygBmzJXCKo`) y «suena fácil… pero hay una condición» en el s 6
+  (`2H4fRekQTGg`): para la parte 2 de la cafetería (te ofrecen comprar tu parte, cada vez más).
 
 ### Abiertas el 30 dic (Investigación, ronda de tarde)
 - **Tema caliente: el balance del año, «10.000 $ el 1 ene en S&P 500, oro o bitcoin» (al 22 dic: ~10.690 $ / ~8.357 $ / ~5.483 $; S&P +6,9 %, oro −16,4 %, bitcoin −45,2 %) (caduca el 3 ene).** Fuente: tabla de Charlie Bilello citada por Clark.com (cifras sin el cierre del 31 dic). **Sin vídeo de ACTUALIDAD:** GUIA.md, «Publicación», dice ARRANQUE. Pasa al banco de temas de enero como básico («Hace un año te daban 10.000 $: ¿dónde los ponías?», mecanismo «el que mira elige y se equivoca»), con la cifra del cierre. Descartados: actas de la Fed hoy (concepto sin elección), bono a 10 años en 5,07 % (dato suelto de EE. UU.), ataques de EE. UU. a Cuba (sin decisión de dinero).

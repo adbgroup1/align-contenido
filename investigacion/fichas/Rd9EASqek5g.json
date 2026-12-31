@@ -1,0 +1,85 @@
+{
+ "id": "Rd9EASqek5g",
+ "url": "https://www.youtube.com/shorts/Rd9EASqek5g",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "POV: You Invested $1,000 in Netflix vs Disney in 2012",
+ "canal": "MarketStories",
+ "vistas": 3324,
+ "ratio": 277,
+ "duracion_s": 25,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales e inversión",
+ "hook": {
+  "texto_y_visual_0_3s": "POV: You Invested $1,000 in 2012 and never sold con logos de Netflix y Disney arriba",
+  "tecnica": "planteamiento de situación hipotética atractiva (POV) + comparación de marcas reconocidas",
+  "por_que_engancha": "activa la curiosidad inmediata sobre el valor del dinero invertido en el pasado en empresas cotidianas"
+ },
+ "segundo_gancho": "La volatilidad inicial y el cruce dinámico de las líneas donde Netflix empieza a dispararse frente a Disney.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 25,
+   "que_se_ve": "Gráfico de líneas temporal que compara la inversión de $1000 en Netflix vs Disney desde 2012 hasta 2026, con un vídeo meme en bucle abajo que reacciona al ritmo de la música.",
+   "tecnica_visual": "Line chart animado con datos históricos sincronizados, split-screen vertical con meme de baile abajo"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 0,
+  "segundos_por_plano_medio": 25,
+  "comentario": "Plano continuo estático en la gráfica con saltos temporales muy fluidos y acelerados"
+ },
+ "momento_wow": {
+  "segundo": 20,
+  "que_pasa": "Netflix alcanza su pico máximo histórico superando los $70,000 mientras la música cae con fuerza y el meme baila intensamente"
+ },
+ "cierre": {
+  "tipo": "stop en el valor final del año 2026",
+  "hace_bucle": true,
+  "cta": "ninguna explícita, se apoya en el impacto visual del resultado"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa y legible tipo Montserrat o Inter",
+  "animacion": "cambios dinámicos de cifras numéricas actualizándose en tiempo real",
+  "subtitulos": "no aplica, texto fijo de fechas y valores monetarios"
+ },
+ "color_y_luz": "Fondo blanco limpio para el gráfico financiero con líneas contrastadas en rojo (Netflix) y azul (Disney), y vídeo inferior en blanco y negro.",
+ "camara_y_transiciones": [
+  "plano fijo general sin movimientos de cámara virtuales",
+  "transiciones temporales por interpolación suave de datos"
+ ],
+ "efectos": [
+  "zoom sutil en el meme inferior según el ritmo musical",
+  "actualización fluida (tweening) de los contadores numéricos de dinero"
+ ],
+ "graficos_y_datos": "Gráfico de líneas financiero bidimensional con eje X cronológico y eje Y monetario, acompañado de avatares circulares de las marcas.",
+ "sonido": {
+  "voz": "sin voz en off, todo narrado por la música y los datos visuales",
+  "musica": "pista electrónica con bajo potente y repetitivo tipo phonk/memeracing",
+  "efectos_sonido": [
+   "beats musicales marcados que actúan como golpe de atención"
+  ],
+  "mezcla": "música alta y protagonista que dicta el ritmo visual"
+ },
+ "que_lo_hace_premium": [
+  "interpolación de datos financieros muy fluida y precisa",
+  "combinación perfecta entre meme cultural abajo y datos serios arriba",
+  "sincronización milimétrica entre los picos del gráfico y el beat musical"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico de líneas con animación de crecimiento basada en datos de arrays temporales",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() para interpolar coordenadas SVG path y animar los puntos de los valores mes a mes con spring()."
+  },
+  {
+   "tecnica": "Contador numérico de dinero sincronizado",
+   "como_hacerlo_en_codigo": "Interpolate con interpolate(frame, [start, end], [1000, 70345]) formateando con Intl.NumberFormat para moneda."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una plantilla en Remotion reutilizable para batallas de inversiones históricas donde el usuario solo cambie un archivo JSON con los datos bursátiles mensuales.",
+ "mecanismo_humor": "ironía (meme abajo)",
+ "estilo_visual_align": "grafica + split",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

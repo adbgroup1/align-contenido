@@ -1,0 +1,98 @@
+{
+ "id": "eZWHqHYCeWk",
+ "url": "https://www.youtube.com/shorts/eZWHqHYCeWk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Falabella gana más como banco que como tienda 🏦 #shorts",
+ "canal": "Sigue la Plata",
+ "vistas": 1007,
+ "ratio": 21.9,
+ "duracion_s": 32,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas y Negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande en pantalla: \"FALABELLA: MÁS BANCO QUE TIENDA\" sobre un plano aéreo de un centro comercial.",
+  "tecnica": "Contraste de valor",
+  "por_que_engancha": "Desafía la percepción común del espectador sobre una marca conocida, generando curiosidad inmediata."
+ },
+ "segundo_gancho": "La revelación de que el 79% de los ingresos no provienen de la venta minorista, sino de servicios financieros.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Plano aéreo de centro comercial y luego una mano usando una tarjeta en un torniquete.",
+   "tecnica_visual": "Corte rápido y zoom in"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 15,
+   "que_se_ve": "Persona pintando una pared y luego cajeros trabajando.",
+   "tecnica_visual": "Superposición de datos estadísticos"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 32,
+   "que_se_ve": "Vistas de ciudad, centro comercial y cierre con logo.",
+   "tecnica_visual": "Transiciones fluidas con texto dinámico"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 4,
+  "comentario": "Ritmo constante y dinámico, sincronizado con la locución para mantener la atención."
+ },
+ "momento_wow": {
+  "segundo": 11,
+  "que_pasa": "Se revela que, aunque las tiendas generan el 79% de los ingresos, solo aportan el 41% del EBITDA, exponiendo la baja rentabilidad del retail frente a la banca."
+ },
+ "cierre": {
+  "tipo": "Resumen reflexivo",
+  "hace_bucle": true,
+  "cta": "Sigue la plata"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, alta legibilidad",
+  "animacion": "Aparición tipo máquina de escribir o desvanecimiento rápido",
+  "subtitulos": "Presentes en el centro de la pantalla"
+ },
+ "color_y_luz": "Colores neutros con acentos amarillos para resaltar datos clave.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom lento (Ken Burns effect)"
+ ],
+ "efectos": [
+  "Texto flotante",
+  "Superposición de gráficos"
+ ],
+ "graficos_y_datos": "Gráficos de barras simples y porcentajes destacados en tipografía grande.",
+ "sonido": {
+  "voz": "Narración clara, tono profesional y directo",
+  "musica": "Lo-fi beat con ritmo constante",
+  "efectos_sonido": [
+   "Sonido de caja registradora",
+   "Sonido de escaneo"
+  ],
+  "mezcla": "Voz predominante con música de fondo sutil"
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta entre datos y visuales",
+  "Narrativa clara y concisa",
+  "Uso inteligente de la tipografía para retener la atención"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico sincronizado",
+   "como_hacerlo_en_codigo": "Usar el hook 'useCurrentFrame' para controlar la opacidad y posición de los componentes de texto según el tiempo de audio."
+  },
+  {
+   "tecnica": "Gráficos de barras animados",
+   "como_hacerlo_en_codigo": "Utilizar 'react-spring' para animar el ancho de los contenedores de las barras de datos basándose en los valores porcentuales."
+  }
+ ],
+ "idea_para_ALIGN": "Utilizar una pantalla dividida donde se muestre el flujo de dinero (banco vs retail) en tiempo real mientras se narra la historia.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual_align": "tipografia + documental",
+ "se_entiende_fuera": "no (Chile)",
+ "ronda": "2026-12-31 noche"
+}

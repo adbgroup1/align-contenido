@@ -1,0 +1,115 @@
+{
+ "id": "2BVsvSGuQO0",
+ "url": "https://www.youtube.com/shorts/2BVsvSGuQO0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "¿Tu dinero durará todo tu retiro? #shorts",
+ "canal": "BMS | Better Made Solutions",
+ "vistas": 1237,
+ "ratio": 123.7,
+ "duracion_s": 27,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas personales y jubilación",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande en pantalla '¿CUÁNTO DURARÁ TU DINERO?' con una persona hablando a cámara con expresión seria.",
+  "tecnica": "Pregunta directa sobre un dolor latente del espectador y texto superior destacado.",
+  "por_que_engancha": "Genera incertidumbre inmediata sobre la seguridad financiera a largo plazo."
+ },
+ "segundo_gancho": "Imaginarse jubilado con un ingreso mensual de por vida mediante estrategias financieras.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Presentador hablando en plano medio con subtítulos dinámicos de color amarillo y blanco.",
+   "tecnica_visual": "Plano medio con iluminación cálida y subtítulos resaltados."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 9,
+   "que_se_ve": "Pareja mayor revisando documentos financieros en una mesa.",
+   "tecnica_visual": "B-roll emocional ilustrando la planificación de la jubilación."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 12,
+   "que_se_ve": "Gráfico de icono de calendario con símbolos de dinero y texto 'INGRESO DE POR VIDA'.",
+   "tecnica_visual": "Inserción de gráfico animado sobre la cara del orador."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 18,
+   "que_se_ve": "Pareja caminando por la playa descalzos al atardecer.",
+   "tecnica_visual": "B-roll evocador de tranquilidad y libertad financiera."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 22,
+   "que_se_ve": "Abuelos jugando alegremente con sus nietos en la sala.",
+   "tecnica_visual": "B-roll familiar reforzando el beneficio emocional del ahorro."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 27,
+   "que_se_ve": "Presentador pidiendo comentar la palabra clave para la llamada a la acción.",
+   "tecnica_visual": "Plano medio con llamada a la acción clara en texto superior."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 4.5,
+  "comentario": "Alternancia equilibrada entre la presencia del experto y secuencias de video emocional que retienen la atención."
+ },
+ "momento_wow": {
+  "segundo": 10,
+  "que_pasa": "Aparece un gráfico animado de calendario con dinero sobre el presentador para introducir el concepto de ingreso vitalicio."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción directa por comentarios",
+  "hace_bucle": false,
+  "cta": "Comenta la palabra ANUALIDAD y conversamos sobre tu futuro."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con alta legibilidad en dispositivos móviles",
+  "animacion": "Texto flotante y sincronizado palabra por palabra al ritmo de la voz",
+  "subtitulos": "Palabras clave resaltadas en amarillo y el resto en blanco"
+ },
+ "color_y_luz": "Paleta cálida y hogareña con tonos marrones, beige y luz suave indirecta",
+ "camira_y_transiciones": [
+  "Cortes directos rápidos",
+  "Transiciones limpias entre B-roll y plano principal"
+ ],
+ "efectos": [
+  "Subtítulos dinámicos interactivos",
+  "Iconografía animada flotante"
+ ],
+ "graficos_y_datos": "Texto superior con pregunta gancho y sello visual de ingreso de por vida con icono de calendario y dólar.",
+ "sonido": {
+  "voz": "Locución cercana, persuasiva y con tono de autoridad",
+  "musica": "Fondo instrumental suave y motivador",
+  "efectos_sonido": [
+   "Sonidos sutiles de transición en los cambios de escena"
+  ],
+  "mezcla": "Voz principal alta y clara con música en volumen moderado"
+ },
+ "que_lo_hace_premium": [
+  "Uso estratégico de B-roll emocional de alta calidad",
+  "Sincronización impecable de subtítulos dinámicos",
+  "Estructura narrativa orientada a la conversión"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos dinámicos estilo karaoke con palabras clave en amarillo",
+   "como_hacerlo_en_codigo": "Usa un componente de React con useCurrentFrame() para calcular el tiempo exacto de cada palabra y cambiar su color a amarillo mientras las demás permanecen en blanco."
+  },
+  {
+   "tecnica": "Pop-up de gráficos animados con iconos y textos flotantes",
+   "como_hacerlo_en_codigo": "Utiliza interpolate() de Remotion para animar la propiedad scale y opacity de un contenedor flex con bordes redondeados y sombra paralela."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo en formato de código Remotion donde se simule una calculadora interactiva de ahorro vitalicio que aparezca flotando en 3D mientras un avatar explica los datos.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual_align": "cara + b-roll",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

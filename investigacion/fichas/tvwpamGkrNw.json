@@ -1,0 +1,109 @@
+{
+ "id": "tvwpamGkrNw",
+ "url": "https://www.youtube.com/shorts/tvwpamGkrNw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Don't Put Your House in a Trust Until You See This #shorts",
+ "canal": "Jonathan Mercado",
+ "vistas": 20333,
+ "ratio": 0.5,
+ "duracion_s": 57,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales / planificación patrimonial",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto grande arriba en banner rojo con emoji de advertencia y corona: 'DON'T PUT YOUR HOUSE IN A TRUST UNTIL YOU SEE THIS', con el speaker gesticulando sorprendido.",
+  "tecnica": "Advertencia urgente de alto valor + formato de reacción en split-screen",
+  "por_que_engancha": "Genera miedo inmediato a cometer un error costoso con un activo principal (la casa), prometiendo información indispensable antes de actuar."
+ },
+ "segundo_gancho": "A los 0:04 segundos plantea la lista numerada en un panel gráfico lateral derecho que se va completando en directo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Split-screen: a la izquierda un hombre tomando notas pensativo; a la derecha el speaker gesticulando con gafas oscuras.",
+   "tecnica_visual": "Banner superior llamativo con caja roja y subtítulo inferior dinámico."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 17,
+   "que_se_ve": "Panel lateral derecho con la lista 'PUTTING YOUR HOME IN A LIVING TRUST', resaltando el punto 1.",
+   "tecnica_visual": "Aparición progresiva de texto con check/números y animaciones de tipografía."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 30,
+   "que_se_ve": "El panel añade el punto 2 ('Use Successor Beneficiaries') mientras el speaker explica gesticulando.",
+   "tecnica_visual": "Actualización en tiempo real del checklist gráfico."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 38,
+   "que_se_ve": "El panel añade el punto 3 ('Update Your Insurance').",
+   "tecnica_visual": "Checklist dinámico y apoyo visual con subtítulos automáticos estilo karaoke."
+  },
+  {
+   "desde_s": 38,
+   "hasta_s": 57,
+   "que_se_ve": "Punto 4 ('File the Deed with the County') y cierre con llamada a la acción inferior.",
+   "tecnica_visual": "Barra inferior fija con CTA para comentar una palabra clave y proteger a la familia."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 9.5,
+  "comentario": "El vídeo mantiene una toma continua principal en split-screen con inserciones gráficas dinámicas que evolucionan paso a paso sin cortes bruscos de cámara."
+ },
+ "momento_wow": {
+  "segundo": 13,
+  "que_pasa": "La revelación de que si los nombres no coinciden exactamente, el condado puede reevaluar la propiedad y subir los impuestos drásticamente."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción interactiva por comentarios",
+  "hace_bucle": true,
+  "cta": "Comenta 'TRUST' para proteger a la familia de la manera correcta"
+ },
+ "tipografia": {
+  "estilo": "Palos secos gruesos, alta legibilidad en móviles (Sans-serif bold)",
+  "animacion": "Texto flotante con énfasis de color en palabras clave",
+  "subtitulos": "Estilo karaoke dinámico palabra por palabra con colores contrastados"
+ },
+ "color_y_luz": "Contraste alto, iluminación cálida de estudio en el lado derecho y luz ambiental natural a la izquierda.",
+ "camara_y_transiciones": [
+  "Split-screen vertical fijo 50/50",
+  "Transiciones limpias por aparición de elementos gráficos vectoriales"
+ ],
+ "efectos": [
+  "Banner superior parpadeante con icono de peligro",
+  "Sombras paralelas en paneles de texto"
+ ],
+ "graficos_y_datos": "Lista numerada interactiva que actúa como índice visual del contenido en la mitad derecha superior.",
+ "sonido": {
+  "voz": "Voz en off enérgica, clara, con tono de urgencia y autoridad",
+  "musica": "Fondo instrumental corporativo de suspense con bajo ritmo constante",
+  "efectos_sonido": [
+   "Pops sutiles al aparecer cada punto de la lista"
+  ],
+  "mezcla": "Voz nítida y perfectamente inteligible sobre la música de fondo"
+ },
+ "que_lo_hace_premium": [
+  "Integración fluida de checklist animado que refuerza la retención cognitiva",
+  "Uso de formato de reacción dividido que aporta dinamismo visual",
+  "Subtítulos perfectamente sincronizados y estilizados"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Checklist animado paso a paso",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() con interpolaciones lineales (interpolate) para revelar cada elemento de una lista con una animación de escala y opacidad progresiva sincronizada con el audio."
+  },
+  {
+   "tecnica": "Subtítulos tipo karaoke con resaltado de color",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo (timestamps) y aplicar un cambio de color condicional basado en el frame actual de Remotion."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un template en Remotion donde una lista de 4 errores financieros aparezca como un checklist interactivo animado al lado de un avatar animado o vídeo en bucle.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual_align": "cara + lista",
+ "se_entiende_fuera": "no (EE. UU.)",
+ "ronda": "2026-12-31 noche"
+}

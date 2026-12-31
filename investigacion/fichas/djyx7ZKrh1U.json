@@ -1,0 +1,108 @@
+{
+ "id": "djyx7ZKrh1U",
+ "url": "https://www.youtube.com/shorts/djyx7ZKrh1U",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Yahoo offered $1B for Facebook. Why Zuckerberg said no #shorts",
+ "canal": "Billionaire Study Club",
+ "vistas": 968,
+ "ratio": 20.2,
+ "duracion_s": 20,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales / biografías de billonarios",
+ "hook": {
+  "texto_y_visual_0_3s": "Foto de Mark Zuckerberg y texto '$1B OFFER. HE SAID NO. IT TORE FACEBOOK APART.'",
+  "tecnica": "Curiosidad extrema + cifra impactante en la primera línea",
+  "por_que_engancha": "Rompe patrones al revelar que alguien rechazó mil millones de dólares a los 22 años"
+ },
+ "segundo_gancho": "En el segundo 10 introduce el contraste de la valoración actual de Forbes ($258B)",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Foto de Mark Zuckerberg joven, primer plano con texto grande",
+   "tecnica_visual": "Zoom in rápido y subtítulos dinámicos de colores"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 4,
+   "que_se_ve": "Foto sonriente de Mark con corbata",
+   "tecnica_visual": "Cambio de foto con etiqueta de edad"
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Vídeo de Mark hablando",
+   "tecnica_visual": "Cortes dinámicos sincronizados con la voz sobre la presión del consejo"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 15,
+   "que_se_ve": "Gráfica de crecimiento y datos de IPO",
+   "tecnica_visual": "Highlight en amarillo de cifras clave ($104B y $258B)"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 20,
+   "que_se_ve": "Llamada a la acción final con logo de Billionaire Study Club",
+   "tecnica_visual": "Pantalla estática de cierre con animación de corona"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo frenético y constante que mantiene la atención sin dejar de parpadear"
+ },
+ "momento_wow": {
+  "segundo": 10,
+  "que_pasa": "Se revela la cifra astronómica de la salida a bolsa en 2012 ($104B)"
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción interactiva y educativa",
+  "hace_bucle": true,
+  "cta": "Follow for the decision behind every fortune"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold y moderna (tipo Montserrat / Impact)",
+  "animacion": "Texto flotante con resaltado alterno en amarillo",
+  "subtitulos": "Palabra por palabra centrado abajo"
+ },
+ "color_y_luz": "Azul corporativo de fondo con alta saturación y contraste marcado",
+ "camara_y_transiciones": [
+  "Zoom in progresivo en fotos fijas",
+  "Cortes directos sin transiciones complejas"
+ ],
+ "efectos": [
+  "Aparición de cuadros de texto flotantes",
+  "Resaltado dinámico de palabras clave"
+ ],
+ "graficos_y_datos": "Uso intensivo de números grandes destacados en amarillo con borde negro",
+ "sonido": {
+  "voz": "Narración masculina en inglés con tono enérgico y profesional",
+  "musica": "Beat de fondo hip-hop lo-fi motivacional",
+  "efectos_sonido": [
+   "Whooshes en cada cambio de texto o imagen"
+  ],
+  "mezcla": "Voz alta y clara por encima de la música"
+ },
+ "que_lo_hace_premium": [
+  "Uso impecable de la jerarquía visual en los subtítulos",
+  "Sincronización perfecta entre audio, texto y gráficos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico palabra por palabra con resaltado en color",
+   "como_hacerlo_en_codigo": "Usar un array de palabras con marcas de tiempo (timestamps) y mapear sobre ellas aplicando scale y color condicional usando interpolate en Remotion."
+  },
+  {
+   "tecnica": "Zoom in continuo en imágenes estáticas (Ken Burns effect)",
+   "como_hacerlo_en_codigo": "Aplicar una transformación CSS scale animada linealmente desde 1 hasta 1.15 usando useCurrentFrame()."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo sobre los primeros inversores de Apple usando exactamente la misma plantilla de subtítulos resaltados y contadores numéricos animados.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual_align": "cara + tipografia",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

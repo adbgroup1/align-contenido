@@ -1,0 +1,116 @@
+{
+ "id": "yY9X2Pwi4Vs",
+ "url": "https://www.youtube.com/shorts/yY9X2Pwi4Vs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Stranger Leaves $100,000 & a Ticking Tablet on a 2:15 AM Flight (Part 1) — You Decide! #shorts",
+ "canal": "Theo & Bloop",
+ "vistas": 951,
+ "ratio": 67.9,
+ "duracion_s": 57,
+ "formato": "motion sin cara",
+ "nicho": "narrativa interactiva / dilemas",
+ "hook": {
+  "texto_y_visual_0_3s": "Planteamiento nocturno a 35,000 pies en el asiento 12B de un avión.",
+  "tecnica": "In media res / Misterio de alto riesgo",
+  "por_que_engancha": "Genera intriga inmediata sobre una situación límite en un vuelo nocturno."
+ },
+ "segundo_gancho": "Un pasajero entrega una tablet con cuenta atrás de 5 minutos y huye.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Dos pasajeros sentados en fila 12 de noche.",
+   "tecnica_visual": "Plano frontal fijo con textos indicadores superpuestos."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 17,
+   "que_se_ve": "Pasajero 12A entrega tablet con temporizador en rojo.",
+   "tecnica_visual": "Zoom a la pantalla con cuenta atrás activa."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 23,
+   "que_se_ve": "Pasajero 12A deja sobre rojo y escapa al fondo.",
+   "tecnica_visual": "Desplazamiento de personaje hacia el fondo de cabina."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 30,
+   "que_se_ve": "Primer plano de la nota con la oferta de $100,000.",
+   "tecnica_visual": "Plano cenital en mesa plegable."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 40,
+   "que_se_ve": "Llegada de la azafata interrogando al protagonista.",
+   "tecnica_visual": "Aparición de personaje con cambio de expresión facial."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 57,
+   "que_se_ve": "Pantalla de decisión con Opción A y Opción B.",
+   "tecnica_visual": "Interfaz estilo videojuego con botones destacados."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 7.1,
+  "comentario": "Ritmo constante que escala la tensión mediante decisiones por tiempo."
+ },
+ "momento_wow": {
+  "segundo": 24,
+  "que_pasa": "Aparición del mensaje del sobre prometiendo $100,000 junto al temporizador."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción interactiva (Dilema A/B)",
+  "hace_bucle": false,
+  "cta": "Comentar 'A' o seguir para 'B'"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold de alta legibilidad estilo interfaz",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz",
+  "subtitulos": "Texto inferior en blanco y amarillo resaltado sobre fondo oscuro"
+ },
+ "color_y_luz": "Gama de azules oscuros de cabina nocturna con acentos de alerta en rojo y amarillo.",
+ "camara_y_transiciones": [
+  "Cortes directos entre planos frontales y cenitales",
+  "Zooms rápidos hacia elementos clave"
+ ],
+ "efectos": [
+  "Temporizador digital dinámico",
+  "Iconos de advertencia e interrogación animados"
+ ],
+ "graficos_y_datos": "Carteles flotantes de UI indicando hora, altitud, fila y opciones A/B.",
+ "sonido": {
+  "voz": "Narración en off estilo suspenso / misterio",
+  "musica": "Banda sonora ambiental de tensión creciente",
+  "efectos_sonido": [
+   "Beep de temporizador",
+   "Pasos",
+   "Efecto de impacto de texto"
+  ],
+  "mezcla": "Voz narrativa clara en primer plano sobre música de fondo sutil."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes y escenarios 3D limpios y estilizados",
+  "UI clara que simula la experiencia de un videojuego narrativo"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Temporizador de cuenta atrás dinámico",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() para calcular minutos/segundos restantes y renderizar en formato 00:00:00."
+  },
+  {
+   "tecnica": "UI de dilema interactivo estilo juego",
+   "como_hacerlo_en_codigo": "Crear componentes de botones A/B animados con spring() en la propiedad transform scale."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato de dilema A/B para decisiones financieras de alto riesgo (ej. vender o mantener acciones en una caída de mercado).",
+ "mecanismo_humor": "giro",
+ "estilo_visual_align": "3D + rpg",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

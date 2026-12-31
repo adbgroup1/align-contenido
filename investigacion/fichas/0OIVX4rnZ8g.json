@@ -1,0 +1,126 @@
+{
+ "id": "0OIVX4rnZ8g",
+ "url": "https://www.youtube.com/shorts/0OIVX4rnZ8g",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Everyone Can See How Much MONEY You Have... 💰 #shorts #viral #story",
+ "canal": "Ifverse Stories",
+ "vistas": 1289,
+ "ratio": 92.1,
+ "duracion_s": 23,
+ "formato": "otro",
+ "nicho": "Narrativa moral / Dilemas financieros / Animación Roblox 3D",
+ "hook": {
+  "texto_y_visual_0_3s": "Aparece el personaje principal con un marcador flotante de '$12' sobre su cabeza y el texto 'You have TWELVE dollars'.",
+  "tecnica": "Empatía inmediata + Gamificación de estatus social",
+  "por_que_engancha": "Establece instantáneamente las reglas del universo (tu dinero es público y visible) y crea un conflicto de escasez extrema desde el segundo 0."
+ },
+ "segundo_gancho": "Aparecen personajes ricos ($90,000) entrando al restaurante mientras el protagonista con $12 se queda fuera bajo la lluvia.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Introducción del protagonista con $12 flotando sobre su cabeza entre otros personajes.",
+   "tecnica_visual": "Texto flotante estilo UI de videojuego (Roblox / UI sobre la cabeza)."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Personajes millonarios entran al restaurante VIP; el protagonista es rechazado en la lluvia.",
+   "tecnica_visual": "Efectos climáticos (lluvia) y animación de reacción del guardia."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 9,
+   "que_se_ve": "Conoce a un anciano hambriento con $0. Se muestra un plato de sopa que cuesta $12.",
+   "tecnica_visual": "Enfoque de producto 3D flotante con precio $12 en rojo."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 12,
+   "que_se_ve": "El protagonista le compra la sopa al anciano; ambos quedan con marcador de $0.",
+   "tecnica_visual": "Animación de interacción, cambio de interfaz en tiempo real de $12 a $0."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 16,
+   "que_se_ve": "Al día siguiente el anciano aparece rico con $5,000 y confeti.",
+   "tecnica_visual": "Sistema de partículas (confeti colorido) y cambio de color del marcador a verde."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 19,
+   "que_se_ve": "El anciano mira el $0 del protagonista y se aleja caminando sin ayudarlo.",
+   "tecnica_visual": "Movimiento de cámara cinemático y cambio de expresión facial."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 23,
+   "que_se_ve": "Pantalla de decisión moral con botones interactivos 'YES' y 'NO'.",
+   "tecnica_visual": "Overlay de UI interactiva con llamada a la acción clara."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 2.87,
+  "comentario": "Ritmo narrativo muy ágil que avanza rápido mediante el contraste de emociones y contadores monetarios."
+ },
+ "momento_wow": {
+  "segundo": 14,
+  "que_pasa": "El anciano a quien el protagonista ayudó aparece al día siguiente con $5,000 pero decide ignorar al protagonista que no tiene nada."
+ },
+ "cierre": {
+  "tipo": "Dilema ético interactivo (Call to Action para comentarios)",
+  "hace_bucle": false,
+  "cta": "¿Aún lo alimentarías? Responde YES o NO."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold ultra gruesa, estilo gamer/videojuego infantil.",
+  "animacion": "Pop-in escala con rebote y resaltado de palabras clave en colores amarillo/rojo/verde.",
+  "subtitulos": "Subtítulos dinámicos palabra por palabra centrados en pantalla."
+ },
+ "color_y_luz": "Iluminación 3D estilo Roblox con paleta contrastada: rojo para pobreza/escasez ($0, $12) y verde brillante para riqueza ($90,000, $5,000).",
+ "camara_y_transiciones": [
+  "Planos medios frontales tipo videojuego",
+  "Cortes directos entre el día y la noche",
+  "Panorámica lateral siguiendo el paso del anciano ignorando al protagonista"
+ ],
+ "efectos": [
+  "Partículas de confeti al ganar dinero",
+  "Efecto de lluvia cayendo en la noche",
+  "Indicadores de UI sobre las cabezas estilo MMORPG"
+ ],
+ "graficos_y_datos": "Cajas de texto estilo badge de UI flotantes sobre la cabeza de cada personaje que cambian dinámicamente de valor monetario.",
+ "sonido": {
+  "voz": "Voz en inglés sintética/narrador expresivo con tono dramático e inquisitivo.",
+  "musica": "Fondo instrumental tenso/emotivo de fondo suave.",
+  "efectos_sonido": [
+   "Chime de dinero / compra",
+   "Efecto de confeti / fiesta",
+   "Sonido de lluvia",
+   "Pop de botones al final"
+  ],
+  "mezcla": "Voz en primer plano limpia con efectos de sonido puntuales para enfatizar las transiciones monetarias."
+ },
+ "que_lo_hace_premium": [
+  "Uso de estética Roblox muy atractiva para audiencias jóvenes y virales en Shorts.",
+  "Clara narrativa visual basada en estados monetarios flotantes.",
+  "Hook psicológico basado en justicia/injusticia social y dilema ético."
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Etiqueta flotante de patrimonio sobre personaje",
+   "como_hacerlo_en_codigo": "Crear un componente React absoluto posicionado sobre las coordenadas 3D/2D del personaje. Usar `spring()` de Remotion para animar la escala al cambiar de valor (ej: de $12 rojo a $0 rojo o $5,000 verde)."
+  },
+  {
+   "tecnica": "Transición de valor dinámico e indicadores de color",
+   "como_hacerlo_en_codigo": "Interpolar el color de fondo del badge usando `interpolateColors(frame, [0, 10], ['#ff0000', '#00ff00'])` y actualizar el número dinámicamente según el estado del story script."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato de dilema moral financiero: Mostrar a dos inversores (uno cauteloso con $100 y uno arriesgado). El arriesgado pierde todo y el cauteloso lo ayuda; luego los roles se invierten. Finalizar preguntando a la audiencia qué estrategia financiera habrían elegido con un UI interactivo de decisiones.",
+ "mecanismo_humor": "ironía",
+ "estilo_visual_align": "rpg (3D tipo Roblox)",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

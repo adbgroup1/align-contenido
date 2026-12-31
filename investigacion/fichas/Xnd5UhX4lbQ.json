@@ -1,0 +1,114 @@
+{
+ "id": "Xnd5UhX4lbQ",
+ "url": "https://www.youtube.com/shorts/Xnd5UhX4lbQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Bed 14 Isn't Empty… (Part 2A – Choose A or B) #shorts #horrorstory #interactivestory",
+ "canal": "pickyourend ",
+ "vistas": 639,
+ "ratio": 20,
+ "duracion_s": 66,
+ "formato": "motion sin cara",
+ "nicho": "terror / misterio interactivo",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano oscuro de escaleras con cuenta atrás de reloj digital y texto 'The stairs'",
+  "tecnica": "Estética lo-fi de videojuego retro combinada con voz en off envolvente",
+  "por_que_engancha": "Genera una atmósfera inquietante inmediata y plantea un misterio interactivo que despierta curiosidad"
+ },
+ "segundo_gancho": "Alguien está en la cama 14 y respira, pero la supuesta paciente (Mia) está de pie a tu lado.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Subiendo las escaleras de un hospital abandonado en la oscuridad",
+   "tecnica_visual": "Cámara en primera persona con estilo 3D pixelado / low-poly"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 17,
+   "que_se_ve": "Entrada a Ward B, camas alineadas y una cama con sábanas desordenadas",
+   "tecnica_visual": "Iluminación tenue, transiciones rápidas de texto en pantalla"
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 35,
+   "que_se_ve": "Revisión de la cama 14 y portapapeles con datos de la paciente Mia",
+   "tecnica_visual": "Zoom sobre documento y texto grande impactante en rojo"
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 55,
+   "que_se_ve": "Se descubre a Mia acostada pero también detrás tuya tocando tu hombro",
+   "tecnica_visual": "Juego de perspectivas y revelación perturbadora"
+  },
+  {
+   "desde_s": 55,
+   "hasta_s": 66,
+   "que_se_ve": "Apagón a las 3:00 AM y pantalla de elección de final (A o B)",
+   "tecnica_visual": "Interfaz de videojuego retro tipo RPG o survival horror"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 2.3,
+  "comentario": "Ritmo muy dinámico guiado por los saltos de texto y la locución pausada pero tensa"
+ },
+ "momento_wow": {
+  "segundo": 39,
+  "que_se_ve": "El protagonista descubre que la paciente de la cama 14 es Mia, ¡pero Mia está justo detrás de él!"
+ },
+ "cierre": {
+  "tipo": "Pantalla de decisión interactiva con opciones A y B",
+  "hace_bucle": false,
+  "cta": "Elige sabiamente para la parte 3A y 3B"
+ },
+ "tipografia": {
+  "estilo": "Pixelada estilo arcade / terminal retro",
+  "animacion": "Aparición instantánea palabra por palabra sincronizada con la voz",
+  "subtitulos": "Centrales, mayúsculas, alternando colores blanco y rojo para destacar palabras clave"
+ },
+ "color_y_luz": "Paleta muy oscura, grises industriales, con acentos de luz cenital y texto en rojo sangre",
+ "camara_y_transiciones": [
+  "Cámara subjetiva en movimiento constante",
+  "Cortes secos y directos",
+  "Zooms bruscos para resaltar elementos clave"
+ ],
+ "efectos": [
+  "Efecto de cinta VHS / glitch sutil",
+  "Viñeta oscura en los bordes",
+  "Luces parpadeantes"
+ ],
+ "graficos_y_datos": "Interfaz de juego con hora (02:55 AM), ubicación (ASHGROVE WARD B) y menú final de opciones",
+ "sonido": {
+  "voz": "Narración profunda, susurrante y tétrica con reverb",
+  "musica": "Ambience oscuro de terror con sintetizadores de baja frecuencia",
+  "efectos_sonido": [
+   "Pasos crujiendo",
+   "Respiración pesada",
+   "Latidos de corazón",
+   "Campana o sonido de reloj digital"
+  ],
+  "mezcla": "Efectos de sonido muy presentes y localizados para generar inmersión espacial"
+ },
+ "que_lo_hace_premium": [
+  "Estética 3D low-poly muy cuidada y de moda",
+  "Narrativa interactiva enganchante",
+  "Sincronización milimétrica entre texto, voz y efectos de sonido"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico palabra por palabra con colores alternos",
+   "como_hacerlo_en_codigo": "Usar useVideoFrame() para calcular el índice de la palabra actual en un array de strings y aplicar estilo condicional rojo si es una palabra clave."
+  },
+  {
+   "tecnica": "Efecto CRT / VHS superpuesto",
+   "como_hacerlo_en_codigo": "Crear un componente AbsoluteFill con CSS mix-blend-mode overlay que dibuje líneas de escaneo (scanlines) y una ligera viñeta animada con opacidad variable."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta estética de misterio interactivo y decisiones (Tipo A o B) a un caso práctico de finanzas personales, por ejemplo: 'Son las 3 AM y tienes 2 deudas. Una de ellas respira bajo tu sábana... ¿Qué haces con tu tarjeta de crédito?'",
+ "mecanismo_humor": "giro",
+ "estilo_visual_align": "3D low-poly (serie)",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

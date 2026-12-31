@@ -1,140 +1,142 @@
 # RADAR · lo que funciona fuera ahora
 
-*Lo reescribe Investigación cada noche (GUIA.md, «Se aprende de fuera»). Última: **30 dic 2026, noche**. Base: fichas de los últimos 21 días.
-**Esta noche, 25 fichas, las 25 de Gemini** (vídeo visto entero): 14 de historias por partes, en segunda persona o animación con diálogo, y 11 de
-inversión y vivienda (ETF, P/S, PER, comprar o alquilar, tipos, patrimonio). 18 consultas de los últimos 30 días y **33 canales pequeños revisados
-vídeo a vídeo** con la API de YouTube (sus últimos 20 de más de 3 días; `investigacion/datos/canales-2026-12-30.txt`).*
+*Lo reescribe Investigación cada noche (GUIA.md, «Se aprende de fuera»). Última: **31 dic 2026, noche**. Base: fichas de los últimos 21 días.
+**Esta noche, 25 fichas, las 25 de Gemini** (vídeo visto entero): 13 de historias por partes con dilema o en segunda persona y 12 de inversión, empresas
+y vivienda (Netflix contra Disney, EBITDA, aval, comprar o alquilar). 22 consultas de los últimos 30 días y **25 canales pequeños revisados vídeo a vídeo**
+(sus últimos 20 de más de 3 días; `investigacion/datos/canales-2026-12-31.txt`).*
 
-**Entra hoy:** **#1 · la serie «¿A o B?» en segunda persona** (7 canales con 7 de 7 a 20 de 20 ≥1.000; por fin sabemos cuánta gente vuelve a la parte 2),
-**#4 · una cifra en la mano y tres caminos** (ETF, P/S) y **#6 · comedia animada con diálogo y remate** (lo que pidió Andrés el 29: Wryline 20 de 20, mediana 11 mil).
-**Sube:** #3 vivienda y tipos (4 canales diminutos pasan de 1.000 con «comprar o alquilar»). **Baja:** la misión con HUD, «¿y si…?» suelto y «explicado como
-si tuvieras 2 años» salen del top (el «en este pueblo…» vive ahora dentro del #1).
+**Entra hoy:** **#3 · «Tus 1.000 $ en [empresa que conoces] en [año]: ¿A o B?»** (dos canales diminutos con 16 y 17 de 20 ≥1.000; casilla **analizar una
+empresa**) y **#4 · alguien de la familia te pide dinero o una firma** (canal en euros, 16 de 20; casilla **patrimonio**). **Sube:** #1, ahora sabemos qué
+hacen las partes 2 y 3 que no se caen: **abren con «la mayoría eligió A…»** (H108). **Baja:** #6 vivienda: el tema da picos sueltos (4 canales con 3–4 de
+12–19 ≥1.000), no suelo. **Salen del top:** «el negocio que gana si no usas lo que pagas» y «la cuota baja» (pocas cuentas nuevas).
 
-**Ideas: cita el número** («Patrón: RADAR #1 · fichas aX4dqZWOEic, U-BiUIxmb3s»). Vistas = YouTube el día de la ficha. «r» = vistas / suscriptores.
+**Ideas: cita el número** («Patrón: RADAR #3 · fichas Rd9EASqek5g, -rw5LWEqy_Q»). Vistas = YouTube el día de la ficha. «r» = vistas / suscriptores.
 **G** = ficha de Gemini. **H** = sirve para historia · **B** = sirve para básico.
 
 ---
 
-## La pregunta de Andrés: cuentas pequeñas que nunca bajan de 1.000 (30 dic)
+## La pregunta de Andrés: cuentas pequeñas que nunca bajan de 1.000
 
 | Canal (suscriptores) | ≥1.000 | Mediana | Qué hacen igual en todos | Los que fallan |
 |---|---|---|---|---|
-| **Videos En Español** (5.740) | **20 de 20** | 6.192 | Serie con nombre fijo «Título · Parte N \| la situación en una frase…»; 3D cel-shading; doblaje latino. Tiene una de dinero: «Mi Papá Me Miente · Parte 2 \| Le di TODOS mis ahorros…» 7,6 mil | Ninguno |
-| **Wryline** (908) | **20 de 20** | **11.115** | Animación 20–40 s, **dos personas que hablan y un remate**; casi siempre dinero o estatus en la familia («Kid Sells Mom's Password for $100», «Mommy Found a Rich Man!») | Ninguno (mínimo 1.440) |
-| **¿Qué Harías? · Historias POV** (428) | **14 de 14** | 4.531 | POV en segunda persona, 37–95 s, **el voto A/B decide la parte siguiente** (2A y 2B) | Ninguno |
-| **El último y me voy** (894) | **13 de 13** | 2.760 | **Título fijo:** «situación en 2.ª persona + ¿A o B? \| Nombre de serie (Parte N)»; 80–123 s; 3D claymation | Ninguno |
-| **PlotPop** (122) | **16 de 16** | 1.353 | «In this town…» + una regla absurda + un giro; 70–105 s; 3D | Ninguno (pero casi todos rozan 1,3 mil: suelo, no techo) |
-| **Capital Toons** (8) | **10 de 10** | 1.332 | «Cómo gana / qué pasaría si…» con una cifra y alguien dentro (Twinkies, Coca-Cola por 1 $) | Ninguno |
-| **The Money Tapes** (793) | **18 de 20** | 2.267 | **Frase-regla corta** que contradice lo que crees, 30–41 s siempre: «Never tell them what you made before» **215 mil** | «Time beats timing» 60 · «Why loyal employees earn less» 139 |
-| **Adulto En Apuros** (10) | **8 de 9** | 1.354 | Pregunta del que mira con su dinero: «¿1.000 € en oro, acciones o un ETF?» 2,4 mil (G) | «Nadie te enseñó a ser adulto» 76 (sin pregunta) |
-| **Typical Humans** (211) | 17 de 20 | 2.507 | «When your boss…», 13–30 s, animación | Fuera de una situación de dinero o de jefe |
-| *Contraejemplo:* **Profit Logic** (0) | 0 de 20 | 88 | «MrBeast… Part 1» (G): **numerar partes sin situación tuya no trae a nadie** | Todo |
-| *Contraejemplo:* **closinglesson** (9) | 7 de 20 | 134 | «P/E explicado con una panadería» (G): **analogía sin persona ni elección** | Lo explicado |
+| **Videos En Español** (5.740) · 30 dic | **20 de 20** | 6.192 | Serie con nombre fijo «Título · Parte N \| la situación…»; 3D; doblaje latino | Ninguno |
+| **Wryline** (908) · 30 dic | **20 de 20** | **11.115** | Animación 20–40 s, dos personas que hablan y un remate de dinero o estatus en la familia | Ninguno |
+| **Stick Stories** (55) · **hoy** | **12 de 12** | 1.417 | **Historia real contada en 2.ª persona**: «Tu jefe quiere una cesta gigante», «Tienes 90 s para robar este tren»; 30–65 s, A o B | Ninguno |
+| **¿Qué Harías? · Historias POV** (428) · 30 dic | **14 de 14** | 4.531 | POV en 2.ª persona; el voto A/B decide la parte siguiente | Ninguno |
+| **True Countryballs** (10) · **hoy** | **17 de 20** | 1.406 | **Molde fijo:** «Tu padre puso 1.000 $ en [año]: ¿A o B?» y «Una consola costaba X en [año]. ¿Y si hubieras comprado acciones?» (32–41 s) | Bitcoin u oro sin marca conocida (76) |
+| **jhon y su mundo** (1.190) · **hoy** | **16 de 20** | 1.947 | **España, euros, 55–58 s siempre**, animación 2D: una **pregunta tuya** con una persona dentro: «¿Le firmarías el aval?» 9,4 mil, «¿Por qué el banco te regala 3.000 €?» | Los de estudiantes (fuera de su tema) |
+| **MarketStories** (12) · **hoy** | **16 de 20** | 1.572 | **Molde fijo de 26 s:** «POV: invertiste 1.000 $ en [marca] en [año] y nunca vendiste» | Los de trading (otra cosa) |
+| **Bonk a Balloon!** (59) · **hoy** | 14 de 20 | 1.107 | «Tu chófer escribe "estoy fuera"… pero ya estás en el coche. ¿A o B?»: 2.ª persona + hora + ¿A o B?, 35–65 s | Un POV que no es tuyo (63) |
+| **Narraith** (80) · **hoy** | 12 de 20 | 1.145 | **Partes que abren con el voto:** «La mayoría dijo A… y entonces apareció Kayla (Pt. 3)»; partes 3–10 entre 1.100 y 1.450 | Las partes 11–16 (la serie se alarga demasiado: 128–227) |
+| **The Money Tapes** (793) · 30 dic | 18 de 20 | 2.267 | Frase-regla corta que te contradice, 30–41 s | Dos sin persona |
+| *Contraejemplo:* **¿Qué Prefieres?** (83) · hoy | **0 de 15** | 536 | «¿Qué prefieres? A o B» **sin historia ni persona** | Todos |
+| *Contraejemplo:* **Billionaire Study Club** (48) · hoy | **0 de 20** | 15 | «Le ofrecieron 1.000 M y dijo que no»: **decisiones de famosos sin que tú elijas** | Todos |
+| *Contraejemplo:* **Criterio de Capital** (51) · hoy | 0 de 20 | 74 | Definiciones (EBITDA, ROI) con cara | Todos |
 
-**Lo que hacen igual (y lo nuevo de hoy):** (1) **formato fijo, historia nueva**: misma duración, mismo título con su molde y el mismo mundo en cada
-vídeo; (2) **la situación del que mira en el título**, en segunda persona o como pregunta suya; (3) en las historias, **«¿A o B?» y el nombre de la serie en
-el título**; (4) en los de dinero, **una cifra que el que mira tiene en la mano** (1.000 €) o una regla que le contradice. **Lo que hunde:** numerar
-partes sin situación, la analogía sin nadie dentro, la compilación («Historia completa», 365 vistas frente a 109 mil de la parte 1).
+**Lo que hacen igual (lo nuevo de hoy):** (1) **molde fijo, historia nueva**: misma duración y mismo título con su hueco cada vez (MarketStories siempre 26 s,
+jhon siempre 57 s); (2) **segunda persona o pregunta tuya en el título**; (3) **una marca, un objeto o una persona que todos conocen** (Netflix, una consola, una tía
+que pide una firma); (4) **elegir antes de saber**. **Lo que hunde:** el A/B sin historia, la decisión de otro (famosos), la definición, y partir la serie en
+ramas (2A/2B, «final 2 de 4»: 14 y 43 vistas).
 
 ---
 
-## 1 · La serie «¿A o B?» en segunda persona · NUEVO · **H** (H105, H107)
+## 1 · La serie «¿A o B?» en segunda persona · SUBE · **H** (H105, H107, H108)
 
-- **Mecanismo:** te pasa a ti, en presente, y al final eliges: el voto en comentarios es el compromiso que te hace volver. Cada parte abre con la
-  situación en una frase y se entiende sola.
-- **Evidencia (7 canales, 4 de ellos con 13 de 13 a 20 de 20):** Elección Maldita [HnxmkdzCzLE](https://www.youtube.com/shorts/HnxmkdzCzLE) «Somos 24. Salimos 25.» **109 mil, r 77** (G) ·
-  ¿Qué Harías? [U-BiUIxmb3s](https://www.youtube.com/shorts/U-BiUIxmb3s) ascensor **59 mil, r 139** (G) · El último y me voy [aX4dqZWOEic](https://www.youtube.com/shorts/aX4dqZWOEic)
-  «Tu perro mira al techo… ¿A o B? \| El pasillo (Parte 1)» 29 mil (G) · Videos En Español [riqAavmhZJo](https://www.youtube.com/shorts/riqAavmhZJo) **262 mil** (G) · El Pequeño Pepito
-  [9SWWxVsOX4A](https://www.youtube.com/shorts/9SWWxVsOX4A) 166 mil (G; cierra con «Comenta A o B para la parte 2 y sígueme para ver cómo sigue», nuestro mismo cierre) ·
-  Bellwether [Ihqs_HFVCbY](https://www.youtube.com/shorts/Ihqs_HFVCbY) **parte 2 con 62 mil** (G) · PlotPop [5I_5boSj_9s](https://www.youtube.com/shorts/5I_5boSj_9s) 20 mil (G).
-- **Cuánta gente vuelve a la parte 2 (lo que necesitábamos):** Elección Maldita 109 mil → 10,6 mil (**10 %**), y la final sube a 11,2 mil · El ojeador 15,9 mil → ~3 mil (**~19 %**) ·
-  Ascensor 59 mil → 2,8 + 3,6 mil (**11 %**, partido en dos ramas). **Pero una parte puede despegar sola:** tsunami, parte 1 33 mil y **parte 2B 67 mil**; «Mi nombre en la
-  lista», **parte 4 84 mil** cuando las demás hacían 3–8 mil. Así que cada parte se juzga como un vídeo nuevo y tiene que tener su propio gancho.
-  **30 dic, tarde:** Última Decisión (canal nuevo) saca 1.100–1.450 en la parte 1, la 2 y la 3 por igual (`qFQFvYWolo8`, G): YouTube reparte cada parte como un Short nuevo; **en YouTube la vista de la parte 2 no mide la vuelta, mide si se entiende sola** (la vuelta, en Instagram). Pista nueva para cada parte: **la oferta que sube** (1 M → 5 M → 10 M) y el giro «al otro le ofrecieron lo mismo» (`cV-Au9zpAYA`, 8,4 mil, G).
-- **Pistas que funcionan:** **un número que no cuadra** (24 y 25), **una regla que llega por mensaje** («Regla 1»), **las dos opciones a la vista desde el plano 1**
-  (ascensor dorado y oxidado), **alguien de confianza que sabe la palabra secreta**. El giro llega entre el 40 % y el 70 % del vídeo.
-- **Gancho 0–3 s:** la situación en segunda persona con una hora o una cifra exacta: «Tu perro mira al techo a las 3:30».
-- **En ALIGN:** es «La herencia». **Título de cada parte:** «Heredas 50.000 €… con una condición ¿A o B? \| La herencia (Parte 2)». Que la parte 2 cuente el lío en su
-  primera frase (ya lo pide la GUIA). **Nunca la compilación** (365 vistas). Duración: 55–70 s está por debajo de la de ellos (80–120 s): no alargar, pero no recortar más.
-- **¿Probado?** Sí, empieza ahora: W01-01 parte 1 (29 dic), W01-02 (31 dic). Medir vuelta parte 2 / parte 1 (H107).
+- **Mecanismo:** te pasa a ti, en presente, y al final eliges; el voto es el compromiso que te hace volver. **Lo nuevo: la parte siguiente abre contando qué votó la
+  mayoría** («La mayoría eligió A… y entonces…»): el que votó ve que su voto cambió la historia.
+- **Evidencia (11 canales):** Elección Maldita [HnxmkdzCzLE](https://www.youtube.com/shorts/HnxmkdzCzLE) 109 mil (G) · ¿Qué Harías? [U-BiUIxmb3s](https://www.youtube.com/shorts/U-BiUIxmb3s)
+  59 mil (G) · Videos En Español [riqAavmhZJo](https://www.youtube.com/shorts/riqAavmhZJo) 262 mil (G) · **Kamal Banna Ji [xqqh-ggu49E](https://www.youtube.com/shorts/xqqh-ggu49E) «Lockdown Part 1 \| A or B» 6,0 mil, r 122 (G, hoy)** ·
+  **Bonk a Balloon [LAfdqxBwYKo](https://www.youtube.com/shorts/LAfdqxBwYKo) mensaje a las 2:07 + 40.000 $ ya pagados, r 22 (G, hoy)** · **Narraith [9EOabwC_uBw](https://www.youtube.com/shorts/9EOabwC_uBw) parte 3 que abre con los comentarios que votaron A (G, hoy)** ·
+  **Stick Stories [DF_0HoIF4Vc](https://www.youtube.com/shorts/DF_0HoIF4Vc) 2,2 mil, canal 12 de 12 (G, hoy)** · El último y me voy, PlotPop, Bellwether, El Pequeño Pepito (30 dic).
+- **Cuánta gente vuelve (ya son 4 series):** Lockdown 6,0 mil → **parte 2 1,6 mil (27 %)** → partes 3, 4 y 5 **estables en ~1.300** · Elección Maldita 10 % · El ojeador ~19 % · Ascensor 11 % (en dos ramas).
+  **Lectura:** la parte 1 trae a los nuevos; desde la 2 queda un suelo fiel que no cae. En YouTube cada parte se reparte también como Short nuevo (30 dic, tarde): la vuelta se mide en Instagram.
+- **Pistas que funcionan:** **el dinero ya pagado** que hace caro echarse atrás (40.000 $ de la boda); **un mensaje del móvil que contradice lo que dice alguien en la habitación** (Lockdown, s 112);
+  **un reloj** (asiento 12B, 2:15, cuenta atrás de 5 min); un número que no cuadra; una regla por escrito.
+- **Gancho 0–3 s:** la situación en 2.ª persona con una hora o una cifra exacta. **Parte 2 y 3, 0–3 s:** «La mayoría eligió A. Así que…».
+- **En ALIGN:** es «La herencia» y «La cafetería por un euro». **No partir en ramas** (2A/2B) ni finales alternativos; **no pasar de 3 partes** (Narraith cae de 1.100 a 128–227 desde la parte 11).
+- **¿Probado?** Sí: W01-01 parte 1 (29 dic, IG 212 a 0,6 d), W01-02 hoy, W01-03 sáb 2. Medir vuelta (H107) y si «la mayoría eligió…» la sube (H108).
 
 ## 2 · «¿Cómo gana dinero X?»: una persona hace algo absurdo y el negocio lo explica · SE MANTIENE · **B** (H95)
 
 - **Mecanismo:** la pregunta que todos se han hecho, con alguien dentro; el dato para contar en la cena es lo que se comparte.
-- **Evidencia (9 canales con 16–20 de 20):** Fórmula y Fortuna 20 de 20 · Pinanzas con PIN 20 de 20 · Outlastted 20 de 20 · **Capital Toons 10 de 10 (nuevo hoy, 8 subs:
-  «Twinkies murió en 2012 y se vendió por 5.600 M»)** · Vault Stake [U21aeF2dsGk](https://www.youtube.com/shorts/U21aeF2dsGk) r 577 · How They Make Money
-  [E_zqrceC3TU](https://www.youtube.com/shorts/E_zqrceC3TU) r 2.019.
-- **En ALIGN:** casillas **cómo gana dinero un negocio**, **P/S**, **EBITDA** (W01-08 ya lo usa). Alain a cámara; la marca solo nombrada.
-- **No hacer:** «cómo gana Netflix» sin paradoja (380), McDonald's inmobiliaria (saturado: 3 canales más esta noche).
+- **Evidencia (10 canales):** Fórmula y Fortuna 20 de 20 · Pinanzas con PIN 20 de 20 · Outlastted 20 de 20 · Capital Toons 10 de 10 · Vault Stake [U21aeF2dsGk](https://www.youtube.com/shorts/U21aeF2dsGk) r 577 ·
+  **hoy:** Stick Stories [DF_0HoIF4Vc](https://www.youtube.com/shorts/DF_0HoIF4Vc) (la decisión real de una empresa contada como si fueras el arquitecto: el edificio costó 30 M y se vendió por 1,2 M) · Sigue la Plata
+  [eZWHqHYCeWk](https://www.youtube.com/shorts/eZWHqHYCeWk) «más banco que tienda» r 22 (G; el 79 % de los ingresos y menos de la mitad del EBITDA; canal flojo, 4 de 20).
+- **En ALIGN:** casillas **cómo gana dinero un negocio**, **P/S**, **EBITDA** (W01-08). Lo de hoy: **«vende sobre todo X, pero gana con Y»** con una marca de todos los países; y
+  la decisión de una empresa **en segunda persona** («eres el director y tu jefe quiere…»), con la cifra colgada de un objeto de la escena.
+- **No hacer:** sin paradoja (380), McDonald's inmobiliaria (saturado), marcas de un solo país (Falabella, Cemex).
 - **¿Probado?** Marvel 1.628 · GTA VI 1.310 · Vengadores 499 (corto).
 
-## 3 · La misma casa, dos personas o dos años · SUBE · **B** (H96; vivienda y tipos)
+## 3 · «Tus 1.000 $ en [algo que conoces] en [año]: ¿A o B?» · NUEVO · **B** (casillas **analizar una empresa**, ETF, interés compuesto; H109)
 
-- **Mecanismo:** una sola decisión distinta (comprar o alquilar, firmar en 2016 o hoy) y el que mira elige bando antes de la cifra final.
-- **Evidencia (6 canales, 4 diminutos que pasan de 1.000):** Behind the Deal [2Li1RKgJbUw](https://www.youtube.com/shorts/2Li1RKgJbUw) «Same House, but $800 a Month More» r 228 (G) ·
-  La Cuenta Real [F9N2gVUbCCM](https://www.youtube.com/shorts/F9N2gVUbCCM) «Un 1 % lo cambia todo» r 203 (G; cierra con «¿Tú qué harías?») · La Cuenta Clara
-  [08Q-kM0pCE8](https://www.youtube.com/shorts/08Q-kM0pCE8) «el número que decide: 0,73 %» r 155 (G) · jack robny [Kf6wzXuTr4E](https://www.youtube.com/shorts/Kf6wzXuTr4E) r 507 (G) ·
-  itssimplyfinance [wbbPBkysZr8](https://www.youtube.com/shorts/wbbPBkysZr8) 33,6 mil (G; «guárdalo y mándaselo a tu pareja») · The Spendulum «Same Salary» (29 dic).
-- **Ojo:** los 4 diminutos son contadores sin persona y se quedan en ~1.000-1.200: el tema basta para el suelo, **la persona es lo que sube el techo**.
-- **En ALIGN:** **vivienda** y **tipos**: «Dos amigos, la misma casa, firmada con cinco años de diferencia. ¿Cuánto más paga el segundo?» Mesa del despacho de Alain con
-  dos llaves iguales. Algo que hacer hoy: un número para tu caso.
-- **¿Probado?** Ana y Pablo 1.209 · dos hermanas 1.242 · gimnasio 1.409. W53-10 (comprar o alquilar) está parado: sirve el tema, no la forma.
+- **Mecanismo:** una marca o un objeto que todos tuvieron, una cifra pequeña en tu mano y un año; eliges antes de ver la carrera y la respuesta te da la vuelta. Molde fijo: el
+  título es siempre el mismo con otro hueco, así que cada vídeo se entiende en 1 s.
+- **Evidencia (4 canales):** **MarketStories (12 subs) 16 de 20 ≥1.000** [Rd9EASqek5g](https://www.youtube.com/shorts/Rd9EASqek5g) «POV: invertiste 1.000 $ en Netflix contra Disney en 2012» **3,3 mil, r 277** (G) ·
+  **True Countryballs (10 subs) 17 de 20** [-rw5LWEqy_Q](https://www.youtube.com/shorts/-rw5LWEqy_Q) «Tu padre puso 1.000 $ en 2010: ¿Netflix o Disney?» 1,3 mil, r 131 (G); su otro molde, «Una consola costaba 299 $ en 2000. ¿Y si
+  hubieras comprado acciones?», siempre 1.100–1.400 · Adulto En Apuros [Ijko1zLsFdA](https://www.youtube.com/shorts/Ijko1zLsFdA) «¿1.000 € en oro, acciones o un ETF?» r 238 (G, 30 dic) · Explained By Sam «94 años de ventas» r 298 (G, 30 dic).
+- **Gancho 0–3 s:** «Tu padre puso 1.000 dólares en 2010. ¿En cuál?» con dos cosas en la mesa.
+- **En ALIGN (sin gráficas):** Alain con dos montones de billetes en la mesa del despacho; cada año que pasa uno crece y otro mengua (objetos, no líneas). **Netflix contra Disney** (T-50, caduca 20 ene)
+  es exactamente esto. O «Te regalaron una consola en 2010. ¿Y si te hubieran dado ese dinero en acciones de quien la hacía?». **Legal:** rentabilidad pasada con fecha y «no garantiza nada»;
+  marcas solo nombradas, nunca su logo; «esto no es una recomendación de inversión». Una sola cifra final en la voz.
+- **No hacer:** bitcoin u oro sin marca (76 vistas en el mismo canal); la decisión de un famoso sin que tú elijas (Billionaire Study Club 0 de 20).
+- **¿Probado?** Pariente: «1.000 dólares para todos» 1.405 (elige y se equivoca). Con marca y año, no.
 
-## 4 · Una cifra en la mano y tres caminos · NUEVO · **B** (casillas ETF y P/S)
+## 4 · Alguien de la familia te pide dinero o una firma · NUEVO · **H** y **B** (casilla **protección y patrimonio**)
 
-- **Mecanismo:** el que mira tiene el dinero («1.000 €») y elige antes de saber; la explicación llega como **un objeto que se mueve** (la cesta pierde una fruta y
-  sigue llena) o **un ratio convertido en tiempo** («cuesta 94 años de sus ventas»). Se guarda porque contesta una duda propia.
-- **Evidencia (3 canales):** Adulto En Apuros [Ijko1zLsFdA](https://www.youtube.com/shorts/Ijko1zLsFdA) «¿1.000 € en oro, acciones o un ETF?» **r 238** (G; canal 8 de 9; cierra con
-  «guárdalo y sígueme») · Explained By Sam [B_06Rj8XYCI](https://www.youtube.com/shorts/B_06Rj8XYCI) «94 años de ventas» **r 298** (G; torre de dinero en el s 31) · La Cuenta Real (#3).
-  **En contra:** closinglesson [Mz0NdbT7Uws](https://www.youtube.com/shorts/Mz0NdbT7Uws) «P/E con una panadería» r 73, canal 7 de 20 (G): la analogía sin elección se queda corta.
-- **En ALIGN:** **ETF**: Alain con 1.000 € y tres objetos en la mesa; una fruta se pudre y la cesta sigue llena. **P/S**: «¿pagarías 94 años de lo que vende esta tienda?», cajas que
-  se apilan año tras año en el despacho. Es nuestro mecanismo 2 de `ERRORES.md`.
-- **¿Probado?** No (W53-11 frutero y W52-06 panaderías, parados, eran la versión sin elección).
+- **Mecanismo:** una persona querida pide algo que cuesta dinero y decir que no también cuesta; el que mira ya ha vivido esa escena y lo manda a quien la vive.
+- **Evidencia (4 canales y nuestro mejor dato):** **jhon y su mundo (euros) 16 de 20 ≥1.000** [hhao3f7o6pY](https://www.youtube.com/shorts/hhao3f7o6pY) «¿Le firmarías el aval?» **9,4 mil** (G; en el s 33 te embargan también lo que aún no
+  tienes) y «Por esto nunca deberías prestar dinero a tus amigos» 1,3 mil · Wryline 20 de 20 («Kid Sells Mom's Password for $100») · Narraith (el mejor amigo y el dinero, partes 4–10 en 1,1–1,45 mil) ·
+  Ifverse [0OIVX4rnZ8g](https://www.youtube.com/shorts/0OIVX4rnZ8g) «tienes doce dólares» y ayudas a alguien que luego te ignora (G). **En casa:** Tía Chuy 2.649 y 1.657 · la que organiza 1.853 (nuestros mejores).
+- **En ALIGN:** **historia:** el primo de «La herencia» (Dani) ya pide; la próxima serie puede ser **«La firma»**: te piden que avales. Papel, pluma y firma son puesta en escena 3D perfecta.
+  **Básico:** «Antes de avalar a alguien, haz estas dos preguntas» (cuánto y hasta cuándo), con la mesa de Alain.
+- **¿Probado?** El mecanismo sí (persona con un conflicto de dinero: 1.853–2.649). La firma, no.
 
-## 5 · Psicología del dinero: un experimento con una persona · SE MANTIENE · **B** (H102)
+## 5 · Comedia animada con diálogo y un remate · SE MANTIENE · **H** (el humor dentro de la historia)
 
-- **Evidencia:** The Spendulum (29 subs) 18 de 19 ≥1.000 («This Tiny Fine Made Parents Twice as Late» 23,3 mil) · O'Leary [JOCFmEDy1wo](https://www.youtube.com/shorts/JOCFmEDy1wo) r 831.
-- **En ALIGN:** **fondos/jubilación** (el plan por defecto: 37 % → 86 %, Madrian y Shea 2001) e **interés compuesto**. **¿Probado?** No.
-
-## 6 · Comedia animada con diálogo y un remate · NUEVO · **H** (el humor dentro de la historia; Andrés, 29 dic, punto 8)
-
-- **Mecanismo:** dos personas hablan, una pide o presume de dinero, y el remate (una frase o un objeto que aparece) da la vuelta al estatus. Se entiende sin conocer a nadie.
-- **Evidencia (5 canales):** Wryline [VUoUfvC6E24](https://www.youtube.com/shorts/VUoUfvC6E24) pedida de mano sin casa ni BMW → aparecen la villa y los Ferraris (s 16), **canal 20 de 20,
-  mediana 11 mil** (G) · Animora [btRqQBesg-E](https://www.youtube.com/shorts/btRqQBesg-E) «cómo decide la empresa cuando pides un aumento» 39 mil, canal 15 de 20 (G) · StickMotion
-  [Fg4duNejnB4](https://www.youtube.com/shorts/Fg4duNejnB4) el sueldo como manivela **568 mil, r 1.514** en 15 s (G) · Typical Humans 17 de 20 («When your boss…») · Fun Stick Figure
-  Conversations 15 de 20 («Why is the bonus two pizzas?»). **En contra:** Gramps Walt [DAYpwHPN4pg](https://www.youtube.com/shorts/DAYpwHPN4pg) r 334 pero canal 3 de 14: un acierto suelto.
-- **En ALIGN:** no como formato aparte (la comedia suelta está bloqueada): **una escena de diálogo con remate dentro de cada parte** (el primo que pide, la pareja que pregunta) y
-  **un giro de estatus con objetos** (las escrituras que salen del cajón). «La reunión que no ves» (Animora) sirve para una serie: el banco decide tu hipoteca y Alain está dentro.
+- **Evidencia (6 canales):** Wryline [VUoUfvC6E24](https://www.youtube.com/shorts/VUoUfvC6E24) 20 de 20, mediana 11 mil (G) · Animora [btRqQBesg-E](https://www.youtube.com/shorts/btRqQBesg-E) 39 mil (G) · StickMotion [Fg4duNejnB4](https://www.youtube.com/shorts/Fg4duNejnB4) 568 mil (G) · Typical Humans 17 de 20 ·
+  Fun Stick Figure Conversations 15 de 20 · **hoy:** Debt Horizon [XZOTZWwxOMw](https://www.youtube.com/shorts/XZOTZWwxOMw) «95.000 $ y aún alquila»: todos le gritan «¡compra!» y la casa se come los billetes (G, canal 10 de 20).
+- **En ALIGN:** una escena de diálogo con remate dentro de cada parte (el primo que pide, la pareja que pregunta «¿todavía alquilas?»), y un giro de estatus con objetos. La comedia suelta sigue bloqueada.
 - **¿Probado?** No como tal.
 
-## 7 · «¿Por qué X está tan caro?» · SE MANTIENE · **B** (H98)
+## 6 · La misma casa, dos personas o dos años · BAJA · **B** (H96; vivienda y tipos)
+
+- **Mecanismo:** una sola decisión distinta y el que mira elige bando antes de la cifra final; **la ventaja cambia de mano dos veces** (lo nuevo de hoy).
+- **Evidencia (8 canales, pero suelo flojo):** Behind the Deal [2Li1RKgJbUw](https://www.youtube.com/shorts/2Li1RKgJbUw) r 228 (G) y hoy [8QY_f-usgt0](https://www.youtube.com/shorts/8QY_f-usgt0) «un no les costó 130.000 $» r 218 (G) · Financial Plotlines
+  [MrQKFC8Sobc](https://www.youtube.com/shorts/MrQKFC8Sobc) r 731 (G) · Exponential Fortune [POkvZxza5h4](https://www.youtube.com/shorts/POkvZxza5h4) r 169, el liderato cambia en el s 31 y en el s 41 (G) · La Cuenta Real, La Cuenta Clara (30 dic).
+  **En contra (hoy):** esos canales son **3 de 18, 3 de 19 y 4 de 12 ≥1.000**: el tema trae picos, no un suelo. Ninguno tiene una persona con la que te identifiques.
+- **En ALIGN:** E-49 (la casa de la señora Odette) ya va así: que haya persona, elección antes de la cifra y que la ventaja cambie de mano.
+- **¿Probado?** Ana y Pablo 1.209 · dos hermanas 1.242 · gimnasio 1.409.
+
+## 7 · La oferta que sube y la condición en el segundo 6 · NUEVO · **H** (pistas de cada parte)
+
+- **Mecanismo:** primero la oferta («24 horas en prisión por un millón»), y a los 6 s «suena fácil… pero hay una condición»; o la oferta que **sube a la vista** mientras dudas (171 $ → 10.000 $). Cada subida es un gancho nuevo.
+- **Evidencia (4 canales):** Beyond the Choice [2H4fRekQTGg](https://www.youtube.com/shorts/2H4fRekQTGg) r 73, canal 12 de 18 (G) · Outdoor Kyle [EygBmzJXCKo](https://www.youtube.com/shorts/EygBmzJXCKo) «Millionaire Problems Pt. 8» r 81, canal 10 de 20 (G) ·
+  Theo & Bloop [yY9X2Pwi4Vs](https://www.youtube.com/shorts/yY9X2Pwi4Vs) 100.000 $ y una cuenta atrás (G) · Última Decisión `cV-Au9zpAYA` (1 M → 5 M → 10 M, 30 dic, G).
+- **En ALIGN:** ya es nuestro tramo 0–6 s («Heredas… con una condición»): confirma el orden. Lo nuevo: **en la parte 2, la oferta sube** (te ofrecen comprar tu parte: 1.000, 5.000, 20.000…).
+- **¿Probado?** El orden sí (W01-01). La subida, no.
+
+## 8 · La frase-regla corta que te contradice · SE MANTIENE · **B** (patrimonio)
+
+- **Evidencia (2 canales):** The Money Tapes [0ysPaxg8qGg](https://www.youtube.com/shorts/0ysPaxg8qGg) 18 de 20; su «Never tell them what you made before» 215 mil · itssimplyfinance «Never Buy Your First Home Together» 33,6 mil (G).
+- **En ALIGN:** la regla tiene que salir de la historia: «Nunca digas cuánto heredaste» (La herencia), «Nunca avales sin preguntar hasta cuándo» (#4). **¿Probado?** No.
+
+## 9 · Psicología del dinero: un experimento con una persona · SE MANTIENE · **B** (H102)
+
+- **Evidencia:** The Spendulum 18 de 19 ≥1.000 · O'Leary [JOCFmEDy1wo](https://www.youtube.com/shorts/JOCFmEDy1wo) r 831.
+- **En ALIGN:** fondos y jubilación (el plan por defecto: 37 % → 86 %, Madrian y Shea 2001), interés compuesto. **¿Probado?** No.
+
+## 10 · «¿Por qué X está tan caro?» · SE MANTIENE · **B** (H98)
 
 - **Evidencia (6 cuentas):** ChipiComics [rILUebtK8I0](https://www.youtube.com/shorts/rILUebtK8I0) 476 mil · Outlastted [tr4cpEqlT18](https://www.youtube.com/shorts/tr4cpEqlT18) 22,4 mil · Lengosteeno 16 de 20.
 - **En ALIGN:** casilla **inflación**: la misma compra de 2019 y la de hoy con alguien creado. **¿Probado?** No.
-
-## 8 · El negocio que gana si no usas lo que pagas · SE MANTIENE · **B**
-
-- **Evidencia (4 cuentas):** Vault Stake [CjtqnhGKff4](https://www.youtube.com/shorts/CjtqnhGKff4) r 1.178 · It's A Trap [ueqyQDjB09c](https://www.youtube.com/shorts/ueqyQDjB09c) r 820 · Max Finance 4,1 mil.
-- **En ALIGN:** **cómo gana dinero un negocio** y **P/S**: «tú eres uno de los 360 que pagan y no van». **¿Probado?** No.
-
-## 9 · La frase-regla corta que te contradice · NUEVO · **B** (casilla patrimonio)
-
-- **Mecanismo:** una regla de 4–7 palabras que choca con lo que crees («los ricos no hablan de dinero») y una razón. Se manda a quien la necesita.
-- **Evidencia (2 canales):** The Money Tapes [0ysPaxg8qGg](https://www.youtube.com/shorts/0ysPaxg8qGg) 17,4 mil (G); su «Never tell them what you made before» **215 mil**; **18 de 20**, siempre 30–41 s ·
-  itssimplyfinance «Never Buy Your First Home Together» 33,6 mil (G).
-- **En ALIGN:** básico con Alain que enlaza con la historia: «Nunca digas cuánto heredaste» (casilla **protección y patrimonio**), con la mesa de La herencia y algo para hacer hoy.
-  Riesgo: sin persona se parece a los consejos que fallan; **la regla tiene que salir de la historia**. **¿Probado?** No.
-
-## 10 · La trampa de la cuota baja · SE MANTIENE · **B** (tipos)
-
-- **Evidencia:** Bidless [Cn08yVPSiGM](https://www.youtube.com/shorts/Cn08yVPSiGM) r 342 · The Revenue Flip r 88 · tres canales de la India («Lower EMI»). **¿Probado?** Pariente: W52-08 1.464.
 
 ---
 
 ## Saturado en nuestro perfil o fuera (no hacer)
 
-- **Numerar partes sin situación tuya** («MrBeast… Part 1», 0 de 20) y **compilaciones** de la serie (365 frente a 109 mil).
-- **Definiciones y analogías sin nadie que elija** (P/E con panadería, 134 de mediana; «What Is an ETF?» con 31–75 vistas en 5 canales esta noche).
-- **Contadores y gráficas sin persona** (los de vivienda se quedan en ~1.000) y **listas de «5 ETF que pagan»** (recomendación de producto: prohibido).
-- **McDonald's inmobiliaria**, «How [marca] makes money» sin paradoja, consejos sin persona, «gana dinero con IA», un solo país.
-- **CTA genérico de envío** (0 compartidos desde el 23 dic). El que sí aparece fuera lleva destinatario y razón: «mándaselo a tu pareja» (vivienda).
+- **El A/B suelto sin historia** («¿Qué prefieres?», 0 de 15) y **partir la serie en ramas o finales alternativos** (14 y 43 vistas); **series de más de 3–5 partes** (Narraith cae desde la 11).
+- **Numerar partes sin situación tuya** («MrBeast… Part 1», 0 de 20) y **compilaciones** (365 frente a 109 mil).
+- **Decisiones de famosos sin que tú elijas** (Billionaire Study Club 0 de 20; nuestro bloqueo de biografías) y **definiciones** (EBITDA con cara, 0 de 20; P/E con panadería, mediana 134).
+- **Contadores y gráficas sin persona** (vivienda: picos sueltos) y **vender un producto** («comenta ANUALIDAD»: prohibido y no sostiene, 2 de 20).
+- **McDonald's inmobiliaria**, marcas o leyes de un solo país (Falabella, Cemex, fideicomisos de EE. UU.), «gana dinero con IA».
+- **CTA genérico de envío** (0 compartidos desde el 23 dic).

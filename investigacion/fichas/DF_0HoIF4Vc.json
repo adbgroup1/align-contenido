@@ -1,0 +1,146 @@
+{
+ "id": "DF_0HoIF4Vc",
+ "url": "https://www.youtube.com/shorts/DF_0HoIF4Vc",
+ "fuente": "gemini",
+ "modelo": "gemini-flash-latest",
+ "titulo": "Your Boss Wants a Giant Basket 🧺",
+ "canal": "Stick Stories",
+ "vistas": 2239,
+ "ratio": 40.7,
+ "duracion_s": 59,
+ "formato": "otro",
+ "nicho": "Arquitectura, Negocios y Curiosidades",
+ "hook": {
+  "texto_y_visual_0_3s": "El jefe aplasta de golpe una maqueta de rascacielos con una cesta de picnic gigante y exige: 'Construye esto'.",
+  "tecnica": "Acción física destructiva inesperada combinada con premisa absurda en el primer segundo.",
+  "por_que_engancha": "Genera sorpresa inmediata, rompe la monotonía visual y plantea un conflicto cómico y tangible al instante."
+ },
+ "segundo_gancho": "El arquitecto intenta engañar al jefe poniendo una cestita diminuta en el cartel y el jefe vuelve a aplastarla exigiendo que TODO el edificio sea la cesta.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Despacho de arquitectura. El jefe aplasta la maqueta con una cesta real.",
+   "tecnica_visual": "Animación 3D de personajes caricaturescos con física de impacto tipo slapstick."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 10,
+   "que_se_ve": "El empleado propone un edificio normal con logo de cesta; el jefe lo destruye otra vez.",
+   "tecnica_visual": "Plano medio con gags rápidos de escala y gestualidad cómica."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 16,
+   "que_se_ve": "Construcción por capas: la forma se ensancha hacia arriba haciendo que cada piso sobresalga.",
+   "tecnica_visual": "Animación procedural de plantas voladizas apilándose con grúa vertical."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 21,
+   "que_se_ve": "Instalación de paneles exteriores de mimbre gigante simulando el tejido.",
+   "tecnica_visual": "Timelapse acelerado con colocación de módulos en espiral."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 26,
+   "que_se_ve": "Montaje de las asas de 70 toneladas en el suelo y posterior izado con supergrúas.",
+   "tecnica_visual": "Uso de escala comparativa con el personaje y travelling vertical de grúas."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 36,
+   "que_se_ve": "Llegada del invierno: estalactitas gigantes amenazan el techo de cristal de los trabajadores; calefacción de asas.",
+   "tecnica_visual": "Cambio drástico de paleta a blanco invernal y corte transversal del interior de las oficinas."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 43,
+   "que_se_ve": "Edificio terminado ($30M), quiebra y venta por solo $1.2M con cartel colgante.",
+   "tecnica_visual": "Dato financiero en cartel desplegable con contraste brutal de cifras."
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 51,
+   "que_se_ve": "Terreno abandonado, el arquitecto llega con una sierra para cortar las asas pero reaparece el dueño.",
+   "tecnica_visual": "Ambiente postapocalíptico sutil (hierba alta) y remate cómico recurrente."
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 59,
+   "que_se_ve": "El dueño presenta dos opciones locas para el próximo vídeo: A (autopista atravesando edificio) vs B (casas en cubos inclinados).",
+   "tecnica_visual": "Pantalla dividida implícita con maquetas interactivas A y B, apuntando al espectador."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 24,
+  "segundos_por_plano_medio": 2.45,
+  "comentario": "Montaje hiperdinámico impulsado por la narrativa de causa-efecto: problema arquitectónico -> solución disparatada -> siguiente problema."
+ },
+ "momento_wow": {
+  "segundo": 41,
+  "que_pasa": "El desplome financiero: de costar 30 millones a venderse por 1,2 millones, simbolizado con la pancarta cayendo sobre el edificio monumental."
+ },
+ "cierre": {
+  "tipo": "gamificación / elección A-B",
+  "hace_bucle": false,
+  "cta": "Pregunta directa interactiva: 'A or B? Pick!' señalando a cámara para forzar comentarios."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en mayúsculas, negrita y con reborde negro para alto contraste.",
+  "animacion": "Palabra por palabra sincronizada con la voz en off y caja destacada en amarillo.",
+  "subtitulos": "Ubicación inferior central, tamaño medio-grande optimizado para mobile."
+ },
+ "color_y_luz": "Estética saturada de videojuego casual (estilo Fortnite/Sims), iluminación diurna cálida que vira temporalmente a tonos fríos desaturados en la escena de nieve.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos en los golpes cómicos",
+  "Paneos verticales rápidos para enfatizar la altura de las grúas",
+  "Zoom in agresivo al rostro del jefe para enfatizar su terquedad",
+  "Zoom out panorámico para revelar el edificio completo en su entorno"
+ ],
+ "efectos": [
+  "Partículas de polvo e impacto al aplastar maquetas",
+  "Nieve procedural y simulación de congelación",
+  "Chispas al soldar metal en las asas",
+  "Vibración de cámara (camera shake) en los golpes"
+ ],
+ "graficos_y_datos": "Cifras financieras clave presentadas como elementos físicos integrados en el mundo 3D (carteles de $30M y $1.2M y etiquetas de peso '70 TONS').",
+ "sonido": {
+  "voz": "Voz masculina energética, estilo narrador de documental ágil con entonación cómica y pausas dramáticas cortas.",
+  "musica": "Pista orquestal/acústica ligera con pizzicatos que aporta tono de fábula curiosa y comedia.",
+  "efectos_sonido": [
+   "Crash de aplastamiento",
+   "Whoosh en transiciones y zooms",
+   "Sonido de sierra mecánica y soldadura",
+   "Golpe de gong/sub-bajo al revelar la caída de precio",
+   "Pop cómico al señalar"
+  ],
+  "mezcla": "Voz muy presente en el centro, música en ducking continuo y efectos de sonido paneados con alta pegada en momentos clave."
+ },
+ "que_lo_hace_premium": [
+  "Storytelling estructurado con microconflictos cada 4 segundos.",
+  "Diseño de personajes y props coherente en todo el metraje.",
+  "Integración diegética de datos (el precio cuelga del propio edificio como cartel inmobiliario).",
+  "Call to action orgánico que no pide 'like', sino que propone un dilema para la sección de comentarios."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Tarjetas comparativas de pérdida de valor ($30M vs $1.2M)",
+   "como_hacerlo_en_codigo": "Crear un componente con `spring()` donde un banner cae desde `translateY: -100` con `damping: 12` simulando peso elástico. Un contador numérico animado con `interpolate()` reduce el valor de $30.00M a $1.2M con texto en rojo parpadeante."
+  },
+  {
+   "tecnica": "Menú interactivo de decisión final A vs B",
+   "como_hacerlo_en_codigo": "Renderizar dos tarjetas lado a lado (`flex-row`) con escala que pulsa alternativamente (`sin(frame / 10)`). Al final, congelar la animación y renderizar botones virtuales A y B con un puntero que salta hacia la cámara mediante `scale: interpolate(frame, [start, end], [1, 1.4])`."
+  },
+  {
+   "tecnica": "Subtítulos sincronizados palabra a palabra con resaltado dinámico",
+   "como_hacerlo_en_codigo": "Mapear array de palabras con marcas de tiempo `startFrame` y `endFrame`. Usar un `<span>` con fondo amarillo (`backgroundColor: '#f59e0b'`) solo cuando `frame >= word.start && frame <= word.end`, aplicando una leve escala de 1.08 en la palabra activa."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar 'La trampa del coste hundido' en inversiones: un personaje sigue metiendo dinero en un proyecto absurdo (representado por pisos cada vez más caros) hasta que quiebra y se remata por centavos, cerrando con un dilema A/B: ¿vender con pérdidas o seguir inyectando capital?",
+ "mecanismo_humor": "exageración + remate visual",
+ "estilo_visual_align": "documental (2D con personajes)",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

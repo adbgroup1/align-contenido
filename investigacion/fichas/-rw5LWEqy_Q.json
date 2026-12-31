@@ -1,0 +1,106 @@
+{
+ "id": "-rw5LWEqy_Q",
+ "url": "https://www.youtube.com/shorts/-rw5LWEqy_Q",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Your dad put $1,000 in 2010: Netflix or Disney? 🎬📈 #shorts",
+ "canal": "True Countryballs",
+ "vistas": 1314,
+ "ratio": 131.4,
+ "duracion_s": 40,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales e inversiones",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta directa 'Your dad put $1,000 in 2010: Netflix or Disney?' sobre un telón de teatro rojo con luces de marquesina.",
+  "tecnica": "Curiosidad por comparación directa con capital inicial fijo y escenario temporal retro.",
+  "por_que_engancha": "Plantea un dilema con marcas conocidas y una cantidad concreta que activa el FOMO y la imaginación del espectador."
+ },
+ "segundo_gancho": "La velocidad acelerada del gráfico año tras año con caídas repentinas (como en 2012 y 2022) que rompen las expectativas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Título principal, telón rojo de fondo y luces de marquesina con la pregunta inicial.",
+   "tecnica_visual": "Iluminación de marquesina parpadeante y tipografía gruesa estilo cine."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 12,
+   "que_se_ve": "Avance de años 2010 a 2015, trazado de líneas roja (Netflix) y azul (Disney).",
+   "tecnica_visual": "Interpolación de líneas de gráficos bursátiles acelerada con saltos de año dinámicos."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 27,
+   "que_se_ve": "Evolución de 2016 a 2022, gran pico de Netflix y caída abrupta por COVID y 2022.",
+   "tecnica_visual": "Efectos de sonido de impacto en caídas y subtítulos flotantes de porcentajes de pérdida."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 40,
+   "que_se_ve": "Resultado final en 2026, explosión de confeti y pregunta final de llamada a la acción.",
+   "tecnica_visual": "Partículas de confeti cayendo en bucle y marcador final con corona para el ganador."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Ritmo extremadamente acelerado, un año por segundo con transiciones suaves de zoom en el gráfico."
+ },
+ "momento_wow": {
+  "segundo": 31,
+  "que_pasa": "Netflix alcanza el multiplicador x100 con un pico masivo que deja a Disney en una línea casi plana."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción en comentarios con confeti festivo",
+  "hace_bucle": true,
+  "cta": "Tell me in the comments"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa y números en negrita con colores contrastados.",
+  "animacion": "Aparición tipo pop-up con ligera escala y rebote.",
+  "subtitulos": "No usa subtítulos de voz, solo textos de interfaz y marcadores numéricos animados."
+ },
+ "color_y_luz": "Paleta oscura nocturna en el gráfico con rojo carmesí dominante y acentos dorados/brillantes.",
+ "camara_y_transiciones": [
+  "Zoom out dinámico del gráfico conforme la línea sube",
+  "Efecto temblor de cámara (shake) en caídas fuertes de mercado"
+ ],
+ "efectos": [
+  "Confeti animado en partículas",
+  "Icono de corona flotante sobre el líder",
+  "Destellos de luz estilo marquesina"
+ ],
+ "graficos_y_datos": "Gráfico de líneas SVG animado con gradiente de color bajo la curva y puntos de datos flotantes.",
+ "sonido": {
+  "voz": "Sin voz en off, puramente instrumental y efectos de sonido.",
+  "musica": "Beat electrónico de fondo con tensión creciente y ritmo constante.",
+  "efectos_sonido": [
+   "Whoosh en cada cambio de año",
+   "Impacto grave en caídas de bolsa",
+   "Sonido de monedas o éxito al subir"
+  ],
+  "mezcla": "Efectos de sonido muy presentes y sincronizados milimétricamente con cada movimiento del gráfico."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de escenario teatral inmersivo con telón y luces de cine",
+  "Sincronización impecable entre los eventos del gráfico y los efectos de sonido",
+  "Fluidez en las animaciones de las líneas financieras sin saltos bruscos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráfico de líneas bursátil con animación de trazo progresivo",
+   "como_hacerlo_en_codigo": "Usar SVG `strokeDashoffset` interpolado con `spring()` en Remotion para revelar la línea año con año."
+  },
+  {
+   "tecnica": "Efecto de temblor de pantalla (Camera Shake) ante malas noticias financieras",
+   "como_hacerlo_en_codigo": "Aplicar una función de ruido Perlin (`Math.sin` combinado con `random`) en las propiedades `transform: translate()` del contenedor principal."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo comparativo de inversión en IA vs Cripto usando el mismo motor visual de telón teatral y gráficos 3D flotantes.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual_align": "grafica (teatro)",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

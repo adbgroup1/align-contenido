@@ -1,0 +1,118 @@
+{
+ "id": "9EOabwC_uBw",
+ "url": "https://www.youtube.com/shorts/9EOabwC_uBw",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "He Gave Up $1 Billion… For YOU 😳 (Part 3) #shorts",
+ "canal": "Narraith",
+ "vistas": 1264,
+ "ratio": 15.8,
+ "duracion_s": 35,
+ "formato": "motion sin cara",
+ "nicho": "Dilemas de dinero / Finanzas y entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Aparece un saldo bancario gigante de $1,000,000,000 en el teléfono junto con el texto 'HE GAVE UP $1 BILLION FOR YOU'.",
+  "tecnica": "Shock de cifras altas + storytelling de dilema moral directo al espectador.",
+  "por_que_engancha": "Genera curiosidad e intriga inmediata al situar al espectador dentro de una narrativa de alta tensión económica y personal."
+ },
+ "segundo_gancho": "A los 8-10s el teléfono suena con una llamada del 'BEST FRIEND', pero responde la voz misteriosa del hombre del traje negro.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Interfaz de app bancaria animada con transferencias e historial de gastos cambiando rápidamente de saldo.",
+   "tecnica_visual": "UI animation con contadores digitales y texto flotante resaltado palabra por palabra."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 10,
+   "que_se_ve": "Casillas de comentarios de usuarios eligiendo la opción 'A', seguido de una casa y coche de lujo con lluvia de dinero.",
+   "tecnica_visual": "Pop-up de comentarios en cascada y animación vectorial 2D con partículas de billetes caída libre."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 17,
+   "que_se_ve": "Pantalla de llamada entrante 'BEST FRIEND' que se transforma en la silueta del hombre misterioso en traje negro.",
+   "tecnica_visual": "Transición de interfaz a personaje animado con iluminación dramática."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 24,
+   "que_se_ve": "El amigo sentado en el sofá preocupado sosteniendo una carta/pantalla de 'BALANCE $0'.",
+   "tecnica_visual": "Plano medio de personaje en perspectiva frontal con elemento UI desplegable de saldo cero."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 35,
+   "que_se_ve": "Pantalla dividida en rojo y azul: Opción A ('SEND HALF') vs Opción B ('KEEP IT ALL') con cartel flotante 'COMMENT A OR B'.",
+   "tecnica_visual": "Layout split-screen dinámico con gráficos de votación interactivos y banner parpadeante."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.9,
+  "comentario": "Rápido y constante. La combinación de locución acelerada y giros visuales cada 2-3 segundos mantiene la atención sin descanso."
+ },
+ "momento_wow": {
+  "segundo": 17,
+  "que_pasa": "Se revela el giro argumental: el amigo lo dio todo por ti, su saldo es de $0 y no sabe nada."
+ },
+ "cierre": {
+  "tipo": "Call to Action de participación (Encuesta A vs B)",
+  "hace_bucle": false,
+  "cta": "COMMENT A OR B - PART 4 TOMORROW"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold ultra-gruesa estilo Impact / Montserrat Black en mayúsculas.",
+  "animacion": "Pop-in y destaque de palabra activa (kinetic typography) con fondo blanco y contorno negro.",
+  "subtitulos": "Subtítulos centrados en amarillo y blanco resaltando palabras clave como BILLION, FRIEND, HALF."
+ },
+ "color_y_luz": "Uso de colores primarios y de alto contraste: verde dinero, rojo y azul brillante para las opciones finales, fondo oscuro para la misteriosa llamada.",
+ "camara_y_transiciones": [
+  "Zooms rápidos in/out hacia el teléfono",
+  "Desplazamiento vertical de pantallas UI",
+  "Corte directo en pantalla dividida"
+ ],
+ "efectos": [
+  "Lluvia de billetes 2D",
+  "Borde brillante/neón en opciones",
+  "Animación de interfaz bancaria interactiva"
+ ],
+ "graficos_y_datos": "Muestra contadores de dinero actualizándose en tiempo real ($1,000,000,000 a $69,000,000) e interfaz de balance en $0.",
+ "sonido": {
+  "voz": "Voz masculina IA estilo 'Deep Male Narrator', tono misterioso y envolvente.",
+  "musica": "Tema de misterio/suspenso con sintetizador de fondo tenue.",
+  "efectos_sonido": [
+   "SFX de caja registradora / dinero",
+   "Tono de llamada de teléfono",
+   "Pop de notificación de comentarios",
+   "Whoosh de transiciones"
+  ],
+  "mezcla": "La voz está en primer plano absoluto, limpia y comprimida; los SFX acentúan las acciones clave."
+ },
+ "que_lo_hace_premium": [
+  "Estética vectorial consistente y limpia",
+  "Uso efectivo del storytelling en formato 'Elige tu propia aventura'",
+  "Integración fluida de comentarios reales de la comunidad en la narrativa visual"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de saldo bancario interpolado",
+   "como_hacerlo_en_codigo": "Utilizar `interpolate(frame, [startFrame, endFrame], [initialAmount, finalAmount], { extrapolateRight: 'clamp' })` combinado con `Math.round()` y formateado con `Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' })` dentro de una Sequence."
+  },
+  {
+   "tecnica": "Lluvia de billetes en 2D",
+   "como_hacerlo_en_codigo": "Crear un componente con un array de 20-30 elementos renderizados en un `.map()`. Para cada billete, usar `useCurrentFrame()` para calcular su posición `translateY` desde `-100px` hasta `1080px` variando la velocidad, rotación y desfasaje inicial (`delay`) con valores pseudoaleatorios basados en su índice."
+  },
+  {
+   "tecnica": "Efecto Split Screen A/B con animación de entrada",
+   "como_hacerlo_en_codigo": "Layout flex con dos divs del 50% de ancho. Animar la propiedad `transform: translateX` utilizando `spring({ frame, fps, config: { damping: 12 } })` para que entren desde la izquierda y derecha respectivamente con efecto de rebase elástico."
+  }
+ ],
+ "idea_para_ALIGN": "Un vídeo corto animado de dilema financiero: '¿Preferirías recibir $10,000 hoy en efectivo o $100/mes de por vida ajustados a la inflación?'. Usar pantalla dividida con simulación gráfica a 30 años en Remotion que muestre el crecimiento por interés compuesto frente al valor de los $10k gastados inmediatamente.",
+ "mecanismo_humor": "giro",
+ "estilo_visual_align": "banco + chat",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

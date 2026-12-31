@@ -1,0 +1,139 @@
+{
+ "id": "KnNdzFL2AiA",
+ "url": "https://www.youtube.com/shorts/KnNdzFL2AiA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "$2,000,000 landed in your account by mistake… what do you do? 😳 #shorts #wouldyourather",
+ "canal": "Bonk a Balloon!",
+ "vistas": 700,
+ "ratio": 11.9,
+ "duracion_s": 37,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y dilemas morales / historias hipotéticas",
+ "hook": {
+  "texto_y_visual_0_3s": "Aviso flotante de notificación bancaria: '+$2,000,000.00 enviado por error' mientras el personaje mira el móvil impactado.",
+  "tecnica": "Aspiracional + sorpresa inmediata (dinero masivo inesperado)",
+  "por_que_engancha": "Genera una fantasía instantánea de riqueza repentina combinada con la intriga del error y la urgencia financiera."
+ },
+ "segundo_gancho": "La comparación trágica: anoche solo tenías $47 y debes $1,300 de alquiler para este viernes.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Notificación flotante en la parte superior y personaje en la cama mirando el móvil con $2M acreditados.",
+   "tecnica_visual": "UI estilo iOS con efecto de destellos y banners destacados."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Pantalla de aplicación bancaria mostrando el saldo anterior ($47) y gastos recientes.",
+   "tecnica_visual": "Mockup dinámico de app móvil con badges de alerta roja."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 9,
+   "que_se_ve": "Nota de desalojo pegada en la puerta por $1,300 de renta con personaje triste.",
+   "tecnica_visual": "Ilustración de objeto con texto superpuesto en negrita y etiqueta de déficit (-$300 SHORT)."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 14,
+   "que_se_ve": "Investigación de la empresa remitente: Búsqueda web fallida ('This site can't be reached') y mapa sin dirección.",
+   "tecnica_visual": "Diseño de interfaz de navegador y mapa vectorial con icono de 'dirección no encontrada'."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 21,
+   "que_se_ve": "Llamadas perdidas del banco (12 en 10 min) y mensaje amenazante de número desconocido: 'We know where you live'.",
+   "tecnica_visual": "Interfaz de llamada entrante animada con contador de llamadas y zoom-in a burbuja de texto."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 27,
+   "que_se_ve": "Comparativa de las dos opciones: Opción A en la calle bajo la lluvia vs Opción B millonario en un rascacielos con lluvia de monedas.",
+   "tecnica_visual": "Pantalla dividida implícita/secuencial con efectos de partículas (monedas y lluvia)."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 30,
+   "que_se_ve": "Mirilla de cámara de seguridad apuntando hacia el apartamento del personaje.",
+   "tecnica_visual": "Overlay de cámara de vigilancia con mira roja de francotirador/escáner."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 37,
+   "que_se_ve": "Alguien toca a la puerta ('KNOCK! KNOCK!') y aparece el menú interactivo de decisión A o B.",
+   "tecnica_visual": "Onomatopeyas emergentes y menú tipo videojuego con CTA interactivo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3,
+  "comentario": "Ritmo muy ágil diseñado para mantener la atención máxima mediante constantes cambios de interfaz, textos flotantes y tensión narrativa creciente."
+ },
+ "momento_wow": {
+  "segundo": 20,
+  "que_pasa": "Aparece el mensaje de texto directo e intimidante: 'Don't touch it. We know where you live', cambiando el tono de un problema financiero a un thriller peligroso."
+ },
+ "cierre": {
+  "tipo": "Gamificación con CTA de opción múltiple (A o B) y cliffhanger para Parte 2",
+  "hace_bucle": false,
+  "cta": "Comenta A o B y sigue para la Parte 2"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra-bold (Montserrat/Impact estilo meme/TikTok) con bordes negros pesados",
+  "animacion": "Aparición palabra por palabra con escala elástica (pop-in)",
+  "subtitulos": "Subtítulos centrados en la parte inferior con resaltado en amarillo y blanco"
+ },
+ "color_y_luz": "Fondo oscuro dramático (azules nocturnos y morados) contrastados con elementos UI brillantes en verde banco ($), rojo de alerta e hiper-resaltados amarillos.",
+ "camara_y_transiciones": [
+  "Zoom digital rápido hacia las pantallas de teléfono",
+  "Cortes directos (hard cuts) coordinados con la voz en off",
+  "Desplazamiento vertical leve al mostrar menús"
+ ],
+ "efectos": [
+  "Lluvia de monedas doradas en vector",
+  "Efecto de lluvia con partículas y truenos",
+  "Overlay de mirilla de cámara CCTV",
+  "Etiquetas estilo sticker con sombras marcadas"
+ ],
+ "graficos_y_datos": "Mockups de tarjetas bancarias, saldos en verde/rojo, mensajes de texto y menús interactivos tipo encuesta.",
+ "sonido": {
+  "voz": "Masculina en inglés, enérgica, rápida y con tono narrativo de suspenso/dramático",
+  "musica": "Pista synthwave/cinematográfica de tensión y suspenso con ritmo constante",
+  "efectos_sonido": [
+   "Ding de notificación bancaria",
+   "Tono de llamada de teléfono vibrando",
+   "Sonido de mensaje entrante",
+   "Efecto de truenos/lluvia",
+   "Golpes secos de puerta ('Knock knock')"
+  ],
+  "mezcla": "La voz en off predomina totalmente en el centro, los SFX destacan en cada transición visual y la música de fondo mantiene la tensión continua."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de UI impecable que simula perfectamente aplicaciones reales (iOS, bancos, maps)",
+  "Ilustraciones de personajes simples pero muy expresivas",
+  "Sincronización perfecta entre palabras clave, SFX y elementos gráficos",
+  "Uso inteligente de la gamificación para disparar comentarios en la plataforma"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Notificación tipo Pop-up de banca con rebote",
+   "como_hacerlo_en_codigo": "Utilizar 'spring' de Remotion configurado con { damping: 12, mass: 0.5 } aplicando un transform: scale() e interpolate() en la posición Y para que entre desde arriba suavemente."
+  },
+  {
+   "tecnica": "Efecto de lluvia de monedas continuas",
+   "como_hacerlo_en_codigo": "Crear un array de posiciones aleatorias fijas con 'useVideoConfig()' y mapear cada moneda calculando su posición Y mediante '(frame * velocidad + offset) % height'."
+  },
+  {
+   "tecnica": "Simulación de llamada telefónica pulsante",
+   "como_hacerlo_en_codigo": "Usar 'Math.sin(frame / 5)' dentro de un interpolate para hacer oscilar suavemente el 'scale' de la foto del llamante y opacidad de los anillos de onda."
+  }
+ ],
+ "idea_para_ALIGN": "Un Short animado sobre un dilema de inversión: 'Recibes $10,000 en cripto por error en tu wallet descentralizada. Si los devuelves ganas 5% de recompensa legal, si los tradeas puedes multiplicar x10 pero te arriesgas a un exploit de protocolo. ¿Qué haces: A o B?'",
+ "mecanismo_humor": "giro",
+ "estilo_visual_align": "banco + chat",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

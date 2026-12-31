@@ -1,0 +1,119 @@
+{
+ "id": "pI-RtKNDPm0",
+ "url": "https://www.youtube.com/shorts/pI-RtKNDPm0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "5 reglas para el turno de noche… la 5 te hiela la sangre 😨 | Parte 1 #shorts",
+ "canal": "Elige Bien 3D",
+ "vistas": 929,
+ "ratio": 154.8,
+ "duracion_s": 139,
+ "formato": "motion sin cara",
+ "nicho": "Terror analógico / Historias de suspense",
+ "hook": {
+  "texto_y_visual_0_3s": "Es tu primera noche... Vista POV de un pasillo oscuro de hotel con reloj digital.",
+  "tecnica": "Inmersión POV y atmósfera de suspense.",
+  "por_que_engancha": "Genera intriga e inquietud inmediata sobre el entorno."
+ },
+ "segundo_gancho": "Aparición de la lista con 5 reglas perturbadoras para el turno de noche.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 12,
+   "que_se_ve": "Pasillo oscuro de hotel y reloj en recepción.",
+   "tecnica_visual": "Cámara POV con zoom lento y grano retro."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 55,
+   "que_se_ve": "Hoja con las 5 reglas del turno nocturno.",
+   "tecnica_visual": "Resaltado amarillo animado sobre texto impreso."
+  },
+  {
+   "desde_s": 55,
+   "hasta_s": 110,
+   "que_se_ve": "El reloj marca las 3:00 y las luces del pasillo se apagan secuencialmente.",
+   "tecnica_visual": "Apagado en cadena de fuentes de luz."
+  },
+  {
+   "desde_s": 110,
+   "hasta_s": 127,
+   "que_se_ve": "Teléfono suena indicando 'HAB. 304' y el ascensor baja solo.",
+   "tecnica_visual": "Iluminación de pantalla digital en penumbra."
+  },
+  {
+   "desde_s": 127,
+   "hasta_s": 145,
+   "que_se_ve": "El ascensor se abre y se escucha la voz del jefe ordenando coger el teléfono.",
+   "tecnica_visual": "Encuadre estático en el suelo para evitar mirar dentro."
+  },
+  {
+   "desde_s": 145,
+   "hasta_s": 139,
+   "que_se_ve": "Pantalla de decisión interactiva A/B y llamado a la acción.",
+   "tecnica_visual": "UI tipo videojuego con botones interactivos."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 10,
+  "segundos_por_plano_medio": 13.9,
+  "comentario": "Ritmo lento y pausado para construir tensión psicológica."
+ },
+ "momento_wow": {
+  "segundo": 108,
+  "que_pasa": "Una voz que simula ser el jefe habla desde dentro del ascensor vacío."
+ },
+ "cierre": {
+  "tipo": "Pregunta interactiva / Elección A o B",
+  "hace_bucle": false,
+  "cta": "Comenta A o B, dale me gusta y suscríbete."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif limpia y reloj digital LED.",
+  "animacion": "Aparición progresiva y destacado estilo marcador.",
+  "subtitulos": "Texto inferior centrado de alta legibilidad."
+ },
+ "color_y_luz": "Paleta cálida y opaca (marrón y naranja) con alto contraste por sombras.",
+ "camara_y_transiciones": [
+  "Zoom-in lento y continuo",
+  "Cortes limpios a detalle",
+  "Fundidos a negro"
+ ],
+ "efectos": [
+  "Grano de película y filtro VHS",
+  "Parpadeo de tubos fluorescentes",
+  "Resaltado amarillo animado"
+ ],
+ "graficos_y_datos": "Interfaz de reloj digital LED y pantalla LCD del teléfono.",
+ "sonido": {
+  "voz": "Narrador masculino con tono grave y sombrío.",
+  "musica": "Ambiente opresivo de zumbido sintetizado continuo.",
+  "efectos_sonido": [
+   "Ring de teléfono antiguo",
+   "Timbre de ascensor",
+   "Apagado de interruptores"
+  ],
+  "mezcla": "Voz narrativa destacada sobre potentes efectos de ambiente."
+ },
+ "que_lo_hace_premium": [
+  "Excelente diseño de sonido inmersivo",
+  "Dirección de arte 3D coherente",
+  "Narración en segunda persona altamente envolvente"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Resaltado de texto tipo marcador",
+   "como_hacerlo_en_codigo": "Interpolar el ancho de un div absoluto amarillo usando `interpolate(frame, [start, end], [0, 100])` con `mixBlendMode: 'multiply'`."
+  },
+  {
+   "tecnica": "Apagado secuencial de luces",
+   "como_hacerlo_en_codigo": "Mapear un array de luces y calcular la opacidad de cada una con un desfase de frames usando `spring` y valores aleatorios de parpadeo."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato a 'Las 5 reglas de oro para no arruinarte en tu primer trabajo', usando una estética de misterio para aumentar la retención.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual_align": "3D (serie, POV)",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

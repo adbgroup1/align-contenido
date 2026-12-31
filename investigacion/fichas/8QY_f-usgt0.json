@@ -1,0 +1,101 @@
+{
+ "id": "8QY_f-usgt0",
+ "url": "https://www.youtube.com/shorts/8QY_f-usgt0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "One 'No' Cost Them $130,000: Rent vs Buy #Shorts",
+ "canal": "Behind the Deal",
+ "vistas": 1092,
+ "ratio": 218.4,
+ "duracion_s": 48,
+ "formato": "cara + gráficos",
+ "nicho": "Finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Un texto grande y llamativo que dice 'ONE NO = $130,000' sobre un fondo azul oscuro.",
+  "tecnica": "Contraste de valor monetario",
+  "por_que_engancha": "Genera curiosidad inmediata sobre cómo una simple palabra puede costar tanto dinero."
+ },
+ "segundo_gancho": "La comparación directa entre comprar una casa y una inversión alternativa en el segundo 18.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Personaje animado hablando, texto grande de valor, ilustración de casa.",
+   "tecnica_visual": "Animación 2D tipo avatar con texto dinámico."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 18,
+   "que_se_ve": "Línea de tiempo, personajes, gráficos de barras comparativos.",
+   "tecnica_visual": "Gráficos de barras animados que crecen en tiempo real."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 48,
+   "que_se_ve": "Desglose de números, cálculos de venta, personajes reaccionando.",
+   "tecnica_visual": "Infografía animada con elementos de interfaz de usuario (UI)."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 15,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "Ritmo rápido y constante, ideal para mantener la atención en temas financieros complejos."
+ },
+ "momento_wow": {
+  "segundo": 19,
+  "que_pasa": "La revelación de que el fondo de inversión casi se cuadruplicó mientras la casa apenas creció."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción",
+  "hace_bucle": false,
+  "cta": "Invita a ver la historia completa en el canal."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, alta legibilidad.",
+  "animacion": "Aparición con efecto de rebote o deslizamiento.",
+  "subtitulos": "Dinámicos, resaltando palabras clave en color."
+ },
+ "color_y_luz": "Paleta de colores planos, alto contraste entre fondos y texto.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Zoom suave en personajes",
+  "Desplazamiento vertical de gráficos"
+ ],
+ "efectos": [
+  "Sonidos de dinero (caja registradora)",
+  "Sonidos de pop al aparecer texto",
+  "Efectos de sonido de transición"
+ ],
+ "graficos_y_datos": "Uso de gráficos de barras y tablas de datos simplificadas para explicar el apalancamiento financiero.",
+ "sonido": {
+  "voz": "Narración clara, tono educativo y profesional.",
+  "musica": "Música de fondo rítmica, tipo lo-fi o corporativa ligera.",
+  "efectos_sonido": [
+   "Dinero",
+   "Pop",
+   "Whoosh"
+  ],
+  "mezcla": "Voz clara sobre la música, efectos de sonido integrados en las animaciones."
+ },
+ "que_lo_hace_premium": [
+  "Sincronización perfecta entre audio y animación",
+  "Simplificación visual de conceptos complejos",
+  "Uso de personajes para humanizar datos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Gráficos de barras animados",
+   "como_hacerlo_en_codigo": "Usar `interpolate` para animar la altura de un `div` basado en el `frame` actual."
+  },
+  {
+   "tecnica": "Texto resaltado dinámico",
+   "como_hacerlo_en_codigo": "Usar `Sequence` para mostrar palabras clave con diferentes colores y escalas."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de vídeos comparando decisiones financieras cotidianas mediante animaciones de 'coste de oportunidad' visualizadas.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual_align": "grafica",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

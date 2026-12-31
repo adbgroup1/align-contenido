@@ -1,0 +1,100 @@
+{
+ "id": "MrQKFC8Sobc",
+ "url": "https://www.youtube.com/shorts/MrQKFC8Sobc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "titulo": "Same House: Buy or Rent? We Tested 50 Years #shorts  #stocks #investing",
+ "canal": "Financial Plotlines",
+ "vistas": 1462,
+ "ratio": 731,
+ "duracion_s": 35,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Educación financiera",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto 'BUY or RENT?' con dos casas idénticas y dos personajes.",
+  "tecnica": "Pregunta dicotómica directa con representación visual inmediata.",
+  "por_que_engancha": "Plantea un dilema universal de forma simple, prometiendo una respuesta basada en datos."
+ },
+ "segundo_gancho": "La comparación de resultados a lo largo de 50 años.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Dos casas, dos personajes, letrero de 'SOLD' y llaves.",
+   "tecnica_visual": "Animación 2D plana con elementos interactivos."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 11,
+   "que_se_ve": "Números de precios, iconos de ahorro y gráficos de barras.",
+   "tecnica_visual": "Infografía animada."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 35,
+   "que_se_ve": "Líneas de tiempo con banderas que cambian de color según el ganador.",
+   "tecnica_visual": "Visualización de datos dinámica."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.9,
+  "comentario": "Ritmo constante y rápido, sincronizado con la narración para mantener la atención."
+ },
+ "momento_wow": {
+  "segundo": 22,
+  "que_pasa": "La revelación de que en 30 años, el inquilino ganó todas las comparaciones."
+ },
+ "cierre": {
+  "tipo": "Informativo / Enlace externo",
+  "hace_bucle": false,
+  "cta": "Link en la descripción para ver la carrera completa."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif, negrita, alta legibilidad.",
+  "animacion": "Aparición tipo máquina de escribir o desvanecimiento rápido.",
+  "subtitulos": "Presentes en todo el vídeo, resaltando palabras clave con colores."
+ },
+ "color_y_luz": "Paleta de colores pastel, limpia y profesional, con alto contraste para los datos.",
+ "camara_y_transiciones": [
+  "Cortes directos",
+  "Desplazamiento lateral de cámara"
+ ],
+ "efectos": [
+  "Sonidos de dinero",
+  "Sonidos de clics",
+  "Efectos de transición de texto"
+ ],
+ "graficos_y_datos": "Visualización de datos tipo 'carrera de barras' simplificada con banderas.",
+ "sonido": {
+  "voz": "Narración clara, tono educativo y neutral.",
+  "musica": "Lo-fi beat suave, rítmico y no intrusivo.",
+  "efectos_sonido": [
+   "Sonido de monedas",
+   "Sonido de escritura",
+   "Sonido de 'ding'"
+  ],
+  "mezcla": "Voz clara sobre música de fondo con volumen reducido."
+ },
+ "que_lo_hace_premium": [
+  "Claridad en la visualización de datos complejos",
+  "Diseño minimalista y coherente",
+  "Narrativa estructurada"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Visualización de datos con banderas",
+   "como_hacerlo_en_codigo": "Usar `AbsoluteFill` para posicionar elementos y `spring` para animar el movimiento de las banderas a lo largo de un eje X."
+  },
+  {
+   "tecnica": "Sincronización de audio y texto",
+   "como_hacerlo_en_codigo": "Utilizar `useCurrentFrame` y `interpolate` para activar la aparición de subtítulos y cambios de color según el tiempo de audio."
+  }
+ ],
+ "idea_para_ALIGN": "Utilizar una pantalla dividida donde el usuario pueda elegir una opción y ver cómo cambia la línea de tiempo en tiempo real.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual_align": "grafica + personajes",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}

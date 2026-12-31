@@ -1,0 +1,137 @@
+{
+ "id": "2H4fRekQTGg",
+ "url": "https://www.youtube.com/shorts/2H4fRekQTGg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Would You Spend 24 Hours in Prison for $1,000,000? 😳 #wouldyoudare #shorts  #animation #facts",
+ "canal": "Beyond the Choice",
+ "vistas": 1384,
+ "ratio": 72.8,
+ "duracion_s": 58,
+ "formato": "motion sin cara",
+ "nicho": "Entretenimiento / Preguntas hipotéticas y decisiones de alto riesgo",
+ "hook": {
+  "texto_y_visual_0_3s": "El personaje sostiene un taco de billetes frente a la prisión mientras el texto pregunta si pasarías 24 horas dentro por $1,000,000.",
+  "tecnica": "High-Stakes Dilemma (Dilema de alta recompensa vs alto riesgo)",
+  "por_que_engancha": "Activa la curiosidad inmediata del espectador al plantear una suma gigante de dinero a cambio de un desafío que parece fácil a simple vista."
+ },
+ "segundo_gancho": "A los 6-8 segundos introduce la complicación: 'Sounds like easy money, right? But there's a catch...', rompiendo la expectativa inicial y aumentando la tensión.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Personaje frente a la penitenciaría con fajos de dinero; aparece la cifra de $1,000,000.",
+   "tecnica_visual": "Texto flotante en capas sobre la animación 2D con efecto de salto/pop."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 12,
+   "que_se_ve": "Explicación de reglas: sin celda privada ni protección especial; comparación gráfica con otros reclusos.",
+   "tecnica_visual": "UI de selección de personaje/reclusos con etiquetas y códigos de ID."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 22,
+   "que_se_ve": "Entrada a la cárcel, portón de acero cerrándose y requisa de pertenencias (teléfono, cartera).",
+   "tecnica_visual": "Iconos flotantes en tarjetas UI marcadas como 'CONFISCATED'."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 30,
+   "que_se_ve": "Hora del almuerzo en el comedor; ojos mirando al personaje y preso misterioso susurrando un aviso.",
+   "tecnica_visual": "Multiplicación de elementos gráficos (ojos flotantes) para generar sensación de paranoia."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 40,
+   "que_se_ve": "Paso de las horas en la celda con reloj animado, luces apagándose, susurros y pasos en la oscuridad.",
+   "tecnica_visual": "Transición de iluminación (oscurecimiento progresivo) y animación de agujas de reloj."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 47,
+   "que_se_ve": "Botón de emergencia rojo y contador de dinero cayendo velozmente a $0 si se presiona.",
+   "tecnica_visual": "Interpolación de números acelerada en pantalla para transmitir pérdida."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 52,
+   "que_se_ve": "Barra de progreso marcando '3 HOURS LEFT' y bocadillo de pensamiento con casa, coche y dinero.",
+   "tecnica_visual": "Barra de estado estilo videojuego (segmentada) y bocadillo de pensamiento animado."
+  },
+  {
+   "desde_s": 52,
+   "hasta_s": 58,
+   "que_se_ve": "Pantalla final de decisión tipo encuesta: 'WHAT WOULD YOU DO? A: YES / B: NO'.",
+   "tecnica_visual": "Interfaz de Quiz interactivo con botones resaltados en azul y rojo."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 2.07,
+  "comentario": "Ritmo muy dinámico y constante. No hay ningún plano que dure más de 3 segundos sin que cambie el elemento gráfico, la animación o el ángulo de cámara."
+ },
+ "momento_wow": {
+  "segundo": 45,
+  "que_pasa": "El dinero en pantalla cae dramáticamente de $1,000,000 a $0 en menos de un segundo al acercar la mano al botón de emergencia."
+ },
+ "cierre": {
+  "tipo": "Call to action interactivo tipo encuesta (Opción A vs Opción B)",
+  "hace_bucle": false,
+  "cta": "WHAT WOULD YOU DO? ACCEPT THIS CHALLENGE? A) YES B) NO"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra bold (estilo Impact/Montserrat Heavy) con bordes negros marcados",
+  "animacion": "Pop-in palabra por palabra síncrono con la voz en off",
+  "subtitulos": "Subtítulos centralizados en la parte inferior/media con palabras clave destacadas en amarillo, rojo y verde"
+ },
+ "color_y_luz": "Paleta de contraste alto. Fondos oscuros e industriales (azul noche, gris presidio) con acentos de color amarillo vibrante, verde dinero y rojo de alerta.",
+ "camara_y_transiciones": [
+  "Zooms rápidos a las caras para enfatizar emoción/miedo",
+  "Desplazamientos laterales (whip pans) entre el personaje y los elementos del entorno",
+  "Cortes directos al ritmo de los efectos de sonido"
+ ],
+ "efectos": [
+  "Etiquetas UI tipo badge que aparecen con rebote (Spring)",
+  "Contador numérico de dinero que decrece rápidamente",
+  "Iconos de atención / signos de interrogación sobre las cabezas"
+ ],
+ "graficos_y_datos": "UI inspirada en videojuegos: tarjetas de confiscado, barra de progreso segmentada (21 transcurridas / 3 restantes), botones de opción múltiple A/B.",
+ "sonido": {
+  "voz": "Locución en inglés masculina, tono narrativo dramático y envolvente (estilo storytelling/AI)",
+  "musica": "Pista de suspenso cinematic con synth denso que aumenta progresivamente de intensidad",
+  "efectos_sonido": [
+   "Golpe metálico pesado para puertas",
+   "Swooshes rápidos en cada transición gráfica",
+   "Tictac de reloj acelerado",
+   "Sonido de recuento de caja registradora / billetes",
+   "Zumbido/click de botón de alerta"
+  ],
+  "mezcla": "Voz prominente al frente, música de fondo ofreciendo tensión continua y SFX marcando cada cambio en pantalla."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de sonido (Foley) meticuloso que da peso visual a la animación 2D simple",
+  "Uso inteligente de elementos de Gamificación (UI, barras de progreso, badges)",
+  "Estructura narrativa perfecta para maximizar retención (Premisa -> Giro -> Clímax de tensión -> CTA)"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de dinero decreciente rápido",
+   "como_hacerlo_en_codigo": "Usar `interpolate(frame, [startFrame, endFrame], [1000000, 0], { extrapolateRight: 'clamp' })` combinado con `Math.round()` y formateado con `Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' })`."
+  },
+  {
+   "tecnica": "Aparición de Badge con efecto Spring",
+   "como_hacerlo_en_codigo": "Usar `spring({ frame, fps, config: { damping: 12, mass: 0.5, stiffness: 200 } })` para controlar la propiedad `transform: scale()` del componente visual."
+  },
+  {
+   "tecnica": "Barra de progreso segmentada",
+   "como_hacerlo_en_codigo": "Renderizar un array de bloques SVG o `<div>` donde la cantidad de bloques coloreados se calcula dinámicamente con `Math.floor(interpolate(frame, [0, totalFrames], [0, totalSegmentos]))`."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el formato a un dilema de inversión radical: '¿Vivirías durante 1 año recortando tus gastos al 80% e invirtiendo todo en el mercado para retirarte a los 35 años?'. Mantener la estructura visual de dinero, barra de progreso del año y el selector de opciones A/B al final.",
+ "mecanismo_humor": "giro",
+ "estilo_visual_align": "rpg (2D)",
+ "se_entiende_fuera": "sí",
+ "ronda": "2026-12-31 noche"
+}
