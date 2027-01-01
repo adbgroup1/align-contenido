@@ -1,0 +1,47 @@
+{
+ "id": "UDxyfypNsiI",
+ "url": "https://www.youtube.com/shorts/UDxyfypNsiI",
+ "titulo": "¿Qué es una burbuja? Explicado con tacos 🌮 #shorts",
+ "canal": "Finanzas Personales - IA aplicada",
+ "vistas": 1842,
+ "suscriptores": 5,
+ "ratio": 368.4,
+ "duracion_s": 49,
+ "formato": "concepto explicado con un negocio cotidiano, ilustración",
+ "formato_align": "Básico",
+ "estructura": "puesto de tacos que gana 10.000 $ al mes → uno ofrece 200 mil, otro 500 mil, otro un millón → el día que nadie paga más, revienta",
+ "nicho": "Explicar dinero y negocios",
+ "fuente": "claude (hoja de 4 fotogramas + datos; Gemini 503)",
+ "hook": {
+  "texto_y_visual_0_3s": "«¿Qué es una burbuja?» + un taquero normal",
+  "tecnica": "sin dato (no oído)",
+  "por_que_engancha": "El concepto se vuelve una subasta de personas con carteles: se entiende sin palabras técnicas"
+ },
+ "segundo_gancho": "Carteles que suben: 200 mil → 500 mil → 1 millón",
+ "escenas": [],
+ "ritmo": "49 s; viñeta fija con título arriba y frase abajo",
+ "momento_wow": "La burbuja que revienta sobre el barrio",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "graficos_y_datos": "sin dato salvo lo visible en los fotogramas",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "Marco fijo (título arriba, subtítulo abajo), ilustración en medio"
+ ],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [
+  "Carteles con precio que suben uno tras otro (subasta)"
+ ],
+ "idea_para_ALIGN": "Aviso: «concepto explicado» está bloqueado en ERRORES; aquí funciona porque hay personas que pujan y una cifra que sube. Para el básico de PER o P/S: el mismo puesto, y el que mira dice cuánto pagaría antes de ver la puja. r 368, pero canal de 5 subs y 1,8 mil: señal media.",
+ "apto_align": true,
+ "fecha": "2027-01-01",
+ "ronda": "tarde"
+}

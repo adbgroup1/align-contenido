@@ -1,0 +1,47 @@
+{
+ "id": "aX8Gn8CFA3c",
+ "url": "https://www.youtube.com/shorts/aX8Gn8CFA3c",
+ "titulo": "La Torre Eiffel iba a ser desmontada. ¿Qué harías? (Parte 1)",
+ "canal": "A Escala",
+ "vistas": 1377,
+ "suscriptores": 23,
+ "ratio": 59.9,
+ "duracion_s": 32,
+ "formato": "dilema histórico en 2 partes, tipografía animada",
+ "formato_align": "Historia",
+ "estructura": "hecho con caducidad (permiso de 20 años) → dos opciones A/B en tarjetas → «respuesta en la parte 2»",
+ "nicho": "Historias por partes con dilema",
+ "fuente": "claude (hoja de 4 fotogramas + datos; Gemini 503)",
+ "hook": {
+  "texto_y_visual_0_3s": "«Tiene dos opciones» con tarjetas A y B desde el principio",
+  "tecnica": "sin dato (no oído)",
+  "por_que_engancha": "La pregunta se hace antes de dar el contexto: comentas antes de saber"
+ },
+ "segundo_gancho": "El número 20 en un círculo: «tenía permiso por solo 20 años»",
+ "escenas": [],
+ "ritmo": "Tipografía y un número por plano; 32 s",
+ "momento_wow": "sin dato (no se ve el final)",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "graficos_y_datos": "sin dato salvo lo visible en los fotogramas",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "Tarjetas A/B fijas, cabecera «ARQUITECTURA · PARTE 1», texto grande; sin personajes"
+ ],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [
+  "Cabecera fija «PARTE 1» + línea «respuesta en la parte 2» bajo las tarjetas"
+ ],
+ "idea_para_ALIGN": "Para H107 (vuelta a la parte 2): promete la respuesta «mañana, en la parte 2» en pantalla y en la descripción. Es un canal de 23 subs con 1,4 mil (r 60). Útil para el básico: A/B con un hecho real y la respuesta en otro vídeo. Ojo: solo tipografía (GUIA pide escenario), así que tomamos la promesa, no la imagen.",
+ "apto_align": true,
+ "fecha": "2027-01-01",
+ "ronda": "tarde"
+}

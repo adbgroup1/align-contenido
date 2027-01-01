@@ -56,6 +56,7 @@ historia para dar una clase (30 vistas).
 - **Gancho 0–3 s:** la situación en 2.ª persona con una hora o una cifra exacta. **Partes 2 y 3:** «La mayoría eligió A…» + la amenaza nueva, también en el título.
 - **En ALIGN:** «La herencia» (W01-01 a 03) y «La cafetería por un euro» (W01-05 a 07). No partir en ramas ni pasar de 3 partes. **Ojo: la próxima serie, lejos de las
   herencias** (hay 6 este mes en español).
+- **Tarde 1 ene (+2):** «¿Aceptarías TODO PAGADO con esta condición?» [-iddXF-cv1Q](https://www.youtube.com/shorts/-iddXF-cv1Q) 22,8 mil (C: cada compra = una hora más de trabajo de tu padre; el mismo plano suyo se repite cada vez peor) · «I Took The $1,000,000 (Part 2)» [VJSS-i_Ilos](https://www.youtube.com/shorts/VJSS-i_Ilos) r 96 (C: la parte 2 abre con la elección ya hecha y barra de días fija).
 - **¿Probado?** W01-01 259 a 1,6 d (corto en marcha; las cuatro redes ~250); W01-02 salió el 31 dic; W01-03 sale el sáb 2 ene.
 
 ## 2 · La frase que te corrige sobre algo famoso, en 20–30 s · NUEVO · **B** (casillas **analizar una empresa**, **P/S**, **EBITDA**, **vivienda**; H110)
@@ -72,6 +73,7 @@ historia para dar una clase (30 vistas).
   es casi esto:** su título puede pasar de pregunta a frase («Una empresa gana mil millones… y no gana nada»).
 - **No hacer:** la biografía de la empresa de principio a fin (Capital Empire y Paper Trail, 0 de 20).
 - **¿Probado?** Pariente: Marvel 1.628 y GTA VI 1.310 (cifra gigante contra otra); Vengadores 500 abría con la cifra y preguntaba. Con frase que corrige y 25 s, no.
+- **Tarde 1 ene (+2):** la nieve [XO-LtSSjfRY](https://www.youtube.com/shorts/XO-LtSSjfRY) **18,4 mil, r 1.414** (G: hace lo contrario que todos y cobra dos veces) · las palomitas del cine [ex35vmTFah0](https://www.youtube.com/shorts/ex35vmTFah0) r 245 (C: «¿crees que ganan con la entrada?», 0,50 $ contra 9 $).
 
 ## 3 · «¿Cómo gana dinero X?»: lo barato que no cuadra · SE MANTIENE · **B** (H95)
 

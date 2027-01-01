@@ -1,0 +1,47 @@
+{
+ "id": "CSW0DThkHX0",
+ "url": "https://www.youtube.com/shorts/CSW0DThkHX0",
+ "titulo": "Who Actually Makes Money From LUXURY Brand? 💎 #Shorts",
+ "canal": "Where The Cash Flow?",
+ "vistas": 1358,
+ "suscriptores": 12,
+ "ratio": 113.2,
+ "duracion_s": 62,
+ "formato": "¿quién se queda el dinero?, 3D con personajes planos",
+ "formato_align": "Básico",
+ "estructura": "bolso de 5.000 $ → la moneda cae por plantas (fábrica, marca, tienda) → quién se queda cuánto",
+ "nicho": "Explicar dinero y negocios",
+ "fuente": "claude (hoja de 4 fotogramas + datos; Gemini 503)",
+ "hook": {
+  "texto_y_visual_0_3s": "Un bolso de 5.000 $ en un pedestal y «¿quién gana de verdad?»",
+  "tecnica": "sin dato (no oído)",
+  "por_que_engancha": "Seguir el dinero de algo caro que todos conocen"
+ },
+ "segundo_gancho": "La moneda que cae por un agujero al piso de abajo («first it drops into…»)",
+ "escenas": [],
+ "ritmo": "62 s; sets distintos por tramo",
+ "momento_wow": "La etiqueta de precio gigante sobre una multitud",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "graficos_y_datos": "sin dato salvo lo visible en los fotogramas",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "Escenario 3D por plantas, monedas físicas que ruedan; personajes planos"
+ ],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [
+  "Moneda que cae de un set a otro como transición"
+ ],
+ "idea_para_ALIGN": "RADAR #4 (el recibo partido). Para un básico: tu compra de 100 $ cae por los pisos y en cada uno alguien se queda su parte; el escenario 3D vertical encaja con sets.tsx. r 113.",
+ "apto_align": true,
+ "fecha": "2027-01-01",
+ "ronda": "tarde"
+}

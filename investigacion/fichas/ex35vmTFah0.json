@@ -1,0 +1,47 @@
+{
+ "id": "ex35vmTFah0",
+ "url": "https://www.youtube.com/shorts/ex35vmTFah0",
+ "titulo": "How Movie Theaters Actually Make Money #businessdocumentary  #shorts #financeexplained",
+ "canal": "Money Market Mechanics",
+ "vistas": 1715,
+ "suscriptores": 7,
+ "ratio": 245,
+ "duracion_s": 38,
+ "formato": "cómo gana dinero un negocio, ilustración estilo cómic",
+ "formato_align": "Básico",
+ "estructura": "creencia (ganan con las entradas) → el estudio se lleva 60 %+ → el dinero de verdad: palomitas 0,50 $ en casa contra 9 $ en el cine (18×)",
+ "nicho": "Explicar dinero y negocios",
+ "fuente": "claude (hoja de 4 fotogramas + datos; Gemini 503)",
+ "hook": {
+  "texto_y_visual_0_3s": "«Think movie theaters make their money from tickets? Think again»: te corrige",
+  "tecnica": "sin dato (no oído)",
+  "por_que_engancha": "RADAR #2: la frase que te corrige sobre algo que todos conocen"
+ },
+ "segundo_gancho": "El ejecutivo de Hollywood con el fajo «60 %+ of box office» y el dueño del cine triste",
+ "escenas": [],
+ "ritmo": "38 s; lámina nueva cada 3–4 s",
+ "momento_wow": "Mismo maíz, 18 veces el precio: dos cifras frente a frente",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "graficos_y_datos": "sin dato salvo lo visible en los fotogramas",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "Ilustraciones fijas con zoom; cifra en etiqueta física (vaso de 9 $)"
+ ],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [
+  "Dos objetos con etiqueta de precio frente a frente (0,50 $ / 9 $)"
+ ],
+ "idea_para_ALIGN": "Básico de «cómo gana dinero un negocio» (la casilla que mejor va): el negocio visible pierde y el escondido gana. Vale con nuestro Cine/cafetería: la taza de 0,20 $ de coste frente a los 4 $ que pagas. Cifras a verificar con fuente antes de usar. r 245.",
+ "apto_align": true,
+ "fecha": "2027-01-01",
+ "ronda": "tarde"
+}

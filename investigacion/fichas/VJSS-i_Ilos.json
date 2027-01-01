@@ -1,0 +1,48 @@
+{
+ "id": "VJSS-i_Ilos",
+ "url": "https://www.youtube.com/shorts/VJSS-i_Ilos",
+ "titulo": "I Took The $1,000,000... Big Mistake (Part 2)",
+ "canal": "LoreLab",
+ "vistas": 1245,
+ "suscriptores": 13,
+ "ratio": 95.8,
+ "duracion_s": 73,
+ "formato": "historia POV en segunda persona por partes, 2D flat",
+ "formato_align": "Historia",
+ "estructura": "resumen de la parte 1 (contador de días) → cogiste el millón → despides al jefe → fiesta día 9 → giro: ahora oyes lo que piensan los demás («please DON'T take it» / «I HEARD THAT»)",
+ "nicho": "Historias por partes con dilema",
+ "fuente": "claude (hoja de 4 fotogramas + datos; Gemini 503)",
+ "hook": {
+  "texto_y_visual_0_3s": "«You took the money» y el contador DAY 1 → DAY 9 arriba con barra de progreso",
+  "tecnica": "sin dato (no oído)",
+  "por_que_engancha": "La parte 2 abre con la decisión que ya tomaste y su precio"
+ },
+ "segundo_gancho": "Sello rojo «FIRED» sobre «THE BIG PLAN»",
+ "escenas": [],
+ "ritmo": "73 s; un plano por frase, subtítulo amarillo abajo",
+ "momento_wow": "El bocadillo de pensamiento contra el de voz: el dinero te deja oír lo que piensan de ti",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "graficos_y_datos": "sin dato salvo lo visible en los fotogramas",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "Barra de días arriba fija, sellos y carteles que caen sobre la escena, maletín de billetes"
+ ],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [
+  "Barra de progreso de días fija arriba",
+  "Sello que cae sobre un papel de plan"
+ ],
+ "idea_para_ALIGN": "Para la parte 2 de nuestras series (GUIA: «responde con otra peor»): abrir con la elección ya hecha («Te quedaste el dinero») y un marcador de días fijo arriba; el giro sale de la propia ganancia. 1,2 mil con 13 subs (r 96).",
+ "apto_align": true,
+ "fecha": "2027-01-01",
+ "ronda": "tarde"
+}

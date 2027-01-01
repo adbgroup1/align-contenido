@@ -1,0 +1,48 @@
+{
+ "id": "-iddXF-cv1Q",
+ "url": "https://www.youtube.com/shorts/-iddXF-cv1Q",
+ "titulo": "¿Aceptarías TODO PAGADO con esta condición? 💳⏰",
+ "canal": "¿Qué pasaría si...? animado",
+ "vistas": 22800,
+ "suscriptores": 803,
+ "ratio": 28.4,
+ "duracion_s": 34,
+ "formato": "dilema ¿aceptarías? animado 2D, oferta con condición",
+ "formato_align": "Historia",
+ "estructura": "oferta (tarjeta que lo paga todo) → condición (cada compra suma una hora de trabajo a tu padre) → compras que tientan alternadas con el padre llegando cada vez más tarde → rompes la tarjeta / SÍ o NO",
+ "nicho": "Historias por partes con dilema",
+ "fuente": "claude (hoja de 4 fotogramas + datos; Gemini 503)",
+ "hook": {
+  "texto_y_visual_0_3s": "Tarjeta dorada «TODO PAGADO» en tus manos + la condición en la primera frase",
+  "tecnica": "sin dato (no oído)",
+  "por_que_engancha": "Oferta con condición que duele a alguien que quieres: la elección mezcla dinero y culpa"
+ },
+ "segundo_gancho": "El reloj de la puerta: el padre vuelve «UNA HORA TARDE», y luego más",
+ "escenas": [],
+ "ritmo": "Alterna tentación (celular nuevo 100 %) y coste (padre cansado) cada 2–3 s; rótulo amarillo arriba con el efecto de cada compra",
+ "momento_wow": "Rompes la tarjeta con tus manos en primer plano",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "graficos_y_datos": "sin dato salvo lo visible en los fotogramas",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "Tus manos en plano (POV), objetos que aparecen con rayos de luz, el mismo plano del padre repetido y más cansado"
+ ],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [
+  "Plano que se repite cada vez peor (mismo encuadre, reloj avanza)",
+  "Manos POV rompiendo un objeto como decisión final"
+ ],
+ "idea_para_ALIGN": "Refuerza H105 y RADAR #1: la condición convierte el dinero en tiempo de otra persona. Para la historia siguiente a la cafetería: el precio de la oferta lo paga alguien de tu familia, y se ve en UN plano que se repite cada vez peor (el reloj de la puerta). 22,8 mil con 803 subs (r 28): el canal hermano «sueldo de por vida con esta condición» (vdC3QzoutfI) hace 10,9 mil: molde fijo, tema nuevo.",
+ "apto_align": true,
+ "fecha": "2027-01-01",
+ "ronda": "tarde"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "WbVWNNoDjX8",
+ "url": "https://www.youtube.com/shorts/WbVWNNoDjX8",
+ "titulo": "He Buys His Own Pizza and Makes Money Every Time #shorts #pizza #doordash",
+ "canal": "Oddly Unfolded",
+ "vistas": 3555,
+ "suscriptores": 28,
+ "ratio": 127,
+ "duracion_s": 39,
+ "formato": "historia real contada en 3D (arbitraje de la pizza)",
+ "formato_align": "Básico",
+ "estructura": "la app vende su pizza más barata que él → él compra 10 pizzas a sí mismo → gana 40 $ por pizza (+240 $) → las cajas vacías",
+ "nicho": "Explicar dinero y negocios",
+ "fuente": "claude (hoja de 4 fotogramas + datos; Gemini 503)",
+ "hook": {
+  "texto_y_visual_0_3s": "«He buys his own pizza and makes money every time»: paradoja en el título",
+  "tecnica": "sin dato (no oído)",
+  "por_que_engancha": "Un error de una empresa grande que un pequeño aprovecha; el que mira calcula"
+ },
+ "segundo_gancho": "Pila de 10 cajas en el sofá con el contador «10»",
+ "escenas": [],
+ "ritmo": "39 s; contador y cifra verde (+240 $) arriba",
+ "momento_wow": "Las cajas vacías: no hace ni la pizza",
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "graficos_y_datos": "sin dato salvo lo visible en los fotogramas",
+ "sonido": {
+  "voz": "sin dato",
+  "musica": "sin dato",
+  "efectos_sonido": [],
+  "mezcla": "sin dato"
+ },
+ "que_lo_hace_premium": [
+  "3D sencillo, cifra verde gigante con billetes que vuelan, la caja abierta en plano cenital"
+ ],
+ "nota_calidad_visual_1_10": "sin dato",
+ "recetas_remotion": [
+  "Cifra verde que suma arriba cada vez que pasa algo",
+  "Plano cenital de caja vacía como remate"
+ ],
+ "idea_para_ALIGN": "Mecanismo «el que mira calcula y se sorprende» con una historia real (2020, contada por un amigo del dueño; verificar antes de usar). Pregunta de cierre «¿habrías parado en diez?» da comentarios. r 127.",
+ "apto_align": true,
+ "fecha": "2027-01-01",
+ "ronda": "tarde"
+}
