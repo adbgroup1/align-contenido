@@ -15,34 +15,30 @@ pasados se mueven al histórico los lunes (Resultados).
 
 ## Estado (lo reescribe Resultados cada día)
 
-### 31 dic 2026 (Resultados, 10:00 Madrid)
+### 1 ene 2027 (Resultados, 10:00 Madrid)
 
-**Sin DESPEGA. Sin OBJETIVO CUMPLIDO** (el mejor sigue en 2.649, Tía Chuy; a 10.000 faltan 7.351). Al feed: nada nuevo (Marvel W52-13, 1.636, ya apuntado el 29 dic).
+**Sin DESPEGA. Sin OBJETIVO CUMPLIDO** (el mejor sigue en 2.649, Tía Chuy; a 10.000 faltan 7.351). Al feed: nada nuevo.
 
-- **HISTORIAS: 0 de 1 llega a 1.000 (aún sin edad: 1,6 d).** **W01-01 «La herencia», parte 1** (29 dic 20:30 Madrid, en las 4 redes):
-  **Instagram 259 vistas a 1,56 d, alcance 193, 12 likes, 2 guardados/comentarios, 1 compartido (el primero de toda la cuenta en meses), se va el 33,5 %.** Ayer 212 a 0,6 d: **+47 en un día, frenando.**
-  A 1,6 d, W52-07 llevaba 161 (1,6×) y Vengadores 499 a 1,4 d (0,5×). **Ni flojo ni cumple: a 48 h (hoy 20:30) lo más probable es «corto» (250–999), rumbo a ~300 a 7 d.** Decisión a 7 d (5 ene).
-  **Qué le falta para 1.000 (hipótesis, sin prueba):** las tres redes dan lo mismo (**Instagram 259 · YouTube 258 · TikTok 248**, Facebook 209): no es solo el reparto de Instagram; la oferta («Heredas 50.000 €») engancha (33,5 % se va, el mejor % de los últimos reels)
-  pero no hace que nadie la mande ni siga: **seguidores ganados 0 en Instagram (34→34) y +1 en YouTube (117→118), 0 en TikTok (2→2).** Vara 1.000: faltan ~740 vistas.
-  **Comentarios A/B: sin dato** (Metricool no devuelve el texto). **Parte 2 sale hoy 20:30 Madrid (verificada programada, no borrador, 4 redes):** vuelta = (vistas parte 2)/(vistas parte 1) ≥ 20 % a 7 d (H107).
-- **BÁSICOS: ninguno publicado todavía** (el primero, W01-04, sale el dom 3 ene). Sin mediana propia.
-- **Instagram, vara de antes del 29 dic (10 últimos reels, 23–28 dic): 2 de 10 llegan a 1.000** (0,5 % o 10.000 $ W52-08 1.468 · 1.000 $ para todos 1.410), **2 cortos** (canción 1994 735 · Vengadores W52-16 **501**) y **6 flojos** (<250: Ponzi 60 · bolsa 163 · 12 días 166 · YouTube 1.650 M 171 · montaña rusa 175 · jitomate 184).
-  **Mediana de los 10, recalculada hoy: 180** (ayer 179). Solo referencia: no se compara con las historias.
-- **Cierres a 7 d (vara de antes):** canción 1994 735 → **corto**; montaña rusa W51-08 175 → flojo; 1.000 $ para todos 1.410 → cumple. Una línea cada uno; no se reabren.
-- **Cada corto, qué le faltó para 1.000:** **W52-16 Vengadores (501 a 3,4 d; plano):** abre con la cifra y no con una persona, y la respuesta («casi todos dicen 9») llega a los 5 s; **W52-14 canción de 1994 (735, cerrado):** cifra grande sin contraste que la haga parecer una locura ni elección para el que mira; **W01-01 (259, en marcha):** ver arriba.
-- **Flojos nuevos hoy (ERRORES.md): ninguno.** Ponzi W53-03 sigue en 60 a 2,6 d (alcance 50): la fórmula «estafa explicada por Alain, sin elección» lleva 1 flojo, no se bloquea. **Sin segundo flojo de ninguna fórmula: nada nuevo que bloquear.**
-- **Compartidos: 1 en W01-01 (Instagram); 0 en los demás.** Todos los reels con «mándaselo/envíaselo» en el título: 0. El A/B de la historia sí movió algo (1 compartido, 12 likes frente a 0–5 en el resto): **indicio** de que la pregunta A/B pesa más que el CTA genérico.
-- **YouTube (por vídeo, últimos 10 con dato, 22–28 dic): mediana 979** frente a **1.210 (20 nov–9 dic): −19 %** (ayer 1.003). Ahora entra Ponzi 131 (sin datos ayer). Flojos de YouTube: Ponzi 131 · Vengadores 184 · bolsa 490. **W01-01 en YouTube: 258** (como Instagram; los Shorts normales llevan ~1.000, así que 0,26×).
-- **TikTok (@align_finance): 5 vídeos** (Ponzi 265 · W01-01 248 · Vengadores 86 · bolsa 79 · W53-02 76); **mediana 86**. **Facebook: 5 reels** (bolsa 217 · W01-01 209 · Ponzi 206 · Vengadores 197 · W53-02 182); **mediana 206**; alcance 0–1 por reel (Metricool).
-- **Seguidores (20→30 dic; el 31 aún sin dato de Instagram):** Instagram 27→34 (**+7**; +0 los dos días de la historia); YouTube 111→118 (+7); TikTok 0→2; Facebook sin serie.
-  **Compartidos de la semana:** Instagram 1 (W01-01) · YouTube sin dato por vídeo · TikTok 0 · Facebook 0.
-- **H105 (historias):** 1 parte medida a 1,6 d: sin indicio de que cumpla; las tres redes en ~250 es lo único firme. **H94:** W01-01 y Ponzi ya no mejoran solo en TikTok (W01-01: igual en las tres) → el cuello de botella no es solo Instagram. **H65 (Alain narra):** mixto.
-- **Pronósticos:** W01-02 (hoy): Resultados «no» (ya escrito el 30 dic). W01-03 (sáb 2): Resultados «no» (no se ve un salto: las partes siguientes pierden vistas de la anterior; falta saber cuánto). A 7 d de W01-01 (5 ene): ponerle las vistas.
-- **Voces / hora:** sin cambios; todo sale a las 20:30 de España; faltan 3 vídeos medidos por voz y por hora.
-- **Segunda mirada al final de la ejecución:** YouTube de W01-01 ya tiene dato (258); Instagram del 31 dic sin seguidores aún (sin dato).
+- **HISTORIAS: 0 de 1 llega a 1.000 (ninguna con 7 días aún).** **W01-01 «La herencia», parte 1** (29 dic 20:30): **Instagram 265 vistas a 2,6 d** (259 ayer: **+6 en un día, plana**), alcance 197, 12 likes, 1 compartido, se va el 34,4 %. Rumbo a **~270 a 7 d: «corto»**, a unas 3,7 veces menos de 1.000. Cierre a 7 d el 5 ene.
+  **W01-02, parte 2** (31 dic 20:30; a 0,56 d, 13,5 h): **Instagram 124 vistas**, alcance 85, 2 likes, 0 compartidos, se va el 34 %. **A la misma edad, parte 1 llevaba 212 (0,6×).** Volvió el 58 % de la gente de la parte 1 a la misma edad (H107 pide ≥20 %: **vuelta buena**), pero la parte 2 arranca con menos alcance, no con menos interés. Si sigue la curva de la 1, **acaba ~150–180: flojo (<250 a 48 h) es lo más probable**; veredicto a 48 h (mañana).
+  TikTok 259 (la parte 1 llevaba 246 a la misma edad: **igual o mejor**), Facebook 10 (1 alcance), YouTube **sin datos aún** (se mira al final). Seguidores ganados: IG 34→34 (+0), YT 117→118 (+1 el 30), TikTok 2→2.
+  **Qué le falta a la parte 1 para 1.000:** la oferta engancha (34 % se va, mejor que los reels de antes) pero **Instagram no la reparte: alcance 197 de ~34 seguidores**; el dato de las tres redes casi igual (265 · 258 · 248) indica que lo que falta es empuje inicial, no el vídeo. Sin prueba.
+  **Comentarios A/B: sin dato** (Metricool no devuelve el texto).
+- **BÁSICOS: ninguno publicado** (W01-04 sale el dom 3 ene). Sin mediana propia.
+- **Instagram, vara de antes del 29 dic (10 últimos, 23–28 dic): 2 de 10 llegan a 1.000** (W52-08 1.468 · 1.000 $ 1.410), **2 cortos** (1994 735 · Vengadores 501), **6 flojos** (Ponzi 60 · bolsa 163 · 12 días 166 · YouTube 1.650 M 171 · montaña rusa 175 · jitomate 184). **Mediana recalculada hoy: 180** (ayer 180). Solo referencia.
+- **Cierres a 7 d con la vara de antes:** hoy ninguno nuevo (los de 25 dic: 0,5 % o 10.000 $ 1.468, jitomate 184 flojo).
+- **Cada corto, qué le faltó:** W52-16 Vengadores (501, plano): abre con la cifra, no con una persona, y la respuesta llega a los 5 s. W52-14 canción 1994 (735, cerrado): cifra sin contraste ni elección. W01-01: arriba.
+- **Flojos nuevos en ERRORES.md: ninguno hoy** (la parte 2 aún no cumple 48 h). Sin segundo flojo de fórmula: nada nuevo que bloquear.
+- **Compartidos: 1 en W01-01 (Instagram); 0 en los demás** (incluida la parte 2, por ahora).
+- **YouTube (por vídeo, 22–28 dic): mediana ≈ 1.011** (con los 10 últimos con dato: 1.053 · 1.050 · 1.060 · 946 · 1.245 · 1.011 · 606 · 490 · 184 · 131 → 978); **frente a 1.210 del mes anterior: −19 %** (igual que ayer). W01-01: 258. 
+- **TikTok: 6 vídeos** (W01-02 259 · Ponzi 266 · W01-01 248 · Vengadores 86 · bolsa 79 · YouTube 76); **mediana 167**. **Facebook: 6 reels**, mediana 200 (alcance 0–1).
+- **Seguidores (28 dic→31 dic):** Instagram 34 (+0 desde el 24), YouTube 117→118 (+1), TikTok 2 (+0), Facebook sin serie. **El 1 ene aún sin dato en Instagram/TikTok.**
+- **Pronósticos:** W01-02: Resultados dijo «no»; a 0,56 d va a 0,6× de la parte 1: acierto probable. W01-03 (sáb 2): «no». W01-01 a 7 d (5 ene): poner las vistas.
+- **Hora / voces:** sin cambios; todo a las 20:30 de España.
+- **Segunda mirada al final:** YouTube de W01-02 sin dato (se verá mañana).
 
-### 30 dic 2026 (ayer)
-Sin DESPEGA. 2 de 10 llegaban a 1.000; mediana 179; YouTube 1.003 (−17 %). W01-01 212 a 0,6 d en Instagram (TikTok 246, Facebook 204, YouTube sin datos). Ponzi W53-03 flojo confirmado (57); Vengadores 500 corto. Seguidores IG 27→34, W01-01 +0.
+### 31 dic 2026 (ayer)
+Sin DESPEGA. 2 de 10 a 1.000; mediana 180; YouTube −19 %. W01-01 259 a 1,6 d (TikTok 248, Facebook 209, YT 258), seguidores +0. W01-02 salía el 31 a las 20:30. Sin flojos nuevos.
 
 ## Calendario
 
@@ -55,7 +51,7 @@ Sin DESPEGA. 2 de 10 llegaban a 1.000; mediana 179; YouTube 1.003 (−17 %). W01
 | Mié 30 | **Montado** W01-03 «La herencia», parte 3: `Aprobado` (sale el sáb 2) | H105 | Hecho el 30 dic, con el despacho de día |
 | Vie 1 | **Se monta** W01-04 «Qué hacer si te caen 50.000 €», básico (sin publicar) | H106 | Guion hecho; dibujo, noche del 31 |
 | **Mar 29** | **Salió W01-01 «La herencia», parte 1** (4 redes, 20:30 de España; Metricool 492675338) | H105 | **Publicada en las 4 redes (comprobado 30 dic).** Medido 31 dic (1,6 d): IG **259** · YouTube 258 · TikTok 248 · Facebook 209; seguidores +0; 7 d: 5 ene |
-| Jue 31 · Sáb 2 | Salen W01-02 (parte 2) y W01-03 (parte 3) | H105 | **Programadas (verificado en Metricool el 31 dic, no son borrador): jue 31 y sáb 2, 20:30 España, 4 redes; salen si Andrés no dice que no** |
+| Jue 31 · Sáb 2 | **Salió W01-02 (parte 2)**: IG 124 a 0,56 d (0,6× la parte 1), TikTok 259, Facebook 10, YT sin datos. Sale W01-03 (parte 3) | H105 | **Programadas (verificado en Metricool el 31 dic, no son borrador): jue 31 y sáb 2, 20:30 España, 4 redes; salen si Andrés no dice que no** |
 | Dom 3 | Sale W01-04, el básico de «La herencia» | H106 | Sale si Andrés no dice que no |
 | Lun 4 · Mié 6 · Vie 8 · Sáb 9 | **«La cafetería por un euro»**: W01-05 (parte 1), W01-06 (parte 2), W01-07 (parte 3) y su básico W01-08 «Una empresa “gana” mil millones: ¿cuánto gana de verdad?» (EBITDA) | H105 + H106 | Escrita y en `Revisión manager OK` el 29 dic; dibujo, noches del 1, 2, 3 y 4 ene |
 | Dom 10 | Un básico suelto (lo escribe la Semana el dom 3; dibujo, noche del 5) | H106 | Solo si es bueno |
