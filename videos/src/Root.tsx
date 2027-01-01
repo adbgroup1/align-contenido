@@ -6,6 +6,7 @@ import { EJHerencia, EXTRA_EJHERENCIA } from "./videos/EJ-herencia";
 import { W0102, EXTRA_W0102 } from "./videos/W01-02";
 import { W0103, EXTRA_W0103 } from "./videos/W01-03";
 import { W0104, EXTRA_W0104 } from "./videos/W01-04";
+import { W0105, EXTRA_W0105 } from "./videos/W01-05";
 import { EJPuerta, EXTRA_EJPUERTA } from "./videos/EJ-puerta";
 import { EJ3d } from "./videos/EJ-3d";
 import { DURACION_EJREMOCN, EJRemocn } from "./videos/EJ-remocn";
@@ -1119,6 +1120,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="W01-02" component={W0102} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ videoId: "W01-02", voz: null, parte: "todo" as const }} calculateMetadata={metadataConVoz(EXTRA_W0102)} />
       <Composition id="W01-03" component={W0103} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ videoId: "W01-03", voz: null, parte: "todo" as const }} calculateMetadata={metadataConVoz(EXTRA_W0103)} />
       <Composition id="W01-04" component={W0104} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ videoId: "W01-04", voz: null, parte: "todo" as const }} calculateMetadata={metadataConVoz(EXTRA_W0104)} />
+      <Composition id="W01-05" component={W0105} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ videoId: "W01-05", voz: null, parte: "todo" as const }} calculateMetadata={metadataConVoz(EXTRA_W0105)} />
     </Folder>
   );
 };

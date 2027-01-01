@@ -15,3 +15,9 @@
 | lluvia.wav · toc-toc.wav · ronquido.wav | Lluvia en la puerta, tres golpes de nudillos y un ronquido de dibujos | ALIGN (`scripts/sonidos-cine.mjs`) | Propio | — | EJ-puerta |
 | herencia/ (tension, golpe, fajo, pluma, chispa, cajon, vibra, pasos, desliza; picaporte, bisagra, interruptor, latido) | Base de suspense y efectos de «La herencia» | ALIGN (`scripts/sonidos-herencia.py` y `sonidos-herencia-2.py`) | Propio | — | EJ-herencia, W01-02 |
 | extra/telefono.wav | Timbre de teléfono viejo (dos tonos con trémolo de 22 Hz) | ALIGN (generado con ffmpeg) | Propio | — | W01-04 (cierre) |
+| cafe/moneda.wav | Moneda que cae y gira sobre el canto hasta quedarse plana | propio (sintetizado en Python, 1 ene 2027) | propio | — | W01-05 |
+| cafe/persiana.wav | Persiana metálica que traquetea | propio (sintetizado, 1 ene 2027) | propio | — | W01-05 |
+| cafe/cafetera.wav | Vapor de la cafetera pequeña | propio (sintetizado, 1 ene 2027) | propio | — | W01-05 |
+| cafe/vaiven.wav | Puerta de vaivén de la cocina (golpe y rebotes) | propio (sintetizado, 1 ene 2027) | propio | — | W01-05 |
+| cafe/caja.wav | Copia en WAV de `caja-registradora.mp3` | MaoDin204 | CC0 | https://freesound.org/people/MaoDin204/sounds/721774 | W01-05 |
+| cafe/telefono-abajo.wav | `extra/telefono.wav` ahogado (paso bajo y eco): suena debajo del suelo | propio | propio | — | W01-05 |

@@ -274,3 +274,226 @@ export const Casa: React.FC<{ t: number; tex: Base; cajon?: number; enCajon?: Re
     </group>
   );
 };
+
+/* ---------- CAFETERÍA de barrio, de noche, al cerrar («La cafetería por un euro», W01-05 a W01-07) ---------- */
+export const BARRA_Y = 1.05;
+/** Dónde está cada cosa (metros): la barra va de x −1,6 a 1,0 con el frente en z=0,3; detrás de la barra (z<−0,3) está el sitio de Rosa y el tuyo. */
+export const CAFE = {
+  caja: [-0.42, BARRA_Y, -0.02] as [number, number, number],
+  trampilla: [0.3, 0, -0.9] as [number, number, number],
+  sabana: [1.22, 0, -0.98] as [number, number, number],
+  cocina: [-1.62, 0, -1.58] as [number, number, number],
+  rosa: [-0.88, 1.265, -0.45] as [number, number, number],
+};
+/** Silla del revés encima de una mesa. */
+const SillaArriba: React.FC<{ p: [number, number, number]; ry: number }> = ({ p, ry }) => (
+  <group position={p} rotation={[0, ry, 0]}>
+    <Caja p={[0, 0.02, 0]} s={[0.4, 0.035, 0.4]} c="#6B4226" ru={0.6} />
+    {[[-0.17, -0.17], [0.17, -0.17], [-0.17, 0.17], [0.17, 0.17]].map(([x, z]) => <Cil key={`${x}${z}`} p={[x, 0.24, z]} a={0.014} h={0.44} c="#4A2D1A" />)}
+    <Caja p={[0, -0.17, -0.19]} s={[0.4, 0.34, 0.03]} b={0.012} c="#6B4226" ru={0.6} />
+  </group>
+);
+/** Taza de café en un estante o en la barra. */
+const Taza: React.FC<{ p: [number, number, number]; ry?: number; c?: string }> = ({ p, ry = 0, c = "#F2EDE3" }) => (
+  <group position={p} rotation={[0, ry, 0]}>
+    <Cil p={[0, 0.035, 0]} a={0.037} b={0.03} h={0.07} c={c} ru={0.25} />
+    <mesh position={[0.04, 0.038, 0]} castShadow><torusGeometry args={[0.018, 0.005, 8, 16]} /><M c={c} ru={0.25} /></mesh>
+  </group>
+);
+/**
+ * CAFETERÍA: barra de madera oscura en L con la caja registradora y la lámpara colgante; detrás, estantes con tazas, la cafetera pequeña, el bulto de la sábana y la trampilla del sótano;
+ * delante, cuatro mesas con las sillas del revés y la persiana a medio bajar con la farola naranja.
+ * `cajon`: metros que se abre la caja (0 a 0,22), `enCajon` lo que hay dentro · `trampilla`: 0 cerrada, 1 abierta · `sacude`: la trampilla y el candado tiemblan (−1 a 1)
+ * · `sabana`: 0 puesta, 1 retirada · `luz`: 1 normal, 0,3 solo la lámpara de la barra · `cocina`: 0 a 1, la puerta de vaivén se abre · `rendija`: la luz del sótano que se cuela por las juntas de la trampilla (0 a 1).
+ */
+export const Cafeteria: React.FC<{ t: number; tex: Base; cajon?: number; enCajon?: React.ReactNode; trampilla?: number; sacude?: number; sabana?: number; luz?: number; cocina?: number; rendija?: number; children?: React.ReactNode }> = ({ t, tex, cajon = 0, enCajon, trampilla = 0, sacude = 0, sabana = 0, luz = 1, cocina = 0, rendija = 0.35, children }) => {
+  const persiana = usarLienzo(256, 512, (x) => {
+    x.fillStyle = "#8D9096";
+    x.fillRect(0, 0, 256, 512);
+    for (let y = 0; y < 512; y += 16) {
+      const g = x.createLinearGradient(0, y, 0, y + 16);
+      g.addColorStop(0, "#B5B8BD");
+      g.addColorStop(0.6, "#7E8187");
+      g.addColorStop(1, "#4D5056");
+      x.fillStyle = g;
+      x.fillRect(0, y, 256, 15);
+    }
+    for (let i = 0; i < 60; i++) {
+      x.fillStyle = `rgba(90,60,30,${azar(i) * 0.25})`;
+      x.fillRect(azar(i + 0.3) * 256, azar(i + 0.6) * 512, 3 + azar(i) * 20, 2);
+    }
+  }, []);
+  const calle = usarLienzo(256, 128, (x) => {
+    const g = x.createLinearGradient(0, 0, 0, 128);
+    g.addColorStop(0, "#2A1A10");
+    g.addColorStop(1, "#C9742A");
+    x.fillStyle = g;
+    x.fillRect(0, 0, 256, 128);
+    x.fillStyle = "rgba(255,190,110,.9)";
+    x.beginPath();
+    x.ellipse(70, 118, 60, 14, 0, 0, 7);
+    x.fill();
+  }, []);
+  const rotulo = usarLienzo(512, 160, (x) => {
+    x.fillStyle = "#1B2A22";
+    x.fillRect(0, 0, 512, 160);
+    x.strokeStyle = "#C99B3B";
+    x.lineWidth = 6;
+    x.strokeRect(10, 10, 492, 140);
+    // una taza dibujada, sin letras
+    x.fillStyle = "#E9DDBF";
+    x.beginPath();
+    x.moveTo(206, 52); x.lineTo(306, 52); x.lineTo(296, 118); x.lineTo(216, 118); x.closePath();
+    x.fill();
+    x.lineWidth = 9;
+    x.strokeStyle = "#E9DDBF";
+    x.beginPath();
+    x.arc(312, 80, 18, -1.3, 1.3);
+    x.stroke();
+    x.fillRect(190, 122, 132, 8);
+    x.lineWidth = 5;
+    [236, 256, 276].forEach((X) => { x.beginPath(); x.moveTo(X, 44); x.quadraticCurveTo(X - 10, 32, X, 20); x.stroke(); });
+  }, []);
+  const vaiven = 0.9 * cocina;
+  const k = 0.3 + 0.7 * luz;
+  const s = sacude * 0.006;
+  return (
+    <group>
+      <hemisphereLight args={["#8C9CC8", "#4A3120", 0.55 * k]} />
+      {/* la lámpara de la barra manda */}
+      <spotLight position={[-0.15, 2.05, -0.05]} target-position={[-0.15, 0.9, -0.1]} angle={0.95} penumbra={0.75} intensity={11} color="#FFC27E" castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-normalBias={0.012} shadow-radius={5} />
+      <pointLight position={[0.2, 1.75, -1.0]} intensity={2.2 * k} color="#FFB36B" distance={3.5} />
+      <pointLight position={[0.0, 1.1, 3.0]} intensity={3.2 * k} color="#FF9A3C" distance={5} decay={1.6} />
+      <pointLight position={[-1.9, 2.2, 1.6]} intensity={1.2 * k} color="#7F98D9" distance={5} />
+      <pointLight position={[-1.62, 1.4, -2.3]} intensity={2.2 * cocina} color="#FFE7C2" distance={3} />
+      {/* suelo de baldosa, paredes y techo */}
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, 0.9]} receiveShadow><planeGeometry args={[6, 5.2]} /><M map={tex.suelo} c="#8A6B55" ru={0.55} /></mesh>
+      {[[-1.775, 2.45], [0.9, 3.9]].map(([x, w]) => <mesh key={x} position={[x, 1.5, -1.6]} receiveShadow><planeGeometry args={[w, 3]} /><M c="#C9B48E" ru={0.95} /></mesh>)}
+      <mesh position={[-1.62, 2.55, -1.6]} receiveShadow><planeGeometry args={[0.9, 0.9]} /><M c="#C9B48E" ru={0.95} /></mesh>
+      <mesh position={[0, 0.55, -1.595]}><planeGeometry args={[6, 1.1]} /><M c="#3F5A4A" ru={0.6} /></mesh>
+      <mesh position={[-3, 1.5, 0.9]} rotation={[0, Math.PI / 2, 0]} receiveShadow><planeGeometry args={[5.2, 3]} /><M c="#BFA880" ru={0.95} /></mesh>
+      <mesh position={[3, 1.5, 0.9]} rotation={[0, -Math.PI / 2, 0]} receiveShadow><planeGeometry args={[5.2, 3]} /><M c="#BFA880" ru={0.95} /></mesh>
+      <mesh position={[0, 3, 0.9]} rotation={[Math.PI / 2, 0, 0]}><planeGeometry args={[6, 5.2]} /><M c="#2A2018" ru={0.95} /></mesh>
+      {/* la puerta de la cocina, de vaivén, con su ojo de buey */}
+      <Caja p={[-1.62, 1.08, -1.66]} s={[0.92, 2.16, 0.02]} c="#1A120C" />
+      <group position={[-2.03, 0, -1.6]} rotation={[0, -vaiven, 0]}>
+        <Caja p={[0.41, 1.04, 0]} s={[0.8, 2.0, 0.045]} b={0.005} c="#6E8B74" ru={0.45} />
+        <Cil p={[0.41, 1.5, 0.01]} a={0.13} h={0.05} r={[Math.PI / 2, 0, 0]} c="#B8A05C" me={0.8} ru={0.3} />
+        <Cil p={[0.41, 1.5, 0.02]} a={0.11} h={0.05} r={[Math.PI / 2, 0, 0]} c="#FFE2B0" em="#FFD08A" ei={0.5 + 1.2 * cocina} sombra={false} />
+        <Caja p={[0.41, 0.15, 0.03]} s={[0.78, 0.25, 0.01]} c="#A9A9A9" me={0.8} ru={0.3} />
+      </group>
+      {[-2.1, -1.14].map((x) => <Caja key={x} p={[x, 1.08, -1.58]} s={[0.05, 2.18, 0.07]} c="#3A2415" />)}
+      <Caja p={[-1.62, 2.18, -1.58]} s={[1.01, 0.05, 0.07]} c="#3A2415" />
+      {/* mostrador de atrás, estantes con tazas y botes, la cafetera pequeña */}
+      <Caja p={[-0.15, 0.45, -1.33]} s={[1.75, 0.9, 0.5]} c="#3B2416" ru={0.5} />
+      <Caja p={[-0.15, 0.92, -1.33]} s={[1.8, 0.04, 0.54]} c="#CFC6B4" ru={0.35} />
+      {[1.45, 1.85].map((y) => <Caja key={y} p={[-0.15, y, -1.46]} s={[1.9, 0.035, 0.26]} c="#4A2D1A" />)}
+      {Array.from({ length: 9 }, (_, i) => <Taza key={i} p={[-1.0 + i * 0.2, 1.47, -1.44]} ry={0.4} c={i % 3 === 1 ? "#E8D3A8" : "#F2EDE3"} />)}
+      {Array.from({ length: 6 }, (_, i) => (
+        <group key={i} position={[-0.95 + i * 0.32, 1.87, -1.45]}>
+          <Cil p={[0, 0.1, 0]} a={0.06} h={0.2} c="#E7E3DA" op={0.55} ru={0.1} />
+          <Cil p={[0, 0.07, 0]} a={0.055} h={0.13} c={["#4A2A14", "#C9A36A", "#7A3A1E"][i % 3]} ru={0.8} />
+          <Cil p={[0, 0.21, 0]} a={0.062} h={0.02} c="#B8A05C" me={0.8} ru={0.3} />
+        </group>
+      ))}
+      <group position={[0.38, 0.94, -1.38]}>
+        <Caja p={[0, 0.2, 0]} s={[0.34, 0.4, 0.34]} b={0.03} c="#9E2B22" ru={0.35} me={0.3} />
+        <Caja p={[0, 0.42, 0]} s={[0.36, 0.04, 0.36]} b={0.01} c="#C9C9C9" me={0.9} ru={0.25} />
+        <Cil p={[0, 0.2, 0.2]} a={0.035} h={0.08} r={[Math.PI / 2, 0, 0]} c="#C9C9C9" me={0.9} ru={0.25} />
+        <Taza p={[0, 0.0, 0.12]} />
+        <Bola p={[0.1, 0.33, 0.175]} a={0.012} c="#5CFF8A" em="#5CFF8A" ei={2} />
+      </group>
+      {/* el bulto tapado con la sábana (la cafetera grande ya no está debajo) */}
+      {sabana < 0.99 ? (
+        <group position={[CAFE.sabana[0], 0, CAFE.sabana[2]]}>
+          <group position={[sabana * 0.6, sabana * 0.3, sabana * 0.4]} rotation={[0, 0, -sabana * 0.5]}>
+            <Caja p={[0, 0.78, 0]} s={[0.66, 1.56, 0.52]} b={0.12} c="#EDE9E0" ru={0.95} />
+            <Bola p={[-0.12, 1.55, 0.02]} a={0.2} e={[1.2, 0.45, 1]} c="#EDE9E0" ru={0.95} />
+            {[-0.2, 0, 0.2].map((x) => <Caja key={x} p={[x, 0.06, 0.27]} s={[0.16, 0.12, 0.04]} b={0.02} r={[0.3, 0, 0]} c="#E4DFD3" ru={0.95} />)}
+          </group>
+        </group>
+      ) : null}
+      {/* la barra en L: madera oscura, encimera, zócalo de latón */}
+      <Caja p={[-0.3, 0.5, 0]} s={[2.6, 1.0, 0.56]} c="#3A2012" ru={0.45} />
+      <mesh position={[-0.3, 1.025, 0]} castShadow receiveShadow><boxGeometry args={[2.72, 0.05, 0.66]} /><M map={tex.mesa} c="#8E5A35" ru={0.3} /></mesh>
+      <Caja p={[-1.78, 0.5, 0.55]} s={[0.56, 1.0, 0.56]} c="#3A2012" ru={0.45} />
+      <mesh position={[-1.78, 1.025, 0.56]} castShadow receiveShadow><boxGeometry args={[0.66, 0.05, 0.72]} /><M map={tex.mesa} c="#8E5A35" ru={0.3} /></mesh>
+      {Array.from({ length: 13 }, (_, i) => <Caja key={i} p={[-1.5 + i * 0.2, 0.5, 0.285]} s={[0.012, 0.9, 0.012]} c="#24140A" />)}
+      <Cil p={[-0.3, 0.2, 0.36]} a={0.02} h={2.6} r={[0, 0, Math.PI / 2]} c="#C99B3B" me={0.95} ru={0.25} />
+      {/* la caja registradora: el cajón sale hacia Rosa (−z) */}
+      <group position={CAFE.caja}>
+        <Caja p={[0, 0.06, 0]} s={[0.4, 0.12, 0.36]} b={0.02} c="#7B7F86" me={0.85} ru={0.3} />
+        <Caja p={[0, 0.2, 0.04]} s={[0.36, 0.16, 0.26]} b={0.02} r={[-0.35, 0, 0]} c="#8D9198" me={0.85} ru={0.28} />
+        {Array.from({ length: 12 }, (_, i) => <Cil key={i} p={[-0.1 + (i % 4) * 0.065, 0.245 + Math.floor(i / 4) * 0.018, 0.1 - Math.floor(i / 4) * 0.045]} a={0.016} h={0.02} r={[-0.35, 0, 0]} c="#EDE7D6" ru={0.4} />)}
+        <Caja p={[0, 0.34, -0.06]} s={[0.24, 0.08, 0.05]} b={0.01} c="#2A2D33" ru={0.3} />
+        <Caja p={[0, 0.34, -0.033]} s={[0.2, 0.05, 0.004]} b={0.001} c="#3FE07A" em="#3FE07A" ei={0.8} sombra={false} />
+        <group position={[0, 0, -cajon]}>
+          <Caja p={[0, 0.045, -0.02]} s={[0.36, 0.07, 0.3]} b={0.004} c="#5E6268" me={0.8} ru={0.35} />
+          <Caja p={[0, 0.06, -0.18]} s={[0.4, 0.09, 0.02]} b={0.005} c="#8D9198" me={0.85} ru={0.28} />
+          {enCajon}
+        </group>
+      </group>
+      {/* la lámpara colgante de la barra */}
+      <Cil p={[-0.15, 2.5, -0.05]} a={0.005} h={1.0} c="#222222" sombra={false} />
+      <mesh position={[-0.15, 1.98, -0.05]}><coneGeometry args={[0.26, 0.22, 32, 1, true]} /><meshStandardMaterial color="#1F3B2E" emissive="#1F3B2E" emissiveIntensity={0.2} side={THREE.DoubleSide} roughness={0.4} metalness={0.3} /></mesh>
+      <Bola p={[-0.15, 1.9, -0.05]} a={0.05} c="#FFF3D6" em="#FFD48A" ei={3} />
+      <Halo p={[-0.15, 1.88, -0.05]} a={0.8} op={0.35} />
+      {/* la trampilla del sótano: bisagra en el lado de atrás (−z) */}
+      <group position={CAFE.trampilla}>
+        <Caja p={[0, 0.002, 0]} s={[0.74, 0.004, 0.64]} b={0.001} c="#0A0705" sombra={false} />
+        {/* la luz de abajo, por las juntas */}
+        {([[0, 0.315, 0.72, 0.012], [0, -0.315, 0.72, 0.012], [-0.355, 0, 0.012, 0.64], [0.355, 0, 0.012, 0.64]] as const).map(([x, z, w, d]) => (
+          <mesh key={`${x}${z}`} position={[x, 0.005, z]} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[w, d]} /><meshBasicMaterial color={new THREE.Color("#FFC56E").multiplyScalar(0.4 + 2.2 * rendija)} toneMapped={false} /></mesh>
+        ))}
+        {rendija > 0.05 ? <Halo p={[0, 0.02, 0]} a={1.1} c="#FFB85C" op={0.22 * rendija} /> : null}
+        <group position={[0, 0.012, -0.3]} rotation={[-trampilla * 1.75 + sacude * 0.012, 0, 0]}>
+          <group position={[0, Math.abs(sacude) * 0.004, 0.3]}>
+            <Caja p={[0, 0, 0]} s={[0.7, 0.03, 0.6]} b={0.004} c="#5A3820" ru={0.6} />
+            {[-0.2, 0, 0.2].map((x) => <Caja key={x} p={[x, 0.017, 0]} s={[0.006, 0.004, 0.58]} b={0.001} c="#2E1A0E" sombra={false} />)}
+            {[-0.25, 0.25].map((z) => <Caja key={z} p={[0, 0.018, z]} s={[0.66, 0.006, 0.05]} b={0.002} c="#2B2B2B" me={0.8} ru={0.4} />)}
+            {/* la argolla */}
+            <mesh position={[0, 0.02, 0.2]} rotation={[Math.PI / 2 - 0.15 + sacude * 0.3, 0, 0]} castShadow><torusGeometry args={[0.04, 0.007, 10, 24]} /><M c="#3A3A3A" me={0.9} ru={0.35} /></mesh>
+            {/* el candado, abierto, colgado de la hembrilla */}
+            <group position={[0.2 + s, 0.03, 0.27]} rotation={[0.2, 0.3, sacude * 0.25]}>
+              <Caja p={[0, 0, 0]} s={[0.045, 0.02, 0.05]} b={0.006} c="#B8902F" me={0.9} ru={0.3} />
+              <mesh position={[0.008, 0.016, -0.02]} rotation={[0, 0, 0.5]}><torusGeometry args={[0.014, 0.004, 8, 16, Math.PI]} /><M c="#C9C9C9" me={0.95} ru={0.2} /></mesh>
+            </group>
+          </group>
+        </group>
+        {trampilla > 0.01 ? <pointLight position={[0, -0.4, 0]} intensity={1.2 * trampilla} color="#FFD9A0" distance={2} /> : null}
+      </group>
+      {/* las mesas, con las sillas del revés */}
+      {[[-1.2, 1.35], [0.5, 1.45], [-0.55, 2.45], [1.35, 2.35]].map(([x, z], i) => (
+        <group key={i} position={[x, 0, z]}>
+          <Cil p={[0, 0.74, 0]} a={0.36} h={0.03} c="#D9CBB0" ru={0.3} />
+          <Cil p={[0, 0.37, 0]} a={0.03} h={0.72} c="#2A2A2A" me={0.8} ru={0.4} />
+          <Cil p={[0, 0.02, 0]} a={0.2} h={0.04} c="#2A2A2A" me={0.8} ru={0.4} />
+          <SillaArriba p={[-0.12, 1.12, 0.02]} ry={0.3 + i} />
+          <SillaArriba p={[0.14, 1.12, -0.04]} ry={2.1 + i} />
+        </group>
+      ))}
+      {/* el escaparate con la persiana a medio bajar y la farola */}
+      <group position={[0, 0, 3.4]}>
+        <mesh position={[0, 0.45, -0.01]} rotation={[0, Math.PI, 0]}><planeGeometry args={[2.6, 0.9]} /><meshBasicMaterial map={calle} color={new THREE.Color("#ffffff").multiplyScalar(1.3)} toneMapped={false} /></mesh>
+        <mesh position={[0, 1.7, -0.02]} rotation={[0, Math.PI, 0]}><planeGeometry args={[2.6, 1.6]} /><M map={persiana} me={0.6} ru={0.45} /></mesh>
+        {[-1.35, 1.35].map((x) => <Caja key={x} p={[x, 1.25, -0.05]} s={[0.1, 2.5, 0.1]} c="#2B2B2B" me={0.7} ru={0.4} />)}
+        <Caja p={[0, 2.52, -0.05]} s={[2.8, 0.1, 0.12]} c="#2B2B2B" me={0.7} ru={0.4} />
+        <Lamina p={[0, 2.75, -0.08]} r={[0, Math.PI, 0]} an={1.0} al={0.31} map={rotulo} luz={0.9} />
+        <Halo p={[-0.7, 0.2, -0.3]} a={1.6} c="#FF9A3C" op={0.35} />
+      </group>
+      {/* perchero y pizarra de menú, sin letras */}
+      <Cil p={[2.6, 0.85, 2.9]} a={0.018} h={1.7} c="#3A2415" />
+      <Cap p={[2.6, 1.3, 2.96]} a={0.13} l={0.45} c="#4A5A7A" ru={0.95} />
+      <Caja p={[2.97, 1.6, 0.6]} s={[0.03, 0.8, 1.1]} c="#1C1F1D" ru={0.9} />
+      <Caja p={[2.98, 1.6, 0.6]} s={[0.04, 0.86, 1.16]} b={0.01} c="#6B4226" ru={0.6} />
+      {/* un reloj de pared detrás de la barra */}
+      <group position={[1.4, 2.35, -1.58]}>
+        <Cil p={[0, 0, 0]} a={0.16} h={0.03} r={[Math.PI / 2, 0, 0]} c="#F2EDE3" ru={0.5} />
+        <Cil p={[0, 0, -0.005]} a={0.175} h={0.025} r={[Math.PI / 2, 0, 0]} c="#2B2B2B" me={0.6} />
+        <Caja p={[0, 0.05, 0.02]} s={[0.012, 0.1, 0.005]} r={[0, 0, -0.6]} c="#111111" sombra={false} />
+        <Caja p={[0, 0.03, 0.022]} s={[0.012, 0.07, 0.005]} r={[0, 0, t * 0.02 + 2.4]} c="#111111" sombra={false} />
+      </group>
+      {children}
+    </group>
+  );
+};
