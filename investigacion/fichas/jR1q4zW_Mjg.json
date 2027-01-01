@@ -1,0 +1,107 @@
+{
+ "id": "jR1q4zW_Mjg",
+ "url": "https://www.youtube.com/shorts/jR1q4zW_Mjg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Two Million Dollars for My Old Coat? | One Favour (Part 3)",
+ "canal": "Sidequest Life",
+ "vistas": 1004,
+ "ratio": 50.2,
+ "duracion_s": 109,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Me ofrecieron $2,000,000 por tomar mi viejo abrigo de una estrella pop.",
+  "tecnica": "contraste de valor extremo y objeto cotidiano absurdo",
+  "por_que_engancha": "genera curiosidad inmediata sobre por qué un trapo viejo vale tanto dinero y cuál es el truco detrás del contrato."
+ },
+ "segundo_gancho": "El mánager cometió un error legal en el contrato que le permitió repetir la jugada y ganar otra vez.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Dinero cayendo y maletín abierto de 2 millones.",
+   "tecnica_visual": "animación 2D plana con elementos flotantes de dinero"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 27,
+   "que_se_ve": "El protagonista intentando quitarle el abrigo a la estrella pop y los problemas sociales que sufre.",
+   "tecnica_visual": "transiciones de escenas estáticas con cambios de fondo e iconos explicativos"
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 65,
+   "que_se_ve": "El enfrentamiento con el mánager, el rechazo público y la revisión del contrato.",
+   "tecnica_visual": "zoom in sobre documento con lupa animada"
+  },
+  {
+   "desde_s": 65,
+   "hasta_s": 109,
+   "que_se_ve": "La ejecución del truco legal por un segundo, cobro duplicado y final feliz con nuevo abrigo.",
+   "tecnica_visual": "reloj con cuenta regresiva y efectos de celebración"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 38,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Ritmo muy ágil con cambios constantes de escenario cada 2-3 segundos para mantener la retención alta estilo reel."
+ },
+ "momento_wow": {
+  "segundo": 118,
+  "que_pasa": "Descubre que el contrato no especificaba duración, permitiendo reclamar los 2 millones otra vez solo por sostener el abrigo un segundo."
+ },
+ "cierre": {
+  "tipo": "moraleja financiera / resolución irónica",
+  "hace_bucle": false,
+  "cta": "ninguna explícita, se apoya en la narrativa"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa estilo meme/comic con borde negro",
+  "animacion": "aparición por palabras sincronizadas con la locución",
+  "subtitulos": "automáticos centrados en pantalla con resaltado de palabras clave"
+ },
+ "color_y_luz": "paleta de colores pastel vivos con contrastes altos para destacar texto y dinero",
+ "camara_y_transiciones": [
+  "cortes directos",
+  "zoom in repentinos",
+  "desplazamientos laterales rápidos"
+ ],
+ "efectos": [
+  "explosión de dinero",
+  "iconos flotantes de estado de ánimo",
+  "efectos de clima (nieve/lluvia)"
+ ],
+ "graficos_y_datos": "contratos firmados, calendarios, contadores de dinero y de horas de sueño",
+ "sonido": {
+  "voz": "narrador masculino maduro con tono misterioso y pausado",
+  "musica": "loop instrumental estilo misterio cómico de fondo",
+  "efectos_sonido": [
+   "monedas",
+   "viento",
+   "alarma",
+   "silbido"
+  ],
+  "mezcla": "voces altas y claras, efectos sutiles pero presentes"
+ },
+ "que_lo_hace_premium": [
+  "animaciones de personajes expresivas",
+  "sincronización perfecta entre audio y subtítulos",
+  "giro de guion inesperado y bien estructurado"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos interactivos palabra por palabra",
+   "como_hacerlo_en_codigo": "Usar un array de palabras con timestamps y calcular el índice activo usando useCurrentFrame() para aplicar escala y color."
+  },
+  {
+   "tecnica": "Zoom y lupa sobre contratos o documentos",
+   "como_hacerlo_en_codigo": "Animar la propiedad scale y translate de un contenedor usando interpolations lineales con spring physics."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un formato donde una cláusula legal escondida en un contrato digital de una suscripción común sea el gancho para explicar educación financiera sobre lectura de términos y condiciones.",
+ "mecanismo_humor": "ironía + giro",
+ "estilo_visual": "2D (historia)",
+ "se_entiende_fuera": "sí"
+}

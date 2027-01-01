@@ -1,0 +1,131 @@
+{
+ "id": "XMs8mR0u984",
+ "url": "https://www.youtube.com/shorts/XMs8mR0u984",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Would you sell a memory for $100,000? 🧠 (Part 1)",
+ "canal": "Copper Explains",
+ "vistas": 1757,
+ "ratio": 79.9,
+ "duracion_s": 60,
+ "formato": "motion sin cara",
+ "nicho": "Storytelling animado / Dilemas morales y finanzas psicológicas",
+ "hook": {
+  "texto_y_visual_0_3s": "Cartel que dice 'YOU WON'T KNOW WHAT'S GONE (look at the counter)' mientras un personaje con cabeza de moneda pulsa un botón gigante de $100,000.",
+  "tecnica": "Planteamiento de dilema de alto riesgo (dinero fácil vs. pérdida de recuerdos) con misterio incorporado.",
+  "por_que_engancha": "Genera curiosidad inmediata sobre el costo oculto de la riqueza fácil y crea tensión psicológica al instante."
+ },
+ "segundo_gancho": "A los 5-7 segundos, tras la primera pulsación exitosa, el personaje comprueba frenéticamente sus datos personales (nombre, calle, cumpleaños de su madre) para ver qué perdió.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "El personaje descubre el botón de $100,000 por pulsación a cambio de un recuerdo aleatorio en frascos en las estanterías.",
+   "tecnica_visual": "Personaje 2D con rigging, frascos que se rompen/desvanecen, billetes cayendo con física."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 14,
+   "que_se_ve": "Primera pulsación, festejo y chequeo de recuerdos básicos que aún siguen intactos con checks verdes.",
+   "tecnica_visual": "Animación de salto, interfaz de UI superpuesta con contadores y tarjetas de memoria validadas."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 24,
+   "que_se_ve": "Segunda pulsación. Escribe una regla en su brazo: 'STOP AT 10' con rotulador para no perder el control.",
+   "tecnica_visual": "Zoom a primer plano del brazo, dibujo de texto simulado a mano, billetes acumulándose en la bolsa."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 32,
+   "que_se_ve": "Pulsaciones rápidas (3, 4, 5). Suena el teléfono de 'Sam' (con un corazón) y el personaje no sabe quién es.",
+   "tecnica_visual": "Montaje dinámico con contador ascendente en UI, pantalla de llamada de smartphone con llamada entrante."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 42,
+   "que_se_ve": "Sigue pulsando hasta 9. Intenta levantar la bolsa de dinero pero es demasiado pesada para $900,000 (calcula el peso).",
+   "tecnica_visual": "Infografía superpuesta con cálculo de peso en libras de billetes, sudor y esfuerzo físico animado."
+  },
+  {
+   "desde_s": 42,
+   "hasta_s": 48,
+   "que_se_ve": "Mira el contador real de la pared: la lámpara sube y revela que no va en 9, sino en 31 pulsaciones ($3,100,000).",
+   "tecnica_visual": "Revelación dramática de contador tipo flip-clock mecánico, efecto de choque y dilatación de pupilas."
+  },
+  {
+   "desde_s": 48,
+   "hasta_s": 60,
+   "que_se_ve": "Se mira el brazo: 'STOP AT 10', 'STOP AT 20', 'STOP AT 30' están tachados con su propia letra. Sigue con el dedo en el botón.",
+   "tecnica_visual": "Plano detalle de las frases tachadas progresivamente, loop de suspenso y botón de 'Part 2'."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 3.75,
+  "comentario": "Ritmo muy medido de narración de misterio. Aumenta la velocidad durante la secuencia de pulsaciones repetidas y se desacelera deliberadamente para los giros de guion."
+ },
+ "momento_wow": {
+  "segundo": 44,
+  "que_pasa": "El contador oculto se revela mostrando '31' en lugar de '9', destapando que olvidó las pulsaciones mismas y quedó atrapado en un bucle amnésico."
+ },
+ "cierre": {
+  "tipo": "Cliffhanger dramático",
+  "hace_bucle": false,
+  "cta": "Follow for Part 2"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en negrita con bordes redondeados, estilo cómic/editorial accesible.",
+  "animacion": "Pop-in palabra por palabra con resaltado dinámico de color amarillo y blanco.",
+  "subtitulos": "Subtítulos centrados en la parte inferior/media, alta legibilidad con borde negro exterior."
+ },
+ "color_y_luz": "Paleta retro nostálgica: verdes azulados oscuros en el fondo para crear atmósfera de sótano/habitación secreta, contrastando con el amarillo cálido de la lámpara, el verde del dinero y el naranja del personaje.",
+ "camara_y_transiciones": [
+  "Cortes directos entre planos generales y detalles",
+  "Zooms sutiles de tensión hacia el rostro o el contador",
+  "Paneos horizontales breves para seguir el movimiento del personaje"
+ ],
+ "efectos": [
+  "Partículas de billetes flotantes con rotación 2D",
+  "Humo/desvanecimiento al desaparecer frascos",
+  "Líneas cinéticas de impacto y sorpresa",
+  "Gotas de sudor animadas en loop"
+ ],
+ "graficos_y_datos": "HUD superior persistente con dos cajas ('PRESSES' e 'IN THE BAG $...'), contador mecánico flip-clock y tarjeta infográfica de cálculo de peso por fajo de billetes.",
+ "sonido": {
+  "voz": "Voz en off masculina con tono narrativo de cuento de suspense/ciencia ficción, excelente dicción y modulación.",
+  "musica": "Pista misteriosa de fondo con sintetizadores suaves y bajo pulsante de tensión continua.",
+  "efectos_sonido": [
+   "Clic mecánico pesado del botón",
+   "Sonido de 'ka-ching' / caída de dinero",
+   "Tono de llamada de iPhone",
+   "Fiebre de rotulador al escribir",
+   "Golpe de suspenso (thud/whoosh) en las revelaciones"
+  ],
+  "mezcla": "Voz en off al frente, efectos de sonido de primer plano muy táctiles y música actuando de colchón de intriga constante."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes y fondos consistente con estética retro cuphead/vintage modernizada",
+  "Excelente uso de metáforas visuales (los recuerdos como frascos etiquetados que se vacían)",
+  "Narrativa impecable: el giro no es solo un truco, está respaldado por la regla física del peso del dinero"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "HUD con contador de dinero y pulsaciones sincronizado",
+   "como_hacerlo_en_codigo": "Crear un estado de 'pressCount' que derive el monto total 'pressCount * 100000'. Usar spring() de Remotion para interpolar el número en pantalla con formato de divisa usando Intl.NumberFormat."
+  },
+  {
+   "tecnica": "Billetes cayendo continuamente con dispersión aleatoria",
+   "como_hacerlo_en_codigo": "Mapear un array de partículas con semillas aleatorias (xOffset, delay, rotationSpeed). Con interpolate(frame, [start, end], [0, height]), calcular translateY y aplicar una función seno en translateX para simular oscilación aerodinámica."
+  },
+  {
+   "tecnica": "Animación de texto tachado en el brazo",
+   "como_hacerlo_en_codigo": "Usar un SVG con una etiqueta <path> para la línea roja tachada y animar 'strokeDashoffset' desde strokeDasharray hasta 0 usando interpolate(frame, [start, start + 10], [length, 0]) con easing."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este concepto a la procrastinación del ahorro: un botón que te da 500€ hoy para gastar en caprichos, pero cada pulsación borra 2 años de tu jubilación o el enganche de tu casa futura (mostrado como frascos de metas de vida que se desvanecen). Al final descubre que gastó todo su futuro sin darse cuenta.",
+ "mecanismo_humor": "lógica absurda + giro",
+ "estilo_visual": "2D retro (historia)",
+ "se_entiende_fuera": "sí"
+}

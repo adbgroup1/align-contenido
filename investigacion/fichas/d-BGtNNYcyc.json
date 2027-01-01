@@ -1,0 +1,65 @@
+{
+ "id": "d-BGtNNYcyc",
+ "url": "https://www.youtube.com/shorts/d-BGtNNYcyc",
+ "fuente": "claude+fotogramas",
+ "modelo": null,
+ "titulo": "How a Fed Rate Hike Secretly Hits Your Wallet 💸 #personalfinance #interestrates #shorts",
+ "canal": "Networth Theory",
+ "vistas": 849,
+ "ratio": 18.9,
+ "duracion_s": 45,
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "tipografia": {
+  "estilo": "Etiquetas rojas con borde",
+  "animacion": "sin dato",
+  "subtitulos": "sin dato"
+ },
+ "formato": "explicación animada 2D",
+ "nicho": "Tipos de interés",
+ "hook": {
+  "texto_y_visual_0_3s": "«Cómo una subida de la Fed te toca el bolsillo sin que lo notes»; tarjeta con +12 $",
+  "tecnica": "Algo lejano (la Fed) convertido en tu cifra",
+  "por_que_engancha": "De noticia a «te cuesta 12 $»"
+ },
+ "segundo_gancho": "El balancín: tarjeta (+12 $ al año con 5.000 de deuda) contra ahorro (+25 $ al año con 10.000)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "hasta_s": "",
+   "que_se_ve": "Monigote junto a un saco de 5.000 $ y etiqueta roja +12 $; tarjeta arriba",
+   "tecnica_visual": "Etiqueta que salta sobre el objeto"
+  },
+  {
+   "desde_s": "~50 %",
+   "hasta_s": "",
+   "que_se_ve": "Primer plano del monigote preocupado",
+   "tecnica_visual": "Reacción"
+  },
+  {
+   "desde_s": "~75 %",
+   "hasta_s": "",
+   "que_se_ve": "Hucha rosa con una moneda que cae",
+   "tecnica_visual": "El otro lado del balancín"
+  }
+ ],
+ "cierre": {
+  "tipo": "«¿de qué lado del balancín estás?» (descripción)",
+  "hace_bucle": "sin dato",
+  "cta": "sin dato"
+ },
+ "color_y_luz": "Plano, cálido",
+ "graficos_y_datos": "Etiquetas sobre objetos, sin gráficas",
+ "por_que_engancha": "2 comentarios (uno conspiranoico). Canal 7 de 20 ≥1.000: tipos sigue siendo un tema de pocos picos",
+ "que_lo_hace_premium": [
+  "Cifras pequeñas y tuyas (12 $, 25 $) en vez de porcentajes"
+ ],
+ "nota_calidad_visual_1_10": "5 (por los fotogramas)",
+ "idea_para_ALIGN": "Casilla tipos: el balancín entre dos personas de la misma historia (la que debe en la tarjeta y la que tiene ahorros): sube el tipo y a una le cuesta y a la otra le paga. Cifra pequeña y suya, no el porcentaje. Solo con una persona que decide (el dato suelto está bloqueado).",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "pizarra 2D",
+ "se_entiende_fuera": "solo EE. UU. (la Fed), adaptable"
+}

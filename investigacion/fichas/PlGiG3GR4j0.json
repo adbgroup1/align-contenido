@@ -1,0 +1,129 @@
+{
+ "id": "PlGiG3GR4j0",
+ "url": "https://www.youtube.com/shorts/PlGiG3GR4j0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Me cambió la cerradura - Parte 1 ¿Y tú qué harías? ¡Oye, qué curioso! #Shorts",
+ "canal": "¡OYE, QUÉ CURIOSO!",
+ "vistas": 963,
+ "ratio": 1.3,
+ "duracion_s": 40,
+ "formato": "otro",
+ "nicho": "Drama familiar / Conflictos de herencia y ley",
+ "hook": {
+  "texto_y_visual_0_3s": "Un hombre desesperado y entre lágrimas golpea fuertemente una puerta de madera exclamando: '¡Laura, abre! ¡Cambiaste la cerradura de mamá!'",
+  "tecnica": "In media res / Conflicto emocional de alta tensión desde el segundo 0",
+  "por_que_engancha": "Genera empatía e intriga inmediata al presenciar una injusticia familiar en desarrollo."
+ },
+ "segundo_gancho": "A los 5 segundos se revela a la antagonista (Laura) sosteniendo triunfante las llaves y negándole la entrada.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Pedro llorando fuera de la casa golpeando la puerta.",
+   "tecnica_visual": "Ilustración digital animada 2.5D con ligera vibración de cámara y lluvia de fondo."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 9,
+   "que_se_ve": "Laura en el marco de la puerta sosteniendo las llaves de casa.",
+   "tecnica_visual": "Plano medio con animación facial/lip-sync por IA sobre ilustración."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 14,
+   "que_se_ve": "Pedro llorando en la entrada recordando que cuidó a su madre por años.",
+   "tecnica_visual": "Plano de reacción en contra-plano con ligera inclinación de cámara."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 19,
+   "que_se_ve": "Anciana en silla de ruedas sufriendo e implorando en el interior de la casa.",
+   "tecnica_visual": "Plano general de interior con iluminación cálida de lámpara."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 24,
+   "que_se_ve": "Laura mostrando un documento firmado con furia.",
+   "tecnica_visual": "Pose dramática con movimiento de brazo acentuado y zoom lento."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 29,
+   "que_se_ve": "Pedro señalándola con indignación acusándola de aprovecharse de la enfermedad de su madre.",
+   "tecnica_visual": "Contra-plano con alto contraste de sombras y expresiones de shock."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 34,
+   "que_se_ve": "La madre acongojada sin saber cómo reaccionar.",
+   "tecnica_visual": "Reenfoque visual en el personaje central de la anciana."
+  },
+  {
+   "desde_s": 34,
+   "hasta_s": 40,
+   "que_se_ve": "Laura echando a Pedro del lugar amenazando con la policía.",
+   "tecnica_visual": "Gesto de amenaza apuntando hacia afuera en encuadre dinámico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 5,
+  "comentario": "Ritmo narrativo televisivo basado en el diálogo cruzado (campo-contracampo), cambiando de plano cada vez que habla un personaje distinto."
+ },
+ "momento_wow": {
+  "segundo": 20,
+  "que_pasa": "Laura sacude un documento firmado en el aire revelando que se quedó legalmente con la propiedad."
+ },
+ "cierre": {
+  "tipo": "Cliffhanger dramático",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif en negrita, limpia y blanca.",
+  "animacion": "Aparición progresiva sincronizada con las palabras de la voz hablada.",
+  "subtitulos": "Superpuestos directamente sobre la parte superior o frontal de los personajes para no tapar los rostros."
+ },
+ "color_y_luz": "Contraste marcado entre el frío exterior nocturno (azules/sombras) y el cálido interior de la vivienda (tonos amarillos y rojizos).",
+ "camara_y_transiciones": [
+  "Corte directo entre planos de reacción",
+  "Slow zoom-in sutil para aumentar la tensión dramática en cada intervención"
+ ],
+ "efectos": [
+  "Parallax 2.5D (efecto profundidad en ilustraciones)",
+  "Animación de sincronización labial (Lip-sync AI)",
+  "Efectos de iluminación ambiental tenue"
+ ],
+ "graficos_y_datos": "Ninguno, estilo puramente narrativo ilustrado.",
+ "sonido": {
+  "voz": "Doblaje de actuación dramática con tres voces distintas (Pedro, Laura y la Madre).",
+  "musica": "Fondo de tensión dramática/suspenso melancólico muy tenue.",
+  "efectos_sonido": [
+   "Golpes a puerta de madera",
+   "Tintineo de llaves de metal",
+   "Crujido de papel agitándose"
+  ],
+  "mezcla": "Prioridad absoluta al diálogo de voz sobre la ambientación sonora."
+ },
+ "que_lo_hace_premium": [
+  "Ilustraciones estilo arte conceptual cinemático con excelente detalle de iluminación",
+  "Expresiones faciales y animación de mirada altamente convincentes",
+  "Excelente trabajo de actuación de voz y sound design ambiental"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación Ken Burns / Zoom continuo dinámico por escena",
+   "como_hacerlo_en_codigo": "Utilizar 'interpolate(frame, [0, durationInFrames], [1, 1.08], { extrapolateRight: \"clamp\" })' dentro del atributo 'style={{ transform: `scale(${scale})` }}' aplicado al contenedor de la escena."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos sincronizados por tiempos de palabra",
+   "como_hacerlo_en_codigo": "Crear un componente que reciba un arreglo de objetos '{ word, startFrame, endFrame }' y renderice cada palabra filtrando 'frame >= startFrame && frame <= endFrame' para alternar estilos u opacidad."
+  }
+ ],
+ "idea_para_ALIGN": "Utilizar este estilo de storytelling de conflicto familiar ('Se quedó con la casa de la mamá') como gancho para un vídeo educativo de finanzas sobre la importancia legal de hacer un testamento a tiempo o contratar un seguro de protección patrimonial.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "ilustración cinemática (historia)",
+ "se_entiende_fuera": "sí"
+}

@@ -1,0 +1,65 @@
+{
+ "id": "Qo6SMbEfkTo",
+ "url": "https://www.youtube.com/shorts/Qo6SMbEfkTo",
+ "fuente": "claude+fotogramas",
+ "modelo": null,
+ "titulo": "WeWork Was Worth $47 Billion. Then It Went Bankrupt. #shorts",
+ "canal": "The US Glitch",
+ "vistas": 1192,
+ "ratio": 396.7,
+ "duracion_s": 96,
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "tipografia": {
+  "estilo": "Blanca, minúscula, abajo",
+  "animacion": "sin dato",
+  "subtitulos": "Frase entera abajo"
+ },
+ "formato": "documental con ilustraciones generadas y fotos con licencia",
+ "nicho": "P/S · analizar una empresa",
+ "hook": {
+  "texto_y_visual_0_3s": "«WeWork valía 47.000 millones. Luego quebró.»",
+  "tecnica": "Subida y caída en una frase",
+  "por_que_engancha": "La distancia entre el valor y el final"
+ },
+ "segundo_gancho": "La cuenta de la descripción: 1.800 M de ingresos en 2018 y más de 1.600 M de pérdidas; alquilaba edificios largos y los subalquilaba cortos",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "hasta_s": "",
+   "que_se_ve": "Ilustración de una reunión con gráficas en la pared; «In August 2019»",
+   "tecnica_visual": "Ilustración IA marcada como tal"
+  },
+  {
+   "desde_s": "~50 %",
+   "hasta_s": "",
+   "que_se_ve": "Foto del fundador con micrófono (CC BY 2.0 citada)",
+   "tecnica_visual": "Archivo con licencia en la esquina"
+  },
+  {
+   "desde_s": "~75 %",
+   "hasta_s": "",
+   "que_se_ve": "Fundadores en un photocall; «was never charged»",
+   "tecnica_visual": "Archivo"
+  }
+ ],
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "ninguno"
+ },
+ "color_y_luz": "Naranja y gris",
+ "graficos_y_datos": "sin dato",
+ "por_que_engancha": "Sin comentarios. Canal 4 de 19 ≥1.000 (mediana 64): el tema se repite en varias cuentas (VaultMinute, Corporate Tales, VAULT DOWN: WeWork 47 M en 4 canales este mes) y gana el que lo cuenta como pregunta («¿Cómo se volvió alquilar mesas 47 mil M?», VaultMinute 7 de 11)",
+ "que_lo_hace_premium": [
+  "Cita las licencias de las fotos en pantalla"
+ ],
+ "nota_calidad_visual_1_10": "5 (por los fotogramas)",
+ "idea_para_ALIGN": "Casilla P/S: «Alquilaba mesas. Llegó a valer 47.000 millones. Vendía 1.800 y perdía 1.600: ¿cuánto pagarías tú?» — Alain con una mesa de oficina y un taco de contratos. El que mira pone precio antes de ver la caída. Cifras del folleto de 2019 con fuente.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "documental",
+ "se_entiende_fuera": "sí"
+}

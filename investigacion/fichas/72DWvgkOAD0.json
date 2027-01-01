@@ -1,0 +1,112 @@
+{
+ "id": "72DWvgkOAD0",
+ "url": "https://www.youtube.com/shorts/72DWvgkOAD0",
+ "fuente": "gemini",
+ "modelo": "gemini-3.7-flash",
+ "titulo": "Everyone you love gets $1M... but you get nothing 😬",
+ "canal": "Pocket Stories Animated",
+ "vistas": 1255,
+ "ratio": 17,
+ "duracion_s": 17,
+ "formato": "motion sin cara",
+ "nicho": "dilemas interactivos / entretenimiento",
+ "hook": {
+  "texto_y_visual_0_3s": "Estallido rojo gigante con '$1,000,000 EACH!' sobre una familia sonriente sosteniendo fajos de billetes mientras el protagonista queda al descubierto con '$0'.",
+  "tecnica": "Dilema moral hiperbólico instantáneo con contraste visual de números enormes ($1M vs $0).",
+  "por_que_engancha": "Plantea una decisión ética binaria extrema donde el espectador inmediatamente se pone en situación y proyecta sus valores personales."
+ },
+ "segundo_gancho": "Aparece la tarjeta 'A. They get rich' con lluvia de billetes y celebración desbordante.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4.5,
+   "que_se_ve": "Introducción de la premisa: la familia recibe 1 millón cada uno, pero el protagonista se queda con 0.",
+   "tecnica_visual": "Personajes vectoriales estilizados, badges emergentes de dinero y fondo de rayos radiales animados."
+  },
+  {
+   "desde_s": 4.5,
+   "hasta_s": 8.5,
+   "que_se_ve": "Opción A: Todos son ricos y felices celebrando, abrazando al protagonista que se queda pobre.",
+   "tecnica_visual": "Transición con tarjeta estilo botón interactivo, lluvia de confeti de billetes verdes y fondo verde/amarillo."
+  },
+  {
+   "desde_s": 8.5,
+   "hasta_s": 13.5,
+   "que_se_ve": "Opción B: El protagonista se hace rico sobre una pila de oro mientras su familia queda deprimida bajo una nube de lluvia.",
+   "tecnica_visual": "Contraste tonal azul/dorado, lluvia de lingotes y monedas cayendo con físicas dinámicas."
+  },
+  {
+   "desde_s": 13.5,
+   "hasta_s": 17,
+   "que_se_ve": "Pantalla dividida roja/azul comparando A vs B con llamada a la acción para votar y etiquetar.",
+   "tecnica_visual": "Split-screen simétrico con badge 'OR' pulsante e icono flotante de mención (@)."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 3.4,
+  "comentario": "Ritmo estructurado en bloques claros: Planteamiento -> Opción A -> Opción B -> Pantalla de votación. Perfecto para mantener la atención sin sobrecargar."
+ },
+ "momento_wow": {
+  "segundo": 13.5,
+  "que_pasa": "La pantalla se divide limpiamente en dos mitades complementarias (rojo vs azul) creando una interfaz de videojuego interactivo instantánea."
+ },
+ "cierre": {
+  "tipo": "Llamada a la acción interactiva (votar A o B y etiquetar)",
+  "hace_bucle": false,
+  "cta": "Pick A or B, then tag the person who would get your million."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra-bold con trazo negro exterior grueso y sombra paralela estilizada tipo cómic/arcade.",
+  "animacion": "Pop-in con escala elástica en cada palabra hablada.",
+  "subtitulos": "Subtítulos centrados en la parte inferior con resaltado amarillo de palabra activa."
+ },
+ "color_y_luz": "Paleta primaria saturada: amarillos intensos, rojos de alerta, verdes de riqueza y azules de contraste, sin degradados oscuros para maximizar el tono alegre.",
+ "camara_y_transiciones": [
+  "Cortes directos rápidos",
+  "Pop-up escalado de tarjetas de opciones",
+  "Zoom in leve para enfatizar la sorpresa del protagonista",
+  "Split screen wipe vertical"
+ ],
+ "efectos": [
+  "Fondos con rayos solares rotatorios (sunburst)",
+  "Partículas de billetes y lingotes de oro cayendo",
+  "Bocadillos y badges animados de números de dinero",
+  "Micro-animaciones de parpadeo y brazos levantados"
+ ],
+ "graficos_y_datos": "Indicadores claros de $1M y $0 sobre las cabezas para entender la regla matemática sin volumen.",
+ "sonido": {
+  "voz": "Voz masculina energética, modulada y clara en inglés.",
+  "musica": "Pista ligera y rítmica en segundo plano que mantiene el pulso.",
+  "efectos_sonido": [
+   "Whoosh de aparición de tarjetas",
+   "Cash register / tintineo de monedas",
+   "Pop elástico en textos"
+  ],
+  "mezcla": "Voz en primer plano absoluto con ducking pronunciado sobre efectos y música."
+ },
+ "que_lo_hace_premium": [
+  "Consistencia estética perfecta en el grosor del contorno (stroke) vectorial de todos los assets.",
+  "Claridad visual instantánea: en medio segundo se entiende el dilema incluso en silencio.",
+  "Diseño pensado para estimular comentarios y debate ético en el algoritmo."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Fondo Sunburst Rotatorio Continuo",
+   "como_hacerlo_en_codigo": "Crear un SVG con triángulos concéntricos alternando color y aplicar `style={{ transform: `rotate(${frame * 0.5}deg)` }}` centrado absolutamente detrás de la escena."
+  },
+  {
+   "tecnica": "Lluvia de Dinero / Partículas",
+   "como_hacerlo_en_codigo": "Generar un array estático de objetos `{ x, delay, speed, rotation }` usando pseudo-aleatoriedad determinista (con semilla fija) y mapear cada billete con `translateY = (frame - delay) * speed` reseteando con operador módulo `% height`."
+  },
+  {
+   "tecnica": "División de Pantalla A/B Animada",
+   "como_hacerlo_en_codigo": "Usar `AbsoluteFill` con dos `div` al 50% de ancho con `overflow: 'hidden'`. Aplicar una transición de entrada con `spring({ frame, fps, config: { damping: 14 } })` animando `clipPath` o el ancho desde el centro."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar al formato de dilemas financieros reales: '¿Opción A: 1.000€/mes seguros de por vida o B: 100.000€ hoy en un fondo indexado?'. Mismo formato split-screen con comparativa de retorno a 20 años.",
+ "mecanismo_humor": "exageración",
+ "estilo_visual": "2D vectorial + split A/B",
+ "se_entiende_fuera": "sí"
+}

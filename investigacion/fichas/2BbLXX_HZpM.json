@@ -1,0 +1,152 @@
+{
+ "id": "2BbLXX_HZpM",
+ "url": "https://www.youtube.com/shorts/2BbLXX_HZpM",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "$1 Million Now or a Penny That Doubles? 💰 #shorts",
+ "canal": "PageTwist",
+ "vistas": 1224,
+ "ratio": 47.1,
+ "duracion_s": 64,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Interés compuesto",
+ "hook": {
+  "texto_y_visual_0_3s": "Dos amigos sentados en el sofá presentan la historia mientras la voz en off introduce a Jake y Sam y su amistad desde la infancia.",
+  "tecnica": "Narrativa de personajes contrapuestos con dilema inicial",
+  "por_que_engancha": "Establece inmediatamente una historia entre dos amigos y despierta curiosidad sobre la decisión/oferta financiera que se les presentará."
+ },
+ "segundo_gancho": "Aparece la tarjeta gráfica de 'THE OFFER' a los 7s comparando $1,000,000 en efectivo vs 1 centavo duplicado por 30 días, obligando al espectador a elegir un bando mentalmente.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Jake y Sam sonriendo en su salón de casa con subtítulos inferiores.",
+   "tecnica_visual": "Animación 2D plana estilo Vector / Character Motion."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 6,
+   "que_se_ve": "Un anciano elegante abre la puerta portando un maletín.",
+   "tecnica_visual": "Entrada de personaje con efecto de iluminación lateral."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 11,
+   "que_se_ve": "Zoom al rostro del anciano y cuadro comparativo superpuesto con Opción A y Opción B.",
+   "tecnica_visual": "Card UI Overlay con resaltado numérico."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 16,
+   "que_se_ve": "Jake celebra extasiado su millón; Sam sostiene un solo centavo brillante.",
+   "tecnica_visual": "Expresiones faciales exageradas y destellos de partículas."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 24,
+   "que_se_ve": "Montaje de Jake gastando en coche deportivo amarillo, fiesta con confeti y ropa cara.",
+   "tecnica_visual": "Transiciones rápidas de fondo y efectos de confeti animado."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 30,
+   "que_se_ve": "Día 10: Marcador mostrando Jake $640k vs Sam $5.12.",
+   "tecnica_visual": "Scoreboard HUD / Marcador de día y saldo."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 36,
+   "que_se_ve": "Día 20: Jake $210k vs Sam $5,242. La montaña de billetes de Jake disminuye.",
+   "tecnica_visual": "Animación de depleción de activos e interfaz HUD interactiva."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 42,
+   "que_se_ve": "Día 25: Sam pasa a $167,772, Jake cae a $12k y muestra sudor de preocupación.",
+   "tecnica_visual": "Primer plano del personaje con emoción cambiante y sudor animado."
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 50,
+   "que_se_ve": "Día 28 a 30: Explosión de dinero. Sam alcanza $5,368,709 rodeado de una montaña de billetes.",
+   "tecnica_visual": "Efecto de lluvia masiva de billetes, confeti y contador gigante verde."
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 57,
+   "que_se_ve": "Jake arruinado en su habitación vacía. Sam llama a la puerta y le da un cheque de $500,000.",
+   "tecnica_visual": "Contraste de color triste a cálido con elemento gráfico de cheque."
+  },
+  {
+   "desde_s": 58,
+   "hasta_s": 64,
+   "que_se_ve": "Los dos amigos celebran juntos y pantalla final interactiva de elección A vs B.",
+   "tecnica_visual": "CTA overlay con botones resaltados estilo encuesta."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "El ritmo está perfectamente acompasado con la progresión numérica de los días (10, 20, 25, 28, 30), acelerando la tensión visual a medida que el interés compuesto explota."
+ },
+ "momento_wow": {
+  "segundo": 46,
+  "que_pasa": "El marcador del Día 30 se actualiza a $5,368,709 mientras cae una lluvia masiva de billetes y confeti sobre Sam en un clímax visual vibrante."
+ },
+ "cierre": {
+  "tipo": "Giro emocional + Encuesta final (Call to Action)",
+  "hace_bucle": false,
+  "cta": "So, which one would you choose? A) $1,000,000 now vs B) 1c doubling x30"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif moderna, redondeada y de alto impacto (estilo Montserrat / Rubik Heavy)",
+  "animacion": "Pop-in de palabra por palabra al ritmo de la locución en la parte inferior",
+  "subtitulos": "Subtítulos centrados abajo en caja negra semitransparente con texto blanco brillante"
+ },
+ "color_y_luz": "Paleta saturada y amigable estilo cartoon. Iluminación lateral constante proveniente de lámparas/ventanas para dar profundidad 2.5D.",
+ "camara_y_transiciones": [
+  "Zoom in progresivo para momentos de tensión emocional",
+  "Cortes directos entre días y escenarios",
+  "Desplazamiento horizontal para entrada de personajes y coches"
+ ],
+ "efectos": [
+  "Partículas de confeti",
+  "Destellos de luz (glint/sparkle) en el dinero y joyas",
+  "HUD de tablero flotante con cajas de texto redondeadas",
+  "Lluvia de dinero física 2D"
+ ],
+ "graficos_y_datos": "Tableros HUD estilizados tipo videojuego para comparar datos de dos personajes (Jake vs Sam) con formato de moneda verde brillante ($).",
+ "sonido": {
+  "voz": "Voz en off masculina en inglés estilo storytelling, clara, pausada y expresiva.",
+  "musica": "Pista instrumental de fondo suave y alegre con ritmo constante tipo pizzicato/plucks.",
+  "efectos_sonido": [
+   "Toque de puerta (knocking)",
+   "Sonido de caja registradora / cha-ching",
+   "Efecto de aceleración de motor de coche",
+   "Sonido de fiesta / cornetas y aplausos",
+   "Pop de contadores numéricos"
+  ],
+  "mezcla": "Voz principal perfectamente ecualizada en primer plano con la música de fondo al 20% y SFX acentuando cada acción."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes limpio y consistente con expresiones faciales dinámicas.",
+  "Excelente estructura narrativa basada en la regla del interés compuesto aplicada a un caso práctico interactivo.",
+  "Uso impecable de elementos de UI tipo juego para mantener al usuario atento al progreso de las métricas.",
+  "Final satisfactorio con lección de amistad que genera emociones positivas y comentarios."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Tablero de comparación animado (HUD de días y dinero)",
+   "como_hacerlo_en_codigo": "Usar interpolación `interpolate()` de Remotion combinada con `spring()` para animar los números incrementales. Crear un componente React `<ScoreCard day={day} jakeAmount={jakeVal} samAmount={samVal} />` donde los valores cambien según el frame actual y tengan un efecto de escala `spring` al actualizarse."
+  },
+  {
+   "tecnica": "Lluvia de confeti/billetes 2D",
+   "como_hacerlo_en_codigo": "Crear un array de objetos de partículas con posiciones X aleatorias y usar `useCurrentFrame()` para mapear la posición Y en caída (`y = (frame * speed) % height`) junto con una ligera oscilación senoidal `Math.sin(frame * 0.1) * wobble` para simular la caída del dinero."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de duelo entre 2 personajes (Ej: 'Ahorrar $100/mes en un banco' vs 'Invertir $100/mes en un índice S&P 500 durante 30 años') mostrando un marcador estilo videojuego que evoluciona año a año hasta un resultado sorprendente al final.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "2D + marcador rpg",
+ "se_entiende_fuera": "sí"
+}

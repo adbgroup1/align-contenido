@@ -1,0 +1,116 @@
+{
+ "id": "agdhcnfP8iI",
+ "url": "https://www.youtube.com/shorts/agdhcnfP8iI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "El Nono Sabio   cap 1 Inflacion",
+ "canal": "El Nono Sabio",
+ "vistas": 934,
+ "ratio": 93.4,
+ "duracion_s": 42,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Educación económica",
+ "hook": {
+  "texto_y_visual_0_3s": "Tu billete de $1.000 cada año compra menos. ¿Por qué?",
+  "tecnica": "Problema directo y dolor financiero universal",
+  "por_que_engancha": "Apela a la pérdida de poder adquisitivo real que la audiencia experimenta a diario, generando curiosidad inmediata sobre la causa."
+ },
+ "segundo_gancho": "Imaginá una isla con 10 manzanas y 10 billetes... 1 billete = 1 manzana.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Billete de $1.000 en pantalla con texto explicativo sobre la pérdida de valor.",
+   "tecnica_visual": "Aparición central de carta gráfica con tipografía de alto contraste."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 12,
+   "que_se_ve": "Grid de 10 manzanas y 10 billetes verdes que equivalen a 1 billete por manzana.",
+   "tecnica_visual": "Animación staggered (escalonada) de íconos vectoriales."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 20,
+   "que_se_ve": "Se añaden 10 billetes más (total 20) mientras las manzanas siguen siendo 10.",
+   "tecnica_visual": "Aparición de nueva fila de billetes con cambio del contador textual."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 27,
+   "que_se_ve": "Una manzana grande pasa a costar 2 billetes. Definición visual de la inflación.",
+   "tecnica_visual": "Enfoque en objeto único con etiqueta de precio animada."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 33,
+   "que_se_ve": "Gráfico de líneas donde los precios suben (rojo) y el poder de compra baja (verde).",
+   "tecnica_visual": "Trazado dinámico de curvas SVG en ejes cartesiano X/Y."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 42,
+   "que_se_ve": "Avatar del Nono Sabio planteando el tema del próximo capítulo con botón de suscripción.",
+   "tecnica_visual": "Cierre con tarjeta de llamada a la acción e iconografía del personaje."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 7,
+  "comentario": "Ritmo explicativo claro y continuo, donde las transiciones están marcadas por la evolución de las ilustraciones más que por cortes bruscos."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "La animación del gráfico donde la curva roja de 'Precios' cruza a la baja a la curva verde de 'Lo que compra tu plata'."
+ },
+ "cierre": {
+  "tipo": "Teaser de contenido continuo + CTA explícito",
+  "hace_bucle": false,
+  "cta": "Suscribite para más"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en bold (tipo Montserrat/Inter)",
+  "animacion": "Pop de entrada con escala sutil",
+  "subtitulos": "Destacados en rojo y verde según el contexto emocional del dato"
+ },
+ "color_y_luz": "Fondo azul noche tenue (#0B1320) con acentos de color brillante en verde billete (#2EE59D) y rojo manzana/precios (#FF5252) para máximo contraste visual.",
+ "camara_y_transiciones": [
+  "Cortes limpios por sección didáctica",
+  "Entradas en escala de elementos UI",
+  "Desplazamientos horizontales suaves"
+ ],
+ "efectos": [
+  "Pop/bounce sutil al aparecer íconos",
+  "Animación de trazado de líneas (stroke dash offset)"
+ ],
+ "graficos_y_datos": "Ilustraciones vectoriales minimalistas en 2D, ecuaciones simples (1 billete = 1 manzana) y gráfico cartesiano interactivo.",
+ "sonido": {
+  "voz": "Voz masculina grave, madura y afable (estilo narrador sabio/abuelo).",
+  "musica": "Beat lo-fi relajado con bajo marcando el ritmo de la explicación.",
+  "efectos_sonido": [
+   "Pops de aparición de objetos",
+   "Efecto de conteo al sumar billetes"
+  ],
+  "mezcla": "Voz limpia y prominente en el plano frontal con ducking de música constante."
+ },
+ "que_lo_hace_premium": [
+  "Simplificación de un concepto complejo mediante una metáfora visual limpia",
+  "Coherencia estética absoluta en paleta de color, tipografía e iconografía",
+  "Voz en off con carácter único que construye marca personal"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de trazado de línea de gráfico (Stroke Dash)",
+   "como_hacerlo_en_codigo": "Utilizar la función `interpolate` de Remotion sobre el `strokeDashoffset` de un elemento `<path>` SVG desde el valor total de la longitud del path hasta 0."
+  },
+  {
+   "tecnica": "Aparición de grid de elementos escalonada (Staggered Grid)",
+   "como_hacerlo_en_codigo": "Hacer map de los elementos y aplicar `spring` a la propiedad `transform: scale()` restando un delay proporcional al índice: `const delay = index * 4; const scale = spring({ frame: frame - delay, fps });`."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el concepto de 'Interés Compuesto' creando una animación en Remotion donde monedas doradas caen en una bola de nieve que va creciendo exponencialmente a lo largo de una línea de tiempo.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "grafica + personaje fijo",
+ "se_entiende_fuera": "sí"
+}

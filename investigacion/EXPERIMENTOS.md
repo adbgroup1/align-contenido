@@ -112,6 +112,23 @@ Las fórmulas bloqueadas están en `ERRORES.md`. Además: retos de ahorro con ca
 
 ## Hipótesis de Investigación, por fecha
 
+### Abiertas el 1 ene (Investigación, ronda nocturna: 25 fichas, 18 de Gemini y 7 de Claude con fotogramas; 36 canales pequeños revisados)
+- **H110 · Un básico de 25–30 s cuyo título y primera frase son una afirmación que te corrige sobre algo famoso («Una película hace mil millones… y puede perder
+  dinero») llega a 1.000 en Instagram y saca más guardados y compartidos por cada 100 alcanzados que un básico de 45 s que abre con pregunta.** Fuera, es el suelo más alto
+  que hemos medido en dinero: **MoneyTalk 18 de 18 ≥1.000, mediana 30,7 mil, siempre 17–26 s** (`_qKx2sJNtKk` G, `fR5LqYRHOWk` C), **MythPop 15 de 20** («Nike: de 280.000 a
+  48.000 millones», `QhULXl0eCuA` C), **Money Orbit 17 de 20** («¿Por qué los millonarios alquilan?», `W9tYd6R0nyU` C) y MapMania 19 de 20 con el mismo mecanismo fuera del
+  dinero (RADAR #2, técnica 47). **En contra:** GUIA pide 30–50 s a los básicos; Vengadores (W52-16, 500) abría con la cifra de taquilla y se quedó corto, aunque preguntaba
+  en vez de afirmar y no tenía el «y puede perder»; y MoneyTalk usa gameplay de fondo, que ALIGN no usa. **Probar (Temas e Ideas):** W01-08 (EBITDA) con el título y la primera
+  frase en afirmación («Una empresa gana mil millones… y no gana nada») y, si se puede, por debajo de 35 s; y el básico suelto del dom 10 con la casilla **P/S** en este molde
+  (WeWork: vendía 1.800 M, perdía 1.600 M, la valoraron en 47.000 M; cifras del folleto de 2019 con fuente; RADAR #9). **Métrica:** vistas a 7 d en Instagram ≥ 1.000 y
+  (guardados + compartidos) / alcance ≥ 2 % (H106), comparado con W01-04.
+- **Refuerzo H107 y matiz a H108:** DECIDES EL FINAL (**11 de 12 ≥1.000**) no abre con el voto: titula cada parte con **la amenaza nueva** («El sobre con 50.000 · Parte 2 · "Sé
+  dónde vives"»), y sus partes 1, 2 y 3 sacan lo mismo en YouTube (~1.200). **Probar en «La cafetería»:** el título de W01-06 y W01-07 lleva las dos cosas: «La mayoría eligió
+  A… [pista nueva] (Parte 2)». **Métrica:** la de H108.
+- **Aviso para Temas (no es hipótesis):** **6 series «Herencia · Parte 1» en español este mes**; la que la usa para dar una lección de finanzas hizo **30 vistas**
+  (`mgyuPzmc1Bo`), las de drama familiar con trampa 1,3–1,8 mil. La serie que sigue a «La cafetería» no debería ser otra herencia: «La firma» (RADAR #5) o el dinero que llega
+  por error al móvil (RADAR #7, Dime's Dilemma `NWPZyhLN2s8`, r 343).
+
 ### Abiertas el 31 dic (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini; 25 canales pequeños revisados)
 - **H108 · Las partes 2 y 3 abren contando qué votó la mayoría («La mayoría eligió A… así que…») y lo dicen en el título.** Fuera, las series que no se caen
   después de la parte 1 hacen eso: Narraith titula «Most of you said A… [lo que pasó] (Pt. N)» y abre la parte con los comentarios que votaron (`9EOabwC_uBw`, G);

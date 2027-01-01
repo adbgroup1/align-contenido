@@ -1,0 +1,162 @@
+{
+ "id": "6vGjkkcx_Wk",
+ "url": "https://www.youtube.com/shorts/6vGjkkcx_Wk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "¿Por qué ahorrar no siempre es suficiente? 💸 La inflación explicada",
+ "canal": "Dinero Animado",
+ "vistas": 1240,
+ "ratio": 19.4,
+ "duracion_s": 53,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Educación financiera",
+ "hook": {
+  "texto_y_visual_0_3s": "Monigote estilo stickman con una alcancía y signos de interrogación sobre la pregunta '¿Por qué ahorrar no siempre es suficiente?'",
+  "tecnica": "Pregunta contraintuitiva + metáfora visual rápida",
+  "por_que_engancha": "Cuestiona una creencia popular muy arraigada (que guardar dinero siempre es positivo) generando curiosidad inmediata."
+ },
+ "segundo_gancho": "Aparición de la 'inflación' personificada como un globo negro malvado que infla los precios y destruye el poder de compra.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Stickman confundido sosteniendo una alcancía y contemplando un saco de dinero con signos de duda.",
+   "tecnica_visual": "Ilustración 2D vectorial limpia con animación de elementos emergentes."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 7,
+   "que_se_ve": "Stickman guardando 1000$ debajo del colchón; paso del tiempo mediante hojas de calendario volando.",
+   "tecnica_visual": "Animación de transición temporal con hojas de calendario animadas y reloj."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 10,
+   "que_se_ve": "Stickman satisfecho mostrando los $1000 intactos con un check verde de confirmación.",
+   "tecnica_visual": "Iconografía de éxito (check verde, confeti) centrada en pantalla."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 15,
+   "que_se_ve": "Stickman investigando con lupa y descubriendo la sombra amenazante de la inflación (globo negro).",
+   "tecnica_visual": "Juego de luces/sombras con viñeteado oscuro para transmitir peligro."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 18,
+   "que_se_ve": "Carrito de compras con etiquetas de precios subiendo en flecha roja y herramientas/transporte con flechas amarillas.",
+   "tecnica_visual": "Iconos flotantes con animación de elevación constante (TranslateY)."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 22,
+   "que_se_ve": "Balanza inclinada mostrando la pérdida de valor y comparativa de dos carritos (uno lleno vs uno casi vacío).",
+   "tecnica_visual": "Pantalla dividida con animación de física de balanza."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 27,
+   "que_se_ve": "Exposición en pizarra gráfica con flecha ascendente; billete desintegrándose en polvo/monedas.",
+   "tecnica_visual": "Efecto de partículas cayendo para simular desintegración de poder adquisitivo."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 32,
+   "que_se_ve": "Stickman protegiendo su alcancía con sombrilla y señalando metas (casa, carro, botiquín de emergencias).",
+   "tecnica_visual": "Secuencia vertical dividida en 3 paneles y camino hacia metas visuales."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 37,
+   "que_se_ve": "Stickman estudiando con birrete, dando una presentación de inversiones y regando una planta de monedas.",
+   "tecnica_visual": "Metáfora orgánica de crecimiento (planta de dinero creciendo)."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 41,
+   "que_se_ve": "Stickman caminando sobre la cuerda floja entre dos acantilados de monedas; bola de cristal con incógnita.",
+   "tecnica_visual": "Animación de equilibrio y tensión narrativa sobre riesgo."
+  },
+  {
+   "desde_s": 41,
+   "hasta_s": 47,
+   "que_se_ve": "Resumen con escudo protegiendo la alcancía y lupa analizando el globo de la inflación.",
+   "tecnica_visual": "Composición centrada con escudo reluciente y efectos de brillo."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 49,
+   "que_se_ve": "Saco de dinero personificado trabajando con casco y vagón hacia una casa dorada mientras el stickman toca la campana.",
+   "tecnica_visual": "Animación de personajes en movimiento de izquierda a derecha."
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 53,
+   "que_se_ve": "Stickman sobre el planeta Tierra girando entre dinero con botón de suscripción/campana.",
+   "tecnica_visual": "Rotación de planeta con elementos flotantes en órbita."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 13,
+  "segundos_por_plano_medio": 4.07,
+  "comentario": "Ritmo constante e ilustrativo. La animación no para de moverse mediante cambios de metáforas visuales claras cada 3-4 segundos para mantener el interés."
+ },
+ "momento_wow": {
+  "segundo": 25,
+  "que_pasa": "El billete de dólar se desintegra convirtiéndose en pequeñas monedas que caen al vacío dentro de un carrito de compra desolado."
+ },
+ "cierre": {
+  "tipo": "CTA de suscripción con marca de agua/logo",
+  "hace_bucle": false,
+  "cta": "SÍGUENOS EN DINERO ANIMADO PARA APRENDER MÁS SOBRE EL MUNDO DEL DINERO"
+ },
+ "tipografia": {
+  "estilo": "Minimalista y limpia sin subtítulos sobreimpresos recargados (estilo explainer narrado)",
+  "animacion": "Aparición de números y textos integrados en los gráficos (ej. '1.000')",
+  "subtitulos": "No utiliza subtítulos estilo Hormozi; confía en la potencia de las ilustraciones vectoriales."
+ },
+ "color_y_luz": "Paleta sobria con tonos crema/beige de fondo (#F4ECE1), azul marino en detalles (#1A2B4C) y toques amarillos/dorados para resaltar dinero y conceptos clave.",
+ "camara_y_transiciones": [
+  "Paneles divididos horizontalmente",
+  "Transiciones por movimiento de cámara (corte directo con continuidad gráfica)",
+  "Zoom in ligero para enfatizar peligro (globo inflación)"
+ ],
+ "efectos": [
+  "Partículas de brillo y confeti",
+  "Efecto de desintegración de billete",
+  "Sombras paralelas suaves",
+  "Líneas de movimiento estilo cómic"
+ ],
+ "graficos_y_datos": "Gráfico de barras y línea ascendente en pizarra, balanza de peso económico, comparativa gráfica de carritos de compra.",
+ "sonido": {
+  "voz": "Voz en off masculina en español neutro, tono explicativo, cálido y didáctico.",
+  "musica": "Música de fondo lo-fi/acústica suave que no compite con la voz.",
+  "efectos_sonido": [
+   "Pop al aparecer objetos",
+   "Sonido de papel vuela (hojas de calendario)",
+   "Sonido de moneda/cash",
+   "Campana de notificación al final"
+  ],
+  "mezcla": "Voz limpia y destacada en primer plano, efectos puntuales sincronizados con cada acción visual."
+ },
+ "que_lo_hace_premium": [
+  "Coherencia estilística total en el dibujo estilo stickman corporativo.",
+  "Metáforas complejas explicadas de manera extremadamente simple y visual.",
+  "Uso inteligente del espacio vertical (Shorts/Reels) combinando paneles superpuestos."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto desintegración de billete en monedas",
+   "como_hacerlo_en_codigo": "Usar `<ParticleCanvas>` o una lista de partículas `useCurrentFrame()` renderizando 20-30 monedas SVG pequeñas con posiciones X/Y interpoladas con `interpolate()` y opacidad decreciente para el billete base."
+  },
+  {
+   "tecnica": "Planeta giratorio con elementos flotantes",
+   "como_hacerlo_en_codigo": "Componente `<Img src={worldSvg} style={{ transform: rotate(${frame * 2}deg) }} />` rodeado de elementos `<AbsoluteFill>` con `Math.sin(frame)` para el efecto flotante en órbita."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una plantilla en Remotion que transforme conceptos abstractos de negocios/tecnología en animaciones de stickman vectoriales con metáforas visuales automáticas basadas en voz en off.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "pizarra / stickman",
+ "se_entiende_fuera": "sí"
+}

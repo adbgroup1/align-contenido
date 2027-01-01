@@ -1,0 +1,124 @@
+{
+ "id": "CnsuSEP-Aok",
+ "url": "https://www.youtube.com/shorts/CnsuSEP-Aok",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Can You Make Money Selling $1 Burgers? 🍔 #Shorts #animation #entertainment #3danimation",
+ "canal": "MaxBehindTheDeal",
+ "vistas": 1273,
+ "ratio": 424.3,
+ "duracion_s": 46,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas y Negocios / Estrategia Empresarial",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta inicial 'Can you sell a burger for a dollar without going broke?' con una hamburguesa gigante en 3D y etiquetas de costos emergentes.",
+  "tecnica": "Pregunta de dilema económico + visualización de conflicto financiero inmediato.",
+  "por_que_engancha": "Genera curiosidad instantánea al desafiar la lógica común sobre cómo funciona un negocio de comida rápida con precios extremadamente bajos."
+ },
+ "segundo_gancho": "En el segundo 19, tras optimizar costos a $0.95, revela un giro inesperado: las comisiones de tarjeta hacen perder $0.13 por cada hamburguesa vendida.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Mostrador del restaurante con hamburguesa gigante, empleado con billete y etiquetas flotantes de 'Rent' y 'Wages'.",
+   "tecnica_visual": "Renderizado 3D estilizado con etiquetas de texto emergentes tipo UI."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 9,
+   "que_se_ve": "Desglose visual del armado de la hamburguesa y menú superior que muestra precio de venta vs costo de ingredientes ($1.10).",
+   "tecnica_visual": "Animación de ensamblaje por capas (stop-motion feel) y tarjeta UI flotante con datos de costos."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 16,
+   "que_se_ve": "Cajas de insumos a granel (Buns, Beef, Wraps) y cocina automatizada reduciendo el costo unitario a $0.95.",
+   "tecnica_visual": "Travelling de cámara lateral sobre la línea de producción de cocina 3D."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 23,
+   "que_se_ve": "Cliente pagando con tarjeta en el datáfono y tabla gráfica mostrando desglose de comisiones y margen negativo (-$0.13).",
+   "tecnica_visual": "Primer plano de transacción POS seguido de transición a panel financiero HUD."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 32,
+   "que_se_ve": "Introducción de papas y bebida por $2 cada uno, formando un combo de $5 con margen positivo de $2.77.",
+   "tecnica_visual": "Aparición de productos 3D en bandeja y actualización dinámica de números en pantalla."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 40,
+   "que_se_ve": "Fachada exterior con fila de clientes y tablero de cálculo de punto de equilibrio (304 pedidos/día para $400 de gastos).",
+   "tecnica_visual": "Plano general exterior 3D combinado con overlay gráfico de desglose de punto de equilibrio."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 46,
+   "que_se_ve": "Clientes entrando atraídos por la oferta de $1 y saliendo con el combo completo de $5; empleado feliz.",
+   "tecnica_visual": "Animación de flujo de personas y cierre narrativo conceptual sobre 'Loss Leader'."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 11,
+  "segundos_por_plano_medio": 4.18,
+  "comentario": "Ritmo fluido y didáctico donde la animación 3D avanza en sincronía exacta con los datos numéricos explicados en la locución."
+ },
+ "momento_wow": {
+  "segundo": 19,
+  "que_pasa": "Aparición del margen negativo (-$0.13) en rojo en la tabla financiera al calcular las comisiones bancarias."
+ },
+ "cierre": {
+  "tipo": "Conclusión explicativa del concepto de 'gancho de ventas' (loss leader).",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito (formato puramente educativo/narrativo)."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif moderna y limpia, altamente legible en paneles de datos UI.",
+  "animacion": "Conteo numérico dinámico y aparición progresiva de filas en las tablas financieras.",
+  "subtitulos": "Subtítulos centrados en la parte inferior con resaltado en amarillo para palabras clave."
+ },
+ "color_y_luz": "Paleta cálida e ilustrativa (tonos beige, naranja y turquesa) combinada con azul corporativo para las placas de datos financieros.",
+ "camara_y_transiciones": [
+  "Movimientos suaves de cámara 3D (panorámicas horizontales y zoom out)",
+  "Transiciones mediante deslizado de paneles UI",
+  "Cambio de escena interior/exterior sincronizado con la narrativa"
+ ],
+ "efectos": [
+  "Pop-up de elementos UI con efecto de rebote ligero",
+  "Animación de conteo numérico en vivo",
+  "Expresiones faciales cambiantes en personaje 3D según el resultado financiero"
+ ],
+ "graficos_y_datos": "Tablas HUD integradas que desglosan precio de venta, costo de ingredientes, comisiones de tarjeta, margen de contribución y punto de equilibrio diario.",
+ "sonido": {
+  "voz": "Voz masculina en inglés con tono explicativo, claro y dinámico.",
+  "musica": "Fondo musical lofi/synth suave que marca el ritmo sin opacar la narración.",
+  "efectos_sonido": [
+   "Sonido de caja registradora / pago con tarjeta",
+   "Pop informativos al aparecer cifras",
+   "Efectos de deslizamiento de paneles UI"
+  ],
+  "mezcla": "Voz principal en primer plano, efectos sonoros puntuales para reforzar datos y música de fondo atenuada."
+ },
+ "que_lo_hace_premium": [
+  "Modelado y animación 3D con estilo consistente y atractivo",
+  "Integración perfecta entre storytelling visual y datos numéricos complejos",
+  "Explicación simplificada de conceptos avanzados de microeconomía en menos de 50 segundos"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Panel de desglose financiero animado (HUD)",
+   "como_hacerlo_en_codigo": "Crear un componente React con `<AbsoluteFill>` usando Tailwind CSS para estilizar la tarjeta. Utilizar la función `interpolate()` de Remotion combinada con `spring()` para animar la entrada de cada fila (`opacidad` y `translateY`) según el `frame` actual, y animar los valores numéricos mediante un contador que incremente desde 0 hasta el valor final."
+  },
+  {
+   "tecnica": "Conteo de productos / cálculo de punto de equilibrio",
+   "como_hacerlo_en_codigo": "Usar `useCurrentFrame()` y `interpolate(frame, [startFrame, endFrame], [0, targetValue], { extrapolateRight: 'clamp' })` dentro de un componente de texto formateado con `Math.round()` o `toFixed(2)` para simular la actualización en tiempo real de ingresos y costos."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el modelo de negocio de las impresoras baratas vs. cartuchos de tinta (o consolas de videojuegos a pérdida) usando una metáfora 3D interactiva con desgloses de margen en pantalla.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "3D + ticket de costes",
+ "se_entiende_fuera": "sí"
+}

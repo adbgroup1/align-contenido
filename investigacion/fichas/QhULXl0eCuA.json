@@ -1,0 +1,63 @@
+{
+ "id": "QhULXl0eCuA",
+ "url": "https://www.youtube.com/shorts/QhULXl0eCuA",
+ "fuente": "claude+fotogramas",
+ "modelo": null,
+ "titulo": "Nike: from $280 billion to $48 billion #Shorts",
+ "canal": "MythPop",
+ "vistas": 1422,
+ "ratio": 117.8,
+ "duracion_s": 35,
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "tipografia": {
+  "estilo": "Rótulo amarillo fijo arriba con el título; subtítulos blancos abajo",
+  "animacion": "sin dato",
+  "subtitulos": "Abajo"
+ },
+ "formato": "recorte de pódcast con cara + captura de cotización",
+ "nicho": "Analizar una empresa",
+ "hook": {
+  "texto_y_visual_0_3s": "Rótulo fijo arriba «Nike: from $280B to $48B» y captura de la cotización (48,24 mil M)",
+  "tecnica": "Caída gigante de una marca que todos llevan puesta",
+  "por_que_engancha": "Dos cifras de una marca conocida: la distancia entre ellas es el gancho"
+ },
+ "segundo_gancho": "«¿Cuál fue su máximo?» «Yo diría 200 mil millones»: el invitado adivina y falla (subtítulos)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "hasta_s": "",
+   "que_se_ve": "Captura del buscador con el valor de Nike y la línea cayendo; «What was its all-time high?»",
+   "tecnica_visual": "Captura + pregunta"
+  },
+  {
+   "desde_s": "~50 %",
+   "hasta_s": "",
+   "que_se_ve": "Hombre a cámara: «I'd say by $200 billion»",
+   "tecnica_visual": "Cara del pódcast"
+  },
+  {
+   "desde_s": "~75 %",
+   "hasta_s": "",
+   "que_se_ve": "Se lleva las manos a la cabeza: «that $220 billion went somewhere else»",
+   "tecnica_visual": "Reacción"
+  }
+ ],
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "ninguno"
+ },
+ "color_y_luz": "Vídeo de pódcast",
+ "graficos_y_datos": "Captura de la cotización",
+ "por_que_engancha": "Sin comentarios. El canal (17 subs) tiene 15 de 20 ≥1.000 con mitos desmontados y caídas de marcas: «X no es lo que crees» en 20–50 s",
+ "que_lo_hace_premium": [],
+ "nota_calidad_visual_1_10": "3 (por los fotogramas)",
+ "idea_para_ALIGN": "Casilla analizar una empresa: «Una marca que llevas puesta valía 280 mil millones. Hoy, 48. ¿A dónde fueron los otros 230?» — el que mira adivina la cifra de hoy antes de verla (elige y se equivoca). En ALIGN, con zapatillas genéricas en la mesa de Alain que se encogen; sin logo; cifras públicas con fecha; «esto no es una recomendación de inversión».",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "cara + captura",
+ "se_entiende_fuera": "sí"
+}

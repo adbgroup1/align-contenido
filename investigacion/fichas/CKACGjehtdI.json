@@ -1,0 +1,65 @@
+{
+ "id": "CKACGjehtdI",
+ "url": "https://www.youtube.com/shorts/CKACGjehtdI",
+ "fuente": "claude+fotogramas",
+ "modelo": null,
+ "titulo": "How does Costco ACTUALLY make money? #shorts #fyp #costco #information",
+ "canal": "keithexplainsit",
+ "vistas": 1354,
+ "ratio": 1354,
+ "duracion_s": 62,
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "tipografia": {
+  "estilo": "Blanca y amarilla, muy gruesa, con borde",
+  "animacion": "sin dato",
+  "subtitulos": "Una o dos palabras"
+ },
+ "formato": "explicación animada 2D con personaje fijo",
+ "nicho": "Cómo gana dinero un negocio",
+ "hook": {
+  "texto_y_visual_0_3s": "«¿Cómo gana dinero de verdad Costco?» (el título)",
+  "tecnica": "Pregunta que todos se han hecho",
+  "por_que_engancha": "Lo barato que no cuadra"
+ },
+ "segundo_gancho": "«Le quedan 2 libras» de margen: dos monedas llorando; y la cuota de socio aparte («The £11 left»)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "hasta_s": "",
+   "que_se_ve": "Dos monedas con cara llorando; «£2 LEFT»",
+   "tecnica_visual": "La cifra convertida en personaje"
+  },
+  {
+   "desde_s": "~50 %",
+   "hasta_s": "",
+   "que_se_ve": "Fila de billetes de 1 £ con dos en amarillo: «THE £11 LEFT», «costs about £89»; un empleado",
+   "tecnica_visual": "Barra de billetes como gráfica sin gráfica"
+  },
+  {
+   "desde_s": "~75 %",
+   "hasta_s": "",
+   "que_se_ve": "Keith con una piragua en el aparcamiento del almacén: «Keith can't swim», «RRP: don't ask»",
+   "tecnica_visual": "Remate de humor con el personaje fijo del canal"
+  }
+ ],
+ "cierre": {
+  "tipo": "remate de humor",
+  "hace_bucle": "sin dato",
+  "cta": "ninguno"
+ },
+ "color_y_luz": "Fondos de rayos azules y morados, colores planos",
+ "graficos_y_datos": "Billetes en fila en vez de barras",
+ "mecanismo_humor": "personaje tipo (Keith compra lo que no necesita) + remate visual",
+ "por_que_engancha": "Sin comentarios. 1.354 vistas con 1 suscriptor: el primer vídeo del canal; solo un dato",
+ "que_lo_hace_premium": [
+  "Las cifras son objetos con cara (monedas que lloran) y el personaje compra una piragua sin saber nadar: humor que sale del negocio"
+ ],
+ "nota_calidad_visual_1_10": "7 (por los fotogramas)",
+ "idea_para_ALIGN": "Casilla cómo gana dinero un negocio: el margen como montón que se reparte en la mesa hasta que quedan dos monedas, y el remate de humor con un cliente creado para la historia que sale con algo absurdo. ALIGN no usa objetos con cara: las monedas se apartan con la mano de Alain.",
+ "estilo_visual": "2D con personaje fijo",
+ "se_entiende_fuera": "sí"
+}

@@ -1,0 +1,65 @@
+{
+ "id": "fR5LqYRHOWk",
+ "url": "https://www.youtube.com/shorts/fR5LqYRHOWk",
+ "fuente": "claude+fotogramas",
+ "modelo": null,
+ "titulo": "Doomsday Made $1 Billion And Might Not Break Even",
+ "canal": "MoneyTalk",
+ "vistas": 81964,
+ "ratio": 41.4,
+ "duracion_s": 23,
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "tipografia": {
+  "estilo": "Palabra única blanca, mayúsculas, con sombra, centrada entre foto y gameplay",
+  "animacion": "sin dato",
+  "subtitulos": "Una palabra cada vez"
+ },
+ "formato": "split (imagen arriba + gameplay abajo)",
+ "nicho": "Dinero de cosas famosas (cine)",
+ "hook": {
+  "texto_y_visual_0_3s": "Título-frase: «Doomsday hizo 1.000 millones y puede que no recupere lo que costó»",
+  "tecnica": "Cifra gigante + «pero» que la da la vuelta",
+  "por_que_engancha": "Contradice lo obvio (1.000 M = éxito) en una frase"
+ },
+ "segundo_gancho": "El desglose del coste (hacer, marketing, distribución) y que los cines se quedan la mitad de cada entrada (descripción)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "hasta_s": "",
+   "que_se_ve": "Logo de Forbes en un marco arriba; abajo, parkour de bloques; subtítulo «BUT»",
+   "tecnica_visual": "Pantalla partida: foto arriba, gameplay abajo, una palabra gigante en medio"
+  },
+  {
+   "desde_s": "~50 %",
+   "hasta_s": "",
+   "que_se_ve": "Público en un cine riéndose; palabra «HALF»",
+   "tecnica_visual": "Foto de archivo que ilustra literalmente la palabra"
+  },
+  {
+   "desde_s": "~75 %",
+   "hasta_s": "",
+   "que_se_ve": "Fotograma de superhéroe; palabra «THEM»",
+   "tecnica_visual": "Igual"
+  }
+ ],
+ "cierre": {
+  "tipo": "dato final",
+  "hace_bucle": "sin dato",
+  "cta": "ninguno"
+ },
+ "color_y_luz": "Foto arriba sobre fondo de gameplay verde oscuro",
+ "graficos_y_datos": "Sin gráficas: la cifra va en la voz y en el título",
+ "por_que_engancha": "Comentarios: discuten la cifra («cuesta 400 M con los sueldos, necesita 500 M») y lo llaman desinformación (18 likes): el dato discutible provoca respuesta",
+ "que_lo_hace_premium": [
+  "No es premium: el canal tiene 18 de 18 ≥1.000 con mediana 30,7 mil por el molde (frase-título sorprendente de 17–26 s + fondo de gameplay), no por la imagen"
+ ],
+ "nota_calidad_visual_1_10": "4 (por la miniatura y los fotogramas)",
+ "idea_para_ALIGN": "Casillas EBITDA y P/S: «Una película hace 1.000 millones y puede perder dinero». En ALIGN, sin gameplay: Alain en la taquilla de un cine reparte la entrada de 10 $ en montones (cine, distribución, marketing) y al estudio le queda una moneda. Título = la frase entera con el «y puede perder». Cifras con fuente y fecha; el tema de la película, solo con hechos públicos.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "split",
+ "se_entiende_fuera": "sí"
+}

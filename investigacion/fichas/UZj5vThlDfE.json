@@ -1,0 +1,101 @@
+{
+ "id": "UZj5vThlDfE",
+ "url": "https://www.youtube.com/shorts/UZj5vThlDfE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "In This World, You Pay With Memories... 💔 Part 1 #shorts",
+ "canal": "What If Town",
+ "vistas": 5222,
+ "ratio": 274.8,
+ "duracion_s": 29,
+ "formato": "otro",
+ "nicho": "Narrativa especulativa / Animación 3D",
+ "hook": {
+  "texto_y_visual_0_3s": "In this world you pay for everything with memories.",
+  "tecnica": "Premisa de alto concepto + efecto visual inmediato.",
+  "por_que_engancha": "Establece una regla distópica e intrigante en 2 segundos."
+ },
+ "segundo_gancho": "La madre olvida el nombre de su hijo tras comprarle un regalo a los 14s.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Explicación del sistema de memorias como moneda con ejemplos del pueblo.",
+   "tecnica_visual": "Planos rápidos mostrando personajes pagando con frascos de luz."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 14,
+   "que_se_ve": "El hijo recibe una bici de regalo, pero la madre pierde sus recuerdos.",
+   "tecnica_visual": "Plano medio con cambio de expresión facial dramático."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 24,
+   "que_se_ve": "El hijo intenta devolver la bici y entrega sus propios recuerdos al tendero.",
+   "tecnica_visual": "Secuencia en tienda con iluminación dorada de partículas."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 29,
+   "que_se_ve": "La madre recuerda al hijo, pero el niño ya no sabe quién es ella.",
+   "tecnica_visual": "Contraplano final con zoom a la cara del niño."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 16,
+  "segundos_por_plano_medio": 1.8,
+  "comentario": "Ritmo narrativo ágil adaptado al voiceover sin pausas muertas."
+ },
+ "momento_wow": {
+  "segundo": 27,
+  "que_pasa": "Giro trágico: el hijo recupera a la madre pero olvida su identidad."
+ },
+ "cierre": {
+  "tipo": "Giro dramático",
+  "hace_bucle": false,
+  "cta": "Ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold blanca con borde negro",
+  "animacion": "Pop palabra por palabra",
+  "subtitulos": "Centrados abajo"
+ },
+ "color_y_luz": "Estética 3D estilo arcilla con iluminación cálida y orbes dorados deslumbrantes.",
+ "camara_y_transiciones": [
+  "Cortes directos al ritmo del habla",
+  "Zooms rápidos de reacción",
+  "Planos inclinados para tensión"
+ ],
+ "efectos": [
+  "Partículas de luz dorada",
+  "Lágrimas 3D",
+  "Profundidad de campo focalizada"
+ ],
+ "graficos_y_datos": "Carteles integrados en 3D con texto explicativo de costes.",
+ "sonido": {
+  "voz": "Off narrativa en inglés, clara y emotiva.",
+  "musica": "Piano emotivo in crescendo.",
+  "efectos_sonido": [
+   "Brillo mágico/cristal",
+   "Pasos y ambiente"
+  ],
+  "mezcla": "Voz prominente sobre fondo orquestal."
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D estilizada de alta calidad",
+  "Guion con arco emocional completo en 30s",
+  "Excelente diseño de iluminación y partículas"
+ ],
+ "nota_calidad_visual_1_10": 9.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Partículas flotantes estilo luz/memoria",
+   "como_hacerlo_en_codigo": "Usar Canvas API o Three.js en Remotion para animar posiciones Y/X con Math.sin y opacity variable."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el interés compuesto mostrando pequeñas monedas doradas que crecen y se multiplican en frascos 3D sobre una mesa.",
+ "mecanismo_humor": "giro",
+ "estilo_visual": "3D de estudio (historia)",
+ "se_entiende_fuera": "sí"
+}

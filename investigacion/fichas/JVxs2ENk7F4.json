@@ -1,0 +1,137 @@
+{
+ "id": "JVxs2ENk7F4",
+ "url": "https://www.youtube.com/shorts/JVxs2ENk7F4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "La herencia del abuelo Parte 1 📦 La caja que no debía abrir #Shorts",
+ "canal": "DECIDES EL FINAL",
+ "vistas": 1402,
+ "ratio": 4.9,
+ "duracion_s": 52.8,
+ "formato": "motion sin cara",
+ "nicho": "storytelling interactivo / misterio",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto superior fijo 'SU ABUELO LE DEJÓ UNA CAJA CERRADA' mientras vemos al protagonista perplejo frente a un cofre cerrado con candado.",
+  "tecnica": "Curiosity gap mediante herencia misteriosa y regla de prohibición.",
+  "por_que_engancha": "Genera intriga inmediata sobre el contenido del cofre y la condición extrema impuesta por el abuelo."
+ },
+ "segundo_gancho": "Aparición de la nota manuscrita con la regla estricta: 'Ábrela solo cuando estés en tu peor momento. Ni antes, ni por curiosidad.'",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5.2,
+   "que_se_ve": "Habitación con el protagonista frente al escritorio, un cofre con candado y un retrato de su abuelo.",
+   "tecnica_visual": "Composición teatral 2D con encuadre frontal estático y subtítulos dinámicos."
+  },
+  {
+   "desde_s": 5.2,
+   "hasta_s": 14.8,
+   "que_se_ve": "Zoom in a la nota de papel envejecido donde se escribe el texto mecanografiado/manuscrito línea a línea.",
+   "tecnica_visual": "Efecto type-writer sincrónico con la voz en off."
+  },
+  {
+   "desde_s": 14.8,
+   "hasta_s": 18.2,
+   "que_se_ve": "El personaje sale cabizbajo de una oficina sosteniendo una caja de cartón (despido laboral).",
+   "tecnica_visual": "Cambio de escenario con slide horizontal y lenguaje corporal derrotado."
+  },
+  {
+   "desde_s": 18.2,
+   "hasta_s": 21,
+   "que_se_ve": "Puerta de su apartamento con cartas de desahucio/deuda en el suelo.",
+   "tecnica_visual": "Iconografía de facturas con sellos rojos de impago."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 24.8,
+   "que_se_ve": "El joven acurrucado en el suelo mirando obsesivamente el cofre en la esquina.",
+   "tecnica_visual": "Plano general de soledad y tensión dramática."
+  },
+  {
+   "desde_s": 24.8,
+   "hasta_s": 29.3,
+   "que_se_ve": "Escena nocturna donde el personaje acerca el oído al cofre bajo un haz de luz de luna.",
+   "tecnica_visual": "Iluminación en claroscuro con máscara de luz recortada."
+  },
+  {
+   "desde_s": 29.3,
+   "hasta_s": 35.8,
+   "que_se_ve": "El cofre emite ondas sonoras concéntricas y aparecen iconos animados de monedas de oro y una cadena metálica.",
+   "tecnica_visual": "Motion graphics de visualización de sonido y pensamientos hipotéticos con rebote."
+  },
+  {
+   "desde_s": 35.8,
+   "hasta_s": 52.8,
+   "que_se_ve": "El protagonista con un martillo en mano indeciso; aparecen dos botones estilo interfaz de encuesta: 'A) Abrirla ahora' vs 'B) Guardarla para un momento peor'.",
+   "tecnica_visual": "UI interactiva de gamificación con llamada a comentarios."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 6.6,
+  "comentario": "Ritmo narrativo pausado pero con escalada continua de tensión dramática, diseñado para desembocar en una bifurcación interactiva."
+ },
+ "momento_wow": {
+  "segundo": 29.8,
+  "que_pasa": "El cofre tiembla y emite ondas visuales con iconos flotantes de monedas y cadenas, transformando una historia estática en una experiencia sensorial con intriga física."
+ },
+ "cierre": {
+  "tipo": "cliffhanger con llamada a la acción de decisión (Choose-Your-Own-Adventure)",
+  "hace_bucle": false,
+  "cta": "Comenta A o B; la opción más votada continúa en la parte dos."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica ultra-bold con remate redondeado y borde negro grueso.",
+  "animacion": "Aparición palabra por palabra con cajas de color destacadas (amarillo, rojo, cian).",
+  "subtitulos": "Subtítulos sincronizados estilo karaoke con pop-in y bounding box."
+ },
+ "color_y_luz": "Paleta cálida inicial que vira a tonos oscuros y fríos en la noche, con sombras marcadas y acentos de color saturados para elementos interactivos (verde y magenta).",
+ "camara_y_transiciones": [
+  "Cortes directos limpios entre escenas",
+  "Zoom progresivo hacia el papel de la nota",
+  "Transición de máscara de viñeta para volver a la habitación",
+  "Split vertical sutil de color de fondo en la fase final de decisión"
+ ],
+ "efectos": [
+  "Ondas concéntricas de pulso sonoro",
+  "Partículas flotantes de monedas",
+  "Efecto de escritura progresiva de texto",
+  "Haz de luz nocturno con máscara de recorte"
+ ],
+ "graficos_y_datos": "Botones de encuesta con insignias circulares 'A' y 'B', barras de gradiente horizontales y borde redondeado estilo interfaz de videojuego.",
+ "sonido": {
+  "voz": "Voz femenina neutra, expresiva y dramática tipo narradora de audiolibro.",
+  "musica": "Banda sonora de misterio y suspense con cuerdas lentas y notas de piano tensas.",
+  "efectos_sonido": [
+   "Tictac / escritura",
+   "Sonido de monedas tintineando",
+   "Traqueteo de cadenas de metal",
+   "Whoosh de aparición de interfaz"
+  ],
+  "mezcla": "Voz prominente al frente con compresión suave; efectos de sonido sincronizados al milisegundo con las apariciones visuales."
+ },
+ "que_lo_hace_premium": [
+  "Narrativa estructurada alrededor de un dilema moral que dispara el engagement y los comentarios.",
+  "Animación consistente de personajes con expresiones faciales claras (tristeza, sorpresa, duda).",
+  "Integración perfecta entre diseño de interfaz estilo videojuego y narrativa animada."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Botones interactivos de votación A/B tipo quiz",
+   "como_hacerlo_en_codigo": "Crear un componente con dos `<div style={{ transform: `scale(${spring({ frame, fps, config: { damping: 12 } })})` }}>` que entran escalonados usando `delayRender` o `frame - delay`. Añadir badges circulares 'A' y 'B' con Tailwind flex layout."
+  },
+  {
+   "tecnica": "Ondas de sonido saliendo de un objeto",
+   "como_hacerlo_en_codigo": "Usar un bucle de 3 anillos `<circle>` SVG con `stroke`, animando `r` de 20 a 80 mediante `interpolate(frame % 30, [0, 30], [20, 80])` y `opacity` de 1 a 0 en el mismo ciclo."
+  },
+  {
+   "tecnica": "Texto manuscrito/tipeado sincrónico",
+   "como_hacerlo_en_codigo": "Calcular `fullText.slice(0, Math.floor(interpolate(frame, [startFrame, endFrame], [0, fullText.length])))` para revelar caracteres progresivamente al compás del audio."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de dilema interactivo a finanzas: 'Recibes una herencia de 10.000€ y una regla: no gastarla hasta una crisis. ¿A) Amortizas hipoteca ahora o B) La inviertes en un fondo indexado de emergencia? Comenta A o B y vemos qué pasa con los números en la parte 2'.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "2D + botones rpg A/B",
+ "se_entiende_fuera": "sí"
+}

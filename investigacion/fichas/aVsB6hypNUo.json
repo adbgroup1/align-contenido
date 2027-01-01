@@ -1,0 +1,63 @@
+{
+ "id": "aVsB6hypNUo",
+ "url": "https://www.youtube.com/shorts/aVsB6hypNUo",
+ "fuente": "claude+fotogramas",
+ "modelo": null,
+ "titulo": "Meta Burned $83 Billion #shorts",
+ "canal": "FaultLine",
+ "vistas": 1875,
+ "ratio": 170.5,
+ "duracion_s": 29,
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "tipografia": {
+  "estilo": "Blanca y amarilla, mayúsculas",
+  "animacion": "sin dato",
+  "subtitulos": "Mitad inferior"
+ },
+ "formato": "documental de recortes con cara de famoso",
+ "nicho": "Analizar una empresa",
+ "hook": {
+  "texto_y_visual_0_3s": "«Meta quemó 83.000 millones» con el fundador a cámara",
+  "tecnica": "Verbo violento + cifra gigante",
+  "por_que_engancha": "El dinero que se pierde engancha más que el que se gana"
+ },
+ "segundo_gancho": "El avatar del metaverso («roasted Eiffel Tower»): el ridículo de en qué se gastó",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "hasta_s": "",
+   "que_se_ve": "El fundador a cámara; «FAKE PLAYTIME»",
+   "tecnica_visual": "Archivo + subtítulo con palabra en amarillo"
+  },
+  {
+   "desde_s": "~50 %",
+   "hasta_s": "",
+   "que_se_ve": "Avatar 3D con gafas",
+   "tecnica_visual": "Corte al objeto del ridículo"
+  },
+  {
+   "desde_s": "~75 %",
+   "hasta_s": "",
+   "que_se_ve": "«WATCH THE FULL»: manda al documental largo",
+   "tecnica_visual": "CTA"
+  }
+ ],
+ "cierre": {
+  "tipo": "CTA al vídeo largo",
+  "hace_bucle": false,
+  "cta": "Ver el documental completo"
+ },
+ "color_y_luz": "Archivo",
+ "graficos_y_datos": "sin dato",
+ "por_que_engancha": "Sin comentarios. Canal 1 de 5 ≥1.000: un solo pico, no suelo. Usa la imagen de un famoso (prohibido en ALIGN)",
+ "que_lo_hace_premium": [],
+ "nota_calidad_visual_1_10": "4 (por los fotogramas)",
+ "idea_para_ALIGN": "Contraejemplo útil: la cifra de pérdida de un famoso sin que tú elijas da picos, no suelo (como Billionaire Study Club). Para ALIGN, solo si el que mira decide: «Te dan 83.000 millones para apostar a una idea. ¿Cuál?».",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "documental de archivo",
+ "se_entiende_fuera": "sí"
+}

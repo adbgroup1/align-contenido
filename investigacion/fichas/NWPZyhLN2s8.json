@@ -1,0 +1,119 @@
+{
+ "id": "NWPZyhLN2s8",
+ "url": "https://www.youtube.com/shorts/NWPZyhLN2s8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "$900 Landed in His Account. Would you Send It Back? | Part 1 (One)",
+ "canal": "Dime's Dilemma",
+ "vistas": 687,
+ "ratio": 343.5,
+ "duracion_s": 51,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Dilemas morales",
+ "hook": {
+  "texto_y_visual_0_3s": "Título 'FREE MONEY' con personaje sosteniendo móvil y mostrando saldo actual de $40 para toda la semana.",
+  "tecnica": "Planteamiento de tensión económica inmediata + promesa de dinero gratis.",
+  "por_que_engancha": "Conecta con la empatía del espectador respecto a la escasez de dinero justo antes de lanzar un evento disruptivo."
+ },
+ "segundo_gancho": "Aparece una notificación bancaria simulando una transferencia entrante misteriosa de $900.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Personaje en su habitación con el móvil mostrando un saldo crítico de $40.00.",
+   "tecnica_visual": "UI flotante en tarjeta negra con bordes redondeados y texto dinámico."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 17,
+   "que_se_ve": "Notificación emergente tipo iOS/Banking alert de $900.00 de remitente desconocido. El saldo sube a $940.00.",
+   "tecnica_visual": "Popup animado con escala suave, cambio numérico de saldo."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 27,
+   "que_se_ve": "Indicador de paso del tiempo (+1 HOUR, +2 HOURS), el fondo cambia a noche y salen bocadillos de pensamiento.",
+   "tecnica_visual": "Transición de iluminación diurna a nocturna + speech bubbles emergentes."
+  },
+  {
+   "desde_s": 28,
+   "hasta_s": 37,
+   "que_se_ve": "Personaje en la tienda de zapatillas 'KICKS'. Tarjeta de pago aprobada por $100.",
+   "tecnica_visual": "Cambio completo de escenario, popup de compra aprobada en verde."
+  },
+  {
+   "desde_s": 38,
+   "hasta_s": 46,
+   "que_se_ve": "De vuelta a casa, entra llamada de 'UNKNOWN NUMBER' con transcripción de voz trágica.",
+   "tecnica_visual": "Overlay de llamada entrante con botones interactivos y cuadro de subtítulo dramático."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 51,
+   "que_se_ve": "Pantalla final con la pregunta 'Would you send it back?' y botón para Ver Parte 2.",
+   "tecnica_visual": "Fondo oscurecido (dimmer), caja de CTA centrada en amarillo resplandeciente."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4.25,
+  "comentario": "Ritmo fluido apoyado en el storytelling continuo. Los cambios de estado UI mantienen la atención sin saturar."
+ },
+ "momento_wow": {
+  "segundo": 41,
+  "que_pasa": "El giro dramático en la llamada: 'Please... that was my mother's hospital money', cambiando completamente el tono del vídeo."
+ },
+ "cierre": {
+  "tipo": "Dilema moral / Cliffhanger",
+  "hace_bucle": false,
+  "cta": "Pregunta de interacción ('¿Lo devolverías?') + Redirección a Parte 2"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa tipo 'Impact' / 'Montserrat ExtraBold' en mayúsculas.",
+  "animacion": "Pop-in palabra por palabra con resaltado de color amarillo en palabras clave.",
+  "subtitulos": "Ubicados en la parte inferior sobre barra amarilla o directa sobre fondo."
+ },
+ "color_y_luz": "Paleta saturada y limpia estilo cómic/2D. Uso estratégico de contrastes (verde para dinero/aprobado, rojo para alerta/gastos, amarillo para hooks).",
+ "camara_y_transiciones": [
+  "Zoom sutil a la pantalla del móvil al recibir notificaciones",
+  "Fade suave para el cambio día/noche en la habitación",
+  "Corte directo al cambiar de locación (habitación a tienda de zapatillas)"
+ ],
+ "efectos": [
+  "Notificaciones UI de sistema operativo flotante",
+  "Partículas flotantes de polvo/luz en el ambiente",
+  "Bocadillos de cómic animados para pensamientos"
+ ],
+ "graficos_y_datos": "Tarjetas financieras estilizadas mostrando 'Current Balance', notificaciones de transferencias y comprobante de pago aprobado.",
+ "sonido": {
+  "voz": "Voz narrativa en inglés masculina, clara, ritmo medio tipo locutor de historias/storytelling.",
+  "musica": "Música de fondo sintética tipo lo-fi/suspense suave que incrementa la intriga.",
+  "efectos_sonido": [
+   "Ding de notificación bancaria",
+   "Sonido de paso del tiempo / reloj",
+   "Vibración de teléfono",
+   "Tono de llamada entrante"
+  ],
+  "mezcla": "Voz limpia y destacada en primer plano, efectos de sonido sincronizados con cada elemento gráfico."
+ },
+ "que_lo_hace_premium": [
+  "Estética de ilustración 2D coherente y limpia",
+  "Diseño de interfaz de usuario (UI) pulido y perfectamente integrado en la historia",
+  "Narrativa de dilema moral altamente enganchante para comentarios"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Notificación flotante emergente con spring animation",
+   "como_hacerlo_en_codigo": "Utilizar `spring()` de Remotion con `useCurrentFrame()` y `useVideoConfig()`. Aplicar `transform: scale(springVal)` e `interpolate()` en la opacidad para el efecto pop-in suave del banner de notificación."
+  },
+  {
+   "tecnica": "Contador de balance financiero animado ($40 -> $940)",
+   "como_hacerlo_en_codigo": "Crear un componente que use `interpolate(frame, [startFrame, endFrame], [40, 940])` con `extrapolateRight: 'clamp'`, formateando el número resultante con `Math.floor(value).toFixed(2)`."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en código con dilema financiero real: 'Recibes una transferencia por error de $5,000 en tu App bancaria... ¿Te lo quedas, lo inviertes en CETES durante 30 días para ganar intereses antes de devolverlo, o lo reportas de inmediato?'. Usar componentes UI animados idénticos a las apps bancarias de México/LATAM.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "2D + banco (notificación)",
+ "se_entiende_fuera": "sí"
+}

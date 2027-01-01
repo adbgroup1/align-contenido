@@ -1,0 +1,108 @@
+{
+ "id": "_qKx2sJNtKk",
+ "url": "https://www.youtube.com/shorts/_qKx2sJNtKk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "3,000 Home Depot Cart Pushers Became Millionaires",
+ "canal": "MoneyTalk",
+ "vistas": 26574,
+ "ratio": 13.4,
+ "duracion_s": 18,
+ "formato": "otro",
+ "nicho": "Finanzas personales e historias de éxito empresarial",
+ "hook": {
+  "texto_y_visual_0_3s": "Imagen de empleada empujando carros en Home Depot con texto gigante: 'ABOUT 3,000 PEOPLE STARTED PUSHING CARTS... ARE NOW MULTI-MILLIONAIRES'. Fondo de parkour de Minecraft.",
+  "tecnica": "Doble estímulo visual (gameplay de Minecraft + marco con imágenes históricas) combinado con una afirmación contraintuitiva y altamente atractiva.",
+  "por_que_engancha": "Genera curiosidad inmediata al revelar cómo trabajadores de nivel inicial con salarios modestos se convirtieron en millonarios sin necesidad de ir a la universidad."
+ },
+ "segundo_gancho": "Explicar que no fueron a la universidad y que los fundadores prefirieron darles opciones de acciones en lugar de quedárselas ellos mismos.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Empleada empujando carritos en Home Depot, fachada de tienda Home Depot y mansión con piscina de lujo.",
+   "tecnica_visual": "Marco flotante superior sobre gameplay de Minecraft, transición rápida de imágenes ilustrativas."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Entrevista a uno de los fundadores (Bernie Marcus), estudiantes lanzando birretes de graduación y empleado sonriente de Home Depot.",
+   "tecnica_visual": "Cortes de imagen dinámicos sincronizados palabra por palabra con el texto."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 11,
+   "que_se_ve": "Foto histórica de los fundadores, edificio corporativo 'Store Support Center' y grupo de empleados con chalecos naranjas.",
+   "tecnica_visual": "Superposición de imágenes con bordes definidos sobre fondo 3D en movimiento."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 14,
+   "que_se_ve": "Empleado en parking de Home Depot, abanico de billetes de 100 dólares y escena en bolsa de valores de 1981.",
+   "tecnica_visual": "Aparición de cifra '$1,000' en texto grande con gráficos de dinero."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 18,
+   "que_se_ve": "Pila gigantesca de fajos de billetes de dólar y texto resumiendo la cifra final.",
+   "tecnica_visual": "Climax visual con montones de dinero para maximizar el impacto numérico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 1.5,
+  "comentario": "Ultra rápido. Cada 1-1.5 segundos cambia la imagen del marco superior mientras el fondo de Minecraft mantiene la estimulación motora constante."
+ },
+ "momento_wow": {
+  "segundo": 15,
+  "que_pasa": "Se revela que $1,000 invertidos en la IPO de 1981 valdrían más de $9 millones hoy en día, acompañado de una foto impactante de fajos de billetes."
+ },
+ "cierre": {
+  "tipo": "Cierre con dato cuantitativo de alto impacto",
+  "hace_bucle": true,
+  "cta": "Sin CTA explícito (enfocado en retención total y compartidos por valor del dato)."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra gruesa tipo Impact/Montserrat Black, color blanco con borde/sombra negra gruesa.",
+  "animacion": "Aparición palabra por palabra (pop-in de 1-2 palabras por frame de texto).",
+  "subtitulos": "Ubicados justo debajo del marco de imagen, centrados horizontalmente en pantalla."
+ },
+ "color_y_luz": "Colores saturados en la ventana superior (naranja característico de Home Depot) en contraste con el tono verde/gris uniforme del mapa de Minecraft de fondo.",
+ "camara_y_transiciones": [
+  "Cámara en primera persona de Minecraft en avance continuo hacia abajo/frente",
+  "Transición por corte limpio (hard cut) en la ventana superior de imágenes"
+ ],
+ "efectos": [
+  "Marco de video flotante simulando una pantalla fija en el mundo de juego",
+  "Texto con trazo exterior (stroke) negro para máximo contraste"
+ ],
+ "graficos_y_datos": "Cifras clave destacadas en pantalla: '$1,000', '1981', 'OVER $9 MILLION TODAY'.",
+ "sonido": {
+  "voz": "Voz masculina profesional en inglés, locución rápida, clara y con tono de curiosidad/storytelling informativo.",
+  "musica": "Base hip-hop/lo-fi de bajo volumen que marca el tempo de la locución.",
+  "efectos_sonido": [
+   "Efectos de pisadas y saltos de Minecraft sincronizados con la jugabilidad"
+  ],
+  "mezcla": "Voz principal en primer plano dominante, sonido del juego a volumen medio-bajo y música de fondo suave."
+ },
+ "que_lo_hace_premium": [
+  "Uso del patrón de estimulación dual (focalización narrativa + estímulo sensorial de Minecraft).",
+  "Curaduría excelente de fotos históricas reales que aportan credibilidad a la historia.",
+  "Pacing perfecto entre voz, texto de 1-2 palabras e imágenes contextuales."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Marco superior con imágenes cambiantes sincronizadas con audio",
+   "como_hacerlo_en_codigo": "Utilizar un componente <Img /> cuya propiedad 'src' cambie según el 'frame' actual obtenido con useCurrentFrame(), mappeado a una estructura de datos de marcas de tiempo."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos de 1 a 2 palabras sincronizados",
+   "como_hacerlo_en_codigo": "Importar archivo SRT/JSON de transcripción y renderizar un componente <Text> usando interpolate/spring para escalar levemente la palabra activa en el frame exacto."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de 'Historia de éxito de empleados + prueba social' para explicar planes de compensación en acciones (ESOP/RSUs) o interés compuesto en empresas conocidas como Amazon o Microsoft.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "split (fotos arriba + gameplay abajo)",
+ "se_entiende_fuera": "sí"
+}

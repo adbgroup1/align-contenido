@@ -1,0 +1,145 @@
+{
+ "id": "_Epev7SIPLc",
+ "url": "https://www.youtube.com/shorts/_Epev7SIPLc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Heredas 100 vacas… pero la herencia tiene trampa 🐄 ¿A o B? Parte 1 #shorts",
+ "canal": "Mapa de lo Increíble",
+ "vistas": 1827,
+ "ratio": 0.5,
+ "duracion_s": 49.33,
+ "formato": "motion sin cara",
+ "nicho": "Storytelling interactivo / Gamificación y toma de decisiones (aplicable a gestión de recursos/finanzas)",
+ "hook": {
+  "texto_y_visual_0_3s": "Visual: Una reja de campo de madera se abre hacia un valle con un rebaño de vacas al atardecer. Texto: 'Acabas de heredar una ganadería con cien vacas...'",
+  "tecnica": "Segunda persona interactiva ('elige tu propia aventura') + apertura física de portal hacia un mundo virtual 3D estilizado.",
+  "por_que_engancha": "Transfiere el protagonismo absoluto al usuario de inmediato ('Acabas de heredar... y lo que pase lo decides tú'), activando el sentido de propiedad y juego de simulación."
+ },
+ "segundo_gancho": "A los 5-8 segundos cae una lluvia masiva de monedas de oro con una llave dorada, seguida inmediatamente por el giro de guión: 'pero esta herencia tiene trampa'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4.5,
+   "que_se_ve": "Apertura de tranquera hacia la pradera con vacas en estilo low-poly 3D.",
+   "tecnica_visual": "Camera push in, rotación de modelos 3D y banner estilo 'PARTE 1'."
+  },
+  {
+   "desde_s": 4.5,
+   "hasta_s": 8.5,
+   "que_se_ve": "Llave dorada flotando y lluvia de monedas sobre el ganado con sonido de tragaperras.",
+   "tecnica_visual": "Partículas generativas de monedas con efecto pop y resplandor dorado."
+  },
+  {
+   "desde_s": 8.5,
+   "hasta_s": 16.5,
+   "que_se_ve": "Vaca bebiendo de un bebedero metálico (50 litros) y luego multiplicación isométrica de vacas y 30 tinas de agua.",
+   "tecnica_visual": "Zoom out progresivo, clonación de assets en grid y badge con contador dinámico."
+  },
+  {
+   "desde_s": 16.5,
+   "hasta_s": 20.5,
+   "que_se_ve": "Montaña gigante de pasto (5 toneladas) siendo consumida por las vacas.",
+   "tecnica_visual": "Escalado de modelo 3D y badge destacado con número clave."
+  },
+  {
+   "desde_s": 20.5,
+   "hasta_s": 26,
+   "que_se_ve": "Vaca con ternero dentro de un reloj circular anual con las iniciales de los meses.",
+   "tecnica_visual": "Infografía circular HUD animada con sectores de color y etiquetas temporales."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 32.5,
+   "que_se_ve": "El prado verde se marchita y se convierte en tierra árida agrietada; nubes oscuras de sequía.",
+   "tecnica_visual": "Transición de shader/textura de color de verde a ocre seco, aparición de grietas y nubes volumétricas."
+  },
+  {
+   "desde_s": 32.5,
+   "hasta_s": 37.5,
+   "que_se_ve": "Opción A: Un camión de transporte ganadero cargando vacas a cambio de monedas y fardos de heno.",
+   "tecnica_visual": "Presentación de opción con letra 'A' grande estilo videojuego y animación de carga."
+  },
+  {
+   "desde_s": 37.5,
+   "hasta_s": 43.5,
+   "que_se_ve": "Opción B: Noche fría, las vacas suben por una carretera de montaña empinada con ojos misteriosos en la niebla.",
+   "tecnica_visual": "Cambio drástico de paleta a noche azulada, niebla animada y siluetas con iluminación puntual."
+  },
+  {
+   "desde_s": 43.5,
+   "hasta_s": 49.33,
+   "que_se_ve": "Pantalla dividida (Split screen) vertical con Opción A a la izquierda y Opción B a la derecha, con el cartel 'PARTE 2'.",
+   "tecnica_visual": "Split screen animado con llamada a la acción en comentarios para decidir la secuela."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 6.16,
+  "comentario": "Ritmo medido de exposición matemática/económica donde cada escena plantea una métrica clave (agua, comida, reproducción, riesgo climático) antes de plantear el dilema bifurcado."
+ },
+ "momento_wow": {
+  "segundo": 27.5,
+  "que_pasa": "La pradera fértil se seca en tiempo real convirtiéndose en un suelo agrietado y desolado con nubes grises amenazantes, cambiando radicalmente la atmósfera del video."
+ },
+ "cierre": {
+  "tipo": "Call to action interactivo bifurcado (Cliffhanger / Gamificación)",
+  "hace_bucle": false,
+  "cta": "Comenta A o B, y lo que gane es lo que pasa en la parte dos."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa (tipo Montserrat o Poppins Bold), limpia y legible con badges oscuros tipo píldora.",
+  "animacion": "Palabra por palabra sincronizada con la voz, resaltando la palabra activa en blanco brillante.",
+  "subtitulos": "Centrados verticalmente en la parte superior-media para no tapar los modelos 3D ni los botones de interfaz de TikTok/Shorts."
+ },
+ "color_y_luz": "Contraste narrativo: inicia con un atardecer cálido y dorado (esperanza, riqueza), vira a marrones secos y desaturados (crisis), y termina dividiendo tonos cálidos rústicos (Opción A) frente a azul oscuro nocturno de misterio (Opción B).",
+ "camara_y_transiciones": [
+  "Travelling frontal atravesando la tranquera",
+  "Zoom out cenital/isométrico para mostrar la escala masiva del rebaño",
+  "Transición continua en el mismo espacio 3D mediante paneos y cambios de entorno",
+  "Wipe vertical dinámico para formar la pantalla dividida (split screen)"
+ ],
+ "efectos": [
+  "Partículas de lluvia de monedas",
+  "Shaders de cambio de vegetación a terreno seco",
+  "Niebla volumétrica 2D/3D con resplandor en la noche",
+  "Gráficos circulares de calendario sectorizado tipo HUD"
+ ],
+ "graficos_y_datos": "Métricas cuantitativas mostradas en píldoras flotantes con cifras clave ('50 litros', '5.000 litros', '30 tinas', '5 toneladas', '9 meses', '20 días'). Facilitan la comprensión visual de problemas de flujo de caja y consumo de recursos.",
+ "sonido": {
+  "voz": "Locución masculina neutra en español latino, clara, profesional, tono narrador de documental/videojuego de estrategia.",
+  "musica": "Fondo sutil atmosférico con tensión progresiva cuando llega la sequía.",
+  "efectos_sonido": [
+   "Chirrido de reja de madera abriéndose",
+   "Sonido de monedas cayendo (estilo jackpot/slot)",
+   "Trago de agua y chapoteo",
+   "Viento seco soplando durante la sequía",
+   "Bocina de camión en la Opción A",
+   "Aullido/viento nocturno en la Opción B"
+  ],
+  "mezcla": "Voz en primer plano con compresión limpia; SFX actúan de anclaje para cada cifra visual."
+ },
+ "que_lo_hace_premium": [
+  "Estética 3D low-poly minimalista pero perfectamente coherente en iluminación y modelado.",
+  "Traducción impecable de datos numéricos a representaciones físicas concretas (ej. no solo decir 5000 litros, sino mostrar 30 bañeras).",
+  "Uso magistral del split screen interactivo para disparar el ratio de comentarios/engagement."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Píldoras flotantes con interpolación de números (Counter badge)",
+   "como_hacerlo_en_codigo": "Crear un componente con contenedor redondeado ('rounded-full bg-slate-900/80'). Usar 'interpolate(frame, [start, end], [0, targetValue])' junto con 'Math.round()' para el conteo progresivo, y 'spring({ frame, fps })' en 'transform: scale()' para la entrada elástica."
+  },
+  {
+   "tecnica": "Calendario HUD Circular de Gestión de Ciclos",
+   "como_hacerlo_en_codigo": "Dibujar un SVG con 'circle' y 'strokeDasharray' / 'strokeDashoffset' gobernado por 'interpolate()'. Posicionar textos con las letras de los meses en circunferencia usando trigonometría (Math.cos/Math.sin). Interpolar el color del trazo con el paso del tiempo."
+  },
+  {
+   "tecnica": "Split-screen dinámico de decisión interactiva (Opción A vs Opción B)",
+   "como_hacerlo_en_codigo": "Usar un layout flex/grid con dos contenedores absolutos recortados con 'clipPath: polygon()'. El divisor central puede animarse con una línea brillante cuya posición X se controla mediante 'spring()'. Colocar 'AbsoluteFill' para cada escena independiente en cada mitad."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este dilema a finanzas personales: 'Acabas de heredar 50.000€ pero tienes una deuda de 30.000€ al 8% de interés'. Mostrar dos opciones interactivas: Opción A (Pagar toda la deuda y quedar en paz pero sin liquidez) vs Opción B (Invertir todo en un fondo indexado y pagar las cuotas mensuales). Llamar al usuario a votar en comentarios cuál estrategia seguiría.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "documental 3D low-poly + split A/B",
+ "se_entiende_fuera": "sí"
+}

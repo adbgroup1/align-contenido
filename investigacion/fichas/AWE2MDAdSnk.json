@@ -1,0 +1,135 @@
+{
+ "id": "AWE2MDAdSnk",
+ "url": "https://www.youtube.com/shorts/AWE2MDAdSnk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "Why McDonald's Said NO to $20 Billion #shorts",
+ "canal": "Profit Trail",
+ "vistas": 2570,
+ "ratio": 1285,
+ "duracion_s": 31,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas e Historias de Negocios",
+ "hook": {
+  "texto_y_visual_0_3s": "Edificio de Wall Street con texto '$20 BILLION' seguido de fajos de dólares cayendo",
+  "tecnica": "Cifra millonaria impactante combinada con estímulo visual de dinero en movimiento y corte rápido",
+  "por_que_engancha": "Activa la curiosidad inmediata al contrastar una suma astronómica de dinero con un gigante popular como McDonald's."
+ },
+ "segundo_gancho": "La narrativa del rechazo ('McDonald's said no') y la propuesta audaz del fondo inversor Glenview Capital.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Edificio de la Bolsa de Nueva York y manos manejando/contando bolsas con billetes de dólar.",
+   "tecnica_visual": "Texto gigante superpuesto con sombras marcadas y b-roll de alto impacto visual."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 5,
+   "que_se_ve": "Vista aérea del icónico letrero amarillo de McDonald's junto a la carretera.",
+   "tecnica_visual": "Plano aéreo en movimiento con superposición de texto en amarillo corporativo."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 10,
+   "que_se_ve": "Planos urbanos de edificios financieros y rascacielos de Nueva York.",
+   "tecnica_visual": "Movimiento de cámara tilt-up hacia rascacielos para transmitir escala y poder corporativo."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 13,
+   "que_se_ve": "Plano aéreo de un restaurante McDonald's y maletín lleno de dinero recibiendo fajos.",
+   "tecnica_visual": "Corte de montaje temático (bienes raíces + flujo de caja)."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 17,
+   "que_se_ve": "Empresario en oficina tirando documentos al suelo en señal de rechazo.",
+   "tecnica_visual": "B-roll actuado para dramatizar la decisión de evaluar el riesgo."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 21,
+   "que_se_ve": "Vista cenital de una intersección con gran tráfico vehicular.",
+   "tecnica_visual": "Vista de pájaro acelerada para representar el concepto de 'terrenos e infraestructura'."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 24,
+   "que_se_ve": "Manos contando billetes y cartel rojo de 'FOR SALE' (En venta).",
+   "tecnica_visual": "Imágenes simbólicas de control inmobiliario y cobranza de alquileres."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 27,
+   "que_se_ve": "Carne de hamburguesa cocinándose a fuego abierto en parrilla.",
+   "tecnica_visual": "Detalle en primer plano con fuego real para contrastar la idea de 'no venden hamburguesas'."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 31,
+   "que_se_ve": "Vista nocturna de un carril AutoMac y animación final con los arcos dorados del logo.",
+   "tecnica_visual": "Outro gráfica animada vectorizada con call-to-action en la parte inferior."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 11,
+  "segundos_por_plano_medio": 2.8,
+  "comentario": "Ritmo constante e inquisitivo que mantiene el dinamismo mediante el cambio de b-roll cada 2.5 a 3 segundos emparejado exactamente con la voz."
+ },
+ "momento_wow": {
+  "segundo": 24,
+  "que_pasa": "Giro conceptual: se muestra la hamburguesa en llamas mientras el locutor revela que el verdadero negocio de McDonald's no son las hamburguesas sino los bienes raíces."
+ },
+ "cierre": {
+  "tipo": "Revelación conceptual + CTA textual",
+  "hace_bucle": false,
+  "cta": "SUBSCRIBE: A NEW STORY EVERY WEEK"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif extra bold condensada (estilo Impact/Montserrat Black), en mayúsculas.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz en off.",
+  "subtitulos": "Texto blanco y amarillo en cajas negras o con trazo negro pronunciado para máxima legibilidad."
+ },
+ "color_y_luz": "Paleta dominada por amarillos corporativos de McDonald's, tonos oscuros de Wall Street y el verde/verde-dólar del dinero.",
+ "camara_y_transiciones": [
+  "Cortes directos al pulso del audio",
+  "Zooms digitales progresivos en tomas estáticas",
+  "Tilt-up cinemático en rascacielos"
+ ],
+ "efectos": [
+  "Resaltado de palabras clave en cajas de color",
+  "Superposición de dinero en movimiento",
+  "Gráficos vectoriales animados al final"
+ ],
+ "graficos_y_datos": "Cajas de texto estilo banner superior con rótulos contextuales ('SPLIT OFF THE LAND', 'TOO RISKY', 'NOT BURGERS').",
+ "sonido": {
+  "voz": "Masculina en inglés, grave, confiada y con ritmo narrativo de documental/negocios.",
+  "musica": "Pista instrumental electrónica/dramática de fondo a bajo volumen para mantener el suspenso.",
+  "efectos_sonido": [
+   "Swoosh suave en transiciones",
+   "Pop al aparecer textos destacados"
+  ],
+  "mezcla": "Voz principal en primer plano limpio (primer plano 0dB), música atenuada a -18dB."
+ },
+ "que_lo_hace_premium": [
+  "B-roll cinemático de alta resolución combinado con una narrativa estructurada en giro dramático.",
+  "Jerarquía tipográfica impecable con colores corporativos consistentes.",
+  "Edición precisa que une metáforas visuales (dinero, fuego, cruces de calles) con la locución."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos sincronizados palabra por palabra con destaque de color amarillo",
+   "como_hacerlo_en_codigo": "Usar `@remotion/captions` o un array de tokens con timestamps (start/end). Con `useCurrentFrame()`, mapear cada palabra y aplicar un condicional `color: isCurrent ? '#FFCC00' : '#FFFFFF'` junto con una animación de escala `interpolate(frame, [start, start + 3], [0.9, 1], { extrapolateRight: 'clamp' })`."
+  },
+  {
+   "tecnica": "Banner de encabezado con estilo tarjeta/caja",
+   "como_hacerlo_en_codigo": "Crear un componente `<AbsoluteFill>` posicionado en la parte superior con `backgroundColor: '#FFCC00'`, `borderRadius`, y texto en color negro en mayúsculas, cuya visibilidad responda al frame exacto del capítulo."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una plantilla de historias de empresas donde el encabezado superior defina el 'dilema financiero' y los subtítulos inferiores narren la solución paradójica del modelo de negocio.",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "documental de archivo",
+ "se_entiende_fuera": "sí"
+}

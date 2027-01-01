@@ -1,0 +1,65 @@
+{
+ "id": "W9tYd6R0nyU",
+ "url": "https://www.youtube.com/shorts/W9tYd6R0nyU",
+ "fuente": "claude+fotogramas",
+ "modelo": null,
+ "titulo": "Why Billionaires Rent Houses ? #shorts",
+ "canal": "Money Orbit",
+ "vistas": 1467,
+ "ratio": 20.6,
+ "duracion_s": 62,
+ "ritmo": "sin dato",
+ "momento_wow": "sin dato",
+ "sonido": "sin dato",
+ "camara_y_transiciones": [],
+ "efectos": [],
+ "tipografia": {
+  "estilo": "Verde con borde blanco, muy gruesa",
+  "animacion": "sin dato",
+  "subtitulos": "Rótulos en mitad de pantalla"
+ },
+ "formato": "explicación animada 2D",
+ "nicho": "Vivienda / patrimonio",
+ "hook": {
+  "texto_y_visual_0_3s": "«¿Por qué los millonarios alquilan casa?» sobre dibujo plano",
+  "tecnica": "Pregunta «por qué los ricos hacen X» que contradice lo que te enseñaron",
+  "por_que_engancha": "Choca con «alquilar es tirar el dinero»"
+ },
+ "segundo_gancho": "El coste de oportunidad: el dinero de la entrada trabajando en otra cosa (rueda que abre una tubería de monedas «Vic's $1M»)",
+ "escenas": [
+  {
+   "desde_s": "~25 %",
+   "hasta_s": "",
+   "que_se_ve": "Una mano gira una válvula roja y las monedas corren por una tubería; «TO WORK», «VIC'S $1M»",
+   "tecnica_visual": "Metáfora mecánica: el dinero como agua que se abre o se cierra"
+  },
+  {
+   "desde_s": "~50 %",
+   "hasta_s": "",
+   "que_se_ve": "Un señor mayor le da las llaves de una casa a una mujer joven",
+   "tecnica_visual": "Dibujo plano de personajes"
+  },
+  {
+   "desde_s": "~75 %",
+   "hasta_s": "",
+   "que_se_ve": "Casa con cartel «MORTGAGE PAID OFF» y una anciana regando",
+   "tecnica_visual": "El final de la otra vida"
+  }
+ ],
+ "cierre": {
+  "tipo": "sin dato",
+  "hace_bucle": "sin dato",
+  "cta": "Suscríbete (descripción)"
+ },
+ "color_y_luz": "Plano, colores saturados, fondo azul",
+ "graficos_y_datos": "Etiquetas con cifras sobre objetos",
+ "por_que_engancha": "Sin comentarios. El canal hace 17 de 20 ≥1.000 con el mismo molde «Why billionaires…?» / «Why you're still…» (58–83 s): una pregunta sobre lo que hacen los ricos que te deja mal a ti",
+ "que_lo_hace_premium": [
+  "La válvula: una metáfora física que se entiende sin palabras"
+ ],
+ "nota_calidad_visual_1_10": "6 (por los fotogramas)",
+ "idea_para_ALIGN": "Casilla vivienda: básico «¿Por qué hay gente con dinero que alquila?» con dos vecinos del mismo edificio (uno compró, otro alquiló e invirtió la entrada) y una válvula de monedas en la mesa de Alain. Elegir antes de ver quién va ganando (mecanismo de dos personas, dos finales).",
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "documental 2D",
+ "se_entiende_fuera": "sí"
+}

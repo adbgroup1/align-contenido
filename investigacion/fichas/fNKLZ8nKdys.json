@@ -1,0 +1,106 @@
+{
+ "id": "fNKLZ8nKdys",
+ "url": "https://www.youtube.com/shorts/fNKLZ8nKdys",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "When Friends Start Talking About Money 💰😂 | Funny Cartoon Animation",
+ "canal": "Pokat",
+ "vistas": 1211,
+ "ratio": 24.2,
+ "duracion_s": 23,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Humor de parejas",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta humorística y directa sobre las relaciones: '¿Qué do women actually want from us?'. Personaje rascándose la cabeza pensativo.",
+  "tecnica": "Curiosidad inmediata + humor",
+  "por_que_engancha": "Plantea una pregunta universal que genera intriga sobre la respuesta predecible pero con un giro de humor negro al final."
+ },
+ "segundo_gancho": "La lista de supuestas virtudes románticas (care, attention, support, honesty) que rápidamente se convierte en una trampa de ingenio.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Dos amigos sentados en un sofá comiendo patatas y discutiendo sobre parejas.",
+   "tecnica_visual": "Plano general inicial con zoom sutil de aproximación."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 10,
+   "que_se_ve": "Primer plano del amigo de pelo puntiagudo explicando las cuatro virtudes clave.",
+   "tecnica_visual": "Primer plano (Close-up) con animación de dedos contando."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 15,
+   "que_se_ve": "Plano medio y primer plano alterno del amigo con gorro metálico descifrando el acrónimo.",
+   "tecnica_visual": "Cortes rápidos de enfoque, paneo de cámara."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 23,
+   "que_se_ve": "Revelación de la palabra 'CASH' y remate humorístico con risas.",
+   "tecnica_visual": "Zoom out final con cambio de expresión facial sincronizado con la risa."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 3.2,
+  "comentario": "El ritmo acelera en la sección del acertijo para mantener la atención antes del punchline."
+ },
+ "momento_wow": {
+  "segundo": 18,
+  "que_pasa": "El personaje pronuncia la palabra 'CASH' con una revelación cómica evidente."
+ },
+ "cierre": {
+  "tipo": "Remate humorístico sin CTA explícita",
+  "hace_bucle": false,
+  "cta": "Sin llamada a la acción directa, diseñado para generar comentarios y shares."
+ },
+ "tipografia": {
+  "estilo": "No se usan subtítulos de texto flotante constante, la comunicación es enteramente mediante voz de personajes animados.",
+  "animacion": "N/A",
+  "subtitulos": "Ausentes, enfoque 100% en diálogo hablado."
+ },
+ "color_y_luz": "Paleta de colores cálidos y apagados típica de animación 2D de internet, tonos marrones, amarillos y azules oscuros en el sofá.",
+ "camara_y_transiciones": [
+  "Cortes directos (hard cuts)",
+  "Zooms in/out sincronizados con frases clave",
+  "Panorámicas estáticas con movimiento de personajes"
+ ],
+ "efectos": [
+  "Bostezos",
+  "Sonidos de respiración",
+  "Efectos de exclamación al revelar conceptos"
+ ],
+ "graficos_y_datos": "No incluye gráficos de datos financieros tradicionales; se centra en la narrativa humorística tipo sitcom animada.",
+ "sonido": {
+  "voz": "Doblaje profesional de comedia con dos tonos diferenciados (uno más serio/confundido y otro cínico).",
+  "musica": "Música de fondo sutil tipo jazz/comedia ligera que acompaña sin distraer.",
+  "efectos_sonido": [
+   "Bostezo inicial",
+   "Sonidos de tragar bebida",
+   "Crujido de patatas"
+  ],
+  "mezcla": "Voces perfectamente ecualizadas sobre la pista musical y efectos de sala."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes expresivos con animaciones faciales detalladas.",
+  "Sincronización labial muy precisa.",
+  "Guion dinámico con un giro financiero inesperado pero efectivo."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Zoom in dinámico en primer plano de personaje",
+   "como_hacerlo_en_codigo": "Usar interpolate en Remotion con la propiedad de escala CSS (transform: scale) sincronizada con el frame de inicio del diálogo clave."
+  },
+  {
+   "tecnica": "Cambio de plano por corte seco entre personajes",
+   "como_hacerlo_en_codigo": "Mapear un array de escenas con condicionales de frame para alternar componentes visuales sin transiciones complejas."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un sketch animado de 20 segundos donde dos amigos deban descifrar por qué 'invertir en bolsa' suena tan aburrido hasta que descubren el acrónimo de la riqueza.",
+ "mecanismo_humor": "giro + remate verbal",
+ "estilo_visual": "2D diálogo",
+ "se_entiende_fuera": "sí"
+}

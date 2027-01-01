@@ -1,0 +1,161 @@
+{
+ "id": "RKI5KLeTUWU",
+ "url": "https://www.youtube.com/shorts/RKI5KLeTUWU",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "EL TESTAMENTO PERDIDO 📜 PARTE 1 — ¡Me robaron la finca! 😱 #shorts",
+ "canal": "Marlene Polanco",
+ "vistas": 1305,
+ "ratio": 1,
+ "duracion_s": 165,
+ "formato": "cara + gráficos",
+ "nicho": "Storytelling y drama de entretenimiento / historias reales",
+ "hook": {
+  "texto_y_visual_0_3s": "Empieza en pleno conflicto emocional: 'Dijeron que la finca era de ellos, que mi abuelo no había dejado testamento...'",
+  "tecnica": "In media res (comenzar directo en el clímax dramático)",
+  "por_que_engancha": "Genera indignación inmediata y curiosidad por la injusticia familiar, obligando al usuario a quedarse para entender la historia."
+ },
+ "segundo_gancho": "La revelación de que el verdadero trabajador fue despojado y expulsado de su propia tierra.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "Hablante en plano medio expresando indignación por el despojo de la finca.",
+   "tecnica_visual": "Plano medio fijo con gesticulación abierta"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 10,
+   "que_se_ve": "Insert de meme/show de televisión ('Veamos este caso').",
+   "tecnica_visual": "Corte cómico de interrupción/reacción"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 47,
+   "que_se_ve": "Presentación de la narradora e inicio del contexto sobre la finca de café del abuelo y el trabajo del tío.",
+   "tecnica_visual": "Storytelling íntimo en plano medio acogedor"
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 48,
+   "que_se_ve": "Insert de meme 'Mieda si yo me enfoque vale'.",
+   "tecnica_visual": "Pausa cómica / Meme de transición"
+  },
+  {
+   "desde_s": 48,
+   "hasta_s": 108,
+   "que_se_ve": "Muerte del abuelo y llegada sospechosa de los abogaos y familiares distantes.",
+   "tecnica_visual": "Plano medio narrativo con música suave de fondo"
+  },
+  {
+   "desde_s": 108,
+   "hasta_s": 109,
+   "que_se_ve": "Insert de reacción sonora/visual ('¡Uy!').",
+   "tecnica_visual": "Efecto de impacto dramático corto"
+  },
+  {
+   "desde_s": 109,
+   "hasta_s": 121,
+   "que_se_ve": "Explicación de cómo despojaron al tío y tomaron la propiedad.",
+   "tecnica_visual": "Discurso expresivo en plano focal continuo"
+  },
+  {
+   "desde_s": 121,
+   "hasta_s": 128,
+   "que_se_ve": "Insert meme del hombre furioso agitando la silla ('Diablo pero coño...').",
+   "tecnica_visual": "Catarsis cómica de frustración visual"
+  },
+  {
+   "desde_s": 128,
+   "hasta_s": 150,
+   "que_se_ve": "Detalles del maltrato y humillación hacia el tío convirtiéndolo en peón.",
+   "tecnica_visual": "Narración pausada y empática"
+  },
+  {
+   "desde_s": 150,
+   "hasta_s": 151,
+   "que_se_ve": "Insert meme ('¿Cómo fue?').",
+   "tecnica_visual": "Pausa dramática interactiva"
+  },
+  {
+   "desde_s": 151,
+   "hasta_s": 209,
+   "que_se_ve": "El giro: los hermanos envían al tío a reparar el techo viejo de madera.",
+   "tecnica_visual": "Creación de tensión narrativa"
+  },
+  {
+   "desde_s": 209,
+   "hasta_s": 210,
+   "que_se_ve": "Insert meme ('Ay Dios mío').",
+   "tecnica_visual": "Corte de suspenso"
+  },
+  {
+   "desde_s": 210,
+   "hasta_s": 237,
+   "que_se_ve": "Descubrimiento de la lata oculta en el techo con las instrucciones del verdadero testamento.",
+   "tecnica_visual": "Plano narrativo con clímax emocional"
+  },
+  {
+   "desde_s": 237,
+   "hasta_s": 165,
+   "que_se_ve": "Cierre con condición de engagement (likes/comentarios) para publicar la Parte 2.",
+   "tecnica_visual": "Llamado a la acción (CTA) directo mirando a cámara"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 11.7,
+  "comentario": "El monólogo lineal se mantiene enganchante mediante la inserción de memes virales de 1-2 segundos en puntos clave de alta tensión o indignación."
+ },
+ "momento_wow": {
+  "segundo": 212,
+  "que_pasa": "El tío encuentra en las vigas del techo una lata vieja con la carta manuscrita del abuelo revelando la verdad del testamento."
+ },
+ "cierre": {
+  "tipo": "Cliffhanger con CTA implícito de metas (Likes/Comentarios)",
+  "hace_bucle": false,
+  "cta": "Pedir 200 likes y 50 comentarios para subir la Parte 2."
+ },
+ "tipografia": {
+  "estilo": "No aplica (sin subtítulos principales en pantalla)",
+  "animacion": "Ninguna",
+  "subtitulos": "Sin subtítulos integrados"
+ },
+ "color_y_luz": "Iluminación cálida de estudio acogedor (tonos rojos, madera y luz natural suave de fondo).",
+ "camara_y_transiciones": [
+  "Cortes limpios y directos a inserciones de clips virales",
+  "Plano medio fijo vertical con encuadre centrado"
+ ],
+ "efectos": [
+  "Clips de reacciones virales / memes en pantalla completa"
+ ],
+ "graficos_y_datos": "Sin gráficos de datos; apoyado totalmente en narrativa oral y clips de reacción pop.",
+ "sonido": {
+  "voz": "Voz femenina clara, modulada y altamente expresiva con acento caribeño/latino.",
+  "musica": "Música instrumental de fondo suave y nostálgica que refuerza el tono melodramático.",
+  "efectos_sonido": [
+   "Audios populares de memes virales (gritos de protesta, voces de shows de TV)"
+  ],
+  "mezcla": "Voz principal en primer plano, música suave de fondo y picos de volumen en los memes para acentuar el humor/sorpresa."
+ },
+ "que_lo_hace_premium": [
+  "Excelente dominio de la expresión corporal y modulación de voz de la presentadora",
+  "Encuadre limpio y ambientación de fondo estéticamente cuidada",
+  "Uso estratégico del humor popular (memes) para aliviar la tensión dramática"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Interrupción con Meme Clip Pop-in",
+   "como_hacerlo_en_codigo": "Utilizar la etiqueta <OffthreadVideo> de Remotion condicionado por marcas de tiempo en un array JSON, reemplazando la pista principal del hablante mediante un componente <Sequence> exacto de 1 a 2 segundos."
+  },
+  {
+   "tecnica": "Fade in/out de música ambiental dramática",
+   "como_hacerlo_en_codigo": "Utilizar interpolate(frame, [startFrame, endFrame], [0, 1], { extrapolateLeft: 'clamp' }) en la propiedad volume de una etiqueta <Audio> para atenuar o intensificar la música de fondo durante los momentos de clímax narrativo."
+  }
+ ],
+ "idea_para_ALIGN": "Aplicar esta estructura de narrativa melodramática 'In media res' sobre un caso de finanzas personales (ej. 'Le prestaron los ahorros de su vida a su hermano y se compró un carro nuevo'), pausando la historia en el punto de inflexión para pedir likes/comentarios antes de dar la lección financiera.",
+ "mecanismo_humor": "identificación + insertos de memes",
+ "estilo_visual": "cara a cámara + memes",
+ "se_entiende_fuera": "no (República Dominicana)"
+}
