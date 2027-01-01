@@ -1,8 +1,10 @@
-# Parrilla de temas · jue 31 dic 2026 (Director de temas)
+# Parrilla de temas · vie 1 ene 2027 (Director de temas)
 
 Lectura: Ideas coge cada encargo libre y lo marca «→ <ID>»; el guionista no cambia de tema. **La Semana escribe el domingo 3 a las 11:00 con lo que hay aquí** (el miércoles 30 no cogió ninguna pareja: todas siguen libres).
 
-*31 dic (AHORRO): 9 encargos libres, ninguno tomado; no se rehace. Solo se actualiza la actualidad (vetas A y B) y no hay huecos que rellenar.*
+*1 ene (AHORRO): siguen 9 encargos libres, ninguno tomado; no se rehace. Solo se actualiza la actualidad (vetas A y B) y no hay huecos que rellenar.*
+
+**Actualidad de hoy (1 ene):** veta A, lo que entra en vigor el 1 de enero es todo de un solo país (impuestos y salud en Colombia, jornada de 46 horas en México, facturación en España): no se encarga (regla del neutro). Veta B: el cierre oficial de 2026 del S&P 500 **aún no se encuentra publicado**, y las cifras previas no coinciden: **+8,4 % a 29 dic** según XTB y **+7,1 % a 30 dic** según AP ([ABC News, 30 dic](https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383)); Bloomberg Línea subraya que sería el cuarto año seguido de subidas, la racha más larga desde 2007 ([Bloomberg Línea](https://www.bloomberglinea.com/mercados/el-sp-500-esta-cerca-de-cerrar-2026-con-su-racha-de-ganancias-mas-larga-desde-2007/)). **Para E-43 y cualquier guion: no usar el +8,4 %; solo el cierre oficial, con fecha, que buscará Investigación.** Nada nuevo que encargar.
 
 *Formato del 29 dic (`GUIA.md`, «La idea de la cuenta»): parejas de historia en 3 partes + su básico, y básicos sueltos en reserva. Ya escritas: «La herencia» (W01-01 a W01-04) y
 «La cafetería por un euro» (W01-05 a W01-08, básico de EBITDA). Las tres parejas de abajo son **situaciones, no conceptos** (buzón del 29 dic, punto 7): tú estás en el lío y
@@ -121,7 +123,7 @@ publicado todavía. No se rellena con temas flojos. Los que caducan (aranceles, 
 - **E-43 · De cada 100 dólares que metes en un fondo del S&P 500, ¿cuántos van a solo 10 empresas? (qué hay dentro de un fondo)** · `P1` · inversión: sí · caduca: no · candidato para Alain · **casilla fondos por dentro** · nuevo el 28 dic
   - **Por qué ahora:** la concentración de los índices en las grandes tecnológicas es uno de los temas del balance de
     2026 ([Motley Fool, 13 oct 2026](https://www.fool.com/investing/2026/10/13/tech-stocks-are-crushing-the-market-adding-risk/)):
-    «compré 500 empresas» no significa lo que la gente cree. **31 dic:** en 2026 el índice sube ≈ 8,4 % y 7 de sus 11 sectores le ganan, con las grandes tecnológicas por detrás ([XTB, 29 dic](https://www.xtb.com/lat/analisis-y-noticias/analisis-de-mercado/el-s-p-500-apunta-a-su-racha-de-alzas-anuales-mas-larga-desde-2007)): el año en que las 10 grandes no tiraron del carro es el mejor momento para preguntar cuánto pesan. El guion comprueba el cierre oficial.
+    «compré 500 empresas» no significa lo que la gente cree. **31 dic:** en 2026 el índice sube un 7–8 % (cifras previas al cierre que no coinciden: +8,4 % a 29 dic según XTB, +7,1 % a 30 dic según AP; 1 ene: cierre oficial aún sin publicar) y 7 de sus 11 sectores le ganan, con las grandes tecnológicas por detrás ([XTB, 29 dic](https://www.xtb.com/lat/analisis-y-noticias/analisis-de-mercado/el-s-p-500-apunta-a-su-racha-de-alzas-anuales-mas-larga-desde-2007)): el año en que las 10 grandes no tiraron del carro es el mejor momento para preguntar cuánto pesan. El guion comprueba el cierre oficial.
   - **Puente al dinero:** un fondo indexado no reparte tu dinero a partes iguales: lo reparte según lo que vale cada
     empresa. Saber qué hay dentro de la caja es saber de qué depende tu dinero.
   - **Dato:** las 10 mayores pesan ≈ **36–37 %** del índice (36,00 % según las posiciones de un fondo que lo copia al
