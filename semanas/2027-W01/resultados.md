@@ -19,3 +19,12 @@ Seguidores: Instagram 34→34 (+0; 31 dic sin dato aún), TikTok 2→2 (+0), You
 | W01-02 parte 2 (31 dic) | 0,56 d | 124 vistas, alcance 85, 2 likes, 0 compartidos, se va 34 % (parte 1 a la misma edad: 212) | sin datos aún | 259 | 10 |
 
 Seguidores: IG 34 (+0), YouTube 118 (+1), TikTok 2 (+0).
+
+## Medida 2 ene 2027 (10:00 Madrid)
+
+| Publicación | Edad | Instagram | YouTube | TikTok | Facebook |
+|---|---|---|---|---|---|
+| W01-01 parte 1 (29 dic) | 3,6 d | 269 vistas, alcance 199, 12 likes, 1 compartido, se va 34,5 % | 263 | 249 | 211 |
+| W01-02 parte 2 (31 dic) | 1,56 d | 230 vistas, alcance 196, 8 likes, 0 compartidos, se va 32,1 % (parte 1 a la misma edad: 259, 0,89×) | 11 | 262 | 12 |
+
+Seguidores: IG 34 (+0), YouTube 118 (+0 desde el 30), TikTok 2 (+0). El 2 ene aún sin dato en IG/TikTok.
