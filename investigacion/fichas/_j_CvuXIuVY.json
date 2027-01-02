@@ -1,0 +1,129 @@
+{
+ "id": "_j_CvuXIuVY",
+ "url": "https://www.youtube.com/shorts/_j_CvuXIuVY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Barbarroja les ofreció dinero y volver a casa. ¿Aceptarías? 📜🔥 #Shorts #Historia",
+ "canal": "Frente Histórico",
+ "vistas": 1760,
+ "ratio": 220,
+ "duracion_s": 59,
+ "formato": "motion sin cara",
+ "nicho": "Historia / Narrativa militar",
+ "hook": {
+  "texto_y_visual_0_3s": "Sobre un sobre sellado con cera roja que se rompe con un dedo, aparece el texto: '20 DUCADOS Y A CASA. ¿ACEPTARÍAS? Tienes una carta en la mano'.",
+  "tecnica": "Dilema moral directo en segunda persona (gamificación / toma de decisiones).",
+  "por_que_engancha": "Obliga al espectador a ponerse en la piel del protagonista y responder a una propuesta tentadora con trampa."
+ },
+ "segundo_gancho": "A los 6-9 segundos muestra la alternativa letal: 'Si dices que no, 50.000 hombres vendrán a por ti y nadie va a venir a salvarte'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6.4,
+   "que_se_ve": "Dedo rompiendo el sello de cera de una carta; se lee la oferta de Barbarroja con condiciones de evacuación y dinero.",
+   "tecnica_visual": "Interactividad táctil simulada y paneo vertical descendente sobre documento histórico envejecido."
+  },
+  {
+   "desde_s": 6.4,
+   "hasta_s": 12.8,
+   "que_se_ve": "Soldado español en la almena mirando una bahía repleta de barcos enemigos; luego primer plano del capitán leyendo la misiva.",
+   "tecnica_visual": "Paso de vista panorámica de amenaza abrumadora a plano medio dramático de reacción."
+  },
+  {
+   "desde_s": 12.8,
+   "hasta_s": 18.9,
+   "que_se_ve": "Columna de soldados de los Tercios españoles marchando con picas y banderas bajo atardecer.",
+   "tecnica_visual": "Animación de ciclo de caminata (walk cycle) sincronizada con música marcial."
+  },
+  {
+   "desde_s": 18.9,
+   "hasta_s": 26.5,
+   "que_se_ve": "Revisión visual del texto del tratado: 'Barcos', lluvia de monedas de oro acumulándose en la mesa y condiciones honorables.",
+   "tecnica_visual": "Visualización cinemática de activos: monedas de oro cayendo y rebotando con física 2D."
+  },
+  {
+   "desde_s": 26.5,
+   "hasta_s": 34.7,
+   "que_se_ve": "Tropas marchando seguidas de un mapa estratégico isométrico/aéreo de la fortaleza asediada por decenas de galeras.",
+   "tecnica_visual": "Transición de detalle a vista táctica de mapa militar estilo siglo XVI animado."
+  },
+  {
+   "desde_s": 34.7,
+   "hasta_s": 46.8,
+   "que_se_ve": "Libro de historia abriéndose y transición a escribano y cabos jurando los hechos en un despacho.",
+   "tecnica_visual": "Metanarrativa visual: libro antiguo que valida la veracidad documental y diálogo en corte escénico."
+  },
+  {
+   "desde_s": 46.8,
+   "hasta_s": 56.5,
+   "que_se_ve": "Mesa de mapas con oficiales debatiendo; primer plano del capitán pronunciando la célebre respuesta desafiante.",
+   "tecnica_visual": "Zoom in dramático hacia el rostro del capitán con cambio a expresión de desafío y lip-sync simplificado."
+  },
+  {
+   "desde_s": 56.5,
+   "hasta_s": 59,
+   "que_se_ve": "Tres soldados en la muralla empuñando armas mirando a la flota enemiga mientras se oscurece la escena.",
+   "tecnica_visual": "Plano general de resistencia y suspenso con fade a negro."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4.9,
+  "comentario": "Ritmo narrativo pausado y solemne; prioriza la tensión y el peso de las palabras por encima de cortes frenéticos."
+ },
+ "momento_wow": {
+  "segundo": 22,
+  "que_pasa": "La cascada de monedas doradas de ducados cayendo y rebotando dinámicamente sobre la mesa de madera mientras se detalla el soborno."
+ },
+ "cierre": {
+  "tipo": "Suspenso dramático / Cliffhanger con frase épica ('Y que viniesen... cuando quisiesen').",
+  "hace_bucle": false,
+  "cta": "Sin CTA explícito; busca la fascinación histórica y el debate en comentarios sobre el honor militar."
+ },
+ "tipografia": {
+  "estilo": "Subtítulos centrados en la parte inferior, fuente gruesa sans-serif blanca con borde negro marcado y palabras clave en amarillo.",
+  "animacion": "Aparición palabra por palabra con escala elástica breve.",
+  "subtitulos": "Sincronizados al compás de la voz del narrador."
+ },
+ "color_y_luz": "Paleta crepuscular de tonos tierra, rojizos y ocres que evocan el atardecer, fuego bélico y papel pergamino antiguo.",
+ "camara_y_transiciones": [
+  "Cortes directos entre planos descriptivos",
+  "Panorámicas verticales (scroll) sobre documentos escritos",
+  "Zooms sutiles de aproximación en momentos de tensión o revelación"
+ ],
+ "efectos": [
+  "Física de partículas 2D para monedas cayendo",
+  "Ciclos de animación puppet 2D para la marcha militar",
+  "Efecto de rotura de sello de cera",
+  "Animación de apertura de páginas de libro"
+ ],
+ "graficos_y_datos": "Simulación de documentos históricos (fuente caligráfica cursiva) y mapas tácticos cartográficos de época.",
+ "sonido": {
+  "voz": "Voz en off profunda, madura, sobria y con cadencia de cronista teatral.",
+  "musica": "Banda sonora orquestal épico-fúnebre con cuerdas graves y percusión marcial lenta que crece en intensidad.",
+  "efectos_sonido": [
+   "Crujido de cera quebrándose",
+   "Tintineo metálico de monedas de oro",
+   "Tambor militar de fondo",
+   "Murmullo de mar y viento"
+  ],
+  "mezcla": "Voz muy prominente en el plano central con reverb sutil para darle autoridad sobre la instrumentación solemne."
+ },
+ "que_lo_hace_premium": [
+  "Ilustración estilizada y consistente en todos los personajes y fondos.",
+  "Excelente ambientación sonora que refuerza la tensión sin necesidad de saturar de efectos.",
+  "Estructura narrativa clásica impecable: presentación del dilema, tentación, coste de rechazar y clímax desafiante."
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Lluvia de monedas con rebote orgánico",
+   "como_hacerlo_en_codigo": "Crear un array de 30 monedas con desfase de inicio (`delay = index * 3`). En cada frame, calcular `Y` usando `spring({ frame: frame - delay, config: { damping: 12, mass: 0.5, stiffness: 180 } })` combinado con rotación aleatoria precalculada."
+  },
+  {
+   "tecnica": "Efecto pergamino con texto dinámico",
+   "como_hacerlo_en_codigo": "Contenedor con textura SVG o fondo crema envejecido con un `<div style={{ transform: `translateY(${interpolate(frame, [0, 60], [0, -150])}px)` }}>` para emular la lectura hacia abajo de cláusulas de un contrato."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el dilema a finanzas: 'Te ofrecen 20.000€ ahora mismo al contado o 1.000€ al mes para siempre... ¿Qué harías?'. Usar la misma estructura de dilema moral, desglose de opciones con monedas/gráficos y desenlace con la respuesta matemáticamente correcta."
+}

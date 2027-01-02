@@ -1,0 +1,128 @@
+{
+ "id": "RWpqfUPzSRg",
+ "url": "https://www.youtube.com/shorts/RWpqfUPzSRg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Could You Bankrupt a $10 Gym by Showing Up? #shorts",
+ "canal": "This Is A Random Studio",
+ "vistas": 1213,
+ "ratio": 1213,
+ "duracion_s": 42.6,
+ "formato": "motion sin cara",
+ "nicho": "negocios y finanzas / modelo de negocio",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje atlético saludando frente a un gimnasio de 10 dólares mientras muestra su tarjeta de membresía y corre en la cinta, con marcador superior que sube de días.",
+  "tecnica": "Planteamiento paradójico: presentarte como el cliente ideal pero que en realidad es la peor pesadilla del negocio.",
+  "por_que_engancha": "Genera intriga inmediata sobre la economía real detrás de los precios ultra bajos de los gimnasios de bajo costo."
+ },
+ "segundo_gancho": "A los 3-4 segundos el gerente entra en pánico con alarma roja al ver al cliente usar el gimnasio todos los días.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4.5,
+   "que_se_ve": "Cliente se inscribe al gimnasio de 10 dólares, asiste a diario en la cinta y el encargado entra en pánico.",
+   "tecnica_visual": "Animación de personajes 2D recortados con contador de días y badge de membresía superior."
+  },
+  {
+   "desde_s": 4.5,
+   "hasta_s": 8.5,
+   "que_se_ve": "Multitud masiva de clientes multiplicándose en perspectiva hacia el horizonte con contador digital que escala hasta 6,000 personas.",
+   "tecnica_visual": "Zoom out rápido y multiplicación de sprites con contador numérico de alta aceleración (easing in/out)."
+  },
+  {
+   "desde_s": 8.5,
+   "hasta_s": 15.5,
+   "que_se_ve": "Fachada del gimnasio con aforo de 300 personas y pirámide humana que muestra la ratio 20:1 por máquina.",
+   "tecnica_visual": "Gráfico de pirámide apilable con texto comparativo y cartel de límite legal de bomberos."
+  },
+  {
+   "desde_s": 15.5,
+   "hasta_s": 24,
+   "que_se_ve": "Lluvia de dinero sobre el encargado acumulando 60,000 dólares, frascos que se llenan (alquiler, máquinas, beneficio) y cintas llenas de telarañas.",
+   "tecnica_visual": "Efecto de acumulación de billetes, barras de llenado dentro de tarros de cristal y telarañas con tumbleweed animado."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 28.5,
+   "que_se_ve": "Plano dividido vertical: arriba una persona en el sofá con autopago de 10 dólares enviando monedas por un tubo hacia la cinta del corredor abajo.",
+   "tecnica_visual": "Split screen funcional con flujo continuo de partículas/monedas conectando ambos niveles."
+  },
+  {
+   "desde_s": 28.5,
+   "hasta_s": 36.5,
+   "que_se_ve": "Qué pasaría si van 1,500 personas un lunes a las 6 PM: colas kilométricas, máquinas rotas, duchas heladas y cancelaciones masivas.",
+   "tecnica_visual": "Montaje de choque rápido con viñetas de crisis y sellos dinámicos de cancelación."
+  },
+  {
+   "desde_s": 36.5,
+   "hasta_s": 42.6,
+   "que_se_ve": "Tarro de cristal donde venden 'esperanza' en vez de fitness, y el encargado vuelve a entrar en pánico cuando alguien asiste.",
+   "tecnica_visual": "Metáfora conceptual animada y bucle narrativo conectando con el inicio."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 17,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo frenético impulsado por contadores numéricos y gags visuales cada 1-2 segundos que ilustran matemáticamente el modelo de negocio."
+ },
+ "momento_wow": {
+  "segundo": 26,
+  "que_pasa": "La animación del tubo de monedas que transfiere dinero directamente desde el sofá del socio inactivo hasta la cinta de correr del socio activo."
+ },
+ "cierre": {
+  "tipo": "Loop narrativo",
+  "hace_bucle": true,
+  "cta": "No tiene CTA explícito, el foco es 100% retención y loop infinito al volver a la escena del pánico."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif condensada, bold, bordes redondeados y contorno negro marcado (estilo sticker/cómic)",
+  "animacion": "Pop-in palabra por palabra con rebote sutil sincronizado a la voz",
+  "subtitulos": "Una o dos palabras resaltadas en amarillo y blanco en el centro inferior con fondo oscuro traslúcido"
+ },
+ "color_y_luz": "Paleta saturada y contrastada de estilo cómic corporativo (amarillo dorado, morado, azul cian y acentos de advertencia en rojo).",
+ "camara_y_transiciones": [
+  "Zooms rápidos hacia atrás (dolly out)",
+  "Whip pans verticales y horizontales",
+  "Transiciones tipo persiana y cortes directos con shake de impacto"
+ ],
+ "efectos": [
+  "Burbujas y stickers con borde blanco troquelado",
+  "Motion blur en giros de cámara",
+  "Efecto de temblor (screen shake) en momentos de alarma",
+  "Partículas de billetes y monedas cayendo con física simulada"
+ ],
+ "graficos_y_datos": "Cartel superior persistente con estética de ticket retro interactivo que actualiza métricas clave (precio, número de miembros, ratios, estado).",
+ "sonido": {
+  "voz": "Locución en inglés con tono enérgico, claro y con cadencia de storytelling explicativo.",
+  "musica": "Beat rítmico moderno y ligero con bajo constante que mantiene la pulsación.",
+  "efectos_sonido": [
+   "Chime de caja registradora",
+   "Alarmas de sirena",
+   "Sonidos mecánicos de contador de cifras",
+   "Whooshes rápidos en transiciones",
+   "Sonido de congelación y romper cristal"
+  ],
+  "mezcla": "Voz al frente con compresión pesada, efectos en estéreo bien puntuados y música en lecho medio-bajo."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes y fondos cohesivo con sistema de ilustración profesional 2D.",
+  "Uso de marcadores UI en la parte superior que anclan datos complejos sin saturar la pantalla.",
+  "Capacidad de traducir un modelo financiero en metáforas visuales inmediatamente comprensibles."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador dinámico con easing acelerado",
+   "como_hacerlo_en_codigo": "Usar interpolate(frame, [start, end], [minVal, maxVal], { easing: Easing.bezier(0.25, 0.1, 0.25, 1) }) y envolverlo en Math.round() con formato Intl.NumberFormat('en-US')."
+  },
+  {
+   "tecnica": "Efecto de tarjetas superpuestas / pirámide humana incremental",
+   "como_hacerlo_en_codigo": "Crear un array de posiciones y renderizar elementos con un delay progresivo: `opacity: spring({ frame: frame - index * 2, fps })` y un ligero scale up."
+  },
+  {
+   "tecnica": "Tubo de monedas cayendo en bucle",
+   "como_hacerlo_en_codigo": "Generar partículas con componente absoluto usando `(frame * speed + offset) % height` para movimiento vertical continuo y colisiones simples con spring al tocar el receptor."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el modelo de comisiones ocultas o el coste real de los 'brokers sin comisiones' (PFOF): mostrar a un inversor operando gratis mientras un tubo transparente redirige sus micro-spreads a los creadores de mercado gigantes."
+}

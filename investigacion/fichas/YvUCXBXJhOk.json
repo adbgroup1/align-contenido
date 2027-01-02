@@ -1,0 +1,127 @@
+{
+ "id": "YvUCXBXJhOk",
+ "url": "https://www.youtube.com/shorts/YvUCXBXJhOk",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Would You Take $2,027 a Day if People Forgot You?",
+ "canal": "Clifzyy",
+ "vistas": 1081,
+ "ratio": 1081,
+ "duracion_s": 52,
+ "formato": "motion sin cara",
+ "nicho": "historias animadas / dilemas interactivos",
+ "hook": {
+  "texto_y_visual_0_3s": "Nochevieja a medianoche con fuegos artificiales y la aparición repentina de una app desconocida en el móvil ofreciendo dinero.",
+  "tecnica": "Premisa 'What if' con gancho financiero inmediato",
+  "por_que_engancha": "Plantea una oferta mágica imposible de rechazar ($2,027 diarios) que dispara la curiosidad inmediata sobre el precio oculto."
+ },
+ "segundo_gancho": "A los 15s llega el mensaje siniestro: 'Payment complete. Someone forgot you', revelando la oscura consecuencia del trato.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Celebración de Año Nuevo (12:00) y aparición del teléfono con la app desconocida.",
+   "tecnica_visual": "Animación 2D plana con elementos vectoriales básicos y fuegos artificiales simples."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 9,
+   "que_se_ve": "Primer plano del smartphone mostrando la oferta '$2,027 Every day. All year.' con botón Accept.",
+   "tecnica_visual": "Simulación UI de smartphone con tipografía destacada y botón interactivo."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 17,
+   "que_se_ve": "El protagonista acepta sonriente; notificación de dinero recibido y mensaje siniestro 'Someone forgot you'.",
+   "tecnica_visual": "Transición de color verde a rojo oscuro/negro para denotar peligro; notificación en pantalla estilo SMS."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 22,
+   "que_se_ve": "Al día siguiente en la oficina el compañero pregunta 'Who are you?', pero el protagonista se consuela con que el alquiler está pagado.",
+   "tecnica_visual": "Bocadillos de diálogo y badge 'Rent: Paid' flotante."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 34,
+   "que_se_ve": "Día 2: nuevo ingreso. Visita a su madre, ella no lo reconoce, grita y lo echa empuñando una sartén con un huevo frito.",
+   "tecnica_visual": "Cambio de expresiones faciales vectoriales y props animados con keyframes de movimiento rápido."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 43,
+   "que_se_ve": "El teléfono vibra con advertencia: si borra la app pierde todo y su madre no lo recordará; si sigue, mañana olvidará su novia.",
+   "tecnica_visual": "Efecto de sacudida (shake) en el teléfono, iconos vectoriales de corazón roto y alerta roja."
+  },
+  {
+   "desde_s": 44,
+   "hasta_s": 52,
+   "que_se_ve": "Pantalla de decisión tipo encuesta: 'A: Delete the app' vs 'B: Keep the money' invitando a comentar para la parte 2.",
+   "tecnica_visual": "Animación de entrada en cascada de botones UI de encuesta tipo videojuego/trivia."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 3.7,
+  "comentario": "Ritmo ágil y constante basado en la estructura de narrativa en viñetas donde cada corte añade una complicación o giro a la historia."
+ },
+ "momento_wow": {
+  "segundo": 30,
+  "que_pasa": "La madre pierde la memoria por completo, se vuelve hostil y le amenaza con una sartén caliente al grito de 'Who are you?!'."
+ },
+ "cierre": {
+  "tipo": "pregunta / encuesta interactiva",
+  "hace_bucle": false,
+  "cta": "Pregunta de bifurcación moral (A vs B) y llamada a comentar para desbloquear la parte 2."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica gruesa (estilo Montserrat o Nunito), bordes redondeados y alta legibilidad.",
+  "animacion": "Aparición instantánea palabra por palabra sincronizada con el habla.",
+  "subtitulos": "Subtítulos centrados en la parte inferior con fondo translúcido o contraste limpio blanco sobre fondos oscuros."
+ },
+ "color_y_luz": "Paleta vectorial plana con gradientes de fondo que comunican emoción: azul/noche (inicio), verde (dinero/alivio) y rojo oscuro degradado (amenaza y peligro).",
+ "camara_y_transiciones": [
+  "Cortes directos entre planos generales y primeros planos del teléfono",
+  "Zoom sutil hacia la pantalla del móvil para forzar la inmersión",
+  "Sin movimientos de cámara complejos; composición teatral frontal fija"
+ ],
+ "efectos": [
+  "Efecto de sacudida (screen shake) al sonar la alarma/alerta",
+  "Pop-in / escala elástica en botones y cuadros de diálogo",
+  "Partículas sencillas para fuegos artificiales"
+ ],
+ "graficos_y_datos": "Cifras monetarias en verde brillante de gran escala (+ $2,027) y botones estilizados de opciones A/B tipo videojuego de toma de decisiones.",
+ "sonido": {
+  "voz": "Voz en off masculina en inglés, tono narrativo sobrio y dramático, alternando con voces actuadas secundarias.",
+  "musica": "Banda sonora de suspenso ambiental sutil en segundo plano que incrementa la tensión gradualmente.",
+  "efectos_sonido": [
+   "Chime de medianoche / campanadas",
+   "Ding de caja registradora / transferencia bancaria",
+   "Zumbido de vibración de teléfono (BZZZ)",
+   "Grito dramático femenino",
+   "Sonido pop al aparecer los botones de decisión"
+  ],
+  "mezcla": "Voz en off al frente con compresión clara; efectos de sonido de dinero y teléfono con reverb ligera para destacar giros narrativos."
+ },
+ "que_lo_hace_premium": [
+  "Diseño narrativo extremadamente adictivo basado en dilema de alto impacto emocional",
+  "Uso del color de fondo como semáforo emocional del relato (verde = recompensa, rojo = coste catastrófico)",
+  "Llamada a la acción natural que fomenta debate masivo en comentarios aumentando el engagement"
+ ],
+ "nota_calidad_visual_1_10": 6,
+ "recetas_remotion": [
+  {
+   "tecnica": "Botones de encuesta interactiva con entrada escalonada (A vs B)",
+   "como_hacerlo_en_codigo": "Crear un componente <DecisionButton />. Usar `spring({ frame: frame - delay, fps, config: { damping: 12, mass: 0.5 } })` para animar `transform: translateX(...)` o `scale(...)` de cada opción con un delay de 10-15 frames entre la opción A y la B."
+  },
+  {
+   "tecnica": "Efecto de vibración / shake de smartphone ante una alerta",
+   "como_hacerlo_en_codigo": "En el contenedor del teléfono: `const shake = Math.sin(frame * 1.5) * (frame < 15 ? 8 : 0);` y aplicarlo en el estilo como `transform: translate3d(${shake}px, 0, 0)` durante el intervalo donde suena la vibración."
+  },
+  {
+   "tecnica": "Notificación de transferencia bancaria con dinero verde",
+   "como_hacerlo_en_codigo": "Renderizar una tarjeta UI sobre un fondo verde; interpolar opacidad y escala con `spring()`, y animar el contador de texto numérico pasando de $0 a +$2,027 mediante `Math.round(interpolate(frame, [0, 20], [0, 2027]))` acompañado del trigger de audio del 'ding'."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de dilema moral ('¿Aceptarías $3,000 al mes pero...') para finanzas reales: '¿Aceptarías ganar un 20% anual garantizado si sabes que el 90% de esos fondos son esquemas Ponzi? Comenta A o B'."
+}

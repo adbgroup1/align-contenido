@@ -1,0 +1,134 @@
+{
+ "id": "ENmEsNkNKRo",
+ "url": "https://www.youtube.com/shorts/ENmEsNkNKRo",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Todos eran millonarios… y nadie tenía qué comer (Parte 2)",
+ "canal": "Inspectora Tarde",
+ "vistas": 2278,
+ "ratio": 54.2,
+ "duracion_s": 58.97,
+ "formato": "motion sin cara",
+ "nicho": "Educación financiera y economía básica mediante parábolas animadas",
+ "hook": {
+  "texto_y_visual_0_3s": "Visual de un granjero sosteniendo el único huevo del pueblo mientras una fila gigante le ofrece fajos de dinero; texto: 'Este hombre tiene los únicos huevos de la ciudad... Le ofrecen 100 millones'.",
+  "tecnica": "Planteamiento de paradoja extrema de escasez y ruptura de expectativa inmediata",
+  "por_que_engancha": "Genera intriga instantánea al contraponer una suma ridícula de dinero frente a un objeto cotidiano, activando el sesgo de curiosidad sobre el verdadero valor de las cosas."
+ },
+ "segundo_gancho": "El granjero rechaza los 100 millones y exige únicamente 1 hora de trabajo real a cambio de un huevo, dejando en shock al alcalde.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "El granjero con el huevo, la multitud ofreciendo millones en fila y el alcalde boquiabierto ante el rechazo de la oferta monetaria.",
+   "tecnica_visual": "Zooms rápidos, líneas cinéticas de impacto y pop-up de texto gigante con fajos de billetes apilados."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 14,
+   "que_se_ve": "Icono de huevo equivalente a 1 hora de reloj. La gente en la ciudad se ríe lanzando billetes creyendo que el dinero los hace ricos sin trabajar.",
+   "tecnica_visual": "Transición circular a fondo verde con reloj animado, corte a plano general con lluvia de billetes y contadores subiendo."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 26,
+   "que_se_ve": "Cae la noche, ruge el estómago y los profesionales (panadero, camionero, doctora, fontanera) vuelven a trabajar para ganar huevos.",
+   "tecnica_visual": "Cambio brusco de paleta a noche morada, onomatopeya 'GRRRR' temblorosa y montaje rítmico acelerado de cada oficio."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 30,
+   "que_se_ve": "Demostración de oferta y demanda: al hornearse más barras de pan, el precio cae drásticamente de 800.000€ a 2€.",
+   "tecnica_visual": "Gráfico descendente con flecha verde y números que caen a gran velocidad mientras se apilan panes."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 36,
+   "que_se_ve": "El alcalde hambriento sentado en una montaña de dinero sin poder comer, con un flashback de él holgazaneando en una hamaca.",
+   "tecnica_visual": "Zoom out revelando la pila gigante de billetes y flash cut a la playa con contador de 'Horas trabajadas: 0'."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 43,
+   "que_se_ve": "Explicación conceptual: un billete tachado y una rueda de trabajadores pasándose un billete.",
+   "tecnica_visual": "Cámara cenital con distribución circular de avatares conectados por una transacción dinámica central."
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 53,
+   "que_se_ve": "El alcalde barriendo el gallinero con el reloj contando, comiéndose el huevo con lágrimas de alivio y las gallinas usando los billetes de nido.",
+   "tecnica_visual": "Animación de barrido con plumas cayendo, zoom dramático al personaje comiendo y punchline visual de las gallinas."
+  },
+  {
+   "desde_s": 53,
+   "hasta_s": 59,
+   "que_se_ve": "Gente con fajos de billetes, la Tierra con un letrero de '0€' y el granjero señalando a cámara anunciando el próximo episodio.",
+   "tecnica_visual": "Iconografía global de dinero colapsando, rotación 2D y badge flotante 'PRÓXIMO VÍDEO' como gancho de suscripción."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 2.1,
+  "comentario": "Edición hiperacelerada sincronizada sílaba a sílaba con la voz en off. Utiliza cortes cada 1.5 - 2.5 segundos para evitar cualquier valle de atención."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "La caída exponencial del precio del pan (de 800.000€ a 2€) mostrada mediante una animación limpia de conteo y multiplicación de panes, resumiendo el concepto de inflación y productividad en 2 segundos."
+ },
+ "cierre": {
+  "tipo": "Cliffhanger con llamada a la curiosidad para la siguiente entrega",
+  "hace_bucle": false,
+  "cta": "Pregunta de retención masiva: '¿Qué pasaría si mañana desapareciera todo el dinero del mundo? Eso en el próximo vídeo.'"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica ultra-bold con trazo negro exterior grueso (estilo comic/cartoons)",
+  "animacion": "Pop-in escala 0 a 1 con bounce en palabras clave de impacto",
+  "subtitulos": "Una o dos palabras centrales sincronizadas en tiempo real con fondo negro/amarillo para máxima legibilidad vertical"
+ },
+ "color_y_luz": "Colores planos saturados de estilo animación 2D (verde pradera, marrón rústico, azul urbano) con cambios drásticos de iluminación (día brillante vs noche azul oscura/morada) para marcar giros dramáticos.",
+ "camara_y_transiciones": [
+  "Zooms in/out tipo snap elástico",
+  "Whip pans horizontales rápidos entre la ciudad y la granja",
+  "Transición de iris circular para aislar conceptos clave"
+ ],
+ "efectos": [
+  "Líneas de velocidad radiales (action lines estilo anime)",
+  "Partículas flotantes de billetes y confetti",
+  "Shake de cámara en onomatopeyas de rugido y sorpresa",
+  "Stickers con rebote elástico"
+ ],
+ "graficos_y_datos": "Reloj analógico como metáfora del tiempo de trabajo, contadores numéricos de dinero en descenso/ascenso veloz, iconos de equivalencia matemática (=) simplificados.",
+ "sonido": {
+  "voz": "Voz en off enérgica, narrativa, con inflexiones teatrales y dicción clara sin pausas muertas",
+  "musica": "Base acústica/upbeat sutil de fondo que mantiene el tempo sin robar protagonismo a los efectos",
+  "efectos_sonido": [
+   "Whoosh de aire en transiciones rápidas",
+   "Sonido de caja registradora / papel al manejar billetes",
+   "Pop de burbuja al aparecer objetos",
+   "Efecto de reloj tic-tac",
+   "Rugido caricaturesco de barriga con vibración baja"
+  ],
+  "mezcla": "Voz fuertemente comprimida en primer plano, música en ducking automático (-18 dB por debajo de la voz) y foley hiperpresente para enfatizar cada golpe de imagen."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes y assets consistente con estética coherente de principio a fin",
+  "Narrativa pedagógica que traduce conceptos macroeconómicos abstractos en una fábula visual intuitiva",
+  "Sincronía milimétrica entre foley sonoro, animación física y locución"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Efecto Pop con rebote para números y etiquetas (Spring Animation)",
+   "como_hacerlo_en_codigo": "const scale = spring({ frame, fps, config: { damping: 12, mass: 0.5, stiffness: 200 } }); return <div style={{ transform: `scale(${scale})` }}>100 MILLONES</div>;"
+  },
+  {
+   "tecnica": "Contador decreciente sincronizado con apilamiento de elementos",
+   "como_hacerlo_en_codigo": "const progress = interpolate(frame, [0, 30], [800000, 2], { extrapolateRight: 'clamp' }); const breadCount = Math.floor(interpolate(frame, [0, 30], [1, 15])); return <><div>{Math.round(progress)}€</div><BreadStack count={breadCount} /></>;"
+  },
+  {
+   "tecnica": "Transición de día a noche con interpolación de color de fondo",
+   "como_hacerlo_en_codigo": "const bg = interpolateColors(frame, [frameStart, frameStart + 15], ['#87CEEB', '#1a103c']); return <AbsoluteFill style={{ backgroundColor: bg }}>{children}</AbsoluteFill>;"
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar esta fábula a '¿Por qué ahorrar solo en dinero fiat te empobrece?': mostrar a un usuario acumulando fajos de billetes en una cuenta corriente mientras el pan sube de 1€ a 10€, y a otro invirtiendo en activos productivos (representados como pequeñas gallinas que dan huevos automáticamente)."
+}

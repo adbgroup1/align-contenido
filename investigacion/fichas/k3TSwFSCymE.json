@@ -1,0 +1,113 @@
+{
+ "id": "k3TSwFSCymE",
+ "url": "https://www.youtube.com/shorts/k3TSwFSCymE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.7-flash",
+ "titulo": "Same Salary, Different Result 💸",
+ "canal": "USM Finance",
+ "vistas": 1197,
+ "ratio": 1197,
+ "duracion_s": 51.5,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales e inversión",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto en pantalla 'Same salary. Different result.' con dos personajes animados lado a lado mientras la voz plantea que ambos ganan exactamente lo mismo.",
+  "tecnica": "Paradoja de destino opuesto con punto de partida idéntico",
+  "por_que_engancha": "Genera curiosidad inmediata y tensión cognitiva: si ganan lo mismo, el espectador necesita saber qué error fatal comete uno y qué truco aplica el otro."
+ },
+ "segundo_gancho": "A los 5-7 segundos muestra la brecha numérica exacta tras 10 años: uno acumuló 55.000 $ y el otro 0 $.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 7,
+   "que_se_ve": "Dos amigos ilustrados (Sam y Max) con el título 'Same salary. Different result.'. Se anuncia la diferencia de 55.000 $ frente a 0 $.",
+   "tecnica_visual": "Composición comparativa simétrica con reveal de texto y personajes animados."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 18,
+   "que_se_ve": "Caso de Sam: recibe su nómina de 3.000 $, gasta primero en compras (ropa, comida rápida, móvil) e intenta ahorrar al final, quedándole 0 $ con expresión frustrada.",
+   "tecnica_visual": "Entrada secuencial de iconos/bolsas de compra con rebote y cambio de expresión facial del personaje."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 31,
+   "que_se_ve": "Caso de Max: cobra los mismos 3.000 $, pero transfiere inmediatamente 300 $ a una hucha de inversión ('págate a ti primero') antes de gastar el resto.",
+   "tecnica_visual": "Moneda animada cayendo dentro de la hucha cerdito con feedback de satisfacción en el personaje."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 41,
+   "que_se_ve": "Animación de calendario marcando 10 años. Comparativa de balances: Sam en 0 $ y Max con contador acelerando hasta 54.884 $ junto a sacos de dinero.",
+   "tecnica_visual": "Contador numérico interpolado ascendente, icono de calendario con efecto flip y pop-up de sacos de dólares."
+  },
+  {
+   "desde_s": 41,
+   "hasta_s": 51.5,
+   "que_se_ve": "Conclusión en pantalla: 'Same salary. Different order.' y la regla de oro 'Pay yourself first' con llamada a la acción 'Follow USM Finance'.",
+   "tecnica_visual": "Cierre tipográfico minimalista con isotipo de marca y CTA centrado."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 6.4,
+  "comentario": "Ritmo fluido y didáctico donde cada bloque conceptual se apoya en microanimaciones constantes que mantienen la atención sin saturar."
+ },
+ "momento_wow": {
+  "segundo": 35,
+  "que_pasa": "El balance de Max se incrementa rápidamente hasta alcanzar los 54.884 $ mientras caen sacos de dinero, contrastando violentamente con el cero estático de Sam."
+ },
+ "cierre": {
+  "tipo": "Moraleja condensada + CTA",
+  "hace_bucle": true,
+  "cta": "Follow USM Finance for more money math"
+ },
+ "tipografia": {
+  "estilo": "Handwritten / Comic sans estilizada y moderna, muy legible y amigable.",
+  "animacion": "Aparición de palabras en sincronía con el audio.",
+  "subtitulos": "Subtítulos inferiores palabra por palabra con subrayado verde brillante en la palabra activa."
+ },
+ "color_y_luz": "Fondo color marfil/crema suave mate para evitar fatiga visual. Acentos en verde corporativo (#1db954 o similar) que denota dinero/crecimiento y tonos morados/azules para diferenciar personajes.",
+ "camara_y_transiciones": [
+  "Cortes limpios y suaves directos entre estados de personaje",
+  "Transición de hoja de calendario cayendo",
+  "Cámara frontal estática fija estilo infografía explicativa"
+ ],
+ "efectos": [
+  "Pop-in y escala de elementos gráficos mediante elastic easing",
+  "Contador numérico digital animado",
+  "Cambio reactivo de expresiones faciales vectoriales"
+ ],
+ "graficos_y_datos": "Ilustraciones vectoriales planas 2D limpias (flat design con outlines oscuros). Cheque de sueldo, bolsas de compra, smartphone, hucha de cerdito y sacos de dinero con signo de dólar.",
+ "sonido": {
+  "voz": "Voz masculina narrativa profesional, tono explicativo claro y seguro (estilo clon de ElevenLabs).",
+  "musica": "Base musical ambiental lo-fi minimalista de fondo a bajo volumen para no competir con la locución.",
+  "efectos_sonido": [
+   "Chime sutil de notificación/pago",
+   "Pop de aparición de elementos",
+   "Sonido de moneda ingresando en hucha"
+  ],
+  "mezcla": "Locución en primer plano con compresión limpia y música sutil en segundo plano."
+ },
+ "que_lo_hace_premium": [
+  "Consistencia estética y paleta de color cohesionada en todo el metraje.",
+  "Personajes vectoriales estilizados con detalles expresivos (cejas, boca, ojos que reaccionan a la situación).",
+  "Claridad absoluta del mensaje: la metáfora visual ('el orden de los factores') se entiende al instante sin tecnicismos."
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de dinero animado",
+   "como_hacerlo_en_codigo": "Utilizar `interpolate(frame, [startFrame, endFrame], [0, 54884], { extrapolateRight: 'clamp' })` combinado con `Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(Math.round(value))` dentro de un componente de React."
+  },
+  {
+   "tecnica": "Entrada con rebote elástico de props (bolsas, hucha)",
+   "como_hacerlo_en_codigo": "Calcular `const scale = spring({ frame: frame - delay, fps, config: { damping: 12, mass: 0.5, stiffness: 180 } })` y aplicarlo en el estilo CSS `transform: `scale(${scale})``."
+  },
+  {
+   "tecnica": "Subtítulo interactivo estilo karaoke con subrayado",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo (`word.start`, `word.end`). Comparar el tiempo actual (`frame / fps`) y aplicar condicionalmente una clase o borde inferior `borderBottom: isActive ? '3px solid #2ecc71' : 'none'` y color verde."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un short comparativo 'Dos amigos ahorran 200€ al mes: uno en cuenta corriente al 0% y el otro en un fondo indexado automatizado'. Mostrar a los 10 y 20 años el impacto de la inflación devorando el dinero de uno frente al interés compuesto disparando el del otro, concluyendo con el CTA para automatizar las finanzas."
+}

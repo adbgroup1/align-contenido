@@ -1,0 +1,134 @@
+{
+ "id": "3_1WogM2ztI",
+ "url": "https://www.youtube.com/shorts/3_1WogM2ztI",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "¿Aceptarías 1 MILLÓN de euros por cada centímetro de altura? 💰",
+ "canal": "Servidor 404",
+ "vistas": 16937,
+ "ratio": 31.2,
+ "duracion_s": 40,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas hipotéticas y dilemas",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta de dilema con hombre diminuto perseguido por un gato gigante entre billetes.",
+  "tecnica": "Dilema extremo con contraste visual inmediato.",
+  "por_que_engancha": "Plantea una recompensa millonaria frente a una consecuencia absurda y tangible."
+ },
+ "segundo_gancho": "Firma del contrato con un botón de cancelar visible que anticipa un conflicto.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Planteamiento del dilema: gato gigante, dinero y regla de medir.",
+   "tecnica_visual": "Escala desproporcionada y lluvia de billetes en loop."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 9,
+   "que_se_ve": "Firma del contrato en el escritorio con botón rojo de cancelar.",
+   "tecnica_visual": "Aparición de HUD fijo con métricas de altura y saldo."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 12,
+   "que_se_ve": "Día 1: pierde 1 cm, celebra en el espejo como millonario.",
+   "tecnica_visual": "Contador numérico acelerado y zoom in a la reacción."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 17,
+   "que_se_ve": "Día 30: conduce superdeportivo pero no alcanza los pedales.",
+   "tecnica_visual": "Corte de plano general a plano detalle del problema mecánico."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 21,
+   "que_se_ve": "Día 100: mansión miniatura adaptada a su tamaño.",
+   "tecnica_visual": "Zoom out revelando la escala real frente al entorno."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 25,
+   "que_se_ve": "Día 150: el gato doméstico lo mira como comida enlatada.",
+   "tecnica_visual": "Bocadillo de pensamiento con ilustración cómica."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 29,
+   "que_se_ve": "Día 175: duerme en caja de cerillas dentro de una caja de zapatos.",
+   "tecnica_visual": "Composición claustrofóbica con ojo de gato acechando."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 36,
+   "que_se_ve": "Intento de cancelación: el botón queda inalcanzable sobre la mesa.",
+   "tecnica_visual": "Tilt up vertical enfatizando altura gigantesca de la mesa."
+  },
+  {
+   "desde_s": 36,
+   "hasta_s": 40,
+   "que_se_ve": "Cierre con regla interactiva y llamada a la audiencia.",
+   "tecnica_visual": "Gráfico de regla interactivo con interrogantes flotantes."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 10,
+  "segundos_por_plano_medio": 4,
+  "comentario": "Estructura por hitos temporales que acelera la degradación física del personaje."
+ },
+ "momento_wow": {
+  "segundo": 34,
+  "que_pasa": "Giro irónico: el botón para cancelar el contrato quedó a metros de su altura actual."
+ },
+ "cierre": {
+  "tipo": "Pregunta dilema a la audiencia",
+  "hace_bucle": true,
+  "cta": "¿Cuántos centímetros sacrificarías por dinero?"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con borde oscuro y sombra de gota.",
+  "animacion": "Pop-in sincronizado por palabras.",
+  "subtitulos": "Texto centralizado en amarillo y blanco de alta legibilidad."
+ },
+ "color_y_luz": "Paleta 2D saturada con dominancia de verdes (dinero), azules y ocres.",
+ "camara_y_transiciones": [
+  "Cortes directos de elipsis temporal",
+  "Tilt vertical para contrastar alturas",
+  "Wipe rápido con pata de gato"
+ ],
+ "efectos": [
+  "HUD numérico estilo videojuego",
+  "Emisor de partículas de billetes",
+  "Líneas de movimiento cinéticas"
+ ],
+ "graficos_y_datos": "Barra superior permanente con dos KPIs sincronizados: altura decreciente y saldo bancario creciente.",
+ "sonido": {
+  "voz": "Narrador enérgico en castellano con modulación dramática.",
+  "musica": "Banda sonora de misterio y tempo ligero.",
+  "efectos_sonido": [
+   "Caja registradora",
+   "Maullido grave",
+   "Swooshes de transición",
+   "Alarma de cancelación"
+  ],
+  "mezcla": "Voz al frente con ducking agresivo sobre música y SFX cómicos."
+ },
+ "que_lo_hace_premium": [
+  "HUD persistente que actúa como ancla narrativa continua.",
+  "Consistencia de diseño de personajes y accesorios a escala variable.",
+  "Curva de progresión perfectamente legible sin sobrecargar la pantalla."
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "HUD dual reactivo (dinero vs métrica)",
+   "como_hacerlo_en_codigo": "Usar interpolate(frame, [0, targetFrame], [valInicial, valFinal]) formateado con Intl.NumberFormat para euros y centímetros en un componente fijo AbsoluteFill."
+  },
+  {
+   "tecnica": "Lluvia infinita de billetes",
+   "como_hacerlo_en_codigo": "Crear un array de partículas con useMemo y animar translateY y rotate mediante frame % ciclo con noise determinista."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar el trade-off del salario frente a la inflación mostrando un personaje que gana más billetes mientras su cesta de compra física se encoge pixel a pixel en el HUD."
+}
