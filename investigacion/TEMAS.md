@@ -91,3 +91,8 @@ o euros, con su fuente. Vaciado el 26 dic 2026: el banco anterior era casi todo 
 - **T-54 · Semillas de historia sin pareja todavía** · (pistas del 29 dic; al banco el 30 dic)
   - «Te ofrecen trabajar un año cobrando el triple si no preguntas a qué se dedica la empresa» (básico posible: P/S, la empresa que vende mucho y no gana nada). **Falta la Prueba:** los Shorts sobre «sueldo triple» o empresas que pierden dinero no pasan de 10.000 vistas (API de YouTube, 30 dic).
   - «Encuentras en tu cuenta un dinero que no es tuyo y nadie lo reclama» (básico posible: prestar y cobrar intereses). Falta la Prueba y el cuidado legal (no explicar cómo quedarse con dinero ajeno).
+
+- **T-55 · «No Buy 2027»: un año sin comprar nada que no necesites** · `P4` (puente a `P1`: lo que no gastas, invertido) · inversión: no · caduca: fin de enero (la tendencia vuelve cada enero) · nuevo el 2 ene
+  - **Semilla de historia:** «Te pagan mil euros si pasas un año sin comprar nada que no necesites. Con una condición: tu pareja decide qué es necesario». Básico posible: «¿Cuánto suma lo que compras sin necesitarlo?» (el que mira calcula y se equivoca).
+  - **Por qué ahora:** reto de redes de cada enero, este año «No Buy 2027» ([Cape Times, 15 dic 2026](https://iol.co.za/capetimes/2026-12-15-no-buy-2027-could-you-go-a-year-without-unnecessary-shopping/)); lo detectó Investigación el 1 ene (NerdWallet: 12 % lo intentó en enero de 2026, citado en `EXPERIMENTOS.md`; el guion lo comprueba).
+  - **Falta la Prueba** (un Short con vistas sobre el reto, en español o inglés) y no va pegado a E-37 (ahorro y propósitos).
