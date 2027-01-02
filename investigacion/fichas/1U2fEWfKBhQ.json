@@ -1,0 +1,117 @@
+{
+ "id": "1U2fEWfKBhQ",
+ "url": "https://www.youtube.com/shorts/1U2fEWfKBhQ",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "duracion_s": 16,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje conduciendo con un coche humeando y factura de reparación gigante de $400",
+  "tecnica": "problema cotidiano impactante combinado con pregunta retórica directa",
+  "por_que_engancha": "Genera empatía inmediata y plantea un escenario de estrés financiero real que afecta a la mayoría"
+ },
+ "segundo_gancho": "La revelación de la estadística del gobierno federal (37% no puede pagarlo)",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Conductor asustado con factura de 400 dólares y luz de check engine",
+   "tecnica_visual": "animación 2D sencilla de monigote con elementos de UI claros y llamativos"
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 6,
+   "que_se_ve": "Estadística de la reserva federal con iconos de personas (rojas las que no pueden)",
+   "tecnica_visual": "grid de monigotes donde se resaltan en rojo los afectados"
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 8,
+   "que_se_ve": "Opciones de préstamo, tarjeta de crédito o saltarse el pago",
+   "tecnica_visual": "iconografía móvil minimalista y transiciones rápidas de tarjetas"
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 13,
+   "que_se_ve": "Inflación representada con un globo que se infla y cambia de 400 a 550 dólares",
+   "tecnica_visual": "metáfora visual de globo con bomba de aire y gráfica de tendencia alcista"
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 16,
+   "que_se_ve": "Calendario y frasco de ahorros sumando 25 dólares semanales hasta el sello PASS",
+   "tecnica_visual": "contador progresivo y animación de sellos de éxito con confeti"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 6,
+  "segundos_por_plano_medio": 2.6,
+  "comentario": "Ritmo muy ágil, cada 2-3 segundos cambia el concepto visual para evitar el abandono"
+ },
+ "momento_wow": {
+  "segundo": 9,
+  "que_pasa": "El salto inflacionario del globo de 400 a 550 dólares con una animación de inflado"
+ },
+ "cierre": {
+  "tipo": "celebración de logro con sello de aprobado",
+  "hace_bucle": false,
+  "cta": "consejo de ahorro semanal integrado orgánicamente"
+ },
+ "tipografia": {
+  "estilo": "palo seco bold gruesa y muy legible (tipo Montserrat o Impact)",
+  "animacion": "aparición pop con rebote y cambio de color en palabras clave",
+  "subtitulos": "dinámicos estilo karaoke palabra por palabra"
+ },
+ "color_y_luz": "paleta pastel limpia con acentos vibrantes en amarillo, rojo alerta y verde éxito",
+ "camara_y_transiciones": [
+  "zoom in sutil",
+  "cortes directos sincronizados con el beat",
+  "paneos verticales rápidos"
+ ],
+ "efectos": [
+  "confeti final",
+  "vibración de pantalla en impacto",
+  "efectos de dibujo animado clásico"
+ ],
+ "graficos_y_datos": "uso de infografías vectoriales limpias (grid de personas, globo, frasco de dinero y calendario)",
+ "sonido": {
+  "voz": "locución masculina enérgica, clara y cercana",
+  "musica": "beats upbeat de lo-fi moderno con ritmo constante",
+  "efectos_sonido": [
+   "bocina",
+   "clic de UI",
+   "inflado de globo",
+   "sello de aprobado",
+   "pop"
+  ],
+  "mezcla": "voces y efectos en primer plano con música equilibrada de fondo"
+ },
+ "que_lo_hace_premium": [
+  "sincronización milimétrica entre audio, gráficos y efectos",
+  "metáforas visuales claras para conceptos económicos abstractos (inflación como globo)",
+  "calidad y limpieza en los vectores"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Grid animado de monigotes con cambio de color condicional",
+   "como_hacerlo_en_codigo": "Mapear un array de 100 elementos en React usando interpolate para cambiar el color de fill de gris a rojo según el porcentaje de la encuesta."
+  },
+  {
+   "tecnica": "Efecto globo de inflación con escalado dinámico",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame y spring para animar la propiedad transform: scale() de un SVG de globo mientras se actualiza el texto del precio con interpolación numérica."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una plantilla automatizada en Remotion donde ingreses una cifra y una estadística y genere todo el desglose visual de monigotes e inflación automáticamente.",
+ "titulo": "The $400 Test#shorts",
+ "canal": "Debt Horizon",
+ "vistas": 1717,
+ "ratio": null,
+ "comentarios_yt": 0,
+ "likes_yt": 3,
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "stickman",
+ "se_entiende_fuera": "no del todo (dato de EE. UU.)",
+ "fecha_ficha": "2027-01-02"
+}

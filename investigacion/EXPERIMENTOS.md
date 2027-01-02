@@ -2,7 +2,7 @@
 
 *Lo leen todos los agentes antes de decidir. Arriba, lo más reciente. Limpiado el 26 dic 2026: todo lo anterior está, íntegro,
 en `investigacion/historico/EXPERIMENTOS-hasta-26-dic.md` (consúltalo solo si buscas una hipótesis vieja). **La numeración
-sigue en H110.***
+sigue en H111.***
 
 **Quién escribe qué:** Investigación, Ideas y el manager abren hipótesis · Producción y Decisiones apuntan qué publicación
 prueba cada una · **Resultados** mide y es el único que mueve a ESCALAR o MATAR, con cifras.
@@ -107,6 +107,23 @@ Las fórmulas bloqueadas están en `ERRORES.md`. Además: retos de ahorro con ca
   TikTok? Si es así, el problema de Instagram es de la cuenta (pocos seguidores), no del vídeo.
 
 ## Hipótesis de Investigación, por fecha
+
+### Abiertas el 2 ene (Investigación, ronda nocturna: 25 fichas, las 25 de Gemini; 18 canales pequeños revisados)
+- **H111 · Un básico que abre con «tu» y un objeto que tienes en la mano («De tu café de 3 dólares, ¿cuánto se queda la cafetería?») y lo reparte en la mesa hasta la
+  moneda que queda llega a 1.000 en Instagram y saca más comentarios y guardados por cada 100 alcanzados que un básico que abre con la empresa o con una cifra grande.**
+  Fuera es el suelo más alto en español de este mes: **Detrás del dinero 13 de 17 ≥1.000** («¿Cuánto gana realmente un bar por cada cerveza?» **30,8 mil, r 411, 32 comentarios**,
+  `N1U1XJ1THQk` G), El dinero detrás de las cosas (gasolinera 7,5 mil, `-6Lfizy-ZU4` G; 17 de 18 en diciembre), **Dineroscopio 18 de 20** («¿Cuánto de tus 1.000 € guarda el
+  banco?» 1,8 mil, `-zEdubcpsoY` G) y **Con Asterisco 20 de 20** («Spotify gratis: cuánto gana contigo», `9mAB7nZTok4` G; «Pagar con tarjeta en el bar: quién se queda un trozo
+  de tu café»). RADAR #2, técnica 48. **En contra:** el mismo canal sin reparto cae («¿Por qué cada vez es más cara una caña?» 828; peluquería 677); nuestra Vengadores (W52-16,
+  500) repartía la entrada de 10 $ pero abría con la taquilla y no con «tu». **Matiz a H110:** estos canales duran 40–57 s y no bajan: la frase decide, no los segundos.
+  **Probar (Temas, Ideas y Guion):** W01-08 (EBITDA, básico de «La cafetería») abre con el café de la serie en la mesa de Alain: «De tu café de 3 dólares, ¿cuánto se queda la
+  cafetería?», el café se reparte en platillos y la voz dice solo la moneda final; después, el salto a «una empresa que “gana” mil millones». Si W01-08 ya no se puede tocar,
+  el básico suelto del dom 10 en este molde (casilla **P/S** o **cómo gana dinero un negocio**). **Métrica:** vistas en Instagram a 7 d ≥ 1.000, (guardados + compartidos) /
+  alcance ≥ 2 % (H106) y comentarios por 1.000 vistas frente a W01-04.
+- **Refuerzo H108 (el título de la parte 2 trae la amenaza nueva):** historiasin.contar, «La casa gris, parte 1» 1,9 mil → parte 2 «El monstruo NO tiene cara… y me saludó» 1,4 mil
+  (**75 %**, `IO5dbIaOM70` G); Trazo Vivo repite el título y solo cambia «Parte 2/3»: **9–30 %** (boda 1.175 → 350; vecino 947 → 83; canal 2 de 18, `Y_N5v1mYqqc` G). Y cuentumbra
+  (**6 de 7**) titula cada parte con una prohibición nueva («Si algo baja del piso 8 con tu cara… NO subas a casa | Parte 2», 1,3 mil). **Probar:** lo dicho para W01-06 y W01-07.
+- **Refuerzo H75 (pregunta trampa):** Dineroscopio «Pregunta trampa: ¿Ana o Leo?» 1,6 mil en 27 s, con cuenta atrás (`i69MODsCvN4` G; técnica 49). Sigue faltando nuestro tercer vídeo.
 
 ### Abiertas el 1 ene (Investigación, ronda nocturna: 25 fichas, 18 de Gemini y 7 de Claude con fotogramas; 36 canales pequeños revisados)
 - **H110 · Un básico de 25–30 s cuyo título y primera frase son una afirmación que te corrige sobre algo famoso («Una película hace mil millones… y puede perder

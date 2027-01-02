@@ -1,0 +1,169 @@
+{
+ "id": "-6Lfizy-ZU4",
+ "url": "https://www.youtube.com/shorts/-6Lfizy-ZU4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "¿Cuánto gana REALMENTE una gasolinera por cada litro de gasolina? ⛽💰",
+ "canal": "El dinero detrás de las cosas",
+ "vistas": 7531,
+ "ratio": 17.8,
+ "duracion_s": 57,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y economía cotidiana",
+ "hook": {
+  "texto_y_visual_0_3s": "Visual de personaje stickman enojado ante el surtidor marcando 75,00 € con audio: 'Te cobra 75 euros por llenar el depósito y no gana ni para un café'.",
+  "tecnica": "Contraste de emoción extrema + cifra de dolor financiero cotidiano",
+  "por_que_engancha": "Conecta de inmediato con la frustración colectiva por el precio de la gasolina y plantea una paradoja intrigante sobre dónde va el dinero."
+ },
+ "segundo_gancho": "En el segundo 15, la transición al mostrador con el desglose gráfico de monedas y la aparición de 'Hacienda' reteniendo la mayor parte del dinero.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Cliente sorprendido ante el surtidor que marca 75,00 € mientras la voz explica el nulo beneficio por el combustible.",
+   "tecnica_visual": "Zoom in a la pantalla del surtidor y expresión facial exagerada estilo cartoon."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 7,
+   "que_se_ve": "Plano general del monolito de precios 'GASOLANDIA' con valores de 95 y Diésel.",
+   "tecnica_visual": "Desplazamiento vertical de cámara (Pan down/up) con brillo animado en los números."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 12,
+   "que_se_ve": "El cliente se pone rojo de ira reclamando al empleado de la gasolinera.",
+   "tecnica_visual": "Cambio de color de piel interpolado a rojo + líneas de impacto de enfado (speed lines)."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 16,
+   "que_se_ve": "El empleado sostiene billetes que se esfuman; la acción pasa al mostrador con pilas de monedas.",
+   "tecnica_visual": "Animación de desvanecimiento de elementos y transición suave al interior de la tienda."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 21,
+   "que_se_ve": "Personaje 'Hacienda' con traje morado y saco de dinero confiscando más de la mitad de las monedas.",
+   "tecnica_visual": "Entrada en slide lateral de personaje con accesorios temáticos (gafas de dinero, saco con €)."
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 25,
+   "que_se_ve": "Un operario de refinería se lleva otra gran pila de monedas por el coste del producto base.",
+   "tecnica_visual": "Animación de arrastre de assets (monedas) sincronizada con la voz off."
+  },
+  {
+   "desde_s": 25,
+   "hasta_s": 29,
+   "que_se_ve": "El cliente protesta en caja mientras se ilustra el transporte en camión cisterna.",
+   "tecnica_visual": "Corte rápido a fondo exterior con camión cisterna en movimiento."
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 33,
+   "que_se_ve": "Tanques de reserva y personaje petrolero con chistera recibiendo su tajada.",
+   "tecnica_visual": "Uso de simbología de poder/capitalismo (chistera, billetes en los ojos)."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 37,
+   "que_se_ve": "Mostrador mostrando pagos de sueldos, luz, seguros y el datáfono cobrando comisión bancaria.",
+   "tecnica_visual": "Iconografía dinámica que aparece en secuencia tipo pop-in."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 43,
+   "que_se_ve": "Quedan solo dos monedas en el mostrador para el dueño; el empleado rompe a llorar.",
+   "tecnica_visual": "Efecto de gotas de lágrimas animadas y contraste cuantitativo (mucha moneda vs 2 monedas)."
+  },
+  {
+   "desde_s": 43,
+   "hasta_s": 47,
+   "que_se_ve": "Comparativa con la cajera del supermercado manejando mucho dinero sin ser de ella.",
+   "tecnica_visual": "Cambio completo de escenario (supermercado) para reforzar la analogía narrativa."
+  },
+  {
+   "desde_s": 47,
+   "hasta_s": 50,
+   "que_se_ve": "Ventas adicionales: máquina de café, bocadillos y lavado de coches sumando margen real.",
+   "tecnica_visual": "Aparición de monedas doradas y destellos de luz festivos."
+  },
+  {
+   "desde_s": 50,
+   "hasta_s": 57,
+   "que_se_ve": "El cliente se marcha a la gasolinera 'Low Cost', donde reaparece Hacienda sonriendo con la misma bolsa de impuestos.",
+   "tecnica_visual": "Travelling hacia el letrero Low Cost y remate cómico con la reaparición del personaje de Hacienda."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.1,
+  "comentario": "Ritmo muy dinámico y continuo. Cada idea teórica tiene su equivalencia visual instantánea sin pausas muertas."
+ },
+ "momento_wow": {
+  "segundo": 17,
+  "que_pasa": "La aparición del personaje de Hacienda vestido de traje morado retirando de un manotazo la gran pila de monedas del mostrador."
+ },
+ "cierre": {
+  "tipo": "Giro irónico / remate educativo",
+  "hace_bucle": false,
+  "cta": "ninguno"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold redondeada con borde negro grueso y relleno blanco/amarillo.",
+  "animacion": "Pop de tamaño al aparecer cada palabra keyframeada.",
+  "subtitulos": "Ubicados en la zona inferior central, destacando palabras clave en amarillo o azul."
+ },
+ "color_y_luz": "Estética cel-shading en 2.5D con paleta de colores vibrante y alta saturación. Iluminación limpia de dibujos animados.",
+ "camara_y_transiciones": [
+  "Zooms in rápidos para enfatizar emociones de los personajes",
+  "Panorámicas laterales rápidas entre el surtidor y la tienda",
+  "Cortes directos para saltos de contexto (supermercado, refinería)"
+ ],
+ "efectos": [
+  "Líneas de impacto (speed lines) para enojo",
+  "Partículas de destello (sparkles) en monedas y billetes",
+  "Lágrimas animadas en sprite sheet",
+  "Cambio de color de tez por expresiones"
+ ],
+ "graficos_y_datos": "Representación cuantitativa del dinero mediante pilas de monedas de oro en 3D/2.5D que suben y bajan.",
+ "sonido": {
+  "voz": "Masculina en español neutro/España, con tono divulgativo, enérgico y expresivo.",
+  "musica": "Tema de fondo rítmico estilo lo-fi / upbeat sutil que sostiene el ritmo sin tapar la voz.",
+  "efectos_sonido": [
+   "Cha-ching de caja registradora",
+   "Pop al aparecer textos o monedas",
+   "Sonido de llanto exagerado",
+   "Whoosh en transiciones de cámara"
+  ],
+  "mezcla": "Voz en primer plano (amplitud máxima), música atenuada (-18dB) y SFX puntuales marcando acentos."
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes stickman muy expresivos con rig completo",
+  "Entorno 3D cel-shaded bien integrado con elementos 2D",
+  "Narración pedagógica que simplifica conceptos fiscales complejos con metáforas visuales claras"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Pilas de monedas dinámicas (Stack Reduction)",
+   "como_hacerlo_en_codigo": "Crear un componente <CoinStack count={count} />. Usar 'interpolate' o 'spring' de Remotion para animar la propiedad 'count' de 50 a 2. Iterar en un map() renderizando elementos <Img /> u objetos 3D empilados en Y con offset dinámico."
+  },
+  {
+   "tecnica": "Aura de ira con cambio de color",
+   "como_hacerlo_en_codigo": "Usar 'interpolateColors' de Remotion pasando la variable frame para cambiar el fill de la cara de '#FFFFFF' a '#FF0000'. Superponer un SVG de líneas de impacto escalado con 'spring({ frame, fps, config: { mass: 0.5 } })'."
+  },
+  {
+   "tecnica": "Subtítulos estilo Pop-word",
+   "como_hacerlo_en_codigo": "Mapear un JSON con timestamps por palabra. Usar 'spring' con overshoot (bounciness) para escalar de 0.8 a 1.2 y volver a 1.0 justo cuando la palabra actual coincide con (frame / fps)."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo explicativo corto titulado '¿A dónde van tus 100€ de cuota de autónomo?' usando el mismo concepto de despiece visual con monedas/sacos entregados a diferentes entidades (Sanidad, Pensiones, Gestoría, Infraestructuras).",
+ "comentarios_yt": 5,
+ "likes_yt": 265,
+ "mecanismo_humor": "personaje tipo (Hacienda que se lo lleva) + ironía",
+ "estilo_visual": "stickman / pizarra",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

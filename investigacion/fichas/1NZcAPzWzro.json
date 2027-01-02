@@ -1,0 +1,127 @@
+{
+ "id": "1NZcAPzWzro",
+ "url": "https://www.youtube.com/shorts/1NZcAPzWzro",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "duracion_s": 32,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales y dilemas éticos morales sobre dinero",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano frontal de un edificio 3D con una ventana iluminada y la cifra de 180.000 € flotando mientras la locución dice que tu abuela te deja su piso solo a ti.",
+  "tecnica": "Planteamiento de conflicto dilemático instantáneo con una cifra de dinero atractiva y específica.",
+  "por_que_engancha": "Genera curiosidad financiera y apela al interés personal directo ('Solo a ti') combinando una herencia apetecible con un dilema inmediato."
+ },
+ "segundo_gancho": "A los 5 segundos añade el giro narrativo: 'Pero tu hermano la cuidó 5 años cada día mientras tú vivías en otra ciudad'.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Edificio 3D con ventana brillante, llave dorada en primer plano y cartel de 180.000 €.",
+   "tecnica_visual": "Render 3D estilizado con contraste de iluminación en la ventana y tipografía bold destacada."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Personaje avatar en un sillón rojo (abuela) siendo atendido por otro personaje (hermano).",
+   "tecnica_visual": "Plano medio en espacio 3D interior con iluminación cálida de lámpara de pie."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 11,
+   "que_se_ve": "El personaje principal con maleta en otra ciudad, observando a lo lejos la llave.",
+   "tecnica_visual": "Cambio de perspectiva y escenografía minimalista para denotar distancia física y culpa."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 15,
+   "que_se_ve": "Primer plano de un folio con el título 'TESTAMENTO' y la frase 'Mi piso, a mi nieto/a.'.",
+   "tecnica_visual": "Zoom in a documento plano con subrayado animado."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 19,
+   "que_se_ve": "Escena de Nochebuena con calendario de 'Año 5 de 5' y el hermano evitando la mirada.",
+   "tecnica_visual": "Composición escénica narrativa con contador de tiempo en la pared."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 26,
+   "que_se_ve": "Comparativa de escenarios con palets de dinero: 90.000€ cada uno vs 180.000€ para ti.",
+   "tecnica_visual": "Visualización de datos con billetes 3D acumulándose dinámicamente."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 32,
+   "que_se_ve": "Vuelta al fachada del edificio con dos botones interactivos: 'SÍ Lo reparto' / 'NO Es mío'.",
+   "tecnica_visual": "Interfaz tipo videojuego de toma de decisiones (RPG/Choice)."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 4.5,
+  "comentario": "Ritmo constante marcado por la voz en off, sincronizado con cambios de plano claros que desarrollan el dilema paso a paso."
+ },
+ "momento_wow": {
+  "segundo": 20,
+  "que_pasa": "Aparición de las dos opciones con pilas de dinero en 3D (90k/90k vs 180k/0k) dramatizando la elección ética visualmente."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción / Dilema de opción múltiple",
+  "hace_bucle": false,
+  "cta": "Comenta SÍ o NO (Mañana parte 2)"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra bold (estilo Montserrat/Futura) en blanco y amarillo con borde/sombra negra.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz en off (estilo karaoke/caption directo).",
+  "subtitulos": "Subtítulos dinámicos en la parte superior e inferior según el foco de atención."
+ },
+ "color_y_luz": "Paleta cálida y acogedora en interiores (tonos madera, amarillo, rojo) con luces focales 3D suaves que destacan personajes y elementos clave.",
+ "camara_y_transiciones": [
+  "Cortes directos entre estancias 3D",
+  "Zoons lentos hacia el centro de la escena",
+  "Ángulos frontales simétricos estilo diorama"
+ ],
+ "efectos": [
+  "Brillo deslumbrante en la ventana",
+  "Sombras suaves en tiempo real en entorno 3D",
+  "Bordes iluminados en botones de opción"
+ ],
+ "graficos_y_datos": "Cifras de dinero destacadas en carteles amarillos y representación tridimensional de fajos de billetes para cuantificar las decisiones.",
+ "sonido": {
+  "voz": "Voz masculina clara, pausada y expresiva en español neutro/de España.",
+  "musica": "Música de fondo misteriosa y de tensión reflexiva (synth/ambiente bajo).",
+  "efectos_sonido": [
+   "Woosh de transición",
+   "Sonido de golpe/impacto al mostrar cifras",
+   "Click al aparecer las opciones"
+  ],
+  "mezcla": "Voz muy presente en primer plano con la música secundaria para no distraer de la historia."
+ },
+ "que_lo_hace_premium": [
+  "Estética 3D unificada tipo diorama/minimalista de alta calidad gráfica.",
+  "Diseño de personajes abstracto pero altamente expresivo a través de la mirada/postura.",
+  "Integración fluida de la interfaz de usuario estilo juego de decisiones dentro del vídeo."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico sincronizado palabra por palabra (Subtítulos tipo Karaoke)",
+   "como_hacerlo_en_codigo": "Utilizar un array de palabras con sus timestamps de inicio/fin. Usar `useCurrentFrame()` de Remotion con `interpolate` para alternar opacity/scale de la palabra activa actual."
+  },
+  {
+   "tecnica": "Botonera de decisión interactiva flotante",
+   "como_hacerlo_en_codigo": "Crear componentes React estilizados con Tailwind/CSS (border-radius, shadow, backdrop-blur). Animarlos usando `spring()` de Remotion para un efecto 'pop' con easing elástico al aparecer."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un dilema de inversión/ahorro en 3D estilo diorama donde el usuario deba decidir entre gastar dinero en un coche nuevo o invertirlo en un fondo indexado a 10 años, mostrando el crecimiento del montón de dinero visualmente según la elección.",
+ "titulo": "Tu abuela te deja su piso… solo a ti 🏠 ¿Lo repartes? #shorts",
+ "canal": "Dineroscopio",
+ "vistas": 1145,
+ "ratio": null,
+ "comentarios_yt": 3,
+ "likes_yt": 7,
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "3D diorama",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

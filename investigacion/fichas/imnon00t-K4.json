@@ -1,0 +1,102 @@
+{
+ "id": "imnon00t-K4",
+ "url": "https://www.youtube.com/shorts/imnon00t-K4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "duracion_s": 29,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Cómo puede costar más barata una casa de $500k que una de $400k (cara partida y texto gigante amarillo).",
+  "tecnica": "pregunta contraria a la intuición económica + cara dividida",
+  "por_que_engancha": "Genera curiosidad inmediata al plantear una paradoja matemática que rompe con la lógica común del mercado inmobiliario."
+ },
+ "segundo_gancho": "Al revelar que el tipo de interés hace que una propiedad más cara resulte en una cuota mensual inferior.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Dos tomas del creador con gafas y camisa de rayas conversando consigo mismo, texto superior en amarillo.",
+   "tecnica_visual": "Split screen (pantalla partida) simulando diálogo entre dos personajes con diferentes condiciones hipotecarias."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 14,
+   "que_se_ve": "Diálogo alternando ambos personajes debatiendo sus pagos mensuales.",
+   "tecnica_visual": "Cortes rápidos de plano y contraplano con inserción de cifras clave flotando."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 22,
+   "que_se_ve": "Discusión sobre el pago inicial (down payment) y el tipo de interés del 7% frente al 3%.",
+   "tecnica_visual": "Uso de gráficos de comparación de datos con destacados en rojo y verde."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 29,
+   "que_se_ve": "Conclusión comparando ambas hipotecas y broma final sobre la máquina del tiempo.",
+   "tecnica_visual": "Tabla resumen final con los datos de las dos hipotecas y remate humorístico."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 2.4,
+  "comentario": "Ritmo muy ágil basado en el intercambio rápido de preguntas y respuestas entre los dos personajes simulados."
+ },
+ "momento_wow": {
+  "segundo": 21,
+  "que_pasa": "Se revela la diferencia clave: el préstamo de $400k tiene un interés del 7% frente al 3% del de $500k."
+ },
+ "cierre": {
+  "tipo": "humorístico / abrupto",
+  "hace_bucle": false,
+  "cta": "ninguna explícita"
+ },
+ "tipografia": {
+  "estilo": "sans-serif gruesa, estilo meme financiero moderno",
+  "animacion": "aparición por salto de palabra (pop-up)",
+  "subtitulos": "palabras clave resaltadas en amarillo, rojo y verde según el contexto emocional o numérico"
+ },
+ "color_y_luz": "Iluminación interior de oficina hogareña, tonos cálidos con detalles en rojo y verde para destacar diferencias financieras.",
+ "camara_y_transiciones": [
+  "plano medio fijo",
+  "cambios de ángulo mediante edición de vídeo vertical",
+  "efecto de split screen"
+ ],
+ "efectos": [
+  "zoom in rápido en palabras clave",
+  "aparición de gráficos flotantes con sombra paralela"
+ ],
+ "graficos_y_datos": "Cifras de precios de viviendas, pagos mensuales y porcentajes de interés mostrados con tipografía grande y colores contrastados.",
+ "sonido": {
+  "voz": "dinámica, con cambios de tono para diferenciar los dos personajes",
+  "musica": "sutil pista de fondo tipo corporativa ligera",
+  "efectos_sonido": [
+   "quiebres de voz y risas sutiles"
+  ],
+  "mezcla": "voces limpias y nítidas al frente"
+ },
+ "que_lo_hace_premium": [
+  "interpretación dual convincente",
+  "claridad visual en la explicación de conceptos financieros complejos",
+  "uso estratégico de colores para comparar escenarios"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Comparativa de tarjetas financieras con colores dinámicos",
+   "como_hacerlo_en_codigo": "Usar componentes de React con `interpolate` para animar la entrada de dos tarjetas de datos financieras con bordes de color verde y rojo basados en los valores de ahorro o gasto."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo comparativo en código usando gráficos animados de barras que muestren cómo el tipo de interés afecta más al pago mensual que el precio total de compra de una vivienda.",
+ "titulo": "How Can a $500K Home Cost LESS Per Month Than a $400K Home? #Mortgage #RealEstate #Shorts",
+ "canal": "Index Nest Academy",
+ "vistas": 1328,
+ "ratio": null,
+ "comentarios_yt": 4,
+ "likes_yt": 6,
+ "mecanismo_humor": "giro (la cara sale más barata)",
+ "estilo_visual": "texto grande",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

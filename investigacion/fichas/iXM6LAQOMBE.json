@@ -1,0 +1,134 @@
+{
+ "id": "iXM6LAQOMBE",
+ "url": "https://www.youtube.com/shorts/iXM6LAQOMBE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "La recién llegada · Parte 1 | ¿Qué harías tú? 🅰️ o 🅱️ #shorts",
+ "canal": "¿Aceptarías el trato?",
+ "vistas": 1695,
+ "ratio": 169.5,
+ "duracion_s": 42.48,
+ "formato": "motion sin cara",
+ "nicho": "Inversión inmobiliaria y prevención de estafas financieras",
+ "hook": {
+  "texto_y_visual_0_3s": "Aterrizas en Dubái con los ahorros de diez años en la cuenta, con una maleta y un gráfico emergente de ahorros.",
+  "tecnica": "In media res + storytelling inmersivo en 2ª persona + alta carga emocional de riesgo financiero.",
+  "por_que_engancha": "Apela al esfuerzo acumulado ('ahorros de diez años') y sitúa al espectador en un entorno exótico y de alto riesgo/recompensa como Dubái."
+ },
+ "segundo_gancho": "Aparece un hombre elegante en la cola del taxi ('Karim') que le ofrece una ganga inmobiliaria fuera de mercado solo hasta el día siguiente.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Protagonista en el aeropuerto de Dubái con maleta y gráfico de barras de sus ahorros acumulados.",
+   "tecnica_visual": "Ilustración 2D vectorial, pop-up animado de card financiera con gráfico de barras."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 9.5,
+   "que_se_ve": "Cola de taxis con skyline y Burj Khalifa al atardecer; broker elegante presentándose con bocadillo de diálogo.",
+   "tecnica_visual": "Parallax suave de fondo urbano, bocadillo de chat emergente tipo cómic."
+  },
+  {
+   "desde_s": 9.5,
+   "hasta_s": 17.5,
+   "que_se_ve": "Mano sosteniendo tarjeta dorada de visita con badges de oferta (-20% bajo mercado) y reloj de urgencia.",
+   "tecnica_visual": "Primer plano cenital/perspectiva de tarjeta de crédito/visita con pop-ups superpuestos con badge de descuento y badge de escasez."
+  },
+  {
+   "desde_s": 17.5,
+   "hasta_s": 22,
+   "que_se_ve": "Habitación de hotel de noche; entra notificación emergente de WhatsApp de un remitente desconocido.",
+   "tecnica_visual": "Cambio de paleta a noche, banner de notificación flotante de iOS animado con spring."
+  },
+  {
+   "desde_s": 22,
+   "hasta_s": 29.5,
+   "que_se_ve": "Mano sujetando smartphone oscuro; chat de WhatsApp con fotos del apartamento, vistas y mensajes de presión.",
+   "tecnica_visual": "Mockup interactivo de smartphone con render progresivo de mensajes y scroll de chat."
+  },
+  {
+   "desde_s": 29.5,
+   "hasta_s": 32.5,
+   "que_se_ve": "Plano cerrado de la protagonista atónita ante la revelación: jamás le dio su número de teléfono.",
+   "tecnica_visual": "Zoom dramático in a la expresión facial con cambio de iluminación a sombras duras."
+  },
+  {
+   "desde_s": 32.5,
+   "hasta_s": 42.48,
+   "que_se_ve": "Fondo negro con Karim ensombrecido y botones interactivos A y B para votar el siguiente paso en comentarios.",
+   "tecnica_visual": "UI de gamificación interactiva ('Elige tu propia aventura') con botones estilo encuesta y spotlight dramático."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 6.07,
+  "comentario": "Ritmo de thriller narrativo pausado pero constante, donde la tensión se construye mediante la introducción sucesiva de evidencias visuales (tarjeta, chat, cronómetro) en vez de cortes frenéticos."
+ },
+ "momento_wow": {
+  "segundo": 29.5,
+  "que_pasa": "La protagonista se da cuenta de que nunca le dio su número al desconocido; la música se vuelve lúgubre y Karim aparece en penumbra mirando a cámara con tono amenazante."
+ },
+ "cierre": {
+  "tipo": "Gamificación interactiva (Elige tu propia aventura)",
+  "hace_bucle": false,
+  "cta": "Te leo en los comentarios (elección A o B para la Parte 2)"
+ },
+ "tipografia": {
+  "estilo": "Serif elegante para títulos narrativos combinada con Sans-serif geométrica para subtítulos e interfaz UI.",
+  "animacion": "Subtítulos karaoke palabra por palabra sincronizados con voz; badges con animación de escala tipo bounce.",
+  "subtitulos": "Texto blanco centrado con resaltado amarillo/blanco en palabras clave."
+ },
+ "color_y_luz": "Comienza con tonos cálidos y dorados asociados al lujo de Dubái y vira progresivamente hacia tonos fríos, azul medianoche y negro absoluto para evocar peligro y misterio.",
+ "camara_y_transiciones": [
+  "Cortes directos sincronizados con revelaciones narrativas",
+  "Zoom in sutil hacia elementos clave (tarjeta, pantalla de móvil, cara de sorpresa)",
+  "Efecto viñeta y darkening progresivo de la escena final"
+ ],
+ "efectos": [
+  "Simulación de interfaz de sistema operativo (notificación WhatsApp y chat UI)",
+  "Partículas de brillo sutil en la tarjeta dorada",
+  "Iluminación volumétrica/spotlight sobre el rostro de los personajes"
+ ],
+ "graficos_y_datos": "Widget de cuenta de ahorros con gráfico de barras verde ascendente; badges de porcentaje de descuento (-20%) y alerta de tiempo ('Solo hasta mañana').",
+ "sonido": {
+  "voz": "Locución femenina en español peninsular, tono neutro narrativo que vira a suspense e inquietud.",
+  "musica": "Pista cinematográfica de suspense con pads de sintetizador y ritmo sutil que escala en tensión.",
+  "efectos_sonido": [
+   "Ambiente de aeropuerto y avión",
+   "Foley de tarjeta de visita",
+   "Sonido pop de notificación de smartphone",
+   "Tecleo de mensaje y envío de WhatsApp",
+   "Sting dramático de suspense en el giro argumental"
+  ],
+  "mezcla": "Voz en primer plano cristalina, SFX diegéticos perfectamente sincronizados para acentuar microinteracciones visuales."
+ },
+ "que_lo_hace_premium": [
+  "Estilo de ilustración vectorial consistente y coherente con identidad visual propia.",
+  "Uso impecable de recursos de gamificación para disparar comentarios (retención + engagement).",
+  "Diseño sonoro diegético milimétrico (chat, notificaciones, ambiente).",
+  "Excelente construcción de tensión narrativa aplicada a la divulgación de finanzas y fraudes."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Notificación flotante de app con rebote elástico",
+   "como_hacerlo_en_codigo": "Usar spring({ frame, fps, config: { damping: 12, mass: 0.5, stiffness: 100 } }) para animar el translateY desde -100 hasta 0 y la opacidad de un contenedor flex con borde redondeado y backdrop-blur."
+  },
+  {
+   "tecnica": "Renderizado progresivo de mensajes en pantalla de chat",
+   "como_hacerlo_en_codigo": "Definir un array de mensajes con un timestamp de entrada; calcular frame actual y renderizar cada burbuja con interpolate(frame - msgFrame, [0, 8], [0, 1], { extrapolateLeft: 'clamp' }) con un pequeño desplazamiento en Y."
+  },
+  {
+   "tecnica": "Transición de iluminación ambiental diurna a escena de suspense",
+   "como_hacerlo_en_codigo": "Animar una capa superpuesta con background radial-gradient o backdrop-filter brightness, usando interpolate(frame, [start, end], [1, 0.2]) para oscurecer el fondo dejando visible solo el sujeto con un spotlight."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie interactiva tipo 'Decide tu futuro financiero': el espectador recibe una oferta de inversión en cripto o un préstamo dudoso y debe elegir entre opción A o B en comentarios para ver en la parte 2 si se arruina o multiplica su patrimonio.",
+ "comentarios_yt": 1,
+ "likes_yt": 12,
+ "mecanismo_humor": "giro (el desconocido tiene tu número)",
+ "estilo_visual": "ilustración 2D + chat",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

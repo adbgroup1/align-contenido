@@ -1,0 +1,112 @@
+{
+ "id": "Y_N5v1mYqqc",
+ "url": "https://www.youtube.com/shorts/Y_N5v1mYqqc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "duracion_s": 24,
+ "formato": "motion sin cara",
+ "nicho": "Dilemas de pareja e historias interactivas",
+ "hook": {
+  "texto_y_visual_0_3s": "INVITACIÓN ESPECIAL: Te llega la invitación de boda de tu mejor amigo de toda la vida. Es una ceremonia muy reducida.",
+  "tecnica": "Planteamiento inmediato de un dilema social/relacional comprometido.",
+  "por_que_engancha": "Genera empatía instantánea y curiosidad al presentar una situación incómoda en la que cualquiera podría verse reflejado."
+ },
+ "segundo_gancho": "SOLO PARA UNA PERSONA: La pareja reacciona molesta al ver que no se admiten acompañantes por aforo.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Título upper banner 'INVITACIÓN ESPECIAL'. Los personajes 3D reciben la invitación con un bocadillo de carta con corazón.",
+   "tecnica_visual": "Personajes 3D estilizados en plano frontal con banner de capítulo en la parte superior."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 10,
+   "que_se_ve": "Cambio de banner a 'SOLO PARA UNA PERSONA'. Aparece emoji de duda/molestia y la pareja discute por el límite de aforo.",
+   "tecnica_visual": "Expresión con emoji sobre la cabeza del personaje y bocadillos visuales."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 15,
+   "que_se_ve": "Banner 'UN DILEMA DE PAREJA' con icono de balanza. Se explican las consecuencias de ambas decisiones.",
+   "tecnica_visual": "Iconografía superpuesta y resumen del conflicto emocional."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 19,
+   "que_se_ve": "Banner '¿QUÉ HARÍAS TÚ?'. Aparece cuenta atrás (3, 2, 1) y dos tarjetas de respuesta (A y B).",
+   "tecnica_visual": "Gamificación con temporizador numérico animado y botones interactivos."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 24,
+   "que_se_ve": "Banner 'COMENTA A O B'. Flecha señalando las opciones e invitación a ver la parte 2 o parte 3 según la elección.",
+   "tecnica_visual": "CTA visual persistente con animación de llamado a la acción."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 5,
+  "segundos_por_plano_medio": 4.8,
+  "comentario": "El vídeo mantiene la misma toma de cámara pero se divide en 5 bloques temáticos mediante títulos superiores y cambios de gráficos, asegurando dinamismo constante."
+ },
+ "momento_wow": {
+  "segundo": 15,
+  "que_pasa": "Aparición del temporizador de cuenta atrás (3, 2, 1) y las opciones A/B tipo encuesta de videojuego."
+ },
+ "cierre": {
+  "tipo": "Encuesta interactiva / Gamificación",
+  "hace_bucle": false,
+  "cta": "Comenta A o B para descubrir el desenlace en la parte 2 o 3."
+ },
+ "tipografia": {
+  "estilo": "Fuentes de estilo cómic/gaming en negrita con borde oscuro grueso y relleno brillante.",
+  "animacion": "Entrada rápida del texto del encabezado; subtítulos sincronizados palabra a palabra.",
+  "subtitulos": "Subtítulos centrados en la zona inferior con resaltado amarillo en la palabra activa."
+ },
+ "color_y_luz": "Paleta de colores pastel en escenario e indumentaria (verde, rosa, azul) sobre fondo blanco neutro con iluminación uniforme.",
+ "camara_y_transiciones": [
+  "Cámara plana horizontal fija a la altura de los ojos",
+  "Transición entre bloques mediante cambio de banner de título superior"
+ ],
+ "efectos": [
+  "Emojis emergentes en bocadillo sobre las cabezas",
+  "Efecto de vibración/pop en las tarjetas de opción A y B"
+ ],
+ "graficos_y_datos": "UI de test/quiz interactivo con botones de elección (A y B) y contador numérico de segundos.",
+ "sonido": {
+  "voz": "Voz narrativa en off en español neutro combinada con diálogo de los personajes.",
+  "musica": "Música de fondo suave de estilo suspense cómico / casual game.",
+  "efectos_sonido": [
+   "Pop al aparecer emojis",
+   "Tick-tock / Beep de cuenta atrás"
+  ],
+  "mezcla": "Voz en primer plano limpia y priorizada sobre la música."
+ },
+ "que_lo_hace_premium": [
+  "Consistencia de estilo en renderizado 3D minimalista",
+  "Estructura narrativa por capítulos bien señalizados arriba",
+  "Interacción estilo juego interactivo que fomenta la retención y comentarios"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Subtítulos palabra a palabra con resaltado",
+   "como_hacerlo_en_codigo": "Usar un array de palabras con marcas de tiempo (start, end). En cada frame calcular `currentTime` del audio y renderizar las palabras en un `<div style={{display:'flex', flexWrap:'wrap'}}>`, aplicando `color: '#FFE600'` solo a la palabra donde `currentTime >= word.start && currentTime < word.end`."
+  },
+  {
+   "tecnica": "Banner de encabezado animado según la sección",
+   "como_hacerlo_en_codigo": "Crear un componente `<HeaderBanner section={currentSection} />` que use `spring()` de Remotion para animar la escala y posición Y al cambiar el texto del título en los segundos 0, 4, 10, 15 y 19."
+  }
+ ],
+ "idea_para_ALIGN": "Dilema de finanzas personales: '¿Usar tu paga extra para pagar deudas o irte al viaje de tus sueños con tus amigos? A: Pagar deuda / B: Ir de viaje'. Incluir cuenta atrás de 3 segundos para incitar a responder en comentarios.",
+ "titulo": "¿Qué harías? ¿Vas a la boda sin tu pareja? · Parte 1/3 🤔 #Shorts",
+ "canal": "Trazo Vivo",
+ "vistas": 1175,
+ "ratio": null,
+ "comentarios_yt": 2,
+ "likes_yt": 11,
+ "mecanismo_humor": "identificación",
+ "estilo_visual": "ilustración 2D",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

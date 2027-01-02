@@ -1,0 +1,109 @@
+{
+ "id": "i69MODsCvN4",
+ "url": "https://www.youtube.com/shorts/i69MODsCvN4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "duracion_s": 27,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Texto rojo 'PREGUNTA TRAMPA' sobre fondo verde con nubes y dos platos con monedas.",
+  "tecnica": "Uso de etiqueta de alerta ('Pregunta trampa') y reto cognitivo inmediato.",
+  "por_que_engancha": "Activa la curiosidad y desafía al espectador a adivinar el resultado antes de tiempo."
+ },
+ "segundo_gancho": "¿Quién acaba con más? ¡Piensa rápido!",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Título de pregunta trampa y dos platos con nombres Ana y Leo.",
+   "tecnica_visual": "Aparición flotante de elementos 3D con colores vivos."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 9,
+   "que_se_ve": "Explicación de las reglas de inversión de Ana y Leo con aparición de personaje 3D.",
+   "tecnica_visual": "Zoom y destaque de textos descriptivos con iconos numéricos."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 17,
+   "que_se_ve": "Cuenta atrás de 3 a 1 y revelación del ganador (Ana).",
+   "tecnica_visual": "Animación de cuenta regresiva dinámica y crecimiento acelerado de pilas de monedas."
+  },
+  {
+   "desde_s": 17,
+   "hasta_s": 27,
+   "que_se_ve": "Evolución temporal de las pilas de monedas hasta los 65 años y llamada a la acción.",
+   "tecnica_visual": "Crecimiento simultáneo en 3D con comparativa de cifras y totales finales."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 3.3,
+  "comentario": "Ritmo muy ágil apoyado en la evolución constante de los números y gráficos en pantalla."
+ },
+ "momento_wow": {
+  "segundo": 18,
+  "que_pasa": "Las torres de monedas crecen desproporcionadamente rápido y muestran cómo el interés compuesto beneficia al que empieza antes."
+ },
+ "cierre": {
+  "tipo": "Pregunta de interacción",
+  "hace_bucle": false,
+  "cta": "¿Lo has acertado? Coméntalo en comentarios."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con bordes definidos, estilo arcade moderno o 3D limpio.",
+  "animacion": "Pop-in y escala elástica al aparecer.",
+  "subtitulos": "Texto dinámico palabra por palabra con resaltado de color."
+ },
+ "color_y_luz": "Paleta vibrante y amigable: verde césped, cielo azul suave, monedas doradas brillantes y personajes con ropa colorida.",
+ "camara_y_transiciones": [
+  "Plano general cenital inclinado",
+  "Zoom in rápido en momentos clave",
+  "Paneo vertical para seguir el crecimiento de las torres de monedas"
+ ],
+ "efectos": [
+  "Monedas apareciendo con sonido",
+  "Efecto de pop y rebote en textos",
+  "Partículas o destellos al actualizar contadores"
+ ],
+ "graficos_y_datos": "Pilas de monedas 3D proporcionales al capital acumulado, contadores numéricos animados en tiempo real.",
+ "sonido": {
+  "voz": "Locución masculina enérgica, clara y cercana.",
+  "musica": "Beats rítmicos y alegres de fondo estilo corporativo-casual.",
+  "efectos_sonido": [
+   "Clicks de monedas",
+   "Silbidos de cuenta atrás",
+   "Whoosh en transiciones"
+  ],
+  "mezcla": "Voz muy presente por encima de la música y efectos puntuales perfectamente sincronizados."
+ },
+ "que_lo_hace_premium": [
+  "Modelos 3D limpios y estilizados",
+  "Sincronización milimétrica entre voz, números y animación",
+  "Visualización clara y tangible de un concepto financiero abstracto"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Crecimiento dinámico de torres de monedas 3D",
+   "como_hacerlo_en_codigo": "Usar interpolate() en Remotion para escalar la altura de cilindros 3D en función del valor financiero acumulado año a año."
+  },
+  {
+   "tecnica": "Subtítulos animados palabra por palabra",
+   "como_hacerlo_en_codigo": "Sincronizar un array de palabras con tiempos de audio (frameToWord) usando useCurrentFrame() para aplicar escala y cambio de color dinámico."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo comparativo interactivo donde el usuario deba elegir entre dos estrategias de inversión antes de ver la simulación en tiempo real.",
+ "titulo": "Pregunta trampa: ¿Ana o Leo? 🧠 #shorts",
+ "canal": "Dineroscopio",
+ "vistas": 1598,
+ "ratio": null,
+ "comentarios_yt": 1,
+ "likes_yt": 8,
+ "mecanismo_humor": "giro (la respuesta intuitiva falla)",
+ "estilo_visual": "ilustración 2D",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

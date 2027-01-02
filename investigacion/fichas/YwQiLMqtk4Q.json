@@ -1,0 +1,131 @@
+{
+ "id": "YwQiLMqtk4Q",
+ "url": "https://www.youtube.com/shorts/YwQiLMqtk4Q",
+ "fuente": "gemini",
+ "modelo": "gemini-3.8-flash",
+ "titulo": "Si te depositan un millón por error… NO contestes | Parte 1 #Shorts",
+ "canal": "cuentumbra",
+ "vistas": 1200,
+ "ratio": 63.2,
+ "duracion_s": 22,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales / Storytelling interactivo / Ficción animada",
+ "hook": {
+  "texto_y_visual_0_3s": "ME DEPOSITARON UN MILLÓN sobre UI de app bancaria aumentando saldo con billetes flotando y fondo sunburst.",
+  "tecnica": "Curiosity gap extremo con cifra financiera aspiracional de alto impacto visual.",
+  "por_que_engancha": "Explota la fantasía universal de recibir una fortuna de la nada combinado con un misterio inmediato."
+ },
+ "segundo_gancho": "A los 4-6s cuando revela que no recuerda nada de la noche anterior y aparece con esmoquin y confeti.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Mano sosteniendo smartphone con app bancaria recibiendo depósito verde de $1,000,000.",
+   "tecnica_visual": "Mockup UI vectorial animado con interpolación de números y billetes flotantes."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 4,
+   "que_se_ve": "Notificación de mensaje SMS de número desconocido: 'Gracias por lo de anoche ;)'.",
+   "tecnica_visual": "Slide up de burbuja de chat con pop sonoro y fondo naranja radial."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 7,
+   "que_se_ve": "Personaje asomándose desde la cama con confeti en la cabeza y beso marcado en la mejilla.",
+   "tecnica_visual": "Ilustración de personaje 2D con animación de ojos y transición vertical."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 9,
+   "que_se_ve": "Plano medio con esmoquin elegante; luego mano sosteniendo llave de coche de lujo frente a su bicicleta humilde.",
+   "tecnica_visual": "Comparativa visual cómica mediante escalado de elementos (auto vs bici)."
+  },
+  {
+   "desde_s": 9,
+   "hasta_s": 14,
+   "que_se_ve": "Lista de contactos del móvil con entrada 'NO CONTESTAR' que empieza a parpadear como llamada entrante roja.",
+   "tecnica_visual": "Simulación UI con animación de pulso concéntrico y alerta roja de alta tensión."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 18,
+   "que_se_ve": "Personaje sosteniendo el teléfono vibrando, debatiéndose entre contestar o apagarlo.",
+   "tecnica_visual": "Efecto shake/vibración en el smartphone y rotación sutil del personaje."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 22,
+   "que_se_ve": "Pantalla de decisión interactiva: '¿QUÉ HARÍAS TÚ? A) Contesto la llamada B) Apago el celular'.",
+   "tecnica_visual": "Botones de encuesta gamificada con entrada por resorte y llamada a comentar."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 2.75,
+  "comentario": "Montaje dinámico sincronizado a cada revelación del guion, manteniendo la tensión narrativa hasta el gancho de interacción final."
+ },
+ "momento_wow": {
+  "segundo": 14,
+  "que_pasa": "La pantalla del contacto se convierte abruptamente en una llamada de emergencia con ondas rojas palpitantes y sonido de alerta."
+ },
+ "cierre": {
+  "tipo": "Encuesta interactiva gamificada para maximizar comentarios y retención para parte 2",
+  "hace_bucle": false,
+  "cta": "Comenta A o B. Síguenos: tu voto decide la parte 2"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif extra bold redondeada de estilo cartoon con contorno negro marcado",
+  "animacion": "Pop in con rebote elástico palabra por frase",
+  "subtitulos": "Texto bicoloreado (amarillo y blanco) centrado en tercio superior/inferior con alto contraste"
+ },
+ "color_y_luz": "Colores planos saturados: morados/azules de fondo, verde brillante para dinero/éxito y rojo intenso para peligro/alerta.",
+ "camara_y_transiciones": [
+  "Cortes limpios sincronizados con el audio",
+  "Escalado spring de elementos de interfaz",
+  "Shake en pantalla para simular la llamada vibrando"
+ ],
+ "efectos": [
+  "Sunburst de fondo en rotación continua",
+  "Partículas flotantes de billetes y confeti",
+  "Ondas concéntricas de pulso en la llamada entrante"
+ ],
+ "graficos_y_datos": "Mockups de interfaces móviles limpias (banca, mensajes, contactos, llamada) fáciles de procesar en menos de 1 segundo.",
+ "sonido": {
+  "voz": "Voz masculina en off en español neutro, expresiva y con entonación de misterio/comedia",
+  "musica": "Pista instrumental de misterio ligero con ritmo constante y sutil",
+  "efectos_sonido": [
+   "Ding de notificación bancaria",
+   "Pop de mensaje recibido",
+   "Alerta de llamada telefónica"
+  ],
+  "mezcla": "Voz prominente al frente, música atenuada y efectos de sonido en momentos clave para anclar la atención"
+ },
+ "que_lo_hace_premium": [
+  "Consistencia visual perfecta en el estilo de ilustración vectorial",
+  "Transiciones con físicas elásticas (spring) pulidas",
+  "Estructura narrativa tipo videojuego 'Elige tu propia aventura' que dispara el engagement orgánico"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador financiero animado en UI bancaria",
+   "como_hacerlo_en_codigo": "const val = interpolate(frame, [0, 25], [910742.16, 1000012.50], { extrapolateRight: 'clamp' }); display: new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(val)"
+  },
+  {
+   "tecnica": "Fondo Sunburst giratorio infinito",
+   "como_hacerlo_en_codigo": "const rotation = (frame * 0.8) % 360; transform: `rotate(${rotation}deg)` sobre un SVG centrado con rayos poligonales alternando tonos de morado."
+  },
+  {
+   "tecnica": "Botones de encuesta con animación spring escalonada",
+   "como_hacerlo_en_codigo": "const scaleA = spring({ frame: frame - 10, fps, config: { damping: 12, mass: 0.5 } }); const scaleB = spring({ frame: frame - 18, fps, config: { damping: 12, mass: 0.5 } }); style={{ transform: `scale(${Math.max(0, scale)})` }}"
+  }
+ ],
+ "idea_para_ALIGN": "Caso de estudio gamificado: 'Recibiste $10,000 inesperados... Tienes una deuda de tarjeta al 36% y una inversión con 12% anual. ¿Qué harías tú? A) Pagar toda la deuda B) Invertir todo. Comenta A o B'.",
+ "comentarios_yt": 1,
+ "likes_yt": 20,
+ "mecanismo_humor": "lógica absurda (no recuerdas la noche) + giro",
+ "estilo_visual": "banco",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

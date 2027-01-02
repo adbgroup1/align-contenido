@@ -1,0 +1,107 @@
+{
+ "id": "9nYn7U4E41o",
+ "url": "https://www.youtube.com/shorts/9nYn7U4E41o",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "duracion_s": 52,
+ "formato": "cara + gráficos",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Pregunta grande en pantalla 'CAN YOU AFFORD A $500K HOME?' con imagen de casa.",
+  "tecnica": "pregunta directa al dolor financiero + visual inmediato de la meta",
+  "por_que_engancha": "Ataca una duda aspiracional muy común de forma directa y visual."
+ },
+ "segundo_gancho": "Desglose rápido de los 50.000$ iniciales en el segundo 5.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Presentador hablando a cámara con texto superior en grande.",
+   "tecnica_visual": "Plano medio con texto destacado"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 10,
+   "que_se_ve": "Imagen de casa de $500k seguida de desglose numérico flotante.",
+   "tecnica_visual": "B-roll y gráficos flotantes de texto bold"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 21,
+   "que_se_ve": "Persona calculando en una mesa con calculadora y papeles.",
+   "tecnica_visual": "B-roll realista con overlay de hipoteca"
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 38,
+   "que_se_ve": "Nuevamente presentador y transiciones de gastos mensuales.",
+   "tecnica_visual": "Gráficos de resumen paso a paso"
+  },
+  {
+   "desde_s": 38,
+   "hasta_s": 52,
+   "que_se_ve": "Volante de auto, llamada a la acción y cierre.",
+   "tecnica_visual": "B-roll final con CTA de canal"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 8,
+  "segundos_por_plano_medio": 6.5,
+  "comentario": "Dinámico gracias a la alternancia constante entre el creador y los gráficos de apoyo."
+ },
+ "momento_wow": {
+  "segundo": 35,
+  "que_se_ve": "Revelación de que necesitas $148,000 al año para comprar una casa de 500k."
+ },
+ "cierre": {
+  "tipo": "CTA de canal",
+  "hace_bucle": false,
+  "cta": "Follow Index Nest Academy for more."
+ },
+ "tipografia": {
+  "estilo": "Palo seco bold en mayúsculas (Montserrat/Gotham)",
+  "animacion": "Pop-in rápido palabra por palabra",
+  "subtitulos": "Dinámicos centrados arriba con resaltado de color amarillo"
+ },
+ "color_y_luz": "Luz cálida de estudio en casa y tonos naturales en los b-rolls",
+ "camara_y_transiciones": [
+  "Corte directo limpio",
+  "Zoom in sutil en cámara"
+ ],
+ "efectos": [
+  "Pop de texto",
+  "Zoom en gráficos"
+ ],
+ "graficos_y_datos": "Cifras financieras claras con dólar y porcentajes grandes en amarillo y blanco.",
+ "sonido": {
+  "voz": "Voz en off cercana, segura y pausada",
+  "musica": "Fondo lo-fi corporativo sutil",
+  "efectos_sonido": [
+   "Whoosh en texto"
+  ],
+  "mezcla": "Voz clara por encima de la música"
+ },
+ "que_lo_hace_premium": [
+  "Uso inteligente de B-rolls de alta calidad",
+  "Gráficos perfectamente sincronizados con la voz",
+  "Diseño limpio sin saturar la pantalla"
+ ],
+ "nota_calidad_visual_1_10": 8,
+ "recetas_remotion": [
+  {
+   "tecnica": "Texto dinámico con resaltado amarillo",
+   "como_hacerlo_en_codigo": "Usar un componente de React con useCurrentFrame() para animar la escala y color de cada palabra en base a marcas de tiempo."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una plantilla en Remotion que simule una calculadora financiera interactiva donde los números suban o bajen automáticamente según el precio de la vivienda.",
+ "titulo": "How Much Do You Need to Earn to Afford a $500K House?",
+ "canal": "Index Nest Academy",
+ "vistas": 1547,
+ "ratio": null,
+ "comentarios_yt": 2,
+ "likes_yt": 18,
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "texto grande + calculadora",
+ "se_entiende_fuera": "no del todo (cifras de EE. UU.)",
+ "fecha_ficha": "2027-01-02"
+}

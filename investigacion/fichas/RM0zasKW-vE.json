@@ -1,0 +1,128 @@
+{
+ "id": "RM0zasKW-vE",
+ "url": "https://www.youtube.com/shorts/RM0zasKW-vE",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "La bolsa cae un 30 %: ¿vendes, esperas o compras? 😰 Parte 1 #shorts",
+ "canal": "Dineroscopio",
+ "vistas": 936,
+ "ratio": 16.1,
+ "duracion_s": 36,
+ "formato": "motion sin cara",
+ "nicho": "Finanzas personales e inversión",
+ "hook": {
+  "texto_y_visual_0_3s": "Audio: 'Imagina esto. Llevas 5 años invirtiendo...' Visual: Pantalla de móvil con notificación y gráfica de saldo creciendo velozmente hasta 20.000 €.",
+  "tecnica": "Framing hipotético + Aceleración visual de cifras (deseo de rentabilidad)",
+  "por_que_engancha": "Sitúa al usuario en una situación de éxito financiero ficticio antes de introducir un conflicto dramático e inmediato."
+ },
+ "segundo_gancho": "La repentina caída del -30% (-6.000 €) en la cartera en un solo lunes, activando una alerta roja y sonido de alarma.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Notificación de cartera y gráfica subiendo rápidamente de 3.251 € a 20.000 €.",
+   "tecnica_visual": "Animación de contador de cifras y trazado de curva verde creciente con estética cutout/papel."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 12,
+   "que_se_ve": "Aparece un sticker gigante de '-30% hoy', la gráfica cambia a rojo y el saldo cae bruscamente a 14.000 € mientras vuelan billetes.",
+   "tecnica_visual": "Overlay de textura de pegatina arrugada, partículas de billetes en caída y shake sutil."
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 16,
+   "que_se_ve": "Módulos con noticias alarmistas de prensa y mensajes de chat de amigos en pánico diciendo que han vendido.",
+   "tecnica_visual": "Desplazamiento vertical de tarjetas UI tipo notificación con iconos de alerta."
+  },
+  {
+   "desde_s": 16,
+   "hasta_s": 27,
+   "que_se_ve": "Temporizador circular de 5 segundos con 3 opciones tipo test: A (Vender todo), B (No tocar nada), C (Comprar más).",
+   "tecnica_visual": "UI de gamificación interactiva con temporizador circular animado por código y cursor de ratón interactivo."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 31,
+   "que_se_ve": "Caja de comentarios simulada donde se escribe 'A, B o C' y se pulsa 'Publicar'.",
+   "tecnica_visual": "Animación de escritura automática (typing effect) y click de botón."
+  },
+  {
+   "desde_s": 31,
+   "hasta_s": 36,
+   "que_se_ve": "Tabla histórica de 'Las grandes caídas' tapada en parte con un sello de 'PARTE 2 🔒' y botón de 'Siguiendo'.",
+   "tecnica_visual": "Efecto blur/desenfoque en datos clave para crear curiosidad (gating) + interacción de follow."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 2.5,
+  "comentario": "Ritmo muy dinámico y estructurado como una prueba interactiva, marcado por sonidos de cuenta atrás y clics de UI."
+ },
+ "momento_wow": {
+  "segundo": 8,
+  "que_pasa": "Aparición violenta de la pegatina roja de '-30% hoy' tapando la gráfica y provocando la pérdida instantánea de 6.000 € en pantalla."
+ },
+ "cierre": {
+  "tipo": "Teaser / Cliffhanger de Parte 2 con CTA de interacción y seguimiento",
+  "hace_bucle": false,
+  "cta": "Comenta A, B o C + Sígueme para no perderte la Parte 2"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif geométrica en negrita combinada con parches de texto recortado sobre fondos blancos y amarillos estilo collage.",
+  "animacion": "Pop-in de palabras clave coordinadas con la locución y entrada mediante rebote ligero (spring).",
+  "subtitulos": "Subtítulos en bloques recortados en la parte inferior central para maximizar legibilidad."
+ },
+ "color_y_luz": "Fondo beige texturizado estilo kraft con acentos financieros claros: verde para ganancias, rojo vibrante para pérdidas y pánico, y azul/amarillo para elementos interactivos.",
+ "camara_y_transiciones": [
+  "Zoom-in progresivo a la interfaz del teléfono.",
+  "Transición por superposición de stickers y tarjetas.",
+  "Movimiento de cursor simulado con clic animado."
+ ],
+ "efectos": [
+  "Partículas flotantes de billetes cayendo.",
+  "Temporizador de cuenta atrás SVG.",
+  "Sello de 'Parte 2' con candado animado.",
+  "Textura de papel arrugado y parches rasgados."
+ ],
+ "graficos_y_datos": "Gráfica interactiva de rendimiento de cartera, desglose numérico de capital (+20.000 € a 14.000 €), titulares de noticias simulated UI y tabla histórica de recesiones (1929, 2000, 2008, 2020).",
+ "sonido": {
+  "voz": "Locución masculina en español muy expresiva, narrativa y envolvente.",
+  "musica": "Base instrumental de tensión con ritmo marcado y efecto de tic-tac de reloj durante el dilema.",
+  "efectos_sonido": [
+   "Notificación de app",
+   "Swoosh de gráfica en ascenso",
+   "Alarma de caída financiera",
+   "Tic-tac de temporizador de 5s",
+   "Click de ratón mecánico"
+  ],
+  "mezcla": "Voz principal en primer plano con fuerte presencia; efectos de sonido sincronizados al milisegundo con cada elemento de motion."
+ },
+ "que_lo_hace_premium": [
+  "Estética de collage/cutout muy limpia y profesional con texturas de papel y sombras suaves.",
+  "Gamificación directa que obliga al espectador a detenerse a pensar y elegir una opción.",
+  "Uso inteligente del suspense dividiendo la solución en una Parte 2 para disparar la retención y conversión a seguidores."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador numérico animado con aceleración",
+   "como_hacerlo_en_codigo": "Utilizar `interpolate(frame, [0, durationFrames], [3251, 20000], { easing: Easing.bezier(0.25, 0.1, 0.25, 1) })` renderizado dentro de un componente con `Math.round()` y formato de moneda."
+  },
+  {
+   "tecnica": "Temporizador circular SVG con cuenta atrás",
+   "como_hacerlo_en_codigo": "Crear un `<circle>` SVG animando el `strokeDashoffset` con `interpolate(frame, [startFrame, endFrame], [maxOffset, 0])` para sincronizar los 5 segundos."
+  },
+  {
+   "tecnica": "Aparición tipo Sticker con Pop & Bounce",
+   "como_hacerlo_en_codigo": "Usar `spring({ frame: frame - delay, fps, config: { mass: 0.5, damping: 8, stiffness: 120 } })` para escalar de 0 a 1 con rotación aleatoria fija `rotate(-3deg)`."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un formato de dilema interactivo sobre finanzas personales donde se le presente al usuario una crisis o decisión de gasto/inversión con un temporizador de 5 segundos para que comente su opción (A, B o C) antes de revelar la respuesta correcta basada en datos en la Parte 2.",
+ "comentarios_yt": 3,
+ "likes_yt": 13,
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "banco",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

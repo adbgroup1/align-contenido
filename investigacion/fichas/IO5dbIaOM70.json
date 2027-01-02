@@ -1,0 +1,141 @@
+{
+ "id": "IO5dbIaOM70",
+ "url": "https://www.youtube.com/shorts/IO5dbIaOM70",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "duracion_s": 58,
+ "formato": "otro",
+ "nicho": "Storytelling animado 3D / Ficción misterio tipo Roblox",
+ "hook": {
+  "texto_y_visual_0_3s": "Visual de un monstruo gigante de tinta pintando casas de noche, seguido de personaje gritando '¡Teo!' y la premisa: 'En este pueblo, si tu casa amanece gris, tú ya no existes'.",
+  "tecnica": "In media res con alta tensión narrativa y planteamiento de regla/maldición inmediata.",
+  "por_que_engancha": "Genera curiosidad instantánea mediante una regla de supervivencia fantástica y elementos visuales llamativos estilo Roblox."
+ },
+ "segundo_gancho": "La transformación de la panadería naranja a gris y la desaparición completa del panadero sin que nadie lo recuerde (0:12 - 0:25).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 2,
+   "que_se_ve": "Gigante de pintura negra tocando la casa amarilla, chica morada gritando desde la ventana.",
+   "tecnica_visual": "Plano medio corto con movimiento de cámara rápido y dramatización animada."
+  },
+  {
+   "desde_s": 2,
+   "hasta_s": 8,
+   "que_se_ve": "Vista del pueblo y el protagonista Teo frente a su casa gris explicando la regla del pueblo.",
+   "tecnica_visual": "Plano general de zoom descendente a plano medio del personaje."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 14,
+   "que_se_ve": "Recorrido por el pueblo mostrando las casas de colores (Lila, Panadero) y sus habitantes.",
+   "tecnica_visual": "Tomas aéreas dinámicas en perspectiva isométrica y primeros planos de personajes."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 18,
+   "que_se_ve": "La panadería naranja se vuelve gris instantáneamente y la puerta se abre sola vacía.",
+   "tecnica_visual": "Efecto de desaturación/pintura gris con partículas de humo/polvo."
+  },
+  {
+   "desde_s": 18,
+   "hasta_s": 26,
+   "que_se_ve": "La chica Lila no recuerda al panadero y niega que haya existido jamás.",
+   "tecnica_visual": "Plano contra plano alternando diálogos y expresiones exageradas."
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 30,
+   "que_se_ve": "El protagonista mostrando fotos/carteles con nombres de vecinos desaparecidos.",
+   "tecnica_visual": "Overlay de tarjetas flotantes con retratos de personajes sobre la pantalla."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 39,
+   "que_se_ve": "Aparición del Alcalde Don Blanco pintando de blanco las casas de los demás menos la del protagonista.",
+   "tecnica_visual": "Transición de barrido con rodillo de pintura e iluminación brillante."
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 49,
+   "que_se_ve": "Reloj marcando las 3:00 AM y el monstruo gigante de tinta caminando por la calle.",
+   "tecnica_visual": "Ambiente nocturno con iluminación contrastada y animación de pisadas pesadas."
+  },
+  {
+   "desde_s": 49,
+   "hasta_s": 58,
+   "que_se_ve": "El monstruo toca la casa lila, la chica grita pidiendo ayuda y Teo pide al espectador seguir la parte 2.",
+   "tecnica_visual": "Primer plano del protagonista mirando al espectador con CTA de continuación."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 28,
+  "segundos_por_plano_medio": 2.07,
+  "comentario": "Ritmo muy ágil diseñado para mantener la atención de público joven, con cambios de plano cada 1.5 - 2.5 segundos coincidentes con los giros de guión."
+ },
+ "momento_wow": {
+  "segundo": 42,
+  "que_pasa": "Revelación visual nocturna del gigante de pintura negra chorreante avanzando a las 3:00 AM con pinceles gigantes en las manos."
+ },
+ "cierre": {
+  "tipo": "Cliffhanger con llamado a la acción para Parte 2 y pregunta interactiva",
+  "hace_bucle": false,
+  "cta": "¿De qué color es tu casa? Síguenos para ver la Parte 2."
+ },
+ "tipografia": {
+  "estilo": "Bold rounded con borde exterior negro y relleno amarillo/blanco/rojo dinámico",
+  "animacion": "Pop-in palabra por palabra en sincronía con la voz en off",
+  "subtitulos": "Subtítulos centrados en la parte inferior de la pantalla con palabras clave resaltadas en rojo/amarillo"
+ },
+ "color_y_luz": "Contraste extremo entre el día saturado/colorido del pueblo y el tono gris/desaturado de la muerte/olvido, junto con secuencias nocturnas en azul oscuro e iluminación direccional dramática.",
+ "camara_y_transiciones": [
+  "Zoom dinámico hacia rostros de personajes para enfocar emociones",
+  "Cortes limpios en concordancia con el audio",
+  "Transición visual de color a escala de grises para simbolizar la desaparición"
+ ],
+ "efectos": [
+  "Efecto de desaturación progresiva / repintado gris",
+  "Overlay de texto animado palabra por palabra",
+  "Partículas de humo al abrir puertas vacías",
+  "Iluminación de resplandor blanco para el personaje del Alcalde"
+ ],
+ "graficos_y_datos": "Poco uso de datos numéricos; destaca el uso de tarjetas de retratos con nombres flotando en pantalla para dar contexto rápido.",
+ "sonido": {
+  "voz": "Voz femenina dramática y envolvente actuando como narradora interna en tercera/primera persona.",
+  "musica": "Banda sonora de misterio sintético con crescendo hacia el clímax nocturno.",
+  "efectos_sonido": [
+   "SFX de grito angustioso",
+   "SFX de pisadas pesadas de tinta",
+   "SFX de brocha/pintura",
+   "SFX de tic-tac de reloj"
+  ],
+  "mezcla": "Voz principal en primer plano con pato de música (ducking) y efectos sonoros espaciales para acentuar sustos/momentos dramáticos."
+ },
+ "que_lo_hace_premium": [
+  "Animación 3D fluida y expresiva al estilo de mundos virtuales populares",
+  "Narrativa con World-building instantáneo altamente adictivo",
+  "Uso inteligente de paletas de color para transmitir estatus y emociones en la historia"
+ ],
+ "nota_calidad_visual_1_10": 8.5,
+ "recetas_remotion": [
+  {
+   "tecnica": "Desaturación de escena por estado (Efecto Gris)",
+   "como_hacerlo_en_codigo": "Utilizar un componente contenedor con estilos CSS dinámicos `filter: grayscale(interpolate(frame, [start, end], [0, 1]))` aplicado a los elementos o al canvas de la escena."
+  },
+  {
+   "tecnica": "Galería flotante de cartas/retratos (Personajes)",
+   "como_hacerlo_en_codigo": "Renderizar una lista `.map()` de tarjetas donde cada tarjeta calcula su `transform: scale()` y `translateY()` mediante `spring()` de Remotion con un stagger de frames (`delay = index * 5`)."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar el concepto de 'La Casa Gris': 'En esta ciudad, si no inviertes, tu cuenta amanece gris y pierdes poder adquisitivo sin darte cuenta'. Usar una analogía visual donde la inflación es el monstruo nocturno que le quita el color (valor) al dinero de quienes lo dejan quieto.",
+ "titulo": "Si tu casa amanece GRIS, tú ya no existes | La casa gris, parte 1 #shorts",
+ "canal": "historiasin.contar",
+ "vistas": 1911,
+ "ratio": null,
+ "comentarios_yt": 1,
+ "likes_yt": 17,
+ "mecanismo_humor": "ninguno (misterio)",
+ "estilo_visual": "ilustración 2D",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

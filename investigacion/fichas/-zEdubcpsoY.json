@@ -1,0 +1,146 @@
+{
+ "id": "-zEdubcpsoY",
+ "url": "https://www.youtube.com/shorts/-zEdubcpsoY",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "duracion_s": 42,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Tus 1.000 € no están donde crees. Visual con cajas fuertes apiladas etiquetadas con A, B y C.",
+  "tecnica": "Curiosidad e incongruencia con creencia popular",
+  "por_que_engancha": "Cuestiona una creencia generalizada sobre la seguridad del dinero en el banco."
+ },
+ "segundo_gancho": "¿Cuánto obliga la ley a guardar?",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Cajas fuertes apiladas con letras A, B y C y texto superior de pregunta.",
+   "tecnica_visual": "Render 3D con iluminación cenital y cámara fija."
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 5,
+   "que_se_ve": "Billetes de 100€ sobre una mesa de madera.",
+   "tecnica_visual": "Animación de depósito con texto inferior resaltado."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 11,
+   "que_se_ve": "Las opciones A, B y C con cantidades monetarias y cuenta atrás visual.",
+   "tecnica_visual": "Zoom sutil sobre las opciones y aparición progresiva de números."
+  },
+  {
+   "desde_s": 11,
+   "hasta_s": 15,
+   "que_se_ve": "Caja fuerte metálica grande con etiqueta 'TU NOMBRE'.",
+   "tecnica_visual": "Movimiento de cámara orbital simulando entorno realista."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 20,
+   "que_se_ve": "Edificio de banco 3D con billetes saliendo hacia casas y coches.",
+   "tecnica_visual": "Animación explicativa conceptual con iconos flotantes."
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 24,
+   "que_se_ve": "Cuenta atrás numérica del 3 al 1 sobre las cajas fuertes.",
+   "tecnica_visual": "Transición rápida con números grandes centrados."
+  },
+  {
+   "desde_s": 24,
+   "hasta_s": 30,
+   "que_se_ve": "Revelación de la opción C (10€) con explicación del Banco Central Europeo.",
+   "tecnica_visual": "Apertura animada de caja fuerte y resaltado en verde brillante."
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 35,
+   "que_se_ve": "Fila de personas haciendo cola frente al banco.",
+   "tecnica_visual": "Animación minimalista 3D de personajes estilizados."
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 40,
+   "que_se_ve": "Escudo verde flotante con la cifra de 100.000€ garantizados.",
+   "tecnica_visual": "Iconografía clara con contraste verde/blanco."
+  },
+  {
+   "desde_s": 40,
+   "hasta_s": 42,
+   "que_se_ve": "Pantalla final interactiva con botones 'La acerté' o 'Ni idea'.",
+   "tecnica_visual": "Mockup de interfaz interactiva con opciones de respuesta."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 3,
+  "comentario": "Ritmo muy ágil con cambios de plano constantes y apoyo visual continuo para mantener la atención."
+ },
+ "momento_wow": {
+  "segundo": 24,
+  "que_pasa": "Se revela que de 1.000€ el banco solo guarda 10€ legalmente, rompiendo el mito de la caja fuerte personal."
+ },
+ "cierre": {
+  "tipo": "pregunta de interacción / encuesta",
+  "hace_bucle": false,
+  "cta": "¿Lo habías acertado? (Sí / No)"
+ },
+ "tipografia": {
+  "estilo": "Palo seco gruesa de alta legibilidad, tipo Montserrat o Inter bold.",
+  "animacion": "Aparición tipo pop-up con ligera escala y cambio de color dinámico.",
+  "subtitulos": "Dinámicos, palabra por palabra, con resaltado en amarillo o verde según contexto."
+ },
+ "color_y_luz": "Fondo gris industrial con iluminación direccional cálida y acentos en verde brillante para destacar información clave.",
+ "camara_y_transiciones": [
+  "Zoom in progresivo",
+  "Cortes directos al ritmo de la voz",
+  "Rotación orbital en escenas conceptuales"
+ ],
+ "efectos": [
+  "Sonidos de caja registradora",
+  "Bips de cuenta atrás",
+  "Efectos de transición woosh",
+  "Monedas cayendo"
+ ],
+ "graficos_y_datos": "Uso constante de cajas fuertes 3D etiquetadas, flechas de flujo de dinero, iconos monetarios y barras de opciones estilo quiz interactivo.",
+ "sonido": {
+  "voz": "Locución masculina dinámica, cercana, con tono divulgativo y ritmo rápido.",
+  "musica": "Beat de fondo instrumental moderno, estilo lo-fi corporativo con tensión creciente.",
+  "efectos_sonido": [
+   "Campana de acierto",
+   "Clics de interfaz",
+   "Sonido metálico de caja fuerte"
+  ],
+  "mezcla": "Voz principal alta y clara, efectos de sonido sincronizados exactamente con la animación y música en segundo plano."
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D limpio y consistente en todo el vídeo",
+  "Sincronización perfecta entre locución, subtítulos y efectos visuales",
+  "Estructura clara de formato quiz que fomenta la retención hasta el final"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Animación de caja fuerte desplegable con revelación de datos",
+   "como_hacerlo_en_codigo": "Usar interpolate y spring de Remotion para animar la apertura del contenedor 3D y la escala del texto interior."
+  },
+  {
+   "tecnica": "Subtítulos dinámicos con resaltado de palabras clave",
+   "como_hacerlo_en_codigo": "Mapear un array de palabras con marcas de tiempo (timestamps) aplicando un estilo condicional (color amarillo/verde) según el frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de vídeos cortos interactivos tipo quiz financiero donde cada pregunta destruya un mito bancario común utilizando gráficos 3D minimalistas en código.",
+ "titulo": "¿Cuánto de tus 1.000 € guarda el banco? 🤔 #shorts",
+ "canal": "Dineroscopio",
+ "vistas": 1831,
+ "ratio": null,
+ "comentarios_yt": 0,
+ "likes_yt": 21,
+ "mecanismo_humor": "giro (solo guarda 10 €)",
+ "estilo_visual": "3D minimalista",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "g9TIKwZHOZs",
+ "url": "https://www.youtube.com/shorts/g9TIKwZHOZs",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Rent or Buy a Home: Who Has More Money in 30 Years?",
+ "canal": "Market Math",
+ "vistas": 10740,
+ "ratio": 126.4,
+ "duracion_s": 8,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales (rent vs buy)",
+ "hook": {
+  "texto_y_visual_0_3s": "RENT OR BUY? Hipotético: 10%/año stocks, 4%/año casas, 7.21% hipoteca. Dos personajes paralelos.",
+  "tecnica": "comparativa visual directa en pantalla dividida desde el segundo cero",
+  "por_que_engancha": "plantea una pregunta universal de forma inmediata y muestra dos caminos que compiten en tiempo real"
+ },
+ "segundo_gancho": "Aparece un árbol de dinero que crece exponencialmente en la opción de alquilar e invertir",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 8,
+   "que_se_ve": "Pantalla dividida con el inquilino invirtiendo en la parte superior y el comprador pagando hipoteca en la inferior, avanzando los años rápidamente",
+   "tecnica_visual": "split-screen vertical con contadores de dinero sincronizados y envejecimiento de personajes"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 7,
+  "segundos_por_plano_medio": 1.1,
+  "comentario": "ritmo ultra rápido de avance temporal cada segundo, maximiza la retención mostrando la gran brecha final"
+ },
+ "momento_wow": {
+  "segundo": 7,
+  "que_pasa": "El gráfico muestra que alquilar e invertir genera 3,251,600 frente a 1,339,606 de la casa, con la etiqueta 'SAME MONEY SPENT'"
+ },
+ "cierre": {
+  "tipo": "revelación de conclusión contundente",
+  "hace_bucle": true,
+  "cta": "ninguna explícita, se apoya en el debate en comentarios"
+ },
+ "tipografia": {
+  "estilo": "fuente bold redondeada estilo arcade/cartoon",
+  "animacion": "pop-in con rebote en cada cambio de año y cifra",
+  "subtitulos": "textos estáticos grandes para las cifras de dinero y años"
+ },
+ "color_y_luz": "paleta vibrante estilo juego casual móvil, verde para dinero y rojo para gastos/impuestos",
+ "camara_y_transiciones": [
+  "zoom sutil en contadores de dinero",
+  "transiciones instantáneas de año en año"
+ ],
+ "efectos": [
+  "billetes volando hacia el banco y el árbol",
+  "reparaciones de tejado y tuberías que restan dinero",
+  "crecimiento del árbol y envejecimiento de los avatares"
+ ],
+ "graficos_y_datos": "contadores numéricos animados con formato de divisa y barras comparativas temporales",
+ "sonido": {
+  "voz": "sin voz en off, puramente instrumental y efectos",
+  "musica": "chiptune estilo videojuego retro acelerado",
+  "efectos_sonido": [
+   "efectos de monedas al sumar",
+   "sonidos de caja registradora",
+   "efectos de fallo al pagar reparaciones"
+  ],
+  "mezcla": "música alegre y efectos de sonido sincronizados con cada animación de dinero"
+ },
+ "que_lo_hace_premium": [
+  "animación vectorial fluida y perfectamente sincronizada",
+  "evolución visual de los avatares de jóvenes a ancianos",
+  "metáfora visual clara del árbol de dinero creciendo"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Split screen vertical sincronizado",
+   "como_hacerlo_en_codigo": "Usar un layout de Flexbox con dos contenedores `AbsoluteFill` divididos al 50% de altura, interpolando los contadores numéricos con `interpolate()` de Remotion."
+  },
+  {
+   "tecnica": "Contadores numéricos animados",
+   "como_hacerlo_en_codigo": "Usar `spring()` para animar el valor numérico desde el año anterior al actual con formato de moneda usando `Intl.NumberFormat`."
+  }
+ ],
+ "idea_para_ALIGN": "replicar este formato en Remotion creando una plantilla donde cualquier creador de finanzas pueda introducir sus propias tasas de retorno de bolsa e inmobiliaria para generar un Short viral automatizado.",
+ "comentarios_yt": 7,
+ "likes_yt": 19,
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "split + gráfica",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

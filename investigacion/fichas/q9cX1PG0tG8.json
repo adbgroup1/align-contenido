@@ -1,0 +1,121 @@
+{
+ "id": "q9cX1PG0tG8",
+ "url": "https://www.youtube.com/shorts/q9cX1PG0tG8",
+ "fuente": "gemini",
+ "modelo": "gemini-3.6-flash",
+ "titulo": "He Found a Wallet Full of Money... 💸 | Part 1",
+ "canal": "THORALALELALO",
+ "vistas": 1385,
+ "ratio": 18.2,
+ "duracion_s": 65,
+ "formato": "motion sin cara",
+ "nicho": "Storytelling de finanzas personales y lecciones morales",
+ "hook": {
+  "texto_y_visual_0_3s": "Raka caminando por la aldea hacia la tienda.",
+  "tecnica": "Planteamiento narrativo cotidiano.",
+  "por_que_engancha": "Genera empatía previa al conflicto principal."
+ },
+ "segundo_gancho": "Raka encuentra una billetera llena de dinero en efectivo (00:05-00:11).",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Raka camina por el pueblo por la mañana.",
+   "tecnica_visual": "Plano medio lateral en movimiento."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 8,
+   "que_se_ve": "Encuentra una billetera negra en el suelo.",
+   "tecnica_visual": "Plano en picado y reacción del personaje."
+  },
+  {
+   "desde_s": 8,
+   "hasta_s": 14,
+   "que_se_ve": "Abre la billetera y ve un fajo de dinero.",
+   "tecnica_visual": "Primer plano de manos y animación pop-up de billetes."
+  },
+  {
+   "desde_s": 14,
+   "hasta_s": 23,
+   "que_se_ve": "Un vecino lo ve con el dinero y avisa a otros.",
+   "tecnica_visual": "Corte de reacción e intercambio de miradas."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 41,
+   "que_se_ve": "Los vecinos se acercan pidiendo préstamos e inversiones.",
+   "tecnica_visual": "Plano cenital del pueblo y bocadillos flotantes con iconos."
+  },
+  {
+   "desde_s": 41,
+   "hasta_s": 65,
+   "que_se_ve": "Llega un hombre en traje a reclamar la billetera con una revelación.",
+   "tecnica_visual": "Entrada de personaje clave y texto final 'Bersambung...'."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.6,
+  "comentario": "Ritmo narrativo constante impulsado por la locución y expresiones visuales."
+ },
+ "momento_wow": {
+  "segundo": 58,
+  "que_pasa": "El dueño revela que el dinero dentro de la billetera no es suyo."
+ },
+ "cierre": {
+  "tipo": "Cliffhanger",
+  "hace_bucle": false,
+  "cta": "Bersambung... (Continuará)"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa para el cierre",
+  "animacion": "Aparición fija de texto en pantalla",
+  "subtitulos": "Iconos flotantes para representar diálogos"
+ },
+ "color_y_luz": "Estética cálida con iluminación de atardecer en entorno rural 3D.",
+ "camara_y_transiciones": [
+  "Cortes directos entre planos",
+  "Travelling de seguimiento de personaje",
+  "Alternancia entre planos generales y primeros planos"
+ ],
+ "efectos": [
+  "Sombras dinámicas 3D",
+  "Globos de texto animados con iconos UI",
+  "Despliegue tipo abanico del fajo de billetes"
+ ],
+ "graficos_y_datos": "Iconos simples flotantes para representar conceptos (Rp, gráfico de inversión, corazón, signos de interrogación).",
+ "sonido": {
+  "voz": "Narración en indonesio fluida y expresiva.",
+  "musica": "Fondo acústico suave y melódico.",
+  "efectos_sonido": [
+   "Pop-up de iconos",
+   "Efecto de billetera abriéndose",
+   "Pasos sobre adoquín"
+  ],
+  "mezcla": "Voz prominente sobre la música de fondo."
+ },
+ "que_lo_hace_premium": [
+  "Mezcla fluida de personajes 2D sobre escenario 3D",
+  "Diseño de arte expresivo y consistente",
+  "Narrativa concisa con gancho emocional"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Globos de diálogo flotantes",
+   "como_hacerlo_en_codigo": "Uso de spring() en Remotion para animar la escala de iconos con interpolación translateY."
+  },
+  {
+   "tecnica": "Efecto fajo de billetes desplegable",
+   "como_hacerlo_en_codigo": "Mapeo de capas de billetes con rotación angular incremental e interpolación por fotograma clave."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar la historia para explicar la diferencia entre ingresos inesperados y patrimonio neto real usando iconos visuales de finanzas.",
+ "comentarios_yt": 0,
+ "likes_yt": 13,
+ "mecanismo_humor": "ninguno (moraleja)",
+ "estilo_visual": "ilustración 2D",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

@@ -1,0 +1,118 @@
+{
+ "id": "9mAB7nZTok4",
+ "url": "https://www.youtube.com/shorts/9mAB7nZTok4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "duracion_s": 43,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales / modelos de negocio",
+ "hook": {
+  "texto_y_visual_0_3s": "Personaje 3D animado hablando a cámara con un teléfono gigante flotando y notas musicales flotando.",
+  "tecnica": "Animación 3D de alta gama con avatar simpático y afirmación directa sobre hábito cotidiano.",
+  "por_que_engancha": "Genera identificación inmediata ('llevas años con Spotify gratis') y curiosidad sobre el modelo de negocio."
+ },
+ "segundo_gancho": "A los 0:18 segundos el personaje pregunta '¿Para qué te quiere?' mostrando un informe anual con un embudo, revelando la estrategia oculta.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Personaje 3D en morado con móvil flotando mostrando 'Plan gratis'.",
+   "tecnica_visual": "Personaje 3D rigging facial, iluminación volumétrica verde."
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 13,
+   "que_se_ve": "Pantalla roja de anuncio, luego monedas cayendo sobre pedestal azul.",
+   "tecnica_visual": "Cambio radical de color de fondo a azul y rojo, animación de apilamiento de monedas 3D."
+  },
+  {
+   "desde_s": 13,
+   "hasta_s": 23,
+   "que_se_ve": "Gráfico de barras apiladas comparando 4€/año vs 46€/año.",
+   "tecnica_visual": "Barras 3D extruidas creciendo dinámicamente con etiquetas flotantes."
+  },
+  {
+   "desde_s": 23,
+   "hasta_s": 33,
+   "que_se_ve": "Embudo 3D translúcido donde caen avatares de usuarios.",
+   "tecnica_visual": "Simulación física de partículas/objetos cayendo por un embudo cónico."
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 43,
+   "que_se_ve": "Personaje sentado en sofá interactuando con interfaz de encuesta y pantalla final de CTA.",
+   "tecnica_visual": "Entorno de salón minimalista 3D, UI flotante interactiva."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 14,
+  "segundos_por_plano_medio": 3.1,
+  "comentario": "Ritmo muy dinámico con cambios constantes de fondo y escala, manteniendo la atención alta sin saturar."
+ },
+ "momento_wow": {
+  "segundo": 23,
+  "que_pasa": "Los avatares caen a través de un embudo 3D gigante que ilustra visualmente el concepto de funnel de conversión."
+ },
+ "cierre": {
+  "tipo": "CTA de engagement y compartir",
+  "hace_bucle": false,
+  "cta": "Mándaselo a tu amigo que nunca ha pagado Spotify."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold con fuerte presencia geométrica y alta legibilidad en móvil.",
+  "animacion": "Aparición tipo pop-up con efecto elástico y cambio de color en palabras clave (rojo/amarillo/verde).",
+  "subtitulos": "Palabra por palabra sincronizadas perfectamente con la voz en off, centradas y grandes."
+ },
+ "color_y_luz": "Paleta vibrante basada en el verde corporativo de Spotify combinada con fondos de alto contraste (morado, azul, rojo intenso) e iluminación cenital suave con sombras estilizadas.",
+ "camara_y_transiciones": [
+  "Cortes directos al ritmo de la voz",
+  "Zooms sutiles de cámara (push-in)",
+  "Rotaciones de objetos 3D sobre ejes Y",
+  "Desplazamientos laterales de elementos UI"
+ ],
+ "efectos": [
+  "Partículas flotantes de notas musicales y corazones",
+  "Monedas doradas giratorias con brillo",
+  "Tarjetas de regalo flotantes",
+  "Signos de interrogación 3D animados"
+ ],
+ "graficos_y_datos": "Visualización de datos financiera simplificada mediante bloques 3D, monedas apiladas y gráficos de barras comparativos directos.",
+ "sonido": {
+  "voz": "Locución masculina profesional en castellano, tono dinámico, cercano, fresco y ligeramente irónico.",
+  "musica": "Beat pop-lofi alegre y moderno que evoluciona sutilmente según la sección temática.",
+  "efectos_sonido": [
+   "Pops de aparición de UI",
+   "Sonido metálico de monedas",
+   "Silbidos y efectos acurelosos al cambiar de escena"
+  ],
+  "mezcla": "Masterización alta para móvil, voces al frente con compresión fuerte y efectos sonoros perfectamente sincronizados."
+ },
+ "que_lo_hace_premium": [
+  "Modelado y animación 3D de personajes propios muy pulidos",
+  "Diseño gráfico consistente con la paleta de marca del tema tratado",
+  "Transiciones fluidas entre conceptos abstractos y metáforas visuales (embudo, monedas)",
+  "Tipografía dinámica con excelente jerarquía visual"
+ ],
+ "nota_calidad_visual_1_10": 10,
+ "recetas_remotion": [
+  {
+   "tecnica": "Aparición elástica de texto palabra por palabra con cambio de color",
+   "como_hacerlo_en_codigo": "Usar spring() de Remotion para animar la escala y opacidad de cada palabra calculando su delay basado en el timestamp del audio."
+  },
+  {
+   "tecnica": "Apilamiento procedural de monedas 3D",
+   "como_hacerlo_en_codigo": "Renderizar múltiples componentes cilíndricos usando Three.js (@remotion/three) aplicando un bucle con un desfase vertical basado en la cantidad de datos."
+  }
+ ],
+ "idea_para_ALIGN": "Adaptar este formato de personaje 3D minimalista en Remotion para explicar conceptos complejos de finanzas descentralizadas (DeFi) o comisiones ocultas bancarias usando metáforas físicas (embudos, huchas, tuberías).",
+ "titulo": "Spotify gratis: cuánto gana contigo (y por qué te quiere)",
+ "canal": "Con Asterisco | Finanzas",
+ "vistas": 1246,
+ "ratio": null,
+ "comentarios_yt": 1,
+ "likes_yt": 17,
+ "mecanismo_humor": "identificación (tú eres el producto)",
+ "estilo_visual": "3D personaje",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

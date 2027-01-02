@@ -1,0 +1,121 @@
+{
+ "id": "5nZGkXIGAJ4",
+ "url": "https://www.youtube.com/shorts/5nZGkXIGAJ4",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "duracion_s": 42,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales e historia económica",
+ "hook": {
+  "texto_y_visual_0_3s": "Plano general de un carrito con pilas de billetes frente al Banco Central y texto de 100 billones de dólares.",
+  "tecnica": "Shock visual y numérico inmediato",
+  "por_que_engancha": "Presenta una cifra absurdamente alta asociada a la nada absoluta, generando curiosidad instantánea."
+ },
+ "segundo_gancho": "Planteamiento de la pregunta hipotética ¿Y si imprimes dinero infinito?",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Carretilla con billetes y cartel de Banco Central de Zimbabue",
+   "tecnica_visual": "Render 3D low-poly con iluminación suave"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 10,
+   "que_se_ve": "Banco central con bandera de Zimbabue y máquina de imprenta",
+   "tecnica_visual": "Panorámica de cámara y animación de salida de billetes"
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 21,
+   "que_se_ve": "Evolución de precios del pan de 1$ a 8$",
+   "tecnica_visual": "Gráfico interactivo tipo calendario que escala rápido"
+  },
+  {
+   "desde_s": 21,
+   "hasta_s": 29,
+   "que_se_ve": "Calendario acelerado duplicando cada 24h hasta 4$",
+   "tecnica_visual": "Zoom in rápido en calendario con fecha y precio"
+  },
+  {
+   "desde_s": 29,
+   "hasta_s": 33,
+   "que_se_ve": "Fila de personas corriendo a comprar con precios subiendo a 400$",
+   "tecnica_visual": "Personajes estilizados en fila india moviéndose rápido"
+  },
+  {
+   "desde_s": 33,
+   "hasta_s": 42,
+   "que_se_ve": "Billetes volando y opciones de quiz final",
+   "tecnica_visual": "UI interactiva con botones A y B superpuestos"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 3.5,
+  "comentario": "Ritmo muy dinámico que acelera junto con la inflación contada en la historia."
+ },
+ "momento_wow": {
+  "segundo": 22,
+  "que_pasa": "La aceleración repentina de duplicación de precios cada 24 horas con la barra del pan disparándose."
+ },
+ "cierre": {
+  "tipo": "Pregunta interactiva con opciones para comentar",
+  "hace_bucle": false,
+  "cta": "¿Qué harías tú con ese billete? Comenta"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa y bold tipo Montserrat o Poppins",
+  "animacion": "Pop-in dinámico con cambio de color en palabras clave",
+  "subtitulos": "Dinámicos centrados, destacando en amarillo o rojo los números y términos clave"
+ },
+ "color_y_luz": "Paleta cálida con tonos tierra, amarillo arena y azules corporativos en objetos principales, luz cenital limpia estilo render 3D moderno.",
+ "camara_y_transiciones": [
+  "Zooms continuos hacia adelante",
+  "Paneos laterales suaves entre escenas",
+  "Cortes directos al ritmo de la locución"
+ ],
+ "efectos": [
+  "Sombras suaves proyectadas en suelo",
+  "Partículas flotantes sutiles",
+  "Efecto de conteo rápido en números"
+ ],
+ "graficos_y_datos": "Calendarios interactivos, carteles de precios dinámicos y barras de progreso de inflación.",
+ "sonido": {
+  "voz": "Locución masculina neutra, rápida, enérgica y muy profesional",
+  "musica": "Beat de fondo instrumental con tensión in crescendo",
+  "efectos_sonido": [
+   "Clicks de imprenta",
+   "Sonidos de caja registradora",
+   "Whooshes en cada transición"
+  ],
+  "mezcla": "Voces cristalinas muy al frente, efectos de sonido perfectamente sincronizados con las animaciones"
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D limpio y cohesivo estilo claymation digital",
+  "Sincronización milimétrica entre texto, voz y gráficos",
+  "Uso de UI moderna para quizzes y llamadas a la acción"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Escalado dinámico de precios tipo calendario",
+   "comentario": "Usar interpolate en React para escalar el valor numérico y cambiar el color de fondo según la gravedad del dato."
+  },
+  {
+   "tecnica": "Aparición de personajes en fila india con movimiento constante",
+   "comentario": "Utilizar useCurrentFrame() para desplazar un array de componentes SVG o 3D con bucle de caminata."
+  }
+ ],
+ "idea_para_ALIGN": "Explicar cómo funciona el interés compuesto o la devaluación de la moneda local frente al dólar usando la misma estética 3D de Zimbabue.",
+ "titulo": "100 billones de dólares… y no valían NADA 💸 #shorts",
+ "canal": "Dineroscopio",
+ "vistas": 1526,
+ "ratio": null,
+ "comentarios_yt": 0,
+ "likes_yt": 18,
+ "mecanismo_humor": "exageración",
+ "estilo_visual": "3D",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

@@ -1,0 +1,153 @@
+{
+ "id": "IvLrGaeJ1hc",
+ "url": "https://www.youtube.com/shorts/IvLrGaeJ1hc",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "titulo": "El piso 13 | Parte 1: El ascensor no debía parar aquí #Shorts",
+ "canal": "Mente y Dinero",
+ "vistas": 1329,
+ "ratio": 35.9,
+ "duracion_s": 50,
+ "formato": "motion sin cara",
+ "nicho": "Ficción y suspenso interactivo",
+ "hook": {
+  "texto_y_visual_0_3s": "Panel de ascensor subiendo del piso 10 al 13 iluminado en rojo con el texto 'Aprietas el 12... pero el elevador se detiene en el 13'.",
+  "tecnica": "Incidente incitador de misterio / Violación de expectativa física",
+  "por_que_engancha": "Genera curiosidad inmediata al activar un mito urbano popular (el piso 13 inexistente) combinado con elementos visuales de tensión (luces rojas, sonido de latido)."
+ },
+ "segundo_gancho": "Reacción en shock del personaje al darse cuenta de que el piso 13 no existe en el edificio.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 3,
+   "que_se_ve": "Panel digital del ascensor cambiando números hasta marcar 13 en rojo deslumbrante.",
+   "tecnica_visual": "Cambio de color del display e iluminación focalizada"
+  },
+  {
+   "desde_s": 3,
+   "hasta_s": 7,
+   "que_se_ve": "Personaje avatar tipo emoji con expresión de pánico absoluto.",
+   "tecnica_visual": "Zoom sutil a la cara del personaje con viñeteado de tensión"
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 12,
+   "que_se_ve": "Las puertas se abren mostrando un pasillo elegante con alfombra roja y una silueta al fondo.",
+   "tecnica_visual": "Perspectiva de punto de fuga central con partículas flotantes de luz"
+  },
+  {
+   "desde_s": 12,
+   "hasta_s": 20,
+   "que_se_ve": "Un botones con sonrisa perturbadora ofreciendo un maletín de dinero donde el monto sube rápidamente hasta $5.000.000.",
+   "tecnica_visual": "Contador numérico animado subiendo velozmente"
+  },
+  {
+   "desde_s": 20,
+   "hasta_s": 26,
+   "que_se_ve": "Pantalla de TV mostrando un noticiero con la foto del protagonista reportado como desaparecido hace 1 año.",
+   "tecnica_visual": "Simulación de interfaz de noticiero 'Última Hora'"
+  },
+  {
+   "desde_s": 26,
+   "hasta_s": 30,
+   "que_se_ve": "Pantalla de smartphone con fecha en 2027 y miles de llamadas perdidas de su madre.",
+   "tecnica_visual": "Animación de UI de pantalla de bloqueo de smartphone"
+  },
+  {
+   "desde_s": 30,
+   "hasta_s": 35,
+   "que_se_ve": "El personaje corre al ascensor pero los botones numerados han desaparecido, dejando solo el 13.",
+   "tecnica_visual": "Desaparición limpia de elementos gráficos del panel"
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 39,
+   "que_se_ve": "El botones reaparece con ojos rojos malvados ofreciendo $50.000.000 a cambio de quedarse para siempre.",
+   "tecnica_visual": "Morphing/cambio de color en los ojos del avatar"
+  },
+  {
+   "desde_s": 39,
+   "hasta_s": 46,
+   "que_se_ve": "Pantalla dividida con opciones A y B y un temporizador regresivo de 5 a 1.",
+   "tecnica_visual": "Gamificación en pantalla con Timer circular/numérico"
+  },
+  {
+   "desde_s": 46,
+   "hasta_s": 50,
+   "que_se_ve": "Texto con efecto glitch que dice 'CONTINUARÁ... Sígueme para la Parte 2'.",
+   "tecnica_visual": "Efecto Glitch RGB splitter en texto centrado"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 10,
+  "segundos_por_plano_medio": 5,
+  "comentario": "Ritmo de suspenso in crescendo. Cada 3-4 segundos introduce una nueva revelación que aumenta las apuestas psicológicas y monetarias."
+ },
+ "momento_wow": {
+  "segundo": 28,
+  "que_pasa": "El teléfono revela que no ha pasado 1 noche sino 1 año entero (2026 a 2027), cambiando el tono de la historia drásticamente."
+ },
+ "cierre": {
+  "tipo": "Encuesta interactiva A/B con timer + Cliffhanger",
+  "hace_bucle": false,
+  "cta": "Comenta A o B / Sígueme para la parte 2"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif ultra-bold (tipo Impact o Montserrat Black) en color blanco con bordes negros gruesos y palabras clave en amarillo/rojo.",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz en off mediante pop scale.",
+  "subtitulos": "Ubicados en el tercio inferior, alto contraste y tamaño prominente."
+ },
+ "color_y_luz": "Paleta de tonos oscuros y misteriosos: grises metálicos de ascensor, rojo sangre en momentos de peligro y dorado deslumbrante en la tentación del dinero.",
+ "camara_y_transiciones": [
+  "Zooms in rápidos para enfocar detalles dramáticos (ojos, pantallas)",
+  "Cortes limpios en seco sincronizados con efectos de sonido impulsivos",
+  "Paneos verticales simétricos en los pasillos"
+ ],
+ "efectos": [
+  "Partículas flotantes de polvo/luz",
+  "Efecto Glitch RGB al final",
+  "Contador acelerado de números monetarios",
+  "Viñeteado oscuro en los bordes para crear claustrofobia"
+ ],
+ "graficos_y_datos": "Interfases simuladas con alto realismo vectorial: panel de botones de ascensor, placa de noticiero televisivo, interfaz de iOS de pantalla de bloqueo.",
+ "sonido": {
+  "voz": "Voz masculina profunda, grave y dramática en español neutro con procesamiento de proximidad.",
+  "musica": "Synth de suspenso cinematográfico con bajos siseantes y pulsaciones tipo latido de corazón.",
+  "efectos_sonido": [
+   "Ding de elevador",
+   "Sonido de latido / Heartbeat",
+   "Beep de notificación telefónica",
+   "Sonido de tictac / Countdown timer",
+   "Glitch sound effect"
+  ],
+  "mezcla": "Voz muy presente sobre un colchón de audio tensionante donde los efectos de sonido puntúan los momentos visuales clave."
+ },
+ "que_lo_hace_premium": [
+  "Ilustración vectorial pulida y consistente con estética moderna de miniaturas",
+  "Excelente diseño de interfaces secundarias (noticiero, teléfono)",
+  "Animación fluida de contadores y elementos dinámicos en pantalla",
+  "Estructura narrativa perfecta para retención (Hook -> Escalada de conflicto -> Giro -> Gamificación A/B)"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de dinero animado ($2M a $5M)",
+   "como_hacerlo_en_codigo": "Usar useCurrentFrame() con interpolate(frame, [0, 30], [2106481, 5000000], {extrapolateRight: 'clamp'}) y formatear con Intl.NumberFormat('es-MX', {style: 'currency', currency: 'USD'})."
+  },
+  {
+   "tecnica": "Timer regresivo interactivo (5 a 1)",
+   "como_hacerlo_en_codigo": "Calcular Math.ceil(interpolate(frame, [fps * startSec, fps * endSec], [5, 0])) y renderizar el número dentro de una secuencia con resaltado de animación spring."
+  },
+  {
+   "tecnica": "Notificación de smartphone dinámica",
+   "como_hacerlo_en_codigo": "Componente React estilizado como iOS Lock Screen animado con spring({frame, fps, config: {damping: 12}}) controlando translateY y opacity de las notificaciones."
+  }
+ ],
+ "idea_para_ALIGN": "Un video en formato 'Historias de Elección Financiera': 'El Elevador del Interés Compuesto: Entras a los 20 años y te ofrecen $100,000 hoy o apretar el piso 60 para salir con $2.000.000. Eliges el piso 60, pero al abrirse la puerta tu reflejo tiene 60 años. ¿Valió la pena? Comenta A o B'.",
+ "comentarios_yt": 0,
+ "likes_yt": 13,
+ "mecanismo_humor": "ninguno (misterio)",
+ "estilo_visual": "ilustración 2D",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

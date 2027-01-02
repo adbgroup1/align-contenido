@@ -1,0 +1,116 @@
+{
+ "id": "6PYceQinSGA",
+ "url": "https://www.youtube.com/shorts/6PYceQinSGA",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "Te ingresan 400.000 € por error: ¿A o B?",
+ "canal": "Con Asterisco | Finanzas",
+ "vistas": 1219,
+ "ratio": 6.6,
+ "duracion_s": 50,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Despertar en una cama llena de billetes con 400.000 euros en la cuenta.",
+  "tecnica": "Problema de fantasía financiera absurda y visualmente atractiva.",
+  "por_que_engancha": "Combina el deseo de riqueza repentina con el misterio del error bancario."
+ },
+ "segundo_gancho": "Alguien se equivocó de cuenta y ya los gastaste. ¿Qué pasa ahora?",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 6,
+   "que_se_ve": "Personaje animado 3D en la cama flotando entre billetes de euro.",
+   "tecnica_visual": "Modelado 3D con simulación de billetes cayendo y HUD flotante de dinero."
+  },
+  {
+   "desde_s": 6,
+   "hasta_s": 19,
+   "que_se_ve": "Pantalla de móvil gigante mostrando la app del banco y el salto de saldo.",
+   "tecnica_visual": "Mockup de smartphone 3D con animaciones de números incrementando."
+  },
+  {
+   "desde_s": 19,
+   "hasta_s": 27,
+   "que_se_ve": "Esquema conceptual de tres personas y casas compradas con el dinero.",
+   "tecnica_visual": "Iconografía 3D minimalista con flechas de transferencia y casas animadas."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 37,
+   "que_se_ve": "Llamada desconocida entrante y edificio del Tribunal Supremo.",
+   "tecnica_visual": "Interfaz de llamada simulada y edificio 3D con martillo de juez."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 50,
+   "que_se_ve": "Dos puertas (A y B) con opciones de votación para el espectador.",
+   "tecnica_visual": "Plató de concurso 3D con puertas interactivas y botones de votación."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4.1,
+  "comentario": "Ritmo muy dinámico con cambios constantes de escenario y aparición de elementos flotantes."
+ },
+ "momento_wow": {
+  "segundo": 13,
+  "que_pasa": "El saldo pasa de 312 euros a 400.312 euros de golpe con efecto sonoro satisfactorio."
+ },
+ "cierre": {
+  "tipo": "interactivo de votación y cliffhanger",
+  "hace_bucle": false,
+  "cta": "Vota A o B, mañana la parte 2"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif gruesa, estilo Bold con bordes marcados",
+  "animacion": "Aparición palabra por palabra sincronizada con la voz en off",
+  "subtitulos": "Dinámicos, colores alternos (blanco, amarillo, verde) según contexto"
+ },
+ "color_y_luz": "Paleta vibrante con predominio de morados, azules oscuros y acentos en verde billete y amarillo oro.",
+ "camara_y_transiciones": [
+  "Zoom in rápido al despertar",
+  "Rotación orbital alrededor del teléfono",
+  "Travelling lateral entre las dos puertas"
+ ],
+ "efectos": [
+  "Partículas de billetes flotando",
+  "Ondas de llamada telefónica",
+  "Sellos de 'PAGADA' sobre las casas"
+ ],
+ "graficos_y_datos": "UI de banca móvil simulada en 3D con transacciones detalladas y contadores de dinero.",
+ "sonido": {
+  "voz": "Locución masculina enérgica, rápida y con tono de misterio",
+  "musica": "Beat de misterio y tensión de fondo tipo storytelling moderno",
+  "efectos_sonido": [
+   "Campana de notificación",
+   "Dinero cayendo",
+   "Timbre de teléfono",
+   "Martillo de juez"
+  ],
+  "mezcla": "Voces y efectos muy destacados sobre música ambiental sutil"
+ },
+ "que_lo_hace_premium": [
+  "Modelado 3D propio de alta calidad sin stock genérico",
+  "Sincronización milimétrica entre texto, voz y gráficos",
+  "Diseño interactivo al final para retener para la parte 2"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador numérico animado para saldo bancario",
+   "como_hacer_en_codigo": "Usar interpolate en Remotion con spring para animar el valor numérico desde 312 hasta 400312 con formato de moneda."
+  },
+  {
+   "tecnica": "Texto dinámico sincronizado palabra por palabra",
+   "como_hacer_en_codigo": "Crear un array de palabras con timestamps y aplicar transformaciones de escala (pop-in) al frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Crear un vídeo animado en 3D simulando un error en la app de ALIGN que duplique el saldo de inversión y plantear la disyuntiva legal.",
+ "comentarios_yt": 1,
+ "likes_yt": 11,
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "banco + 3D",
+ "se_entiende_fuera": "sí (euros; la ley cambia por país)",
+ "fecha_ficha": "2027-01-02"
+}

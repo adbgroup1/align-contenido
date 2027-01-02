@@ -1,0 +1,115 @@
+{
+ "id": "aT96NmJ_VEg",
+ "url": "https://www.youtube.com/shorts/aT96NmJ_VEg",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash-lite",
+ "titulo": "El número sobre tu cabeza · Parte 1 | ¿Cuántos días aguantarías sin sueldo? 😳",
+ "canal": "finamina.school",
+ "vistas": 962,
+ "ratio": 12.7,
+ "duracion_s": 62,
+ "formato": "motion sin cara",
+ "nicho": "finanzas personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Te despiertas y ves un número encima de cada cabeza: días que aguantarías sin cobrar.",
+  "tecnica": "Premisa fantástica y visualización de estatus con números flotantes",
+  "por_que_engancha": "Introduce un elemento de videojuego/fantasía en la vida real que genera curiosidad inmediata sobre el propio valor"
+ },
+ "segundo_gancho": "Aparece un caso límite (la hermana despedida con cero días) en el segundo 19, creando una crisis narrativa urgente.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 5,
+   "que_se_ve": "Despertar en la cama y mirar por la ventana números sobre vecinos",
+   "tecnica_visual": "Personajes 2D con contadores flotantes estilo reloj de arena"
+  },
+  {
+   "desde_s": 5,
+   "hasta_s": 15,
+   "que_se_ve": "Repaso de distintos personajes con sus días y la propia protagonista en el espejo (31 días)",
+   "tecnica_visual": "Zoom in y panos laterales con infografías integradas en el escenario"
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 35,
+   "que_se_ve": "Anuncio de despidos en la oficina y llamada de la hermana con 0 días y alquiler vencido",
+   "tecnica_visual": "Cambio de paleta a tonos más oscuros y llamadas emergentes"
+  },
+  {
+   "desde_s": 35,
+   "hasta_s": 51,
+   "que_se_ve": "Análisis estadístico (estudio JPMorgan) y dilema de los ahorros vs préstamos abusivos",
+   "tecnica_visual": "Grilla de iconos de casas (verde/rojo) y documentos de préstamo rápido"
+  },
+  {
+   "desde_s": 51,
+   "hasta_s": 62,
+   "que_se_ve": "Pregunta interactiva final (A o B) y llamada a la acción para el siguiente vídeo",
+   "tecnica_visual": "Pantalla dividida con dos opciones de decisión y mockup de teléfono"
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 18,
+  "segundos_por_plano_medio": 3.4,
+  "comentario": "Ritmo muy ágil apoyado en la aparición constante de datos numéricos y cambios de situación dramática"
+ },
+ "momento_wow": {
+  "segundo": 50,
+  "que_pasa": "Se revela la tasa de interés real del 381% anual en los préstamos rápidos, impactando al espectador"
+ },
+ "cierre": {
+  "tipo": "Pregunta abierta / cliffhanger con opción A o B",
+  "hace_bucle": true,
+  "cta": "Comenta A o B, y sígueme para ver la parte 2"
+ },
+ "tipografia": {
+  "estilo": "Sans-serif bold redondeada con trazo negro y colores de alto contraste",
+  "animacion": "Aparición palabra por palabra con escala elástica (pop-in)",
+  "subtitulos": "Dinámicos, centrados, resaltando palabras clave en amarillo o rojo"
+ },
+ "color_y_luz": "Paleta vibrante estilo cartoon plano con variaciones de iluminación según la tensión de la escena (azul/morado de noche, cálido de día)",
+ "camara_y_transiciones": [
+  "Cortes directos al ritmo de la locución",
+  "Zooms sutiles sobre elementos clave (números, contratos)",
+  "Paneos horizontales para mostrar entorno"
+ ],
+ "efectos": [
+  "Brillos estelares en contadores",
+  "Efecto de vibración en números críticos (rojos)",
+  "Transiciones de interfaz móvil al final"
+ ],
+ "graficos_y_datos": "Contadores estilo reloj de arena, matrices de iconos de casas 10x10, documentos interactivos de préstamos",
+ "sonido": {
+  "voz": "Locución femenina enérgica, clara y cercana",
+  "musica": "Beat lofi/misterio con tensión progresiva",
+  "efectos_sonido": [
+   "Campanillas en contadores",
+   "Clics de interfaz",
+   "Sonido de teléfono vibrando"
+  ],
+  "mezcla": "Voces y efectos muy destacados sobre música ambiental"
+ },
+ "que_lo_hace_premium": [
+  "Diseño de personajes y escenarios vectoriales propios y coherentes",
+  "Integración perfecta de datos duros (JPMorgan, CFPB) en formato narrativa animada",
+  "Estructura de dilema moral al final que fuerza la interacción en comentarios"
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador flotante estilo reloj de arena sobre personajes",
+   "como_hacerlo_en_codigo": "Usar absolute positioning con coordenadas relativas al personaje, combinando el componente Icon de Lucide con un interpolate para la escala y color condicional si el valor es menor a 7."
+  },
+  {
+   "tecnica": "Matriz de iconos de casas (65 rojas, 35 verdes)",
+   "como_hacerlo_en_codigo": "Generar un grid con CSS Grid o flexbox usando un loop map de 100 elementos en React, aplicando color condicional según el índice y animando la aparición con stagger usando el frame actual."
+  }
+ ],
+ "idea_para_ALIGN": "Crear una serie de vídeos cortos en Remotion donde un avatar corporativo tenga una barra de 'Salud Financiera' en tiempo real que sube o baja según decisiones de compra cotidianas.",
+ "comentarios_yt": 2,
+ "likes_yt": 57,
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "ilustración 2D",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}

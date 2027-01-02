@@ -1,0 +1,140 @@
+{
+ "id": "6sJleXSOTVU",
+ "url": "https://www.youtube.com/shorts/6sJleXSOTVU",
+ "fuente": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "duracion_s": 50,
+ "formato": "otro",
+ "nicho": "Ciberseguridad y Finanzas Personales",
+ "hook": {
+  "texto_y_visual_0_3s": "Te llama tu banco en pantalla y te muestra su número real, pero no son ellos.",
+  "tecnica": "Inversión de expectativa y miedo al fraude financiero.",
+  "por_que_engancha": "Genera paranoia inmediata mostrando cómo una llamada aparentemente legítima de tu banco puede vaciar tus fondos en minutos."
+ },
+ "segundo_gancho": "Demostración visual de la cuenta bancaria cayendo de 12.480 € a 0 € con transferencias consecutivas.",
+ "escenas": [
+  {
+   "desde_s": 0,
+   "hasta_s": 4,
+   "que_se_ve": "Pantalla de teléfono 3D recibiendo una llamada entrante marcada como 'BANCO' con número 900 123 456.",
+   "tecnica_visual": "Renderizado 3D de smartphone con interfaz flotante animada y animación de texto letra por letra."
+  },
+  {
+   "desde_s": 4,
+   "hasta_s": 7,
+   "que_se_ve": "La app bancaria muestra el saldo cayendo drásticamente hasta llegar a 0 € junto con alertas en rojo.",
+   "tecnica_visual": "Animación de contador numérico descendente con lista de transacciones en cascada."
+  },
+  {
+   "desde_s": 7,
+   "hasta_s": 10,
+   "que_se_ve": "Concepto de 'Spoofing' expuesto con siluetas de ciberdelincuentes frente a terminales.",
+   "tecnica_visual": "Escena 3D oscura con esquemas explicativos en caja flotante roja."
+  },
+  {
+   "desde_s": 10,
+   "hasta_s": 15,
+   "que_se_ve": "Avatar 3D sorprendido junto a un árbol de navidad y llegada del SMS falso.",
+   "tecnica_visual": "Personaje avatar animado estilo 3D claymation y notificación de mensaje emergiendo."
+  },
+  {
+   "desde_s": 15,
+   "hasta_s": 27,
+   "que_se_ve": "Flujo de la estafa: los delincuentes solicitan el código SMS y autorizan la transferencia masiva.",
+   "tecnica_visual": "Gráficos de panel de control hacker e interfaz de SMS interactiva."
+  },
+  {
+   "desde_s": 27,
+   "hasta_s": 32,
+   "que_se_ve": "Instalación de app falsa 'Banco Seguro' y pantalla de control total del dispositivo.",
+   "tecnica_visual": "Barra de progreso de instalación animada y caja emergente de advertencia."
+  },
+  {
+   "desde_s": 32,
+   "hasta_s": 37,
+   "que_se_ve": "Estadística impactante: 1.140.000 € robados a 130 víctimas por una sola banda.",
+   "tecnica_visual": "Contador incremental de dinero robado y barra de progreso de víctimas."
+  },
+  {
+   "desde_s": 37,
+   "hasta_s": 45,
+   "que_se_ve": "Regla de oro: colgar y llamar al número impreso en la tarjeta física.",
+   "tecnica_visual": "Ilustración 3D de tarjeta bancaria y botones de acción rápida con pasos numerados."
+  },
+  {
+   "desde_s": 45,
+   "hasta_s": 50,
+   "que_se_ve": "Avatar invitando a comentar 'BANCO' para recibir la guía de seguridad gratis.",
+   "tecnica_visual": "Llamada a la acción con caja inferior destacada y animación del personaje gesticulando."
+  }
+ ],
+ "ritmo": {
+  "cortes_totales": 12,
+  "segundos_por_plano_medio": 4.1,
+  "comentario": "El ritmo intercala entre pantallas UI interactivas 3D y explicaciones del avatar, manteniendo dinamismo visual constante sin saturar."
+ },
+ "momento_wow": {
+  "segundo": 5,
+  "que_pasa": "El saldo baja a velocidad vertiginosa de 12.480 € a 0 € mientras aparecen múltiples cargos de miles de euros."
+ },
+ "cierre": {
+  "tipo": "CTA de automatización (Lead Magnet en comentarios)",
+  "hace_bucle": false,
+  "cta": "Comenta BANCO y te mando la guía gratis para blindar tu cuenta."
+ },
+ "tipografia": {
+  "estilo": "Sans-serif moderna, redondeada y gruesa en mayúsculas (tipo Montserrat / Outfit Bold).",
+  "animacion": "Palabra por palabra coordinada perfectamente con la locución, usando fondos contrastados (rojo/amarillo).",
+  "subtitulos": "Ubicados en zona central-inferior, con destacadores de color en palabras clave como 'FALSO' o 'SPOOFING'."
+ },
+ "color_y_luz": "Fondo oscuro dramático (azul noche y negro) iluminado con luces neón rojas para alerta y amarillas para datos clave.",
+ "camara_y_transiciones": [
+  "Zoom in progresivo a la pantalla del teléfono",
+  "Corte limpio entre interfaz UI y plano del avatar 3D",
+  "Desplazamiento vertical para mostrar notificaciones entrantes"
+ ],
+ "efectos": [
+  "Efecto de brillo neón en cajas de texto y botones UI",
+  "Contador numérico de saldo animado (interpolate)",
+  "Notificaciones flotantes con sombra paralela estilo iOS/Android 3D"
+ ],
+ "graficos_y_datos": "UI simulada de llamada bancaria, app móvil con cargos de dinero, estadísticas consolidadas con barra de víctimas.",
+ "sonido": {
+  "voz": "Masculina en español, clara, rápida, enérgica y con tono de advertencia/urgencia.",
+  "musica": "Base sintética sutil de suspense/misterio en segundo plano.",
+  "efectos_sonido": [
+   "Tono de llamada entrante",
+   "Sonido de notificación de mensaje SMS",
+   "Efecto de cómputo de caja registradora / dinero bajando",
+   "Pop de texto apareciendo"
+  ],
+  "mezcla": "Voz al frente limpia con compresión fuerte; efectos de sonido marcando cada cambio de pantalla."
+ },
+ "que_lo_hace_premium": [
+  "Modelado y renderizado 3D pulido tanto en avatares como en dispositivos UI.",
+  "Diseño UI interactivo hiperrealista simplificado para una comprensión instantánea.",
+  "Coordinación perfecta entre la locución, los subtítulos resaltados y las animaciones."
+ ],
+ "nota_calidad_visual_1_10": 9,
+ "recetas_remotion": [
+  {
+   "tecnica": "Contador de saldo descendente/ascendente",
+   "como_hacerlo_en_codigo": "Usar la función `interpolate` de Remotion vinculada a `frame`: `const saldo = Math.round(interpolate(frame, [0, 30], [12480, 0], { extrapolateRight: 'clamp' }))`. Formatear con `Intl.NumberFormat('es-ES')`."
+  },
+  {
+   "tecnica": "Notificación flotante con rebote (Spring UI)",
+   "como_hacerlo_en_codigo": "Aplicar `spring({ frame, fps, config: { damping: 12 } })` sobre el `translateY` y `scale` del contenedor de la tarjeta SMS para dar la sensación de entrada táctil real."
+  }
+ ],
+ "idea_para_ALIGN": "Un vídeo corto sobre el timo de la 'multa de tráfico falsa por SMS', utilizando una simulación 3D de la app de la DGT para mostrar cómo detectarlo y protegerse.",
+ "titulo": "Te llama tu banco… y NO es tu banco 📞 #shorts",
+ "canal": "Dineroscopio",
+ "vistas": 1284,
+ "ratio": null,
+ "comentarios_yt": 0,
+ "likes_yt": 14,
+ "mecanismo_humor": "ninguno",
+ "estilo_visual": "banco + 3D",
+ "se_entiende_fuera": "sí",
+ "fecha_ficha": "2027-01-02"
+}
